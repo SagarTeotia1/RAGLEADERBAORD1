@@ -1,0 +1,10 @@
+{
+  "query": "In what state is Glacier National Park located?",
+  "response": [
+    "doc_18142.txt",
+    "doc_18134.txt",
+    "doc_18133.txt",
+    "doc_18140.txt",
+    "doc_18141.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Jill St. John’s role in the television series *The Name of the Game*?",
+  "response": [
+    "doc_20586.txt",
+    "doc_20589.txt",
+    "doc_20587.txt",
+    "doc_20588.txt",
+    "doc_20598.txt"
+  ]
+}

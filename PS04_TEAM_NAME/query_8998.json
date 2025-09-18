@@ -1,0 +1,10 @@
+{
+  "query": "What city did Alexander the Great plan to establish as his capital?",
+  "response": [
+    "doc_5199.txt",
+    "doc_5197.txt",
+    "doc_5195.txt",
+    "doc_5191.txt",
+    "doc_5198.txt"
+  ]
+}

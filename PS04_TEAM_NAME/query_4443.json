@@ -1,0 +1,10 @@
+{
+  "query": "What is the length of the new railroad connecting Golmud to Lhasa?",
+  "response": [
+    "doc_2581.txt",
+    "doc_8864.txt",
+    "doc_2577.txt",
+    "doc_2584.txt",
+    "doc_2588.txt"
+  ]
+}

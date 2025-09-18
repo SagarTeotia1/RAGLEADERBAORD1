@@ -1,0 +1,10 @@
+{
+  "query": "On what date did this Regulation enter into force?",
+  "response": [
+    "doc_3019.txt",
+    "doc_21823.txt",
+    "doc_12498.txt",
+    "doc_3020.txt",
+    "doc_21822.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the basis for the musical “Into the Woods,” as described in several of the linked articles?",
+  "response": [
+    "doc_22309.txt",
+    "doc_22310.txt",
+    "doc_22323.txt",
+    "doc_22311.txt",
+    "doc_22314.txt"
+  ]
+}

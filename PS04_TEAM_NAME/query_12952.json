@@ -1,0 +1,10 @@
+{
+  "query": "Which artists collaborated on the song \"Endless Love\"?",
+  "response": [
+    "doc_7536.txt",
+    "doc_7544.txt",
+    "doc_7543.txt",
+    "doc_7542.txt",
+    "doc_7541.txt"
+  ]
+}

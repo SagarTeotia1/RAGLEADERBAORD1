@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the film presented by First Run/Icarus Films?",
+  "response": [
+    "doc_11738.txt",
+    "doc_11736.txt",
+    "doc_7551.txt",
+    "doc_21658.txt",
+    "doc_4587.txt"
+  ]
+}

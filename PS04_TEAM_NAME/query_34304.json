@@ -1,0 +1,10 @@
+{
+  "query": "What did Mr. Bush say during his campaign regarding foreign policy?",
+  "response": [
+    "doc_23347.txt",
+    "doc_23348.txt",
+    "doc_3763.txt",
+    "doc_23346.txt",
+    "doc_23345.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to Directive 93/42/EEC, what criteria must be met for a medical device combined with a medicinal substance to be placed on the market?",
+  "response": [
+    "doc_24003.txt",
+    "doc_9188.txt",
+    "doc_19817.txt",
+    "doc_18512.txt",
+    "doc_17891.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What are the indicators for Greece that are higher than the EU average, according to the passage?",
+  "response": [
+    "doc_8933.txt",
+    "doc_3654.txt",
+    "doc_6395.txt",
+    "doc_6396.txt",
+    "doc_19622.txt"
+  ]
+}

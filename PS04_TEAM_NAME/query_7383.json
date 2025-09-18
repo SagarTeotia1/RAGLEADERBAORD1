@@ -1,0 +1,10 @@
+{
+  "query": "Who is Jean-François Millet, and how is he connected to the topic discussed in the passage?",
+  "response": [
+    "doc_4281.txt",
+    "doc_4278.txt",
+    "doc_4280.txt",
+    "doc_4284.txt",
+    "doc_4279.txt"
+  ]
+}

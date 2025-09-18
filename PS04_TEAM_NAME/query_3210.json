@@ -1,0 +1,10 @@
+{
+  "query": "Does the Commission have any information regarding project proposals for a religious center in Diyarbakır?",
+  "response": [
+    "doc_1940.txt",
+    "doc_7761.txt",
+    "doc_11485.txt",
+    "doc_17302.txt",
+    "doc_19522.txt"
+  ]
+}

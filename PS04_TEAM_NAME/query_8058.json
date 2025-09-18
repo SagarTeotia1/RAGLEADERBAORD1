@@ -1,0 +1,10 @@
+{
+  "query": "Which international conventions did all 15 EU Member States commit to when ratifying them?",
+  "response": [
+    "doc_6070.txt",
+    "doc_10858.txt",
+    "doc_5583.txt",
+    "doc_3090.txt",
+    "doc_3092.txt"
+  ]
+}

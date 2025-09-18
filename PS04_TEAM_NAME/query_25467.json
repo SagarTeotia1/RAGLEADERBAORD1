@@ -1,0 +1,10 @@
+{
+  "query": "In 1909, who graduated from Yale University and became aide to General Alexander?",
+  "response": [
+    "doc_14756.txt",
+    "doc_14761.txt",
+    "doc_14755.txt",
+    "doc_14753.txt",
+    "doc_14754.txt"
+  ]
+}

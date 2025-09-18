@@ -1,0 +1,10 @@
+{
+  "query": "Where is King Abdulaziz International Airport (KAIA) located?",
+  "response": [
+    "doc_15716.txt",
+    "doc_15723.txt",
+    "doc_15731.txt",
+    "doc_15722.txt",
+    "doc_15728.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of the Council Framework Decision that was annulled?",
+  "response": [
+    "doc_8324.txt",
+    "doc_10308.txt",
+    "doc_18908.txt",
+    "doc_3243.txt",
+    "doc_6425.txt"
+  ]
+}

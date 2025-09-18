@@ -1,0 +1,10 @@
+{
+  "query": "What significant event occurred near Southport?",
+  "response": [
+    "doc_9632.txt",
+    "doc_14203.txt",
+    "doc_14202.txt",
+    "doc_11016.txt",
+    "doc_14209.txt"
+  ]
+}

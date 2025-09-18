@@ -1,0 +1,10 @@
+{
+  "query": "Who is Gian Carlo Menotti described as in the passage?",
+  "response": [
+    "doc_10459.txt",
+    "doc_10457.txt",
+    "doc_10454.txt",
+    "doc_10464.txt",
+    "doc_10462.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many countries has *Phantom of the Opera* played to over 130 million people?",
+  "response": [
+    "doc_1966.txt",
+    "doc_1964.txt",
+    "doc_1965.txt",
+    "doc_1972.txt",
+    "doc_245.txt"
+  ]
+}

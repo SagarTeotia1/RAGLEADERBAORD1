@@ -1,0 +1,10 @@
+{
+  "query": "How long did it take Richard Attenborough to make the film “Gandhi”?",
+  "response": [
+    "doc_9019.txt",
+    "doc_9020.txt",
+    "doc_1406.txt",
+    "doc_1418.txt",
+    "doc_1411.txt"
+  ]
+}

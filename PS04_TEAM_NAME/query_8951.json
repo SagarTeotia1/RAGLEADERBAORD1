@@ -1,0 +1,10 @@
+{
+  "query": "What was a notable change in newspapers during the early 1960s, as described in the Guardian article?",
+  "response": [
+    "doc_20655.txt",
+    "doc_23495.txt",
+    "doc_23500.txt",
+    "doc_20651.txt",
+    "doc_23498.txt"
+  ]
+}

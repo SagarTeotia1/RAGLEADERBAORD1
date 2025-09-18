@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how much water does the natural runoff of Alaska estimate to be per year?",
+  "response": [
+    "doc_16231.txt",
+    "doc_3144.txt",
+    "doc_9608.txt",
+    "doc_9609.txt",
+    "doc_9620.txt"
+  ]
+}

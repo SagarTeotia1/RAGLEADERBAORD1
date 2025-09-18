@@ -1,0 +1,10 @@
+{
+  "query": "What album by The Beatles did Sean Lennon celebrate the 50th anniversary of?",
+  "response": [
+    "doc_5126.txt",
+    "doc_5127.txt",
+    "doc_5568.txt",
+    "doc_5125.txt",
+    "doc_5567.txt"
+  ]
+}

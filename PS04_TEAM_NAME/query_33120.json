@@ -1,0 +1,10 @@
+{
+  "query": "According to the Golden Globes 2016 winners list, who won Best performance by an actress in a motion picture, drama?",
+  "response": [
+    "doc_20925.txt",
+    "doc_20928.txt",
+    "doc_20924.txt",
+    "doc_20927.txt",
+    "doc_16189.txt"
+  ]
+}

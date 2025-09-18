@@ -1,0 +1,10 @@
+{
+  "query": "What type of publication is the “Phrack Magazine”?",
+  "response": [
+    "doc_11700.txt",
+    "doc_11692.txt",
+    "doc_3936.txt",
+    "doc_19198.txt",
+    "doc_11703.txt"
+  ]
+}

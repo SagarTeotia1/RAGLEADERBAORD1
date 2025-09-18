@@ -1,0 +1,10 @@
+{
+  "query": "What city is 60 miles east of Aspen?",
+  "response": [
+    "doc_8950.txt",
+    "doc_18538.txt",
+    "doc_18553.txt",
+    "doc_18143.txt",
+    "doc_18542.txt"
+  ]
+}

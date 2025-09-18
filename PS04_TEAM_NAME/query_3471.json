@@ -1,0 +1,10 @@
+{
+  "query": "How can visitors reach the European Parliament in Strasbourg?",
+  "response": [
+    "doc_2051.txt",
+    "doc_10839.txt",
+    "doc_11108.txt",
+    "doc_4786.txt",
+    "doc_16746.txt"
+  ]
+}

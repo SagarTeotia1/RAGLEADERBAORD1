@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did Emily Dickinson write about Sabbath keeping?",
+  "response": [
+    "doc_5512.txt",
+    "doc_5510.txt",
+    "doc_5514.txt",
+    "doc_5507.txt",
+    "doc_5509.txt"
+  ]
+}

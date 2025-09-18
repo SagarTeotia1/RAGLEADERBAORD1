@@ -1,0 +1,10 @@
+{
+  "query": "What was Sir Thomas Malory’s status when he completed the work?",
+  "response": [
+    "doc_22248.txt",
+    "doc_22247.txt",
+    "doc_22260.txt",
+    "doc_22246.txt",
+    "doc_22259.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "On what date did the European Parliament adopt the draft legislative resolution?",
+  "response": [
+    "doc_13140.txt",
+    "doc_5827.txt",
+    "doc_10308.txt",
+    "doc_8445.txt",
+    "doc_20849.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which Ramones album was released in 1977?",
+  "response": [
+    "doc_16700.txt",
+    "doc_16702.txt",
+    "doc_16701.txt",
+    "doc_16705.txt",
+    "doc_16703.txt"
+  ]
+}

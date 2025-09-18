@@ -1,0 +1,10 @@
+{
+  "query": "Which snack food brands are produced under the Frito-Lay name?",
+  "response": [
+    "doc_12645.txt",
+    "doc_12646.txt",
+    "doc_12195.txt",
+    "doc_0.txt",
+    "doc_23984.txt"
+  ]
+}

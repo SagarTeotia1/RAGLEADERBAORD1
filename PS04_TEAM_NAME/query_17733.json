@@ -1,0 +1,10 @@
+{
+  "query": "What was Mr. Major’s claim regarding Her Majesty’s status after signing the Treaty of Maastricht?",
+  "response": [
+    "doc_21259.txt",
+    "doc_21255.txt",
+    "doc_21253.txt",
+    "doc_21256.txt",
+    "doc_21263.txt"
+  ]
+}

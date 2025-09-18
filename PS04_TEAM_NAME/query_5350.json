@@ -1,0 +1,10 @@
+{
+  "query": "What was the date of the event at the Center for Sacred Studies on November 22nd?",
+  "response": [
+    "doc_3110.txt",
+    "doc_12181.txt",
+    "doc_15624.txt",
+    "doc_14745.txt",
+    "doc_106.txt"
+  ]
+}

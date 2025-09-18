@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate timeframe during which hero stones were erected in India?",
+  "response": [
+    "doc_16170.txt",
+    "doc_1203.txt",
+    "doc_18997.txt",
+    "doc_3996.txt",
+    "doc_1206.txt"
+  ]
+}

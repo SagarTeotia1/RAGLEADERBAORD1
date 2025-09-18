@@ -1,0 +1,10 @@
+{
+  "query": "What was Richard Friedland’s role in Netcare in August 2006?",
+  "response": [
+    "doc_13.txt",
+    "doc_18.txt",
+    "doc_485.txt",
+    "doc_10042.txt",
+    "doc_2074.txt"
+  ]
+}

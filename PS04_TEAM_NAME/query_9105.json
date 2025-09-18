@@ -1,0 +1,10 @@
+{
+  "query": "Which film featured Logan Lerman alongside Matthew McConaughey and Tye Sheridan?",
+  "response": [
+    "doc_5239.txt",
+    "doc_24189.txt",
+    "doc_24188.txt",
+    "doc_5238.txt",
+    "doc_19284.txt"
+  ]
+}

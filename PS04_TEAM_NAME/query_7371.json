@@ -1,0 +1,10 @@
+{
+  "query": "Who was Steven Mazzone’s mentor in the Philadelphia underworld?",
+  "response": [
+    "doc_12239.txt",
+    "doc_12236.txt",
+    "doc_4274.txt",
+    "doc_12245.txt",
+    "doc_12248.txt"
+  ]
+}

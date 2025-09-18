@@ -1,0 +1,10 @@
+{
+  "query": "Who is Dr. Marilyn Glenville sympathetic to?",
+  "response": [
+    "doc_14668.txt",
+    "doc_13861.txt",
+    "doc_9.txt",
+    "doc_2074.txt",
+    "doc_6938.txt"
+  ]
+}

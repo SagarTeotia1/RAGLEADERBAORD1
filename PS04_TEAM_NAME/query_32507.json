@@ -1,0 +1,10 @@
+{
+  "query": "On which television show did Vonda Shepard feature prominently, including multiple soundtrack albums?",
+  "response": [
+    "doc_18969.txt",
+    "doc_18966.txt",
+    "doc_18967.txt",
+    "doc_18972.txt",
+    "doc_18968.txt"
+  ]
+}

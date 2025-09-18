@@ -1,0 +1,10 @@
+{
+  "query": "Who was Ray Carver, as mentioned in the provided text?",
+  "response": [
+    "doc_528.txt",
+    "doc_527.txt",
+    "doc_16337.txt",
+    "doc_16336.txt",
+    "doc_522.txt"
+  ]
+}

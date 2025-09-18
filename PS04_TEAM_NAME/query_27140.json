@@ -1,0 +1,10 @@
+{
+  "query": "What phrase was promoted internally to keep Democratic campaign staff on track?",
+  "response": [
+    "doc_15751.txt",
+    "doc_15747.txt",
+    "doc_15752.txt",
+    "doc_15748.txt",
+    "doc_15749.txt"
+  ]
+}

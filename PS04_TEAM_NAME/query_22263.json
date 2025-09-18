@@ -1,0 +1,10 @@
+{
+  "query": "Which Supreme Court Justice hosted a reunion for law clerks?",
+  "response": [
+    "doc_12834.txt",
+    "doc_12840.txt",
+    "doc_12831.txt",
+    "doc_12832.txt",
+    "doc_12845.txt"
+  ]
+}

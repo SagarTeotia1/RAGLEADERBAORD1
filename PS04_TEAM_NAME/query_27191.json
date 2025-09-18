@@ -1,0 +1,10 @@
+{
+  "query": "What makes climbing at Point Reyes National Seashore dangerous?",
+  "response": [
+    "doc_15795.txt",
+    "doc_16695.txt",
+    "doc_16691.txt",
+    "doc_19677.txt",
+    "doc_18552.txt"
+  ]
+}

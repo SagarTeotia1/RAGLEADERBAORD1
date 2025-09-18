@@ -1,0 +1,10 @@
+{
+  "query": "Where is the restaurant, Sea Bar, located?",
+  "response": [
+    "doc_14199.txt",
+    "doc_14206.txt",
+    "doc_10442.txt",
+    "doc_9615.txt",
+    "doc_14192.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What team did “Mean” Joe Greene play for besides the Pittsburgh Steelers?",
+  "response": [
+    "doc_12993.txt",
+    "doc_12995.txt",
+    "doc_12994.txt",
+    "doc_12988.txt",
+    "doc_12987.txt"
+  ]
+}

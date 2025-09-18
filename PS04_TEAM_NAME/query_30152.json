@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the new Financial Regulation come into effect, leading to changes in the EU budget structure?",
+  "response": [
+    "doc_23653.txt",
+    "doc_17499.txt",
+    "doc_13220.txt",
+    "doc_18902.txt",
+    "doc_5642.txt"
+  ]
+}

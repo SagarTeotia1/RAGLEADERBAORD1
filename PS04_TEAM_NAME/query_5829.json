@@ -1,0 +1,10 @@
+{
+  "query": "What is the annual budget of the Florida Jewish History Month museum?",
+  "response": [
+    "doc_3395.txt",
+    "doc_7308.txt",
+    "doc_12731.txt",
+    "doc_3397.txt",
+    "doc_3396.txt"
+  ]
+}

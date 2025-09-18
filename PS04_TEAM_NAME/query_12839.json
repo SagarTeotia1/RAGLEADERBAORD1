@@ -1,0 +1,10 @@
+{
+  "query": "According to the United States Stamp Values guide, what is the listed price for the 20 cent Golden Gate Bridge stamp?",
+  "response": [
+    "doc_7469.txt",
+    "doc_2118.txt",
+    "doc_2117.txt",
+    "doc_19672.txt",
+    "doc_19678.txt"
+  ]
+}

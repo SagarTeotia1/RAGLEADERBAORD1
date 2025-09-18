@@ -1,0 +1,10 @@
+{
+  "query": "What did David Bowie instruct someone to do for an effective photo, as mentioned in one of the passages?",
+  "response": [
+    "doc_15068.txt",
+    "doc_15067.txt",
+    "doc_15064.txt",
+    "doc_15065.txt",
+    "doc_15069.txt"
+  ]
+}

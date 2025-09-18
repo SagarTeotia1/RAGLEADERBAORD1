@@ -1,0 +1,10 @@
+{
+  "query": "Who served as the state’s fifth governor after John Reynolds resigned?",
+  "response": [
+    "doc_5974.txt",
+    "doc_17296.txt",
+    "doc_17295.txt",
+    "doc_5982.txt",
+    "doc_8286.txt"
+  ]
+}

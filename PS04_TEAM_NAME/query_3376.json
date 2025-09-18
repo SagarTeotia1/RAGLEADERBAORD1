@@ -1,0 +1,10 @@
+{
+  "query": "What was the length of the 1998-99 NHL lockout?",
+  "response": [
+    "doc_2008.txt",
+    "doc_2006.txt",
+    "doc_1994.txt",
+    "doc_2005.txt",
+    "doc_1991.txt"
+  ]
+}

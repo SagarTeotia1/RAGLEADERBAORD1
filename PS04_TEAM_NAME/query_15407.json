@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a consequence of Samson killing a lion?",
+  "response": [
+    "doc_8908.txt",
+    "doc_8905.txt",
+    "doc_14536.txt",
+    "doc_8902.txt",
+    "doc_14535.txt"
+  ]
+}

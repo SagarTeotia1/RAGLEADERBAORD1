@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred on April 14, 1865, at Ford’s Theatre?",
+  "response": [
+    "doc_7935.txt",
+    "doc_7928.txt",
+    "doc_7922.txt",
+    "doc_7924.txt",
+    "doc_7931.txt"
+  ]
+}

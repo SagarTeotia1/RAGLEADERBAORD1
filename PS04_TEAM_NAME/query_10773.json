@@ -1,0 +1,10 @@
+{
+  "query": "What publication, dating from 1821 to 1969, featured images of Donald Wetzel’s series without the elephants?",
+  "response": [
+    "doc_6234.txt",
+    "doc_6232.txt",
+    "doc_20267.txt",
+    "doc_19199.txt",
+    "doc_6230.txt"
+  ]
+}

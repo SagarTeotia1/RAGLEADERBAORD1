@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the Austrian laser mentioned in one of the articles?",
+  "response": [
+    "doc_22616.txt",
+    "doc_22605.txt",
+    "doc_22609.txt",
+    "doc_22602.txt",
+    "doc_22617.txt"
+  ]
+}

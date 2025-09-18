@@ -1,0 +1,10 @@
+{
+  "query": "Which American novelist is credited with publishing “The Virginian,” and what is his family connection to the British actress Fanny Kemble?",
+  "response": [
+    "doc_752.txt",
+    "doc_749.txt",
+    "doc_760.txt",
+    "doc_753.txt",
+    "doc_750.txt"
+  ]
+}

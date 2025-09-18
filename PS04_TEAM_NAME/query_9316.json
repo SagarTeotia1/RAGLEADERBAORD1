@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what roles did Phil Spector fulfill in the creation of “Pretty Little Angel Eyes”?",
+  "response": [
+    "doc_5372.txt",
+    "doc_2783.txt",
+    "doc_2795.txt",
+    "doc_2784.txt",
+    "doc_2788.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what city and state is the Memphis Grizzlies basketball team based?",
+  "response": [
+    "doc_10513.txt",
+    "doc_8058.txt",
+    "doc_18335.txt",
+    "doc_1973.txt",
+    "doc_10507.txt"
+  ]
+}

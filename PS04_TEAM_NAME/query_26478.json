@@ -1,0 +1,10 @@
+{
+  "query": "Which television series did Timmy Martin initially appear in?",
+  "response": [
+    "doc_10357.txt",
+    "doc_15853.txt",
+    "doc_18628.txt",
+    "doc_18635.txt",
+    "doc_15854.txt"
+  ]
+}

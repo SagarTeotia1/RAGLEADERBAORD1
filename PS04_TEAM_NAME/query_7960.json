@@ -1,0 +1,10 @@
+{
+  "query": "What award did Adella Stanfield receive?",
+  "response": [
+    "doc_5769.txt",
+    "doc_5766.txt",
+    "doc_5770.txt",
+    "doc_20925.txt",
+    "doc_20927.txt"
+  ]
+}

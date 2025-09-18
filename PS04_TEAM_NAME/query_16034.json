@@ -1,0 +1,10 @@
+{
+  "query": "Which region of Australia accounts for almost half of the nation’s wheat production?",
+  "response": [
+    "doc_9281.txt",
+    "doc_9282.txt",
+    "doc_9290.txt",
+    "doc_9292.txt",
+    "doc_9280.txt"
+  ]
+}

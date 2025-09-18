@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary goal of introducing juries in the Eurovision voting system, as described in the editorial?",
+  "response": [
+    "doc_4600.txt",
+    "doc_23003.txt",
+    "doc_20040.txt",
+    "doc_3211.txt",
+    "doc_17365.txt"
+  ]
+}

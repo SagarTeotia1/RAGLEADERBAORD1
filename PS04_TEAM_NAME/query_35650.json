@@ -1,0 +1,10 @@
+{
+  "query": "Under what circumstances does Article 7a(3b) apply, as outlined in the provided text?",
+  "response": [
+    "doc_20780.txt",
+    "doc_20781.txt",
+    "doc_20775.txt",
+    "doc_11798.txt",
+    "doc_11141.txt"
+  ]
+}

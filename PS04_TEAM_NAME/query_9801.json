@@ -1,0 +1,10 @@
+{
+  "query": "Which countries are currently outside the Common rules and minimum standards for the return of illegal immigrants within the EU?",
+  "response": [
+    "doc_14947.txt",
+    "doc_5634.txt",
+    "doc_21114.txt",
+    "doc_17250.txt",
+    "doc_20321.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the significance of the city of El Dorado?",
+  "response": [
+    "doc_5100.txt",
+    "doc_5104.txt",
+    "doc_5099.txt",
+    "doc_5102.txt",
+    "doc_5106.txt"
+  ]
+}

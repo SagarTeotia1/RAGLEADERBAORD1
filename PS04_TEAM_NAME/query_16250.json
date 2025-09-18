@@ -1,0 +1,10 @@
+{
+  "query": "What was the original meaning of the acronym BP?",
+  "response": [
+    "doc_12132.txt",
+    "doc_9414.txt",
+    "doc_12129.txt",
+    "doc_18736.txt",
+    "doc_19492.txt"
+  ]
+}

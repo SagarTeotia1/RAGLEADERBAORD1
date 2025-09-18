@@ -1,0 +1,10 @@
+{
+  "query": "Which country is the world’s largest copper producer, and which mine within that country is located in the Atacama Desert?",
+  "response": [
+    "doc_5146.txt",
+    "doc_5142.txt",
+    "doc_5145.txt",
+    "doc_5151.txt",
+    "doc_5143.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Besides Galileo’s fingers, what other historical artifacts are mentioned in the passages that are on display in museums?",
+  "response": [
+    "doc_620.txt",
+    "doc_627.txt",
+    "doc_623.txt",
+    "doc_625.txt",
+    "doc_629.txt"
+  ]
+}

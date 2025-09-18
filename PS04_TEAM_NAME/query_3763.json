@@ -1,0 +1,10 @@
+{
+  "query": "What is a notable feature of Bath, according to the travel guide?",
+  "response": [
+    "doc_2210.txt",
+    "doc_6188.txt",
+    "doc_6189.txt",
+    "doc_2218.txt",
+    "doc_3617.txt"
+  ]
+}

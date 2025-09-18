@@ -1,0 +1,10 @@
+{
+  "query": "Which book did Hillary Clinton write that includes the phrase, “Children are not rugged individualists”?",
+  "response": [
+    "doc_22489.txt",
+    "doc_22488.txt",
+    "doc_16025.txt",
+    "doc_16027.txt",
+    "doc_7699.txt"
+  ]
+}

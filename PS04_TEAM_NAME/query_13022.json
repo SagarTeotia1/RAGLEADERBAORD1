@@ -1,0 +1,10 @@
+{
+  "query": "Who was Michael Jackson mentioned in several of the linked articles?",
+  "response": [
+    "doc_7609.txt",
+    "doc_7613.txt",
+    "doc_7608.txt",
+    "doc_7610.txt",
+    "doc_7619.txt"
+  ]
+}

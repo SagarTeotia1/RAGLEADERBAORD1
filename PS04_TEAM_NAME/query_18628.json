@@ -1,0 +1,10 @@
+{
+  "query": "What departments at Cornell offer courses in “Intuitive Judgment” and “Comparative Cognition”?",
+  "response": [
+    "doc_10826.txt",
+    "doc_10824.txt",
+    "doc_10825.txt",
+    "doc_4808.txt",
+    "doc_18088.txt"
+  ]
+}

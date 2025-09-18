@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what was Donald Trump’s difficulty when asked to perform a simple multiplication problem (17 x 6)?",
+  "response": [
+    "doc_1055.txt",
+    "doc_1059.txt",
+    "doc_1058.txt",
+    "doc_1061.txt",
+    "doc_9683.txt"
+  ]
+}

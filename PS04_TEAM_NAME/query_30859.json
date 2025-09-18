@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s current stance regarding the situation of gender equality in the occupied Palestinian territory?",
+  "response": [
+    "doc_17974.txt",
+    "doc_16748.txt",
+    "doc_2268.txt",
+    "doc_16149.txt",
+    "doc_7835.txt"
+  ]
+}

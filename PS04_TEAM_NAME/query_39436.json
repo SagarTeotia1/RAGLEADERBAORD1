@@ -1,0 +1,10 @@
+{
+  "query": "What is the NCS production profile described in the passage?",
+  "response": [
+    "doc_693.txt",
+    "doc_3180.txt",
+    "doc_16116.txt",
+    "doc_23991.txt",
+    "doc_16109.txt"
+  ]
+}

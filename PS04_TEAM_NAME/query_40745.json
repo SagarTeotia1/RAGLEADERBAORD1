@@ -1,0 +1,10 @@
+{
+  "query": "What type of establishment is located in Wannsee, dedicated to local history?",
+  "response": [
+    "doc_23824.txt",
+    "doc_23820.txt",
+    "doc_23823.txt",
+    "doc_23830.txt",
+    "doc_23825.txt"
+  ]
+}

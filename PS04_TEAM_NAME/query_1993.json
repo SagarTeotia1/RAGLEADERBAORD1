@@ -1,0 +1,10 @@
+{
+  "query": "What is the currency used in Cambodia, as mentioned in one of the links?",
+  "response": [
+    "doc_24220.txt",
+    "doc_24200.txt",
+    "doc_24219.txt",
+    "doc_23004.txt",
+    "doc_18062.txt"
+  ]
+}

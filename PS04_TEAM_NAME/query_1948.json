@@ -1,0 +1,10 @@
+{
+  "query": "Who was awarded the Nobel Prize in Physics in 2003, and for what field of physics did they contribute?",
+  "response": [
+    "doc_22608.txt",
+    "doc_22618.txt",
+    "doc_22605.txt",
+    "doc_22610.txt",
+    "doc_22602.txt"
+  ]
+}

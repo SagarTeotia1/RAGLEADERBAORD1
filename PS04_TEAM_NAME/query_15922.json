@@ -1,0 +1,10 @@
+{
+  "query": "What were the four main road trips described in *On the Road*?",
+  "response": [
+    "doc_9233.txt",
+    "doc_9245.txt",
+    "doc_9243.txt",
+    "doc_9244.txt",
+    "doc_9229.txt"
+  ]
+}

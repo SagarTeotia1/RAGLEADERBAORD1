@@ -1,0 +1,10 @@
+{
+  "query": "What film featured Eleanor Parker meeting a future husband on set?",
+  "response": [
+    "doc_745.txt",
+    "doc_729.txt",
+    "doc_21483.txt",
+    "doc_743.txt",
+    "doc_8389.txt"
+  ]
+}

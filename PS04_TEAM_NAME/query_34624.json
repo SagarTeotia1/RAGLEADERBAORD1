@@ -1,0 +1,10 @@
+{
+  "query": "In the Hits Box blog post from March 2009, what song became the most frequently played on Korean radio?",
+  "response": [
+    "doc_6768.txt",
+    "doc_908.txt",
+    "doc_6772.txt",
+    "doc_6767.txt",
+    "doc_6766.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Are there any connections between the name \"Helen\" and figures from Greek mythology, such as Helen of Troy?",
+  "response": [
+    "doc_16666.txt",
+    "doc_16665.txt",
+    "doc_16667.txt",
+    "doc_16670.txt",
+    "doc_16668.txt"
+  ]
+}

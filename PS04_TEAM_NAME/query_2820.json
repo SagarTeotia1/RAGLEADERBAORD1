@@ -1,0 +1,10 @@
+{
+  "query": "What type of tool is the Doctor Who collectible described as being?",
+  "response": [
+    "doc_1699.txt",
+    "doc_1708.txt",
+    "doc_1715.txt",
+    "doc_1704.txt",
+    "doc_1698.txt"
+  ]
+}

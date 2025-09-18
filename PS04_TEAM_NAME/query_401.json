@@ -1,0 +1,10 @@
+{
+  "query": "On what date did Cary Grant die?",
+  "response": [
+    "doc_18829.txt",
+    "doc_21388.txt",
+    "doc_21387.txt",
+    "doc_10353.txt",
+    "doc_214.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which album charted highest in North America for King Diamond?",
+  "response": [
+    "doc_16350.txt",
+    "doc_16351.txt",
+    "doc_20565.txt",
+    "doc_20561.txt",
+    "doc_3723.txt"
+  ]
+}

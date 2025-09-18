@@ -1,0 +1,10 @@
+{
+  "query": "What action did the European Council take following the events in Japan regarding the safety of EU nuclear plants?",
+  "response": [
+    "doc_16104.txt",
+    "doc_11885.txt",
+    "doc_14332.txt",
+    "doc_11680.txt",
+    "doc_15006.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the origin of the surname “Cohen”?",
+  "response": [
+    "doc_11891.txt",
+    "doc_11890.txt",
+    "doc_13519.txt",
+    "doc_10397.txt",
+    "doc_15450.txt"
+  ]
+}

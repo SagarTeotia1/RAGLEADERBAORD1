@@ -1,0 +1,10 @@
+{
+  "query": "What detail is provided about the appearance of a woman depicted in ancient Greek funerary sculpture?",
+  "response": [
+    "doc_11054.txt",
+    "doc_11048.txt",
+    "doc_11053.txt",
+    "doc_11047.txt",
+    "doc_11057.txt"
+  ]
+}

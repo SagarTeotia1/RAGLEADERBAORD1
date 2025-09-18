@@ -1,0 +1,10 @@
+{
+  "query": "What street is Fifth Avenue located on?",
+  "response": [
+    "doc_21996.txt",
+    "doc_22586.txt",
+    "doc_21992.txt",
+    "doc_22587.txt",
+    "doc_21995.txt"
+  ]
+}

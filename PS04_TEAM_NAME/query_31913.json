@@ -1,0 +1,10 @@
+{
+  "query": "How did the amputation experienced by the character Drake McHugh impact his reaction in *Kings Row*?",
+  "response": [
+    "doc_15099.txt",
+    "doc_285.txt",
+    "doc_15022.txt",
+    "doc_17303.txt",
+    "doc_1540.txt"
+  ]
+}

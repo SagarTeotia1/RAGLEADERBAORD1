@@ -1,0 +1,10 @@
+{
+  "query": "In what century was Sophocles’ *Electra* frequently staged?",
+  "response": [
+    "doc_8271.txt",
+    "doc_8270.txt",
+    "doc_8264.txt",
+    "doc_8272.txt",
+    "doc_8263.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "On what date did Charlie Brown approach the same person?",
+  "response": [
+    "doc_12270.txt",
+    "doc_12269.txt",
+    "doc_10678.txt",
+    "doc_7838.txt",
+    "doc_2567.txt"
+  ]
+}

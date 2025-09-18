@@ -1,0 +1,10 @@
+{
+  "query": "What was William Ernest Smith’s preferred name, and why did he use it?",
+  "response": [
+    "doc_17298.txt",
+    "doc_2643.txt",
+    "doc_14862.txt",
+    "doc_14072.txt",
+    "doc_17291.txt"
+  ]
+}

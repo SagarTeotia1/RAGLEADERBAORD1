@@ -1,0 +1,10 @@
+{
+  "query": "What is Christian’s described personality?",
+  "response": [
+    "doc_18439.txt",
+    "doc_18438.txt",
+    "doc_18436.txt",
+    "doc_18435.txt",
+    "doc_18440.txt"
+  ]
+}

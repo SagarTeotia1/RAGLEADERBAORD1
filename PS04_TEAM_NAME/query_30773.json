@@ -1,0 +1,10 @@
+{
+  "query": "What Tony Award did the revival of *Wonderful Town* win in 2004?",
+  "response": [
+    "doc_17918.txt",
+    "doc_17919.txt",
+    "doc_17920.txt",
+    "doc_17925.txt",
+    "doc_17927.txt"
+  ]
+}

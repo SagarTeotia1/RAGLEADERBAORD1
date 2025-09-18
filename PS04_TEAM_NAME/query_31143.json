@@ -1,0 +1,10 @@
+{
+  "query": "What method of execution was used for Giles Corey?",
+  "response": [
+    "doc_18151.txt",
+    "doc_18148.txt",
+    "doc_18146.txt",
+    "doc_10423.txt",
+    "doc_10414.txt"
+  ]
+}

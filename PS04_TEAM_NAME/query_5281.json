@@ -1,0 +1,10 @@
+{
+  "query": "What was the reason for the European Parliament’s decision regarding Massimo D’Alema’s immunity?",
+  "response": [
+    "doc_3074.txt",
+    "doc_24081.txt",
+    "doc_20103.txt",
+    "doc_12957.txt",
+    "doc_20105.txt"
+  ]
+}

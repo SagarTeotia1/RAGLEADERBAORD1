@@ -1,0 +1,10 @@
+{
+  "query": "What was George Duke’s first jazz record?",
+  "response": [
+    "doc_9464.txt",
+    "doc_9469.txt",
+    "doc_9467.txt",
+    "doc_9471.txt",
+    "doc_9462.txt"
+  ]
+}

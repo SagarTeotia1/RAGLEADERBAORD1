@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what type of beer is Guinness?",
+  "response": [
+    "doc_20917.txt",
+    "doc_20916.txt",
+    "doc_20915.txt",
+    "doc_2225.txt",
+    "doc_11725.txt"
+  ]
+}

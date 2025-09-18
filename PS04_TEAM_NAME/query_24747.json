@@ -1,0 +1,10 @@
+{
+  "query": "What address is W.C. Fields listed as living at in the 1940 census, as referenced in one of the links?",
+  "response": [
+    "doc_14398.txt",
+    "doc_14395.txt",
+    "doc_14387.txt",
+    "doc_14394.txt",
+    "doc_14393.txt"
+  ]
+}

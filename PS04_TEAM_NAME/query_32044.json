@@ -1,0 +1,10 @@
+{
+  "query": "What was the first orthopedic hospital established in New York?",
+  "response": [
+    "doc_10091.txt",
+    "doc_4513.txt",
+    "doc_2711.txt",
+    "doc_568.txt",
+    "doc_18975.txt"
+  ]
+}

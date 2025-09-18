@@ -1,0 +1,10 @@
+{
+  "query": "What year was Violent Society formed?",
+  "response": [
+    "doc_12715.txt",
+    "doc_12714.txt",
+    "doc_17718.txt",
+    "doc_17722.txt",
+    "doc_17717.txt"
+  ]
+}

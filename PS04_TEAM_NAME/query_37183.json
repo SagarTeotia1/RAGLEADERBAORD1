@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a series of sculptures created by Constantin Brancusi featuring stylized bird forms?",
+  "response": [
+    "doc_21751.txt",
+    "doc_21748.txt",
+    "doc_21747.txt",
+    "doc_21750.txt",
+    "doc_21749.txt"
+  ]
+}

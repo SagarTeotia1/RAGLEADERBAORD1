@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of the installation created by Antonis Pittas, as described in one of the linked articles?",
+  "response": [
+    "doc_18216.txt",
+    "doc_9365.txt",
+    "doc_8686.txt",
+    "doc_9368.txt",
+    "doc_21238.txt"
+  ]
+}

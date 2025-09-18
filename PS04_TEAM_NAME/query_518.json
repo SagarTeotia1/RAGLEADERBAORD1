@@ -1,0 +1,10 @@
+{
+  "query": "According to Salter GREEN, what specific group should REACH prioritize protecting?",
+  "response": [
+    "doc_315.txt",
+    "doc_316.txt",
+    "doc_310.txt",
+    "doc_311.txt",
+    "doc_313.txt"
+  ]
+}

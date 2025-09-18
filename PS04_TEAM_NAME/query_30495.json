@@ -1,0 +1,10 @@
+{
+  "query": "Who was the James Brown fanatic who joined The Prodigy?",
+  "response": [
+    "doc_17723.txt",
+    "doc_17721.txt",
+    "doc_17722.txt",
+    "doc_17730.txt",
+    "doc_17720.txt"
+  ]
+}

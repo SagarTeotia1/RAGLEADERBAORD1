@@ -1,0 +1,10 @@
+{
+  "query": "What college did Dr. Jason Dewling join?",
+  "response": [
+    "doc_21134.txt",
+    "doc_8990.txt",
+    "doc_8981.txt",
+    "doc_19367.txt",
+    "doc_19362.txt"
+  ]
+}

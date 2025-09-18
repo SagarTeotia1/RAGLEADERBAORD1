@@ -1,0 +1,10 @@
+{
+  "query": "What has the author done since arriving in Afghanistan?",
+  "response": [
+    "doc_20656.txt",
+    "doc_20650.txt",
+    "doc_20655.txt",
+    "doc_20651.txt",
+    "doc_20654.txt"
+  ]
+}

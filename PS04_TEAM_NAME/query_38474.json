@@ -1,0 +1,10 @@
+{
+  "query": "When did the speaker first become a huge fan of Joan Jett?",
+  "response": [
+    "doc_22549.txt",
+    "doc_22551.txt",
+    "doc_22565.txt",
+    "doc_22555.txt",
+    "doc_22553.txt"
+  ]
+}

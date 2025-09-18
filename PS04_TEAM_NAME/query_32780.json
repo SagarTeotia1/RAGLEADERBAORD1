@@ -1,0 +1,10 @@
+{
+  "query": "What brand of luggage was featured in the commercial that Paul Guerette worked on?",
+  "response": [
+    "doc_19108.txt",
+    "doc_19111.txt",
+    "doc_19113.txt",
+    "doc_19112.txt",
+    "doc_3046.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What capacity did the individual serve at Orvieto Cathedral?",
+  "response": [
+    "doc_20426.txt",
+    "doc_10760.txt",
+    "doc_23756.txt",
+    "doc_3688.txt",
+    "doc_10762.txt"
+  ]
+}

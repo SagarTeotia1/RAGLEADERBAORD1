@@ -1,0 +1,10 @@
+{
+  "query": "What is Patrick’s current status regarding his sports hernia surgery?",
+  "response": [
+    "doc_1998.txt",
+    "doc_1724.txt",
+    "doc_1727.txt",
+    "doc_19164.txt",
+    "doc_1726.txt"
+  ]
+}

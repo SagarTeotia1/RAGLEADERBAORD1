@@ -1,0 +1,10 @@
+{
+  "query": "One of this “Robinson Crusoe” author’s final works was “The Political History of the Devil”?",
+  "response": [
+    "doc_17757.txt",
+    "doc_17767.txt",
+    "doc_17770.txt",
+    "doc_17756.txt",
+    "doc_17758.txt"
+  ]
+}

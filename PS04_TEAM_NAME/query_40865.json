@@ -1,0 +1,10 @@
+{
+  "query": "According to multiple sources, what pledge do signers of the Declaration of Independence make?",
+  "response": [
+    "doc_19845.txt",
+    "doc_23876.txt",
+    "doc_23873.txt",
+    "doc_23879.txt",
+    "doc_19852.txt"
+  ]
+}

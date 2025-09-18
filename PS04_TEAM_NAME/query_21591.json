@@ -1,0 +1,10 @@
+{
+  "query": "Who was paced by 24-year-old Joe DiMaggio?",
+  "response": [
+    "doc_2356.txt",
+    "doc_361.txt",
+    "doc_2443.txt",
+    "doc_2442.txt",
+    "doc_12435.txt"
+  ]
+}

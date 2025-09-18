@@ -1,0 +1,10 @@
+{
+  "query": "In what decade did R. Kent Rasmussen work as a sports editor for a school’s daily paper and yearbook?",
+  "response": [
+    "doc_24250.txt",
+    "doc_24240.txt",
+    "doc_24238.txt",
+    "doc_24247.txt",
+    "doc_24241.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a biography about Ray “Boom Boom” Mancini, and what does it describe?",
+  "response": [
+    "doc_10574.txt",
+    "doc_10577.txt",
+    "doc_10579.txt",
+    "doc_10585.txt",
+    "doc_10581.txt"
+  ]
+}

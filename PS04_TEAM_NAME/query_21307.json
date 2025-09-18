@@ -1,0 +1,10 @@
+{
+  "query": "What elements are present in the Earth’s crust, according to the passage?",
+  "response": [
+    "doc_12280.txt",
+    "doc_12290.txt",
+    "doc_12277.txt",
+    "doc_12285.txt",
+    "doc_12276.txt"
+  ]
+}

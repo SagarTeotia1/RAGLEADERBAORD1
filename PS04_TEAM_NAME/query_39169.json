@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the album “Blue Moon” released by The Marcels, and on which record label was it distributed?",
+  "response": [
+    "doc_19996.txt",
+    "doc_9463.txt",
+    "doc_19992.txt",
+    "doc_19993.txt",
+    "doc_8025.txt"
+  ]
+}

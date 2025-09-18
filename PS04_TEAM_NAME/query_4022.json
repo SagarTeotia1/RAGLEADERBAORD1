@@ -1,0 +1,10 @@
+{
+  "query": "Who was described as the “most feared big-league pitcher” in the 2016 series against the Cubs?",
+  "response": [
+    "doc_2352.txt",
+    "doc_2350.txt",
+    "doc_2366.txt",
+    "doc_2351.txt",
+    "doc_2361.txt"
+  ]
+}

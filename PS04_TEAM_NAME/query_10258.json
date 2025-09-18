@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the paper by Jia Wang, C. K. Law, and M.-C. Chu published in Physical Review A?",
+  "response": [
+    "doc_578.txt",
+    "doc_22609.txt",
+    "doc_22610.txt",
+    "doc_579.txt",
+    "doc_22618.txt"
+  ]
+}

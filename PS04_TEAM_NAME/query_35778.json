@@ -1,0 +1,10 @@
+{
+  "query": "What is the Bolshoi Ballet’s connection to the Moscow Orphanage?",
+  "response": [
+    "doc_20850.txt",
+    "doc_19809.txt",
+    "doc_19811.txt",
+    "doc_20851.txt",
+    "doc_19810.txt"
+  ]
+}

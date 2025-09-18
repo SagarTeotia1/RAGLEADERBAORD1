@@ -1,0 +1,10 @@
+{
+  "query": "What specific international relations priorities does the World Parliament list regarding EU-US relations?",
+  "response": [
+    "doc_22333.txt",
+    "doc_22332.txt",
+    "doc_5984.txt",
+    "doc_5983.txt",
+    "doc_19907.txt"
+  ]
+}

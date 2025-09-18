@@ -1,0 +1,10 @@
+{
+  "query": "What event prompted the U.S. to declare war?",
+  "response": [
+    "doc_12345.txt",
+    "doc_3753.txt",
+    "doc_3764.txt",
+    "doc_3759.txt",
+    "doc_3755.txt"
+  ]
+}

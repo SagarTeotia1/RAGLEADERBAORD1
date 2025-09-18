@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Neil Armstrong’s parents appear on the game show “I’ve Got a Secret”?",
+  "response": [
+    "doc_12268.txt",
+    "doc_12272.txt",
+    "doc_12269.txt",
+    "doc_12271.txt",
+    "doc_12270.txt"
+  ]
+}

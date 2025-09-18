@@ -1,0 +1,10 @@
+{
+  "query": "Who organized the first Earth Day in 1970?",
+  "response": [
+    "doc_10037.txt",
+    "doc_10038.txt",
+    "doc_18818.txt",
+    "doc_10042.txt",
+    "doc_10035.txt"
+  ]
+}

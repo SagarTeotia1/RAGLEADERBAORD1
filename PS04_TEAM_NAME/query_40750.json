@@ -1,0 +1,10 @@
+{
+  "query": "What is the current value of Locksley Hall in Belvedere, California?",
+  "response": [
+    "doc_23827.txt",
+    "doc_23826.txt",
+    "doc_3618.txt",
+    "doc_16682.txt",
+    "doc_6893.txt"
+  ]
+}

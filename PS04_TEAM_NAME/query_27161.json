@@ -1,0 +1,10 @@
+{
+  "query": "The Tamils were interested in what type of activity?",
+  "response": [
+    "doc_1207.txt",
+    "doc_2525.txt",
+    "doc_14632.txt",
+    "doc_14635.txt",
+    "doc_1206.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Edmund Randolph bring his remains to Williamsburg?",
+  "response": [
+    "doc_17282.txt",
+    "doc_17286.txt",
+    "doc_17294.txt",
+    "doc_17285.txt",
+    "doc_17295.txt"
+  ]
+}

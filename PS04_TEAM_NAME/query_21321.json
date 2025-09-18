@@ -1,0 +1,10 @@
+{
+  "query": "How many lizard species are mentioned as being found in San Diego Zoo?",
+  "response": [
+    "doc_12296.txt",
+    "doc_12301.txt",
+    "doc_12297.txt",
+    "doc_12295.txt",
+    "doc_12298.txt"
+  ]
+}

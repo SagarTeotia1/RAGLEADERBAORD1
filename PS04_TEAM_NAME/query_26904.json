@@ -1,0 +1,10 @@
+{
+  "query": "What is the state where the address for “SPANISH LAKE, MO.” is located?",
+  "response": [
+    "doc_21167.txt",
+    "doc_21165.txt",
+    "doc_21164.txt",
+    "doc_21166.txt",
+    "doc_21161.txt"
+  ]
+}

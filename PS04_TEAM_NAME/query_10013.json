@@ -1,0 +1,10 @@
+{
+  "query": "What types of tastes are recommended by Brian Chow?",
+  "response": [
+    "doc_8763.txt",
+    "doc_5806.txt",
+    "doc_5485.txt",
+    "doc_5798.txt",
+    "doc_5804.txt"
+  ]
+}

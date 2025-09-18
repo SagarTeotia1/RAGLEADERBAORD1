@@ -1,0 +1,10 @@
+{
+  "query": "What city is mentioned in relation to a soccer team (e.g., Argentina, Buenos Aires)?",
+  "response": [
+    "doc_14308.txt",
+    "doc_14307.txt",
+    "doc_16291.txt",
+    "doc_14305.txt",
+    "doc_14306.txt"
+  ]
+}

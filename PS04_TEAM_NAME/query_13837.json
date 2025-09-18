@@ -1,0 +1,10 @@
+{
+  "query": "What treaty article and UNESCO convention were referenced by speakers?",
+  "response": [
+    "doc_11871.txt",
+    "doc_8050.txt",
+    "doc_15941.txt",
+    "doc_15934.txt",
+    "doc_18125.txt"
+  ]
+}

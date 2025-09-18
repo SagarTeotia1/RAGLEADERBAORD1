@@ -1,0 +1,10 @@
+{
+  "query": "What is the maximum percentage the European Investment Bank can charge in fees over a five-year period?",
+  "response": [
+    "doc_15388.txt",
+    "doc_14718.txt",
+    "doc_17256.txt",
+    "doc_21492.txt",
+    "doc_9154.txt"
+  ]
+}

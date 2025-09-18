@@ -1,0 +1,10 @@
+{
+  "query": "What national park is described as having “the most beautiful spot in Texas”?",
+  "response": [
+    "doc_13970.txt",
+    "doc_9337.txt",
+    "doc_9329.txt",
+    "doc_9331.txt",
+    "doc_9326.txt"
+  ]
+}

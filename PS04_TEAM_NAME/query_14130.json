@@ -1,0 +1,10 @@
+{
+  "query": "What was the US State Department’s ranking of Pakistan’s efforts to combat human trafficking in its 2006 annual report?",
+  "response": [
+    "doc_8186.txt",
+    "doc_5561.txt",
+    "doc_15578.txt",
+    "doc_20693.txt",
+    "doc_7951.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Union’s stance regarding the travel ban on the Damas de Blanco?",
+  "response": [
+    "doc_4297.txt",
+    "doc_4296.txt",
+    "doc_10032.txt",
+    "doc_12758.txt",
+    "doc_19684.txt"
+  ]
+}

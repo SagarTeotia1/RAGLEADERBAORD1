@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of Robert Kilroy-Silk’s initial question?",
+  "response": [
+    "doc_5341.txt",
+    "doc_1459.txt",
+    "doc_12034.txt",
+    "doc_12037.txt",
+    "doc_12038.txt"
+  ]
+}

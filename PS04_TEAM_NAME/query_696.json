@@ -1,0 +1,10 @@
+{
+  "query": "Has the European Union taken any initiatives to promote ‘green health’ measures?",
+  "response": [
+    "doc_5629.txt",
+    "doc_5630.txt",
+    "doc_316.txt",
+    "doc_17586.txt",
+    "doc_17587.txt"
+  ]
+}

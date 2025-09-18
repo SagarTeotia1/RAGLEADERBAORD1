@@ -1,0 +1,10 @@
+{
+  "query": "According to Jean-Claude Trichet, what is the ECB relying on heavily?",
+  "response": [
+    "doc_7950.txt",
+    "doc_5708.txt",
+    "doc_23246.txt",
+    "doc_22793.txt",
+    "doc_23715.txt"
+  ]
+}

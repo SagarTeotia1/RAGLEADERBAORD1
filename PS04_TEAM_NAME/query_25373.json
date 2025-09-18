@@ -1,0 +1,10 @@
+{
+  "query": "What specific projects did the European Investment Bank (EIB) finance in relation to the 2004 Olympic Games?",
+  "response": [
+    "doc_14718.txt",
+    "doc_19535.txt",
+    "doc_17256.txt",
+    "doc_16524.txt",
+    "doc_17522.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who is credited with adapting *Rosemary's Baby* into a screenplay?",
+  "response": [
+    "doc_3866.txt",
+    "doc_3863.txt",
+    "doc_3864.txt",
+    "doc_3865.txt",
+    "doc_3867.txt"
+  ]
+}

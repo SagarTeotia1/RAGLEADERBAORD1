@@ -1,0 +1,10 @@
+{
+  "query": "What did Beck say he was in “the time of chimpanzees”?",
+  "response": [
+    "doc_20145.txt",
+    "doc_20148.txt",
+    "doc_20146.txt",
+    "doc_20144.txt",
+    "doc_20147.txt"
+  ]
+}

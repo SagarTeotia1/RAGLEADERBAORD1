@@ -1,0 +1,10 @@
+{
+  "query": "What historical events are mentioned in relation to early Mormon converts?",
+  "response": [
+    "doc_5035.txt",
+    "doc_5046.txt",
+    "doc_5039.txt",
+    "doc_5044.txt",
+    "doc_5049.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "The “Subjective Refraction and Prescribing Glasses” article mentions a specific visual aid used to show patients what they will be prescribed. What is this aid?",
+  "response": [
+    "doc_8963.txt",
+    "doc_8960.txt",
+    "doc_8961.txt",
+    "doc_8964.txt",
+    "doc_9916.txt"
+  ]
+}

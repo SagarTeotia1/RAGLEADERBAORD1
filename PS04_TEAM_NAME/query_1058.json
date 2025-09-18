@@ -1,0 +1,10 @@
+{
+  "query": "Which author is referenced in the document titled “Hemingway vs Fitzgerald by Scott Donaldson”?",
+  "response": [
+    "doc_591.txt",
+    "doc_5772.txt",
+    "doc_589.txt",
+    "doc_5108.txt",
+    "doc_14081.txt"
+  ]
+}

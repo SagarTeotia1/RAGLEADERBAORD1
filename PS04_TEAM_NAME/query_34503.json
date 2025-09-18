@@ -1,0 +1,10 @@
+{
+  "query": "Who was credited with playing for the Notre Dame team?",
+  "response": [
+    "doc_20064.txt",
+    "doc_20063.txt",
+    "doc_20067.txt",
+    "doc_20070.txt",
+    "doc_20066.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the amount of funding the EU provided to Nigeria under the 10th EDF?",
+  "response": [
+    "doc_1825.txt",
+    "doc_1824.txt",
+    "doc_7760.txt",
+    "doc_15525.txt",
+    "doc_9142.txt"
+  ]
+}

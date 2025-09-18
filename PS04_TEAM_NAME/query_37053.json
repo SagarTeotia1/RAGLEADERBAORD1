@@ -1,0 +1,10 @@
+{
+  "query": "Which U.S. Presidents were reportedly impacted by the disinformation reports produced during this controversy?",
+  "response": [
+    "doc_20674.txt",
+    "doc_22762.txt",
+    "doc_10670.txt",
+    "doc_21681.txt",
+    "doc_22759.txt"
+  ]
+}

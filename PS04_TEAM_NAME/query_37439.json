@@ -1,0 +1,10 @@
+{
+  "query": "What is the French term for a young spring chicken?",
+  "response": [
+    "doc_21924.txt",
+    "doc_23169.txt",
+    "doc_21925.txt",
+    "doc_21926.txt",
+    "doc_23723.txt"
+  ]
+}

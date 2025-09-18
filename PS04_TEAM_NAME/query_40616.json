@@ -1,0 +1,10 @@
+{
+  "query": "Who was Giuliano related to?",
+  "response": [
+    "doc_23759.txt",
+    "doc_10763.txt",
+    "doc_16354.txt",
+    "doc_12248.txt",
+    "doc_12247.txt"
+  ]
+}

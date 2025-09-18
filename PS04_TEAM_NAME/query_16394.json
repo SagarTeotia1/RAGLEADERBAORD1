@@ -1,0 +1,10 @@
+{
+  "query": "Which Disney film features a character named Beauty and the Beast?",
+  "response": [
+    "doc_9521.txt",
+    "doc_20609.txt",
+    "doc_20625.txt",
+    "doc_20620.txt",
+    "doc_20614.txt"
+  ]
+}

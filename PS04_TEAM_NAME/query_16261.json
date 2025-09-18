@@ -1,0 +1,10 @@
+{
+  "query": "What is the composition of the explosive “composition B” mentioned in the Ripten interview?",
+  "response": [
+    "doc_9412.txt",
+    "doc_9426.txt",
+    "doc_9414.txt",
+    "doc_9422.txt",
+    "doc_9410.txt"
+  ]
+}

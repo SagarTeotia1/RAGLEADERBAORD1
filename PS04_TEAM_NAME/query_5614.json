@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how much of the Mediterranean population is concentrated along its coastal regions?",
+  "response": [
+    "doc_3275.txt",
+    "doc_3270.txt",
+    "doc_3267.txt",
+    "doc_3279.txt",
+    "doc_3274.txt"
+  ]
+}

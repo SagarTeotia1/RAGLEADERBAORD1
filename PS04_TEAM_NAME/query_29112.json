@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is Sylvester Stallone’s opinion of Rocky Balboa’s character?",
+  "response": [
+    "doc_16958.txt",
+    "doc_16953.txt",
+    "doc_16950.txt",
+    "doc_16963.txt",
+    "doc_16951.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Before his role on *The Lucy Show*, what was one of Gordon’s previous occupations?",
+  "response": [
+    "doc_10352.txt",
+    "doc_10363.txt",
+    "doc_10351.txt",
+    "doc_10349.txt",
+    "doc_10350.txt"
+  ]
+}

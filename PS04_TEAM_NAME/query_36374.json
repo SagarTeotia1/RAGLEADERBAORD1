@@ -1,0 +1,10 @@
+{
+  "query": "What type of clothing did Melania Trump wear when photographed with her mother?",
+  "response": [
+    "doc_1071.txt",
+    "doc_1086.txt",
+    "doc_8821.txt",
+    "doc_8820.txt",
+    "doc_21601.txt"
+  ]
+}

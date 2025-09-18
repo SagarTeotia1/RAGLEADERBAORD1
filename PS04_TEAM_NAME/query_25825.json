@@ -1,0 +1,10 @@
+{
+  "query": "What actor played 'Butch' in 'Our Gang'?",
+  "response": [
+    "doc_18935.txt",
+    "doc_18943.txt",
+    "doc_18936.txt",
+    "doc_10357.txt",
+    "doc_18934.txt"
+  ]
+}

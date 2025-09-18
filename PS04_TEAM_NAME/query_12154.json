@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is Laertes’s connection to Odysseus?",
+  "response": [
+    "doc_7115.txt",
+    "doc_7108.txt",
+    "doc_7112.txt",
+    "doc_7107.txt",
+    "doc_7110.txt"
+  ]
+}

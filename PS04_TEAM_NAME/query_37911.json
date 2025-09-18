@@ -1,0 +1,10 @@
+{
+  "query": "What specific article of the EU-Japan Agreement outlines the conditions for requests concerning offenses punishable by death?",
+  "response": [
+    "doc_22234.txt",
+    "doc_22233.txt",
+    "doc_6343.txt",
+    "doc_4666.txt",
+    "doc_19821.txt"
+  ]
+}

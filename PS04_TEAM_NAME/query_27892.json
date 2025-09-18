@@ -1,0 +1,10 @@
+{
+  "query": "What book was made into a movie starring Harrison Ford in 1990?",
+  "response": [
+    "doc_16220.txt",
+    "doc_16223.txt",
+    "doc_16218.txt",
+    "doc_16226.txt",
+    "doc_16222.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What movie pairing featured Walter Matthau and Lester Manning?",
+  "response": [
+    "doc_18097.txt",
+    "doc_18098.txt",
+    "doc_18100.txt",
+    "doc_18103.txt",
+    "doc_18105.txt"
+  ]
+}

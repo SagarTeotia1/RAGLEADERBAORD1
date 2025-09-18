@@ -1,0 +1,10 @@
+{
+  "query": "What specific issues related to drug trafficking have not been examined by the Council?",
+  "response": [
+    "doc_13163.txt",
+    "doc_12781.txt",
+    "doc_7951.txt",
+    "doc_6071.txt",
+    "doc_13164.txt"
+  ]
+}

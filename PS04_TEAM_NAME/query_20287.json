@@ -1,0 +1,10 @@
+{
+  "query": "What event was attended by over 300 people, including Elizabeth Cady Stanton?",
+  "response": [
+    "doc_11694.txt",
+    "doc_19543.txt",
+    "doc_12187.txt",
+    "doc_3545.txt",
+    "doc_18816.txt"
+  ]
+}

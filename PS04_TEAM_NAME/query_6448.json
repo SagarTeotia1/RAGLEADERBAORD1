@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is one aspect of the book “Patient Creatures” that is fictional?",
+  "response": [
+    "doc_14274.txt",
+    "doc_14270.txt",
+    "doc_23773.txt",
+    "doc_23775.txt",
+    "doc_23778.txt"
+  ]
+}

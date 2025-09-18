@@ -1,0 +1,10 @@
+{
+  "query": "What type of business was LaDell involved in before moving to St. Louis, MO?",
+  "response": [
+    "doc_15340.txt",
+    "doc_24008.txt",
+    "doc_21167.txt",
+    "doc_21164.txt",
+    "doc_24010.txt"
+  ]
+}

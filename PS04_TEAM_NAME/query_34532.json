@@ -1,0 +1,10 @@
+{
+  "query": "What was Mike’s position and role at Notre Dame, as described in one of the documents?",
+  "response": [
+    "doc_20076.txt",
+    "doc_20066.txt",
+    "doc_20070.txt",
+    "doc_20065.txt",
+    "doc_20075.txt"
+  ]
+}

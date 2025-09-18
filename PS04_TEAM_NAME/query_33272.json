@@ -1,0 +1,10 @@
+{
+  "query": "Which colony was named Virginia in honor of the Virgin?",
+  "response": [
+    "doc_17300.txt",
+    "doc_971.txt",
+    "doc_9252.txt",
+    "doc_14861.txt",
+    "doc_973.txt"
+  ]
+}

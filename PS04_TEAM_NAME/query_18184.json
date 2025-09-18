@@ -1,0 +1,10 @@
+{
+  "query": "What product did John Low Sands begin packing in tin canisters?",
+  "response": [
+    "doc_10529.txt",
+    "doc_10527.txt",
+    "doc_10528.txt",
+    "doc_10533.txt",
+    "doc_10535.txt"
+  ]
+}

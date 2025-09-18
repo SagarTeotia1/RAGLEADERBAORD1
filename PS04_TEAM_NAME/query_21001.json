@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary goal of the European Union’s Common Fisheries Policy (CFP)?",
+  "response": [
+    "doc_5123.txt",
+    "doc_12111.txt",
+    "doc_12110.txt",
+    "doc_12066.txt",
+    "doc_16981.txt"
+  ]
+}

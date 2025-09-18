@@ -1,0 +1,10 @@
+{
+  "query": "Which specific activities are included under the heading \"Education Support for activities and bodies active at European level in the field of education\"?",
+  "response": [
+    "doc_10364.txt",
+    "doc_17539.txt",
+    "doc_9752.txt",
+    "doc_17486.txt",
+    "doc_19154.txt"
+  ]
+}

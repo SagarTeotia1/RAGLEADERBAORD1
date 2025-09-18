@@ -1,0 +1,10 @@
+{
+  "query": "Approximately when did William the Conqueror die?",
+  "response": [
+    "doc_7331.txt",
+    "doc_7329.txt",
+    "doc_7335.txt",
+    "doc_7324.txt",
+    "doc_7336.txt"
+  ]
+}

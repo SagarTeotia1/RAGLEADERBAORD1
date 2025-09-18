@@ -1,0 +1,10 @@
+{
+  "query": "Which conference was the 2009 Oklahoma Sooners football team a charter member of?",
+  "response": [
+    "doc_11116.txt",
+    "doc_2012.txt",
+    "doc_24240.txt",
+    "doc_24246.txt",
+    "doc_24251.txt"
+  ]
+}

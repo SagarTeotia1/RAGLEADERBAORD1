@@ -1,0 +1,10 @@
+{
+  "query": "How long did Gandhi’s march to the sea take?",
+  "response": [
+    "doc_1411.txt",
+    "doc_1414.txt",
+    "doc_1402.txt",
+    "doc_1418.txt",
+    "doc_1405.txt"
+  ]
+}

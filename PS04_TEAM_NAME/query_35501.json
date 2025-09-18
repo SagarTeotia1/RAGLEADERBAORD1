@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred on December 3, 1976, involving Bob Marley?",
+  "response": [
+    "doc_20680.txt",
+    "doc_12024.txt",
+    "doc_12019.txt",
+    "doc_12015.txt",
+    "doc_12011.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What organization is the Artificial Intelligence Laboratory affiliated with?",
+  "response": [
+    "doc_4805.txt",
+    "doc_4804.txt",
+    "doc_4808.txt",
+    "doc_4806.txt",
+    "doc_4807.txt"
+  ]
+}

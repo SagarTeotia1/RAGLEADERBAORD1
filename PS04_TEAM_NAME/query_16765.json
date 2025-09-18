@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the popular BBC sci-fi comedy set on board the mining spaceship Red Dwarf?",
+  "response": [
+    "doc_19019.txt",
+    "doc_11325.txt",
+    "doc_1982.txt",
+    "doc_781.txt",
+    "doc_15069.txt"
+  ]
+}

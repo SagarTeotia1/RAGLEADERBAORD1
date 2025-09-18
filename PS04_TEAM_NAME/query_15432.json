@@ -1,0 +1,10 @@
+{
+  "query": "Where are DNA sequences typically published?",
+  "response": [
+    "doc_22611.txt",
+    "doc_22609.txt",
+    "doc_9355.txt",
+    "doc_9351.txt",
+    "doc_20357.txt"
+  ]
+}

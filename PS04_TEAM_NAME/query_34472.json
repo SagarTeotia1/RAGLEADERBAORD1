@@ -1,0 +1,10 @@
+{
+  "query": "What song by Jeremy Camp is listed as being played at Highlands Church?",
+  "response": [
+    "doc_20046.txt",
+    "doc_20050.txt",
+    "doc_20052.txt",
+    "doc_20049.txt",
+    "doc_20054.txt"
+  ]
+}

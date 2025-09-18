@@ -1,0 +1,10 @@
+{
+  "query": "What roles did the person hold within the Great Neck community, as described in the Volunteers of the Year article?",
+  "response": [
+    "doc_15445.txt",
+    "doc_5062.txt",
+    "doc_10549.txt",
+    "doc_5066.txt",
+    "doc_5065.txt"
+  ]
+}

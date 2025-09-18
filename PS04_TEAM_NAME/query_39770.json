@@ -1,0 +1,10 @@
+{
+  "query": "Which pillar of the European Union’s framework is primarily responsible for implementing export controls?",
+  "response": [
+    "doc_23274.txt",
+    "doc_12048.txt",
+    "doc_14332.txt",
+    "doc_13308.txt",
+    "doc_13309.txt"
+  ]
+}

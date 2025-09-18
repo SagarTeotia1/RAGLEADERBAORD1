@@ -1,0 +1,10 @@
+{
+  "query": "What notable achievement did Lester Hudson accomplish during the 2007-08 season?",
+  "response": [
+    "doc_1973.txt",
+    "doc_18569.txt",
+    "doc_23064.txt",
+    "doc_6715.txt",
+    "doc_23061.txt"
+  ]
+}

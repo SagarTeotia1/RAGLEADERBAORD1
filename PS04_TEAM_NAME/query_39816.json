@@ -1,0 +1,10 @@
+{
+  "query": "What distinctive feature was portrayed by John Wayne in his Oscar-winning role?",
+  "response": [
+    "doc_23291.txt",
+    "doc_23288.txt",
+    "doc_23292.txt",
+    "doc_23287.txt",
+    "doc_23281.txt"
+  ]
+}

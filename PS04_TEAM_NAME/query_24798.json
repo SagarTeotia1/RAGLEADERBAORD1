@@ -1,0 +1,10 @@
+{
+  "query": "Which architect designed the Crystal Cathedral in Garden Grove, Texas?",
+  "response": [
+    "doc_14408.txt",
+    "doc_14407.txt",
+    "doc_14423.txt",
+    "doc_14415.txt",
+    "doc_4621.txt"
+  ]
+}

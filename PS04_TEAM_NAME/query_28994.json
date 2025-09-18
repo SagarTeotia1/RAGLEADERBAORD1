@@ -1,0 +1,10 @@
+{
+  "query": "Where does Frasier Crane live, according to the passage?",
+  "response": [
+    "doc_16901.txt",
+    "doc_16900.txt",
+    "doc_16899.txt",
+    "doc_16903.txt",
+    "doc_16902.txt"
+  ]
+}

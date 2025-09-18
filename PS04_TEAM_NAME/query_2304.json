@@ -1,0 +1,10 @@
+{
+  "query": "What is the official state flower of Kansas?",
+  "response": [
+    "doc_1360.txt",
+    "doc_1349.txt",
+    "doc_1356.txt",
+    "doc_1361.txt",
+    "doc_1348.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of story is “Ghost Rider: Road to Damnation”?",
+  "response": [
+    "doc_19985.txt",
+    "doc_3924.txt",
+    "doc_3925.txt",
+    "doc_19984.txt",
+    "doc_3923.txt"
+  ]
+}

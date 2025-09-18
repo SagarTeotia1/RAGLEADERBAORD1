@@ -1,0 +1,10 @@
+{
+  "query": "What was Kubelik’s Metropolitan Opera debut in 1973?",
+  "response": [
+    "doc_15242.txt",
+    "doc_10464.txt",
+    "doc_10468.txt",
+    "doc_15243.txt",
+    "doc_9901.txt"
+  ]
+}

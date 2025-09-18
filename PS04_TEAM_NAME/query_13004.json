@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of a stop-motion animated feature related to Michael Jackson?",
+  "response": [
+    "doc_7608.txt",
+    "doc_7603.txt",
+    "doc_7620.txt",
+    "doc_20624.txt",
+    "doc_20622.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Barack Obama’s grandfather’s profession, according to the text?",
+  "response": [
+    "doc_2648.txt",
+    "doc_2647.txt",
+    "doc_2644.txt",
+    "doc_2645.txt",
+    "doc_2650.txt"
+  ]
+}

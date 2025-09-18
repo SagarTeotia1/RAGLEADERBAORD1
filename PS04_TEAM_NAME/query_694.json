@@ -1,0 +1,10 @@
+{
+  "query": "For how many years did Claudia Rosencrantz work for Jamie Oliver?",
+  "response": [
+    "doc_17848.txt",
+    "doc_12218.txt",
+    "doc_12214.txt",
+    "doc_12207.txt",
+    "doc_14361.txt"
+  ]
+}

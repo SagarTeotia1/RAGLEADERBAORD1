@@ -1,0 +1,10 @@
+{
+  "query": "How many assaults on Kazan are represented by the eight domed chapels of the cathedral?",
+  "response": [
+    "doc_2532.txt",
+    "doc_2538.txt",
+    "doc_2537.txt",
+    "doc_2533.txt",
+    "doc_2535.txt"
+  ]
+}

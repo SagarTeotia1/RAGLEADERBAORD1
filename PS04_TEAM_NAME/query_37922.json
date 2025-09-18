@@ -1,0 +1,10 @@
+{
+  "query": "What is the projected date for a verdict in Mr. Ezz’s case?",
+  "response": [
+    "doc_9539.txt",
+    "doc_4715.txt",
+    "doc_4720.txt",
+    "doc_4721.txt",
+    "doc_4714.txt"
+  ]
+}

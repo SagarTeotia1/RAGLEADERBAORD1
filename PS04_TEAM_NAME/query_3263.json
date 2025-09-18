@@ -1,0 +1,10 @@
+{
+  "query": "What musical styles did the band Swampwater incorporate into their music?",
+  "response": [
+    "doc_1961.txt",
+    "doc_19463.txt",
+    "doc_15739.txt",
+    "doc_22733.txt",
+    "doc_15335.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who talked Walt Disney out of rights to his creation, Mickey?",
+  "response": [
+    "doc_17192.txt",
+    "doc_17204.txt",
+    "doc_17196.txt",
+    "doc_17206.txt",
+    "doc_17191.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the Encyclopedia.com article, what is a significant characteristic of Massachusetts since approximately 1900?",
+  "response": [
+    "doc_5162.txt",
+    "doc_22815.txt",
+    "doc_19466.txt",
+    "doc_22819.txt",
+    "doc_22816.txt"
+  ]
+}

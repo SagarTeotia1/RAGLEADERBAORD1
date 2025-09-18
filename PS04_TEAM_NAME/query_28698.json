@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Nelson Mandela awarded the Sakharov Prize?",
+  "response": [
+    "doc_16712.txt",
+    "doc_4298.txt",
+    "doc_13827.txt",
+    "doc_605.txt",
+    "doc_12312.txt"
+  ]
+}

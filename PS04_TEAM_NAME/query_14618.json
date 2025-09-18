@@ -1,0 +1,10 @@
+{
+  "query": "If the EU Member States doubled the quantity of waste that is recycled, approximately how many jobs would be created as a result?",
+  "response": [
+    "doc_8451.txt",
+    "doc_16259.txt",
+    "doc_15136.txt",
+    "doc_8065.txt",
+    "doc_17804.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What numbers are associated with the words \"Mirror\" and \"Excel\"?",
+  "response": [
+    "doc_21477.txt",
+    "doc_14597.txt",
+    "doc_21476.txt",
+    "doc_12382.txt",
+    "doc_264.txt"
+  ]
+}

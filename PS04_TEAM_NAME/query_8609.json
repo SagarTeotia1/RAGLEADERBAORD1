@@ -1,0 +1,10 @@
+{
+  "query": "After the Civil War, what did the lawyer do?",
+  "response": [
+    "doc_17296.txt",
+    "doc_20260.txt",
+    "doc_17285.txt",
+    "doc_17288.txt",
+    "doc_17283.txt"
+  ]
+}

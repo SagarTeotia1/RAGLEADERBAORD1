@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was Jackie Robinson’s profession?",
+  "response": [
+    "doc_20256.txt",
+    "doc_9363.txt",
+    "doc_23050.txt",
+    "doc_23060.txt",
+    "doc_23046.txt"
+  ]
+}

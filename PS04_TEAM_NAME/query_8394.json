@@ -1,0 +1,10 @@
+{
+  "query": "According to Wikipedia, how does an executive summary differ from an abstract?",
+  "response": [
+    "doc_4855.txt",
+    "doc_4860.txt",
+    "doc_4856.txt",
+    "doc_21475.txt",
+    "doc_23639.txt"
+  ]
+}

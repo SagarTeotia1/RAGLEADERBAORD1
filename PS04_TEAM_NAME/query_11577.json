@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many visitors do Chelsea campus receive annually?",
+  "response": [
+    "doc_3616.txt",
+    "doc_13060.txt",
+    "doc_3617.txt",
+    "doc_3611.txt",
+    "doc_10312.txt"
+  ]
+}

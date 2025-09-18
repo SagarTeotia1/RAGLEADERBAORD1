@@ -1,0 +1,10 @@
+{
+  "query": "What type of stamps does Garth (Privateer) use?",
+  "response": [
+    "doc_4669.txt",
+    "doc_7464.txt",
+    "doc_10784.txt",
+    "doc_7459.txt",
+    "doc_4668.txt"
+  ]
+}

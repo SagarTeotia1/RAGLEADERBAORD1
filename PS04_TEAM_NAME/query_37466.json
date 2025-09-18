@@ -1,0 +1,10 @@
+{
+  "query": "When and where was the 2016 NHL Entry Draft held?",
+  "response": [
+    "doc_2006.txt",
+    "doc_1992.txt",
+    "doc_1994.txt",
+    "doc_2003.txt",
+    "doc_2002.txt"
+  ]
+}

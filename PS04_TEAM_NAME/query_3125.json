@@ -1,0 +1,10 @@
+{
+  "query": "How many engineers are currently part of the Ampyx Power team?",
+  "response": [
+    "doc_11535.txt",
+    "doc_11592.txt",
+    "doc_1150.txt",
+    "doc_23487.txt",
+    "doc_10849.txt"
+  ]
+}

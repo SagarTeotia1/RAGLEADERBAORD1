@@ -1,0 +1,10 @@
+{
+  "query": "What specific action is the EU instructed to take regarding civil society organizations in Europe?",
+  "response": [
+    "doc_20033.txt",
+    "doc_20032.txt",
+    "doc_20031.txt",
+    "doc_20037.txt",
+    "doc_20034.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the central theme of the movie “Hanging Up,” according to one of the provided articles?",
+  "response": [
+    "doc_18096.txt",
+    "doc_18102.txt",
+    "doc_18099.txt",
+    "doc_18097.txt",
+    "doc_18108.txt"
+  ]
+}

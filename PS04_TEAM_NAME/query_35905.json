@@ -1,0 +1,10 @@
+{
+  "query": "In what musical film did Walken briefly return to dancing?",
+  "response": [
+    "doc_20929.txt",
+    "doc_17920.txt",
+    "doc_1969.txt",
+    "doc_4875.txt",
+    "doc_1968.txt"
+  ]
+}

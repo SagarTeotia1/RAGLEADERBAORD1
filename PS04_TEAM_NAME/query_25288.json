@@ -1,0 +1,10 @@
+{
+  "query": "What other individuals mentioned in the passage have pursued careers beyond their initial roles (e.g., Kurt Green as a funnyman)?",
+  "response": [
+    "doc_14675.txt",
+    "doc_18951.txt",
+    "doc_19020.txt",
+    "doc_15022.txt",
+    "doc_10357.txt"
+  ]
+}

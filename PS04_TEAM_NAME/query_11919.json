@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked documents, what year did the first radio drama in Britain air?",
+  "response": [
+    "doc_11910.txt",
+    "doc_4266.txt",
+    "doc_20270.txt",
+    "doc_11916.txt",
+    "doc_20267.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of a song by Mitch Ryder & the Detroit Wheels that the passage suggests is an appropriate title for George Foreman’s 1995 autobiography?",
+  "response": [
+    "doc_22045.txt",
+    "doc_22047.txt",
+    "doc_22046.txt",
+    "doc_22052.txt",
+    "doc_22060.txt"
+  ]
+}

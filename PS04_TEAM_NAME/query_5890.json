@@ -1,0 +1,10 @@
+{
+  "query": "What did the European Council meeting in Tampere in 1999 request the Council and Commission to do?",
+  "response": [
+    "doc_11794.txt",
+    "doc_19823.txt",
+    "doc_18908.txt",
+    "doc_3243.txt",
+    "doc_23845.txt"
+  ]
+}

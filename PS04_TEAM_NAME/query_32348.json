@@ -1,0 +1,10 @@
+{
+  "query": "Which actor starred in “Night Court” and “The X-Files”?",
+  "response": [
+    "doc_15118.txt",
+    "doc_4871.txt",
+    "doc_15117.txt",
+    "doc_15110.txt",
+    "doc_15122.txt"
+  ]
+}

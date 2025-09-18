@@ -1,0 +1,10 @@
+{
+  "query": "In what decade did Bobby tour with the band Endless Flight?",
+  "response": [
+    "doc_17789.txt",
+    "doc_17784.txt",
+    "doc_13089.txt",
+    "doc_17796.txt",
+    "doc_17797.txt"
+  ]
+}

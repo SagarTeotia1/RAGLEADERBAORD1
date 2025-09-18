@@ -1,0 +1,10 @@
+{
+  "query": "Who is described as the “most feared bat” in the San Francisco Giants’ lineup?",
+  "response": [
+    "doc_2358.txt",
+    "doc_2352.txt",
+    "doc_2357.txt",
+    "doc_2367.txt",
+    "doc_2353.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What are the regulations for cars competing in the World Rally Championship?",
+  "response": [
+    "doc_8855.txt",
+    "doc_19679.txt",
+    "doc_8854.txt",
+    "doc_14566.txt",
+    "doc_10290.txt"
+  ]
+}

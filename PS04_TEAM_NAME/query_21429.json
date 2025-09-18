@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Hamburger born?",
+  "response": [
+    "doc_6237.txt",
+    "doc_22906.txt",
+    "doc_1391.txt",
+    "doc_9464.txt",
+    "doc_23130.txt"
+  ]
+}

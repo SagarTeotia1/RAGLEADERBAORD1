@@ -1,0 +1,10 @@
+{
+  "query": "What did students at Highline High use computers to do?",
+  "response": [
+    "doc_10743.txt",
+    "doc_10742.txt",
+    "doc_10736.txt",
+    "doc_10734.txt",
+    "doc_10747.txt"
+  ]
+}

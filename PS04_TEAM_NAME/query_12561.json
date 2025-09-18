@@ -1,0 +1,10 @@
+{
+  "query": "What event led to the City of Miami being officially incorporated?",
+  "response": [
+    "doc_19362.txt",
+    "doc_19368.txt",
+    "doc_19360.txt",
+    "doc_19361.txt",
+    "doc_19359.txt"
+  ]
+}

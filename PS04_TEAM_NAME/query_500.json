@@ -1,0 +1,10 @@
+{
+  "query": "What role did Denise Richards play on the television show “Friends”?",
+  "response": [
+    "doc_307.txt",
+    "doc_306.txt",
+    "doc_4468.txt",
+    "doc_4460.txt",
+    "doc_4474.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the temperature like in Guam throughout the year?",
+  "response": [
+    "doc_15098.txt",
+    "doc_12061.txt",
+    "doc_15805.txt",
+    "doc_12057.txt",
+    "doc_12062.txt"
+  ]
+}

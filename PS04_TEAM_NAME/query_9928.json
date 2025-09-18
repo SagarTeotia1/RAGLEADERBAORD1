@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what award did Edgar Allen Poe receive in 1977?",
+  "response": [
+    "doc_5774.txt",
+    "doc_5758.txt",
+    "doc_14007.txt",
+    "doc_5771.txt",
+    "doc_5769.txt"
+  ]
+}

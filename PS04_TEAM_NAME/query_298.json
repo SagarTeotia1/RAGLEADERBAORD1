@@ -1,0 +1,10 @@
+{
+  "query": "When and where was Sergei Prokofiev’s Piano Concerto No. 2 premiered?",
+  "response": [
+    "doc_21522.txt",
+    "doc_21524.txt",
+    "doc_15244.txt",
+    "doc_21526.txt",
+    "doc_21521.txt"
+  ]
+}

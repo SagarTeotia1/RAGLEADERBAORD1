@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the church that Jerry Sutton previously led?",
+  "response": [
+    "doc_4616.txt",
+    "doc_4615.txt",
+    "doc_16344.txt",
+    "doc_4614.txt",
+    "doc_4612.txt"
+  ]
+}

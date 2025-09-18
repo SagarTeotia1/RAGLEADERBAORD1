@@ -1,0 +1,10 @@
+{
+  "query": "According to the Reddit post, what is a key technique for blending vocals into a song?",
+  "response": [
+    "doc_18892.txt",
+    "doc_18883.txt",
+    "doc_18882.txt",
+    "doc_18880.txt",
+    "doc_18878.txt"
+  ]
+}

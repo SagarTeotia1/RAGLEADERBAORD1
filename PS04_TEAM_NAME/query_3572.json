@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Oakland Bay Bridge completed?",
+  "response": [
+    "doc_2108.txt",
+    "doc_2118.txt",
+    "doc_19678.txt",
+    "doc_2123.txt",
+    "doc_2117.txt"
+  ]
+}

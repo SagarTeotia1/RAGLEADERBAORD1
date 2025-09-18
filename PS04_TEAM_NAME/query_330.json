@@ -1,0 +1,10 @@
+{
+  "query": "What television series did Neil Marshall direct episodes for, and for which episode did he receive an Emmy nomination?",
+  "response": [
+    "doc_184.txt",
+    "doc_185.txt",
+    "doc_6604.txt",
+    "doc_19585.txt",
+    "doc_6603.txt"
+  ]
+}

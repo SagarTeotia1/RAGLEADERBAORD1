@@ -1,0 +1,10 @@
+{
+  "query": "Which Commission representative is scheduled to be exchanged with regarding the presentation of the European Environment State and Outlook 2010 report (SOER 2010)?",
+  "response": [
+    "doc_21037.txt",
+    "doc_21038.txt",
+    "doc_3920.txt",
+    "doc_19294.txt",
+    "doc_1144.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the Lumia 640 User Guide, what functionalities are accessible through Microsoft services?",
+  "response": [
+    "doc_21415.txt",
+    "doc_21405.txt",
+    "doc_21476.txt",
+    "doc_21471.txt",
+    "doc_21473.txt"
+  ]
+}

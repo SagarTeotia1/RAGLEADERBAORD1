@@ -1,0 +1,10 @@
+{
+  "query": "What is the origin of the word “champignon” according to the Merriam-Webster dictionary?",
+  "response": [
+    "doc_21917.txt",
+    "doc_21918.txt",
+    "doc_21919.txt",
+    "doc_21920.txt",
+    "doc_21923.txt"
+  ]
+}

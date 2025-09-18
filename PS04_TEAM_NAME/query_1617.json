@@ -1,0 +1,10 @@
+{
+  "query": "What song by The Bee Gees is referenced in a discussion about popular 70s music?",
+  "response": [
+    "doc_903.txt",
+    "doc_904.txt",
+    "doc_899.txt",
+    "doc_905.txt",
+    "doc_902.txt"
+  ]
+}

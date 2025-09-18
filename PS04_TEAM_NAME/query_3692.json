@@ -1,0 +1,10 @@
+{
+  "query": "What was Peter H. McNulty’s role in the New York National Guard, and from which district did he serve as a New York State Senator?",
+  "response": [
+    "doc_8081.txt",
+    "doc_8083.txt",
+    "doc_8082.txt",
+    "doc_8080.txt",
+    "doc_8078.txt"
+  ]
+}

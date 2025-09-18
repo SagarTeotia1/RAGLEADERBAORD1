@@ -1,0 +1,10 @@
+{
+  "query": "In 1987, what did President Reagan state regarding the number of people diagnosed with AIDS in the US?",
+  "response": [
+    "doc_20675.txt",
+    "doc_20676.txt",
+    "doc_20684.txt",
+    "doc_20672.txt",
+    "doc_20678.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was the first Beach Boys album to chart as a top hit?",
+  "response": [
+    "doc_19989.txt",
+    "doc_19993.txt",
+    "doc_19992.txt",
+    "doc_19988.txt",
+    "doc_19991.txt"
+  ]
+}

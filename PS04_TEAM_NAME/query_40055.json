@@ -1,0 +1,10 @@
+{
+  "query": "What type of consistency do Amaretti cookies have?",
+  "response": [
+    "doc_23458.txt",
+    "doc_23455.txt",
+    "doc_23447.txt",
+    "doc_23454.txt",
+    "doc_23450.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Schiller’s album “Sehnsucht” released in Germany?",
+  "response": [
+    "doc_22030.txt",
+    "doc_22029.txt",
+    "doc_21734.txt",
+    "doc_21745.txt",
+    "doc_21736.txt"
+  ]
+}

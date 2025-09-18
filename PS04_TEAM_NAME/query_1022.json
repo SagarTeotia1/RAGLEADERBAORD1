@@ -1,0 +1,10 @@
+{
+  "query": "Besides The St. Regis Hotel, what other New York City hotels are mentioned in the provided links?",
+  "response": [
+    "doc_573.txt",
+    "doc_571.txt",
+    "doc_572.txt",
+    "doc_565.txt",
+    "doc_564.txt"
+  ]
+}

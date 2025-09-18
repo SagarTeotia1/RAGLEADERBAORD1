@@ -1,0 +1,10 @@
+{
+  "query": "What was the original purpose of the work that Pergolesi created?",
+  "response": [
+    "doc_15393.txt",
+    "doc_15392.txt",
+    "doc_327.txt",
+    "doc_331.txt",
+    "doc_333.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was tasked with finding a bride for Isaac?",
+  "response": [
+    "doc_8105.txt",
+    "doc_8095.txt",
+    "doc_8104.txt",
+    "doc_8101.txt",
+    "doc_8099.txt"
+  ]
+}

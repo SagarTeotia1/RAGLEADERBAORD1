@@ -1,0 +1,10 @@
+{
+  "query": "What is the relationship between Claudius and King Hamlet?",
+  "response": [
+    "doc_7117.txt",
+    "doc_7111.txt",
+    "doc_7109.txt",
+    "doc_7104.txt",
+    "doc_7116.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which concert tour did Demi Lovato perform as an opening act for the Jonas Brothers?",
+  "response": [
+    "doc_2346.txt",
+    "doc_2345.txt",
+    "doc_16277.txt",
+    "doc_22549.txt",
+    "doc_12044.txt"
+  ]
+}

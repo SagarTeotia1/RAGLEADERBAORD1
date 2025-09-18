@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, which three Muses competed for the Music god’s attention?",
+  "response": [
+    "doc_15662.txt",
+    "doc_15661.txt",
+    "doc_15651.txt",
+    "doc_15655.txt",
+    "doc_11998.txt"
+  ]
+}

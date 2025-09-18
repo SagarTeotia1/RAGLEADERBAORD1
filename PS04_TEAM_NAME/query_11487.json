@@ -1,0 +1,10 @@
+{
+  "query": "When did *Southland* originally air on NBC and TNT?",
+  "response": [
+    "doc_5596.txt",
+    "doc_5593.txt",
+    "doc_5598.txt",
+    "doc_5605.txt",
+    "doc_5597.txt"
+  ]
+}

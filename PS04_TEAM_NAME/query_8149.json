@@ -1,0 +1,10 @@
+{
+  "query": "What was the business that Boaz and his son ran, according to one of the related articles?",
+  "response": [
+    "doc_4714.txt",
+    "doc_4713.txt",
+    "doc_4725.txt",
+    "doc_4722.txt",
+    "doc_4717.txt"
+  ]
+}

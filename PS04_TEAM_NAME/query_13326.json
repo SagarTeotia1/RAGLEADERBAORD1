@@ -1,0 +1,10 @@
+{
+  "query": "What is Henry Farrell’s role in the described mystery?",
+  "response": [
+    "doc_1445.txt",
+    "doc_13783.txt",
+    "doc_7805.txt",
+    "doc_13781.txt",
+    "doc_13782.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What area of the land east of the Mississippi River was granted to the United States?",
+  "response": [
+    "doc_13610.txt",
+    "doc_8291.txt",
+    "doc_971.txt",
+    "doc_21168.txt",
+    "doc_14451.txt"
+  ]
+}

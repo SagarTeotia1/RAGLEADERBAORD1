@@ -1,0 +1,10 @@
+{
+  "query": "Which committees were involved in the final vote regarding the “Nanosciences and nanotechnologies” action plan?",
+  "response": [
+    "doc_1917.txt",
+    "doc_14296.txt",
+    "doc_14298.txt",
+    "doc_14295.txt",
+    "doc_14284.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what is the approximate age of Jane Eyre when the novel begins?",
+  "response": [
+    "doc_634.txt",
+    "doc_2319.txt",
+    "doc_645.txt",
+    "doc_644.txt",
+    "doc_2321.txt"
+  ]
+}

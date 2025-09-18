@@ -1,0 +1,10 @@
+{
+  "query": "What does the passage state about the origins of the Old and New Testaments?",
+  "response": [
+    "doc_5039.txt",
+    "doc_7132.txt",
+    "doc_5049.txt",
+    "doc_5043.txt",
+    "doc_5036.txt"
+  ]
+}

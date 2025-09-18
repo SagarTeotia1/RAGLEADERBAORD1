@@ -1,0 +1,10 @@
+{
+  "query": "Which driving school is located in Overland Park, Kansas, and what is its phone number?",
+  "response": [
+    "doc_17062.txt",
+    "doc_17059.txt",
+    "doc_17061.txt",
+    "doc_17060.txt",
+    "doc_17057.txt"
+  ]
+}

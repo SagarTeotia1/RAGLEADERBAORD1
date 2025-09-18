@@ -1,0 +1,10 @@
+{
+  "query": "Which international conference established the Millennium Development Goals (MDGs)?",
+  "response": [
+    "doc_12348.txt",
+    "doc_8466.txt",
+    "doc_12568.txt",
+    "doc_4029.txt",
+    "doc_8380.txt"
+  ]
+}

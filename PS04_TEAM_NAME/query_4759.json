@@ -1,0 +1,10 @@
+{
+  "query": "Which Presidents were associated with the long-dead Whig Party mentioned in the passage?",
+  "response": [
+    "doc_2769.txt",
+    "doc_2764.txt",
+    "doc_2762.txt",
+    "doc_2778.txt",
+    "doc_2768.txt"
+  ]
+}

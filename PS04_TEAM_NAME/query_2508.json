@@ -1,0 +1,10 @@
+{
+  "query": "What film earned George Segal a Golden Globe award?",
+  "response": [
+    "doc_1486.txt",
+    "doc_1485.txt",
+    "doc_1492.txt",
+    "doc_1487.txt",
+    "doc_1488.txt"
+  ]
+}

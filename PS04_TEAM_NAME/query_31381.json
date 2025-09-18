@@ -1,0 +1,10 @@
+{
+  "query": "Which Trail Blazers players were named NBA Rookie of the Year, and in what years did they receive the award?",
+  "response": [
+    "doc_18335.txt",
+    "doc_6720.txt",
+    "doc_6714.txt",
+    "doc_20190.txt",
+    "doc_18336.txt"
+  ]
+}

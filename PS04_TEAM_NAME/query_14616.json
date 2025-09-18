@@ -1,0 +1,10 @@
+{
+  "query": "How many people are currently directly employed in the recycling sector in the EU Member States?",
+  "response": [
+    "doc_8451.txt",
+    "doc_8768.txt",
+    "doc_17804.txt",
+    "doc_23471.txt",
+    "doc_23832.txt"
+  ]
+}

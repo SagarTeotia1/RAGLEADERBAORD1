@@ -1,0 +1,10 @@
+{
+  "query": "Who was David Garrick, and what role did he have in the British stage?",
+  "response": [
+    "doc_20412.txt",
+    "doc_20415.txt",
+    "doc_20421.txt",
+    "doc_20406.txt",
+    "doc_1449.txt"
+  ]
+}

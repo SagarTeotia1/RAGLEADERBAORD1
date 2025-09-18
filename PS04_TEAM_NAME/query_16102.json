@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did Veronica use to wipe Jesus’ face?",
+  "response": [
+    "doc_9314.txt",
+    "doc_9312.txt",
+    "doc_9310.txt",
+    "doc_9315.txt",
+    "doc_9313.txt"
+  ]
+}

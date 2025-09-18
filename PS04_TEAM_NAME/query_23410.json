@@ -1,0 +1,10 @@
+{
+  "query": "According to the patent US8658227, what process is being initiated in some tumor cells?",
+  "response": [
+    "doc_13585.txt",
+    "doc_22616.txt",
+    "doc_14379.txt",
+    "doc_13578.txt",
+    "doc_22610.txt"
+  ]
+}

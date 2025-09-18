@@ -1,0 +1,10 @@
+{
+  "query": "What is Courtney Love’s character, Althea Flynt, described as?",
+  "response": [
+    "doc_17027.txt",
+    "doc_17028.txt",
+    "doc_17023.txt",
+    "doc_17029.txt",
+    "doc_17030.txt"
+  ]
+}

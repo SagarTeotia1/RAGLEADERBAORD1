@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission currently supporting in terms of research related to cardiovascular diseases?",
+  "response": [
+    "doc_5124.txt",
+    "doc_3967.txt",
+    "doc_2262.txt",
+    "doc_12679.txt",
+    "doc_5630.txt"
+  ]
+}

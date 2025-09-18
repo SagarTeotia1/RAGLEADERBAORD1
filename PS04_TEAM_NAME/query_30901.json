@@ -1,0 +1,10 @@
+{
+  "query": "What regulations (mention specific regulation numbers) provide the framework for managing shipments of used EEE suspected to be WEEE?",
+  "response": [
+    "doc_18050.txt",
+    "doc_18049.txt",
+    "doc_18047.txt",
+    "doc_18048.txt",
+    "doc_18009.txt"
+  ]
+}

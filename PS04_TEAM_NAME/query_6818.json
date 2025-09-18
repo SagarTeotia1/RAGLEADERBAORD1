@@ -1,0 +1,10 @@
+{
+  "query": "Which institutions are explicitly stated not to be members of the USI?",
+  "response": [
+    "doc_2293.txt",
+    "doc_5374.txt",
+    "doc_5379.txt",
+    "doc_5375.txt",
+    "doc_5380.txt"
+  ]
+}

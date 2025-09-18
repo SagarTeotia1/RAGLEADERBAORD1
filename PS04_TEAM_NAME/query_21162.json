@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Sutter Hospital, the midtown location of Sutter Medical Center, Sacramento, first open?",
+  "response": [
+    "doc_19676.txt",
+    "doc_6888.txt",
+    "doc_3153.txt",
+    "doc_16697.txt",
+    "doc_16692.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to Alex Salmond, what kind of Scotland does he envision?",
+  "response": [
+    "doc_16455.txt",
+    "doc_16462.txt",
+    "doc_16451.txt",
+    "doc_16463.txt",
+    "doc_16453.txt"
+  ]
+}

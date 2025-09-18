@@ -1,0 +1,10 @@
+{
+  "query": "What happened to the Pilgrims’ food supplies during their journey?",
+  "response": [
+    "doc_3948.txt",
+    "doc_3945.txt",
+    "doc_3946.txt",
+    "doc_3947.txt",
+    "doc_3951.txt"
+  ]
+}

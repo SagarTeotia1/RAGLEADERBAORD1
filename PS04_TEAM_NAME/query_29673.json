@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Parliament’s proposed action regarding future readmission agreements with non-member states?",
+  "response": [
+    "doc_21114.txt",
+    "doc_5634.txt",
+    "doc_3094.txt",
+    "doc_11817.txt",
+    "doc_451.txt"
+  ]
+}

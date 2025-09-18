@@ -1,0 +1,10 @@
+{
+  "query": "According to Mrs. Kroes, what is the Commission’s stance on unjustified interference in cross-border merger activity by national governments?",
+  "response": [
+    "doc_7430.txt",
+    "doc_943.txt",
+    "doc_942.txt",
+    "doc_22178.txt",
+    "doc_15503.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, what historical influences shaped the development of the Urdu language?",
+  "response": [
+    "doc_23861.txt",
+    "doc_23850.txt",
+    "doc_23856.txt",
+    "doc_23847.txt",
+    "doc_23859.txt"
+  ]
+}

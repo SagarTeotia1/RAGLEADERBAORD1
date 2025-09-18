@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how many times a day does the Matsuriza troupe perform?",
+  "response": [
+    "doc_790.txt",
+    "doc_7143.txt",
+    "doc_7134.txt",
+    "doc_7140.txt",
+    "doc_7145.txt"
+  ]
+}

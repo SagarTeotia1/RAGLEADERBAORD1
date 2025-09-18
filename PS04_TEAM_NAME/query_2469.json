@@ -1,0 +1,10 @@
+{
+  "query": "What Act was not repealed by the actions described in the passage?",
+  "response": [
+    "doc_8939.txt",
+    "doc_8945.txt",
+    "doc_8944.txt",
+    "doc_8943.txt",
+    "doc_8937.txt"
+  ]
+}

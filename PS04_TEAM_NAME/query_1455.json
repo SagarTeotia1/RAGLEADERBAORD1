@@ -1,0 +1,10 @@
+{
+  "query": "Does the Commission believe a Spanish golf club’s decision to restrict board membership to Spanish nationals or residents aligns with EU law?",
+  "response": [
+    "doc_828.txt",
+    "doc_14460.txt",
+    "doc_15776.txt",
+    "doc_2029.txt",
+    "doc_2028.txt"
+  ]
+}

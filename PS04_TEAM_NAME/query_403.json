@@ -1,0 +1,10 @@
+{
+  "query": "What kind of role did Viggo audition for, according to the fourth entry?",
+  "response": [
+    "doc_7686.txt",
+    "doc_7681.txt",
+    "doc_4924.txt",
+    "doc_7688.txt",
+    "doc_7677.txt"
+  ]
+}

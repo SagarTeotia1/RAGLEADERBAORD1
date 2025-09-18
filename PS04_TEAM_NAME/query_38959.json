@@ -1,0 +1,10 @@
+{
+  "query": "What is the High Representative/Vice-President’s primary focus regarding the EU’s external action?",
+  "response": [
+    "doc_22809.txt",
+    "doc_17353.txt",
+    "doc_17321.txt",
+    "doc_17355.txt",
+    "doc_22810.txt"
+  ]
+}

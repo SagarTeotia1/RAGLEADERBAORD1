@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate age of Jeff Goldblum when he and the actress mutually parted ways?",
+  "response": [
+    "doc_20928.txt",
+    "doc_20927.txt",
+    "doc_8390.txt",
+    "doc_20586.txt",
+    "doc_20587.txt"
+  ]
+}

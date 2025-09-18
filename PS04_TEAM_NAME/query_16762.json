@@ -1,0 +1,10 @@
+{
+  "query": "Which movie is described as a French 1976 film directed by Yves Robert?",
+  "response": [
+    "doc_9709.txt",
+    "doc_9710.txt",
+    "doc_9708.txt",
+    "doc_9707.txt",
+    "doc_23565.txt"
+  ]
+}

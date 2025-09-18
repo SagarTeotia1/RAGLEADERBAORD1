@@ -1,0 +1,10 @@
+{
+  "query": "What band did Lindsey Buckingham initially record for?",
+  "response": [
+    "doc_3470.txt",
+    "doc_3473.txt",
+    "doc_3471.txt",
+    "doc_3479.txt",
+    "doc_3475.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did “Click and Clack’s As the Wrench Turns” debut?",
+  "response": [
+    "doc_18244.txt",
+    "doc_18243.txt",
+    "doc_1715.txt",
+    "doc_3047.txt",
+    "doc_18242.txt"
+  ]
+}

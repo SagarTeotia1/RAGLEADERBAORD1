@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate length of the West African carpet viper?",
+  "response": [
+    "doc_834.txt",
+    "doc_833.txt",
+    "doc_831.txt",
+    "doc_835.txt",
+    "doc_839.txt"
+  ]
+}

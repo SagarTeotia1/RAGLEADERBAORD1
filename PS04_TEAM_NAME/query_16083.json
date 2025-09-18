@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was imprinted on the cloth after the Veil of Veronica was used?",
+  "response": [
+    "doc_9308.txt",
+    "doc_9314.txt",
+    "doc_9310.txt",
+    "doc_9303.txt",
+    "doc_9312.txt"
+  ]
+}

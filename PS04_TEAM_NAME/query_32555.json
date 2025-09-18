@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred on August 15, 1947, marking India’s independence?",
+  "response": [
+    "doc_18990.txt",
+    "doc_19000.txt",
+    "doc_18986.txt",
+    "doc_18997.txt",
+    "doc_18987.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What prestigious award did Guy Dyas receive in 2010 for his work on “Agora”?",
+  "response": [
+    "doc_21156.txt",
+    "doc_21157.txt",
+    "doc_14342.txt",
+    "doc_18216.txt",
+    "doc_18212.txt"
+  ]
+}

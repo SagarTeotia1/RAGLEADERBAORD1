@@ -1,0 +1,10 @@
+{
+  "query": "Who was nominated for Best Actress in a motion picture comedy/musical?",
+  "response": [
+    "doc_17919.txt",
+    "doc_17920.txt",
+    "doc_23508.txt",
+    "doc_17094.txt",
+    "doc_17921.txt"
+  ]
+}

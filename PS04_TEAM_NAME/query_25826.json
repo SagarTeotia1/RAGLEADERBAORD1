@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Rodney Dangerfield die?",
+  "response": [
+    "doc_15015.txt",
+    "doc_10018.txt",
+    "doc_3744.txt",
+    "doc_10350.txt",
+    "doc_3737.txt"
+  ]
+}

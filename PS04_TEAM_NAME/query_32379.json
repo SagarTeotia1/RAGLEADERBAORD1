@@ -1,0 +1,10 @@
+{
+  "query": "When was Mr. Christensen's opinion on capital requirements tabled?",
+  "response": [
+    "doc_18876.txt",
+    "doc_5623.txt",
+    "doc_2458.txt",
+    "doc_18309.txt",
+    "doc_11066.txt"
+  ]
+}

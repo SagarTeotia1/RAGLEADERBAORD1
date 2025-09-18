@@ -1,0 +1,10 @@
+{
+  "query": "In what year were recordings of Gian Carlo Menotti’s operas, including “Amahl and the Night Visitors,” made?",
+  "response": [
+    "doc_10464.txt",
+    "doc_10455.txt",
+    "doc_10466.txt",
+    "doc_10471.txt",
+    "doc_10469.txt"
+  ]
+}

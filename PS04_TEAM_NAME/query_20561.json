@@ -1,0 +1,10 @@
+{
+  "query": "What year did Fidel Castro lead the Cuban revolution?",
+  "response": [
+    "doc_5344.txt",
+    "doc_11846.txt",
+    "doc_5343.txt",
+    "doc_11857.txt",
+    "doc_9575.txt"
+  ]
+}

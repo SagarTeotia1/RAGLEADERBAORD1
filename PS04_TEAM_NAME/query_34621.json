@@ -1,0 +1,10 @@
+{
+  "query": "What lyric from Beck’s song “Loser” includes the phrase “In the time of chimpanzees I was a monkey”?",
+  "response": [
+    "doc_20145.txt",
+    "doc_20146.txt",
+    "doc_20144.txt",
+    "doc_20147.txt",
+    "doc_20148.txt"
+  ]
+}

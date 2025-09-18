@@ -1,0 +1,10 @@
+{
+  "query": "What is the total amount allocated to the Public Health Programme?",
+  "response": [
+    "doc_17586.txt",
+    "doc_19722.txt",
+    "doc_14347.txt",
+    "doc_17562.txt",
+    "doc_17528.txt"
+  ]
+}

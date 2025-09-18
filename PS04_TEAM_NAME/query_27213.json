@@ -1,0 +1,10 @@
+{
+  "query": "What was the location of Jeter’s last game?",
+  "response": [
+    "doc_15809.txt",
+    "doc_15808.txt",
+    "doc_15816.txt",
+    "doc_23053.txt",
+    "doc_12445.txt"
+  ]
+}

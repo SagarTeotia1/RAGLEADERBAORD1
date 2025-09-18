@@ -1,0 +1,10 @@
+{
+  "query": "When did Mexican troops cross the Rio Grande, and what event followed shortly after?",
+  "response": [
+    "doc_3764.txt",
+    "doc_3753.txt",
+    "doc_3762.txt",
+    "doc_3760.txt",
+    "doc_3755.txt"
+  ]
+}

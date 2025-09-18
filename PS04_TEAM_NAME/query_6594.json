@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of one of the films featuring Walter Matthau?",
+  "response": [
+    "doc_18097.txt",
+    "doc_18098.txt",
+    "doc_18100.txt",
+    "doc_18099.txt",
+    "doc_18103.txt"
+  ]
+}

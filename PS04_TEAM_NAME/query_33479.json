@@ -1,0 +1,10 @@
+{
+  "query": "In what decade did Charles Keating’s Lincoln Savings and Loan Association fail?",
+  "response": [
+    "doc_19515.txt",
+    "doc_19511.txt",
+    "doc_19517.txt",
+    "doc_19512.txt",
+    "doc_19513.txt"
+  ]
+}

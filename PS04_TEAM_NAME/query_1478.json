@@ -1,0 +1,10 @@
+{
+  "query": "What are some of the colors that Cottonmouths can be?",
+  "response": [
+    "doc_839.txt",
+    "doc_837.txt",
+    "doc_840.txt",
+    "doc_835.txt",
+    "doc_838.txt"
+  ]
+}

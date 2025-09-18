@@ -1,0 +1,10 @@
+{
+  "query": "The passage references a Chinese saying about feet; what does this saying imply about experience or readiness?",
+  "response": [
+    "doc_12666.txt",
+    "doc_16194.txt",
+    "doc_12667.txt",
+    "doc_20993.txt",
+    "doc_20982.txt"
+  ]
+}

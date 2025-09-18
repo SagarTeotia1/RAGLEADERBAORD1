@@ -1,0 +1,10 @@
+{
+  "query": "Who was the last king of the Plantagenet dynasty?",
+  "response": [
+    "doc_22251.txt",
+    "doc_22255.txt",
+    "doc_7336.txt",
+    "doc_22252.txt",
+    "doc_7335.txt"
+  ]
+}

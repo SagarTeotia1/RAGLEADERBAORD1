@@ -1,0 +1,10 @@
+{
+  "query": "What were the overall rankings for the Department of Defense in 2016, as indicated by one of the linked documents?",
+  "response": [
+    "doc_8038.txt",
+    "doc_8033.txt",
+    "doc_8039.txt",
+    "doc_8041.txt",
+    "doc_7062.txt"
+  ]
+}

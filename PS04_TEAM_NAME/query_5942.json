@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Tom Petty and the Heartbreakers release the song “Heart Around”?",
+  "response": [
+    "doc_3477.txt",
+    "doc_17091.txt",
+    "doc_8025.txt",
+    "doc_3476.txt",
+    "doc_22557.txt"
+  ]
+}

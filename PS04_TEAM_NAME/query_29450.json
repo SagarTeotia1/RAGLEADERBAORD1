@@ -1,0 +1,10 @@
+{
+  "query": "Besides films, in what other expanded universe materials does the Millennium Falcon appear?",
+  "response": [
+    "doc_17130.txt",
+    "doc_17129.txt",
+    "doc_17131.txt",
+    "doc_8403.txt",
+    "doc_15555.txt"
+  ]
+}

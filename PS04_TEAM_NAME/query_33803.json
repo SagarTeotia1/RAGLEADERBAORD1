@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s definition of a “normal load” in a car during fuel consumption testing?",
+  "response": [
+    "doc_19679.txt",
+    "doc_10666.txt",
+    "doc_5052.txt",
+    "doc_14566.txt",
+    "doc_2272.txt"
+  ]
+}

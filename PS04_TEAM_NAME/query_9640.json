@@ -1,0 +1,10 @@
+{
+  "query": "What event caused Free to have difficulty finding a job in the US?",
+  "response": [
+    "doc_5569.txt",
+    "doc_17107.txt",
+    "doc_17274.txt",
+    "doc_17278.txt",
+    "doc_1674.txt"
+  ]
+}

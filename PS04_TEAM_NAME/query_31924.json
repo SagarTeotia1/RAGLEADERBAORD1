@@ -1,0 +1,10 @@
+{
+  "query": "What themes are explored in the lyrics of “The Monster,” according to the passage?",
+  "response": [
+    "doc_4839.txt",
+    "doc_10098.txt",
+    "doc_10107.txt",
+    "doc_4842.txt",
+    "doc_10106.txt"
+  ]
+}

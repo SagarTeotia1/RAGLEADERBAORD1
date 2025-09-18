@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the film “1946: The Bandit of Sherwood Forest”?",
+  "response": [
+    "doc_8454.txt",
+    "doc_8453.txt",
+    "doc_21245.txt",
+    "doc_21247.txt",
+    "doc_21248.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What war is the story of *Troy* based on?",
+  "response": [
+    "doc_10878.txt",
+    "doc_515.txt",
+    "doc_10881.txt",
+    "doc_10870.txt",
+    "doc_23997.txt"
+  ]
+}

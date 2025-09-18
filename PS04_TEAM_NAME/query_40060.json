@@ -1,0 +1,10 @@
+{
+  "query": "What kind of nut paste is commonly used in Italian Amaretti cookies?",
+  "response": [
+    "doc_23458.txt",
+    "doc_23456.txt",
+    "doc_23455.txt",
+    "doc_23445.txt",
+    "doc_23447.txt"
+  ]
+}

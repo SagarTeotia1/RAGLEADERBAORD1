@@ -1,0 +1,10 @@
+{
+  "query": "What university did Bob have a degree in communications from?",
+  "response": [
+    "doc_4616.txt",
+    "doc_4607.txt",
+    "doc_8986.txt",
+    "doc_4610.txt",
+    "doc_4618.txt"
+  ]
+}

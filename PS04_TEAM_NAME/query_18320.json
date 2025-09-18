@@ -1,0 +1,10 @@
+{
+  "query": "How much revenue does Orange S.A. generate?",
+  "response": [
+    "doc_10603.txt",
+    "doc_10608.txt",
+    "doc_10604.txt",
+    "doc_14814.txt",
+    "doc_22194.txt"
+  ]
+}

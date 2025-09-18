@@ -1,0 +1,10 @@
+{
+  "query": "From what location can Fort Sumter be viewed, and what other landmarks are visible from that point?",
+  "response": [
+    "doc_4068.txt",
+    "doc_20716.txt",
+    "doc_4067.txt",
+    "doc_20720.txt",
+    "doc_23248.txt"
+  ]
+}

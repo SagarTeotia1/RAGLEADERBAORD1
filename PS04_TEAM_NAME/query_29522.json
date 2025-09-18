@@ -1,0 +1,10 @@
+{
+  "query": "Which actors starred in the film “David & Fatima”?",
+  "response": [
+    "doc_16925.txt",
+    "doc_4875.txt",
+    "doc_22121.txt",
+    "doc_22111.txt",
+    "doc_4871.txt"
+  ]
+}

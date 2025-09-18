@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Follies move to the New Amsterdam Theater?",
+  "response": [
+    "doc_17095.txt",
+    "doc_14831.txt",
+    "doc_19940.txt",
+    "doc_17919.txt",
+    "doc_21996.txt"
+  ]
+}

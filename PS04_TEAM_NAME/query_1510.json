@@ -1,0 +1,10 @@
+{
+  "query": "What is one of the ways John Beard makes a living?",
+  "response": [
+    "doc_9606.txt",
+    "doc_9607.txt",
+    "doc_1398.txt",
+    "doc_9600.txt",
+    "doc_19886.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the Latin root of the word “propre”?",
+  "response": [
+    "doc_18201.txt",
+    "doc_20890.txt",
+    "doc_4396.txt",
+    "doc_4404.txt",
+    "doc_4395.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What dates will Tom Gold Dance perform at the Guggenheim, Bilbao?",
+  "response": [
+    "doc_15653.txt",
+    "doc_15652.txt",
+    "doc_15657.txt",
+    "doc_15654.txt",
+    "doc_15658.txt"
+  ]
+}

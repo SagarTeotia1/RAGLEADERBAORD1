@@ -1,0 +1,10 @@
+{
+  "query": "In what state is LID: COF located?",
+  "response": [
+    "doc_18142.txt",
+    "doc_18133.txt",
+    "doc_4806.txt",
+    "doc_21164.txt",
+    "doc_1351.txt"
+  ]
+}

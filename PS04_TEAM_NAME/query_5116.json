@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Northwest Airlines change its name?",
+  "response": [
+    "doc_2984.txt",
+    "doc_2990.txt",
+    "doc_2995.txt",
+    "doc_2987.txt",
+    "doc_2989.txt"
+  ]
+}

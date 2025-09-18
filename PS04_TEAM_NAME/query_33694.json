@@ -1,0 +1,10 @@
+{
+  "query": "What was Tiger Woods's age when he turned professional in 1996?",
+  "response": [
+    "doc_19625.txt",
+    "doc_19627.txt",
+    "doc_19640.txt",
+    "doc_19628.txt",
+    "doc_19624.txt"
+  ]
+}

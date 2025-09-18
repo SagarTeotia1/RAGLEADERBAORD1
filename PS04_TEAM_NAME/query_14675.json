@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was the approximate year the Titanic film was released?",
+  "response": [
+    "doc_8482.txt",
+    "doc_8483.txt",
+    "doc_8479.txt",
+    "doc_8488.txt",
+    "doc_8476.txt"
+  ]
+}

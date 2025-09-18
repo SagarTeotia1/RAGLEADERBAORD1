@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked articles, what was a significant detail about Theodore Roosevelt’s marriage?",
+  "response": [
+    "doc_12674.txt",
+    "doc_12675.txt",
+    "doc_12672.txt",
+    "doc_12670.txt",
+    "doc_19536.txt"
+  ]
+}

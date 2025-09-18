@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was a notable change in representation on television that *ER* contributed to?",
+  "response": [
+    "doc_5053.txt",
+    "doc_5054.txt",
+    "doc_3738.txt",
+    "doc_3742.txt",
+    "doc_5057.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what city did Stephen Crane die?",
+  "response": [
+    "doc_20255.txt",
+    "doc_20254.txt",
+    "doc_20262.txt",
+    "doc_18977.txt",
+    "doc_3711.txt"
+  ]
+}

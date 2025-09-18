@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is not permitted when using either the \"Dissolved Organic Carbon DOC Die-Away\" or \"Modified OECD Screening-DOC Die-Away\" methods?",
+  "response": [
+    "doc_16413.txt",
+    "doc_16412.txt",
+    "doc_16410.txt",
+    "doc_16421.txt",
+    "doc_16402.txt"
+  ]
+}

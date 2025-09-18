@@ -1,0 +1,10 @@
+{
+  "query": "What position did Sweet hold in the Sixty-fourth Congress?",
+  "response": [
+    "doc_5971.txt",
+    "doc_5970.txt",
+    "doc_1926.txt",
+    "doc_1925.txt",
+    "doc_1924.txt"
+  ]
+}

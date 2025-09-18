@@ -1,0 +1,10 @@
+{
+  "query": "What city did Ne- vada welcome millions of visitors to?",
+  "response": [
+    "doc_6888.txt",
+    "doc_16832.txt",
+    "doc_20234.txt",
+    "doc_14647.txt",
+    "doc_16831.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which countries were included in the pre-accession period for agricultural and rural development measures under the CAP?",
+  "response": [
+    "doc_4706.txt",
+    "doc_4700.txt",
+    "doc_4705.txt",
+    "doc_4701.txt",
+    "doc_4704.txt"
+  ]
+}

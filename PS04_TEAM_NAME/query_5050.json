@@ -1,0 +1,10 @@
+{
+  "query": "According to Decision 1419/1999/EC, which countries are entitled to nominate a city for the European Capital of Culture?",
+  "response": [
+    "doc_2954.txt",
+    "doc_11332.txt",
+    "doc_19155.txt",
+    "doc_356.txt",
+    "doc_2148.txt"
+  ]
+}

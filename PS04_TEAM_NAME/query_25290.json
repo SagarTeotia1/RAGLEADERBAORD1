@@ -1,0 +1,10 @@
+{
+  "query": "What was Coach Hal Chase described as in one of the LIFE Magazine photos from 1959?",
+  "response": [
+    "doc_20199.txt",
+    "doc_20205.txt",
+    "doc_20081.txt",
+    "doc_5579.txt",
+    "doc_20075.txt"
+  ]
+}

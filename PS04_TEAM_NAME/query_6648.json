@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Richard travel to Ireland?",
+  "response": [
+    "doc_460.txt",
+    "doc_461.txt",
+    "doc_3822.txt",
+    "doc_11251.txt",
+    "doc_11245.txt"
+  ]
+}

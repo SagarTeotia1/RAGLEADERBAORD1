@@ -1,0 +1,10 @@
+{
+  "query": "Who became king after King Hamlet’s death?",
+  "response": [
+    "doc_7107.txt",
+    "doc_7104.txt",
+    "doc_7117.txt",
+    "doc_7106.txt",
+    "doc_7111.txt"
+  ]
+}

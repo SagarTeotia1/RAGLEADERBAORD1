@@ -1,0 +1,10 @@
+{
+  "query": "What is the qin, and what was its traditional role in Chinese instrumental ensembles?",
+  "response": [
+    "doc_5242.txt",
+    "doc_5247.txt",
+    "doc_5246.txt",
+    "doc_5256.txt",
+    "doc_5243.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What legal framework was adopted by the Commission in December 2011 to address pandemic threats?",
+  "response": [
+    "doc_16154.txt",
+    "doc_14347.txt",
+    "doc_20868.txt",
+    "doc_9029.txt",
+    "doc_20809.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who did the International Challenge of Champions defeat?",
+  "response": [
+    "doc_11358.txt",
+    "doc_7237.txt",
+    "doc_9101.txt",
+    "doc_9087.txt",
+    "doc_7232.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What awards did “Falsettos” win?",
+  "response": [
+    "doc_17912.txt",
+    "doc_17095.txt",
+    "doc_9833.txt",
+    "doc_1966.txt",
+    "doc_244.txt"
+  ]
+}

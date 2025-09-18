@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the film adaptation of *Watchmen* finally released?",
+  "response": [
+    "doc_1982.txt",
+    "doc_1981.txt",
+    "doc_1980.txt",
+    "doc_11155.txt",
+    "doc_1979.txt"
+  ]
+}

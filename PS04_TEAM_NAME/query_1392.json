@@ -1,0 +1,10 @@
+{
+  "query": "What television series featured Kenneth Branagh and Emma Thompson meeting and subsequently marrying?",
+  "response": [
+    "doc_2329.txt",
+    "doc_782.txt",
+    "doc_781.txt",
+    "doc_783.txt",
+    "doc_19584.txt"
+  ]
+}

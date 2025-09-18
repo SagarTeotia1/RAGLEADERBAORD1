@@ -1,0 +1,10 @@
+{
+  "query": "Besides “That ‘70s Show,” for which other television series did Laura Prepon act?",
+  "response": [
+    "doc_18661.txt",
+    "doc_18660.txt",
+    "doc_18659.txt",
+    "doc_7193.txt",
+    "doc_7179.txt"
+  ]
+}

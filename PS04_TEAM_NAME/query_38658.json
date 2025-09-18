@@ -1,0 +1,10 @@
+{
+  "query": "Which gate is mentioned as being part of the Roman section of the city?",
+  "response": [
+    "doc_5419.txt",
+    "doc_22654.txt",
+    "doc_20252.txt",
+    "doc_22658.txt",
+    "doc_22400.txt"
+  ]
+}

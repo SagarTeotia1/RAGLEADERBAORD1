@@ -1,0 +1,10 @@
+{
+  "query": "According to the text about Albert Einstein, what action contributed to accusations of plagiarism?",
+  "response": [
+    "doc_4859.txt",
+    "doc_2871.txt",
+    "doc_4858.txt",
+    "doc_11876.txt",
+    "doc_623.txt"
+  ]
+}

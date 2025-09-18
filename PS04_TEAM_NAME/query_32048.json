@@ -1,0 +1,10 @@
+{
+  "query": "What materials were used to create items related to Thomas Jefferson, such as the Declaration of Independence?",
+  "response": [
+    "doc_18666.txt",
+    "doc_18663.txt",
+    "doc_18673.txt",
+    "doc_19851.txt",
+    "doc_10786.txt"
+  ]
+}

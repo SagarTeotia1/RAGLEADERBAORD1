@@ -1,0 +1,10 @@
+{
+  "query": "What is Ian Mosley best known for?",
+  "response": [
+    "doc_8319.txt",
+    "doc_10362.txt",
+    "doc_22056.txt",
+    "doc_14669.txt",
+    "doc_19019.txt"
+  ]
+}

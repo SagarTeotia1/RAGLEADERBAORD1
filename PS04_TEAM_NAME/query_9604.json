@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is one way to describe Woody Allen?",
+  "response": [
+    "doc_8712.txt",
+    "doc_8711.txt",
+    "doc_8715.txt",
+    "doc_8713.txt",
+    "doc_8714.txt"
+  ]
+}

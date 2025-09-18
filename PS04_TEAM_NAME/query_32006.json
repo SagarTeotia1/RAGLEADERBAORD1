@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what does the state of Montana mean?",
+  "response": [
+    "doc_18649.txt",
+    "doc_8281.txt",
+    "doc_18135.txt",
+    "doc_8286.txt",
+    "doc_18142.txt"
+  ]
+}

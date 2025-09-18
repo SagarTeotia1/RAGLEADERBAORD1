@@ -1,0 +1,10 @@
+{
+  "query": "What is one of the points of interest located near Oahe Dam?",
+  "response": [
+    "doc_14040.txt",
+    "doc_14034.txt",
+    "doc_14039.txt",
+    "doc_14042.txt",
+    "doc_14046.txt"
+  ]
+}

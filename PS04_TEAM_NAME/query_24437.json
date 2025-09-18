@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is Tarare generally considered?",
+  "response": [
+    "doc_5808.txt",
+    "doc_5796.txt",
+    "doc_17434.txt",
+    "doc_16499.txt",
+    "doc_18706.txt"
+  ]
+}

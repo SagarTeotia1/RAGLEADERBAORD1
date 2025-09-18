@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the U.S. military occupy Mexico City?",
+  "response": [
+    "doc_13494.txt",
+    "doc_13500.txt",
+    "doc_3764.txt",
+    "doc_13495.txt",
+    "doc_20369.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which county in Ohio was designated as the future site of Oxford?",
+  "response": [
+    "doc_19367.txt",
+    "doc_19366.txt",
+    "doc_19360.txt",
+    "doc_19361.txt",
+    "doc_19377.txt"
+  ]
+}

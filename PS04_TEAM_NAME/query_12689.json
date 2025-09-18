@@ -1,0 +1,10 @@
+{
+  "query": "What is Bethlehem, Pennsylvania’s nickname, and what historical event led to this nickname?",
+  "response": [
+    "doc_7398.txt",
+    "doc_7407.txt",
+    "doc_7400.txt",
+    "doc_7401.txt",
+    "doc_7404.txt"
+  ]
+}

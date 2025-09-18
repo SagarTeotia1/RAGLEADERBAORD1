@@ -1,0 +1,10 @@
+{
+  "query": "Name three countries with which the EU is currently negotiating trade agreements.",
+  "response": [
+    "doc_8716.txt",
+    "doc_19532.txt",
+    "doc_281.txt",
+    "doc_15032.txt",
+    "doc_12867.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Dick Francis win the Edgar Award?",
+  "response": [
+    "doc_5772.txt",
+    "doc_5771.txt",
+    "doc_5774.txt",
+    "doc_5760.txt",
+    "doc_5757.txt"
+  ]
+}

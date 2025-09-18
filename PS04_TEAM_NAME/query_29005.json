@@ -1,0 +1,10 @@
+{
+  "query": "Which hotel is located near the pool and Starbucks in Willemstad, according to one of the TripAdvisor reviews?",
+  "response": [
+    "doc_16905.txt",
+    "doc_16906.txt",
+    "doc_16909.txt",
+    "doc_16907.txt",
+    "doc_16910.txt"
+  ]
+}

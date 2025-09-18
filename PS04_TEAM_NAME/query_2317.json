@@ -1,0 +1,10 @@
+{
+  "query": "What material did Japanese metal workers use to wrap gold?",
+  "response": [
+    "doc_10781.txt",
+    "doc_10786.txt",
+    "doc_10788.txt",
+    "doc_10783.txt",
+    "doc_10785.txt"
+  ]
+}

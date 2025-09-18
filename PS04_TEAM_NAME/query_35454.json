@@ -1,0 +1,10 @@
+{
+  "query": "When did China attack India?",
+  "response": [
+    "doc_19237.txt",
+    "doc_1048.txt",
+    "doc_18989.txt",
+    "doc_19236.txt",
+    "doc_18999.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who wrote the script for the 1993 film *Map of the Human Heart*, and what was Vincent Ward’s role in its development?",
+  "response": [
+    "doc_17422.txt",
+    "doc_216.txt",
+    "doc_213.txt",
+    "doc_8486.txt",
+    "doc_1968.txt"
+  ]
+}

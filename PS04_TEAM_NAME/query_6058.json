@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the Tex character in “Rumble Fish”?",
+  "response": [
+    "doc_18942.txt",
+    "doc_18941.txt",
+    "doc_5203.txt",
+    "doc_23282.txt",
+    "doc_5202.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which names are listed alongside “Dumas”?",
+  "response": [
+    "doc_3546.txt",
+    "doc_20266.txt",
+    "doc_11314.txt",
+    "doc_20268.txt",
+    "doc_3543.txt"
+  ]
+}

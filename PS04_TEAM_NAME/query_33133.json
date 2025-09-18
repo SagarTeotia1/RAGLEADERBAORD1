@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what was Adam Scott’s initial reaction to a version of a role he was considered for?",
+  "response": [
+    "doc_19281.txt",
+    "doc_19278.txt",
+    "doc_19280.txt",
+    "doc_19276.txt",
+    "doc_19279.txt"
+  ]
+}

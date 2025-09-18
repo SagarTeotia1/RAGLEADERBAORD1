@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the book series that Bernard Rosenthal edited regarding the Salem Witch-Hunt?",
+  "response": [
+    "doc_18145.txt",
+    "doc_18149.txt",
+    "doc_18146.txt",
+    "doc_18152.txt",
+    "doc_18148.txt"
+  ]
+}

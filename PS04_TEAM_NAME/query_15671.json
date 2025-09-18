@@ -1,0 +1,10 @@
+{
+  "query": "What was Allen’s passion, according to the passage?",
+  "response": [
+    "doc_20199.txt",
+    "doc_14078.txt",
+    "doc_7520.txt",
+    "doc_7518.txt",
+    "doc_4301.txt"
+  ]
+}

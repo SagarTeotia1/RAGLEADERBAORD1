@@ -1,0 +1,10 @@
+{
+  "query": "What action did MEPs take regarding the initiative suggesting a reduction in the Community budget for the period 2007-2013?",
+  "response": [
+    "doc_19504.txt",
+    "doc_4576.txt",
+    "doc_19503.txt",
+    "doc_17548.txt",
+    "doc_17549.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which movie studio owns the copyright to “The Abyss”?",
+  "response": [
+    "doc_4990.txt",
+    "doc_4991.txt",
+    "doc_4984.txt",
+    "doc_4992.txt",
+    "doc_4987.txt"
+  ]
+}

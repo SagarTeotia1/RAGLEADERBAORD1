@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which film featured Cary Elwes, Robin Wright, and Mandy Patinkin?",
+  "response": [
+    "doc_12759.txt",
+    "doc_22627.txt",
+    "doc_2851.txt",
+    "doc_12760.txt",
+    "doc_4433.txt"
+  ]
+}

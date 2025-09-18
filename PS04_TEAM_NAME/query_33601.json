@@ -1,0 +1,10 @@
+{
+  "query": "What radio show did George White host?",
+  "response": [
+    "doc_4026.txt",
+    "doc_15907.txt",
+    "doc_15904.txt",
+    "doc_15906.txt",
+    "doc_9969.txt"
+  ]
+}

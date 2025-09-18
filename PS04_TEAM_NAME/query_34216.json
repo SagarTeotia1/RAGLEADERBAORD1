@@ -1,0 +1,10 @@
+{
+  "query": "What specific action is the Middle East Quartet being called upon to foster?",
+  "response": [
+    "doc_19918.txt",
+    "doc_1988.txt",
+    "doc_15139.txt",
+    "doc_16748.txt",
+    "doc_5823.txt"
+  ]
+}

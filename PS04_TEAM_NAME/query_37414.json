@@ -1,0 +1,10 @@
+{
+  "query": "Which band did George Pollen direct after working with the United States Marine Band?",
+  "response": [
+    "doc_21907.txt",
+    "doc_21908.txt",
+    "doc_21912.txt",
+    "doc_21906.txt",
+    "doc_21913.txt"
+  ]
+}

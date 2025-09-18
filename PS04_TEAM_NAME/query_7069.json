@@ -1,0 +1,10 @@
+{
+  "query": "What year did Morris Louis’s “Untitled” painting originate?",
+  "response": [
+    "doc_9069.txt",
+    "doc_354.txt",
+    "doc_9068.txt",
+    "doc_20249.txt",
+    "doc_9064.txt"
+  ]
+}

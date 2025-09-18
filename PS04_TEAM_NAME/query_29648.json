@@ -1,0 +1,10 @@
+{
+  "query": "What types of exhibitions are featured at the Museum of Applied Arts and Sciences (Powerhouse, Australia)?",
+  "response": [
+    "doc_17217.txt",
+    "doc_17219.txt",
+    "doc_17218.txt",
+    "doc_17232.txt",
+    "doc_17235.txt"
+  ]
+}

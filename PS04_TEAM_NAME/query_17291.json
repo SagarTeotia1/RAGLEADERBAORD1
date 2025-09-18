@@ -1,0 +1,10 @@
+{
+  "query": "What year was the Courier-Post from Camden, New Jersey published?",
+  "response": [
+    "doc_7726.txt",
+    "doc_10552.txt",
+    "doc_10550.txt",
+    "doc_19197.txt",
+    "doc_23497.txt"
+  ]
+}

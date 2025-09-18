@@ -1,0 +1,10 @@
+{
+  "query": "What date does the passage mention in New Orleans?",
+  "response": [
+    "doc_3500.txt",
+    "doc_3508.txt",
+    "doc_3514.txt",
+    "doc_3510.txt",
+    "doc_3512.txt"
+  ]
+}

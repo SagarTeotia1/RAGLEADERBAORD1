@@ -1,0 +1,10 @@
+{
+  "query": "What types of grapes are grown in Napa Valley?",
+  "response": [
+    "doc_12849.txt",
+    "doc_12848.txt",
+    "doc_12851.txt",
+    "doc_12850.txt",
+    "doc_8226.txt"
+  ]
+}

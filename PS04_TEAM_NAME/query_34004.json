@@ -1,0 +1,10 @@
+{
+  "query": "How many lakes and ponds in the Adirondack Park have been affected by acid rain?",
+  "response": [
+    "doc_19784.txt",
+    "doc_19783.txt",
+    "doc_19798.txt",
+    "doc_19785.txt",
+    "doc_19789.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What publication released a book titled “Fast-food and Grocery Workplace” in 2001?",
+  "response": [
+    "doc_19201.txt",
+    "doc_11892.txt",
+    "doc_19200.txt",
+    "doc_10246.txt",
+    "doc_18719.txt"
+  ]
+}

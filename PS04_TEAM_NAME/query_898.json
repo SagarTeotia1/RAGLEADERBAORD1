@@ -1,0 +1,10 @@
+{
+  "query": "Which two groups are specifically mentioned as being Iranians, alongside the Persians and Medes?",
+  "response": [
+    "doc_506.txt",
+    "doc_22403.txt",
+    "doc_504.txt",
+    "doc_505.txt",
+    "doc_22402.txt"
+  ]
+}

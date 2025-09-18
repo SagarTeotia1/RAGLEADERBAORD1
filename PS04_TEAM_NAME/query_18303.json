@@ -1,0 +1,10 @@
+{
+  "query": "When was Marjorie Lane born?",
+  "response": [
+    "doc_3737.txt",
+    "doc_20927.txt",
+    "doc_3740.txt",
+    "doc_1129.txt",
+    "doc_1130.txt"
+  ]
+}

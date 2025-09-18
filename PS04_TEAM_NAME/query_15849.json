@@ -1,0 +1,10 @@
+{
+  "query": "What action does the House call for regarding those responsible for starting forest fires?",
+  "response": [
+    "doc_17121.txt",
+    "doc_9175.txt",
+    "doc_11741.txt",
+    "doc_21567.txt",
+    "doc_9174.txt"
+  ]
+}

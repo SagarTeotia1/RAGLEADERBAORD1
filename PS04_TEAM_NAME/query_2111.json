@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was God’s instruction regarding the king of Israel?",
+  "response": [
+    "doc_1251.txt",
+    "doc_1247.txt",
+    "doc_1240.txt",
+    "doc_1250.txt",
+    "doc_1820.txt"
+  ]
+}

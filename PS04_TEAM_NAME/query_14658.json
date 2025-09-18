@@ -1,0 +1,10 @@
+{
+  "query": "In which film does the “Heart of the Ocean” diamond necklace appear?",
+  "response": [
+    "doc_8479.txt",
+    "doc_8477.txt",
+    "doc_8476.txt",
+    "doc_8478.txt",
+    "doc_8474.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What happened to the driver’s door of the Jetta?",
+  "response": [
+    "doc_6758.txt",
+    "doc_13647.txt",
+    "doc_14967.txt",
+    "doc_15099.txt",
+    "doc_23480.txt"
+  ]
+}

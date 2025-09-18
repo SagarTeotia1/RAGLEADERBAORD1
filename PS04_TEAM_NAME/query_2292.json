@@ -1,0 +1,10 @@
+{
+  "query": "What state is the official drink of Maryland, and what is its name?",
+  "response": [
+    "doc_1352.txt",
+    "doc_21566.txt",
+    "doc_4949.txt",
+    "doc_4946.txt",
+    "doc_4947.txt"
+  ]
+}

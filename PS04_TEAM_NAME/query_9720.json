@@ -1,0 +1,10 @@
+{
+  "query": "What are the recycling targets for paper, metal, and glass from households by 2020, according to the new EU waste legislation?",
+  "response": [
+    "doc_5612.txt",
+    "doc_5613.txt",
+    "doc_5611.txt",
+    "doc_18019.txt",
+    "doc_18028.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What did Jake Plummer do?",
+  "response": [
+    "doc_7622.txt",
+    "doc_1726.txt",
+    "doc_1727.txt",
+    "doc_1724.txt",
+    "doc_19893.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the \"Ojibwa\" article, what geographical areas were ceded to the United States?",
+  "response": [
+    "doc_18420.txt",
+    "doc_18424.txt",
+    "doc_8291.txt",
+    "doc_18427.txt",
+    "doc_18421.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What does Wile E. Coyote’s business card state?",
+  "response": [
+    "doc_19301.txt",
+    "doc_19213.txt",
+    "doc_19302.txt",
+    "doc_19303.txt",
+    "doc_19205.txt"
+  ]
+}

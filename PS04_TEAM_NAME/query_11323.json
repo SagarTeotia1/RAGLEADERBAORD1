@@ -1,0 +1,10 @@
+{
+  "query": "What was a complaint received regarding the title of a Doctor Who episode?",
+  "response": [
+    "doc_6568.txt",
+    "doc_19597.txt",
+    "doc_8185.txt",
+    "doc_19599.txt",
+    "doc_19603.txt"
+  ]
+}

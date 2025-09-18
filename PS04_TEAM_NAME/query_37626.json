@@ -1,0 +1,10 @@
+{
+  "query": "What book, published in 1885, did George Washington Williams author?",
+  "response": [
+    "doc_18977.txt",
+    "doc_4166.txt",
+    "doc_4171.txt",
+    "doc_18976.txt",
+    "doc_18978.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What stance has the Obama administration taken regarding military involvement on the Russian-Ukrainian border?",
+  "response": [
+    "doc_11843.txt",
+    "doc_11853.txt",
+    "doc_14689.txt",
+    "doc_16794.txt",
+    "doc_11841.txt"
+  ]
+}

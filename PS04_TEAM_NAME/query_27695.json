@@ -1,0 +1,10 @@
+{
+  "query": "According to Directive 2005/36/EC, what percentage of Member States must recognize a new medical speciality for it to be added to Annex V?",
+  "response": [
+    "doc_16105.txt",
+    "doc_1918.txt",
+    "doc_9188.txt",
+    "doc_5629.txt",
+    "doc_4530.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What tribe was Miami University named after?",
+  "response": [
+    "doc_19360.txt",
+    "doc_19359.txt",
+    "doc_19363.txt",
+    "doc_19368.txt",
+    "doc_19377.txt"
+  ]
+}

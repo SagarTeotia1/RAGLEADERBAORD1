@@ -1,0 +1,10 @@
+{
+  "query": "Who is currently the resident director on the London production of *Beautiful: The ...*?",
+  "response": [
+    "doc_7758.txt",
+    "doc_17926.txt",
+    "doc_17094.txt",
+    "doc_17095.txt",
+    "doc_17925.txt"
+  ]
+}

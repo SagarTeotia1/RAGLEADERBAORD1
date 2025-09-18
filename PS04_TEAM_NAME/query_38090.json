@@ -1,0 +1,10 @@
+{
+  "query": "What was Lana Kane’s role in the first four seasons of “Archer”?",
+  "response": [
+    "doc_22330.txt",
+    "doc_22329.txt",
+    "doc_22331.txt",
+    "doc_499.txt",
+    "doc_498.txt"
+  ]
+}

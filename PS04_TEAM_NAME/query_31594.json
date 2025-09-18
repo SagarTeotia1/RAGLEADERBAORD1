@@ -1,0 +1,10 @@
+{
+  "query": "What is Jonathan Paul Christian's real name, as stated in one of the linked documents?",
+  "response": [
+    "doc_18435.txt",
+    "doc_18439.txt",
+    "doc_18436.txt",
+    "doc_18440.txt",
+    "doc_3399.txt"
+  ]
+}

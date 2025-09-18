@@ -1,0 +1,10 @@
+{
+  "query": "How many Serbs reside in the northern part of Kosovska Mitrovica and the surrounding municipalities?",
+  "response": [
+    "doc_22722.txt",
+    "doc_12900.txt",
+    "doc_12901.txt",
+    "doc_5501.txt",
+    "doc_13928.txt"
+  ]
+}

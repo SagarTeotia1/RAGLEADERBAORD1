@@ -1,0 +1,10 @@
+{
+  "query": "Besides teaberry, what other plant names are associated with Gaultheria procumbens?",
+  "response": [
+    "doc_18179.txt",
+    "doc_18177.txt",
+    "doc_18189.txt",
+    "doc_18181.txt",
+    "doc_18183.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Henry Fonda while filming a movie?",
+  "response": [
+    "doc_12794.txt",
+    "doc_7549.txt",
+    "doc_3523.txt",
+    "doc_4590.txt",
+    "doc_23279.txt"
+  ]
+}

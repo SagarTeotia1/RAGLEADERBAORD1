@@ -1,0 +1,10 @@
+{
+  "query": "Which pitcher did Joe DiMaggio describe as the best and fastest he’d ever faced?",
+  "response": [
+    "doc_2356.txt",
+    "doc_2365.txt",
+    "doc_2352.txt",
+    "doc_2366.txt",
+    "doc_2351.txt"
+  ]
+}

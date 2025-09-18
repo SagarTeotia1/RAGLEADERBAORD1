@@ -1,0 +1,10 @@
+{
+  "query": "In what bowl game did the 2005 Missouri Tigers football team experience a 27-14 loss?",
+  "response": [
+    "doc_14819.txt",
+    "doc_11270.txt",
+    "doc_11266.txt",
+    "doc_11268.txt",
+    "doc_8503.txt"
+  ]
+}

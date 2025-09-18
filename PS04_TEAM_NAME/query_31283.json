@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the capital city of Hell in John Milton’s *Paradise Lost*?",
+  "response": [
+    "doc_18245.txt",
+    "doc_18246.txt",
+    "doc_18256.txt",
+    "doc_8728.txt",
+    "doc_18255.txt"
+  ]
+}

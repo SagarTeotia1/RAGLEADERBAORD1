@@ -1,0 +1,10 @@
+{
+  "query": "Which German military decorations were ranked higher than the Iron Cross First Class?",
+  "response": [
+    "doc_23517.txt",
+    "doc_19667.txt",
+    "doc_15915.txt",
+    "doc_19666.txt",
+    "doc_23521.txt"
+  ]
+}

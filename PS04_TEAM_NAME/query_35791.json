@@ -1,0 +1,10 @@
+{
+  "query": "Which country’s ballet was imported to France?",
+  "response": [
+    "doc_20851.txt",
+    "doc_5851.txt",
+    "doc_15658.txt",
+    "doc_19809.txt",
+    "doc_15663.txt"
+  ]
+}

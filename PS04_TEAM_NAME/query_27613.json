@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what substance was present on the floor that contributed to Mrs. Franklin’s fall?",
+  "response": [
+    "doc_16050.txt",
+    "doc_20706.txt",
+    "doc_18282.txt",
+    "doc_18279.txt",
+    "doc_3099.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, who created the statue in the Altar to Liberty at Green-Wood Cemetery?",
+  "response": [
+    "doc_12452.txt",
+    "doc_12455.txt",
+    "doc_12461.txt",
+    "doc_12456.txt",
+    "doc_12450.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how does the African art described relate to classical Western art?",
+  "response": [
+    "doc_20384.txt",
+    "doc_5584.txt",
+    "doc_5589.txt",
+    "doc_9932.txt",
+    "doc_20394.txt"
+  ]
+}

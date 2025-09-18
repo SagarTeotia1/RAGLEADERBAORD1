@@ -1,0 +1,10 @@
+{
+  "query": "What was the 509th Infantry Regiment’s initial role during World War II?",
+  "response": [
+    "doc_18899.txt",
+    "doc_10769.txt",
+    "doc_14752.txt",
+    "doc_14753.txt",
+    "doc_14754.txt"
+  ]
+}

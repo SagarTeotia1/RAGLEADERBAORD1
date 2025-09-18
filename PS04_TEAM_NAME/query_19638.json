@@ -1,0 +1,10 @@
+{
+  "query": "Who scored the winning goal in the game against the USSR?",
+  "response": [
+    "doc_11351.txt",
+    "doc_11347.txt",
+    "doc_11358.txt",
+    "doc_11342.txt",
+    "doc_11353.txt"
+  ]
+}

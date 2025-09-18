@@ -1,0 +1,10 @@
+{
+  "query": "What are some Italian favorites offered on the menu at Appalachia Barbecue?",
+  "response": [
+    "doc_7095.txt",
+    "doc_7092.txt",
+    "doc_7096.txt",
+    "doc_7091.txt",
+    "doc_10437.txt"
+  ]
+}

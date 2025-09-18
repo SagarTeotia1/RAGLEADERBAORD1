@@ -1,0 +1,10 @@
+{
+  "query": "What was the Hofburg Palace’s role during the Habsburg Empire?",
+  "response": [
+    "doc_8634.txt",
+    "doc_8635.txt",
+    "doc_8645.txt",
+    "doc_8636.txt",
+    "doc_8642.txt"
+  ]
+}

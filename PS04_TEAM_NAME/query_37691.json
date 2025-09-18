@@ -1,0 +1,10 @@
+{
+  "query": "What is the total retail value of the animated characters in the Nintendo game?",
+  "response": [
+    "doc_11774.txt",
+    "doc_8407.txt",
+    "doc_11779.txt",
+    "doc_11773.txt",
+    "doc_11763.txt"
+  ]
+}

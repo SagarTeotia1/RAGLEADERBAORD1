@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did Robert Burns oppose?",
+  "response": [
+    "doc_8593.txt",
+    "doc_4245.txt",
+    "doc_5105.txt",
+    "doc_5340.txt",
+    "doc_5341.txt"
+  ]
+}

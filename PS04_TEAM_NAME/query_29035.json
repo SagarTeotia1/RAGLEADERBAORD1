@@ -1,0 +1,10 @@
+{
+  "query": "What television series has Jim Sweeney recently starred in?",
+  "response": [
+    "doc_11622.txt",
+    "doc_1567.txt",
+    "doc_15115.txt",
+    "doc_11625.txt",
+    "doc_11626.txt"
+  ]
+}

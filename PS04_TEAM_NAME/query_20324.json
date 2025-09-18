@@ -1,0 +1,10 @@
+{
+  "query": "What activities were Eve and the person involved in?",
+  "response": [
+    "doc_8103.txt",
+    "doc_14472.txt",
+    "doc_8092.txt",
+    "doc_21606.txt",
+    "doc_10830.txt"
+  ]
+}

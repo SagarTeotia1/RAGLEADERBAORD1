@@ -1,0 +1,10 @@
+{
+  "query": "In what city was the Horner/John Dagored record label based?",
+  "response": [
+    "doc_250.txt",
+    "doc_249.txt",
+    "doc_2795.txt",
+    "doc_2786.txt",
+    "doc_12359.txt"
+  ]
+}

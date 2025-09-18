@@ -1,0 +1,10 @@
+{
+  "query": "What position did President Clinton appoint McGovern to in 2001?",
+  "response": [
+    "doc_22762.txt",
+    "doc_22761.txt",
+    "doc_12841.txt",
+    "doc_12832.txt",
+    "doc_12837.txt"
+  ]
+}

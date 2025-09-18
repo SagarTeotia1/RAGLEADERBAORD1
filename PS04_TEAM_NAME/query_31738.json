@@ -1,0 +1,10 @@
+{
+  "query": "In what state was The Wake Weekly primarily based?",
+  "response": [
+    "doc_20192.txt",
+    "doc_23494.txt",
+    "doc_9096.txt",
+    "doc_9085.txt",
+    "doc_4214.txt"
+  ]
+}

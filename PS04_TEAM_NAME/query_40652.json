@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of particle emissions for the entire region are attributed to motorway traffic in North and South Tyrol?",
+  "response": [
+    "doc_23787.txt",
+    "doc_24013.txt",
+    "doc_6175.txt",
+    "doc_8866.txt",
+    "doc_23788.txt"
+  ]
+}

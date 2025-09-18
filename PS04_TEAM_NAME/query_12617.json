@@ -1,0 +1,10 @@
+{
+  "query": "Older than Stonehenge and the Great Pyramids, what settlement was discovered in Orkney?",
+  "response": [
+    "doc_7340.txt",
+    "doc_8440.txt",
+    "doc_7349.txt",
+    "doc_8434.txt",
+    "doc_8430.txt"
+  ]
+}

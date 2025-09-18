@@ -1,0 +1,10 @@
+{
+  "query": "Can the Council comment on the current situation in Burma?",
+  "response": [
+    "doc_16482.txt",
+    "doc_15166.txt",
+    "doc_14790.txt",
+    "doc_14794.txt",
+    "doc_19042.txt"
+  ]
+}

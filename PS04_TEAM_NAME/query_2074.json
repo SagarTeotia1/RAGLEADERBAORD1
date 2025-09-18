@@ -1,0 +1,10 @@
+{
+  "query": "What was Kish’s relationship to Saul, the first king of Israel?",
+  "response": [
+    "doc_1241.txt",
+    "doc_1246.txt",
+    "doc_1249.txt",
+    "doc_1248.txt",
+    "doc_1237.txt"
+  ]
+}

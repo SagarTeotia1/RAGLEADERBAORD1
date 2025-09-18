@@ -1,0 +1,10 @@
+{
+  "query": "According to the articles, which film features the line “Louis, I think this is the beginning of a beautiful friendship”?",
+  "response": [
+    "doc_18750.txt",
+    "doc_18752.txt",
+    "doc_18751.txt",
+    "doc_18749.txt",
+    "doc_18757.txt"
+  ]
+}

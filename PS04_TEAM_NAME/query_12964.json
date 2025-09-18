@@ -1,0 +1,10 @@
+{
+  "query": "What type of music did Josephine Baker perform in Europe?",
+  "response": [
+    "doc_15243.txt",
+    "doc_9465.txt",
+    "doc_15244.txt",
+    "doc_9467.txt",
+    "doc_9458.txt"
+  ]
+}

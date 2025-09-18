@@ -1,0 +1,10 @@
+{
+  "query": "In what decade is \"The Iron Giant\" set, and what type of animation was used in its production?",
+  "response": [
+    "doc_3061.txt",
+    "doc_3060.txt",
+    "doc_20620.txt",
+    "doc_22835.txt",
+    "doc_7557.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What sport did Sam Edney represent, and how many World Cup titles did he achieve?",
+  "response": [
+    "doc_15517.txt",
+    "doc_15509.txt",
+    "doc_15505.txt",
+    "doc_15521.txt",
+    "doc_15506.txt"
+  ]
+}

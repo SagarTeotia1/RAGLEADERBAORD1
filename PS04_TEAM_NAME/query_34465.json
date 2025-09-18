@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what did Kurt Cobain say about Pearl Jam?",
+  "response": [
+    "doc_20042.txt",
+    "doc_20043.txt",
+    "doc_20051.txt",
+    "doc_20044.txt",
+    "doc_20048.txt"
+  ]
+}

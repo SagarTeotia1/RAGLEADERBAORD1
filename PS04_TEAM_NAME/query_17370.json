@@ -1,0 +1,10 @@
+{
+  "query": "What was the capital of the territorial government in the Northwest Territory?",
+  "response": [
+    "doc_10055.txt",
+    "doc_10050.txt",
+    "doc_10057.txt",
+    "doc_10052.txt",
+    "doc_10058.txt"
+  ]
+}

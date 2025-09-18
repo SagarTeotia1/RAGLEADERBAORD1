@@ -1,0 +1,10 @@
+{
+  "query": "What historical event prompted Arthur Miller to begin writing about witch trials?",
+  "response": [
+    "doc_2106.txt",
+    "doc_2101.txt",
+    "doc_2088.txt",
+    "doc_2103.txt",
+    "doc_2098.txt"
+  ]
+}

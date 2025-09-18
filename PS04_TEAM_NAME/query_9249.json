@@ -1,0 +1,10 @@
+{
+  "query": "What is described as “the fair banks of Loch Lomond”?",
+  "response": [
+    "doc_5340.txt",
+    "doc_5333.txt",
+    "doc_5338.txt",
+    "doc_5334.txt",
+    "doc_5335.txt"
+  ]
+}

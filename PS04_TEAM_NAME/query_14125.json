@@ -1,0 +1,10 @@
+{
+  "query": "What year was “Naruto the Movie: Ninja Clash in the Land of Snow” released in Japan?",
+  "response": [
+    "doc_8184.txt",
+    "doc_8183.txt",
+    "doc_10567.txt",
+    "doc_17141.txt",
+    "doc_11763.txt"
+  ]
+}

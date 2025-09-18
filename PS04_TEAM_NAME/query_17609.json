@@ -1,0 +1,10 @@
+{
+  "query": "What was Murry Wilson’s profession, according to the provided text?",
+  "response": [
+    "doc_10196.txt",
+    "doc_10195.txt",
+    "doc_10361.txt",
+    "doc_10360.txt",
+    "doc_10544.txt"
+  ]
+}

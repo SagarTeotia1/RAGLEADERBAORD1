@@ -1,0 +1,10 @@
+{
+  "query": "According to John Boardman, how many of the early verses of a song were composed by someone?",
+  "response": [
+    "doc_11425.txt",
+    "doc_11426.txt",
+    "doc_11422.txt",
+    "doc_11430.txt",
+    "doc_11434.txt"
+  ]
+}

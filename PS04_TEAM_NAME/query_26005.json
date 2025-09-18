@@ -1,0 +1,10 @@
+{
+  "query": "What is William Shatner’s profession, according to the provided text?",
+  "response": [
+    "doc_15122.txt",
+    "doc_15110.txt",
+    "doc_15118.txt",
+    "doc_15112.txt",
+    "doc_15121.txt"
+  ]
+}

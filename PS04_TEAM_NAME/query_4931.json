@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was a key concern regarding the security situation in Guatemala?",
+  "response": [
+    "doc_543.txt",
+    "doc_21176.txt",
+    "doc_20681.txt",
+    "doc_21180.txt",
+    "doc_21184.txt"
+  ]
+}

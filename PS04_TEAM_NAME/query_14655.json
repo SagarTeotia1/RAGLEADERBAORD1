@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, who originally owned the diamond that inspired the “Heart of the Ocean” necklace?",
+  "response": [
+    "doc_8479.txt",
+    "doc_8474.txt",
+    "doc_8477.txt",
+    "doc_8480.txt",
+    "doc_8484.txt"
+  ]
+}

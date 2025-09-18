@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what was Pudge Rodriguez’s batting average in 1935?",
+  "response": [
+    "doc_360.txt",
+    "doc_359.txt",
+    "doc_362.txt",
+    "doc_361.txt",
+    "doc_364.txt"
+  ]
+}

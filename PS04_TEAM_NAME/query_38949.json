@@ -1,0 +1,10 @@
+{
+  "query": "Which album featured collaborations between Rogério Skylab and Leandra “Voz del Fuego” Lambert?",
+  "response": [
+    "doc_1425.txt",
+    "doc_18969.txt",
+    "doc_1424.txt",
+    "doc_1423.txt",
+    "doc_18968.txt"
+  ]
+}

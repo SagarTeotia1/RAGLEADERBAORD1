@@ -1,0 +1,10 @@
+{
+  "query": "What does the Greek word “geo” mean in the context of geometry?",
+  "response": [
+    "doc_4321.txt",
+    "doc_4319.txt",
+    "doc_4323.txt",
+    "doc_4325.txt",
+    "doc_4328.txt"
+  ]
+}

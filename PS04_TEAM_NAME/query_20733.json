@@ -1,0 +1,10 @@
+{
+  "query": "Which groups were represented by individuals speaking during the debate on missing persons in Cyprus?",
+  "response": [
+    "doc_11973.txt",
+    "doc_20313.txt",
+    "doc_23356.txt",
+    "doc_1028.txt",
+    "doc_13551.txt"
+  ]
+}

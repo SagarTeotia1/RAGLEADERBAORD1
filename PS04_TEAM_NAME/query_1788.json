@@ -1,0 +1,10 @@
+{
+  "query": "What was William Archer’s famous quote about drama?",
+  "response": [
+    "doc_1015.txt",
+    "doc_16739.txt",
+    "doc_9184.txt",
+    "doc_19425.txt",
+    "doc_19435.txt"
+  ]
+}

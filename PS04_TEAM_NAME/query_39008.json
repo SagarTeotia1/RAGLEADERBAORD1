@@ -1,0 +1,10 @@
+{
+  "query": "Which studio produced *The Squaw Man*, the company’s first feature film?",
+  "response": [
+    "doc_22833.txt",
+    "doc_22836.txt",
+    "doc_22832.txt",
+    "doc_22831.txt",
+    "doc_22838.txt"
+  ]
+}

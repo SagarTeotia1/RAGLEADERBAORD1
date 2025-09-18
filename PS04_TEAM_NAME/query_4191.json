@@ -1,0 +1,10 @@
+{
+  "query": "What is San Jose, California known for having in relation to its population?",
+  "response": [
+    "doc_6888.txt",
+    "doc_16686.txt",
+    "doc_16682.txt",
+    "doc_3153.txt",
+    "doc_16691.txt"
+  ]
+}

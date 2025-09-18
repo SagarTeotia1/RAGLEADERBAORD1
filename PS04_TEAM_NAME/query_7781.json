@@ -1,0 +1,10 @@
+{
+  "query": "Which cities are listed alongside Detroit?",
+  "response": [
+    "doc_773.txt",
+    "doc_13062.txt",
+    "doc_18253.txt",
+    "doc_767.txt",
+    "doc_18249.txt"
+  ]
+}

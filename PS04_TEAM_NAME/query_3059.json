@@ -1,0 +1,10 @@
+{
+  "query": "In the Trinity University document, what are the types of sample spaces discussed in the three examples?",
+  "response": [
+    "doc_22888.txt",
+    "doc_8969.txt",
+    "doc_2942.txt",
+    "doc_21667.txt",
+    "doc_22891.txt"
+  ]
+}

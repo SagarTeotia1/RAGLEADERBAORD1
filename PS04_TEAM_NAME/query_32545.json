@@ -1,0 +1,10 @@
+{
+  "query": "Which committees were asked for opinions regarding Bulgaria's progress towards accession?",
+  "response": [
+    "doc_3586.txt",
+    "doc_18979.txt",
+    "doc_18982.txt",
+    "doc_18981.txt",
+    "doc_8934.txt"
+  ]
+}

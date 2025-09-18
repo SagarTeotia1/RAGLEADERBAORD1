@@ -1,0 +1,10 @@
+{
+  "query": "On what television network did “The Right of the People” premiere?",
+  "response": [
+    "doc_10040.txt",
+    "doc_10037.txt",
+    "doc_23157.txt",
+    "doc_4213.txt",
+    "doc_10038.txt"
+  ]
+}

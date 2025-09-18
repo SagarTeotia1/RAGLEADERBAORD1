@@ -1,0 +1,10 @@
+{
+  "query": "What did Rosa Parks decide to do after her arrest?",
+  "response": [
+    "doc_1410.txt",
+    "doc_1403.txt",
+    "doc_4967.txt",
+    "doc_4965.txt",
+    "doc_20256.txt"
+  ]
+}

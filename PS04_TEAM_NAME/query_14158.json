@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the museum located at Helen Keller’s birthplace in Tuscumbia, Alabama?",
+  "response": [
+    "doc_8210.txt",
+    "doc_8211.txt",
+    "doc_8212.txt",
+    "doc_8214.txt",
+    "doc_8215.txt"
+  ]
+}

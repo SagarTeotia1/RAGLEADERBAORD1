@@ -1,0 +1,10 @@
+{
+  "query": "Which record label was established in 2007 by Scooter Braun?",
+  "response": [
+    "doc_4737.txt",
+    "doc_2346.txt",
+    "doc_12045.txt",
+    "doc_18602.txt",
+    "doc_24092.txt"
+  ]
+}

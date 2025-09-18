@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Princeton University honor Queen Noor with its top alumni awards?",
+  "response": [
+    "doc_14057.txt",
+    "doc_14059.txt",
+    "doc_14058.txt",
+    "doc_14061.txt",
+    "doc_14060.txt"
+  ]
+}

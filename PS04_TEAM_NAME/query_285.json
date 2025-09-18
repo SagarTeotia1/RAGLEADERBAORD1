@@ -1,0 +1,10 @@
+{
+  "query": "What is a potential consequence of student loan forgiveness, as mentioned in the Student Loan Forgiveness article?",
+  "response": [
+    "doc_5224.txt",
+    "doc_18695.txt",
+    "doc_5222.txt",
+    "doc_154.txt",
+    "doc_18694.txt"
+  ]
+}

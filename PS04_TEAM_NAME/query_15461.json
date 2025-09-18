@@ -1,0 +1,10 @@
+{
+  "query": "What types of trees are mentioned as being found at higher elevations in Utah?",
+  "response": [
+    "doc_4220.txt",
+    "doc_4228.txt",
+    "doc_4224.txt",
+    "doc_4232.txt",
+    "doc_4227.txt"
+  ]
+}

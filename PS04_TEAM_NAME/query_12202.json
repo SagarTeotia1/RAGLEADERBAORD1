@@ -1,0 +1,10 @@
+{
+  "query": "What is the Kojiki considered a part of, and what type of text is it?",
+  "response": [
+    "doc_7130.txt",
+    "doc_7144.txt",
+    "doc_7132.txt",
+    "doc_7129.txt",
+    "doc_7134.txt"
+  ]
+}

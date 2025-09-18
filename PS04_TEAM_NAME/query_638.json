@@ -1,0 +1,10 @@
+{
+  "query": "What geological feature is associated with Loch Ness’s location and is believed to be responsible for the legend’s origins?",
+  "response": [
+    "doc_373.txt",
+    "doc_370.txt",
+    "doc_376.txt",
+    "doc_377.txt",
+    "doc_375.txt"
+  ]
+}

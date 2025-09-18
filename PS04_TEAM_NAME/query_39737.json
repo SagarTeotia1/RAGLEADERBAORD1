@@ -1,0 +1,10 @@
+{
+  "query": "When were the Hedley Hi-V subway cars built, and why were they eventually replaced?",
+  "response": [
+    "doc_23262.txt",
+    "doc_6904.txt",
+    "doc_6899.txt",
+    "doc_5172.txt",
+    "doc_6887.txt"
+  ]
+}

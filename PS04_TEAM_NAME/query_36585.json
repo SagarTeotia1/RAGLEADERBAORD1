@@ -1,0 +1,10 @@
+{
+  "query": "What series are described as “best-selling X-Men titles”?",
+  "response": [
+    "doc_6369.txt",
+    "doc_6368.txt",
+    "doc_8460.txt",
+    "doc_999.txt",
+    "doc_11774.txt"
+  ]
+}

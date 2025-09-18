@@ -1,0 +1,10 @@
+{
+  "query": "According to the Kennesaw State University newsletter, what was one example of a famous actor who experienced initial failure?",
+  "response": [
+    "doc_18835.txt",
+    "doc_23199.txt",
+    "doc_4471.txt",
+    "doc_22110.txt",
+    "doc_223.txt"
+  ]
+}

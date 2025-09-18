@@ -1,0 +1,10 @@
+{
+  "query": "What is the Palestinian Freedom Movement’s stance regarding the current leadership of Fatah?",
+  "response": [
+    "doc_2049.txt",
+    "doc_8681.txt",
+    "doc_22718.txt",
+    "doc_5822.txt",
+    "doc_22717.txt"
+  ]
+}

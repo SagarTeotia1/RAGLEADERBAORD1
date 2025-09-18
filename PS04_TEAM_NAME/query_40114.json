@@ -1,0 +1,10 @@
+{
+  "query": "When did Chrysler's Highway Hi-Fi first appear in automobiles?",
+  "response": [
+    "doc_17162.txt",
+    "doc_23485.txt",
+    "doc_17158.txt",
+    "doc_17154.txt",
+    "doc_17151.txt"
+  ]
+}

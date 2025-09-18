@@ -1,0 +1,10 @@
+{
+  "query": "What is the ISBN-10 of a book published in conjunction with the National Museum of the American Indian?",
+  "response": [
+    "doc_15359.txt",
+    "doc_14223.txt",
+    "doc_15358.txt",
+    "doc_9327.txt",
+    "doc_22823.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who is Richard Gere in the passage, and what action does he take?",
+  "response": [
+    "doc_22841.txt",
+    "doc_22843.txt",
+    "doc_22842.txt",
+    "doc_22853.txt",
+    "doc_22839.txt"
+  ]
+}

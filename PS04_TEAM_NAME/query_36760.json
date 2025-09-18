@@ -1,0 +1,10 @@
+{
+  "query": "Which document is used to certify entitlements for patients receiving treatment in another Member State, and in which countries is it accepted?",
+  "response": [
+    "doc_21478.txt",
+    "doc_15460.txt",
+    "doc_23706.txt",
+    "doc_3436.txt",
+    "doc_5629.txt"
+  ]
+}

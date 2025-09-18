@@ -1,0 +1,10 @@
+{
+  "query": "What hotels are mentioned in relation to the Super Bowl in San Francisco?",
+  "response": [
+    "doc_17810.txt",
+    "doc_17806.txt",
+    "doc_17811.txt",
+    "doc_17809.txt",
+    "doc_17817.txt"
+  ]
+}

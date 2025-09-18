@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Benedict Arnold’s troops massacre American militia at Fort Griswold?",
+  "response": [
+    "doc_10420.txt",
+    "doc_10419.txt",
+    "doc_10424.txt",
+    "doc_10416.txt",
+    "doc_10421.txt"
+  ]
+}

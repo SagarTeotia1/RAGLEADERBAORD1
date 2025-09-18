@@ -1,0 +1,10 @@
+{
+  "query": "Where does Loretta Castorini, the character played by Cher, live?",
+  "response": [
+    "doc_23507.txt",
+    "doc_23512.txt",
+    "doc_23508.txt",
+    "doc_23509.txt",
+    "doc_23513.txt"
+  ]
+}

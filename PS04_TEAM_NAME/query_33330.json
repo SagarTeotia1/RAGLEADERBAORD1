@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is a notable example of anaphora in Shakespeare’s *Richard III*?",
+  "response": [
+    "doc_19420.txt",
+    "doc_19419.txt",
+    "doc_460.txt",
+    "doc_19427.txt",
+    "doc_19424.txt"
+  ]
+}

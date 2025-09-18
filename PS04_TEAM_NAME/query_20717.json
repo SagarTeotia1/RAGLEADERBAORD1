@@ -1,0 +1,10 @@
+{
+  "query": "Who introduced the report at the 4th European Council meeting?",
+  "response": [
+    "doc_6425.txt",
+    "doc_8324.txt",
+    "doc_20519.txt",
+    "doc_5281.txt",
+    "doc_13814.txt"
+  ]
+}

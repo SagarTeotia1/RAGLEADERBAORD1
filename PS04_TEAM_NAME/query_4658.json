@@ -1,0 +1,10 @@
+{
+  "query": "What kind of skills were Patton capable of sending soldiers with?",
+  "response": [
+    "doc_2688.txt",
+    "doc_14752.txt",
+    "doc_14757.txt",
+    "doc_14758.txt",
+    "doc_14750.txt"
+  ]
+}

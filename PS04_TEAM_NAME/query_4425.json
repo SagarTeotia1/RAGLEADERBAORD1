@@ -1,0 +1,10 @@
+{
+  "query": "What is the mission of PLS (Prisoners’ Legal Services of New York)?",
+  "response": [
+    "doc_19262.txt",
+    "doc_9541.txt",
+    "doc_9539.txt",
+    "doc_18929.txt",
+    "doc_11001.txt"
+  ]
+}

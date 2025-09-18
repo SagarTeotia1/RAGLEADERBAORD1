@@ -1,0 +1,10 @@
+{
+  "query": "What denomination of currency featured a portrait of Judah P. Benjamin?",
+  "response": [
+    "doc_3383.txt",
+    "doc_3384.txt",
+    "doc_3388.txt",
+    "doc_3386.txt",
+    "doc_3390.txt"
+  ]
+}

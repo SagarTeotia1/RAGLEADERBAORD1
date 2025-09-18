@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what type of background checks were previously required when purchasing a firearm from a gun dealer in Washington state?",
+  "response": [
+    "doc_18688.txt",
+    "doc_4207.txt",
+    "doc_4213.txt",
+    "doc_18687.txt",
+    "doc_4205.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What position did Congressman Tauzin hold in the U.S. Congress?",
+  "response": [
+    "doc_1925.txt",
+    "doc_1924.txt",
+    "doc_11261.txt",
+    "doc_11266.txt",
+    "doc_11269.txt"
+  ]
+}

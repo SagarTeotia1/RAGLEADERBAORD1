@@ -1,0 +1,10 @@
+{
+  "query": "What happened to the Austrian president?",
+  "response": [
+    "doc_21733.txt",
+    "doc_8641.txt",
+    "doc_21738.txt",
+    "doc_8646.txt",
+    "doc_21732.txt"
+  ]
+}

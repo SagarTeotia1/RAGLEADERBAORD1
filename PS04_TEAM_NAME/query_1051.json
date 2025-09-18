@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, what is the primary subject of Hemingway’s “Death in the Afternoon”?",
+  "response": [
+    "doc_590.txt",
+    "doc_589.txt",
+    "doc_591.txt",
+    "doc_587.txt",
+    "doc_588.txt"
+  ]
+}

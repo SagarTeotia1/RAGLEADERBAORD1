@@ -1,0 +1,10 @@
+{
+  "query": "Who is Micky Dolenz?",
+  "response": [
+    "doc_5211.txt",
+    "doc_19992.txt",
+    "doc_5213.txt",
+    "doc_19998.txt",
+    "doc_20001.txt"
+  ]
+}

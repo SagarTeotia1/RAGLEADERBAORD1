@@ -1,0 +1,10 @@
+{
+  "query": "What does the Supreme State Security Court oppose regarding a proposed law?",
+  "response": [
+    "doc_9925.txt",
+    "doc_7294.txt",
+    "doc_7296.txt",
+    "doc_8401.txt",
+    "doc_17247.txt"
+  ]
+}

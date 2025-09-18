@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the book “By George” published?",
+  "response": [
+    "doc_22051.txt",
+    "doc_22060.txt",
+    "doc_22057.txt",
+    "doc_22046.txt",
+    "doc_22047.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Besides The Honeys, which other female group contributed vocals to a Beach Boys single mentioned in the provided text?",
+  "response": [
+    "doc_19987.txt",
+    "doc_19990.txt",
+    "doc_19986.txt",
+    "doc_19989.txt",
+    "doc_19992.txt"
+  ]
+}

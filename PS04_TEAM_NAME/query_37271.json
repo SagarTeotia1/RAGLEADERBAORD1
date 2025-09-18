@@ -1,0 +1,10 @@
+{
+  "query": "According to Article 5 of the Treaty of Lisbon, what was the original reference point for a particular article?",
+  "response": [
+    "doc_9271.txt",
+    "doc_6343.txt",
+    "doc_22870.txt",
+    "doc_19780.txt",
+    "doc_23643.txt"
+  ]
+}

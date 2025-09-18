@@ -1,0 +1,10 @@
+{
+  "query": "In what film did Stephen Nicholas play Alan Durban?",
+  "response": [
+    "doc_580.txt",
+    "doc_17034.txt",
+    "doc_3929.txt",
+    "doc_248.txt",
+    "doc_17048.txt"
+  ]
+}

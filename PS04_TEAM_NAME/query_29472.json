@@ -1,0 +1,10 @@
+{
+  "query": "What is the composition of Chancellor Merkel’s governing coalition in Germany?",
+  "response": [
+    "doc_17146.txt",
+    "doc_19120.txt",
+    "doc_21736.txt",
+    "doc_23708.txt",
+    "doc_21734.txt"
+  ]
+}

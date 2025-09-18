@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Ben Stiller photographed with his comedian father Jerry?",
+  "response": [
+    "doc_16330.txt",
+    "doc_483.txt",
+    "doc_18861.txt",
+    "doc_23198.txt",
+    "doc_4459.txt"
+  ]
+}

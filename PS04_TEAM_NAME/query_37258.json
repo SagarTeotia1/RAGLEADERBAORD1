@@ -1,0 +1,10 @@
+{
+  "query": "What European institutions contributed opinions to this legislative resolution?",
+  "response": [
+    "doc_13140.txt",
+    "doc_22885.txt",
+    "doc_8324.txt",
+    "doc_19662.txt",
+    "doc_3243.txt"
+  ]
+}

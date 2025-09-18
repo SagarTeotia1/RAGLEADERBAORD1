@@ -1,0 +1,10 @@
+{
+  "query": "What is the connection between the fleur-de-lis and Scotland, as described in the passage?",
+  "response": [
+    "doc_16452.txt",
+    "doc_7899.txt",
+    "doc_7891.txt",
+    "doc_7900.txt",
+    "doc_16455.txt"
+  ]
+}

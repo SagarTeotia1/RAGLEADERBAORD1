@@ -1,0 +1,10 @@
+{
+  "query": "According to the German authorities, what factors might justify requiring a non-German parent to communicate with their child solely in German during supervised visits?",
+  "response": [
+    "doc_18095.txt",
+    "doc_18094.txt",
+    "doc_1678.txt",
+    "doc_11802.txt",
+    "doc_11805.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the West Coast associated with in Kirk’s work?",
+  "response": [
+    "doc_19385.txt",
+    "doc_5590.txt",
+    "doc_19020.txt",
+    "doc_15625.txt",
+    "doc_24011.txt"
+  ]
+}

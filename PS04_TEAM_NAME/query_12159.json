@@ -1,0 +1,10 @@
+{
+  "query": "What is the origin of Laertes’s name?",
+  "response": [
+    "doc_7107.txt",
+    "doc_7110.txt",
+    "doc_7108.txt",
+    "doc_7112.txt",
+    "doc_7115.txt"
+  ]
+}

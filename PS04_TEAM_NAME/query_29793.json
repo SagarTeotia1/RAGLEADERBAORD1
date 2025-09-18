@@ -1,0 +1,10 @@
+{
+  "query": "Which organizations are the Commission supporting through the European Initiative for Democracy and Human Rights (EIDHR) to promote tolerance and pluralism?",
+  "response": [
+    "doc_21150.txt",
+    "doc_17302.txt",
+    "doc_17539.txt",
+    "doc_22883.txt",
+    "doc_9029.txt"
+  ]
+}

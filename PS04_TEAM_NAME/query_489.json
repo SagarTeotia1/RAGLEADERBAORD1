@@ -1,0 +1,10 @@
+{
+  "query": "What event led to the death of Lucy in the passage?",
+  "response": [
+    "doc_5704.txt",
+    "doc_9488.txt",
+    "doc_23865.txt",
+    "doc_9480.txt",
+    "doc_9489.txt"
+  ]
+}

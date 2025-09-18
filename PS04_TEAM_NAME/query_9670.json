@@ -1,0 +1,10 @@
+{
+  "query": "What period saw a significant population increase in Paris, as noted in one of the provided links?",
+  "response": [
+    "doc_10151.txt",
+    "doc_10370.txt",
+    "doc_10145.txt",
+    "doc_10146.txt",
+    "doc_5459.txt"
+  ]
+}

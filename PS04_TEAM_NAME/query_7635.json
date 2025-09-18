@@ -1,0 +1,10 @@
+{
+  "query": "What award did “Robot Chicken” win?",
+  "response": [
+    "doc_4444.txt",
+    "doc_4445.txt",
+    "doc_5443.txt",
+    "doc_5439.txt",
+    "doc_5442.txt"
+  ]
+}

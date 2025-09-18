@@ -1,0 +1,10 @@
+{
+  "query": "What decade was George Herman Ruth born?",
+  "response": [
+    "doc_23062.txt",
+    "doc_12432.txt",
+    "doc_362.txt",
+    "doc_19540.txt",
+    "doc_22049.txt"
+  ]
+}

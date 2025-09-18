@@ -1,0 +1,10 @@
+{
+  "query": "What types of illegal behaviors, if committed intentionally or with serious negligence, can result in criminal sanctions under EU environmental law?",
+  "response": [
+    "doc_5612.txt",
+    "doc_21826.txt",
+    "doc_21567.txt",
+    "doc_21014.txt",
+    "doc_5611.txt"
+  ]
+}

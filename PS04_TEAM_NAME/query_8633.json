@@ -1,0 +1,10 @@
+{
+  "query": "What inspired James Cameron’s film “Terminator 2: Judgment Day”?",
+  "response": [
+    "doc_4990.txt",
+    "doc_4987.txt",
+    "doc_4993.txt",
+    "doc_4988.txt",
+    "doc_4984.txt"
+  ]
+}

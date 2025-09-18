@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Rhino Records release a 6-CD box set including musical performances and other material?",
+  "response": [
+    "doc_5568.txt",
+    "doc_3263.txt",
+    "doc_2797.txt",
+    "doc_2793.txt",
+    "doc_19008.txt"
+  ]
+}

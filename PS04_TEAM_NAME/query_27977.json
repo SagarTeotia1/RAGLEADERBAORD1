@@ -1,0 +1,10 @@
+{
+  "query": "When was Boyer Chute National Wildlife Refuge established, and what was its original location relative to the Missouri River?",
+  "response": [
+    "doc_16256.txt",
+    "doc_14048.txt",
+    "doc_14329.txt",
+    "doc_14331.txt",
+    "doc_14049.txt"
+  ]
+}

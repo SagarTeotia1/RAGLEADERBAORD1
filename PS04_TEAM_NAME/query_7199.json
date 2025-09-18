@@ -1,0 +1,10 @@
+{
+  "query": "Besides being an astronaut, what other military service did Michael Anderson hold, and what responsibility did he have on the Columbia mission?",
+  "response": [
+    "doc_4161.txt",
+    "doc_23947.txt",
+    "doc_4163.txt",
+    "doc_1566.txt",
+    "doc_23948.txt"
+  ]
+}

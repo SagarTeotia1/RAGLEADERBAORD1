@@ -1,0 +1,10 @@
+{
+  "query": "What was the first factory-built all-steel station wagon in North America, and when was it introduced?",
+  "response": [
+    "doc_17150.txt",
+    "doc_17162.txt",
+    "doc_17161.txt",
+    "doc_17153.txt",
+    "doc_17149.txt"
+  ]
+}

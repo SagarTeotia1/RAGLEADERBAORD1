@@ -1,0 +1,10 @@
+{
+  "query": "What motto is associated with the Beta Kappa Chi society?",
+  "response": [
+    "doc_10704.txt",
+    "doc_7150.txt",
+    "doc_5120.txt",
+    "doc_10699.txt",
+    "doc_10715.txt"
+  ]
+}

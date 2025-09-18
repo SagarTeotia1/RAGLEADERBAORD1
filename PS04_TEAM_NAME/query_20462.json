@@ -1,0 +1,10 @@
+{
+  "query": "What specific type of national rules are explicitly excluded from the scope of this Directive?",
+  "response": [
+    "doc_2827.txt",
+    "doc_2829.txt",
+    "doc_2834.txt",
+    "doc_14566.txt",
+    "doc_14226.txt"
+  ]
+}

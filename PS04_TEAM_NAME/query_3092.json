@@ -1,0 +1,10 @@
+{
+  "query": "In 2002, how many police pursuits were reported in Los Angeles?",
+  "response": [
+    "doc_1889.txt",
+    "doc_1890.txt",
+    "doc_1888.txt",
+    "doc_1887.txt",
+    "doc_1886.txt"
+  ]
+}

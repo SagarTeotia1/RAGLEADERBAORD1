@@ -1,0 +1,10 @@
+{
+  "query": "What is the role of the 17 autonomous regions within Spain’s education system?",
+  "response": [
+    "doc_1004.txt",
+    "doc_1001.txt",
+    "doc_1002.txt",
+    "doc_1005.txt",
+    "doc_1007.txt"
+  ]
+}

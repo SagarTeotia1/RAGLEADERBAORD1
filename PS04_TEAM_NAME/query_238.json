@@ -1,0 +1,10 @@
+{
+  "query": "What book did Marx and Engels co-author in 1848, outlining a vision for a future society?",
+  "response": [
+    "doc_116.txt",
+    "doc_111.txt",
+    "doc_112.txt",
+    "doc_109.txt",
+    "doc_124.txt"
+  ]
+}

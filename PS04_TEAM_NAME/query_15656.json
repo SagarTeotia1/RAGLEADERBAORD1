@@ -1,0 +1,10 @@
+{
+  "query": "In 1996, what issue related to voting caused uncertainty in the North Carolina Secretary of State election?",
+  "response": [
+    "doc_9084.txt",
+    "doc_9082.txt",
+    "doc_9101.txt",
+    "doc_9085.txt",
+    "doc_9095.txt"
+  ]
+}

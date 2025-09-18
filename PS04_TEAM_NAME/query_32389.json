@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what kind of audio files does the Zoom H4 record?",
+  "response": [
+    "doc_18881.txt",
+    "doc_18897.txt",
+    "doc_18885.txt",
+    "doc_18891.txt",
+    "doc_3981.txt"
+  ]
+}

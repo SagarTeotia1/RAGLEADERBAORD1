@@ -1,0 +1,10 @@
+{
+  "query": "Which country won the gold medal in biathlon at the 1998 Olympics, and who was a part of that team?",
+  "response": [
+    "doc_15513.txt",
+    "doc_15514.txt",
+    "doc_15508.txt",
+    "doc_15522.txt",
+    "doc_15519.txt"
+  ]
+}

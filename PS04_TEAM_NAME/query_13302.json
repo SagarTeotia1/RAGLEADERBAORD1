@@ -1,0 +1,10 @@
+{
+  "query": "What is the relationship between Margaret Truman and her father?",
+  "response": [
+    "doc_7796.txt",
+    "doc_7793.txt",
+    "doc_7791.txt",
+    "doc_7792.txt",
+    "doc_7790.txt"
+  ]
+}

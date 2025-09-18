@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Food Safety Authority (EFSA) tasked with doing regarding the data collected from the MRSA survey?",
+  "response": [
+    "doc_16928.txt",
+    "doc_16927.txt",
+    "doc_3075.txt",
+    "doc_7099.txt",
+    "doc_12493.txt"
+  ]
+}

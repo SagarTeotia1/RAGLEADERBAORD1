@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the illustrator imagine a Kentucky Derby?",
+  "response": [
+    "doc_14279.txt",
+    "doc_18975.txt",
+    "doc_12816.txt",
+    "doc_14275.txt",
+    "doc_16131.txt"
+  ]
+}

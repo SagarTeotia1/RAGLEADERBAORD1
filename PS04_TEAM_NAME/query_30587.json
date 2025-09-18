@@ -1,0 +1,10 @@
+{
+  "query": "Does the European Commission believe the proposed suggestions regarding motorbike efficiency have been adequately assessed by technical experts?",
+  "response": [
+    "doc_17779.txt",
+    "doc_7874.txt",
+    "doc_14448.txt",
+    "doc_5052.txt",
+    "doc_10666.txt"
+  ]
+}

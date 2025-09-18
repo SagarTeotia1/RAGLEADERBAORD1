@@ -1,0 +1,10 @@
+{
+  "query": "In what year were Fremont and Carson related?",
+  "response": [
+    "doc_19675.txt",
+    "doc_19676.txt",
+    "doc_1753.txt",
+    "doc_19674.txt",
+    "doc_1752.txt"
+  ]
+}

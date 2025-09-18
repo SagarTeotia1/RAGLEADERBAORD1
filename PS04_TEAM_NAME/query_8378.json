@@ -1,0 +1,10 @@
+{
+  "query": "According to the Templeton conversation, what is the prevailing view on the role of evolution in determining humanity’s status?",
+  "response": [
+    "doc_16069.txt",
+    "doc_18613.txt",
+    "doc_2867.txt",
+    "doc_16070.txt",
+    "doc_4835.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of limited-edition item does Amy Schumer have?",
+  "response": [
+    "doc_9072.txt",
+    "doc_9073.txt",
+    "doc_9076.txt",
+    "doc_9071.txt",
+    "doc_9079.txt"
+  ]
+}

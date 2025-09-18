@@ -1,0 +1,10 @@
+{
+  "query": "During which period did the rocks associated with the Cretaceous period form?",
+  "response": [
+    "doc_8621.txt",
+    "doc_8612.txt",
+    "doc_8616.txt",
+    "doc_8611.txt",
+    "doc_8607.txt"
+  ]
+}

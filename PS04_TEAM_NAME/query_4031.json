@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what was a key factor in the San Francisco Giants winning the World Series in 2014?",
+  "response": [
+    "doc_2363.txt",
+    "doc_2357.txt",
+    "doc_2355.txt",
+    "doc_2366.txt",
+    "doc_2367.txt"
+  ]
+}

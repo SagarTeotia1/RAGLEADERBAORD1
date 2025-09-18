@@ -1,0 +1,10 @@
+{
+  "query": "What event is highlighted in the HMG Hotels blog as a continuing party theme?",
+  "response": [
+    "doc_3511.txt",
+    "doc_3501.txt",
+    "doc_6852.txt",
+    "doc_12182.txt",
+    "doc_3502.txt"
+  ]
+}

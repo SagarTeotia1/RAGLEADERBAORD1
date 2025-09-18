@@ -1,0 +1,10 @@
+{
+  "query": "What documents are EU citizens required to present when crossing the external borders of the EU?",
+  "response": [
+    "doc_7909.txt",
+    "doc_12006.txt",
+    "doc_2924.txt",
+    "doc_14947.txt",
+    "doc_12905.txt"
+  ]
+}

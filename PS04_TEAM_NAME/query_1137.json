@@ -1,0 +1,10 @@
+{
+  "query": "What is the author’s pen name used when publishing *Jane Eyre*?",
+  "response": [
+    "doc_634.txt",
+    "doc_2320.txt",
+    "doc_645.txt",
+    "doc_641.txt",
+    "doc_2321.txt"
+  ]
+}

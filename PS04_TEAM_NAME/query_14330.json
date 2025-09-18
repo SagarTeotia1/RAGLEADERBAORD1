@@ -1,0 +1,10 @@
+{
+  "query": "What is C.J.’s best language?",
+  "response": [
+    "doc_12131.txt",
+    "doc_9200.txt",
+    "doc_9201.txt",
+    "doc_12502.txt",
+    "doc_15383.txt"
+  ]
+}

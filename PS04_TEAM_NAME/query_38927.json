@@ -1,0 +1,10 @@
+{
+  "query": "Were there salsa classes in Santo Domingo?",
+  "response": [
+    "doc_22787.txt",
+    "doc_22788.txt",
+    "doc_22785.txt",
+    "doc_22786.txt",
+    "doc_22783.txt"
+  ]
+}

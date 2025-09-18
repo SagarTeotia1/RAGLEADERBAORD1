@@ -1,0 +1,10 @@
+{
+  "query": "How much money was raised for the first season in Los Angeles?",
+  "response": [
+    "doc_10513.txt",
+    "doc_8058.txt",
+    "doc_10519.txt",
+    "doc_8064.txt",
+    "doc_10516.txt"
+  ]
+}

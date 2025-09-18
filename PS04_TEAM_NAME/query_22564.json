@@ -1,0 +1,10 @@
+{
+  "query": "Name a Hall of Fame player associated with the Pittsburgh Steelers, as mentioned in the provided text.",
+  "response": [
+    "doc_12999.txt",
+    "doc_13000.txt",
+    "doc_12994.txt",
+    "doc_12997.txt",
+    "doc_12996.txt"
+  ]
+}

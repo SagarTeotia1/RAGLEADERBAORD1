@@ -1,0 +1,10 @@
+{
+  "query": "Which film, directed by Garth Davis, features Dev Patel and Rooney Mara, and is based on a book about a young boy’s journey home?",
+  "response": [
+    "doc_16136.txt",
+    "doc_7303.txt",
+    "doc_3524.txt",
+    "doc_22752.txt",
+    "doc_9019.txt"
+  ]
+}

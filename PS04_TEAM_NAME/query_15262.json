@@ -1,0 +1,10 @@
+{
+  "query": "What region at the southern end of South America is described as “windswept”?",
+  "response": [
+    "doc_8843.txt",
+    "doc_8842.txt",
+    "doc_8847.txt",
+    "doc_8851.txt",
+    "doc_8844.txt"
+  ]
+}

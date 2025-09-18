@@ -1,0 +1,10 @@
+{
+  "query": "Which celebrity’s future goals are repeatedly associated with the statement “I’m going to steal the Declaration of Independence”?",
+  "response": [
+    "doc_7161.txt",
+    "doc_7158.txt",
+    "doc_7159.txt",
+    "doc_7162.txt",
+    "doc_7157.txt"
+  ]
+}

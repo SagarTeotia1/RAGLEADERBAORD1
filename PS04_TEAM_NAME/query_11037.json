@@ -1,0 +1,10 @@
+{
+  "query": "Which artist collaborated with Sheena Easton on the song “We’ve Got Tonight”?",
+  "response": [
+    "doc_6382.txt",
+    "doc_6381.txt",
+    "doc_6380.txt",
+    "doc_6392.txt",
+    "doc_6378.txt"
+  ]
+}

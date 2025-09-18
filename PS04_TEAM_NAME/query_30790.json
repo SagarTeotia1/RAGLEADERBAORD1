@@ -1,0 +1,10 @@
+{
+  "query": "Which musical revival featured Hugh Jackman and Brooke Shields?",
+  "response": [
+    "doc_17919.txt",
+    "doc_17920.txt",
+    "doc_17925.txt",
+    "doc_17927.txt",
+    "doc_17922.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What action did the Commission previously take regarding concerns about potential discrimination against non-German parents in Germany?",
+  "response": [
+    "doc_18094.txt",
+    "doc_18095.txt",
+    "doc_17266.txt",
+    "doc_23402.txt",
+    "doc_21825.txt"
+  ]
+}

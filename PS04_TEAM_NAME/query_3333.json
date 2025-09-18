@@ -1,0 +1,10 @@
+{
+  "query": "What was Mario Lemieux's final NHL game date?",
+  "response": [
+    "doc_1992.txt",
+    "doc_1991.txt",
+    "doc_1990.txt",
+    "doc_1993.txt",
+    "doc_2002.txt"
+  ]
+}

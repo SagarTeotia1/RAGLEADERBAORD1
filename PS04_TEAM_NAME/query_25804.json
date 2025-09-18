@@ -1,0 +1,10 @@
+{
+  "query": "What ingredients are typically found in an Iranian stew called Gheimeh?",
+  "response": [
+    "doc_14996.txt",
+    "doc_14998.txt",
+    "doc_5795.txt",
+    "doc_15004.txt",
+    "doc_14997.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which national park contains land within the boundaries of the Havasupai Indian reservation?",
+  "response": [
+    "doc_23894.txt",
+    "doc_23889.txt",
+    "doc_9331.txt",
+    "doc_9330.txt",
+    "doc_9338.txt"
+  ]
+}

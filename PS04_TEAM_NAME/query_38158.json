@@ -1,0 +1,10 @@
+{
+  "query": "Where did the team lose in the second round of the FCS Playoffs?",
+  "response": [
+    "doc_11269.txt",
+    "doc_11262.txt",
+    "doc_11266.txt",
+    "doc_20073.txt",
+    "doc_20074.txt"
+  ]
+}

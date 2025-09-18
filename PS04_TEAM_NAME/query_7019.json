@@ -1,0 +1,10 @@
+{
+  "query": "What was the Duke of Cumberland’s role in the British Army?",
+  "response": [
+    "doc_4019.txt",
+    "doc_16061.txt",
+    "doc_9627.txt",
+    "doc_9641.txt",
+    "doc_9637.txt"
+  ]
+}

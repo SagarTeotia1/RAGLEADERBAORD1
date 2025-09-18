@@ -1,0 +1,10 @@
+{
+  "query": "How many pyramids have been discovered along the Nile valley?",
+  "response": [
+    "doc_23073.txt",
+    "doc_18487.txt",
+    "doc_23078.txt",
+    "doc_5430.txt",
+    "doc_1298.txt"
+  ]
+}

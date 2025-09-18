@@ -1,0 +1,10 @@
+{
+  "query": "What type of event is referenced as a \"Potluck\" in one of the tapes?",
+  "response": [
+    "doc_5272.txt",
+    "doc_5271.txt",
+    "doc_5265.txt",
+    "doc_5275.txt",
+    "doc_5262.txt"
+  ]
+}

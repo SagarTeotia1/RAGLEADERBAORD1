@@ -1,0 +1,10 @@
+{
+  "query": "Who was Susan Sarandon discussing the state of New Orleans with?",
+  "response": [
+    "doc_15016.txt",
+    "doc_19256.txt",
+    "doc_15015.txt",
+    "doc_4637.txt",
+    "doc_7556.txt"
+  ]
+}

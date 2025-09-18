@@ -1,0 +1,10 @@
+{
+  "query": "Which European initiatives were proposed in 2009, according to the text?",
+  "response": [
+    "doc_15082.txt",
+    "doc_24075.txt",
+    "doc_5613.txt",
+    "doc_23232.txt",
+    "doc_5643.txt"
+  ]
+}

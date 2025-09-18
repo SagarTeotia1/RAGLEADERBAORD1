@@ -1,0 +1,10 @@
+{
+  "query": "What album features the band Quilt, as mentioned in the \"Best New Indie Rock Album Releases\" article?",
+  "response": [
+    "doc_20315.txt",
+    "doc_16526.txt",
+    "doc_10070.txt",
+    "doc_7507.txt",
+    "doc_11466.txt"
+  ]
+}

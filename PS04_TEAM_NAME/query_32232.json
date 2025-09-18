@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of a Super Bowl advertisement featured during a specific broadcast mentioned in the text?",
+  "response": [
+    "doc_6211.txt",
+    "doc_6206.txt",
+    "doc_6196.txt",
+    "doc_6210.txt",
+    "doc_6212.txt"
+  ]
+}

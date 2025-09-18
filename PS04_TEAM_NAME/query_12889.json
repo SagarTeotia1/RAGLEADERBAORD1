@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what title was Henry Clay given due to his ability to settle disputes?",
+  "response": [
+    "doc_7517.txt",
+    "doc_7516.txt",
+    "doc_7519.txt",
+    "doc_7520.txt",
+    "doc_7518.txt"
+  ]
+}

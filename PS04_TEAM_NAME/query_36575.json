@@ -1,0 +1,10 @@
+{
+  "query": "Which actor will be the first foreign actor to portray Superman on the silver screen?",
+  "response": [
+    "doc_21360.txt",
+    "doc_21359.txt",
+    "doc_21373.txt",
+    "doc_21372.txt",
+    "doc_21375.txt"
+  ]
+}

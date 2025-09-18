@@ -1,0 +1,10 @@
+{
+  "query": "What Broadway play did John Patrick write that earned him a Pulitzer and a Tony Award?",
+  "response": [
+    "doc_8804.txt",
+    "doc_8808.txt",
+    "doc_8802.txt",
+    "doc_8803.txt",
+    "doc_8805.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did the Battle of Antietam (or Sharpsburg) occur?",
+  "response": [
+    "doc_194.txt",
+    "doc_190.txt",
+    "doc_206.txt",
+    "doc_197.txt",
+    "doc_202.txt"
+  ]
+}

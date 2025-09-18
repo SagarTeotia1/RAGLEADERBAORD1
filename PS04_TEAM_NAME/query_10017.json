@@ -1,0 +1,10 @@
+{
+  "query": "What specific item is mentioned as being available at Costco?",
+  "response": [
+    "doc_10232.txt",
+    "doc_1794.txt",
+    "doc_1795.txt",
+    "doc_11904.txt",
+    "doc_1801.txt"
+  ]
+}

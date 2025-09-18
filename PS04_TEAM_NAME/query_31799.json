@@ -1,0 +1,10 @@
+{
+  "query": "Which state is home to Mount Elbert?",
+  "response": [
+    "doc_18551.txt",
+    "doc_18536.txt",
+    "doc_18553.txt",
+    "doc_18535.txt",
+    "doc_18538.txt"
+  ]
+}

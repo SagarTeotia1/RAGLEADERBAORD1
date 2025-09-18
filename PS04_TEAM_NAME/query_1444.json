@@ -1,0 +1,10 @@
+{
+  "query": "Is the Vernon nuclear power plant scheduled to remain operational?",
+  "response": [
+    "doc_19791.txt",
+    "doc_19786.txt",
+    "doc_23352.txt",
+    "doc_2424.txt",
+    "doc_23350.txt"
+  ]
+}

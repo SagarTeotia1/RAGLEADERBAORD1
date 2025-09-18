@@ -1,0 +1,10 @@
+{
+  "query": "What are the names of the three Taylor boys featured in the passage?",
+  "response": [
+    "doc_2647.txt",
+    "doc_1752.txt",
+    "doc_15208.txt",
+    "doc_1753.txt",
+    "doc_19551.txt"
+  ]
+}

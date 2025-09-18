@@ -1,0 +1,10 @@
+{
+  "query": "Who invented the Wankel engine?",
+  "response": [
+    "doc_11186.txt",
+    "doc_11182.txt",
+    "doc_11181.txt",
+    "doc_11543.txt",
+    "doc_11183.txt"
+  ]
+}

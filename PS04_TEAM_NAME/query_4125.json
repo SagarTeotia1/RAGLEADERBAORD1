@@ -1,0 +1,10 @@
+{
+  "query": "Which band did Myles Kennedy play drums for alongside Zia Uden and Jason?",
+  "response": [
+    "doc_2408.txt",
+    "doc_2407.txt",
+    "doc_2400.txt",
+    "doc_2406.txt",
+    "doc_2401.txt"
+  ]
+}

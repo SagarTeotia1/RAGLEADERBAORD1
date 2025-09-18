@@ -1,0 +1,10 @@
+{
+  "query": "Which organizations were represented on the UK judging panel?",
+  "response": [
+    "doc_16929.txt",
+    "doc_15491.txt",
+    "doc_16930.txt",
+    "doc_15490.txt",
+    "doc_16931.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What features are highlighted in the National Gallery of Art’s Annual Report 2013?",
+  "response": [
+    "doc_20381.txt",
+    "doc_20384.txt",
+    "doc_20394.txt",
+    "doc_14118.txt",
+    "doc_20379.txt"
+  ]
+}

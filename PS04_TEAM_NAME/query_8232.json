@@ -1,0 +1,10 @@
+{
+  "query": "What action did Turkey claim the right to take, based on the events described in the passage?",
+  "response": [
+    "doc_17466.txt",
+    "doc_15051.txt",
+    "doc_2314.txt",
+    "doc_5453.txt",
+    "doc_16156.txt"
+  ]
+}

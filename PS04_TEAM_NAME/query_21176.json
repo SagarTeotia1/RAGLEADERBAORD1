@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided information, what was Al Capone’s first mobster job?",
+  "response": [
+    "doc_12233.txt",
+    "doc_12234.txt",
+    "doc_12242.txt",
+    "doc_12239.txt",
+    "doc_7722.txt"
+  ]
+}

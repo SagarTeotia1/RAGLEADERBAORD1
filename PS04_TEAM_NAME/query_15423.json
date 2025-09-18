@@ -1,0 +1,10 @@
+{
+  "query": "Which Future and Emerging Technologies projects are mentioned in the passage?",
+  "response": [
+    "doc_18734.txt",
+    "doc_18733.txt",
+    "doc_14719.txt",
+    "doc_5096.txt",
+    "doc_17140.txt"
+  ]
+}

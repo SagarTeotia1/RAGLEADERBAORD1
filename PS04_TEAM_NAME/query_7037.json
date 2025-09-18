@@ -1,0 +1,10 @@
+{
+  "query": "What European Parliament resolutions were adopted on the Doha Development Agenda?",
+  "response": [
+    "doc_3918.txt",
+    "doc_3917.txt",
+    "doc_281.txt",
+    "doc_17570.txt",
+    "doc_19532.txt"
+  ]
+}

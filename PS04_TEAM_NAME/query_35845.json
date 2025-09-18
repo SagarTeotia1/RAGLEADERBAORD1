@@ -1,0 +1,10 @@
+{
+  "query": "According to Eric Clapton, where does he rank himself among guitarists?",
+  "response": [
+    "doc_20903.txt",
+    "doc_20902.txt",
+    "doc_20895.txt",
+    "doc_20897.txt",
+    "doc_20901.txt"
+  ]
+}

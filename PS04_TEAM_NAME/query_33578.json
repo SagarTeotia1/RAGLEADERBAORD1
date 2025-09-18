@@ -1,0 +1,10 @@
+{
+  "query": "What was Clint Hill’s role related to the John F. Kennedy assassination?",
+  "response": [
+    "doc_19563.txt",
+    "doc_22761.txt",
+    "doc_19559.txt",
+    "doc_22756.txt",
+    "doc_20671.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Ralph Sr.'s role in the Chicago mob?",
+  "response": [
+    "doc_12245.txt",
+    "doc_12239.txt",
+    "doc_12234.txt",
+    "doc_12242.txt",
+    "doc_12233.txt"
+  ]
+}

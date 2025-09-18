@@ -1,0 +1,10 @@
+{
+  "query": "Which charity was established in memory of Amy Winehouse?",
+  "response": [
+    "doc_12015.txt",
+    "doc_12014.txt",
+    "doc_435.txt",
+    "doc_8023.txt",
+    "doc_8022.txt"
+  ]
+}

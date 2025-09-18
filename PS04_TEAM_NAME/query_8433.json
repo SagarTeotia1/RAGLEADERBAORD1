@@ -1,0 +1,10 @@
+{
+  "query": "What resolutions has the European Parliament previously adopted concerning Azerbaijan?",
+  "response": [
+    "doc_8771.txt",
+    "doc_8769.txt",
+    "doc_4899.txt",
+    "doc_4903.txt",
+    "doc_16298.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What role does Isis play in the text “The Golden Ass”?",
+  "response": [
+    "doc_12557.txt",
+    "doc_12559.txt",
+    "doc_12556.txt",
+    "doc_12555.txt",
+    "doc_12566.txt"
+  ]
+}

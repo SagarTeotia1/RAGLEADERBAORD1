@@ -1,0 +1,10 @@
+{
+  "query": "In 2005, what shared conviction was highlighted as important between Ronald Reagan and Pope John Paul II?",
+  "response": [
+    "doc_20674.txt",
+    "doc_20688.txt",
+    "doc_20686.txt",
+    "doc_20677.txt",
+    "doc_20676.txt"
+  ]
+}

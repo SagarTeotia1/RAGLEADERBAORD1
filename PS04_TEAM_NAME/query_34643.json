@@ -1,0 +1,10 @@
+{
+  "query": "What award did R. Lee Ermey receive for his role as Gunnery Sergeant Hartman?",
+  "response": [
+    "doc_20158.txt",
+    "doc_20159.txt",
+    "doc_13935.txt",
+    "doc_23291.txt",
+    "doc_8518.txt"
+  ]
+}

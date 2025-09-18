@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the character frequently featured on the cover of *The New Yorker*?",
+  "response": [
+    "doc_10943.txt",
+    "doc_10942.txt",
+    "doc_10946.txt",
+    "doc_10944.txt",
+    "doc_10945.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Astor Trust building located at 36th Street and 5th Avenue constructed?",
+  "response": [
+    "doc_571.txt",
+    "doc_21993.txt",
+    "doc_565.txt",
+    "doc_576.txt",
+    "doc_563.txt"
+  ]
+}

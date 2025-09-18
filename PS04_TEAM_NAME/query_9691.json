@@ -1,0 +1,10 @@
+{
+  "query": "Which television series did David Milch go on to create after working on “Hill Street Blues”?",
+  "response": [
+    "doc_5593.txt",
+    "doc_5601.txt",
+    "doc_5602.txt",
+    "doc_5595.txt",
+    "doc_5599.txt"
+  ]
+}

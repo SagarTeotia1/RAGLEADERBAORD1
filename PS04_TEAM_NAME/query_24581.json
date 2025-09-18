@@ -1,0 +1,10 @@
+{
+  "query": "What was the 318th Fighter Group’s role in the formation of the 102d Fighter Wing?",
+  "response": [
+    "doc_12522.txt",
+    "doc_3418.txt",
+    "doc_13902.txt",
+    "doc_19230.txt",
+    "doc_16041.txt"
+  ]
+}

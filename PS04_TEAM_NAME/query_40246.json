@@ -1,0 +1,10 @@
+{
+  "query": "What significant event occurred in 1536 that impacted Henry VIII’s marital situation, as described in the passages?",
+  "response": [
+    "doc_23551.txt",
+    "doc_23548.txt",
+    "doc_23549.txt",
+    "doc_23554.txt",
+    "doc_23550.txt"
+  ]
+}

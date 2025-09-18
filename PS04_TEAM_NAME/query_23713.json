@@ -1,0 +1,10 @@
+{
+  "query": "What is the critic’s opinion of the Russian track and field athlete?",
+  "response": [
+    "doc_13768.txt",
+    "doc_9899.txt",
+    "doc_13775.txt",
+    "doc_13777.txt",
+    "doc_13767.txt"
+  ]
+}

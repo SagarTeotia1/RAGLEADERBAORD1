@@ -1,0 +1,10 @@
+{
+  "query": "On what date was the Committee on Legal Affairs assigned the report for this proposal?",
+  "response": [
+    "doc_20849.txt",
+    "doc_13194.txt",
+    "doc_13200.txt",
+    "doc_20831.txt",
+    "doc_20800.txt"
+  ]
+}

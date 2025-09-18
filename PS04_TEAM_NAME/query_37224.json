@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what did God do to some of the people?",
+  "response": [
+    "doc_7912.txt",
+    "doc_21765.txt",
+    "doc_21768.txt",
+    "doc_7918.txt",
+    "doc_7913.txt"
+  ]
+}

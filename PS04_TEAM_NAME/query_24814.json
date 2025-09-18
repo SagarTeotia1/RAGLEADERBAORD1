@@ -1,0 +1,10 @@
+{
+  "query": "What type of art does Josephine Starrs create?",
+  "response": [
+    "doc_20411.txt",
+    "doc_16318.txt",
+    "doc_20408.txt",
+    "doc_9068.txt",
+    "doc_10110.txt"
+  ]
+}

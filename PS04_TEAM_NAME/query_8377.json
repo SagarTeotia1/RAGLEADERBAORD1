@@ -1,0 +1,10 @@
+{
+  "query": "What was the secret found within a souvenir purchased at a Monster Jam event?",
+  "response": [
+    "doc_4832.txt",
+    "doc_4839.txt",
+    "doc_4840.txt",
+    "doc_14644.txt",
+    "doc_4836.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary goal of the new Euro-Mediterranean aviation agreement being proposed?",
+  "response": [
+    "doc_24072.txt",
+    "doc_24071.txt",
+    "doc_23542.txt",
+    "doc_13920.txt",
+    "doc_23429.txt"
+  ]
+}

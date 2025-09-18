@@ -1,0 +1,10 @@
+{
+  "query": "If a group has received recognition under the Regulation, what action is needed regarding the expression on the label?",
+  "response": [
+    "doc_994.txt",
+    "doc_993.txt",
+    "doc_991.txt",
+    "doc_992.txt",
+    "doc_990.txt"
+  ]
+}

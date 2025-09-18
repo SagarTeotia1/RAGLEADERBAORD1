@@ -1,0 +1,10 @@
+{
+  "query": "Which Democratic presidential candidate used a clever turn on words during his campaign?",
+  "response": [
+    "doc_15747.txt",
+    "doc_15750.txt",
+    "doc_15751.txt",
+    "doc_15752.txt",
+    "doc_15749.txt"
+  ]
+}

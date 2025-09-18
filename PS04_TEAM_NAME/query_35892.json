@@ -1,0 +1,10 @@
+{
+  "query": "Which Member States have cooperated with OLAF regarding checks, and which have delayed them?",
+  "response": [
+    "doc_20922.txt",
+    "doc_16658.txt",
+    "doc_1915.txt",
+    "doc_12146.txt",
+    "doc_17577.txt"
+  ]
+}

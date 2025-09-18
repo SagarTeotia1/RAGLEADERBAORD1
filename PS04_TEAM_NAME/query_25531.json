@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the ratio of males to females in China in 2001?",
+  "response": [
+    "doc_14804.txt",
+    "doc_14806.txt",
+    "doc_10979.txt",
+    "doc_67.txt",
+    "doc_1739.txt"
+  ]
+}

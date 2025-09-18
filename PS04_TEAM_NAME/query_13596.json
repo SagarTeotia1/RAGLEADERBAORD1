@@ -1,0 +1,10 @@
+{
+  "query": "Who was visiting the Union camp at Sharpsburg, Maryland when General John A. McClernand was there?",
+  "response": [
+    "doc_195.txt",
+    "doc_197.txt",
+    "doc_199.txt",
+    "doc_192.txt",
+    "doc_196.txt"
+  ]
+}

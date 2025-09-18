@@ -1,0 +1,10 @@
+{
+  "query": "What was Mrs. Miller’s role within the National Federation of Music Clubs?",
+  "response": [
+    "doc_15245.txt",
+    "doc_15904.txt",
+    "doc_15907.txt",
+    "doc_15243.txt",
+    "doc_15906.txt"
+  ]
+}

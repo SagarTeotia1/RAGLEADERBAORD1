@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the article about Orpah?",
+  "response": [
+    "doc_9133.txt",
+    "doc_12654.txt",
+    "doc_9129.txt",
+    "doc_9126.txt",
+    "doc_12656.txt"
+  ]
+}

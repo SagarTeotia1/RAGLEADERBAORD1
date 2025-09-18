@@ -1,0 +1,10 @@
+{
+  "query": "According to the articles, what are the different connotations associated with the titles “Miss,” “Ms,” and “Mrs.”?",
+  "response": [
+    "doc_12945.txt",
+    "doc_12949.txt",
+    "doc_12946.txt",
+    "doc_12948.txt",
+    "doc_12947.txt"
+  ]
+}

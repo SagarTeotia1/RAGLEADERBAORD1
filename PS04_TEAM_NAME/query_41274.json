@@ -1,0 +1,10 @@
+{
+  "query": "What specific energy infrastructure projects are considered high-priority by the European Parliament?",
+  "response": [
+    "doc_14217.txt",
+    "doc_14218.txt",
+    "doc_5121.txt",
+    "doc_14215.txt",
+    "doc_14213.txt"
+  ]
+}

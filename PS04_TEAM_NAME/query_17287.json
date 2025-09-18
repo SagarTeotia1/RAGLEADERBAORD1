@@ -1,0 +1,10 @@
+{
+  "query": "What film features Bill Murray as a groundskeeper named Carl?",
+  "response": [
+    "doc_10015.txt",
+    "doc_10018.txt",
+    "doc_10013.txt",
+    "doc_10022.txt",
+    "doc_10012.txt"
+  ]
+}

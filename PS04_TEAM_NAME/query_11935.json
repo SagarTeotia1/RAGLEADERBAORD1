@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Robert K. Logan publish a work referenced in the bibliography?",
+  "response": [
+    "doc_16674.txt",
+    "doc_22756.txt",
+    "doc_19469.txt",
+    "doc_14419.txt",
+    "doc_16675.txt"
+  ]
+}

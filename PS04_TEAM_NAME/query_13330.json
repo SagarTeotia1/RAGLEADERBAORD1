@@ -1,0 +1,10 @@
+{
+  "query": "Since 1999, how many Nigerian states have implemented Sharia law?",
+  "response": [
+    "doc_4665.txt",
+    "doc_2315.txt",
+    "doc_7808.txt",
+    "doc_1825.txt",
+    "doc_9156.txt"
+  ]
+}

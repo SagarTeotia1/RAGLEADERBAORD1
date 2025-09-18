@@ -1,0 +1,10 @@
+{
+  "query": "What was Nelson’s final request before he died, according to the provided texts?",
+  "response": [
+    "doc_17986.txt",
+    "doc_17980.txt",
+    "doc_17982.txt",
+    "doc_17987.txt",
+    "doc_17983.txt"
+  ]
+}

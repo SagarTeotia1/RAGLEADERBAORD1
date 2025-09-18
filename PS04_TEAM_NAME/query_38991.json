@@ -1,0 +1,10 @@
+{
+  "query": "What type of shovels were the first to be manufactured in America?",
+  "response": [
+    "doc_1958.txt",
+    "doc_22824.txt",
+    "doc_18679.txt",
+    "doc_22825.txt",
+    "doc_1956.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the Council Presidency’s view of the current state of democracy and the rule of law in Russia?",
+  "response": [
+    "doc_21301.txt",
+    "doc_5894.txt",
+    "doc_5893.txt",
+    "doc_18360.txt",
+    "doc_16788.txt"
+  ]
+}

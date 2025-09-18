@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the new Dark Knight mentioned in the text?",
+  "response": [
+    "doc_8455.txt",
+    "doc_8458.txt",
+    "doc_8456.txt",
+    "doc_21617.txt",
+    "doc_8459.txt"
+  ]
+}

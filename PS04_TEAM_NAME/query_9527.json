@@ -1,0 +1,10 @@
+{
+  "query": "What directive was the initial complaint regarding the Cantabria-Meseta motorway based on?",
+  "response": [
+    "doc_5494.txt",
+    "doc_9770.txt",
+    "doc_19417.txt",
+    "doc_12431.txt",
+    "doc_9622.txt"
+  ]
+}

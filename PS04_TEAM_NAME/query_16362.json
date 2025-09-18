@@ -1,0 +1,10 @@
+{
+  "query": "Who painted the work “French artist Jules Laure (1806-1861) painted this work in 1837”?",
+  "response": [
+    "doc_4281.txt",
+    "doc_4280.txt",
+    "doc_4276.txt",
+    "doc_4284.txt",
+    "doc_6959.txt"
+  ]
+}

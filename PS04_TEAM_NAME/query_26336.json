@@ -1,0 +1,10 @@
+{
+  "query": "What was the first album released by The Kingbees, and when was it released?",
+  "response": [
+    "doc_19993.txt",
+    "doc_19988.txt",
+    "doc_19990.txt",
+    "doc_20002.txt",
+    "doc_19987.txt"
+  ]
+}

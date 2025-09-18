@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Parliament’s opinion on the proposed deadline of 2004 for completing the post-Nice process?",
+  "response": [
+    "doc_8815.txt",
+    "doc_3595.txt",
+    "doc_3596.txt",
+    "doc_13814.txt",
+    "doc_6425.txt"
+  ]
+}

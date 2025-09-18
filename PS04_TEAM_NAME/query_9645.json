@@ -1,0 +1,10 @@
+{
+  "query": "What crime was Sergio D’Elia involved in?",
+  "response": [
+    "doc_12237.txt",
+    "doc_7725.txt",
+    "doc_12248.txt",
+    "doc_12242.txt",
+    "doc_12239.txt"
+  ]
+}

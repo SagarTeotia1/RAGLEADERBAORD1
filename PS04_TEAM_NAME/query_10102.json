@@ -1,0 +1,10 @@
+{
+  "query": "In which cities did the dance ‘Krakowiak’ become popular?",
+  "response": [
+    "doc_5865.txt",
+    "doc_21519.txt",
+    "doc_5850.txt",
+    "doc_5864.txt",
+    "doc_3977.txt"
+  ]
+}

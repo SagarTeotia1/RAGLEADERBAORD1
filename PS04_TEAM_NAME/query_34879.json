@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what are some of the concerns the Commission has about the reception conditions in detention centers in Greece?",
+  "response": [
+    "doc_20320.txt",
+    "doc_20321.txt",
+    "doc_17771.txt",
+    "doc_13551.txt",
+    "doc_19241.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What are the classifications used to categorize member schools within the PIAA District 11?",
+  "response": [
+    "doc_10511.txt",
+    "doc_8056.txt",
+    "doc_20066.txt",
+    "doc_24250.txt",
+    "doc_20068.txt"
+  ]
+}

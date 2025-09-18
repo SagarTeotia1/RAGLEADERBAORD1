@@ -1,0 +1,10 @@
+{
+  "query": "Which war did John Patrick himself fight in, according to one of the linked articles?",
+  "response": [
+    "doc_2682.txt",
+    "doc_14752.txt",
+    "doc_2698.txt",
+    "doc_14754.txt",
+    "doc_2683.txt"
+  ]
+}

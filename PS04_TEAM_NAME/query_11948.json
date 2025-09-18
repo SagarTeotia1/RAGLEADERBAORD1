@@ -1,0 +1,10 @@
+{
+  "query": "What painting style is referenced in the description of Kiki’s pose?",
+  "response": [
+    "doc_1076.txt",
+    "doc_9069.txt",
+    "doc_9068.txt",
+    "doc_9060.txt",
+    "doc_9063.txt"
+  ]
+}

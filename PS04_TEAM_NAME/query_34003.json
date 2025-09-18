@@ -1,0 +1,10 @@
+{
+  "query": "What percentage decrease in sulfur dioxide and nitrogen-oxide emissions has been implemented in the Adirondack Park?",
+  "response": [
+    "doc_19784.txt",
+    "doc_19789.txt",
+    "doc_19798.txt",
+    "doc_19799.txt",
+    "doc_19796.txt"
+  ]
+}

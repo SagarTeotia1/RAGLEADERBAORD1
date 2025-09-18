@@ -1,0 +1,10 @@
+{
+  "query": "What era of air travel is being referenced when describing US Airways’ last flight?",
+  "response": [
+    "doc_2987.txt",
+    "doc_2989.txt",
+    "doc_2990.txt",
+    "doc_2988.txt",
+    "doc_2984.txt"
+  ]
+}

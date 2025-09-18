@@ -1,0 +1,10 @@
+{
+  "query": "What museum houses a description of life in Louisiana?",
+  "response": [
+    "doc_3512.txt",
+    "doc_3500.txt",
+    "doc_3513.txt",
+    "doc_10710.txt",
+    "doc_5105.txt"
+  ]
+}

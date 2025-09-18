@@ -1,0 +1,10 @@
+{
+  "query": "Which government operating according to Inuit ways and values is referenced in the text?",
+  "response": [
+    "doc_21264.txt",
+    "doc_9251.txt",
+    "doc_9250.txt",
+    "doc_2747.txt",
+    "doc_2746.txt"
+  ]
+}

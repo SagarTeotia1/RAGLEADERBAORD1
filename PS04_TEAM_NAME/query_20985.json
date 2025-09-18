@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, who should be held accountable for offenses related to the Common Fisheries Policy – the fishermen or the Member State?",
+  "response": [
+    "doc_12110.txt",
+    "doc_12093.txt",
+    "doc_12098.txt",
+    "doc_12104.txt",
+    "doc_12066.txt"
+  ]
+}

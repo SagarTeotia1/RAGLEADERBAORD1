@@ -1,0 +1,10 @@
+{
+  "query": "When did the Commission decide to halt Polish cod fishing in the Eastern Baltic?",
+  "response": [
+    "doc_1441.txt",
+    "doc_7434.txt",
+    "doc_24110.txt",
+    "doc_11330.txt",
+    "doc_20093.txt"
+  ]
+}

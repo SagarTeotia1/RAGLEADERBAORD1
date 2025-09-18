@@ -1,0 +1,10 @@
+{
+  "query": "Which films were overseen by Paul Franklin as a visual effects supervisor?",
+  "response": [
+    "doc_13632.txt",
+    "doc_4984.txt",
+    "doc_4990.txt",
+    "doc_4988.txt",
+    "doc_4987.txt"
+  ]
+}

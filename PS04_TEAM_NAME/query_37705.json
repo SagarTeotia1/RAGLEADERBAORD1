@@ -1,0 +1,10 @@
+{
+  "query": "What genre does the \"Bestand DVD-Movies - Amerikahaus\" document categorize Mel Gibson’s film *The Bounty* as?",
+  "response": [
+    "doc_22107.txt",
+    "doc_22108.txt",
+    "doc_22109.txt",
+    "doc_22105.txt",
+    "doc_22112.txt"
+  ]
+}

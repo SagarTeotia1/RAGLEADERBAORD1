@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the song “Good” released, and what chart did it top?",
+  "response": [
+    "doc_11425.txt",
+    "doc_20559.txt",
+    "doc_6767.txt",
+    "doc_6382.txt",
+    "doc_6772.txt"
+  ]
+}

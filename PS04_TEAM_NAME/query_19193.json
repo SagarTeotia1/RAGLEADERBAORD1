@@ -1,0 +1,10 @@
+{
+  "query": "What song did John Adams play rhythm guitar on for The Who’s first single?",
+  "response": [
+    "doc_11125.txt",
+    "doc_11128.txt",
+    "doc_11131.txt",
+    "doc_11127.txt",
+    "doc_11124.txt"
+  ]
+}

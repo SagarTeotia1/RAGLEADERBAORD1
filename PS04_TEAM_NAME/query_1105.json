@@ -1,0 +1,10 @@
+{
+  "query": "What museum houses a painting of St. Catherine mentioned in the text?",
+  "response": [
+    "doc_23690.txt",
+    "doc_23681.txt",
+    "doc_23693.txt",
+    "doc_23752.txt",
+    "doc_23683.txt"
+  ]
+}

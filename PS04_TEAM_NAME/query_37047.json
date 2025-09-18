@@ -1,0 +1,10 @@
+{
+  "query": "Is JavaScript’s integer arithmetic exact?",
+  "response": [
+    "doc_21674.txt",
+    "doc_21673.txt",
+    "doc_21676.txt",
+    "doc_21665.txt",
+    "doc_21670.txt"
+  ]
+}

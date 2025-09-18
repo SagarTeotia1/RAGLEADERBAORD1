@@ -1,0 +1,10 @@
+{
+  "query": "In 1987, what did she do in China?",
+  "response": [
+    "doc_1673.txt",
+    "doc_1661.txt",
+    "doc_1046.txt",
+    "doc_1049.txt",
+    "doc_10981.txt"
+  ]
+}

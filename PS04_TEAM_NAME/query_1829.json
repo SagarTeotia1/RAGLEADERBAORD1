@@ -1,0 +1,10 @@
+{
+  "query": "In what city were the Tiananmen Square protests of 1989 primarily located?",
+  "response": [
+    "doc_10988.txt",
+    "doc_1042.txt",
+    "doc_10972.txt",
+    "doc_10979.txt",
+    "doc_10973.txt"
+  ]
+}

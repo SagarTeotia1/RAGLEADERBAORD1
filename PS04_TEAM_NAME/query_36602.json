@@ -1,0 +1,10 @@
+{
+  "query": "What type of merchandise related to Superman has been produced (e.g., ties)?",
+  "response": [
+    "doc_21373.txt",
+    "doc_21364.txt",
+    "doc_8405.txt",
+    "doc_21372.txt",
+    "doc_21363.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific resolutions did the European Parliament adopt regarding draft Commission decisions in 2007?",
+  "response": [
+    "doc_10048.txt",
+    "doc_4576.txt",
+    "doc_8324.txt",
+    "doc_10308.txt",
+    "doc_18908.txt"
+  ]
+}

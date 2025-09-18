@@ -1,0 +1,10 @@
+{
+  "query": "Which institutions are obligated to regularly inform the European Parliament about the development of common foreign and security policy?",
+  "response": [
+    "doc_13305.txt",
+    "doc_13316.txt",
+    "doc_13353.txt",
+    "doc_13243.txt",
+    "doc_13313.txt"
+  ]
+}

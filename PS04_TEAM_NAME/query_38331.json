@@ -1,0 +1,10 @@
+{
+  "query": "What would happen if a flight fails and British Airways pulls out of a deal?",
+  "response": [
+    "doc_6990.txt",
+    "doc_6984.txt",
+    "doc_6996.txt",
+    "doc_6991.txt",
+    "doc_6995.txt"
+  ]
+}

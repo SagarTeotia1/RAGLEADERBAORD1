@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what was Ronald Reagan’s birthplace?",
+  "response": [
+    "doc_3571.txt",
+    "doc_3566.txt",
+    "doc_3567.txt",
+    "doc_3572.txt",
+    "doc_3565.txt"
+  ]
+}

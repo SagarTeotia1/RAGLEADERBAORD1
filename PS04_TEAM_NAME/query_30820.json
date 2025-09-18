@@ -1,0 +1,10 @@
+{
+  "query": "What war was fought between America and Britain?",
+  "response": [
+    "doc_17957.txt",
+    "doc_17961.txt",
+    "doc_4307.txt",
+    "doc_10053.txt",
+    "doc_10054.txt"
+  ]
+}

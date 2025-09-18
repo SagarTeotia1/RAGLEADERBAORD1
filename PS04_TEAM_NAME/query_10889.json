@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of Christina Rossetti’s best-known poem, according to the passage?",
+  "response": [
+    "doc_6300.txt",
+    "doc_6309.txt",
+    "doc_6302.txt",
+    "doc_6307.txt",
+    "doc_6301.txt"
+  ]
+}

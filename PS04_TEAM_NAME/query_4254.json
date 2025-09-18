@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the United States presidential election of 1960 held?",
+  "response": [
+    "doc_22756.txt",
+    "doc_3807.txt",
+    "doc_22757.txt",
+    "doc_22755.txt",
+    "doc_22758.txt"
+  ]
+}

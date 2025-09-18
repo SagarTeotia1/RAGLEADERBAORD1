@@ -1,0 +1,10 @@
+{
+  "query": "What city was Graham Hill from?",
+  "response": [
+    "doc_12816.txt",
+    "doc_24011.txt",
+    "doc_12815.txt",
+    "doc_215.txt",
+    "doc_21390.txt"
+  ]
+}

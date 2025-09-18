@@ -1,0 +1,10 @@
+{
+  "query": "Which producer worked on the album “Animal Boy”?",
+  "response": [
+    "doc_16705.txt",
+    "doc_16703.txt",
+    "doc_1424.txt",
+    "doc_2795.txt",
+    "doc_2782.txt"
+  ]
+}

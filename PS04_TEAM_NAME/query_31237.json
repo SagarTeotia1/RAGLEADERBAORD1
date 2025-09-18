@@ -1,0 +1,10 @@
+{
+  "query": "Who was Icarus’s father in Greek mythology?",
+  "response": [
+    "doc_18200.txt",
+    "doc_18209.txt",
+    "doc_18204.txt",
+    "doc_18205.txt",
+    "doc_18207.txt"
+  ]
+}

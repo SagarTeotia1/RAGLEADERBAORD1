@@ -1,0 +1,10 @@
+{
+  "query": "What is the passage’s stance on the need to reduce violence and achieve a political solution in the Israel-Palestine conflict?",
+  "response": [
+    "doc_1987.txt",
+    "doc_1988.txt",
+    "doc_15138.txt",
+    "doc_16748.txt",
+    "doc_5822.txt"
+  ]
+}

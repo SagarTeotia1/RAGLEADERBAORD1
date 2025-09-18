@@ -1,0 +1,10 @@
+{
+  "query": "What is the central plot of the film “Big Eyes”?",
+  "response": [
+    "doc_21532.txt",
+    "doc_21536.txt",
+    "doc_21533.txt",
+    "doc_21538.txt",
+    "doc_4924.txt"
+  ]
+}

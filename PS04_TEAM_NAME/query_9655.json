@@ -1,0 +1,10 @@
+{
+  "query": "How many percent did the Celtics shoot?",
+  "response": [
+    "doc_18564.txt",
+    "doc_18557.txt",
+    "doc_4366.txt",
+    "doc_18563.txt",
+    "doc_6721.txt"
+  ]
+}

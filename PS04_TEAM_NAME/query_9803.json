@@ -1,0 +1,10 @@
+{
+  "query": "How many times does the string \"IPR00576\" appear in the passage?",
+  "response": [
+    "doc_18057.txt",
+    "doc_22613.txt",
+    "doc_16497.txt",
+    "doc_4116.txt",
+    "doc_17224.txt"
+  ]
+}

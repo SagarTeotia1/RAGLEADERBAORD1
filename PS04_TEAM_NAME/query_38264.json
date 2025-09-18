@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the river crossing attempted by General Burnside at Antietam Creek?",
+  "response": [
+    "doc_197.txt",
+    "doc_206.txt",
+    "doc_195.txt",
+    "doc_191.txt",
+    "doc_194.txt"
+  ]
+}

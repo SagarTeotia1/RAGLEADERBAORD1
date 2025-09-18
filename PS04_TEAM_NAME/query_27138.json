@@ -1,0 +1,10 @@
+{
+  "query": "In what year did James Carville famously recommend the slogan “It’s the economy, stupid!” to Bill Clinton?",
+  "response": [
+    "doc_15746.txt",
+    "doc_15751.txt",
+    "doc_15750.txt",
+    "doc_15747.txt",
+    "doc_15752.txt"
+  ]
+}

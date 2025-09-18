@@ -1,0 +1,10 @@
+{
+  "query": "What was Sir Joshua Reynolds’s role in the production of engravings related to Shakespeare’s works?",
+  "response": [
+    "doc_20408.txt",
+    "doc_20418.txt",
+    "doc_20411.txt",
+    "doc_20417.txt",
+    "doc_20415.txt"
+  ]
+}

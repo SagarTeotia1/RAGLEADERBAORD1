@@ -1,0 +1,10 @@
+{
+  "query": "What King of Prussia did Beethoven dedicate his Ninth Symphony to?",
+  "response": [
+    "doc_14564.txt",
+    "doc_14557.txt",
+    "doc_14558.txt",
+    "doc_14556.txt",
+    "doc_14562.txt"
+  ]
+}

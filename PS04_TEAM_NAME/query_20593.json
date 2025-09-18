@@ -1,0 +1,10 @@
+{
+  "query": "With whom did Isaac Newton famously feud professionally?",
+  "response": [
+    "doc_21071.txt",
+    "doc_21072.txt",
+    "doc_21060.txt",
+    "doc_21075.txt",
+    "doc_21068.txt"
+  ]
+}

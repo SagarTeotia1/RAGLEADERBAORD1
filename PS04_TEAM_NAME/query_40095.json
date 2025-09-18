@@ -1,0 +1,10 @@
+{
+  "query": "Where does the play “Romeo and Juliet” “lay its scene”?",
+  "response": [
+    "doc_23473.txt",
+    "doc_23472.txt",
+    "doc_8894.txt",
+    "doc_19427.txt",
+    "doc_19435.txt"
+  ]
+}

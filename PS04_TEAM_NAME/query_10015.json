@@ -1,0 +1,10 @@
+{
+  "query": "What type of food did the mother in the Dirt Candy article primarily cook?",
+  "response": [
+    "doc_5806.txt",
+    "doc_8913.txt",
+    "doc_7087.txt",
+    "doc_7080.txt",
+    "doc_8915.txt"
+  ]
+}

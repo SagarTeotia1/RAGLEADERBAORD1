@@ -1,0 +1,10 @@
+{
+  "query": "What kind of show was *The Beverly Hillbillies* described as?",
+  "response": [
+    "doc_17183.txt",
+    "doc_17179.txt",
+    "doc_17176.txt",
+    "doc_17178.txt",
+    "doc_17181.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Name two other works published by Daniel Defoe, according to the passage.",
+  "response": [
+    "doc_17762.txt",
+    "doc_17757.txt",
+    "doc_17769.txt",
+    "doc_17759.txt",
+    "doc_17765.txt"
+  ]
+}

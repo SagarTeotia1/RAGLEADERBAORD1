@@ -1,0 +1,10 @@
+{
+  "query": "At which two golf courses do players compete during the Florida State Golf Association’s Boys’ Junior Championship?",
+  "response": [
+    "doc_19640.txt",
+    "doc_19633.txt",
+    "doc_3303.txt",
+    "doc_22792.txt",
+    "doc_3287.txt"
+  ]
+}

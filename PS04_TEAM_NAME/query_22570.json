@@ -1,0 +1,10 @@
+{
+  "query": "For how many years did Joe Greene play professionally?",
+  "response": [
+    "doc_12993.txt",
+    "doc_12987.txt",
+    "doc_12988.txt",
+    "doc_12995.txt",
+    "doc_12994.txt"
+  ]
+}

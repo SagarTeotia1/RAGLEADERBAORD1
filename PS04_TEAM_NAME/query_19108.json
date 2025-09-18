@@ -1,0 +1,10 @@
+{
+  "query": "What hospital was the site of Christiaan Barnard’s first heart transplants?",
+  "response": [
+    "doc_11096.txt",
+    "doc_11084.txt",
+    "doc_11085.txt",
+    "doc_11083.txt",
+    "doc_11087.txt"
+  ]
+}

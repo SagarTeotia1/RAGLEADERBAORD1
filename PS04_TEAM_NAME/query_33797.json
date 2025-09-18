@@ -1,0 +1,10 @@
+{
+  "query": "Who gave Fremont his name?",
+  "response": [
+    "doc_19675.txt",
+    "doc_19676.txt",
+    "doc_19674.txt",
+    "doc_19672.txt",
+    "doc_19673.txt"
+  ]
+}

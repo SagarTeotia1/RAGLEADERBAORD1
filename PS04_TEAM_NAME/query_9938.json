@@ -1,0 +1,10 @@
+{
+  "query": "Which organization presented awards in New York, including the Edgar Allan Poe Award?",
+  "response": [
+    "doc_5758.txt",
+    "doc_5766.txt",
+    "doc_5769.txt",
+    "doc_5774.txt",
+    "doc_5760.txt"
+  ]
+}

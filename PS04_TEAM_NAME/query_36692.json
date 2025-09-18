@@ -1,0 +1,10 @@
+{
+  "query": "Why does the EU impose an import duty on bamboo furniture, despite the absence of a duty on hardwood furniture?",
+  "response": [
+    "doc_21428.txt",
+    "doc_11870.txt",
+    "doc_21567.txt",
+    "doc_20347.txt",
+    "doc_18442.txt"
+  ]
+}

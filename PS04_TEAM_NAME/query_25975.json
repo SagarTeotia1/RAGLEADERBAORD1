@@ -1,0 +1,10 @@
+{
+  "query": "At what age did William Shatner celebrate his 81st birthday in 2012?",
+  "response": [
+    "doc_15122.txt",
+    "doc_15116.txt",
+    "doc_15110.txt",
+    "doc_15119.txt",
+    "doc_15112.txt"
+  ]
+}

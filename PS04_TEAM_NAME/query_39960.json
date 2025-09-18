@@ -1,0 +1,10 @@
+{
+  "query": "Who provided interviews about Anne Frank’s last months in the documentary “Laatste Zeven Maanden van Anne Frank”?",
+  "response": [
+    "doc_4352.txt",
+    "doc_20591.txt",
+    "doc_4351.txt",
+    "doc_4345.txt",
+    "doc_4349.txt"
+  ]
+}

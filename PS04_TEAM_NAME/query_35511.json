@@ -1,0 +1,10 @@
+{
+  "query": "What action did President Reagan order in April 1986, involving air raids against Libya?",
+  "response": [
+    "doc_20672.txt",
+    "doc_20675.txt",
+    "doc_20676.txt",
+    "doc_20678.txt",
+    "doc_20683.txt"
+  ]
+}

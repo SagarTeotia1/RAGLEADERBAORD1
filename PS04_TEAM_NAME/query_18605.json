@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what color is “Candlelight” and what are its undertones?",
+  "response": [
+    "doc_1117.txt",
+    "doc_10646.txt",
+    "doc_10812.txt",
+    "doc_10806.txt",
+    "doc_1112.txt"
+  ]
+}

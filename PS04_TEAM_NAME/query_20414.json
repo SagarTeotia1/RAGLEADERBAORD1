@@ -1,0 +1,10 @@
+{
+  "query": "According to the Reddit post, what factors contributed to Pokémon’s greater popularity compared to Digimon?",
+  "response": [
+    "doc_11777.txt",
+    "doc_11779.txt",
+    "doc_11776.txt",
+    "doc_11766.txt",
+    "doc_11763.txt"
+  ]
+}

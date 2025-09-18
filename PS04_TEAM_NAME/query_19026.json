@@ -1,0 +1,10 @@
+{
+  "query": "Besides the town itself, where is the Esker Hills golf club located?",
+  "response": [
+    "doc_3186.txt",
+    "doc_8440.txt",
+    "doc_3616.txt",
+    "doc_8438.txt",
+    "doc_8441.txt"
+  ]
+}

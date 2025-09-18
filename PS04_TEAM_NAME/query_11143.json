@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate size of the creatures Akane and Toby are fighting?",
+  "response": [
+    "doc_6445.txt",
+    "doc_6442.txt",
+    "doc_6453.txt",
+    "doc_6451.txt",
+    "doc_6441.txt"
+  ]
+}

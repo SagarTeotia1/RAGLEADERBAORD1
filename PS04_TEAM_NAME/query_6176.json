@@ -1,0 +1,10 @@
+{
+  "query": "What specific actions did Parliament recommend the Romanian government take regarding corruption?",
+  "response": [
+    "doc_3588.txt",
+    "doc_4659.txt",
+    "doc_4660.txt",
+    "doc_3589.txt",
+    "doc_15250.txt"
+  ]
+}

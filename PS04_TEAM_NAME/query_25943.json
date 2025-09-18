@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was the Buffalo society described as?",
+  "response": [
+    "doc_23391.txt",
+    "doc_23385.txt",
+    "doc_23381.txt",
+    "doc_23382.txt",
+    "doc_7518.txt"
+  ]
+}

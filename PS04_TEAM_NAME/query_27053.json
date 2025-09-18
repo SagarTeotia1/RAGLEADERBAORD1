@@ -1,0 +1,10 @@
+{
+  "query": "What was Randy’s focus in his personal life?",
+  "response": [
+    "doc_18634.txt",
+    "doc_18629.txt",
+    "doc_18633.txt",
+    "doc_18631.txt",
+    "doc_18635.txt"
+  ]
+}

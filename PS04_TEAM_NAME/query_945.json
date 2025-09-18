@@ -1,0 +1,10 @@
+{
+  "query": "What was Booker T. Washington’s mother’s first name?",
+  "response": [
+    "doc_529.txt",
+    "doc_521.txt",
+    "doc_522.txt",
+    "doc_520.txt",
+    "doc_523.txt"
+  ]
+}

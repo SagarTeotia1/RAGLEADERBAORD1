@@ -1,0 +1,10 @@
+{
+  "query": "What is the significance of the statues found on Easter Island?",
+  "response": [
+    "doc_2244.txt",
+    "doc_2250.txt",
+    "doc_2245.txt",
+    "doc_2238.txt",
+    "doc_2246.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which artists contributed artwork to the Liverpool 08 Collection?",
+  "response": [
+    "doc_21512.txt",
+    "doc_21506.txt",
+    "doc_353.txt",
+    "doc_3691.txt",
+    "doc_4042.txt"
+  ]
+}

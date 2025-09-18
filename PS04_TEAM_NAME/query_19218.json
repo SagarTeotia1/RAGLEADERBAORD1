@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was a key characteristic of the demo versions of “My Generation” recorded by The Who?",
+  "response": [
+    "doc_11126.txt",
+    "doc_11127.txt",
+    "doc_11131.txt",
+    "doc_11125.txt",
+    "doc_11123.txt"
+  ]
+}

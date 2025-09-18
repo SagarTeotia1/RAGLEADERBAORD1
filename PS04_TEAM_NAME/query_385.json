@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many casualties occurred at the Battle of Antietam, and in what location did it take place?",
+  "response": [
+    "doc_190.txt",
+    "doc_194.txt",
+    "doc_202.txt",
+    "doc_206.txt",
+    "doc_195.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of performer was Mr. Ruby?",
+  "response": [
+    "doc_18858.txt",
+    "doc_18951.txt",
+    "doc_18857.txt",
+    "doc_18861.txt",
+    "doc_18862.txt"
+  ]
+}

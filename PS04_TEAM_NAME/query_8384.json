@@ -1,0 +1,10 @@
+{
+  "query": "What role does the government play in disaster relief, specifically referencing Hurricane Katrina?",
+  "response": [
+    "doc_4849.txt",
+    "doc_4851.txt",
+    "doc_4850.txt",
+    "doc_10710.txt",
+    "doc_10712.txt"
+  ]
+}

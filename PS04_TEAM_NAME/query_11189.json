@@ -1,0 +1,10 @@
+{
+  "query": "What report was referenced regarding the impact of Bahrain’s crackdown on healthcare services?",
+  "response": [
+    "doc_6489.txt",
+    "doc_6488.txt",
+    "doc_9922.txt",
+    "doc_6490.txt",
+    "doc_6492.txt"
+  ]
+}

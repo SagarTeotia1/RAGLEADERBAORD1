@@ -1,0 +1,10 @@
+{
+  "query": "What is mentioned about the knights and their seating arrangement at the Round Table?",
+  "response": [
+    "doc_1834.txt",
+    "doc_1833.txt",
+    "doc_1841.txt",
+    "doc_1835.txt",
+    "doc_1842.txt"
+  ]
+}

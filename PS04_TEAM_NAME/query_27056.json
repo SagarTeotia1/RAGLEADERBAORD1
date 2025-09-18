@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided snippets, what is the name of the first major work of English literature?",
+  "response": [
+    "doc_14712.txt",
+    "doc_14698.txt",
+    "doc_8729.txt",
+    "doc_1850.txt",
+    "doc_8259.txt"
+  ]
+}

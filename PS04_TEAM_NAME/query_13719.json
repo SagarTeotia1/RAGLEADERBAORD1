@@ -1,0 +1,10 @@
+{
+  "query": "What college did Robert Loggia attend, and in what year did he graduate?",
+  "response": [
+    "doc_7990.txt",
+    "doc_7991.txt",
+    "doc_8982.txt",
+    "doc_8985.txt",
+    "doc_22105.txt"
+  ]
+}

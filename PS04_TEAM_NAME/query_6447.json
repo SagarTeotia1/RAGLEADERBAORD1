@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the fictional town that Stephen King often uses as a setting?",
+  "response": [
+    "doc_3711.txt",
+    "doc_3713.txt",
+    "doc_3723.txt",
+    "doc_3725.txt",
+    "doc_3715.txt"
+  ]
+}

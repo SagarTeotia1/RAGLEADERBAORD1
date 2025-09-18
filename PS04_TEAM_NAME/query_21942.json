@@ -1,0 +1,10 @@
+{
+  "query": "Is there a response from the Commission to the drugs policy in the Czech Republic?",
+  "response": [
+    "doc_12649.txt",
+    "doc_6653.txt",
+    "doc_16441.txt",
+    "doc_17841.txt",
+    "doc_3890.txt"
+  ]
+}

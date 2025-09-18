@@ -1,0 +1,10 @@
+{
+  "query": "What does Steve Jobs consider to be a “corrosive piece of technology”?",
+  "response": [
+    "doc_9440.txt",
+    "doc_21420.txt",
+    "doc_8705.txt",
+    "doc_4831.txt",
+    "doc_7382.txt"
+  ]
+}

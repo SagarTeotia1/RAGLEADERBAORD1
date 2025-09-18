@@ -1,0 +1,10 @@
+{
+  "query": "How did Ted Williams’s father influence his career path, based on the provided text?",
+  "response": [
+    "doc_23048.txt",
+    "doc_2805.txt",
+    "doc_2813.txt",
+    "doc_2814.txt",
+    "doc_2807.txt"
+  ]
+}

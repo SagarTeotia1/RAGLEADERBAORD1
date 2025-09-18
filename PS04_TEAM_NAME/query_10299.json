@@ -1,0 +1,10 @@
+{
+  "query": "What position did Newt Gingrich hold during the nineties?",
+  "response": [
+    "doc_1926.txt",
+    "doc_1925.txt",
+    "doc_1934.txt",
+    "doc_5972.txt",
+    "doc_5971.txt"
+  ]
+}

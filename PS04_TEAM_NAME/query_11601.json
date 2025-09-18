@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “A Turtle’s Tale: Sammy’s Adventures” released?",
+  "response": [
+    "doc_6752.txt",
+    "doc_6751.txt",
+    "doc_12721.txt",
+    "doc_20436.txt",
+    "doc_8276.txt"
+  ]
+}

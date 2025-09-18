@@ -1,0 +1,10 @@
+{
+  "query": "What is Dante doing for Ari?",
+  "response": [
+    "doc_6260.txt",
+    "doc_14825.txt",
+    "doc_11504.txt",
+    "doc_4198.txt",
+    "doc_3117.txt"
+  ]
+}

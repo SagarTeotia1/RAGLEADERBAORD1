@@ -1,0 +1,10 @@
+{
+  "query": "What specific action is being called for at the Dublin EU-US Summit regarding terrorism?",
+  "response": [
+    "doc_15132.txt",
+    "doc_19901.txt",
+    "doc_19900.txt",
+    "doc_19899.txt",
+    "doc_22332.txt"
+  ]
+}

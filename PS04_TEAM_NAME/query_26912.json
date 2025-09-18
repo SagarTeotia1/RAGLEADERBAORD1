@@ -1,0 +1,10 @@
+{
+  "query": "What types of jobs are being advertised in Los Angeles?",
+  "response": [
+    "doc_15629.txt",
+    "doc_10513.txt",
+    "doc_8058.txt",
+    "doc_10507.txt",
+    "doc_8052.txt"
+  ]
+}

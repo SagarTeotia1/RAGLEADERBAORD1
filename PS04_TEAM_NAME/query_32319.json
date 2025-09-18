@@ -1,0 +1,10 @@
+{
+  "query": "What was Steven's favorite sitcom?",
+  "response": [
+    "doc_480.txt",
+    "doc_12928.txt",
+    "doc_4459.txt",
+    "doc_18841.txt",
+    "doc_5602.txt"
+  ]
+}

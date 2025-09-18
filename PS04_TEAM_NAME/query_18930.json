@@ -1,0 +1,10 @@
+{
+  "query": "What was the general sentiment of the people gathered at Tiananmen Square regarding the call for reform?",
+  "response": [
+    "doc_10974.txt",
+    "doc_10980.txt",
+    "doc_10984.txt",
+    "doc_10977.txt",
+    "doc_10976.txt"
+  ]
+}

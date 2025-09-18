@@ -1,0 +1,10 @@
+{
+  "query": "Which radio station is licensed to Iowa State University in Ames?",
+  "response": [
+    "doc_1153.txt",
+    "doc_8364.txt",
+    "doc_21423.txt",
+    "doc_24248.txt",
+    "doc_24249.txt"
+  ]
+}

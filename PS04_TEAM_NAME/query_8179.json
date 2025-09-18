@@ -1,0 +1,10 @@
+{
+  "query": "Which album was released posthumously following Chinx’s death?",
+  "response": [
+    "doc_4736.txt",
+    "doc_4737.txt",
+    "doc_4735.txt",
+    "doc_7537.txt",
+    "doc_15009.txt"
+  ]
+}

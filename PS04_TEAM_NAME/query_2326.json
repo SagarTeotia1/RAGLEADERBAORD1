@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked articles, what was a significant challenge faced during a hike in Tanzania?",
+  "response": [
+    "doc_2277.txt",
+    "doc_2278.txt",
+    "doc_2273.txt",
+    "doc_2279.txt",
+    "doc_1383.txt"
+  ]
+}

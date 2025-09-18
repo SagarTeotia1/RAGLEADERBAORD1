@@ -1,0 +1,10 @@
+{
+  "query": "For what award did Spencer Tracy receive an Academy Award for, specifically in his second year?",
+  "response": [
+    "doc_16188.txt",
+    "doc_16189.txt",
+    "doc_16186.txt",
+    "doc_16172.txt",
+    "doc_16171.txt"
+  ]
+}

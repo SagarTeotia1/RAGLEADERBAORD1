@@ -1,0 +1,10 @@
+{
+  "query": "What was a key ruling made by the Wisconsin Supreme Court, as described in one of the articles?",
+  "response": [
+    "doc_5980.txt",
+    "doc_4208.txt",
+    "doc_4216.txt",
+    "doc_9797.txt",
+    "doc_4203.txt"
+  ]
+}

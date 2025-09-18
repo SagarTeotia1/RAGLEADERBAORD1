@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what type of drama is Gilmore Girls described as?",
+  "response": [
+    "doc_7189.txt",
+    "doc_7188.txt",
+    "doc_7192.txt",
+    "doc_7194.txt",
+    "doc_7179.txt"
+  ]
+}

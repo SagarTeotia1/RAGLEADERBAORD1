@@ -1,0 +1,10 @@
+{
+  "query": "What was Kathy Bates’ award for her performance in *Misery*?",
+  "response": [
+    "doc_22745.txt",
+    "doc_22744.txt",
+    "doc_22750.txt",
+    "doc_22747.txt",
+    "doc_22749.txt"
+  ]
+}

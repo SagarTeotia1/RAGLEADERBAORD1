@@ -1,0 +1,10 @@
+{
+  "query": "According to the Hockey-Reference.com website, what were Brett Hull’s and Dave Andreychuk’s point totals in the 1992-93 NHL season?",
+  "response": [
+    "doc_15538.txt",
+    "doc_15542.txt",
+    "doc_15537.txt",
+    "doc_15541.txt",
+    "doc_15540.txt"
+  ]
+}

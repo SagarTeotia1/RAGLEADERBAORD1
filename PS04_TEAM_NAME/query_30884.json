@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred at the commencement of the last century, according to Nelson?",
+  "response": [
+    "doc_18621.txt",
+    "doc_17981.txt",
+    "doc_17987.txt",
+    "doc_7520.txt",
+    "doc_17985.txt"
+  ]
+}

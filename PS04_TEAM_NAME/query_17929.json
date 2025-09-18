@@ -1,0 +1,10 @@
+{
+  "query": "How many Czechoslovak league titles did Dukla Prague win?",
+  "response": [
+    "doc_16210.txt",
+    "doc_16211.txt",
+    "doc_16212.txt",
+    "doc_16208.txt",
+    "doc_16209.txt"
+  ]
+}

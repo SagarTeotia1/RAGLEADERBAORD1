@@ -1,0 +1,10 @@
+{
+  "query": "What was the European Parliament's stance on the death penalty between 2006 and 2008, as evidenced by parliamentary resolutions and votes?",
+  "response": [
+    "doc_14901.txt",
+    "doc_5644.txt",
+    "doc_22392.txt",
+    "doc_6343.txt",
+    "doc_5646.txt"
+  ]
+}

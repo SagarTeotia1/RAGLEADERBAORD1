@@ -1,0 +1,10 @@
+{
+  "query": "Which films inspired Marshall’s concept for “Doomsday”?",
+  "response": [
+    "doc_184.txt",
+    "doc_185.txt",
+    "doc_21447.txt",
+    "doc_21446.txt",
+    "doc_4874.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Rubn Dario’s full name?",
+  "response": [
+    "doc_14500.txt",
+    "doc_14510.txt",
+    "doc_14507.txt",
+    "doc_14506.txt",
+    "doc_14502.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Within what framework does the Commission engage in discussions about human rights issues?",
+  "response": [
+    "doc_16992.txt",
+    "doc_13354.txt",
+    "doc_5368.txt",
+    "doc_13374.txt",
+    "doc_13361.txt"
+  ]
+}

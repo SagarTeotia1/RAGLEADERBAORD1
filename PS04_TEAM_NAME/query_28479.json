@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was John Wayne’s image like in the early part of his career?",
+  "response": [
+    "doc_23291.txt",
+    "doc_23288.txt",
+    "doc_23278.txt",
+    "doc_23284.txt",
+    "doc_23289.txt"
+  ]
+}

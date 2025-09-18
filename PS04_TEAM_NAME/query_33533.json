@@ -1,0 +1,10 @@
+{
+  "query": "What was Franklin D. Roosevelt’s cause of death?",
+  "response": [
+    "doc_19549.txt",
+    "doc_19541.txt",
+    "doc_12518.txt",
+    "doc_12531.txt",
+    "doc_12519.txt"
+  ]
+}

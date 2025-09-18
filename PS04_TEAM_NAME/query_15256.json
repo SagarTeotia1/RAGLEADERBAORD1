@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate population density of Aysén, Chile, according to one of the linked articles?",
+  "response": [
+    "doc_8846.txt",
+    "doc_8839.txt",
+    "doc_8848.txt",
+    "doc_8847.txt",
+    "doc_8840.txt"
+  ]
+}

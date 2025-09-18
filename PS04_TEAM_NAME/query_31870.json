@@ -1,0 +1,10 @@
+{
+  "query": "What award did Clarissa Pinkola Estés receive, and from which organization?",
+  "response": [
+    "doc_12814.txt",
+    "doc_5759.txt",
+    "doc_5774.txt",
+    "doc_5770.txt",
+    "doc_5769.txt"
+  ]
+}

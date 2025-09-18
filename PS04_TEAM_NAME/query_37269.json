@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Data Protection Supervisor’s role in relation to this Directive?",
+  "response": [
+    "doc_23887.txt",
+    "doc_21821.txt",
+    "doc_21812.txt",
+    "doc_21813.txt",
+    "doc_17468.txt"
+  ]
+}

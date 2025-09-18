@@ -1,0 +1,10 @@
+{
+  "query": "Who hosted the show featuring bloopers, alongside Ed McMahon?",
+  "response": [
+    "doc_10539.txt",
+    "doc_10546.txt",
+    "doc_10538.txt",
+    "doc_10553.txt",
+    "doc_5443.txt"
+  ]
+}

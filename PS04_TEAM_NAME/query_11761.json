@@ -1,0 +1,10 @@
+{
+  "query": "Where was Truman Capote born?",
+  "response": [
+    "doc_3025.txt",
+    "doc_3036.txt",
+    "doc_3040.txt",
+    "doc_3026.txt",
+    "doc_3029.txt"
+  ]
+}

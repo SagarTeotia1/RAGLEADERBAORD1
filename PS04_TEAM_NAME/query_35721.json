@@ -1,0 +1,10 @@
+{
+  "query": "What Council meeting established the rules and principles concerning Member State control of the Commission’s implementing powers?",
+  "response": [
+    "doc_20769.txt",
+    "doc_23467.txt",
+    "doc_20816.txt",
+    "doc_18908.txt",
+    "doc_8324.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What caused the recent deaths of thousands of fish in Lake Koronia?",
+  "response": [
+    "doc_17441.txt",
+    "doc_1722.txt",
+    "doc_19784.txt",
+    "doc_19793.txt",
+    "doc_19792.txt"
+  ]
+}

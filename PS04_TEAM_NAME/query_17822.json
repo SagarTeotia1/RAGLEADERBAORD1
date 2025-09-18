@@ -1,0 +1,10 @@
+{
+  "query": "What type of data is used to determine the grounding line and ice shelf mask for Antarctica?",
+  "response": [
+    "doc_10333.txt",
+    "doc_10322.txt",
+    "doc_10334.txt",
+    "doc_10316.txt",
+    "doc_10330.txt"
+  ]
+}

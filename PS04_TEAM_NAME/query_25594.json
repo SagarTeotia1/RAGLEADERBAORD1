@@ -1,0 +1,10 @@
+{
+  "query": "Which Commission communication from 1999 addressed the framework for financial markets?",
+  "response": [
+    "doc_18302.txt",
+    "doc_18310.txt",
+    "doc_18307.txt",
+    "doc_5473.txt",
+    "doc_13349.txt"
+  ]
+}

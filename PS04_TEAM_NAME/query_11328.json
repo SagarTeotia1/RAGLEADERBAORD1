@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the dog featured in Harlan Ellison’s *A Boy and His Dog*?",
+  "response": [
+    "doc_23775.txt",
+    "doc_6573.txt",
+    "doc_6566.txt",
+    "doc_23773.txt",
+    "doc_23778.txt"
+  ]
+}

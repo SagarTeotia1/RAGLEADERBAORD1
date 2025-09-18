@@ -1,0 +1,10 @@
+{
+  "query": "What type of blankets did the Bishops begin producing in 1909?",
+  "response": [
+    "doc_660.txt",
+    "doc_662.txt",
+    "doc_666.txt",
+    "doc_677.txt",
+    "doc_661.txt"
+  ]
+}

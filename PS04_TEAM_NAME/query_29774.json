@@ -1,0 +1,10 @@
+{
+  "query": "What was the third Attorney General of the Washington appointed?",
+  "response": [
+    "doc_17289.txt",
+    "doc_17283.txt",
+    "doc_17286.txt",
+    "doc_17284.txt",
+    "doc_17293.txt"
+  ]
+}

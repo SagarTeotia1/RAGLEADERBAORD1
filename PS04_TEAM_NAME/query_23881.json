@@ -1,0 +1,10 @@
+{
+  "query": "Who co-wrote the song “Do It Our Way (Play)”?",
+  "response": [
+    "doc_20559.txt",
+    "doc_20560.txt",
+    "doc_20558.txt",
+    "doc_20561.txt",
+    "doc_19993.txt"
+  ]
+}

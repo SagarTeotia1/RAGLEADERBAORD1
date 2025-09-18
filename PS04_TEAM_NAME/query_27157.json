@@ -1,0 +1,10 @@
+{
+  "query": "What detail was noted about a man in Geneva during January 1944?",
+  "response": [
+    "doc_12526.txt",
+    "doc_15332.txt",
+    "doc_12535.txt",
+    "doc_9907.txt",
+    "doc_12530.txt"
+  ]
+}

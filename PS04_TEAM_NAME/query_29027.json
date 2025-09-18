@@ -1,0 +1,10 @@
+{
+  "query": "What is Triceratops known for having?",
+  "response": [
+    "doc_16915.txt",
+    "doc_16917.txt",
+    "doc_16919.txt",
+    "doc_16921.txt",
+    "doc_16916.txt"
+  ]
+}

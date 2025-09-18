@@ -1,0 +1,10 @@
+{
+  "query": "What type of work did W. M. Thackeray produce?",
+  "response": [
+    "doc_1451.txt",
+    "doc_1457.txt",
+    "doc_1460.txt",
+    "doc_1458.txt",
+    "doc_1444.txt"
+  ]
+}

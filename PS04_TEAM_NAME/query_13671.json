@@ -1,0 +1,10 @@
+{
+  "query": "What routes are the vessels operated by the “Flotta sarda” currently serving?",
+  "response": [
+    "doc_7963.txt",
+    "doc_14198.txt",
+    "doc_14192.txt",
+    "doc_14194.txt",
+    "doc_14195.txt"
+  ]
+}

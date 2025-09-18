@@ -1,0 +1,10 @@
+{
+  "query": "What is The Salvation Army’s Music Ministry doing?",
+  "response": [
+    "doc_20046.txt",
+    "doc_12402.txt",
+    "doc_17104.txt",
+    "doc_12401.txt",
+    "doc_7663.txt"
+  ]
+}

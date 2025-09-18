@@ -1,0 +1,10 @@
+{
+  "query": "Which Grammy Award did Captain & Tennille receive for “Do That To Me One More Time”?",
+  "response": [
+    "doc_20561.txt",
+    "doc_20559.txt",
+    "doc_20566.txt",
+    "doc_20558.txt",
+    "doc_20560.txt"
+  ]
+}

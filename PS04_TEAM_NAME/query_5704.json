@@ -1,0 +1,10 @@
+{
+  "query": "Before working at CalArts, where did Ehn teach theater programs?",
+  "response": [
+    "doc_3313.txt",
+    "doc_7989.txt",
+    "doc_7985.txt",
+    "doc_7988.txt",
+    "doc_7994.txt"
+  ]
+}

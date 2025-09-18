@@ -1,0 +1,10 @@
+{
+  "query": "What date did Gene Tunney defeat Jack Dempsey in a heavyweight boxing match?",
+  "response": [
+    "doc_7232.txt",
+    "doc_7222.txt",
+    "doc_7224.txt",
+    "doc_7234.txt",
+    "doc_7230.txt"
+  ]
+}

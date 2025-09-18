@@ -1,0 +1,10 @@
+{
+  "query": "What military award was John T. Eversole posthumously recognized with?",
+  "response": [
+    "doc_15825.txt",
+    "doc_13037.txt",
+    "doc_21650.txt",
+    "doc_15826.txt",
+    "doc_15824.txt"
+  ]
+}

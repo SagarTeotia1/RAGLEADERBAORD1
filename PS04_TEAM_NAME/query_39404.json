@@ -1,0 +1,10 @@
+{
+  "query": "Which baseball player is described as the first three-time Cy Young winner and the only one in baseball history?",
+  "response": [
+    "doc_23061.txt",
+    "doc_12445.txt",
+    "doc_2351.txt",
+    "doc_359.txt",
+    "doc_12446.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What kind of establishment is described as specializing in supplying City wine lovers?",
+  "response": [
+    "doc_22585.txt",
+    "doc_22587.txt",
+    "doc_21996.txt",
+    "doc_2216.txt",
+    "doc_22588.txt"
+  ]
+}

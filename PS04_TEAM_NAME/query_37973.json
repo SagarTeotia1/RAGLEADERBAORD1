@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “Morte Darthur” finished, according to the tradition?",
+  "response": [
+    "doc_22245.txt",
+    "doc_22246.txt",
+    "doc_22249.txt",
+    "doc_22252.txt",
+    "doc_22247.txt"
+  ]
+}

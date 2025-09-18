@@ -1,0 +1,10 @@
+{
+  "query": "How much of the planet is represented by the “CET” area, as mentioned in the “Australian silliness and July temperature records” article?",
+  "response": [
+    "doc_10326.txt",
+    "doc_2589.txt",
+    "doc_2592.txt",
+    "doc_2591.txt",
+    "doc_11011.txt"
+  ]
+}

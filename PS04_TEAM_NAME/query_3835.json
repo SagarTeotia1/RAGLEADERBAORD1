@@ -1,0 +1,10 @@
+{
+  "query": "What metropolitan area is anchored by the principal cities of Burlington, South Burlington, St. Albans, and Winooski?",
+  "response": [
+    "doc_2258.txt",
+    "doc_3186.txt",
+    "doc_7954.txt",
+    "doc_7953.txt",
+    "doc_7959.txt"
+  ]
+}

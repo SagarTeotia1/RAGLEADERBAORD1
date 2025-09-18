@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what was the reason for choosing the letter “S” as a middle name?",
+  "response": [
+    "doc_2640.txt",
+    "doc_2638.txt",
+    "doc_2636.txt",
+    "doc_2639.txt",
+    "doc_2643.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of one of the articles referencing Josephine’s birthplace?",
+  "response": [
+    "doc_8372.txt",
+    "doc_8367.txt",
+    "doc_8370.txt",
+    "doc_8368.txt",
+    "doc_8365.txt"
+  ]
+}

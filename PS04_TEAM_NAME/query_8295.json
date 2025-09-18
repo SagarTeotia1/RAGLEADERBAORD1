@@ -1,0 +1,10 @@
+{
+  "query": "What roles did Mehta hold at HSBC Finance Corporation between April 2005 and February 2007?",
+  "response": [
+    "doc_273.txt",
+    "doc_3672.txt",
+    "doc_3671.txt",
+    "doc_3673.txt",
+    "doc_277.txt"
+  ]
+}

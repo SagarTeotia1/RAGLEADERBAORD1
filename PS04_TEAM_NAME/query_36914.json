@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a key difference between Old World monkeys and New World monkeys?",
+  "response": [
+    "doc_21577.txt",
+    "doc_21585.txt",
+    "doc_21586.txt",
+    "doc_21584.txt",
+    "doc_21582.txt"
+  ]
+}

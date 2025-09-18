@@ -1,0 +1,10 @@
+{
+  "query": "What is the range of road fatalities per million inhabitants per year observed in the best and worst performing Member States, as stated in the passage?",
+  "response": [
+    "doc_21797.txt",
+    "doc_21791.txt",
+    "doc_8446.txt",
+    "doc_21796.txt",
+    "doc_6486.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What event will President Pöttering open on Thursday?",
+  "response": [
+    "doc_2050.txt",
+    "doc_2051.txt",
+    "doc_2058.txt",
+    "doc_2292.txt",
+    "doc_8028.txt"
+  ]
+}

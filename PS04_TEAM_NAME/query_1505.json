@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, where did Coronado’s men initially find the native army?",
+  "response": [
+    "doc_858.txt",
+    "doc_20377.txt",
+    "doc_20369.txt",
+    "doc_20371.txt",
+    "doc_857.txt"
+  ]
+}

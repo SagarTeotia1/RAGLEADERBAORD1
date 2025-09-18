@@ -1,0 +1,10 @@
+{
+  "query": "Where have some EU vessels relocated their fishing activities?",
+  "response": [
+    "doc_13109.txt",
+    "doc_12077.txt",
+    "doc_7434.txt",
+    "doc_24110.txt",
+    "doc_12112.txt"
+  ]
+}

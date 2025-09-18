@@ -1,0 +1,10 @@
+{
+  "query": "Besides J.S. Bach, what type of music does Rennert specialize in performing?",
+  "response": [
+    "doc_18405.txt",
+    "doc_20425.txt",
+    "doc_13807.txt",
+    "doc_22032.txt",
+    "doc_20427.txt"
+  ]
+}

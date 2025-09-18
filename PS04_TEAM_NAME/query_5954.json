@@ -1,0 +1,10 @@
+{
+  "query": "What type of transportation is mentioned as being used to cross the Mersey River?",
+  "response": [
+    "doc_3489.txt",
+    "doc_3492.txt",
+    "doc_3491.txt",
+    "doc_3486.txt",
+    "doc_3488.txt"
+  ]
+}

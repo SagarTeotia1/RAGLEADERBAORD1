@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the PGR contribution in terms of ice mass loss?",
+  "response": [
+    "doc_10329.txt",
+    "doc_10328.txt",
+    "doc_10333.txt",
+    "doc_10330.txt",
+    "doc_10318.txt"
+  ]
+}

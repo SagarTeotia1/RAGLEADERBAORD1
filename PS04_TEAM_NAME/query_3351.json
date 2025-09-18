@@ -1,0 +1,10 @@
+{
+  "query": "How many times has Cornell University played against a team ranked as the No. 1-ranked team this season?",
+  "response": [
+    "doc_24251.txt",
+    "doc_6776.txt",
+    "doc_24250.txt",
+    "doc_24247.txt",
+    "doc_24232.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was observed on Pluto during a “moonlight stroll” according to the NASA passage?",
+  "response": [
+    "doc_16077.txt",
+    "doc_16076.txt",
+    "doc_16085.txt",
+    "doc_16080.txt",
+    "doc_16079.txt"
+  ]
+}

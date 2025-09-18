@@ -1,0 +1,10 @@
+{
+  "query": "How many episodes aired in the series “ER”?",
+  "response": [
+    "doc_5053.txt",
+    "doc_5054.txt",
+    "doc_5072.txt",
+    "doc_3738.txt",
+    "doc_3745.txt"
+  ]
+}

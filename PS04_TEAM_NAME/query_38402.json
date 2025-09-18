@@ -1,0 +1,10 @@
+{
+  "query": "Which literary critic coined the term \"School of Resentment\"?",
+  "response": [
+    "doc_13668.txt",
+    "doc_14083.txt",
+    "doc_14082.txt",
+    "doc_14079.txt",
+    "doc_13667.txt"
+  ]
+}

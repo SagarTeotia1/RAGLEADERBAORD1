@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the character Charles Foster Kane in *Citizen Kane*?",
+  "response": [
+    "doc_4912.txt",
+    "doc_4922.txt",
+    "doc_4914.txt",
+    "doc_4924.txt",
+    "doc_4928.txt"
+  ]
+}

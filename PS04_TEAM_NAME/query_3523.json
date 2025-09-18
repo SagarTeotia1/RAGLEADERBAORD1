@@ -1,0 +1,10 @@
+{
+  "query": "According to the OCU, what potential health risks are associated with high levels of trihalomethanes?",
+  "response": [
+    "doc_2087.txt",
+    "doc_19789.txt",
+    "doc_19794.txt",
+    "doc_20906.txt",
+    "doc_20910.txt"
+  ]
+}

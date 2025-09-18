@@ -1,0 +1,10 @@
+{
+  "query": "What is the length of the Marina Bay Street Circuit?",
+  "response": [
+    "doc_5660.txt",
+    "doc_2629.txt",
+    "doc_5658.txt",
+    "doc_5657.txt",
+    "doc_2630.txt"
+  ]
+}

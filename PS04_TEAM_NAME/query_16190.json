@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was the focus of the Los Angeles County Museum of Art (LACMA)?",
+  "response": [
+    "doc_20391.txt",
+    "doc_20394.txt",
+    "doc_20384.txt",
+    "doc_20381.txt",
+    "doc_20383.txt"
+  ]
+}

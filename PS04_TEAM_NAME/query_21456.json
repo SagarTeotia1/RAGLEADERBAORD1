@@ -1,0 +1,10 @@
+{
+  "query": "What role did Boston play in the American Revolution?",
+  "response": [
+    "doc_12368.txt",
+    "doc_6608.txt",
+    "doc_6609.txt",
+    "doc_6610.txt",
+    "doc_4303.txt"
+  ]
+}

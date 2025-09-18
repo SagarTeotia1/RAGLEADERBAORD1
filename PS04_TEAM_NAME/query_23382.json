@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of adults in the new Member States do not have a bank account?",
+  "response": [
+    "doc_13540.txt",
+    "doc_5624.txt",
+    "doc_3580.txt",
+    "doc_14139.txt",
+    "doc_3095.txt"
+  ]
+}

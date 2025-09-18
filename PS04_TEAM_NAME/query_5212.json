@@ -1,0 +1,10 @@
+{
+  "query": "What was Truman Capote’s profession, according to the provided text?",
+  "response": [
+    "doc_3036.txt",
+    "doc_3023.txt",
+    "doc_3040.txt",
+    "doc_3034.txt",
+    "doc_3035.txt"
+  ]
+}

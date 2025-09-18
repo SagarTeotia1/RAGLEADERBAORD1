@@ -1,0 +1,10 @@
+{
+  "query": "What country is the European Parliament using as an example to assess the efficacy of EU aid?",
+  "response": [
+    "doc_18527.txt",
+    "doc_13128.txt",
+    "doc_23043.txt",
+    "doc_18529.txt",
+    "doc_19259.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which country’s coast does the text state Aniland does not touch?",
+  "response": [
+    "doc_12061.txt",
+    "doc_12059.txt",
+    "doc_11016.txt",
+    "doc_4411.txt",
+    "doc_12062.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the weather forecast during the Zostera Experimental Network experiment?",
+  "response": [
+    "doc_12691.txt",
+    "doc_12694.txt",
+    "doc_15792.txt",
+    "doc_15800.txt",
+    "doc_12689.txt"
+  ]
+}

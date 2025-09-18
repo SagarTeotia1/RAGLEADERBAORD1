@@ -1,0 +1,10 @@
+{
+  "query": "What was General George Custer stationed at?",
+  "response": [
+    "doc_18133.txt",
+    "doc_14040.txt",
+    "doc_16270.txt",
+    "doc_18134.txt",
+    "doc_16263.txt"
+  ]
+}

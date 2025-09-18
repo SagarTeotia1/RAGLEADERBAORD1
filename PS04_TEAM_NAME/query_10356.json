@@ -1,0 +1,10 @@
+{
+  "query": "What is the topic of the EP debate regarding the Ombudsman’s reports?",
+  "response": [
+    "doc_6004.txt",
+    "doc_23600.txt",
+    "doc_23601.txt",
+    "doc_17266.txt",
+    "doc_23599.txt"
+  ]
+}

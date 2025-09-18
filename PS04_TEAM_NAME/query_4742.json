@@ -1,0 +1,10 @@
+{
+  "query": "What year was the U.S. House of Representatives bill H.R. 5 passed?",
+  "response": [
+    "doc_1937.txt",
+    "doc_5966.txt",
+    "doc_4212.txt",
+    "doc_4213.txt",
+    "doc_8939.txt"
+  ]
+}

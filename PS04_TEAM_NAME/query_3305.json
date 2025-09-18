@@ -1,0 +1,10 @@
+{
+  "query": "When did the original “Swamp Thing” comic book series first feature the Un-Men?",
+  "response": [
+    "doc_1979.txt",
+    "doc_1981.txt",
+    "doc_1980.txt",
+    "doc_3723.txt",
+    "doc_16138.txt"
+  ]
+}

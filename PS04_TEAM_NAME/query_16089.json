@@ -1,0 +1,10 @@
+{
+  "query": "What is the Latin term for the “sweat-cloth” associated with the Veil of Veronica?",
+  "response": [
+    "doc_9311.txt",
+    "doc_9314.txt",
+    "doc_9310.txt",
+    "doc_9308.txt",
+    "doc_9305.txt"
+  ]
+}

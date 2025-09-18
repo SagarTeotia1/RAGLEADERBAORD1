@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of Truman Capote’s most famous work?",
+  "response": [
+    "doc_3040.txt",
+    "doc_3029.txt",
+    "doc_3026.txt",
+    "doc_3036.txt",
+    "doc_3024.txt"
+  ]
+}

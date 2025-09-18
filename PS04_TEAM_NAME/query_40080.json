@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the album *Superstition* by Siouxsie and the Banshees released?",
+  "response": [
+    "doc_23466.txt",
+    "doc_23465.txt",
+    "doc_23463.txt",
+    "doc_23464.txt",
+    "doc_16312.txt"
+  ]
+}

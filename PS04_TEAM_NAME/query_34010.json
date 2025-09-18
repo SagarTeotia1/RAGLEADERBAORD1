@@ -1,0 +1,10 @@
+{
+  "query": "What percentage reduction in sulfur dioxide emissions was proposed in the Senate hearings?",
+  "response": [
+    "doc_19789.txt",
+    "doc_19796.txt",
+    "doc_12158.txt",
+    "doc_19799.txt",
+    "doc_19800.txt"
+  ]
+}

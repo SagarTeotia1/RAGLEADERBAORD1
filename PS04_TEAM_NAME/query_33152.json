@@ -1,0 +1,10 @@
+{
+  "query": "Who attended the meeting with Donald Tusk, the Prime Minister of Poland, regarding the Polish Presidency?",
+  "response": [
+    "doc_19294.txt",
+    "doc_17146.txt",
+    "doc_13363.txt",
+    "doc_20514.txt",
+    "doc_1144.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What nickname did Cervantes earn due to his involvement in the Battle of Lepanto?",
+  "response": [
+    "doc_11081.txt",
+    "doc_23169.txt",
+    "doc_5102.txt",
+    "doc_1835.txt",
+    "doc_5106.txt"
+  ]
+}

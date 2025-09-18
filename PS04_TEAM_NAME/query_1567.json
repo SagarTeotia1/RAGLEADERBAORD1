@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many flights were involved in the Berlin Airlift, and what was the total amount of supplies delivered?",
+  "response": [
+    "doc_883.txt",
+    "doc_875.txt",
+    "doc_886.txt",
+    "doc_881.txt",
+    "doc_876.txt"
+  ]
+}

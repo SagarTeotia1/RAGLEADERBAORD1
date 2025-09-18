@@ -1,0 +1,10 @@
+{
+  "query": "When was Salamullah Slam born?",
+  "response": [
+    "doc_3114.txt",
+    "doc_8202.txt",
+    "doc_20199.txt",
+    "doc_7562.txt",
+    "doc_18254.txt"
+  ]
+}

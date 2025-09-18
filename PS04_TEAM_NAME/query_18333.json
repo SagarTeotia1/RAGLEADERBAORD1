@@ -1,0 +1,10 @@
+{
+  "query": "What novel was Leon Uris preparing to release around the time *Catch-22* was published?",
+  "response": [
+    "doc_10629.txt",
+    "doc_10625.txt",
+    "doc_10623.txt",
+    "doc_10630.txt",
+    "doc_10627.txt"
+  ]
+}

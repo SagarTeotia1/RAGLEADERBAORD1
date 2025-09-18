@@ -1,0 +1,10 @@
+{
+  "query": "What type of film was “Arsenic and Old Lace” described as being?",
+  "response": [
+    "doc_21386.txt",
+    "doc_21394.txt",
+    "doc_21393.txt",
+    "doc_21385.txt",
+    "doc_21387.txt"
+  ]
+}

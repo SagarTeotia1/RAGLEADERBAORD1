@@ -1,0 +1,10 @@
+{
+  "query": "What types of boats are frequently seen alongside sailboats in St. Augustine?",
+  "response": [
+    "doc_22734.txt",
+    "doc_22270.txt",
+    "doc_15798.txt",
+    "doc_22732.txt",
+    "doc_22737.txt"
+  ]
+}

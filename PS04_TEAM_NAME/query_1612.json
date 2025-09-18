@@ -1,0 +1,10 @@
+{
+  "query": "Which artists are listed in the \"Timelife music collections\" playing their biggest hits from the 1970s?",
+  "response": [
+    "doc_908.txt",
+    "doc_910.txt",
+    "doc_10070.txt",
+    "doc_16312.txt",
+    "doc_20561.txt"
+  ]
+}

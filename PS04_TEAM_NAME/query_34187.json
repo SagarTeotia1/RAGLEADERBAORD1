@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is John Grisham known for?",
+  "response": [
+    "doc_19884.txt",
+    "doc_19888.txt",
+    "doc_19885.txt",
+    "doc_19892.txt",
+    "doc_19889.txt"
+  ]
+}

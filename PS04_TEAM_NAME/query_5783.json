@@ -1,0 +1,10 @@
+{
+  "query": "What is one of the shows that Red Bull has a presence on?",
+  "response": [
+    "doc_3355.txt",
+    "doc_14336.txt",
+    "doc_2113.txt",
+    "doc_14337.txt",
+    "doc_2114.txt"
+  ]
+}

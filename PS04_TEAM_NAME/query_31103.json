@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how long is the Continental Divide Trail?",
+  "response": [
+    "doc_18133.txt",
+    "doc_18137.txt",
+    "doc_18129.txt",
+    "doc_18128.txt",
+    "doc_18139.txt"
+  ]
+}

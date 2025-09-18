@@ -1,0 +1,10 @@
+{
+  "query": "What was Lord Chesterfield famous for?",
+  "response": [
+    "doc_20732.txt",
+    "doc_20729.txt",
+    "doc_7520.txt",
+    "doc_20721.txt",
+    "doc_14667.txt"
+  ]
+}

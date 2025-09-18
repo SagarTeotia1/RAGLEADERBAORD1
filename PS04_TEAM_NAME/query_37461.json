@@ -1,0 +1,10 @@
+{
+  "query": "What was the salary of a full professor at Harvard before benefits, as mentioned in one of the articles?",
+  "response": [
+    "doc_21940.txt",
+    "doc_21936.txt",
+    "doc_21941.txt",
+    "doc_21939.txt",
+    "doc_21938.txt"
+  ]
+}

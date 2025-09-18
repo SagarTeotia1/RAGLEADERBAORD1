@@ -1,0 +1,10 @@
+{
+  "query": "What action did Martin say the operator took to prevent the water from going through the system?",
+  "response": [
+    "doc_22284.txt",
+    "doc_16839.txt",
+    "doc_13423.txt",
+    "doc_22286.txt",
+    "doc_2736.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Madonna doing when she was anorexic?",
+  "response": [
+    "doc_12025.txt",
+    "doc_11866.txt",
+    "doc_11867.txt",
+    "doc_445.txt",
+    "doc_19966.txt"
+  ]
+}

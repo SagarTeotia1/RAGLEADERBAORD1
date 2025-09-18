@@ -1,0 +1,10 @@
+{
+  "query": "Who was Charles X and what was his attempt to do?",
+  "response": [
+    "doc_10145.txt",
+    "doc_10152.txt",
+    "doc_10149.txt",
+    "doc_10150.txt",
+    "doc_10142.txt"
+  ]
+}

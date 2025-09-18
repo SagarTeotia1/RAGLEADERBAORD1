@@ -1,0 +1,10 @@
+{
+  "query": "What role did Monet have in the 40 Days and 40 Nights film?",
+  "response": [
+    "doc_23508.txt",
+    "doc_216.txt",
+    "doc_8488.txt",
+    "doc_8476.txt",
+    "doc_8482.txt"
+  ]
+}

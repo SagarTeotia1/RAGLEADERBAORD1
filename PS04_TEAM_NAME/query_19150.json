@@ -1,0 +1,10 @@
+{
+  "query": "What action is Hizbullah requesting regarding the troop presence in Lebanon?",
+  "response": [
+    "doc_11106.txt",
+    "doc_4810.txt",
+    "doc_4809.txt",
+    "doc_5369.txt",
+    "doc_17255.txt"
+  ]
+}

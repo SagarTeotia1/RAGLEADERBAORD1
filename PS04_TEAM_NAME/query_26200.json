@@ -1,0 +1,10 @@
+{
+  "query": "What term does Ban Ki-moon’s current term end on?",
+  "response": [
+    "doc_15228.txt",
+    "doc_15226.txt",
+    "doc_15232.txt",
+    "doc_15229.txt",
+    "doc_15231.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the proposed change to the EUR 6,500 child tax deduction ceiling, and who is responsible for this proposed change?",
+  "response": [
+    "doc_12906.txt",
+    "doc_19621.txt",
+    "doc_17582.txt",
+    "doc_20791.txt",
+    "doc_15900.txt"
+  ]
+}

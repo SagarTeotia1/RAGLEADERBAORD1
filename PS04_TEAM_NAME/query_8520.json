@@ -1,0 +1,10 @@
+{
+  "query": "Where was a hurricane warning issued for Haiti’s southwest coast?",
+  "response": [
+    "doc_4930.txt",
+    "doc_4934.txt",
+    "doc_4935.txt",
+    "doc_4936.txt",
+    "doc_4931.txt"
+  ]
+}

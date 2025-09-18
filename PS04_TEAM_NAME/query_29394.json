@@ -1,0 +1,10 @@
+{
+  "query": "What musical did Sandra Dee conquer, including Broadway revivals?",
+  "response": [
+    "doc_17920.txt",
+    "doc_17919.txt",
+    "doc_17921.txt",
+    "doc_17094.txt",
+    "doc_17924.txt"
+  ]
+}

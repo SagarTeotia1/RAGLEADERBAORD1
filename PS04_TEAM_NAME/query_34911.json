@@ -1,0 +1,10 @@
+{
+  "query": "What New Mexico city’s name originates from crosses found on the graves of ambushed travelers?",
+  "response": [
+    "doc_20369.txt",
+    "doc_20378.txt",
+    "doc_20370.txt",
+    "doc_20373.txt",
+    "doc_20371.txt"
+  ]
+}

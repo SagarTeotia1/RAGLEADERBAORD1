@@ -1,0 +1,10 @@
+{
+  "query": "How much more bagged salad greens do Americans buy compared to traditional wash-at-home lettuce?",
+  "response": [
+    "doc_9725.txt",
+    "doc_9713.txt",
+    "doc_9719.txt",
+    "doc_9718.txt",
+    "doc_9716.txt"
+  ]
+}

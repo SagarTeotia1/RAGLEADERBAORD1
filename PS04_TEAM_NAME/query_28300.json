@@ -1,0 +1,10 @@
+{
+  "query": "According to the Khartoum Monitor, what was the status of the fines imposed on the newspaper?",
+  "response": [
+    "doc_16466.txt",
+    "doc_17824.txt",
+    "doc_10124.txt",
+    "doc_15471.txt",
+    "doc_23403.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "On which album does the song “Kim” appear, and when was it released?",
+  "response": [
+    "doc_20047.txt",
+    "doc_20315.txt",
+    "doc_20151.txt",
+    "doc_18603.txt",
+    "doc_20050.txt"
+  ]
+}

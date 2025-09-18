@@ -1,0 +1,10 @@
+{
+  "query": "What was the Scientific Committee on Plants’ recommendation regarding isolation distances to achieve a specific threshold for GM seed presence?",
+  "response": [
+    "doc_21033.txt",
+    "doc_5949.txt",
+    "doc_21032.txt",
+    "doc_5470.txt",
+    "doc_20921.txt"
+  ]
+}

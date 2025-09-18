@@ -1,0 +1,10 @@
+{
+  "query": "What was the first product introduced by NPD that is described as a baked item?",
+  "response": [
+    "doc_23462.txt",
+    "doc_23461.txt",
+    "doc_12195.txt",
+    "doc_23454.txt",
+    "doc_10528.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "At which film festival did Jordan Vogt-Roberts’ feature directorial debut, “The Kings of Summer,” screen?",
+  "response": [
+    "doc_22713.txt",
+    "doc_22714.txt",
+    "doc_3224.txt",
+    "doc_21658.txt",
+    "doc_3225.txt"
+  ]
+}

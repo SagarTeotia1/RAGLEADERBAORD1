@@ -1,0 +1,10 @@
+{
+  "query": "Who was Johnny Antonelli a pitcher for?",
+  "response": [
+    "doc_2365.txt",
+    "doc_6868.txt",
+    "doc_2366.txt",
+    "doc_23064.txt",
+    "doc_2356.txt"
+  ]
+}

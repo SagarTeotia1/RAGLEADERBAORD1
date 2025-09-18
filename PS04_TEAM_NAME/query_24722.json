@@ -1,0 +1,10 @@
+{
+  "query": "What type of art does David Zinn create?",
+  "response": [
+    "doc_14371.txt",
+    "doc_14370.txt",
+    "doc_12461.txt",
+    "doc_9060.txt",
+    "doc_9063.txt"
+  ]
+}

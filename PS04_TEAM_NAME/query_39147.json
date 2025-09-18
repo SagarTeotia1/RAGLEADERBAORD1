@@ -1,0 +1,10 @@
+{
+  "query": "According to the WND Publisher article, what was the speaker’s initial suggestion regarding Obama’s potential actions?",
+  "response": [
+    "doc_5982.txt",
+    "doc_1923.txt",
+    "doc_7062.txt",
+    "doc_1930.txt",
+    "doc_5968.txt"
+  ]
+}

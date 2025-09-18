@@ -1,0 +1,10 @@
+{
+  "query": "What year did Super Furry Animals form?",
+  "response": [
+    "doc_15741.txt",
+    "doc_1983.txt",
+    "doc_17721.txt",
+    "doc_17720.txt",
+    "doc_1984.txt"
+  ]
+}

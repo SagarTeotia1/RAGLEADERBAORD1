@@ -1,0 +1,10 @@
+{
+  "query": "What does the word “Corona” mean in Spanish?",
+  "response": [
+    "doc_10209.txt",
+    "doc_10219.txt",
+    "doc_10218.txt",
+    "doc_10220.txt",
+    "doc_10223.txt"
+  ]
+}

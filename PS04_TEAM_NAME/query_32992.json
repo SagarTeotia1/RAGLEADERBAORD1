@@ -1,0 +1,10 @@
+{
+  "query": "What is the relationship between Sly and the Road Runner, as described in the “Sly and Single Again” episode?",
+  "response": [
+    "doc_19215.txt",
+    "doc_19206.txt",
+    "doc_19213.txt",
+    "doc_19208.txt",
+    "doc_19205.txt"
+  ]
+}

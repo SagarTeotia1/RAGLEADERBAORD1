@@ -1,0 +1,10 @@
+{
+  "query": "What was one of Ben’s gimmicks regarding peanuts?",
+  "response": [
+    "doc_12270.txt",
+    "doc_12194.txt",
+    "doc_12192.txt",
+    "doc_12269.txt",
+    "doc_11889.txt"
+  ]
+}

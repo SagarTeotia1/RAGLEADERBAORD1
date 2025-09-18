@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of the meeting in London on 28 January 2010?",
+  "response": [
+    "doc_21155.txt",
+    "doc_13828.txt",
+    "doc_22443.txt",
+    "doc_24075.txt",
+    "doc_14541.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which publishing firm has published Bloom’s “Bloom’s Literary Criticism” series?",
+  "response": [
+    "doc_22536.txt",
+    "doc_22537.txt",
+    "doc_8268.txt",
+    "doc_12821.txt",
+    "doc_22535.txt"
+  ]
+}

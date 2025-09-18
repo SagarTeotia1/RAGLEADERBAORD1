@@ -1,0 +1,10 @@
+{
+  "query": "What was Mel Gibson promoting at the premiere of *Hacksaw Ridge* in October 2016?",
+  "response": [
+    "doc_16103.txt",
+    "doc_16102.txt",
+    "doc_24196.txt",
+    "doc_16097.txt",
+    "doc_16093.txt"
+  ]
+}

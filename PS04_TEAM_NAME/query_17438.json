@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary material of the Home Insurance Building’s structure, aside from its frame?",
+  "response": [
+    "doc_10087.txt",
+    "doc_10088.txt",
+    "doc_10086.txt",
+    "doc_10085.txt",
+    "doc_10089.txt"
+  ]
+}

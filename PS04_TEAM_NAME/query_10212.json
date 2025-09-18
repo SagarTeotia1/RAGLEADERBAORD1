@@ -1,0 +1,10 @@
+{
+  "query": "In 2008, what specific coin event took place in Orlando, Florida, and what coin was featured at that event?",
+  "response": [
+    "doc_5920.txt",
+    "doc_5921.txt",
+    "doc_5918.txt",
+    "doc_5927.txt",
+    "doc_5928.txt"
+  ]
+}

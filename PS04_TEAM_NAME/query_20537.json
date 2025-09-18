@@ -1,0 +1,10 @@
+{
+  "query": "What did President Kennedy intend to do regarding the Soviet decision?",
+  "response": [
+    "doc_11840.txt",
+    "doc_11842.txt",
+    "doc_618.txt",
+    "doc_3332.txt",
+    "doc_3333.txt"
+  ]
+}

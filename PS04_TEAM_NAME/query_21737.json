@@ -1,0 +1,10 @@
+{
+  "query": "Who wrote a long begging letter to U.S. President Franklin D. Roosevelt?",
+  "response": [
+    "doc_12528.txt",
+    "doc_12526.txt",
+    "doc_12527.txt",
+    "doc_12522.txt",
+    "doc_12520.txt"
+  ]
+}

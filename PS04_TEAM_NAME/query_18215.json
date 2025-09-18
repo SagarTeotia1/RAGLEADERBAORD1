@@ -1,0 +1,10 @@
+{
+  "query": "Who was running for the countywide Burr vacancy in 2006, according to the text?",
+  "response": [
+    "doc_16627.txt",
+    "doc_8775.txt",
+    "doc_9089.txt",
+    "doc_2773.txt",
+    "doc_2774.txt"
+  ]
+}

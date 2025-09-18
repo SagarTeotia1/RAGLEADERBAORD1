@@ -1,0 +1,10 @@
+{
+  "query": "What was the initial edition size of *The Two Towers* when it was published in 1954?",
+  "response": [
+    "doc_15551.txt",
+    "doc_15549.txt",
+    "doc_15555.txt",
+    "doc_15550.txt",
+    "doc_15548.txt"
+  ]
+}

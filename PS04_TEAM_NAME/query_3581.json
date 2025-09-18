@@ -1,0 +1,10 @@
+{
+  "query": "Which television channel originally broadcast an episode titled “The Great Wall of China” as part of the “Modern Marvels” series?",
+  "response": [
+    "doc_2114.txt",
+    "doc_2113.txt",
+    "doc_2117.txt",
+    "doc_2116.txt",
+    "doc_2115.txt"
+  ]
+}

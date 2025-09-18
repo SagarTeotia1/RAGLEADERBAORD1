@@ -1,0 +1,10 @@
+{
+  "query": "During the filming of “What’s Up, Doc?”, what type of damage occurred that prevented filming in New York City?",
+  "response": [
+    "doc_1886.txt",
+    "doc_1887.txt",
+    "doc_1893.txt",
+    "doc_1894.txt",
+    "doc_1895.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “The Beales of Grey Gardens” released?",
+  "response": [
+    "doc_8656.txt",
+    "doc_8655.txt",
+    "doc_1486.txt",
+    "doc_22121.txt",
+    "doc_7551.txt"
+  ]
+}

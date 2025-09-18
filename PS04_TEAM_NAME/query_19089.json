@@ -1,0 +1,10 @@
+{
+  "query": "What was observed in Barnes & Noble regarding decorative items?",
+  "response": [
+    "doc_11070.txt",
+    "doc_11068.txt",
+    "doc_22131.txt",
+    "doc_21609.txt",
+    "doc_11069.txt"
+  ]
+}

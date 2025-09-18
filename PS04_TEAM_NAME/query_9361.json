@@ -1,0 +1,10 @@
+{
+  "query": "According to the Wikipedia article on Thomas Magnum, what was Magnum’s preferred alcoholic beverage?",
+  "response": [
+    "doc_4947.txt",
+    "doc_4949.txt",
+    "doc_4943.txt",
+    "doc_4948.txt",
+    "doc_15191.txt"
+  ]
+}

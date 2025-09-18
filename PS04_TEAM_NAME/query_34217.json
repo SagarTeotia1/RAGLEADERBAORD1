@@ -1,0 +1,10 @@
+{
+  "query": "What is the EU and US’s stance regarding Iran’s intention to begin uranium enrichment on an industrial scale?",
+  "response": [
+    "doc_19899.txt",
+    "doc_2063.txt",
+    "doc_14180.txt",
+    "doc_22149.txt",
+    "doc_2065.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the book containing quotations from Mao Zedong that was referred to as “the Little Red Book”?",
+  "response": [
+    "doc_20983.txt",
+    "doc_20986.txt",
+    "doc_20982.txt",
+    "doc_20988.txt",
+    "doc_20998.txt"
+  ]
+}

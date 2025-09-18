@@ -1,0 +1,10 @@
+{
+  "query": "Which former Austrian residence was Empress Sisi’s summer residence?",
+  "response": [
+    "doc_8642.txt",
+    "doc_8640.txt",
+    "doc_8638.txt",
+    "doc_8645.txt",
+    "doc_8643.txt"
+  ]
+}

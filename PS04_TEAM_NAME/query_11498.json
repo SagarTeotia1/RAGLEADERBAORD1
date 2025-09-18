@@ -1,0 +1,10 @@
+{
+  "query": "According to the Cotonou Agreement, what is the initial response of the European Union if a country fails to fulfill a human rights obligation?",
+  "response": [
+    "doc_19245.txt",
+    "doc_24070.txt",
+    "doc_6685.txt",
+    "doc_16820.txt",
+    "doc_16821.txt"
+  ]
+}

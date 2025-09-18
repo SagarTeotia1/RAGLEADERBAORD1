@@ -1,0 +1,10 @@
+{
+  "query": "Which singer performed the original ending song for “Naruto the Movie: Ninja Clash in the Land of Snow,” and what was the song’s title?",
+  "response": [
+    "doc_8183.txt",
+    "doc_8184.txt",
+    "doc_24095.txt",
+    "doc_10567.txt",
+    "doc_17072.txt"
+  ]
+}

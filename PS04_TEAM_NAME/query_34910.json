@@ -1,0 +1,10 @@
+{
+  "query": "What is the median number of cell lineages identified in the VNC of Drosophila melanogaster?",
+  "response": [
+    "doc_20364.txt",
+    "doc_20366.txt",
+    "doc_20363.txt",
+    "doc_20351.txt",
+    "doc_20358.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where specifically in Papeete can people be found enjoying a cafe?",
+  "response": [
+    "doc_4684.txt",
+    "doc_4682.txt",
+    "doc_4683.txt",
+    "doc_4680.txt",
+    "doc_4685.txt"
+  ]
+}

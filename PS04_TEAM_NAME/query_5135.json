@@ -1,0 +1,10 @@
+{
+  "query": "What name did Henry Hudson give to Staten Island?",
+  "response": [
+    "doc_12981.txt",
+    "doc_18344.txt",
+    "doc_18339.txt",
+    "doc_12986.txt",
+    "doc_12979.txt"
+  ]
+}

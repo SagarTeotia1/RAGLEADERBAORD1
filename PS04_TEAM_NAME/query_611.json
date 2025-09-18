@@ -1,0 +1,10 @@
+{
+  "query": "What action can the Council take after receiving a report on European citizenship, subject to the European Parliament’s consent?",
+  "response": [
+    "doc_356.txt",
+    "doc_13391.txt",
+    "doc_18908.txt",
+    "doc_23233.txt",
+    "doc_13322.txt"
+  ]
+}

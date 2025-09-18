@@ -1,0 +1,10 @@
+{
+  "query": "According to Bob Dylan, what did he consider his recent award to be?",
+  "response": [
+    "doc_8304.txt",
+    "doc_8298.txt",
+    "doc_8310.txt",
+    "doc_8309.txt",
+    "doc_8311.txt"
+  ]
+}

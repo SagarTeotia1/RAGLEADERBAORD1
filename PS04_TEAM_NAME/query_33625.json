@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s stance on having data regarding the total costs of food waste generated in the EU annually?",
+  "response": [
+    "doc_19591.txt",
+    "doc_2551.txt",
+    "doc_19973.txt",
+    "doc_23276.txt",
+    "doc_12081.txt"
+  ]
+}

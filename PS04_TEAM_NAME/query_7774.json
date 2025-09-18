@@ -1,0 +1,10 @@
+{
+  "query": "In what month did the New Port Richey Post report on Christmas Day?",
+  "response": [
+    "doc_4517.txt",
+    "doc_16844.txt",
+    "doc_7409.txt",
+    "doc_7735.txt",
+    "doc_16842.txt"
+  ]
+}

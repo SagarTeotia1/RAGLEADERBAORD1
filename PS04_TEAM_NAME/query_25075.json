@@ -1,0 +1,10 @@
+{
+  "query": "To whom were many of Beethoven’s compositions dedicated, including works like the Triple Concerto and Fifth Symphony?",
+  "response": [
+    "doc_14564.txt",
+    "doc_14554.txt",
+    "doc_14563.txt",
+    "doc_14555.txt",
+    "doc_14557.txt"
+  ]
+}

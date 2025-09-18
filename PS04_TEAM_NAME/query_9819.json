@@ -1,0 +1,10 @@
+{
+  "query": "How did Dr. McCoy unintentionally contribute to a situation involving a fake GPS signal?",
+  "response": [
+    "doc_5671.txt",
+    "doc_5674.txt",
+    "doc_8387.txt",
+    "doc_5675.txt",
+    "doc_19597.txt"
+  ]
+}

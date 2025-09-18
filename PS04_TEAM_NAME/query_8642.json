@@ -1,0 +1,10 @@
+{
+  "query": "Which of James Cameron’s early films was Piranha II: The Spawning?",
+  "response": [
+    "doc_4984.txt",
+    "doc_4990.txt",
+    "doc_4991.txt",
+    "doc_4985.txt",
+    "doc_4987.txt"
+  ]
+}

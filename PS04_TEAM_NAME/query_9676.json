@@ -1,0 +1,10 @@
+{
+  "query": "Which television shows were influenced by the work of *Hill Street Blues* co-creators Bochco and Michael?",
+  "response": [
+    "doc_5604.txt",
+    "doc_5596.txt",
+    "doc_5605.txt",
+    "doc_5603.txt",
+    "doc_5597.txt"
+  ]
+}

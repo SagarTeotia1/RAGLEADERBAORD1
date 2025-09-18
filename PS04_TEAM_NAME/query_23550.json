@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the film in which Studs Terkel appeared?",
+  "response": [
+    "doc_16185.txt",
+    "doc_6878.txt",
+    "doc_16184.txt",
+    "doc_16186.txt",
+    "doc_4924.txt"
+  ]
+}

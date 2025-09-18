@@ -1,0 +1,10 @@
+{
+  "query": "In what year were the three new “Star Wars” comics by Marvel announced?",
+  "response": [
+    "doc_8404.txt",
+    "doc_21367.txt",
+    "doc_8403.txt",
+    "doc_21452.txt",
+    "doc_8405.txt"
+  ]
+}

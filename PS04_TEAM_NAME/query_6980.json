@@ -1,0 +1,10 @@
+{
+  "query": "What city was overtaken by London in the nineteenth century?",
+  "response": [
+    "doc_2716.txt",
+    "doc_19477.txt",
+    "doc_23519.txt",
+    "doc_19473.txt",
+    "doc_19464.txt"
+  ]
+}

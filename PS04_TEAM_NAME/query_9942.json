@@ -1,0 +1,10 @@
+{
+  "query": "According to Evan Thomas’s biography of Robert Kennedy, what was the CIA’s goal regarding Cuba?",
+  "response": [
+    "doc_11840.txt",
+    "doc_11841.txt",
+    "doc_11846.txt",
+    "doc_11842.txt",
+    "doc_11839.txt"
+  ]
+}

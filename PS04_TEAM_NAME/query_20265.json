@@ -1,0 +1,10 @@
+{
+  "query": "What did the ‘Oberösterreichische Nachrichten’ newspaper report regarding the Temelin nuclear power station?",
+  "response": [
+    "doc_11680.txt",
+    "doc_16104.txt",
+    "doc_21116.txt",
+    "doc_14334.txt",
+    "doc_10453.txt"
+  ]
+}

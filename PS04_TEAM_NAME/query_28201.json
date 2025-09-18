@@ -1,0 +1,10 @@
+{
+  "query": "According to the Deakin University document, what is a force in the direction of motion?",
+  "response": [
+    "doc_13986.txt",
+    "doc_7590.txt",
+    "doc_7592.txt",
+    "doc_14000.txt",
+    "doc_13999.txt"
+  ]
+}

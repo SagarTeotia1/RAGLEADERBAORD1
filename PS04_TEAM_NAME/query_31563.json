@@ -1,0 +1,10 @@
+{
+  "query": "What is the location of the Ottawa National Forest?",
+  "response": [
+    "doc_18427.txt",
+    "doc_18420.txt",
+    "doc_18428.txt",
+    "doc_18424.txt",
+    "doc_18421.txt"
+  ]
+}

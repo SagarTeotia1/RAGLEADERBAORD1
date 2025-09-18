@@ -1,0 +1,10 @@
+{
+  "query": "What committee produced the report titled \"Esko Seppänen\" regarding the proposal for a Council regulation amending Regulation (EC) No 2424/2001?",
+  "response": [
+    "doc_20849.txt",
+    "doc_3243.txt",
+    "doc_16744.txt",
+    "doc_9874.txt",
+    "doc_20800.txt"
+  ]
+}

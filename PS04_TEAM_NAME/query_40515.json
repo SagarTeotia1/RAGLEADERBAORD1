@@ -1,0 +1,10 @@
+{
+  "query": "What two religions have influenced the arts within the Monastery of Saint Catherine?",
+  "response": [
+    "doc_23695.txt",
+    "doc_23693.txt",
+    "doc_23683.txt",
+    "doc_23681.txt",
+    "doc_20384.txt"
+  ]
+}

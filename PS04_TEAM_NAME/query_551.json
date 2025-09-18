@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the one-act opera by Pietro Mascagni?",
+  "response": [
+    "doc_330.txt",
+    "doc_322.txt",
+    "doc_333.txt",
+    "doc_323.txt",
+    "doc_327.txt"
+  ]
+}

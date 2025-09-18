@@ -1,0 +1,10 @@
+{
+  "query": "What island is associated with the poet Sappho?",
+  "response": [
+    "doc_20478.txt",
+    "doc_20484.txt",
+    "doc_20471.txt",
+    "doc_20476.txt",
+    "doc_20469.txt"
+  ]
+}

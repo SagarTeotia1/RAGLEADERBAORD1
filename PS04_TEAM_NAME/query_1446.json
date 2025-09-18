@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what is a common characteristic of Verdi’s Opus 67?",
+  "response": [
+    "doc_325.txt",
+    "doc_335.txt",
+    "doc_20427.txt",
+    "doc_14187.txt",
+    "doc_330.txt"
+  ]
+}

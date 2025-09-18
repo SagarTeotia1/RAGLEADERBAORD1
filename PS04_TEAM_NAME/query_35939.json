@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate length of Mammoth Cave compared to other caves in the world?",
+  "response": [
+    "doc_20938.txt",
+    "doc_20939.txt",
+    "doc_20948.txt",
+    "doc_20941.txt",
+    "doc_373.txt"
+  ]
+}

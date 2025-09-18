@@ -1,0 +1,10 @@
+{
+  "query": "What does Pope Francis advise Catholics to do, as described in the article titled “Francis calls on Catholics to share everything, be ‘islands of mercy …”?",
+  "response": [
+    "doc_14469.txt",
+    "doc_16245.txt",
+    "doc_16239.txt",
+    "doc_16243.txt",
+    "doc_16241.txt"
+  ]
+}

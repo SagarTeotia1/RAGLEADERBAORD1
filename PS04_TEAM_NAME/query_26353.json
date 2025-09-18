@@ -1,0 +1,10 @@
+{
+  "query": "What action has the European Commission taken to help the tourism sector access EU funding?",
+  "response": [
+    "doc_15326.txt",
+    "doc_7949.txt",
+    "doc_12615.txt",
+    "doc_21499.txt",
+    "doc_17600.txt"
+  ]
+}

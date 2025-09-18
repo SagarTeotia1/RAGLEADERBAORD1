@@ -1,0 +1,10 @@
+{
+  "query": "Besides “KISS,” what other acronym is mentioned in the passage, and what does it stand for?",
+  "response": [
+    "doc_1589.txt",
+    "doc_1585.txt",
+    "doc_1590.txt",
+    "doc_1594.txt",
+    "doc_1592.txt"
+  ]
+}

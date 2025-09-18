@@ -1,0 +1,10 @@
+{
+  "query": "Who won a lawsuit that allowed Meredith to attempt entry onto the University of Mississippi campus?",
+  "response": [
+    "doc_8568.txt",
+    "doc_8981.txt",
+    "doc_19366.txt",
+    "doc_17288.txt",
+    "doc_8579.txt"
+  ]
+}

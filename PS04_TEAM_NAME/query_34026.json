@@ -1,0 +1,10 @@
+{
+  "query": "What country did George Balanchine work with Diaghilev in?",
+  "response": [
+    "doc_19809.txt",
+    "doc_19811.txt",
+    "doc_19807.txt",
+    "doc_19810.txt",
+    "doc_19808.txt"
+  ]
+}

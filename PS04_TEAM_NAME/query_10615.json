@@ -1,0 +1,10 @@
+{
+  "query": "What year did Richard die?",
+  "response": [
+    "doc_460.txt",
+    "doc_461.txt",
+    "doc_459.txt",
+    "doc_462.txt",
+    "doc_458.txt"
+  ]
+}

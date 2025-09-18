@@ -1,0 +1,10 @@
+{
+  "query": "What television series featured Christine of Oats?",
+  "response": [
+    "doc_12928.txt",
+    "doc_12270.txt",
+    "doc_17053.txt",
+    "doc_17176.txt",
+    "doc_3725.txt"
+  ]
+}

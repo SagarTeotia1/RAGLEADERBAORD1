@@ -1,0 +1,10 @@
+{
+  "query": "What was Hugh Grant preparing to do when he auditioned for the role of Tarzan?",
+  "response": [
+    "doc_225.txt",
+    "doc_212.txt",
+    "doc_208.txt",
+    "doc_211.txt",
+    "doc_219.txt"
+  ]
+}

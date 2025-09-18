@@ -1,0 +1,10 @@
+{
+  "query": "Which article of the EC Treaty was referenced in the Parliament’s consideration of this proposal?",
+  "response": [
+    "doc_19662.txt",
+    "doc_18908.txt",
+    "doc_13675.txt",
+    "doc_20764.txt",
+    "doc_21624.txt"
+  ]
+}

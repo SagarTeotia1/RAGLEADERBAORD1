@@ -1,0 +1,10 @@
+{
+  "query": "What daily newspaper published information regarding the relationship between German environmental organizations and Nord Stream?",
+  "response": [
+    "doc_6069.txt",
+    "doc_5891.txt",
+    "doc_24180.txt",
+    "doc_16228.txt",
+    "doc_23498.txt"
+  ]
+}

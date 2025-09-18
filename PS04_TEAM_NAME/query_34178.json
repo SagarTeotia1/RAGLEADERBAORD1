@@ -1,0 +1,10 @@
+{
+  "query": "Which director directed the 1997 film based on a John Grisham novel?",
+  "response": [
+    "doc_19881.txt",
+    "doc_19888.txt",
+    "doc_19884.txt",
+    "doc_19878.txt",
+    "doc_19894.txt"
+  ]
+}

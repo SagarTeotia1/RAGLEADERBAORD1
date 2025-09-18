@@ -1,0 +1,10 @@
+{
+  "query": "When was the album “High School Musical 2: Non-Stop Dance Party” released in the UK and Southeast Asia?",
+  "response": [
+    "doc_22673.txt",
+    "doc_24092.txt",
+    "doc_17109.txt",
+    "doc_12044.txt",
+    "doc_24094.txt"
+  ]
+}

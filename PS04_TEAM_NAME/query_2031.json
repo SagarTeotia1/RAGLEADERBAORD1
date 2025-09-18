@@ -1,0 +1,10 @@
+{
+  "query": "Which college team did Bob Stephenson play for?",
+  "response": [
+    "doc_24240.txt",
+    "doc_20064.txt",
+    "doc_24239.txt",
+    "doc_24242.txt",
+    "doc_20068.txt"
+  ]
+}

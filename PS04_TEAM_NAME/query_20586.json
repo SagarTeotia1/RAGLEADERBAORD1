@@ -1,0 +1,10 @@
+{
+  "query": "What does the European Parliament request the Commission to produce and present to it?",
+  "response": [
+    "doc_13355.txt",
+    "doc_21624.txt",
+    "doc_13373.txt",
+    "doc_13354.txt",
+    "doc_13374.txt"
+  ]
+}

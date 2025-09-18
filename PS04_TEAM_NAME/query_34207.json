@@ -1,0 +1,10 @@
+{
+  "query": "What two bestselling novels by John Grisham were being considered for film adaptation?",
+  "response": [
+    "doc_19888.txt",
+    "doc_19880.txt",
+    "doc_19885.txt",
+    "doc_19889.txt",
+    "doc_19879.txt"
+  ]
+}

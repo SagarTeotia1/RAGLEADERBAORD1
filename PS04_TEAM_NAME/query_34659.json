@@ -1,0 +1,10 @@
+{
+  "query": "What is a common characteristic that Americans tend to love?",
+  "response": [
+    "doc_20166.txt",
+    "doc_17425.txt",
+    "doc_12862.txt",
+    "doc_7096.txt",
+    "doc_1737.txt"
+  ]
+}

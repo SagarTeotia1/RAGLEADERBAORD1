@@ -1,0 +1,10 @@
+{
+  "query": "What was Louis Sullivan’s birth year?",
+  "response": [
+    "doc_1013.txt",
+    "doc_10088.txt",
+    "doc_10090.txt",
+    "doc_1012.txt",
+    "doc_10089.txt"
+  ]
+}

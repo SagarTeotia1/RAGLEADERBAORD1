@@ -1,0 +1,10 @@
+{
+  "query": "When did Nanci Griffith first appear on the “Austin City Limits” PBS music program?",
+  "response": [
+    "doc_13922.txt",
+    "doc_1128.txt",
+    "doc_8019.txt",
+    "doc_8020.txt",
+    "doc_8012.txt"
+  ]
+}

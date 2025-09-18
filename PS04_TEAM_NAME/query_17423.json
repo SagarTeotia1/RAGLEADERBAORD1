@@ -1,0 +1,10 @@
+{
+  "query": "Which topic involved an exchange of views with Louis Michel, Commissioner for development and humanitarian aid?",
+  "response": [
+    "doc_18523.txt",
+    "doc_18522.txt",
+    "doc_14093.txt",
+    "doc_9177.txt",
+    "doc_12568.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many Best Supporting Actor awards has the Academy of Motion Picture Arts and Sciences presented since the award’s inception?",
+  "response": [
+    "doc_16984.txt",
+    "doc_16985.txt",
+    "doc_16989.txt",
+    "doc_16987.txt",
+    "doc_4919.txt"
+  ]
+}

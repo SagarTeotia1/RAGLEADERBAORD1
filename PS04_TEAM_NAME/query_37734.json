@@ -1,0 +1,10 @@
+{
+  "query": "Which actors starred in the 1984 film *The Bostonians*?",
+  "response": [
+    "doc_22105.txt",
+    "doc_22120.txt",
+    "doc_22116.txt",
+    "doc_22109.txt",
+    "doc_22119.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where is the Grizzly River Run attraction located?",
+  "response": [
+    "doc_18140.txt",
+    "doc_18131.txt",
+    "doc_18141.txt",
+    "doc_18139.txt",
+    "doc_18134.txt"
+  ]
+}

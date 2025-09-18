@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate age of Castello Sforzesco, a castle mentioned in several of the links?",
+  "response": [
+    "doc_20245.txt",
+    "doc_20237.txt",
+    "doc_20239.txt",
+    "doc_20238.txt",
+    "doc_20240.txt"
+  ]
+}

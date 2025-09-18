@@ -1,0 +1,10 @@
+{
+  "query": "Who was nominated as the first presidential candidate for the Republican Party in 1856?",
+  "response": [
+    "doc_2776.txt",
+    "doc_16809.txt",
+    "doc_16807.txt",
+    "doc_16812.txt",
+    "doc_16805.txt"
+  ]
+}

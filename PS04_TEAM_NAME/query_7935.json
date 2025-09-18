@@ -1,0 +1,10 @@
+{
+  "query": "What was the track listing like on CD 2 of the original “Greatest Hits” album?",
+  "response": [
+    "doc_4606.txt",
+    "doc_20561.txt",
+    "doc_910.txt",
+    "doc_6771.txt",
+    "doc_9699.txt"
+  ]
+}

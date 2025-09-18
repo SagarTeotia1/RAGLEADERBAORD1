@@ -1,0 +1,10 @@
+{
+  "query": "Which players were considered members of “The Purple People Eaters”?",
+  "response": [
+    "doc_22639.txt",
+    "doc_22647.txt",
+    "doc_22633.txt",
+    "doc_22632.txt",
+    "doc_22634.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the Smithsonian Institution?",
+  "response": [
+    "doc_14120.txt",
+    "doc_14118.txt",
+    "doc_20380.txt",
+    "doc_14121.txt",
+    "doc_17217.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which report specifically addresses “EU-China relations”?",
+  "response": [
+    "doc_23720.txt",
+    "doc_18116.txt",
+    "doc_18117.txt",
+    "doc_18119.txt",
+    "doc_9986.txt"
+  ]
+}

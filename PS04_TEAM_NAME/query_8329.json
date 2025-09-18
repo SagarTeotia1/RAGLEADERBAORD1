@@ -1,0 +1,10 @@
+{
+  "query": "What two actions does the passage call for the Lebanese authorities to undertake?",
+  "response": [
+    "doc_4809.txt",
+    "doc_4810.txt",
+    "doc_5369.txt",
+    "doc_11106.txt",
+    "doc_17255.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what country did the football club ND Črnuče originate, and what was a notable achievement of the club during the mid-1990s?",
+  "response": [
+    "doc_3980.txt",
+    "doc_10404.txt",
+    "doc_20063.txt",
+    "doc_20067.txt",
+    "doc_20343.txt"
+  ]
+}

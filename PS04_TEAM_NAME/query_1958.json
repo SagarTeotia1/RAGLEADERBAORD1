@@ -1,0 +1,10 @@
+{
+  "query": "What is the maximum length of correspondence sent to federal and state elected officials, U.S. attorneys, U.S. magistrates, and mayors, as outlined in the National Park Service Correspondence Manual?",
+  "response": [
+    "doc_1186.txt",
+    "doc_1183.txt",
+    "doc_16263.txt",
+    "doc_16266.txt",
+    "doc_16268.txt"
+  ]
+}

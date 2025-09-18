@@ -1,0 +1,10 @@
+{
+  "query": "What year was \"The Trip to Italy\" released?",
+  "response": [
+    "doc_244.txt",
+    "doc_9470.txt",
+    "doc_21392.txt",
+    "doc_9709.txt",
+    "doc_17701.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What year was “Snow White and the Seven Dwarfs” released?",
+  "response": [
+    "doc_23866.txt",
+    "doc_17205.txt",
+    "doc_22314.txt",
+    "doc_17198.txt",
+    "doc_17199.txt"
+  ]
+}

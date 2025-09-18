@@ -1,0 +1,10 @@
+{
+  "query": "During Super Bowl XLVI, what music was featured in a shorter teaser trailer for the film “G.I. Joe: Retaliation”?",
+  "response": [
+    "doc_18790.txt",
+    "doc_14258.txt",
+    "doc_14727.txt",
+    "doc_12259.txt",
+    "doc_6369.txt"
+  ]
+}

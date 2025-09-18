@@ -1,0 +1,10 @@
+{
+  "query": "What year was New York University involved in the publication of Lecture Notes in Mathematics?",
+  "response": [
+    "doc_12822.txt",
+    "doc_12813.txt",
+    "doc_12821.txt",
+    "doc_12812.txt",
+    "doc_12814.txt"
+  ]
+}

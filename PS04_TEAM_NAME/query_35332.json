@@ -1,0 +1,10 @@
+{
+  "query": "Who is Deanna, as mentioned in the FT-ODX (Outstanding Directors Exchange) New York organized by Financial Times newsletter?",
+  "response": [
+    "doc_23501.txt",
+    "doc_23502.txt",
+    "doc_19196.txt",
+    "doc_19191.txt",
+    "doc_277.txt"
+  ]
+}

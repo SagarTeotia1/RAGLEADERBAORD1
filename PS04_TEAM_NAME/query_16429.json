@@ -1,0 +1,10 @@
+{
+  "query": "What was Hera asking Jason to do?",
+  "response": [
+    "doc_9550.txt",
+    "doc_9548.txt",
+    "doc_9547.txt",
+    "doc_9552.txt",
+    "doc_9555.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Is the Commission aware of the step referred to?",
+  "response": [
+    "doc_11821.txt",
+    "doc_23870.txt",
+    "doc_16441.txt",
+    "doc_20830.txt",
+    "doc_23845.txt"
+  ]
+}

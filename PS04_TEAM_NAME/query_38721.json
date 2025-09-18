@@ -1,0 +1,10 @@
+{
+  "query": "Which countries are included in the Northern Africa region according to the Nations Online map?",
+  "response": [
+    "doc_8789.txt",
+    "doc_8788.txt",
+    "doc_8784.txt",
+    "doc_22691.txt",
+    "doc_8786.txt"
+  ]
+}

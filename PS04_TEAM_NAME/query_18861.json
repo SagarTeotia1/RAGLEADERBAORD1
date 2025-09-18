@@ -1,0 +1,10 @@
+{
+  "query": "What time of year is Mr. Rank visiting Trinidad?",
+  "response": [
+    "doc_13479.txt",
+    "doc_13482.txt",
+    "doc_13488.txt",
+    "doc_13472.txt",
+    "doc_13478.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What potential change to the EU’s voting system is suggested to maintain institutional balance?",
+  "response": [
+    "doc_17381.txt",
+    "doc_19062.txt",
+    "doc_8816.txt",
+    "doc_23636.txt",
+    "doc_12150.txt"
+  ]
+}

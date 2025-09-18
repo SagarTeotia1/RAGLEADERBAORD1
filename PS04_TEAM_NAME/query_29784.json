@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, who was Queen Elizabeth's Attorney General?",
+  "response": [
+    "doc_17283.txt",
+    "doc_17298.txt",
+    "doc_17299.txt",
+    "doc_17289.txt",
+    "doc_17287.txt"
+  ]
+}

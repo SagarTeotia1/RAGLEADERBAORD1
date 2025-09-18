@@ -1,0 +1,10 @@
+{
+  "query": "Which NHL players were traded as part of the Calgary Flames trade to the St. Louis Blues?",
+  "response": [
+    "doc_15540.txt",
+    "doc_15538.txt",
+    "doc_15537.txt",
+    "doc_1993.txt",
+    "doc_15542.txt"
+  ]
+}

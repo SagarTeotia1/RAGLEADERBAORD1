@@ -1,0 +1,10 @@
+{
+  "query": "What river is Buenos Aires located on, and which other countries does its drainage basin include?",
+  "response": [
+    "doc_14306.txt",
+    "doc_8850.txt",
+    "doc_8851.txt",
+    "doc_14307.txt",
+    "doc_4337.txt"
+  ]
+}

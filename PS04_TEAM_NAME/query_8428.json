@@ -1,0 +1,10 @@
+{
+  "query": "What Missouri products are mentioned as potential gifts?",
+  "response": [
+    "doc_21167.txt",
+    "doc_1348.txt",
+    "doc_1359.txt",
+    "doc_1360.txt",
+    "doc_1357.txt"
+  ]
+}

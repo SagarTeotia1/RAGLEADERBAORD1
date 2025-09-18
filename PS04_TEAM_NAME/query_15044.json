@@ -1,0 +1,10 @@
+{
+  "query": "When was the New South Wales Rugby League formed?",
+  "response": [
+    "doc_8721.txt",
+    "doc_8720.txt",
+    "doc_18658.txt",
+    "doc_18657.txt",
+    "doc_8719.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was James Cameron’s first directorial role, and who produced it?",
+  "response": [
+    "doc_4984.txt",
+    "doc_4990.txt",
+    "doc_4985.txt",
+    "doc_4991.txt",
+    "doc_4987.txt"
+  ]
+}

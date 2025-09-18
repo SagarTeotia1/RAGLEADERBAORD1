@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Osama bin Laden and three other men during a firefight?",
+  "response": [
+    "doc_20684.txt",
+    "doc_20683.txt",
+    "doc_20673.txt",
+    "doc_20685.txt",
+    "doc_17972.txt"
+  ]
+}

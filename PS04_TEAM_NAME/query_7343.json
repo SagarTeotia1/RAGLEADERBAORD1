@@ -1,0 +1,10 @@
+{
+  "query": "What type of building was the “Commercial Building for James Tracy” described as?",
+  "response": [
+    "doc_4177.txt",
+    "doc_10091.txt",
+    "doc_10088.txt",
+    "doc_10090.txt",
+    "doc_10092.txt"
+  ]
+}

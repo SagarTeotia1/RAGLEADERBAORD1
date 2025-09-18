@@ -1,0 +1,10 @@
+{
+  "query": "What is the proposed increase in the EU budget, expressed in EUR?",
+  "response": [
+    "doc_17257.txt",
+    "doc_17604.txt",
+    "doc_17597.txt",
+    "doc_17620.txt",
+    "doc_17563.txt"
+  ]
+}

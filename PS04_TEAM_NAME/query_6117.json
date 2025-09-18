@@ -1,0 +1,10 @@
+{
+  "query": "What was Ronald Reagan’s father’s name?",
+  "response": [
+    "doc_3568.txt",
+    "doc_3571.txt",
+    "doc_3570.txt",
+    "doc_3567.txt",
+    "doc_3572.txt"
+  ]
+}

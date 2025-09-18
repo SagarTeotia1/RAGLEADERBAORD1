@@ -1,0 +1,10 @@
+{
+  "query": "What is Lincoln Heights described as being?",
+  "response": [
+    "doc_13067.txt",
+    "doc_13058.txt",
+    "doc_13052.txt",
+    "doc_769.txt",
+    "doc_4509.txt"
+  ]
+}

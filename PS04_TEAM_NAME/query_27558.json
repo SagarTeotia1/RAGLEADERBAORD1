@@ -1,0 +1,10 @@
+{
+  "query": "According to one strategist, what was Trump’s potential ceiling in the election?",
+  "response": [
+    "doc_5972.txt",
+    "doc_5975.txt",
+    "doc_3807.txt",
+    "doc_2763.txt",
+    "doc_3811.txt"
+  ]
+}

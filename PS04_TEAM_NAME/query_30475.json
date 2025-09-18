@@ -1,0 +1,10 @@
+{
+  "query": "Who are the current band members of The Prodigy, according to the provided information?",
+  "response": [
+    "doc_17723.txt",
+    "doc_17722.txt",
+    "doc_17719.txt",
+    "doc_17721.txt",
+    "doc_17716.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, what was a key activity organized through Dick Armey’s congressional office during a political campaign?",
+  "response": [
+    "doc_1933.txt",
+    "doc_1928.txt",
+    "doc_1936.txt",
+    "doc_1920.txt",
+    "doc_1923.txt"
+  ]
+}

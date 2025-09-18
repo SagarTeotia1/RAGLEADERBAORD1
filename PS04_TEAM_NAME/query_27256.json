@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the collection of letters, “From Main Street to Stockholm,” published?",
+  "response": [
+    "doc_15829.txt",
+    "doc_15828.txt",
+    "doc_15831.txt",
+    "doc_15832.txt",
+    "doc_15830.txt"
+  ]
+}

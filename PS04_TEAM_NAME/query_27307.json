@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how much gold is contained in an 18-karat Apple Watch Edition?",
+  "response": [
+    "doc_15870.txt",
+    "doc_15871.txt",
+    "doc_15860.txt",
+    "doc_15862.txt",
+    "doc_15861.txt"
+  ]
+}

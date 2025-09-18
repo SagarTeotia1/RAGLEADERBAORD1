@@ -1,0 +1,10 @@
+{
+  "query": "What year did Brown graduate from Nashville’s Fisk University?",
+  "response": [
+    "doc_20191.txt",
+    "doc_8994.txt",
+    "doc_8981.txt",
+    "doc_7545.txt",
+    "doc_5576.txt"
+  ]
+}

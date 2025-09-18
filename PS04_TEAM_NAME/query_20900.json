@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many albums has Snoop Dogg sold worldwide?",
+  "response": [
+    "doc_12045.txt",
+    "doc_15009.txt",
+    "doc_19923.txt",
+    "doc_683.txt",
+    "doc_19921.txt"
+  ]
+}

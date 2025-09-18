@@ -1,0 +1,10 @@
+{
+  "query": "What county in Ireland did Brosnan live in for 12 years during his childhood?",
+  "response": [
+    "doc_23808.txt",
+    "doc_23810.txt",
+    "doc_23799.txt",
+    "doc_23802.txt",
+    "doc_23809.txt"
+  ]
+}

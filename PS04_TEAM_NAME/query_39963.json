@@ -1,0 +1,10 @@
+{
+  "query": "Which American novelist is credited with helping to publish “A Confederacy of Dunces”?",
+  "response": [
+    "doc_3023.txt",
+    "doc_14083.txt",
+    "doc_14090.txt",
+    "doc_5764.txt",
+    "doc_3040.txt"
+  ]
+}

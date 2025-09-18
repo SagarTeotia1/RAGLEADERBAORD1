@@ -1,0 +1,10 @@
+{
+  "query": "Which artist had a hit album titled \"I Love Rock n' Roll\" in 1982?",
+  "response": [
+    "doc_22550.txt",
+    "doc_22559.txt",
+    "doc_22566.txt",
+    "doc_22565.txt",
+    "doc_22551.txt"
+  ]
+}

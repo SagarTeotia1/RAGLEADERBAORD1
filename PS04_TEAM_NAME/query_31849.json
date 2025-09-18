@@ -1,0 +1,10 @@
+{
+  "query": "What was the final score of the LMU game, including the free throw points?",
+  "response": [
+    "doc_18564.txt",
+    "doc_6715.txt",
+    "doc_18563.txt",
+    "doc_18566.txt",
+    "doc_18569.txt"
+  ]
+}

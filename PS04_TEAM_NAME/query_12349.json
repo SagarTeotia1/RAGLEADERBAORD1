@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, when did the *Gilmore Girls* television series originally air?",
+  "response": [
+    "doc_7188.txt",
+    "doc_7197.txt",
+    "doc_7194.txt",
+    "doc_7193.txt",
+    "doc_7191.txt"
+  ]
+}

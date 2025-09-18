@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the Chief of Staff of the Army mentioned in the passage?",
+  "response": [
+    "doc_6481.txt",
+    "doc_6478.txt",
+    "doc_18392.txt",
+    "doc_18399.txt",
+    "doc_16645.txt"
+  ]
+}

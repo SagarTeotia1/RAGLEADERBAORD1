@@ -1,0 +1,10 @@
+{
+  "query": "According to the resolution, what was the EU-27 error rate for agriculture in 2008, and which areas still experienced significant errors?",
+  "response": [
+    "doc_23212.txt",
+    "doc_10803.txt",
+    "doc_829.txt",
+    "doc_21037.txt",
+    "doc_17612.txt"
+  ]
+}

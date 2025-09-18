@@ -1,0 +1,10 @@
+{
+  "query": "What was the largest tax hike in Kansas history, according to the article from cjonline.com?",
+  "response": [
+    "doc_17060.txt",
+    "doc_1348.txt",
+    "doc_17063.txt",
+    "doc_17061.txt",
+    "doc_1350.txt"
+  ]
+}

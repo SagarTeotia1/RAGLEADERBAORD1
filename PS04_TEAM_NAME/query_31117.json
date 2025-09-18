@@ -1,0 +1,10 @@
+{
+  "query": "What Indian reservation is located near Glacier National Park?",
+  "response": [
+    "doc_18134.txt",
+    "doc_18142.txt",
+    "doc_18131.txt",
+    "doc_18135.txt",
+    "doc_18139.txt"
+  ]
+}

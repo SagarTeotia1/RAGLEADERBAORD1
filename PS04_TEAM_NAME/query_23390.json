@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the utility move the rock river from Beloit to the school?",
+  "response": [
+    "doc_1639.txt",
+    "doc_1648.txt",
+    "doc_14038.txt",
+    "doc_14049.txt",
+    "doc_1641.txt"
+  ]
+}

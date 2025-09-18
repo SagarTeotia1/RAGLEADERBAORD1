@@ -1,0 +1,10 @@
+{
+  "query": "What Roman numeral is found around the border of the note?",
+  "response": [
+    "doc_2905.txt",
+    "doc_2907.txt",
+    "doc_2918.txt",
+    "doc_14583.txt",
+    "doc_14115.txt"
+  ]
+}

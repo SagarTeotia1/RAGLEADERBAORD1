@@ -1,0 +1,10 @@
+{
+  "query": "From what Latin word do the units “inch” and “ounce” derive?",
+  "response": [
+    "doc_12750.txt",
+    "doc_12752.txt",
+    "doc_12753.txt",
+    "doc_12741.txt",
+    "doc_12751.txt"
+  ]
+}

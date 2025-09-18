@@ -1,0 +1,10 @@
+{
+  "query": "During which period did Hans Holbein the Younger work at the English court?",
+  "response": [
+    "doc_21505.txt",
+    "doc_21503.txt",
+    "doc_21501.txt",
+    "doc_21502.txt",
+    "doc_21510.txt"
+  ]
+}

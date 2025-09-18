@@ -1,0 +1,10 @@
+{
+  "query": "What is the relationship between Los Angeles County and Japan, according to the provided documents?",
+  "response": [
+    "doc_22015.txt",
+    "doc_22023.txt",
+    "doc_22021.txt",
+    "doc_8782.txt",
+    "doc_786.txt"
+  ]
+}

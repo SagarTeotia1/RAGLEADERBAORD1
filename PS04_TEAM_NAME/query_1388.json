@@ -1,0 +1,10 @@
+{
+  "query": "In what television series did Rufus Sewell play an “Obergruppenführer”?",
+  "response": [
+    "doc_781.txt",
+    "doc_18898.txt",
+    "doc_9907.txt",
+    "doc_185.txt",
+    "doc_9904.txt"
+  ]
+}

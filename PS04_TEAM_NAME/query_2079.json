@@ -1,0 +1,10 @@
+{
+  "query": "What role was Kish instructing Saul to fulfill?",
+  "response": [
+    "doc_1241.txt",
+    "doc_1240.txt",
+    "doc_1248.txt",
+    "doc_1243.txt",
+    "doc_1246.txt"
+  ]
+}

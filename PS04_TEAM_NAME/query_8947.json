@@ -1,0 +1,10 @@
+{
+  "query": "When was the “Connecticut: 50 Objects/50 Stories” exhibition held?",
+  "response": [
+    "doc_11200.txt",
+    "doc_11201.txt",
+    "doc_11198.txt",
+    "doc_11199.txt",
+    "doc_11197.txt"
+  ]
+}

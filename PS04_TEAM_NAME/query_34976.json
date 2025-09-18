@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the painting by Sir Joshua Reynolds featuring Sarah Siddons?",
+  "response": [
+    "doc_20415.txt",
+    "doc_20407.txt",
+    "doc_20408.txt",
+    "doc_20411.txt",
+    "doc_20405.txt"
+  ]
+}

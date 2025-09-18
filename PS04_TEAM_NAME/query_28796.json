@@ -1,0 +1,10 @@
+{
+  "query": "What specific actions does the passage call on the Russian authorities to take regarding election observation?",
+  "response": [
+    "doc_5894.txt",
+    "doc_18360.txt",
+    "doc_5893.txt",
+    "doc_14689.txt",
+    "doc_5888.txt"
+  ]
+}

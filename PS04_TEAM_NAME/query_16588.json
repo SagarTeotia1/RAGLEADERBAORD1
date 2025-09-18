@@ -1,0 +1,10 @@
+{
+  "query": "What was the timeframe of the Battle of Jutland?",
+  "response": [
+    "doc_9642.txt",
+    "doc_9629.txt",
+    "doc_9628.txt",
+    "doc_9640.txt",
+    "doc_9643.txt"
+  ]
+}

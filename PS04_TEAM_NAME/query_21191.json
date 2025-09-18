@@ -1,0 +1,10 @@
+{
+  "query": "Who was commonly known as “Scarface”?",
+  "response": [
+    "doc_12242.txt",
+    "doc_12240.txt",
+    "doc_12237.txt",
+    "doc_12233.txt",
+    "doc_12243.txt"
+  ]
+}

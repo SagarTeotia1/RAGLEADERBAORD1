@@ -1,0 +1,10 @@
+{
+  "query": "What event was the Eisenhower dollar coin created to commemorate?",
+  "response": [
+    "doc_5928.txt",
+    "doc_5912.txt",
+    "doc_5913.txt",
+    "doc_5911.txt",
+    "doc_5922.txt"
+  ]
+}

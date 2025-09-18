@@ -1,0 +1,10 @@
+{
+  "query": "What is Greg Norman's ranking in terms of multiple winners of the Memorial Tournament?",
+  "response": [
+    "doc_3287.txt",
+    "doc_3288.txt",
+    "doc_3299.txt",
+    "doc_3301.txt",
+    "doc_3298.txt"
+  ]
+}

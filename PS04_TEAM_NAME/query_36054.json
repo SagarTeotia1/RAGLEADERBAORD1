@@ -1,0 +1,10 @@
+{
+  "query": "What specific concern does the passage raise regarding access to medicines for the treatment of AIDS?",
+  "response": [
+    "doc_21031.txt",
+    "doc_8382.txt",
+    "doc_5749.txt",
+    "doc_10521.txt",
+    "doc_5750.txt"
+  ]
+}

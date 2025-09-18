@@ -1,0 +1,10 @@
+{
+  "query": "What is the ISBN associated with “Little Women” in the “Excel - Baker & Taylor” file?",
+  "response": [
+    "doc_11313.txt",
+    "doc_11314.txt",
+    "doc_11317.txt",
+    "doc_11316.txt",
+    "doc_11315.txt"
+  ]
+}

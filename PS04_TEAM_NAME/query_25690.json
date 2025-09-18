@@ -1,0 +1,10 @@
+{
+  "query": "What type of radar system was operated at Eldorado Air Force Station?",
+  "response": [
+    "doc_3419.txt",
+    "doc_3410.txt",
+    "doc_3414.txt",
+    "doc_3413.txt",
+    "doc_3409.txt"
+  ]
+}

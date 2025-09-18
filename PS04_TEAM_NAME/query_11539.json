@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the Kings’ game against the Jazz on April 30, 2003?",
+  "response": [
+    "doc_6719.txt",
+    "doc_18335.txt",
+    "doc_6717.txt",
+    "doc_6716.txt",
+    "doc_6713.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, who are returning to Earth after a spaceflight?",
+  "response": [
+    "doc_23950.txt",
+    "doc_612.txt",
+    "doc_607.txt",
+    "doc_23952.txt",
+    "doc_23955.txt"
+  ]
+}

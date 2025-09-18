@@ -1,0 +1,10 @@
+{
+  "query": "What was Dr. Sanders’s professional role?",
+  "response": [
+    "doc_19365.txt",
+    "doc_3738.txt",
+    "doc_11096.txt",
+    "doc_11099.txt",
+    "doc_8994.txt"
+  ]
+}

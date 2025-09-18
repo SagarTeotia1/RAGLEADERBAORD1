@@ -1,0 +1,10 @@
+{
+  "query": "What physical characteristics does the Thylacine possess, such as its legs and tail?",
+  "response": [
+    "doc_21786.txt",
+    "doc_21785.txt",
+    "doc_2676.txt",
+    "doc_21773.txt",
+    "doc_16554.txt"
+  ]
+}

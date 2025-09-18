@@ -1,0 +1,10 @@
+{
+  "query": "Why did the reporter find the Danish initiative disappointing?",
+  "response": [
+    "doc_17247.txt",
+    "doc_8669.txt",
+    "doc_17238.txt",
+    "doc_12808.txt",
+    "doc_8665.txt"
+  ]
+}

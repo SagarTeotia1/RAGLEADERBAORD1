@@ -1,0 +1,10 @@
+{
+  "query": "What is Fremont High School’s state test achievement gap?",
+  "response": [
+    "doc_8870.txt",
+    "doc_4739.txt",
+    "doc_8872.txt",
+    "doc_24237.txt",
+    "doc_20229.txt"
+  ]
+}

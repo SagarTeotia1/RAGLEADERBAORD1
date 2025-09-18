@@ -1,0 +1,10 @@
+{
+  "query": "What type of novels does Elmore write that are associated with cities like Miami?",
+  "response": [
+    "doc_764.txt",
+    "doc_773.txt",
+    "doc_765.txt",
+    "doc_771.txt",
+    "doc_769.txt"
+  ]
+}

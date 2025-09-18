@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what ceremony was closely followed in Hagia Sophia?",
+  "response": [
+    "doc_19772.txt",
+    "doc_19761.txt",
+    "doc_23321.txt",
+    "doc_23693.txt",
+    "doc_19762.txt"
+  ]
+}

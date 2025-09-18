@@ -1,0 +1,10 @@
+{
+  "query": "How many teachers were murdered in Colombia in 2010?",
+  "response": [
+    "doc_21183.txt",
+    "doc_21185.txt",
+    "doc_21184.txt",
+    "doc_21186.txt",
+    "doc_23961.txt"
+  ]
+}

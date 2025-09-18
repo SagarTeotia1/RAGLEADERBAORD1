@@ -1,0 +1,10 @@
+{
+  "query": "What specific requests did the EU make to the Ministry of Foreign Affairs regarding Hu Jia’s arrest?",
+  "response": [
+    "doc_3138.txt",
+    "doc_18123.txt",
+    "doc_5302.txt",
+    "doc_18124.txt",
+    "doc_19038.txt"
+  ]
+}

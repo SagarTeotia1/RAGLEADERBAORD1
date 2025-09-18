@@ -1,0 +1,10 @@
+{
+  "query": "Which river’s mouth did Columbus explore in 1498, specifically noting it extended to Trinidad and Venezuela?",
+  "response": [
+    "doc_5025.txt",
+    "doc_5026.txt",
+    "doc_5027.txt",
+    "doc_5024.txt",
+    "doc_5028.txt"
+  ]
+}

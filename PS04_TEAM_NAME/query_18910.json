@@ -1,0 +1,10 @@
+{
+  "query": "What action did the Chinese government take in response to the protests in Beijing?",
+  "response": [
+    "doc_10974.txt",
+    "doc_10976.txt",
+    "doc_10972.txt",
+    "doc_10984.txt",
+    "doc_10977.txt"
+  ]
+}

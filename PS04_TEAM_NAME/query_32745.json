@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked articles, what was the approximate width of a powerful tornado that ripped through downtown Waco?",
+  "response": [
+    "doc_19086.txt",
+    "doc_19089.txt",
+    "doc_19077.txt",
+    "doc_19076.txt",
+    "doc_19075.txt"
+  ]
+}

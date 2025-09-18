@@ -1,0 +1,10 @@
+{
+  "query": "What is the connection between the French phrase \"caillou du Rhin\" and the description of \"Austrian\" cut-crystal rhinestones?",
+  "response": [
+    "doc_1082.txt",
+    "doc_1113.txt",
+    "doc_1112.txt",
+    "doc_1081.txt",
+    "doc_1083.txt"
+  ]
+}

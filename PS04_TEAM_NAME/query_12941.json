@@ -1,0 +1,10 @@
+{
+  "query": "What was Boyz II Men’s R&B song ranking in 1994?",
+  "response": [
+    "doc_7542.txt",
+    "doc_7541.txt",
+    "doc_7540.txt",
+    "doc_7543.txt",
+    "doc_6767.txt"
+  ]
+}

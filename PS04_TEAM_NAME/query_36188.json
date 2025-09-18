@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, what caused the Titanic to fall towards the ocean floor?",
+  "response": [
+    "doc_21106.txt",
+    "doc_21097.txt",
+    "doc_21110.txt",
+    "doc_21099.txt",
+    "doc_21098.txt"
+  ]
+}

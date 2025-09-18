@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what criteria are used to determine Member States’ allocations for the budget subject to delegated management?",
+  "response": [
+    "doc_8880.txt",
+    "doc_17528.txt",
+    "doc_17550.txt",
+    "doc_15282.txt",
+    "doc_17530.txt"
+  ]
+}

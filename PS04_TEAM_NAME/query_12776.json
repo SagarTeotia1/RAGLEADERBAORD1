@@ -1,0 +1,10 @@
+{
+  "query": "What African nations and leaders are mentioned in relation to the Pan-African Movement (e.g., Ghana, Kwame Nkrumah)?",
+  "response": [
+    "doc_7421.txt",
+    "doc_7416.txt",
+    "doc_7414.txt",
+    "doc_7419.txt",
+    "doc_7413.txt"
+  ]
+}

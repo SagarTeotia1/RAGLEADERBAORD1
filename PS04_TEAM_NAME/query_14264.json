@@ -1,0 +1,10 @@
+{
+  "query": "In what region of the United States is Minnesota located?",
+  "response": [
+    "doc_8278.txt",
+    "doc_8283.txt",
+    "doc_8277.txt",
+    "doc_8279.txt",
+    "doc_8285.txt"
+  ]
+}

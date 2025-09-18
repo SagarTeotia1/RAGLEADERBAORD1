@@ -1,0 +1,10 @@
+{
+  "query": "From which region of the Americas was adobe brick commonly used, and what are the primary materials it’s made from?",
+  "response": [
+    "doc_16495.txt",
+    "doc_16499.txt",
+    "doc_14223.txt",
+    "doc_16504.txt",
+    "doc_16498.txt"
+  ]
+}

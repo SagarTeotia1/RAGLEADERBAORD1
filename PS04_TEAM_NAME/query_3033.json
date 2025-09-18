@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Guinevere’s situation related to Lancelot’s actions?",
+  "response": [
+    "doc_1846.txt",
+    "doc_1849.txt",
+    "doc_1844.txt",
+    "doc_1850.txt",
+    "doc_1838.txt"
+  ]
+}

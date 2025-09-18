@@ -1,0 +1,10 @@
+{
+  "query": "What type of transportation is available at the Montserrat Rail Station, as indicated by the MBTA link?",
+  "response": [
+    "doc_3668.txt",
+    "doc_3666.txt",
+    "doc_3669.txt",
+    "doc_3667.txt",
+    "doc_1614.txt"
+  ]
+}

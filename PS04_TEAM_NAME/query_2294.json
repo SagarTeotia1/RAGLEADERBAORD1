@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Juan Ponce de León land in Florida?",
+  "response": [
+    "doc_5028.txt",
+    "doc_5026.txt",
+    "doc_5025.txt",
+    "doc_5027.txt",
+    "doc_14306.txt"
+  ]
+}

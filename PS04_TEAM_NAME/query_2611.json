@@ -1,0 +1,10 @@
+{
+  "query": "Which US space program is mentioned as being significant during the 1960s?",
+  "response": [
+    "doc_618.txt",
+    "doc_23948.txt",
+    "doc_23954.txt",
+    "doc_5923.txt",
+    "doc_603.txt"
+  ]
+}

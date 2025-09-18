@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is the IRS’s general stance on the salary of ministers?",
+  "response": [
+    "doc_21432.txt",
+    "doc_21431.txt",
+    "doc_5226.txt",
+    "doc_21433.txt",
+    "doc_5223.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What did the Duchess of Alba say about her artworks?",
+  "response": [
+    "doc_13884.txt",
+    "doc_4565.txt",
+    "doc_21513.txt",
+    "doc_24100.txt",
+    "doc_4560.txt"
+  ]
+}

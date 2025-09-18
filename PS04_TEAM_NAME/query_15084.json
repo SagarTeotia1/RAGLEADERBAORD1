@@ -1,0 +1,10 @@
+{
+  "query": "What animal’s stomach lining is used to make Philadelphia pepper pot soup?",
+  "response": [
+    "doc_8750.txt",
+    "doc_8748.txt",
+    "doc_8749.txt",
+    "doc_8755.txt",
+    "doc_8767.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the restaurant that has historically been associated with Mardi Gras celebrations in New Orleans?",
+  "response": [
+    "doc_3511.txt",
+    "doc_3502.txt",
+    "doc_3510.txt",
+    "doc_3512.txt",
+    "doc_3513.txt"
+  ]
+}

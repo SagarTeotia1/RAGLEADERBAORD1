@@ -1,0 +1,10 @@
+{
+  "query": "In what region is El Salvador located?",
+  "response": [
+    "doc_538.txt",
+    "doc_534.txt",
+    "doc_552.txt",
+    "doc_539.txt",
+    "doc_553.txt"
+  ]
+}

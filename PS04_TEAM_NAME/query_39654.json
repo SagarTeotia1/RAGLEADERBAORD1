@@ -1,0 +1,10 @@
+{
+  "query": "Which countries voted against the applications to the NGO committee for ILGA and LBL?",
+  "response": [
+    "doc_23220.txt",
+    "doc_6670.txt",
+    "doc_3255.txt",
+    "doc_14299.txt",
+    "doc_23242.txt"
+  ]
+}

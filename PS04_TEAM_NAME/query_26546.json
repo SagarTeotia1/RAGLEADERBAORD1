@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what items are included in a basket for a Batman-themed promotion?",
+  "response": [
+    "doc_21619.txt",
+    "doc_8405.txt",
+    "doc_8457.txt",
+    "doc_8458.txt",
+    "doc_8456.txt"
+  ]
+}

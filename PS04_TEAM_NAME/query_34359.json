@@ -1,0 +1,10 @@
+{
+  "query": "What role did The Honeys play in some of the Beach Boys’ recordings, such as “Sounds of Summer”?",
+  "response": [
+    "doc_19990.txt",
+    "doc_19987.txt",
+    "doc_19989.txt",
+    "doc_19986.txt",
+    "doc_19992.txt"
+  ]
+}

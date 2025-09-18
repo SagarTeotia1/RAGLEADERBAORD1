@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject matter depicted in the painting “The Gleaners” by Jean-Franois Millet?",
+  "response": [
+    "doc_4276.txt",
+    "doc_4284.txt",
+    "doc_4277.txt",
+    "doc_4278.txt",
+    "doc_4281.txt"
+  ]
+}

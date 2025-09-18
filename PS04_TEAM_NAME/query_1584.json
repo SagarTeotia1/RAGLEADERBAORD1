@@ -1,0 +1,10 @@
+{
+  "query": "What is the history of the Rogue River Valley Railway between Medford and Jacksonville, Oregon?",
+  "response": [
+    "doc_891.txt",
+    "doc_890.txt",
+    "doc_893.txt",
+    "doc_892.txt",
+    "doc_894.txt"
+  ]
+}

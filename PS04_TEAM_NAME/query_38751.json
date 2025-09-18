@@ -1,0 +1,10 @@
+{
+  "query": "What was the central legal issue addressed in *Barron v. Baltimore*?",
+  "response": [
+    "doc_8570.txt",
+    "doc_8581.txt",
+    "doc_8569.txt",
+    "doc_8568.txt",
+    "doc_8584.txt"
+  ]
+}

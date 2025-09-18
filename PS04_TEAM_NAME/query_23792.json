@@ -1,0 +1,10 @@
+{
+  "query": "What opera features the “Love Duet from Act One”?",
+  "response": [
+    "doc_13804.txt",
+    "doc_323.txt",
+    "doc_330.txt",
+    "doc_244.txt",
+    "doc_322.txt"
+  ]
+}

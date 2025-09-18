@@ -1,0 +1,10 @@
+{
+  "query": "In what region of Italy is the city of Ferrara located?",
+  "response": [
+    "doc_15475.txt",
+    "doc_20240.txt",
+    "doc_20239.txt",
+    "doc_20237.txt",
+    "doc_20238.txt"
+  ]
+}

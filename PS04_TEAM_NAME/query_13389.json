@@ -1,0 +1,10 @@
+{
+  "query": "What type of food did Jeff Smith cover in “The Frugal Gourmet”?",
+  "response": [
+    "doc_7831.txt",
+    "doc_7822.txt",
+    "doc_7818.txt",
+    "doc_7821.txt",
+    "doc_7825.txt"
+  ]
+}

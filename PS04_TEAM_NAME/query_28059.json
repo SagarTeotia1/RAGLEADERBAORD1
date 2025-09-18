@@ -1,0 +1,10 @@
+{
+  "query": "What is one way the city of New York City’s transportation system differs from other systems?",
+  "response": [
+    "doc_16289.txt",
+    "doc_6899.txt",
+    "doc_16108.txt",
+    "doc_14177.txt",
+    "doc_13060.txt"
+  ]
+}

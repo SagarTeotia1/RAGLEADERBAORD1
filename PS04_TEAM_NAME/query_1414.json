@@ -1,0 +1,10 @@
+{
+  "query": "Where might you find souvenirs from Japan?",
+  "response": [
+    "doc_796.txt",
+    "doc_11763.txt",
+    "doc_788.txt",
+    "doc_789.txt",
+    "doc_795.txt"
+  ]
+}

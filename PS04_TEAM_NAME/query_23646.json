@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what time period is referenced as being similar to the time of Christ?",
+  "response": [
+    "doc_18616.txt",
+    "doc_22413.txt",
+    "doc_512.txt",
+    "doc_22403.txt",
+    "doc_18494.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What did Minnesota Governor Dayton’s inauguration in 1999 include?",
+  "response": [
+    "doc_5261.txt",
+    "doc_5276.txt",
+    "doc_5268.txt",
+    "doc_5267.txt",
+    "doc_5271.txt"
+  ]
+}

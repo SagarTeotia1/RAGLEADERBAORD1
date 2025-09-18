@@ -1,0 +1,10 @@
+{
+  "query": "What specific funding mechanism outlined in Article 8 of the Directive is currently experiencing delays?",
+  "response": [
+    "doc_23428.txt",
+    "doc_5632.txt",
+    "doc_16441.txt",
+    "doc_17511.txt",
+    "doc_18905.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific action did Parliament call on the Council to take regarding data exchange to combat smuggling?",
+  "response": [
+    "doc_8138.txt",
+    "doc_14255.txt",
+    "doc_3142.txt",
+    "doc_7951.txt",
+    "doc_7296.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was the Commission’s autumn forecast regarding Portugal’s public finances published?",
+  "response": [
+    "doc_22063.txt",
+    "doc_8933.txt",
+    "doc_10653.txt",
+    "doc_5845.txt",
+    "doc_6316.txt"
+  ]
+}

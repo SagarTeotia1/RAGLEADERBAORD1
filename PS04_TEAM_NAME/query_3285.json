@@ -1,0 +1,10 @@
+{
+  "query": "Who was Michael Crawford’s make-up supervisor in 1988?",
+  "response": [
+    "doc_1965.txt",
+    "doc_1969.txt",
+    "doc_1964.txt",
+    "doc_1968.txt",
+    "doc_1967.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Between what months do *Pultenaea muelleri* flowers typically appear?",
+  "response": [
+    "doc_10612.txt",
+    "doc_13967.txt",
+    "doc_18179.txt",
+    "doc_10610.txt",
+    "doc_13156.txt"
+  ]
+}

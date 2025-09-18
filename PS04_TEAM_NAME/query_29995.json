@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is the location of the Maui festival event?",
+  "response": [
+    "doc_4687.txt",
+    "doc_3501.txt",
+    "doc_4686.txt",
+    "doc_12185.txt",
+    "doc_3510.txt"
+  ]
+}

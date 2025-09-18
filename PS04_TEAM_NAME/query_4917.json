@@ -1,0 +1,10 @@
+{
+  "query": "Who created the character Mickey Mouse?",
+  "response": [
+    "doc_17206.txt",
+    "doc_17192.txt",
+    "doc_17196.txt",
+    "doc_17199.txt",
+    "doc_17204.txt"
+  ]
+}

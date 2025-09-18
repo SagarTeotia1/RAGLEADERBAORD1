@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what industry did Bandai originate from?",
+  "response": [
+    "doc_11763.txt",
+    "doc_11762.txt",
+    "doc_11764.txt",
+    "doc_11765.txt",
+    "doc_11767.txt"
+  ]
+}

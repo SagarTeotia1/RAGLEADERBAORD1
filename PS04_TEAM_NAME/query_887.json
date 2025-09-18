@@ -1,0 +1,10 @@
+{
+  "query": "In *Superman III*, what character did Kristin Kreuk portray?",
+  "response": [
+    "doc_500.txt",
+    "doc_495.txt",
+    "doc_501.txt",
+    "doc_494.txt",
+    "doc_498.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary role of City Point during the Siege of Petersburg?",
+  "response": [
+    "doc_20716.txt",
+    "doc_20719.txt",
+    "doc_20715.txt",
+    "doc_20717.txt",
+    "doc_20720.txt"
+  ]
+}

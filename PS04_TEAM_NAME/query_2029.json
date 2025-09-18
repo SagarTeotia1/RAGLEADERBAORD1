@@ -1,0 +1,10 @@
+{
+  "query": "In what city did the Los Angeles Chargers originally play before moving to San Diego?",
+  "response": [
+    "doc_11264.txt",
+    "doc_11268.txt",
+    "doc_11267.txt",
+    "doc_11271.txt",
+    "doc_11262.txt"
+  ]
+}

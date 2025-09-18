@@ -1,0 +1,10 @@
+{
+  "query": "Which European Parliament committee adopted a joint resolution condemning the bomb attacks in Mumbai?",
+  "response": [
+    "doc_4550.txt",
+    "doc_15131.txt",
+    "doc_21170.txt",
+    "doc_9179.txt",
+    "doc_9429.txt"
+  ]
+}

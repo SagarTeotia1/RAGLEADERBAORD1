@@ -1,0 +1,10 @@
+{
+  "query": "What does the passage state is interesting “not only because it foreshadows _The Light Fantastic_”?",
+  "response": [
+    "doc_20134.txt",
+    "doc_20550.txt",
+    "doc_8165.txt",
+    "doc_2152.txt",
+    "doc_20131.txt"
+  ]
+}

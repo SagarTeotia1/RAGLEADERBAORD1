@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary focus of the European Parliament debate regarding Iraq?",
+  "response": [
+    "doc_1760.txt",
+    "doc_24082.txt",
+    "doc_5073.txt",
+    "doc_17567.txt",
+    "doc_4628.txt"
+  ]
+}

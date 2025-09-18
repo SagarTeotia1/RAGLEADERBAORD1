@@ -1,0 +1,10 @@
+{
+  "query": "According to the texts, which authors explored the concept of El Dorado in their works (e.g., Voltaire, Thomas More)?",
+  "response": [
+    "doc_5099.txt",
+    "doc_5102.txt",
+    "doc_5106.txt",
+    "doc_5098.txt",
+    "doc_5107.txt"
+  ]
+}

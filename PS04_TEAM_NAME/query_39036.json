@@ -1,0 +1,10 @@
+{
+  "query": "What year was the film *Edward Scissorhands* released?",
+  "response": [
+    "doc_2191.txt",
+    "doc_2192.txt",
+    "doc_22844.txt",
+    "doc_2197.txt",
+    "doc_2198.txt"
+  ]
+}

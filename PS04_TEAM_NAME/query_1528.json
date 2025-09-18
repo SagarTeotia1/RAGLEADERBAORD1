@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary reason for the Berlin blockade and subsequent airlift, according to the provided sources?",
+  "response": [
+    "doc_876.txt",
+    "doc_886.txt",
+    "doc_875.txt",
+    "doc_870.txt",
+    "doc_872.txt"
+  ]
+}

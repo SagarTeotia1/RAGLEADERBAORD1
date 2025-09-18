@@ -1,0 +1,10 @@
+{
+  "query": "What was the fight against Nazi forces called?",
+  "response": [
+    "doc_10774.txt",
+    "doc_15910.txt",
+    "doc_15914.txt",
+    "doc_15923.txt",
+    "doc_15916.txt"
+  ]
+}

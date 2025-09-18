@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of men’s earnings do women in Australia earn for full-time employment?",
+  "response": [
+    "doc_14796.txt",
+    "doc_14795.txt",
+    "doc_14800.txt",
+    "doc_14797.txt",
+    "doc_14801.txt"
+  ]
+}

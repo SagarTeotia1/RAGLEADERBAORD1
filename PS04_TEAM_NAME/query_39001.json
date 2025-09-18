@@ -1,0 +1,10 @@
+{
+  "query": "Who directed *The Squaw Man*, and what was his role in establishing the early studio system?",
+  "response": [
+    "doc_22833.txt",
+    "doc_22832.txt",
+    "doc_22834.txt",
+    "doc_22831.txt",
+    "doc_22838.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many passengers can the Chevrolet Suburban accommodate?",
+  "response": [
+    "doc_17161.txt",
+    "doc_17152.txt",
+    "doc_17155.txt",
+    "doc_17160.txt",
+    "doc_17151.txt"
+  ]
+}

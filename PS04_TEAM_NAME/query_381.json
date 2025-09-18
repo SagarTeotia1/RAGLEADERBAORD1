@@ -1,0 +1,10 @@
+{
+  "query": "What was described as “frightful” on the Sharpsburg and Hagerstown Turnpike?",
+  "response": [
+    "doc_199.txt",
+    "doc_196.txt",
+    "doc_193.txt",
+    "doc_204.txt",
+    "doc_201.txt"
+  ]
+}

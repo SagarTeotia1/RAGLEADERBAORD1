@@ -1,0 +1,10 @@
+{
+  "query": "During what period did John Wayne campaign for Ronald Reagan?",
+  "response": [
+    "doc_23291.txt",
+    "doc_23288.txt",
+    "doc_20675.txt",
+    "doc_23290.txt",
+    "doc_23281.txt"
+  ]
+}

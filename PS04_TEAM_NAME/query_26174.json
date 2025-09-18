@@ -1,0 +1,10 @@
+{
+  "query": "Which provinces are mentioned in the links related to Samsung support centers?",
+  "response": [
+    "doc_4759.txt",
+    "doc_12061.txt",
+    "doc_12062.txt",
+    "doc_22173.txt",
+    "doc_22171.txt"
+  ]
+}

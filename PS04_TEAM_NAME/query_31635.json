@@ -1,0 +1,10 @@
+{
+  "query": "How long was Robinson Crusoe marooned in solitude before a similar account appeared?",
+  "response": [
+    "doc_18455.txt",
+    "doc_17757.txt",
+    "doc_18444.txt",
+    "doc_17770.txt",
+    "doc_17762.txt"
+  ]
+}

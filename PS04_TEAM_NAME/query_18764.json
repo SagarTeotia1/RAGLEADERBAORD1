@@ -1,0 +1,10 @@
+{
+  "query": "Who was sworn in as the first Governor of the State of Alaska?",
+  "response": [
+    "doc_16231.txt",
+    "doc_10895.txt",
+    "doc_21637.txt",
+    "doc_10899.txt",
+    "doc_10894.txt"
+  ]
+}

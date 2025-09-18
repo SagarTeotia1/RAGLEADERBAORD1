@@ -1,0 +1,10 @@
+{
+  "query": "Who did Jill St. John meet during her early career?",
+  "response": [
+    "doc_20587.txt",
+    "doc_20589.txt",
+    "doc_20586.txt",
+    "doc_20588.txt",
+    "doc_20598.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was James Caan’s previous profession?",
+  "response": [
+    "doc_23803.txt",
+    "doc_214.txt",
+    "doc_23809.txt",
+    "doc_23799.txt",
+    "doc_4985.txt"
+  ]
+}

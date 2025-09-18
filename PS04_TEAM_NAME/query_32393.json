@@ -1,0 +1,10 @@
+{
+  "query": "What type of instrument did Jeff Baxter use for a surf solo?",
+  "response": [
+    "doc_18893.txt",
+    "doc_18881.txt",
+    "doc_18892.txt",
+    "doc_18885.txt",
+    "doc_18886.txt"
+  ]
+}

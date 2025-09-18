@@ -1,0 +1,10 @@
+{
+  "query": "Where did David O. Quick cross the Oregon Trail?",
+  "response": [
+    "doc_16257.txt",
+    "doc_890.txt",
+    "doc_3328.txt",
+    "doc_891.txt",
+    "doc_20370.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which organization created the Codex Alimentarius Commission, and to whom does it report?",
+  "response": [
+    "doc_9361.txt",
+    "doc_9113.txt",
+    "doc_7099.txt",
+    "doc_20787.txt",
+    "doc_13308.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was the interim leader of the APP in 2005?",
+  "response": [
+    "doc_6425.txt",
+    "doc_8680.txt",
+    "doc_17635.txt",
+    "doc_3082.txt",
+    "doc_23708.txt"
+  ]
+}

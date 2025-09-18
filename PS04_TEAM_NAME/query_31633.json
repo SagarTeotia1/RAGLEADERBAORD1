@@ -1,0 +1,10 @@
+{
+  "query": "What types of people does Crusoe encounter during his travels (e.g., cannibals, pirates)?",
+  "response": [
+    "doc_18444.txt",
+    "doc_18458.txt",
+    "doc_18451.txt",
+    "doc_18448.txt",
+    "doc_18455.txt"
+  ]
+}

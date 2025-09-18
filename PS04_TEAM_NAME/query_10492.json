@@ -1,0 +1,10 @@
+{
+  "query": "Who was specifically the father of Balder, according to one of the provided sources?",
+  "response": [
+    "doc_6081.txt",
+    "doc_6077.txt",
+    "doc_6080.txt",
+    "doc_6083.txt",
+    "doc_6082.txt"
+  ]
+}

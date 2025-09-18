@@ -1,0 +1,10 @@
+{
+  "query": "What technique did Jackson Pollock primarily use to create his artwork, as described in the provided text?",
+  "response": [
+    "doc_9060.txt",
+    "doc_9061.txt",
+    "doc_9062.txt",
+    "doc_9067.txt",
+    "doc_9069.txt"
+  ]
+}

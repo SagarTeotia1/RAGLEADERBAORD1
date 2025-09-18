@@ -1,0 +1,10 @@
+{
+  "query": "What specific EU financial programmes have been utilized to support projects aimed at improving building energy efficiency?",
+  "response": [
+    "doc_17126.txt",
+    "doc_23444.txt",
+    "doc_12619.txt",
+    "doc_22065.txt",
+    "doc_14447.txt"
+  ]
+}

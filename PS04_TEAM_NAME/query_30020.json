@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what are some potential risks associated with medical imaging procedures like X-rays and CT scans?",
+  "response": [
+    "doc_17453.txt",
+    "doc_17451.txt",
+    "doc_17455.txt",
+    "doc_17461.txt",
+    "doc_17452.txt"
+  ]
+}

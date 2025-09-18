@@ -1,0 +1,10 @@
+{
+  "query": "When was Virginia founded?",
+  "response": [
+    "doc_17300.txt",
+    "doc_10067.txt",
+    "doc_14862.txt",
+    "doc_14861.txt",
+    "doc_9252.txt"
+  ]
+}

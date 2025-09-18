@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked documents, what is happening in the northern Pacific?",
+  "response": [
+    "doc_9617.txt",
+    "doc_9616.txt",
+    "doc_9611.txt",
+    "doc_9612.txt",
+    "doc_9614.txt"
+  ]
+}

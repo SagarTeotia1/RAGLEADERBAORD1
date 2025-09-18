@@ -1,0 +1,10 @@
+{
+  "query": "What happened to the restaurant that originally housed the McDonald's memorabilia?",
+  "response": [
+    "doc_6896.txt",
+    "doc_22425.txt",
+    "doc_7559.txt",
+    "doc_10230.txt",
+    "doc_21995.txt"
+  ]
+}

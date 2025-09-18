@@ -1,0 +1,10 @@
+{
+  "query": "What were the times of the ECON meetings on Wednesday, 19 May?",
+  "response": [
+    "doc_4786.txt",
+    "doc_20669.txt",
+    "doc_1144.txt",
+    "doc_19291.txt",
+    "doc_2455.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did the takeover of the Quinn Group by Anglo-Irish Bank occur?",
+  "response": [
+    "doc_3131.txt",
+    "doc_8160.txt",
+    "doc_21495.txt",
+    "doc_21494.txt",
+    "doc_9340.txt"
+  ]
+}

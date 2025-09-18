@@ -1,0 +1,10 @@
+{
+  "query": "What was the largest U.S. city west of Pittsburgh, and the second-largest port in the country?",
+  "response": [
+    "doc_21168.txt",
+    "doc_21162.txt",
+    "doc_21161.txt",
+    "doc_21167.txt",
+    "doc_6888.txt"
+  ]
+}

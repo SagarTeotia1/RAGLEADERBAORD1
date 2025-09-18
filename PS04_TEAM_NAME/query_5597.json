@@ -1,0 +1,10 @@
+{
+  "query": "Which actor received the Officer of the Order of Arts and Letters at a ceremony?",
+  "response": [
+    "doc_1488.txt",
+    "doc_1489.txt",
+    "doc_14342.txt",
+    "doc_1487.txt",
+    "doc_16985.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Saori Hayami participate in group exhibitions with several artists, including Taizo Yoshinaka?",
+  "response": [
+    "doc_594.txt",
+    "doc_595.txt",
+    "doc_593.txt",
+    "doc_22019.txt",
+    "doc_22023.txt"
+  ]
+}

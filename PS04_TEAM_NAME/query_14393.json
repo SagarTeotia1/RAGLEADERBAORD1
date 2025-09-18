@@ -1,0 +1,10 @@
+{
+  "query": "Besides Carthage, what other Phoenician colony is mentioned as being located in North Africa?",
+  "response": [
+    "doc_8351.txt",
+    "doc_8345.txt",
+    "doc_8352.txt",
+    "doc_8354.txt",
+    "doc_8355.txt"
+  ]
+}

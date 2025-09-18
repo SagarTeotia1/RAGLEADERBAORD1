@@ -1,0 +1,10 @@
+{
+  "query": "What programming period was being discussed in relation to the LIFE+ financial instrument?",
+  "response": [
+    "doc_18153.txt",
+    "doc_477.txt",
+    "doc_8884.txt",
+    "doc_20295.txt",
+    "doc_8885.txt"
+  ]
+}

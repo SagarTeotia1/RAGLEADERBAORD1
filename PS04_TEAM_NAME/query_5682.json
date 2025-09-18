@@ -1,0 +1,10 @@
+{
+  "query": "How many NCAA tournaments has Matt Hopper lettered in?",
+  "response": [
+    "doc_3303.txt",
+    "doc_24240.txt",
+    "doc_24250.txt",
+    "doc_24246.txt",
+    "doc_3292.txt"
+  ]
+}

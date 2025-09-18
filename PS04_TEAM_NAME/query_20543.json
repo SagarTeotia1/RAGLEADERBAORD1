@@ -1,0 +1,10 @@
+{
+  "query": "Who was nominated to be Ambassador to the Republic of Peru?",
+  "response": [
+    "doc_17115.txt",
+    "doc_22758.txt",
+    "doc_22761.txt",
+    "doc_22757.txt",
+    "doc_22763.txt"
+  ]
+}

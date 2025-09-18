@@ -1,0 +1,10 @@
+{
+  "query": "Could you provide me with the GHG emission forecast data for 2011, broken down by countries?",
+  "response": [
+    "doc_4667.txt",
+    "doc_10597.txt",
+    "doc_4315.txt",
+    "doc_6175.txt",
+    "doc_15928.txt"
+  ]
+}

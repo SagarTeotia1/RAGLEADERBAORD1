@@ -1,0 +1,10 @@
+{
+  "query": "What is the total amount of grave errors found in the EU’s accounts by the European Court of Auditors?",
+  "response": [
+    "doc_15925.txt",
+    "doc_829.txt",
+    "doc_9146.txt",
+    "doc_23212.txt",
+    "doc_12147.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Linsell House donated to the university?",
+  "response": [
+    "doc_19366.txt",
+    "doc_17294.txt",
+    "doc_19361.txt",
+    "doc_19365.txt",
+    "doc_5312.txt"
+  ]
+}

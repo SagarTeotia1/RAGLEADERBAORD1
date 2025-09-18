@@ -1,0 +1,10 @@
+{
+  "query": "In which sea are the islands of Palawan and Mindanao located?",
+  "response": [
+    "doc_12059.txt",
+    "doc_12061.txt",
+    "doc_12063.txt",
+    "doc_12056.txt",
+    "doc_12057.txt"
+  ]
+}

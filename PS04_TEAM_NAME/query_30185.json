@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Agency for Safety and Health at work located in Bilbao?",
+  "response": [
+    "doc_22327.txt",
+    "doc_7812.txt",
+    "doc_7811.txt",
+    "doc_7810.txt",
+    "doc_7809.txt"
+  ]
+}

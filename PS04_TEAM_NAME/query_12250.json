@@ -1,0 +1,10 @@
+{
+  "query": "What Greek letter represents dentistry, as indicated in the “Record Observer” article?",
+  "response": [
+    "doc_7149.txt",
+    "doc_7148.txt",
+    "doc_7147.txt",
+    "doc_7153.txt",
+    "doc_7150.txt"
+  ]
+}

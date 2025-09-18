@@ -1,0 +1,10 @@
+{
+  "query": "What is the reported drop in the number of Russian tourists traveling to Greece, according to official Russian statistics?",
+  "response": [
+    "doc_6654.txt",
+    "doc_131.txt",
+    "doc_10225.txt",
+    "doc_18361.txt",
+    "doc_19622.txt"
+  ]
+}

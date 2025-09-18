@@ -1,0 +1,10 @@
+{
+  "query": "What technology was utilized in Don Wetzel’s ATM, besides accepting PIN numbers?",
+  "response": [
+    "doc_6226.txt",
+    "doc_6225.txt",
+    "doc_6240.txt",
+    "doc_6238.txt",
+    "doc_6224.txt"
+  ]
+}

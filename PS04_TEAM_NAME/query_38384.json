@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s stance on whether the Irish government prevents Irish residents from purchasing health insurance from UK companies?",
+  "response": [
+    "doc_22511.txt",
+    "doc_14545.txt",
+    "doc_8125.txt",
+    "doc_14366.txt",
+    "doc_12941.txt"
+  ]
+}

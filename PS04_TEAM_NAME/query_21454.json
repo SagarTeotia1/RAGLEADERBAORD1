@@ -1,0 +1,10 @@
+{
+  "query": "Who makes nominations for the Hum Award for Best Designer Womenswear?",
+  "response": [
+    "doc_12367.txt",
+    "doc_6735.txt",
+    "doc_12366.txt",
+    "doc_6736.txt",
+    "doc_14602.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the Office of Institutional Research’s assessment of the numbers mentioned in the passage?",
+  "response": [
+    "doc_8196.txt",
+    "doc_14812.txt",
+    "doc_8038.txt",
+    "doc_11705.txt",
+    "doc_12543.txt"
+  ]
+}

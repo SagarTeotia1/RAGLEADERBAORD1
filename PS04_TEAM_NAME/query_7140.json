@@ -1,0 +1,10 @@
+{
+  "query": "What year were people surveyed who were born in Denmark in 1905?",
+  "response": [
+    "doc_3976.txt",
+    "doc_3975.txt",
+    "doc_3977.txt",
+    "doc_3974.txt",
+    "doc_23971.txt"
+  ]
+}

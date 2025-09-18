@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did Uncle Pete foster a love for?",
+  "response": [
+    "doc_17790.txt",
+    "doc_296.txt",
+    "doc_2821.txt",
+    "doc_17338.txt",
+    "doc_19438.txt"
+  ]
+}

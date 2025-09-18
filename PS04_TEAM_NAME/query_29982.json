@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what was the context surrounding the use of the phrase \"Senator, you're no Jack Kennedy\"?",
+  "response": [
+    "doc_17411.txt",
+    "doc_17410.txt",
+    "doc_17417.txt",
+    "doc_17412.txt",
+    "doc_17416.txt"
+  ]
+}

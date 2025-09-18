@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, in what year was Ivan Pavlov’s book “Conditioned Reflexes” published?",
+  "response": [
+    "doc_7164.txt",
+    "doc_7163.txt",
+    "doc_7166.txt",
+    "doc_7170.txt",
+    "doc_7168.txt"
+  ]
+}

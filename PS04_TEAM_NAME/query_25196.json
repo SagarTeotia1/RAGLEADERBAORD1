@@ -1,0 +1,10 @@
+{
+  "query": "Which river flows through Belgian territory?",
+  "response": [
+    "doc_14622.txt",
+    "doc_14617.txt",
+    "doc_14623.txt",
+    "doc_14619.txt",
+    "doc_14620.txt"
+  ]
+}

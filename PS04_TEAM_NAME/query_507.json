@@ -1,0 +1,10 @@
+{
+  "query": "According to Karl-Heinz Florenz, what should the Commission’s potential new proposal on REACH be viewed as?",
+  "response": [
+    "doc_310.txt",
+    "doc_311.txt",
+    "doc_312.txt",
+    "doc_315.txt",
+    "doc_314.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which spirits are highlighted in the \"Brooklyn Spirits\" book, and what are some of the drink themes?",
+  "response": [
+    "doc_4944.txt",
+    "doc_4946.txt",
+    "doc_4948.txt",
+    "doc_4945.txt",
+    "doc_4943.txt"
+  ]
+}

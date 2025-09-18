@@ -1,0 +1,10 @@
+{
+  "query": "What is the current US policy concerning the adoption of the metric system?",
+  "response": [
+    "doc_21969.txt",
+    "doc_12741.txt",
+    "doc_12752.txt",
+    "doc_12753.txt",
+    "doc_12750.txt"
+  ]
+}

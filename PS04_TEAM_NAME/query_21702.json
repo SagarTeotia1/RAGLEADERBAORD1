@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what language is the Old Norse form of the word \"window\" still used in today?",
+  "response": [
+    "doc_12505.txt",
+    "doc_12508.txt",
+    "doc_12509.txt",
+    "doc_12506.txt",
+    "doc_12510.txt"
+  ]
+}

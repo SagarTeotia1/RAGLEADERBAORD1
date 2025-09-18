@@ -1,0 +1,10 @@
+{
+  "query": "What is the origin of the name mentioned in the transcript from Columbia University?",
+  "response": [
+    "doc_6778.txt",
+    "doc_2648.txt",
+    "doc_14367.txt",
+    "doc_1308.txt",
+    "doc_1053.txt"
+  ]
+}

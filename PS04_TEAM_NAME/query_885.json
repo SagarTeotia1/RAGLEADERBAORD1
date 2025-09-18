@@ -1,0 +1,10 @@
+{
+  "query": "What is Lex Luthor’s relationship to his father, as described in the provided information?",
+  "response": [
+    "doc_500.txt",
+    "doc_493.txt",
+    "doc_21363.txt",
+    "doc_21362.txt",
+    "doc_494.txt"
+  ]
+}

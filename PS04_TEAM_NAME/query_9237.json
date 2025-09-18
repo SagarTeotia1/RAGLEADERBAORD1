@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, how did Rupert ultimately kill Brandon?",
+  "response": [
+    "doc_5325.txt",
+    "doc_5328.txt",
+    "doc_5323.txt",
+    "doc_19558.txt",
+    "doc_5324.txt"
+  ]
+}

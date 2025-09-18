@@ -1,0 +1,10 @@
+{
+  "query": "What was the Garrick Club primarily established for?",
+  "response": [
+    "doc_1450.txt",
+    "doc_1444.txt",
+    "doc_1447.txt",
+    "doc_1449.txt",
+    "doc_1453.txt"
+  ]
+}

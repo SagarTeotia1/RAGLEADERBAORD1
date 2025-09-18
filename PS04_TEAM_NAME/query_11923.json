@@ -1,0 +1,10 @@
+{
+  "query": "What was John Calvin’s role at Lancaster Theological Seminary before teaching at Duke?",
+  "response": [
+    "doc_18077.txt",
+    "doc_18078.txt",
+    "doc_18413.txt",
+    "doc_18415.txt",
+    "doc_18410.txt"
+  ]
+}

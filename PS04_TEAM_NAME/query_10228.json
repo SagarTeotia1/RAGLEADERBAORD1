@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Dwight D. Eisenhower die?",
+  "response": [
+    "doc_5911.txt",
+    "doc_5912.txt",
+    "doc_5928.txt",
+    "doc_5913.txt",
+    "doc_5926.txt"
+  ]
+}

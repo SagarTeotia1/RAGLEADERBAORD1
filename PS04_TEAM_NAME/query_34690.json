@@ -1,0 +1,10 @@
+{
+  "query": "Who earned an Academy Award for best actor?",
+  "response": [
+    "doc_4914.txt",
+    "doc_4919.txt",
+    "doc_4924.txt",
+    "doc_4918.txt",
+    "doc_4912.txt"
+  ]
+}

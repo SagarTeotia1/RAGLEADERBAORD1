@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is a key difference between the Hebraic Bible and the Qur’an?",
+  "response": [
+    "doc_15888.txt",
+    "doc_5043.txt",
+    "doc_5034.txt",
+    "doc_5045.txt",
+    "doc_5036.txt"
+  ]
+}

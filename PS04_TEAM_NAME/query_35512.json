@@ -1,0 +1,10 @@
+{
+  "query": "In 1981, what type of attempt was made against President Reagan?",
+  "response": [
+    "doc_20671.txt",
+    "doc_20676.txt",
+    "doc_20675.txt",
+    "doc_20672.txt",
+    "doc_20674.txt"
+  ]
+}

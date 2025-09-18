@@ -1,0 +1,10 @@
+{
+  "query": "Who did Chris Fernandez admire and meet at an event?",
+  "response": [
+    "doc_19015.txt",
+    "doc_12461.txt",
+    "doc_8780.txt",
+    "doc_12462.txt",
+    "doc_6795.txt"
+  ]
+}

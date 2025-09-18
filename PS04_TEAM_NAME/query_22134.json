@@ -1,0 +1,10 @@
+{
+  "query": "What significant achievements did the player described in the passage accomplish during his time as Stanley Cup champions?",
+  "response": [
+    "doc_1995.txt",
+    "doc_1996.txt",
+    "doc_1992.txt",
+    "doc_1994.txt",
+    "doc_2004.txt"
+  ]
+}

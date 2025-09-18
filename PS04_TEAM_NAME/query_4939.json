@@ -1,0 +1,10 @@
+{
+  "query": "What two spleenwort species were crossed to create “Asplenium × gravesii”?",
+  "response": [
+    "doc_2881.txt",
+    "doc_2880.txt",
+    "doc_13975.txt",
+    "doc_17773.txt",
+    "doc_13580.txt"
+  ]
+}

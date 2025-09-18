@@ -1,0 +1,10 @@
+{
+  "query": "For which network did Tom Hammond primarily work as a play-by-play announcer from 1987 to 2009?",
+  "response": [
+    "doc_4026.txt",
+    "doc_20064.txt",
+    "doc_24248.txt",
+    "doc_6206.txt",
+    "doc_15808.txt"
+  ]
+}

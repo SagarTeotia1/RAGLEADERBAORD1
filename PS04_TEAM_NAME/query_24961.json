@@ -1,0 +1,10 @@
+{
+  "query": "How many titles has Mariusz Pudzianowski won in the Europe’s Strongest Man competition?",
+  "response": [
+    "doc_15510.txt",
+    "doc_8682.txt",
+    "doc_3302.txt",
+    "doc_15517.txt",
+    "doc_12722.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where did Joe Dallesandro finish his tour in the movie \"Midnight Cowboy\"?",
+  "response": [
+    "doc_20370.txt",
+    "doc_9233.txt",
+    "doc_9245.txt",
+    "doc_24012.txt",
+    "doc_20375.txt"
+  ]
+}

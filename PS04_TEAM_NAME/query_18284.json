@@ -1,0 +1,10 @@
+{
+  "query": "What famous boxing matches are mentioned in the provided text (e.g., Hector Camacho vs. Roberto Duran)?",
+  "response": [
+    "doc_10578.txt",
+    "doc_10587.txt",
+    "doc_10576.txt",
+    "doc_10583.txt",
+    "doc_10586.txt"
+  ]
+}

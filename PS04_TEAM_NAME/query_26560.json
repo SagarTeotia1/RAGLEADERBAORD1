@@ -1,0 +1,10 @@
+{
+  "query": "According to the Shadowlands index, what types of sounds are reported to be heard near the Cottonwood tree?",
+  "response": [
+    "doc_15303.txt",
+    "doc_22382.txt",
+    "doc_22378.txt",
+    "doc_6358.txt",
+    "doc_22373.txt"
+  ]
+}

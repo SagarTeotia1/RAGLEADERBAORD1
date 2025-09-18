@@ -1,0 +1,10 @@
+{
+  "query": "What type of promotional scheme is specifically prohibited by the Directive?",
+  "response": [
+    "doc_2845.txt",
+    "doc_2835.txt",
+    "doc_2844.txt",
+    "doc_2846.txt",
+    "doc_2828.txt"
+  ]
+}

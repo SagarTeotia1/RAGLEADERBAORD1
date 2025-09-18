@@ -1,0 +1,10 @@
+{
+  "query": "How many Fuel Efficient Vehicle (FEV) parking spaces are offered at Marlins Park?",
+  "response": [
+    "doc_16122.txt",
+    "doc_16123.txt",
+    "doc_22500.txt",
+    "doc_15816.txt",
+    "doc_16492.txt"
+  ]
+}

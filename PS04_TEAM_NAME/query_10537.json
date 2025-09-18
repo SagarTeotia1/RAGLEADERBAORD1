@@ -1,0 +1,10 @@
+{
+  "query": "In 2012, how many barrels of beer were produced in the United States?",
+  "response": [
+    "doc_7172.txt",
+    "doc_7171.txt",
+    "doc_7177.txt",
+    "doc_7173.txt",
+    "doc_4949.txt"
+  ]
+}

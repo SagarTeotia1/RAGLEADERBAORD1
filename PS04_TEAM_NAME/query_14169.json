@@ -1,0 +1,10 @@
+{
+  "query": "What outdoor theater is described in Helen Keller’s journal, featuring performances of “The Miracle Worker”?",
+  "response": [
+    "doc_8212.txt",
+    "doc_8213.txt",
+    "doc_8214.txt",
+    "doc_8211.txt",
+    "doc_8210.txt"
+  ]
+}

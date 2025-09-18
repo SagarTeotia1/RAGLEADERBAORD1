@@ -1,0 +1,10 @@
+{
+  "query": "In what geographical zone is Townsville located, and what is a notable characteristic of its climate?",
+  "response": [
+    "doc_1764.txt",
+    "doc_1765.txt",
+    "doc_1776.txt",
+    "doc_1780.txt",
+    "doc_1781.txt"
+  ]
+}

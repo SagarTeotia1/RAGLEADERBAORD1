@@ -1,0 +1,10 @@
+{
+  "query": "What themes does the web series “Horace and Pete” explore?",
+  "response": [
+    "doc_7558.txt",
+    "doc_19600.txt",
+    "doc_19592.txt",
+    "doc_1723.txt",
+    "doc_11734.txt"
+  ]
+}

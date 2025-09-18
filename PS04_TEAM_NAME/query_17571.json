@@ -1,0 +1,10 @@
+{
+  "query": "What is the David Sheldrick Wildlife Trust’s role in elephant conservation?",
+  "response": [
+    "doc_10172.txt",
+    "doc_10159.txt",
+    "doc_10158.txt",
+    "doc_10166.txt",
+    "doc_10157.txt"
+  ]
+}

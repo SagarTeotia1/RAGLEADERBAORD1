@@ -1,0 +1,10 @@
+{
+  "query": "Which counties are served by the NOAA Weather Radio station WXK30?",
+  "response": [
+    "doc_10504.txt",
+    "doc_10506.txt",
+    "doc_10503.txt",
+    "doc_10505.txt",
+    "doc_16231.txt"
+  ]
+}

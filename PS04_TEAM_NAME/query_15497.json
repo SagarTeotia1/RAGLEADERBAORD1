@@ -1,0 +1,10 @@
+{
+  "query": "What university did Irwin Jacobs attend?",
+  "response": [
+    "doc_8987.txt",
+    "doc_12819.txt",
+    "doc_12817.txt",
+    "doc_21974.txt",
+    "doc_4258.txt"
+  ]
+}

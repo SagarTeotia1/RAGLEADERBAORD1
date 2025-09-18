@@ -1,0 +1,10 @@
+{
+  "query": "According to the article, how long does it take to walk from a hostel to the Cathedral?",
+  "response": [
+    "doc_17952.txt",
+    "doc_17951.txt",
+    "doc_17950.txt",
+    "doc_22181.txt",
+    "doc_17949.txt"
+  ]
+}

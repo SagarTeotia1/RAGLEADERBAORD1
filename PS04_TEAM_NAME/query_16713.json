@@ -1,0 +1,10 @@
+{
+  "query": "What did Tom McFadden observe about Drake’s statement, “Turn the 6 upside down, it’s a 9 now”?",
+  "response": [
+    "doc_9681.txt",
+    "doc_9680.txt",
+    "doc_9689.txt",
+    "doc_9682.txt",
+    "doc_9685.txt"
+  ]
+}

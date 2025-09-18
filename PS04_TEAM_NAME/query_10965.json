@@ -1,0 +1,10 @@
+{
+  "query": "What event does the Louisville Bats host that involves dogs?",
+  "response": [
+    "doc_6349.txt",
+    "doc_6358.txt",
+    "doc_6362.txt",
+    "doc_6353.txt",
+    "doc_6355.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the author’s earlier work mentioned in relation to *Robinson Crusoe*?",
+  "response": [
+    "doc_18455.txt",
+    "doc_17757.txt",
+    "doc_18454.txt",
+    "doc_17762.txt",
+    "doc_17754.txt"
+  ]
+}

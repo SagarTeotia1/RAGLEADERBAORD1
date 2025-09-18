@@ -1,0 +1,10 @@
+{
+  "query": "What were some of the supplies delivered during the Berlin Airlift (list at least three)?",
+  "response": [
+    "doc_876.txt",
+    "doc_886.txt",
+    "doc_875.txt",
+    "doc_883.txt",
+    "doc_881.txt"
+  ]
+}

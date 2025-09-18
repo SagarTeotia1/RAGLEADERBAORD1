@@ -1,0 +1,10 @@
+{
+  "query": "What inspired the character Manny in the movie *Scarface*, and how was this connection established?",
+  "response": [
+    "doc_12242.txt",
+    "doc_12237.txt",
+    "doc_12241.txt",
+    "doc_12249.txt",
+    "doc_12236.txt"
+  ]
+}

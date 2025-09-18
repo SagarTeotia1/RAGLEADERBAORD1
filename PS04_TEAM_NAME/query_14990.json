@@ -1,0 +1,10 @@
+{
+  "query": "For which video game console was the “Jurassic Park” Sega CD game released?",
+  "response": [
+    "doc_8693.txt",
+    "doc_12879.txt",
+    "doc_8692.txt",
+    "doc_12870.txt",
+    "doc_12874.txt"
+  ]
+}

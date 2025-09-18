@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred in 1975 that led to the Sugar Bowl moving to the Louisiana Superdome?",
+  "response": [
+    "doc_11269.txt",
+    "doc_11255.txt",
+    "doc_11266.txt",
+    "doc_11256.txt",
+    "doc_11270.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What club was William Thackeray a member of?",
+  "response": [
+    "doc_1445.txt",
+    "doc_1444.txt",
+    "doc_1450.txt",
+    "doc_1449.txt",
+    "doc_1447.txt"
+  ]
+}

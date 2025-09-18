@@ -1,0 +1,10 @@
+{
+  "query": "In the article about “Party of Five,” what was Scott Wolf’s role?",
+  "response": [
+    "doc_19271.txt",
+    "doc_19280.txt",
+    "doc_19273.txt",
+    "doc_19272.txt",
+    "doc_19283.txt"
+  ]
+}

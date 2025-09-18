@@ -1,0 +1,10 @@
+{
+  "query": "What was the initial reason for Henry VIII’s marriage to Catherine of Aragon?",
+  "response": [
+    "doc_23554.txt",
+    "doc_23553.txt",
+    "doc_23550.txt",
+    "doc_23551.txt",
+    "doc_23548.txt"
+  ]
+}

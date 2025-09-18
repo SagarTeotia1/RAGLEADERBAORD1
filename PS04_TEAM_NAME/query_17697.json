@@ -1,0 +1,10 @@
+{
+  "query": "Where are tax and duty-free shops located in Greece’s borders?",
+  "response": [
+    "doc_10247.txt",
+    "doc_6687.txt",
+    "doc_131.txt",
+    "doc_7450.txt",
+    "doc_18713.txt"
+  ]
+}

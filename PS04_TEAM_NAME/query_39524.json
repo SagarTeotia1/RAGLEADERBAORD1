@@ -1,0 +1,10 @@
+{
+  "query": "What country is the town Limpio located in?",
+  "response": [
+    "doc_6526.txt",
+    "doc_6516.txt",
+    "doc_8846.txt",
+    "doc_8851.txt",
+    "doc_6522.txt"
+  ]
+}

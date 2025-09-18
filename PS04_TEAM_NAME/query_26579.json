@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s current assessment regarding the conditions for triggering the mechanism under Directive 2001/55/EC?",
+  "response": [
+    "doc_16441.txt",
+    "doc_20780.txt",
+    "doc_14226.txt",
+    "doc_20775.txt",
+    "doc_3243.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was Yale University founded?",
+  "response": [
+    "doc_14449.txt",
+    "doc_14450.txt",
+    "doc_14451.txt",
+    "doc_11200.txt",
+    "doc_11198.txt"
+  ]
+}

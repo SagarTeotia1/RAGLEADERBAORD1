@@ -1,0 +1,10 @@
+{
+  "query": "Who was Dana Point named after, according to the “Road Tips” article?",
+  "response": [
+    "doc_7801.txt",
+    "doc_7800.txt",
+    "doc_7805.txt",
+    "doc_7799.txt",
+    "doc_7798.txt"
+  ]
+}

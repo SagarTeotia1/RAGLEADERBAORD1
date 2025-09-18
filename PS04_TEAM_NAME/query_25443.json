@@ -1,0 +1,10 @@
+{
+  "query": "Which military institution did George S. Patton attend before West Point?",
+  "response": [
+    "doc_14754.txt",
+    "doc_14753.txt",
+    "doc_14752.txt",
+    "doc_14751.txt",
+    "doc_14758.txt"
+  ]
+}

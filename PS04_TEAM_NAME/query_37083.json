@@ -1,0 +1,10 @@
+{
+  "query": "Considering the SNCM provides a public service in an island region receiving European structural funds, are there any relevant EU decisions, directives, or regulations?",
+  "response": [
+    "doc_21703.txt",
+    "doc_3707.txt",
+    "doc_7963.txt",
+    "doc_21852.txt",
+    "doc_6316.txt"
+  ]
+}

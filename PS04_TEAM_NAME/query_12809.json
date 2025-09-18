@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how many animals did Noah take on the ark, specifically referencing the “two by two” concept?",
+  "response": [
+    "doc_7437.txt",
+    "doc_7436.txt",
+    "doc_7438.txt",
+    "doc_7441.txt",
+    "doc_7447.txt"
+  ]
+}

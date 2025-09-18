@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of the original Star Trek TV series that had its ashes flown into space?",
+  "response": [
+    "doc_6249.txt",
+    "doc_15121.txt",
+    "doc_6244.txt",
+    "doc_6242.txt",
+    "doc_15113.txt"
+  ]
+}

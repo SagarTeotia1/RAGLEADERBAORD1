@@ -1,0 +1,10 @@
+{
+  "query": "What year was Todd Woodbridge born, and where was he raised?",
+  "response": [
+    "doc_10544.txt",
+    "doc_4613.txt",
+    "doc_10543.txt",
+    "doc_8712.txt",
+    "doc_4612.txt"
+  ]
+}

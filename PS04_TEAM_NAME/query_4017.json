@@ -1,0 +1,10 @@
+{
+  "query": "What was the highest grossing tour Taylor Swift completed in 2015?",
+  "response": [
+    "doc_2346.txt",
+    "doc_2348.txt",
+    "doc_2347.txt",
+    "doc_12024.txt",
+    "doc_12025.txt"
+  ]
+}

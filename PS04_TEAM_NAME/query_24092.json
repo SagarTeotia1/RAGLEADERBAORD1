@@ -1,0 +1,10 @@
+{
+  "query": "What is the bark of the Texas sugarberry described as?",
+  "response": [
+    "doc_4232.txt",
+    "doc_13977.txt",
+    "doc_4229.txt",
+    "doc_4226.txt",
+    "doc_4233.txt"
+  ]
+}

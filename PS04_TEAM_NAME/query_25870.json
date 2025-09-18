@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what alphabet did Turkey adopt in the 1930s?",
+  "response": [
+    "doc_15040.txt",
+    "doc_15041.txt",
+    "doc_15051.txt",
+    "doc_15044.txt",
+    "doc_15045.txt"
+  ]
+}

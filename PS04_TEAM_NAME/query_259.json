@@ -1,0 +1,10 @@
+{
+  "query": "What is Potsdam, New York, known for being a hub of?",
+  "response": [
+    "doc_8080.txt",
+    "doc_135.txt",
+    "doc_8078.txt",
+    "doc_8079.txt",
+    "doc_8081.txt"
+  ]
+}

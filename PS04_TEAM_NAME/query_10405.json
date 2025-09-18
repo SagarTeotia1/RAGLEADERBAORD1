@@ -1,0 +1,10 @@
+{
+  "query": "What animals are featured in Siegfried & Roy’s Secret Garden at The Mirage?",
+  "response": [
+    "doc_6028.txt",
+    "doc_6030.txt",
+    "doc_6032.txt",
+    "doc_6031.txt",
+    "doc_6034.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of defense seminar was presented by JHC featuring Tom Sharky?",
+  "response": [
+    "doc_4581.txt",
+    "doc_4583.txt",
+    "doc_4585.txt",
+    "doc_4582.txt",
+    "doc_4577.txt"
+  ]
+}

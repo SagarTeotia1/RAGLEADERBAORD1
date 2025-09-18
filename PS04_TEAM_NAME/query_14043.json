@@ -1,0 +1,10 @@
+{
+  "query": "What criteria will be used for appointing Board members, according to the text?",
+  "response": [
+    "doc_23655.txt",
+    "doc_23635.txt",
+    "doc_8150.txt",
+    "doc_12417.txt",
+    "doc_23636.txt"
+  ]
+}

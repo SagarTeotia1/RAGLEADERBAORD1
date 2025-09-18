@@ -1,0 +1,10 @@
+{
+  "query": "What colors are used in the Reverse Stroop experiment (as described in the Swarthmore College link)?",
+  "response": [
+    "doc_8960.txt",
+    "doc_8969.txt",
+    "doc_8975.txt",
+    "doc_8971.txt",
+    "doc_8964.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What company renovated the Charlemagne building?",
+  "response": [
+    "doc_10093.txt",
+    "doc_10090.txt",
+    "doc_20386.txt",
+    "doc_10087.txt",
+    "doc_2423.txt"
+  ]
+}

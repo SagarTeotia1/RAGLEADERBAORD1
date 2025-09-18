@@ -1,0 +1,10 @@
+{
+  "query": "In what year did “hit Do That To Me \\nMore Time” reach the number one spot on the Billboard Hot 100?",
+  "response": [
+    "doc_20559.txt",
+    "doc_20560.txt",
+    "doc_20558.txt",
+    "doc_20561.txt",
+    "doc_20563.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was a key promise made in Roosevelt’s fourth inaugural address?",
+  "response": [
+    "doc_19116.txt",
+    "doc_19119.txt",
+    "doc_9951.txt",
+    "doc_9948.txt",
+    "doc_19118.txt"
+  ]
+}

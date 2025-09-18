@@ -1,0 +1,10 @@
+{
+  "query": "The passage mentions a ship named Gabran's Scots fleet. Who was the commander of this fleet?",
+  "response": [
+    "doc_9636.txt",
+    "doc_9255.txt",
+    "doc_3820.txt",
+    "doc_5338.txt",
+    "doc_9641.txt"
+  ]
+}

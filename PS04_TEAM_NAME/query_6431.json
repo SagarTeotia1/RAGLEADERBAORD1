@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of Stephen King’s novel that features a fictional town and is referenced in a Springer PDF?",
+  "response": [
+    "doc_3711.txt",
+    "doc_3713.txt",
+    "doc_3719.txt",
+    "doc_3725.txt",
+    "doc_3714.txt"
+  ]
+}

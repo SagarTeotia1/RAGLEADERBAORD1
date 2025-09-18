@@ -1,0 +1,10 @@
+{
+  "query": "How much was allocated to the Visitors Centre in 2008, and where is this appropriation listed within the document?",
+  "response": [
+    "doc_22224.txt",
+    "doc_22192.txt",
+    "doc_22225.txt",
+    "doc_22230.txt",
+    "doc_22231.txt"
+  ]
+}

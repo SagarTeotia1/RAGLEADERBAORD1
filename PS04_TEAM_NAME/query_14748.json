@@ -1,0 +1,10 @@
+{
+  "query": "How many miles is the Kalalau trail if you want to do a day hike?",
+  "response": [
+    "doc_8537.txt",
+    "doc_18544.txt",
+    "doc_18545.txt",
+    "doc_18139.txt",
+    "doc_18536.txt"
+  ]
+}

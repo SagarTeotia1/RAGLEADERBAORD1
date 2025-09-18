@@ -1,0 +1,10 @@
+{
+  "query": "Which band reunited for the Live Aid benefit in 1985, featuring Jason Bonham?",
+  "response": [
+    "doc_2396.txt",
+    "doc_2390.txt",
+    "doc_2395.txt",
+    "doc_12026.txt",
+    "doc_2392.txt"
+  ]
+}

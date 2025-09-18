@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the film *Moonstruck* released?",
+  "response": [
+    "doc_23508.txt",
+    "doc_23515.txt",
+    "doc_23507.txt",
+    "doc_23509.txt",
+    "doc_23511.txt"
+  ]
+}

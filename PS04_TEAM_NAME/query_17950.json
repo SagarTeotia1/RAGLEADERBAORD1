@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided summaries, what is a characteristic of Singer’s novel *The Family Moskat*?",
+  "response": [
+    "doc_10390.txt",
+    "doc_10393.txt",
+    "doc_10394.txt",
+    "doc_10387.txt",
+    "doc_10396.txt"
+  ]
+}

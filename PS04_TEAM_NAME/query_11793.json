@@ -1,0 +1,10 @@
+{
+  "query": "Who was Willie Stargell, and what was his nickname?",
+  "response": [
+    "doc_6868.txt",
+    "doc_6869.txt",
+    "doc_6871.txt",
+    "doc_6867.txt",
+    "doc_6870.txt"
+  ]
+}

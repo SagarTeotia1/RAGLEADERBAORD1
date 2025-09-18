@@ -1,0 +1,10 @@
+{
+  "query": "What is the location of Corregidor Island in relation to Manila Bay?",
+  "response": [
+    "doc_11636.txt",
+    "doc_11641.txt",
+    "doc_11638.txt",
+    "doc_11642.txt",
+    "doc_11643.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which title of work is attributed to Sir Thomas Malory and mentions King Edward IV?",
+  "response": [
+    "doc_22251.txt",
+    "doc_22255.txt",
+    "doc_22257.txt",
+    "doc_22260.txt",
+    "doc_22247.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the musical “Tuck Everlasting” set?",
+  "response": [
+    "doc_17921.txt",
+    "doc_17920.txt",
+    "doc_17093.txt",
+    "doc_22313.txt",
+    "doc_22324.txt"
+  ]
+}

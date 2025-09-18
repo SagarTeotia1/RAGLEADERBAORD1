@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the 2010 French film that “The Target” is a remake of?",
+  "response": [
+    "doc_9708.txt",
+    "doc_9707.txt",
+    "doc_9705.txt",
+    "doc_9711.txt",
+    "doc_9710.txt"
+  ]
+}

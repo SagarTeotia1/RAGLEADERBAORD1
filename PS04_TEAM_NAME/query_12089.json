@@ -1,0 +1,10 @@
+{
+  "query": "What historical conflict involved battles between Russian troops and British, French, and Turkish forces in the 19th century?",
+  "response": [
+    "doc_23521.txt",
+    "doc_23516.txt",
+    "doc_23519.txt",
+    "doc_15918.txt",
+    "doc_15910.txt"
+  ]
+}

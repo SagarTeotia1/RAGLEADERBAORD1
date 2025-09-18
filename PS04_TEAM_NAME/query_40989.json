@@ -1,0 +1,10 @@
+{
+  "query": "What variety of eggplant is commonly found across sub-Saharan Africa?",
+  "response": [
+    "doc_18706.txt",
+    "doc_5809.txt",
+    "doc_18710.txt",
+    "doc_8219.txt",
+    "doc_8227.txt"
+  ]
+}

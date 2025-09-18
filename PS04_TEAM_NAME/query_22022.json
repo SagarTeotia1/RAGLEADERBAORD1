@@ -1,0 +1,10 @@
+{
+  "query": "How many full-length studio albums does Helmet have in its discography?",
+  "response": [
+    "doc_12714.txt",
+    "doc_12713.txt",
+    "doc_20047.txt",
+    "doc_3477.txt",
+    "doc_16700.txt"
+  ]
+}

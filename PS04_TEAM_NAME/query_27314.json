@@ -1,0 +1,10 @@
+{
+  "query": "What is the ranking of the Port of Corpus Christi in the United States?",
+  "response": [
+    "doc_15881.txt",
+    "doc_21168.txt",
+    "doc_21162.txt",
+    "doc_21163.txt",
+    "doc_21161.txt"
+  ]
+}

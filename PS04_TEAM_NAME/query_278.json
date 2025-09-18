@@ -1,0 +1,10 @@
+{
+  "query": "Since what accusations have been leveled against England?",
+  "response": [
+    "doc_4771.txt",
+    "doc_4773.txt",
+    "doc_557.txt",
+    "doc_4784.txt",
+    "doc_9252.txt"
+  ]
+}

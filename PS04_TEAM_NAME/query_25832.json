@@ -1,0 +1,10 @@
+{
+  "query": "What phrase did Harding call for after announcing his candidacy?",
+  "response": [
+    "doc_11685.txt",
+    "doc_11684.txt",
+    "doc_2763.txt",
+    "doc_13137.txt",
+    "doc_9959.txt"
+  ]
+}

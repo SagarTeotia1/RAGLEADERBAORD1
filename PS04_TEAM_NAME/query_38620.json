@@ -1,0 +1,10 @@
+{
+  "query": "Who sent the “Purple People Eaters” to help them?",
+  "response": [
+    "doc_22642.txt",
+    "doc_22639.txt",
+    "doc_22632.txt",
+    "doc_22641.txt",
+    "doc_22633.txt"
+  ]
+}

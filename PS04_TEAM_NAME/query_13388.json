@@ -1,0 +1,10 @@
+{
+  "query": "What is Jeff Smith’s profession according to the provided links?",
+  "response": [
+    "doc_7825.txt",
+    "doc_7818.txt",
+    "doc_7817.txt",
+    "doc_7831.txt",
+    "doc_7826.txt"
+  ]
+}

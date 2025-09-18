@@ -1,0 +1,10 @@
+{
+  "query": "What is the Daytona Beach Golf Course owned and operated by?",
+  "response": [
+    "doc_22792.txt",
+    "doc_22791.txt",
+    "doc_22790.txt",
+    "doc_23217.txt",
+    "doc_22296.txt"
+  ]
+}

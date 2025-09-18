@@ -1,0 +1,10 @@
+{
+  "query": "What radio show did Chris Carter host for many years, focusing exclusively on Beatles music?",
+  "response": [
+    "doc_3077.txt",
+    "doc_14337.txt",
+    "doc_8468.txt",
+    "doc_5567.txt",
+    "doc_908.txt"
+  ]
+}

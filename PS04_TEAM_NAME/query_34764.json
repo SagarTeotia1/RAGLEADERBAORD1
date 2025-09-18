@@ -1,0 +1,10 @@
+{
+  "query": "When were the first modern lock gates installed on a canal in Milan?",
+  "response": [
+    "doc_20236.txt",
+    "doc_20235.txt",
+    "doc_20243.txt",
+    "doc_20245.txt",
+    "doc_20253.txt"
+  ]
+}

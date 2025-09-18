@@ -1,0 +1,10 @@
+{
+  "query": "What is the final phrase spoken by Jane Eyre at the end of the novel?",
+  "response": [
+    "doc_645.txt",
+    "doc_632.txt",
+    "doc_643.txt",
+    "doc_644.txt",
+    "doc_636.txt"
+  ]
+}

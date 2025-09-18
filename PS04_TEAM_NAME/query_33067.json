@@ -1,0 +1,10 @@
+{
+  "query": "What was Fred Thompson’s initial career before entering politics?",
+  "response": [
+    "doc_19249.txt",
+    "doc_19247.txt",
+    "doc_19250.txt",
+    "doc_19256.txt",
+    "doc_16627.txt"
+  ]
+}

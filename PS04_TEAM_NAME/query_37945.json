@@ -1,0 +1,10 @@
+{
+  "query": "What was Sir Thomas Malory’s title when he authored *Le Morte d’Arthur*?",
+  "response": [
+    "doc_22260.txt",
+    "doc_22248.txt",
+    "doc_22247.txt",
+    "doc_22246.txt",
+    "doc_22254.txt"
+  ]
+}

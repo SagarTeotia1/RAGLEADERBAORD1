@@ -1,0 +1,10 @@
+{
+  "query": "What political event occurred in West Bengal in 1967, and which party won?",
+  "response": [
+    "doc_18990.txt",
+    "doc_18995.txt",
+    "doc_9867.txt",
+    "doc_18991.txt",
+    "doc_15956.txt"
+  ]
+}

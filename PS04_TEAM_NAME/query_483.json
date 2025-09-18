@@ -1,0 +1,10 @@
+{
+  "query": "What was a key request made by the Ghost in *Hamlet*?",
+  "response": [
+    "doc_7111.txt",
+    "doc_7118.txt",
+    "doc_7117.txt",
+    "doc_7114.txt",
+    "doc_7104.txt"
+  ]
+}

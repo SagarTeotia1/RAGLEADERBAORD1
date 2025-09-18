@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, which organization operated the New Entrance to Mammoth Cave?",
+  "response": [
+    "doc_20938.txt",
+    "doc_20939.txt",
+    "doc_20948.txt",
+    "doc_20944.txt",
+    "doc_16262.txt"
+  ]
+}

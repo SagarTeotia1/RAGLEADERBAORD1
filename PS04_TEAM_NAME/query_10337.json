@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commonwealth suing Pittsburgh and Philadelphia over?",
+  "response": [
+    "doc_17693.txt",
+    "doc_17679.txt",
+    "doc_17680.txt",
+    "doc_17689.txt",
+    "doc_5992.txt"
+  ]
+}

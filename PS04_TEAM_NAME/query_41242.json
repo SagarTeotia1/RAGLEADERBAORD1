@@ -1,0 +1,10 @@
+{
+  "query": "What is Aaron's status regarding its orientation?",
+  "response": [
+    "doc_1473.txt",
+    "doc_8331.txt",
+    "doc_8328.txt",
+    "doc_16525.txt",
+    "doc_6581.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the articles, what is MSG primarily used for in the food industry?",
+  "response": [
+    "doc_5480.txt",
+    "doc_5481.txt",
+    "doc_5485.txt",
+    "doc_5484.txt",
+    "doc_5483.txt"
+  ]
+}

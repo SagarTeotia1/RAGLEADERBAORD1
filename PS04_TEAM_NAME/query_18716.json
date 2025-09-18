@@ -1,0 +1,10 @@
+{
+  "query": "What is Wonder Woman’s design described as?",
+  "response": [
+    "doc_10867.txt",
+    "doc_10877.txt",
+    "doc_10880.txt",
+    "doc_10873.txt",
+    "doc_10872.txt"
+  ]
+}

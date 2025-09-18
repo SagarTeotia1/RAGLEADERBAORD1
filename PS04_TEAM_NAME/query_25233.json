@@ -1,0 +1,10 @@
+{
+  "query": "What type of services does City Cruises provide on the River Thames?",
+  "response": [
+    "doc_80.txt",
+    "doc_81.txt",
+    "doc_3488.txt",
+    "doc_3492.txt",
+    "doc_8247.txt"
+  ]
+}

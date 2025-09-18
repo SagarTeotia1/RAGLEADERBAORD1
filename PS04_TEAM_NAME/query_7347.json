@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how long before the bombardment of Fort Sumter did events occur?",
+  "response": [
+    "doc_206.txt",
+    "doc_198.txt",
+    "doc_4977.txt",
+    "doc_194.txt",
+    "doc_7933.txt"
+  ]
+}

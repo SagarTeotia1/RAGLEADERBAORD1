@@ -1,0 +1,10 @@
+{
+  "query": "What was Justice White’s approach to the Supreme Court appointments, as described in one of the linked articles?",
+  "response": [
+    "doc_18470.txt",
+    "doc_18466.txt",
+    "doc_18465.txt",
+    "doc_18469.txt",
+    "doc_18471.txt"
+  ]
+}

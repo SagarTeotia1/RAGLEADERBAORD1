@@ -1,0 +1,10 @@
+{
+  "query": "Which opera features a \"Toreador Song\"?",
+  "response": [
+    "doc_21961.txt",
+    "doc_326.txt",
+    "doc_323.txt",
+    "doc_21966.txt",
+    "doc_327.txt"
+  ]
+}

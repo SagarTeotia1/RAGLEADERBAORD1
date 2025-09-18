@@ -1,0 +1,10 @@
+{
+  "query": "What spy agency does Sterling Archer initially work for in the “Archer” series?",
+  "response": [
+    "doc_19570.txt",
+    "doc_19565.txt",
+    "doc_19572.txt",
+    "doc_6249.txt",
+    "doc_6244.txt"
+  ]
+}

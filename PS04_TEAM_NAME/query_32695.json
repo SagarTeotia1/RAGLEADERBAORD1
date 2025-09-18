@@ -1,0 +1,10 @@
+{
+  "query": "What year are the latest results from the Structure of Earnings Survey (SES) available?",
+  "response": [
+    "doc_19053.txt",
+    "doc_14800.txt",
+    "doc_14801.txt",
+    "doc_14809.txt",
+    "doc_865.txt"
+  ]
+}

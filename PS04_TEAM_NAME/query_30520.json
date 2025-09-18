@@ -1,0 +1,10 @@
+{
+  "query": "What song was sampled in the first version of “Smack My Bitch Up” by The Prodigy?",
+  "response": [
+    "doc_17732.txt",
+    "doc_17718.txt",
+    "doc_17717.txt",
+    "doc_17727.txt",
+    "doc_17721.txt"
+  ]
+}

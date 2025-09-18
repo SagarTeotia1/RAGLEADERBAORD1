@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, who authored the book \"Eat More, Weigh Less\"?",
+  "response": [
+    "doc_7030.txt",
+    "doc_7033.txt",
+    "doc_7036.txt",
+    "doc_7031.txt",
+    "doc_7040.txt"
+  ]
+}

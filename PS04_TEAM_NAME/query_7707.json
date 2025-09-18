@@ -1,0 +1,10 @@
+{
+  "query": "What was Michael Richards’s first Emmy win for, as mentioned in one of the linked articles?",
+  "response": [
+    "doc_4469.txt",
+    "doc_4460.txt",
+    "doc_4463.txt",
+    "doc_4468.txt",
+    "doc_4465.txt"
+  ]
+}

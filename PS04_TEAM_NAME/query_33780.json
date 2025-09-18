@@ -1,0 +1,10 @@
+{
+  "query": "Which band comprised Jimi Hendrix, Noel Redding, and Mitch Mitchell, and when was this group active?",
+  "response": [
+    "doc_8025.txt",
+    "doc_20903.txt",
+    "doc_20902.txt",
+    "doc_8026.txt",
+    "doc_8017.txt"
+  ]
+}

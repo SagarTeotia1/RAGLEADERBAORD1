@@ -1,0 +1,10 @@
+{
+  "query": "What geographical features were prominent in the region surrounding Vienna and Hungary, according to the provided text?",
+  "response": [
+    "doc_7201.txt",
+    "doc_7206.txt",
+    "doc_8638.txt",
+    "doc_23520.txt",
+    "doc_7344.txt"
+  ]
+}

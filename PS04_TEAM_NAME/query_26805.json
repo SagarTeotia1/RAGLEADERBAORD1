@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the motion picture trilogy coming soon from New Line Cinema?",
+  "response": [
+    "doc_15559.txt",
+    "doc_8410.txt",
+    "doc_4436.txt",
+    "doc_4431.txt",
+    "doc_8411.txt"
+  ]
+}

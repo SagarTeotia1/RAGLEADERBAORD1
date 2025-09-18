@@ -1,0 +1,10 @@
+{
+  "query": "How is the Mexican beer “Crown” being promoted and distributed in the United States?",
+  "response": [
+    "doc_10211.txt",
+    "doc_10220.txt",
+    "doc_10219.txt",
+    "doc_10210.txt",
+    "doc_10213.txt"
+  ]
+}

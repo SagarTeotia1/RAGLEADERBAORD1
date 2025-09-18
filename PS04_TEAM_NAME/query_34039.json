@@ -1,0 +1,10 @@
+{
+  "query": "What is the Council’s view regarding the EADS chairman’s decision to relocate production?",
+  "response": [
+    "doc_18908.txt",
+    "doc_11969.txt",
+    "doc_8324.txt",
+    "doc_4750.txt",
+    "doc_4528.txt"
+  ]
+}

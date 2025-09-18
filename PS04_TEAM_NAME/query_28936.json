@@ -1,0 +1,10 @@
+{
+  "query": "Who is Denis “Snake” Bélanger?",
+  "response": [
+    "doc_2006.txt",
+    "doc_1996.txt",
+    "doc_6130.txt",
+    "doc_2001.txt",
+    "doc_23063.txt"
+  ]
+}

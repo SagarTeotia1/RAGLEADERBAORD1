@@ -1,0 +1,10 @@
+{
+  "query": "What kind of story does the book tell about life during the Dust Bowl?",
+  "response": [
+    "doc_21984.txt",
+    "doc_21982.txt",
+    "doc_21983.txt",
+    "doc_21987.txt",
+    "doc_21985.txt"
+  ]
+}

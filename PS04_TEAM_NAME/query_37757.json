@@ -1,0 +1,10 @@
+{
+  "query": "What observation does Lee make about people’s behavior when they are present for an extended period?",
+  "response": [
+    "doc_22138.txt",
+    "doc_9222.txt",
+    "doc_20456.txt",
+    "doc_20464.txt",
+    "doc_7682.txt"
+  ]
+}

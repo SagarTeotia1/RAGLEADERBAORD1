@@ -1,0 +1,10 @@
+{
+  "query": "What potential economic benefit is associated with the European approach described in the text?",
+  "response": [
+    "doc_23716.txt",
+    "doc_24201.txt",
+    "doc_17572.txt",
+    "doc_17362.txt",
+    "doc_3316.txt"
+  ]
+}

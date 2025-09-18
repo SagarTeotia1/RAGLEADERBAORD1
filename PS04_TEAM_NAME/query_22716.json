@@ -1,0 +1,10 @@
+{
+  "query": "Which borough is home to the new Whitney Museum of American Art?",
+  "response": [
+    "doc_13058.txt",
+    "doc_13050.txt",
+    "doc_13051.txt",
+    "doc_13067.txt",
+    "doc_13054.txt"
+  ]
+}

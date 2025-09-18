@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is Florida’s state flower?",
+  "response": [
+    "doc_1352.txt",
+    "doc_1361.txt",
+    "doc_1353.txt",
+    "doc_1347.txt",
+    "doc_1348.txt"
+  ]
+}

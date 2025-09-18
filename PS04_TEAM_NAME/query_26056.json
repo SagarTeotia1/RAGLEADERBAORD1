@@ -1,0 +1,10 @@
+{
+  "query": "(This question is implied by the passage, but not explicitly stated) What is the subject of Question E-3503/08?",
+  "response": [
+    "doc_6116.txt",
+    "doc_24075.txt",
+    "doc_19587.txt",
+    "doc_23885.txt",
+    "doc_22443.txt"
+  ]
+}

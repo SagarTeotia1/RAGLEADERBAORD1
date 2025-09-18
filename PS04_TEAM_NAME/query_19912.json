@@ -1,0 +1,10 @@
+{
+  "query": "What was the publication date of “The Colorado Kid”?",
+  "response": [
+    "doc_3924.txt",
+    "doc_12784.txt",
+    "doc_12785.txt",
+    "doc_12794.txt",
+    "doc_12783.txt"
+  ]
+}

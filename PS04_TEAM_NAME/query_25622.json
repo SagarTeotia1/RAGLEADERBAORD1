@@ -1,0 +1,10 @@
+{
+  "query": "What four directions does the Palarivattom highway signal point lead to?",
+  "response": [
+    "doc_14851.txt",
+    "doc_14852.txt",
+    "doc_9962.txt",
+    "doc_14854.txt",
+    "doc_22940.txt"
+  ]
+}

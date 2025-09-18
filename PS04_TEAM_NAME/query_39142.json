@@ -1,0 +1,10 @@
+{
+  "query": "What is Fernando Paiva Jr.’s given name?",
+  "response": [
+    "doc_14306.txt",
+    "doc_13842.txt",
+    "doc_13833.txt",
+    "doc_13838.txt",
+    "doc_13832.txt"
+  ]
+}

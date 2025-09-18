@@ -1,0 +1,10 @@
+{
+  "query": "What historical event is linked to the concept of “chaos” as presented in *Paradise Lost*?",
+  "response": [
+    "doc_8728.txt",
+    "doc_8729.txt",
+    "doc_18245.txt",
+    "doc_18246.txt",
+    "doc_17766.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the report from the London School of Economics and Wellcome Trust, what was the total direct R&D cost for the four new drug development PPPs between 2000 and 2004?",
+  "response": [
+    "doc_8673.txt",
+    "doc_8675.txt",
+    "doc_8674.txt",
+    "doc_2614.txt",
+    "doc_23025.txt"
+  ]
+}

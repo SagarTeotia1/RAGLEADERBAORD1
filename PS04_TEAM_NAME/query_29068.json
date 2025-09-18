@@ -1,0 +1,10 @@
+{
+  "query": "What type of geometry is named after a Greek mathematician?",
+  "response": [
+    "doc_16946.txt",
+    "doc_16939.txt",
+    "doc_16940.txt",
+    "doc_16943.txt",
+    "doc_16942.txt"
+  ]
+}

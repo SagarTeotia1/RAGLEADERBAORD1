@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Franklin D. Roosevelt deliver his “Day of Infamy” speech?",
+  "response": [
+    "doc_12523.txt",
+    "doc_19116.txt",
+    "doc_12522.txt",
+    "doc_12526.txt",
+    "doc_19119.txt"
+  ]
+}

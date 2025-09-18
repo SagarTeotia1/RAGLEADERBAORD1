@@ -1,0 +1,10 @@
+{
+  "query": "Which political party did Willy Brandt belong to?",
+  "response": [
+    "doc_21729.txt",
+    "doc_21744.txt",
+    "doc_21741.txt",
+    "doc_21739.txt",
+    "doc_21742.txt"
+  ]
+}

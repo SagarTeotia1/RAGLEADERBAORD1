@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s opinion regarding the future economic model?",
+  "response": [
+    "doc_8065.txt",
+    "doc_474.txt",
+    "doc_15184.txt",
+    "doc_16707.txt",
+    "doc_942.txt"
+  ]
+}

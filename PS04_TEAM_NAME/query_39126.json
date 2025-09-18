@@ -1,0 +1,10 @@
+{
+  "query": "What commercial did Jason Alexander appear in during the Super Bowl?",
+  "response": [
+    "doc_22904.txt",
+    "doc_22894.txt",
+    "doc_22896.txt",
+    "doc_22895.txt",
+    "doc_22903.txt"
+  ]
+}

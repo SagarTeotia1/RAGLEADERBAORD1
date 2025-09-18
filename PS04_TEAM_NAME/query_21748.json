@@ -1,0 +1,10 @@
+{
+  "query": "What military service did a person mentioned in one of the documents have after World War I?",
+  "response": [
+    "doc_16648.txt",
+    "doc_14759.txt",
+    "doc_14758.txt",
+    "doc_12532.txt",
+    "doc_14757.txt"
+  ]
+}

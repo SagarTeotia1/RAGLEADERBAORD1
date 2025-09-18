@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many people participated in demonstrations surrounding Tiananmen Square in May 1989?",
+  "response": [
+    "doc_10975.txt",
+    "doc_10979.txt",
+    "doc_10972.txt",
+    "doc_10980.txt",
+    "doc_10977.txt"
+  ]
+}

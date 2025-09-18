@@ -1,0 +1,10 @@
+{
+  "query": "In what year was *In Cold Blood* first published?",
+  "response": [
+    "doc_3040.txt",
+    "doc_3023.txt",
+    "doc_3028.txt",
+    "doc_3034.txt",
+    "doc_3041.txt"
+  ]
+}

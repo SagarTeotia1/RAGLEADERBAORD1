@@ -1,0 +1,10 @@
+{
+  "query": "What specific action is the European Parliament requesting of the Commission and the Council regarding linguistic diversity?",
+  "response": [
+    "doc_19978.txt",
+    "doc_9173.txt",
+    "doc_14460.txt",
+    "doc_3315.txt",
+    "doc_22871.txt"
+  ]
+}

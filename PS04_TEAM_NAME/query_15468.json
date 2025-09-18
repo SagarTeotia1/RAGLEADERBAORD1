@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Santa Fe Trail Association publish a document related to the Santa Fe Trail?",
+  "response": [
+    "doc_20371.txt",
+    "doc_20376.txt",
+    "doc_20370.txt",
+    "doc_20372.txt",
+    "doc_663.txt"
+  ]
+}

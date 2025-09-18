@@ -1,0 +1,10 @@
+{
+  "query": "Through which countries did Marco Polo’s father and uncle travel before reaching China in 1275?",
+  "response": [
+    "doc_2308.txt",
+    "doc_2300.txt",
+    "doc_2298.txt",
+    "doc_2301.txt",
+    "doc_2302.txt"
+  ]
+}

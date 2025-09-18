@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what characteristics were valued in the man chosen to lead the people of Israel?",
+  "response": [
+    "doc_1251.txt",
+    "doc_7533.txt",
+    "doc_1247.txt",
+    "doc_1245.txt",
+    "doc_1240.txt"
+  ]
+}

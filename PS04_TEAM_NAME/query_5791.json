@@ -1,0 +1,10 @@
+{
+  "query": "What temperature ranges were found during the C2 column measurements?",
+  "response": [
+    "doc_12692.txt",
+    "doc_12697.txt",
+    "doc_12690.txt",
+    "doc_12693.txt",
+    "doc_12694.txt"
+  ]
+}

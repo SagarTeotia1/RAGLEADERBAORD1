@@ -1,0 +1,10 @@
+{
+  "query": "According to the UNHCR, how many immigrants and refugees drowned or disappeared in the Mediterranean in 2011?",
+  "response": [
+    "doc_15524.txt",
+    "doc_17065.txt",
+    "doc_6010.txt",
+    "doc_14096.txt",
+    "doc_14364.txt"
+  ]
+}

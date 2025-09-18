@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s estimate of the additional cost of a car caused by the imposition of the eco-tyre?",
+  "response": [
+    "doc_15144.txt",
+    "doc_2459.txt",
+    "doc_2272.txt",
+    "doc_7297.txt",
+    "doc_20026.txt"
+  ]
+}

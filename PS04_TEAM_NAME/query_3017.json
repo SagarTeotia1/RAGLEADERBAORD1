@@ -1,0 +1,10 @@
+{
+  "query": "What was King Arthur doing when the passage describes him?",
+  "response": [
+    "doc_1850.txt",
+    "doc_1843.txt",
+    "doc_1838.txt",
+    "doc_1848.txt",
+    "doc_1849.txt"
+  ]
+}

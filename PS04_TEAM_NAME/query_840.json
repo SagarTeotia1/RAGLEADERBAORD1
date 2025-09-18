@@ -1,0 +1,10 @@
+{
+  "query": "What is Kramer’s relationship to Jerry Seinfeld (as described in the passage)?",
+  "response": [
+    "doc_479.txt",
+    "doc_478.txt",
+    "doc_480.txt",
+    "doc_481.txt",
+    "doc_4471.txt"
+  ]
+}

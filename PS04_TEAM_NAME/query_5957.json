@@ -1,0 +1,10 @@
+{
+  "query": "On what river does the “Ferry Cross the Mersey” travel?",
+  "response": [
+    "doc_3492.txt",
+    "doc_3489.txt",
+    "doc_3494.txt",
+    "doc_3486.txt",
+    "doc_3488.txt"
+  ]
+}

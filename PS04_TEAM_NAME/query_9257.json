@@ -1,0 +1,10 @@
+{
+  "query": "Who was disguised by Merlin’s sorcery to resemble another person?",
+  "response": [
+    "doc_1849.txt",
+    "doc_1835.txt",
+    "doc_1846.txt",
+    "doc_1838.txt",
+    "doc_1848.txt"
+  ]
+}

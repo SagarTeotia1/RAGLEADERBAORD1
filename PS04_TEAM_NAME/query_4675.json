@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how many BSE cases were recorded in Poland in 2008 and 2006?",
+  "response": [
+    "doc_2704.txt",
+    "doc_9535.txt",
+    "doc_18220.txt",
+    "doc_18269.txt",
+    "doc_17147.txt"
+  ]
+}

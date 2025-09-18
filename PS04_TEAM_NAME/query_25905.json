@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what phrase is associated with David Bowie’s music and encouraged to be performed?",
+  "response": [
+    "doc_15064.txt",
+    "doc_15060.txt",
+    "doc_15068.txt",
+    "doc_15062.txt",
+    "doc_15067.txt"
+  ]
+}

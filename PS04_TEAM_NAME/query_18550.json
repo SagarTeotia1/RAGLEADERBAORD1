@@ -1,0 +1,10 @@
+{
+  "query": "How long did “Eat, Pray, Love” remain on the “The New York Times” Best Seller list?",
+  "response": [
+    "doc_19880.txt",
+    "doc_19894.txt",
+    "doc_9228.txt",
+    "doc_19888.txt",
+    "doc_6928.txt"
+  ]
+}

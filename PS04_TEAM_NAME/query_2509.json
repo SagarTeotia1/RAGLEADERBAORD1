@@ -1,0 +1,10 @@
+{
+  "query": "In what year did George Segal play the role of “Nick” in *Who’s Afraid of Virginia Woolf*?",
+  "response": [
+    "doc_1486.txt",
+    "doc_1485.txt",
+    "doc_1487.txt",
+    "doc_1492.txt",
+    "doc_1489.txt"
+  ]
+}

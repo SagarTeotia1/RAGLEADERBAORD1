@@ -1,0 +1,10 @@
+{
+  "query": "For how many years was the Jeep pickup design in production with only minor mechanical changes?",
+  "response": [
+    "doc_17150.txt",
+    "doc_17149.txt",
+    "doc_17162.txt",
+    "doc_17151.txt",
+    "doc_17152.txt"
+  ]
+}

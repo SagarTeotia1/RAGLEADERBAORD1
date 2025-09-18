@@ -1,0 +1,10 @@
+{
+  "query": "Who was House Majority Leader Dick Armey?",
+  "response": [
+    "doc_1930.txt",
+    "doc_1928.txt",
+    "doc_1923.txt",
+    "doc_1937.txt",
+    "doc_1933.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Court refer to the Qualitex v. case?",
+  "response": [
+    "doc_10606.txt",
+    "doc_9885.txt",
+    "doc_10501.txt",
+    "doc_12845.txt",
+    "doc_4213.txt"
+  ]
+}

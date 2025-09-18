@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate cost of the Savings and Loans Crisis to the FSLIC?",
+  "response": [
+    "doc_19511.txt",
+    "doc_19513.txt",
+    "doc_19512.txt",
+    "doc_5008.txt",
+    "doc_19517.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is one of the key instructions given in Emerson’s essay “Self-Reliance”?",
+  "response": [
+    "doc_12354.txt",
+    "doc_12350.txt",
+    "doc_12353.txt",
+    "doc_12352.txt",
+    "doc_12351.txt"
+  ]
+}

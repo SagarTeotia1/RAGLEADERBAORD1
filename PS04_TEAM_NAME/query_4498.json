@@ -1,0 +1,10 @@
+{
+  "query": "When was the Pittsburgh Penguins player, Evgeni Malkin, drafted into the NHL?",
+  "response": [
+    "doc_1992.txt",
+    "doc_1991.txt",
+    "doc_1994.txt",
+    "doc_1993.txt",
+    "doc_21628.txt"
+  ]
+}

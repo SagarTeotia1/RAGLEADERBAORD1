@@ -1,0 +1,10 @@
+{
+  "query": "What is one place mentioned in the Pinterest link that the person has visited?",
+  "response": [
+    "doc_5462.txt",
+    "doc_22663.txt",
+    "doc_4683.txt",
+    "doc_14241.txt",
+    "doc_22586.txt"
+  ]
+}

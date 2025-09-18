@@ -1,0 +1,10 @@
+{
+  "query": "In what city did King Richard III gather his troops before a significant event?",
+  "response": [
+    "doc_465.txt",
+    "doc_462.txt",
+    "doc_460.txt",
+    "doc_461.txt",
+    "doc_464.txt"
+  ]
+}

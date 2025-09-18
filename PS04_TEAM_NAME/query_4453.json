@@ -1,0 +1,10 @@
+{
+  "query": "What type of nation-building influenced Tajikistan today?",
+  "response": [
+    "doc_19734.txt",
+    "doc_19736.txt",
+    "doc_19737.txt",
+    "doc_19739.txt",
+    "doc_19733.txt"
+  ]
+}

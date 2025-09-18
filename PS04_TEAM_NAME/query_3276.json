@@ -1,0 +1,10 @@
+{
+  "query": "Which musical features a cast including Michael Crawford and Steve Barton?",
+  "response": [
+    "doc_1965.txt",
+    "doc_1966.txt",
+    "doc_1964.txt",
+    "doc_1972.txt",
+    "doc_1967.txt"
+  ]
+}

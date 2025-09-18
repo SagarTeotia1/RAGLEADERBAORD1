@@ -1,0 +1,10 @@
+{
+  "query": "Who was the president emeritus of the United Mine Workers?",
+  "response": [
+    "doc_21171.txt",
+    "doc_7059.txt",
+    "doc_15826.txt",
+    "doc_15338.txt",
+    "doc_18468.txt"
+  ]
+}

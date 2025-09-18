@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the amount of funding allocated by the European Parliament for the Financial Framework 2007-2013?",
+  "response": [
+    "doc_5642.txt",
+    "doc_17551.txt",
+    "doc_5643.txt",
+    "doc_17499.txt",
+    "doc_17491.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of weather event caused significant damage in Nova Scotia in 1971, as detailed in one of the linked documents?",
+  "response": [
+    "doc_9249.txt",
+    "doc_19092.txt",
+    "doc_19080.txt",
+    "doc_19086.txt",
+    "doc_4239.txt"
+  ]
+}

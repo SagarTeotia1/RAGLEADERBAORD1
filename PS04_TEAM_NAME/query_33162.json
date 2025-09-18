@@ -1,0 +1,10 @@
+{
+  "query": "What did Rudy Giuliani say about Donald Trump’s tax practices?",
+  "response": [
+    "doc_19303.txt",
+    "doc_19302.txt",
+    "doc_21433.txt",
+    "doc_19306.txt",
+    "doc_21434.txt"
+  ]
+}

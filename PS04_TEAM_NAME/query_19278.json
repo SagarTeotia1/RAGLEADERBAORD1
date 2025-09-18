@@ -1,0 +1,10 @@
+{
+  "query": "What was the American Medical Association’s stance on quarantine regulations, as mentioned in the passage?",
+  "response": [
+    "doc_13858.txt",
+    "doc_8939.txt",
+    "doc_9957.txt",
+    "doc_13863.txt",
+    "doc_9949.txt"
+  ]
+}

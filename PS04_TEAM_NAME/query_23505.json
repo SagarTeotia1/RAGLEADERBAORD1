@@ -1,0 +1,10 @@
+{
+  "query": "What films did Gareth Edwards direct that were part of the “Star Wars Anthology” series?",
+  "response": [
+    "doc_13633.txt",
+    "doc_13632.txt",
+    "doc_14987.txt",
+    "doc_17638.txt",
+    "doc_9966.txt"
+  ]
+}

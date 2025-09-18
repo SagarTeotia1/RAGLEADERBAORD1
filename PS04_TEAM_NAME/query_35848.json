@@ -1,0 +1,10 @@
+{
+  "query": "Which bands did Eric Clapton play with, in addition to his own bands?",
+  "response": [
+    "doc_20902.txt",
+    "doc_20896.txt",
+    "doc_20895.txt",
+    "doc_20903.txt",
+    "doc_20901.txt"
+  ]
+}

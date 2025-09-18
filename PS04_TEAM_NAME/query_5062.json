@@ -1,0 +1,10 @@
+{
+  "query": "Are there any references to specific brands or retailers (e.g., Gap)?",
+  "response": [
+    "doc_2961.txt",
+    "doc_2958.txt",
+    "doc_6736.txt",
+    "doc_6953.txt",
+    "doc_21599.txt"
+  ]
+}

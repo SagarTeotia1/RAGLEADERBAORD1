@@ -1,0 +1,10 @@
+{
+  "query": "What is the current scoring rule for a successful two-point conversion attempt in the NFL?",
+  "response": [
+    "doc_8626.txt",
+    "doc_8624.txt",
+    "doc_8627.txt",
+    "doc_8629.txt",
+    "doc_8623.txt"
+  ]
+}

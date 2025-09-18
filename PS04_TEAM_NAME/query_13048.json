@@ -1,0 +1,10 @@
+{
+  "query": "Who managed and coached the Winter Garden team, and what was the name of their former league?",
+  "response": [
+    "doc_3785.txt",
+    "doc_3783.txt",
+    "doc_3777.txt",
+    "doc_24232.txt",
+    "doc_3784.txt"
+  ]
+}

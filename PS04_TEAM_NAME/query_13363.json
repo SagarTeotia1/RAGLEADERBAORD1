@@ -1,0 +1,10 @@
+{
+  "query": "What type of salad did the French Chef’s mom make?",
+  "response": [
+    "doc_9713.txt",
+    "doc_9729.txt",
+    "doc_9728.txt",
+    "doc_7821.txt",
+    "doc_9717.txt"
+  ]
+}

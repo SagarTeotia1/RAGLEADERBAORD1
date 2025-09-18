@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the author of “The Stolen Ones” and “The Echo”?",
+  "response": [
+    "doc_7636.txt",
+    "doc_7634.txt",
+    "doc_14080.txt",
+    "doc_5758.txt",
+    "doc_5767.txt"
+  ]
+}

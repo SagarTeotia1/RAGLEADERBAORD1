@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the exhibition at the National Portrait Gallery featuring Sarah Siddons?",
+  "response": [
+    "doc_20415.txt",
+    "doc_20410.txt",
+    "doc_20412.txt",
+    "doc_20405.txt",
+    "doc_20408.txt"
+  ]
+}

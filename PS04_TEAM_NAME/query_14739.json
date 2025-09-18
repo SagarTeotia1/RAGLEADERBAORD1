@@ -1,0 +1,10 @@
+{
+  "query": "What veteran wrote “All Quiet on the Western Front”?",
+  "response": [
+    "doc_8517.txt",
+    "doc_8518.txt",
+    "doc_8519.txt",
+    "doc_8521.txt",
+    "doc_8520.txt"
+  ]
+}

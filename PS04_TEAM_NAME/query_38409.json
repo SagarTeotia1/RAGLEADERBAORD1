@@ -1,0 +1,10 @@
+{
+  "query": "What region of Ghana is Nkwanta located in?",
+  "response": [
+    "doc_7420.txt",
+    "doc_7414.txt",
+    "doc_7417.txt",
+    "doc_7419.txt",
+    "doc_7413.txt"
+  ]
+}

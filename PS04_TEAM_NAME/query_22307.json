@@ -1,0 +1,10 @@
+{
+  "query": "What is a topic of research being conducted at the University of California San Diego School of Medicine?",
+  "response": [
+    "doc_12858.txt",
+    "doc_18228.txt",
+    "doc_18159.txt",
+    "doc_13858.txt",
+    "doc_18224.txt"
+  ]
+}

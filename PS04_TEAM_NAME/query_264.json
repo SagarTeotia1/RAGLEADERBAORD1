@@ -1,0 +1,10 @@
+{
+  "query": "What series did the film “Seal Island” belong to, and when did it win an Academy Award?",
+  "response": [
+    "doc_1571.txt",
+    "doc_1487.txt",
+    "doc_1488.txt",
+    "doc_19563.txt",
+    "doc_12870.txt"
+  ]
+}

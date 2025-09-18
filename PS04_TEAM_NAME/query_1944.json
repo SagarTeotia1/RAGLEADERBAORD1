@@ -1,0 +1,10 @@
+{
+  "query": "What is a Unix command mentioned in \"The UNIX- HATERS Handbook\" and what is its function?",
+  "response": [
+    "doc_1172.txt",
+    "doc_1586.txt",
+    "doc_1599.txt",
+    "doc_12391.txt",
+    "doc_1597.txt"
+  ]
+}

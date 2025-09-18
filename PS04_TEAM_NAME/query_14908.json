@@ -1,0 +1,10 @@
+{
+  "query": "How many members are in the US House of Representatives?",
+  "response": [
+    "doc_1925.txt",
+    "doc_1926.txt",
+    "doc_5966.txt",
+    "doc_19325.txt",
+    "doc_5965.txt"
+  ]
+}

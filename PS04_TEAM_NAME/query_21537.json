@@ -1,0 +1,10 @@
+{
+  "query": "When was Sephora first launched, and who was involved in its initial partnership?",
+  "response": [
+    "doc_21996.txt",
+    "doc_21999.txt",
+    "doc_23593.txt",
+    "doc_23939.txt",
+    "doc_14605.txt"
+  ]
+}

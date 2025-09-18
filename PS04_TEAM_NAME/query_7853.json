@@ -1,0 +1,10 @@
+{
+  "query": "Which artist is credited with creating *The Garden of Earthly Delights*, and what country was he from?",
+  "response": [
+    "doc_4560.txt",
+    "doc_4568.txt",
+    "doc_4564.txt",
+    "doc_4562.txt",
+    "doc_4551.txt"
+  ]
+}

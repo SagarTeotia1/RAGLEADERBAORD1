@@ -1,0 +1,10 @@
+{
+  "query": "What specific element of the insurance industry does the film “The Rainmaker” depict as being corrupt?",
+  "response": [
+    "doc_19878.txt",
+    "doc_19881.txt",
+    "doc_19879.txt",
+    "doc_19877.txt",
+    "doc_19896.txt"
+  ]
+}

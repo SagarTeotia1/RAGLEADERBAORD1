@@ -1,0 +1,10 @@
+{
+  "query": "Did The Smashing Pumpkins abort their set at the Arrowhead Pond in Anaheim?",
+  "response": [
+    "doc_24152.txt",
+    "doc_24147.txt",
+    "doc_24150.txt",
+    "doc_24156.txt",
+    "doc_24149.txt"
+  ]
+}

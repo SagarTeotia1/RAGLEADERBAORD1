@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the song “Be True To Your School” by the Beach Boys include a cheerleader version?",
+  "response": [
+    "doc_19990.txt",
+    "doc_19993.txt",
+    "doc_19986.txt",
+    "doc_19988.txt",
+    "doc_19987.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which treaty and declaration are referenced in relation to the European Parliament’s consideration of this resolution?",
+  "response": [
+    "doc_4666.txt",
+    "doc_23108.txt",
+    "doc_12049.txt",
+    "doc_4663.txt",
+    "doc_4697.txt"
+  ]
+}

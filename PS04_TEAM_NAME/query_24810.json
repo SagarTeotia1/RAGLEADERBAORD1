@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a Tom Paxton album mentioned in the passage?",
+  "response": [
+    "doc_14421.txt",
+    "doc_9700.txt",
+    "doc_9699.txt",
+    "doc_9703.txt",
+    "doc_9702.txt"
+  ]
+}

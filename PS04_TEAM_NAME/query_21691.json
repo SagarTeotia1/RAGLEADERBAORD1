@@ -1,0 +1,10 @@
+{
+  "query": "What phrase is suggested for asking if someone speaks English, according to Monica and Jack?",
+  "response": [
+    "doc_12499.txt",
+    "doc_12504.txt",
+    "doc_12503.txt",
+    "doc_6262.txt",
+    "doc_12950.txt"
+  ]
+}

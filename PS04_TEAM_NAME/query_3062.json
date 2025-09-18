@@ -1,0 +1,10 @@
+{
+  "query": "What is Fernando Arriola's description of the situation with online advertising?",
+  "response": [
+    "doc_8328.txt",
+    "doc_15176.txt",
+    "doc_15168.txt",
+    "doc_8420.txt",
+    "doc_15174.txt"
+  ]
+}

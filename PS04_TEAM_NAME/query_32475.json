@@ -1,0 +1,10 @@
+{
+  "query": "What kind of director is Wil Shriner?",
+  "response": [
+    "doc_15122.txt",
+    "doc_15112.txt",
+    "doc_15113.txt",
+    "doc_15117.txt",
+    "doc_15111.txt"
+  ]
+}

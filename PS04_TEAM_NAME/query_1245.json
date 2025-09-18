@@ -1,0 +1,10 @@
+{
+  "query": "What did Diaz attempt during the fight?",
+  "response": [
+    "doc_715.txt",
+    "doc_3961.txt",
+    "doc_716.txt",
+    "doc_24131.txt",
+    "doc_10577.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was George Washington Carver’s middle name, and how did he choose it?",
+  "response": [
+    "doc_520.txt",
+    "doc_523.txt",
+    "doc_522.txt",
+    "doc_521.txt",
+    "doc_517.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the last line spoken in the film *Casablanca*?",
+  "response": [
+    "doc_18761.txt",
+    "doc_18756.txt",
+    "doc_18755.txt",
+    "doc_18753.txt",
+    "doc_18749.txt"
+  ]
+}

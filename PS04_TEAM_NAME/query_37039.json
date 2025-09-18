@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of the `getfenv` function in Lua?",
+  "response": [
+    "doc_21668.txt",
+    "doc_21667.txt",
+    "doc_21676.txt",
+    "doc_12391.txt",
+    "doc_21665.txt"
+  ]
+}

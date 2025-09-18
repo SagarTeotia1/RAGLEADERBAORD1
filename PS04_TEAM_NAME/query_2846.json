@@ -1,0 +1,10 @@
+{
+  "query": "What is Patrick Cassels’ role at CollegeHumor, according to the Wiki page?",
+  "response": [
+    "doc_1724.txt",
+    "doc_1723.txt",
+    "doc_1725.txt",
+    "doc_1727.txt",
+    "doc_8985.txt"
+  ]
+}

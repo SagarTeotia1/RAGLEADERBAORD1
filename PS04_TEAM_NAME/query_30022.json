@@ -1,0 +1,10 @@
+{
+  "query": "Does the passage describe any potential risks associated with X-ray imaging?",
+  "response": [
+    "doc_17453.txt",
+    "doc_17451.txt",
+    "doc_17455.txt",
+    "doc_17461.txt",
+    "doc_17460.txt"
+  ]
+}

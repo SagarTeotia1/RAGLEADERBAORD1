@@ -1,0 +1,10 @@
+{
+  "query": "What is mentioned as a consequence of the events depicted in the film, as described by Ada?",
+  "response": [
+    "doc_7762.txt",
+    "doc_14267.txt",
+    "doc_7692.txt",
+    "doc_21395.txt",
+    "doc_7677.txt"
+  ]
+}

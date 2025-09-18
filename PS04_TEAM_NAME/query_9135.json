@@ -1,0 +1,10 @@
+{
+  "query": "What was the Governor’s role in a 1999 event in Texas?",
+  "response": [
+    "doc_5261.txt",
+    "doc_5272.txt",
+    "doc_5263.txt",
+    "doc_5267.txt",
+    "doc_8780.txt"
+  ]
+}

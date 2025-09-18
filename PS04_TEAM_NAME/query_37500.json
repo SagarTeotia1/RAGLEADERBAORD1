@@ -1,0 +1,10 @@
+{
+  "query": "What subjects were housed in College Hall during the 1939-40 academic year, as described in the yearbook?",
+  "response": [
+    "doc_5315.txt",
+    "doc_5307.txt",
+    "doc_5308.txt",
+    "doc_5314.txt",
+    "doc_21972.txt"
+  ]
+}

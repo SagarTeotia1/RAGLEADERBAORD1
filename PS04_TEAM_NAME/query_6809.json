@@ -1,0 +1,10 @@
+{
+  "query": "What crisis did Clinton briefly mention in a campaign speech, but only made “passing reference” to?",
+  "response": [
+    "doc_15747.txt",
+    "doc_15750.txt",
+    "doc_15752.txt",
+    "doc_15751.txt",
+    "doc_15746.txt"
+  ]
+}

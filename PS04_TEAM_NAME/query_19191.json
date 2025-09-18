@@ -1,0 +1,10 @@
+{
+  "query": "What was The Who’s first single, as mentioned in the Google Play link?",
+  "response": [
+    "doc_11124.txt",
+    "doc_11128.txt",
+    "doc_11126.txt",
+    "doc_11127.txt",
+    "doc_11131.txt"
+  ]
+}

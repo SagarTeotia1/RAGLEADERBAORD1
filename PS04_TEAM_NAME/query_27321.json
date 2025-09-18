@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what does Pope Francis believe about the relationship between Christians and the Roman Catholic Church?",
+  "response": [
+    "doc_16245.txt",
+    "doc_16239.txt",
+    "doc_16243.txt",
+    "doc_16250.txt",
+    "doc_16234.txt"
+  ]
+}

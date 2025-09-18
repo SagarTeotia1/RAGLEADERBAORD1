@@ -1,0 +1,10 @@
+{
+  "query": "What specific issues regarding detention conditions are highlighted in the Commission Communication’s annex?",
+  "response": [
+    "doc_13551.txt",
+    "doc_10908.txt",
+    "doc_20320.txt",
+    "doc_16467.txt",
+    "doc_20321.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What authors are mentioned in the Hart House document?",
+  "response": [
+    "doc_8992.txt",
+    "doc_14663.txt",
+    "doc_12814.txt",
+    "doc_14083.txt",
+    "doc_14668.txt"
+  ]
+}

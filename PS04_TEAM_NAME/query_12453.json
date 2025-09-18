@@ -1,0 +1,10 @@
+{
+  "query": "Who was boxing champion Sugar Ray Leonard leading in a “Housing Now!” event?",
+  "response": [
+    "doc_10583.txt",
+    "doc_7235.txt",
+    "doc_10577.txt",
+    "doc_10581.txt",
+    "doc_10575.txt"
+  ]
+}

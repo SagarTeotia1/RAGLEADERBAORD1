@@ -1,0 +1,10 @@
+{
+  "query": "What architectural style is the Sforza Castle in Milan designed to resemble?",
+  "response": [
+    "doc_20245.txt",
+    "doc_20239.txt",
+    "doc_20253.txt",
+    "doc_20240.txt",
+    "doc_20237.txt"
+  ]
+}

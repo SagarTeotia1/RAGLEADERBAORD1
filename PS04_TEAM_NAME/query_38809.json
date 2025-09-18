@@ -1,0 +1,10 @@
+{
+  "query": "How many foreigners were among the reported deaths in Thailand?",
+  "response": [
+    "doc_22727.txt",
+    "doc_3709.txt",
+    "doc_3708.txt",
+    "doc_4063.txt",
+    "doc_4061.txt"
+  ]
+}

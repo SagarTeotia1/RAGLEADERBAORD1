@@ -1,0 +1,10 @@
+{
+  "query": "At what age did Alexander become king of Macedon?",
+  "response": [
+    "doc_5199.txt",
+    "doc_5195.txt",
+    "doc_5196.txt",
+    "doc_5198.txt",
+    "doc_5191.txt"
+  ]
+}

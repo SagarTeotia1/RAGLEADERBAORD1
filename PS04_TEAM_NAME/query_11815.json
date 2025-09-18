@@ -1,0 +1,10 @@
+{
+  "query": "What album is David’s favorite by that band?",
+  "response": [
+    "doc_11139.txt",
+    "doc_19005.txt",
+    "doc_15065.txt",
+    "doc_24152.txt",
+    "doc_11134.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which song won the 1991 CMA Single of the Year?",
+  "response": [
+    "doc_9697.txt",
+    "doc_9698.txt",
+    "doc_9702.txt",
+    "doc_9704.txt",
+    "doc_6388.txt"
+  ]
+}

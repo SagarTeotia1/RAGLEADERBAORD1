@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, when were the mosaics at Mount Sinai created?",
+  "response": [
+    "doc_23693.txt",
+    "doc_23689.txt",
+    "doc_23688.txt",
+    "doc_23694.txt",
+    "doc_23680.txt"
+  ]
+}

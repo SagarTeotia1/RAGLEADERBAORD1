@@ -1,0 +1,10 @@
+{
+  "query": "Who was Kish, and what was his relationship to Saul?",
+  "response": [
+    "doc_1241.txt",
+    "doc_1249.txt",
+    "doc_1248.txt",
+    "doc_1236.txt",
+    "doc_1239.txt"
+  ]
+}

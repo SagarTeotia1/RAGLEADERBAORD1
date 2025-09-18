@@ -1,0 +1,10 @@
+{
+  "query": "What technology is used in OLED TVs to create color?",
+  "response": [
+    "doc_21225.txt",
+    "doc_21221.txt",
+    "doc_18433.txt",
+    "doc_21215.txt",
+    "doc_21223.txt"
+  ]
+}

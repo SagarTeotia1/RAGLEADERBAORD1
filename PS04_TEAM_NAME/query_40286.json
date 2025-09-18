@@ -1,0 +1,10 @@
+{
+  "query": "Which actors are featured in the movie \"Sep\" as described in the American Radio History link?",
+  "response": [
+    "doc_6878.txt",
+    "doc_6879.txt",
+    "doc_1492.txt",
+    "doc_18863.txt",
+    "doc_1486.txt"
+  ]
+}

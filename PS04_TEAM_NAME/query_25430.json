@@ -1,0 +1,10 @@
+{
+  "query": "Who likely created portraits done by hand in the Middle Ages, according to one of the linked articles?",
+  "response": [
+    "doc_21514.txt",
+    "doc_21505.txt",
+    "doc_21513.txt",
+    "doc_21509.txt",
+    "doc_21517.txt"
+  ]
+}

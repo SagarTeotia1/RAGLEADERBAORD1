@@ -1,0 +1,10 @@
+{
+  "query": "What historical event is cited as an example of a “witch hunt,” alongside the Salem Witch Trials?",
+  "response": [
+    "doc_18152.txt",
+    "doc_18146.txt",
+    "doc_2106.txt",
+    "doc_2101.txt",
+    "doc_18147.txt"
+  ]
+}

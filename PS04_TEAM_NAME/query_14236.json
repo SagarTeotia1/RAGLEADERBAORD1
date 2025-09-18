@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, which Greek drama is considered the most celebrated?",
+  "response": [
+    "doc_8263.txt",
+    "doc_20496.txt",
+    "doc_20486.txt",
+    "doc_20488.txt",
+    "doc_20487.txt"
+  ]
+}

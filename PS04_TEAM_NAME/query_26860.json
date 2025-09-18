@@ -1,0 +1,10 @@
+{
+  "query": "If a claim exceeds EUR 220,000 per passenger, what is the limit to the carrier’s liability?",
+  "response": [
+    "doc_15591.txt",
+    "doc_15590.txt",
+    "doc_7012.txt",
+    "doc_9431.txt",
+    "doc_6994.txt"
+  ]
+}

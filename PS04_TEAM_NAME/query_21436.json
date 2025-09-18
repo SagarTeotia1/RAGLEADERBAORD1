@@ -1,0 +1,10 @@
+{
+  "query": "Which actress received an Oscar nomination for “Song of Bernadette”?",
+  "response": [
+    "doc_20925.txt",
+    "doc_20924.txt",
+    "doc_20927.txt",
+    "doc_20928.txt",
+    "doc_1488.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the NRA, what prompted the founding of the organization?",
+  "response": [
+    "doc_7066.txt",
+    "doc_3812.txt",
+    "doc_4207.txt",
+    "doc_14477.txt",
+    "doc_2165.txt"
+  ]
+}

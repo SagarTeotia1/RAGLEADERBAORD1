@@ -1,0 +1,10 @@
+{
+  "query": "Who is Ian Bell, and what is his batting score?",
+  "response": [
+    "doc_23064.txt",
+    "doc_23063.txt",
+    "doc_13637.txt",
+    "doc_6354.txt",
+    "doc_23059.txt"
+  ]
+}

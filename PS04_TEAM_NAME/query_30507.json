@@ -1,0 +1,10 @@
+{
+  "query": "Which single, besides “Firestarter,” was described as “ominous JOY” in the passage?",
+  "response": [
+    "doc_17724.txt",
+    "doc_17719.txt",
+    "doc_17718.txt",
+    "doc_17727.txt",
+    "doc_17717.txt"
+  ]
+}

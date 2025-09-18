@@ -1,0 +1,10 @@
+{
+  "query": "What date did the Campbell encounter trouble during its convoy duty?",
+  "response": [
+    "doc_16040.txt",
+    "doc_16044.txt",
+    "doc_14203.txt",
+    "doc_6221.txt",
+    "doc_16039.txt"
+  ]
+}

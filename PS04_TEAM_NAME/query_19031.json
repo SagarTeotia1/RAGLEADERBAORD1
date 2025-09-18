@@ -1,0 +1,10 @@
+{
+  "query": "According to Mr. Halliwell-Phillipps, what is a notable characteristic of the birds’ growth?",
+  "response": [
+    "doc_4488.txt",
+    "doc_16554.txt",
+    "doc_19443.txt",
+    "doc_4489.txt",
+    "doc_19452.txt"
+  ]
+}

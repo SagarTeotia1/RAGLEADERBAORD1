@@ -1,0 +1,10 @@
+{
+  "query": "What was James Ellison’s role and what organization did he found?",
+  "response": [
+    "doc_22238.txt",
+    "doc_23153.txt",
+    "doc_23152.txt",
+    "doc_23156.txt",
+    "doc_23151.txt"
+  ]
+}

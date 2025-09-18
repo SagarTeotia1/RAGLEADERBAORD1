@@ -1,0 +1,10 @@
+{
+  "query": "How much funding was approved in 2009 for the ‘EXACT’ regional cooperation program?",
+  "response": [
+    "doc_15082.txt",
+    "doc_9103.txt",
+    "doc_20295.txt",
+    "doc_9104.txt",
+    "doc_12810.txt"
+  ]
+}

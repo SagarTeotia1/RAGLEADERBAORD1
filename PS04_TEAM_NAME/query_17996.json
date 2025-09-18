@@ -1,0 +1,10 @@
+{
+  "query": "Who commanded the British troops at Fort Griswold?",
+  "response": [
+    "doc_10409.txt",
+    "doc_10419.txt",
+    "doc_10420.txt",
+    "doc_10413.txt",
+    "doc_10412.txt"
+  ]
+}

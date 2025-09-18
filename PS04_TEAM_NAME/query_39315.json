@@ -1,0 +1,10 @@
+{
+  "query": "What debt is being referred to in the passage (\"Turkey has a debt to us.\")?",
+  "response": [
+    "doc_23017.txt",
+    "doc_23006.txt",
+    "doc_2314.txt",
+    "doc_4133.txt",
+    "doc_12231.txt"
+  ]
+}

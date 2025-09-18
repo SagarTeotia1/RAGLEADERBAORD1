@@ -1,0 +1,10 @@
+{
+  "query": "What age did Brian Wilson die?",
+  "response": [
+    "doc_19991.txt",
+    "doc_10196.txt",
+    "doc_10199.txt",
+    "doc_19995.txt",
+    "doc_19993.txt"
+  ]
+}

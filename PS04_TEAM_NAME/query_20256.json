@@ -1,0 +1,10 @@
+{
+  "query": "What was Riff Raff’s stage name, and from which city is he originally from?",
+  "response": [
+    "doc_11679.txt",
+    "doc_11678.txt",
+    "doc_11676.txt",
+    "doc_11677.txt",
+    "doc_18912.txt"
+  ]
+}

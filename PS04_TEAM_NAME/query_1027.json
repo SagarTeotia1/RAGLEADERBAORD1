@@ -1,0 +1,10 @@
+{
+  "query": "Which hotel hosted Rachel's wedding day according to the provided links?",
+  "response": [
+    "doc_574.txt",
+    "doc_567.txt",
+    "doc_575.txt",
+    "doc_568.txt",
+    "doc_572.txt"
+  ]
+}

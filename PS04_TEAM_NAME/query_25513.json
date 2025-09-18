@@ -1,0 +1,10 @@
+{
+  "query": "According to the Economist Intelligence Unit, what was the value of gas exports from Burma between 2003 and 2004?",
+  "response": [
+    "doc_14791.txt",
+    "doc_3601.txt",
+    "doc_20934.txt",
+    "doc_14790.txt",
+    "doc_15165.txt"
+  ]
+}

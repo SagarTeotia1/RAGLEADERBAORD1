@@ -1,0 +1,10 @@
+{
+  "query": "What caused a shortage of supplies that affected Patton’s ability to send medals?",
+  "response": [
+    "doc_2682.txt",
+    "doc_2681.txt",
+    "doc_2698.txt",
+    "doc_2683.txt",
+    "doc_2688.txt"
+  ]
+}

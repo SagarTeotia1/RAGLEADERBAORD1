@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is the European Parliament referred to as in Bulgarian?",
+  "response": [
+    "doc_13173.txt",
+    "doc_3315.txt",
+    "doc_18979.txt",
+    "doc_10073.txt",
+    "doc_3586.txt"
+  ]
+}

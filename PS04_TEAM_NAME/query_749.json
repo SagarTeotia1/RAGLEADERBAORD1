@@ -1,0 +1,10 @@
+{
+  "query": "What is Betty Ford known for in relation to addiction treatment?",
+  "response": [
+    "doc_435.txt",
+    "doc_437.txt",
+    "doc_433.txt",
+    "doc_444.txt",
+    "doc_438.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What French word refers to both the pancake itself and a dessert?",
+  "response": [
+    "doc_21924.txt",
+    "doc_21926.txt",
+    "doc_21933.txt",
+    "doc_21925.txt",
+    "doc_21919.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which Court of Auditors produced a report concerning EC Development Assistance to Health Services in sub-Saharan Africa?",
+  "response": [
+    "doc_9137.txt",
+    "doc_1787.txt",
+    "doc_9139.txt",
+    "doc_9147.txt",
+    "doc_9151.txt"
+  ]
+}

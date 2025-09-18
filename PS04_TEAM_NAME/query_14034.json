@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what service does the Agency utilize to monitor oil spills from offshore installations?",
+  "response": [
+    "doc_23664.txt",
+    "doc_23667.txt",
+    "doc_8136.txt",
+    "doc_23630.txt",
+    "doc_23618.txt"
+  ]
+}

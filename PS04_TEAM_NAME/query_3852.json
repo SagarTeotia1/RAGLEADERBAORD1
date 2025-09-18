@@ -1,0 +1,10 @@
+{
+  "query": "What awards did Erika Slezak win at the 23rd Daytime Emmy Awards?",
+  "response": [
+    "doc_15013.txt",
+    "doc_501.txt",
+    "doc_500.txt",
+    "doc_494.txt",
+    "doc_3738.txt"
+  ]
+}

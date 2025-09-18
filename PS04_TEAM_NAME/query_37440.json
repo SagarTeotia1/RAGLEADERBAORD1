@@ -1,0 +1,10 @@
+{
+  "query": "What is the French word for a broth, as referenced in one of the linked documents?",
+  "response": [
+    "doc_21924.txt",
+    "doc_21928.txt",
+    "doc_21929.txt",
+    "doc_21920.txt",
+    "doc_21925.txt"
+  ]
+}

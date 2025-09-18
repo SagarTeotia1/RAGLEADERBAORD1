@@ -1,0 +1,10 @@
+{
+  "query": "What elections are being used as indicators of Russia’s compliance with international norms?",
+  "response": [
+    "doc_18360.txt",
+    "doc_5893.txt",
+    "doc_5894.txt",
+    "doc_5890.txt",
+    "doc_21301.txt"
+  ]
+}

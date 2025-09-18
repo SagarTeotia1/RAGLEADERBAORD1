@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, how did Abigail define the role of First Lady?",
+  "response": [
+    "doc_18668.txt",
+    "doc_19542.txt",
+    "doc_48.txt",
+    "doc_19553.txt",
+    "doc_7796.txt"
+  ]
+}

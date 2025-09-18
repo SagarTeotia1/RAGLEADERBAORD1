@@ -1,0 +1,10 @@
+{
+  "query": "Who played the role of Matthau’s father in the film *Hanging Up*?",
+  "response": [
+    "doc_18097.txt",
+    "doc_18098.txt",
+    "doc_18103.txt",
+    "doc_18101.txt",
+    "doc_18099.txt"
+  ]
+}

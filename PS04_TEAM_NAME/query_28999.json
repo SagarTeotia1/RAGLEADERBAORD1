@@ -1,0 +1,10 @@
+{
+  "query": "What does Frasier specifically ask Roz about regarding “call screening”?",
+  "response": [
+    "doc_16903.txt",
+    "doc_16902.txt",
+    "doc_16898.txt",
+    "doc_16897.txt",
+    "doc_16901.txt"
+  ]
+}

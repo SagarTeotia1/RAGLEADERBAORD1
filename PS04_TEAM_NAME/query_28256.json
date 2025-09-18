@@ -1,0 +1,10 @@
+{
+  "query": "What is Scotland’s national flag also called?",
+  "response": [
+    "doc_16456.txt",
+    "doc_16453.txt",
+    "doc_16463.txt",
+    "doc_16455.txt",
+    "doc_16462.txt"
+  ]
+}

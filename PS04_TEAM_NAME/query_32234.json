@@ -1,0 +1,10 @@
+{
+  "query": "What was the stated motivation for a group of men setting up video cameras aimed at the Twin Towers prior to the attack on Tuesday?",
+  "response": [
+    "doc_18780.txt",
+    "doc_18782.txt",
+    "doc_18775.txt",
+    "doc_18784.txt",
+    "doc_18785.txt"
+  ]
+}

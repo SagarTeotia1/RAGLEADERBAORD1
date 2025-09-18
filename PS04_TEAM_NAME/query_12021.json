@@ -1,0 +1,10 @@
+{
+  "query": "What type of food combination is identified as a \"Worst Mash-Up\" in the Junk Foodaholic article?",
+  "response": [
+    "doc_10438.txt",
+    "doc_7085.txt",
+    "doc_10432.txt",
+    "doc_14351.txt",
+    "doc_14359.txt"
+  ]
+}

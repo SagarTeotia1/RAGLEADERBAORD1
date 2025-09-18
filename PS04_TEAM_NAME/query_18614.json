@@ -1,0 +1,10 @@
+{
+  "query": "Which brand of lipstick is described as a “less expensive alternative” to MAC’s Russian Red?",
+  "response": [
+    "doc_10807.txt",
+    "doc_10804.txt",
+    "doc_10809.txt",
+    "doc_10811.txt",
+    "doc_10806.txt"
+  ]
+}

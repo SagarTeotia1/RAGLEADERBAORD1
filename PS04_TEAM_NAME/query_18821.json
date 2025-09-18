@@ -1,0 +1,10 @@
+{
+  "query": "Who was Connie Corleone’s brother, as mentioned in one of the linked articles?",
+  "response": [
+    "doc_10926.txt",
+    "doc_10927.txt",
+    "doc_10923.txt",
+    "doc_10929.txt",
+    "doc_10925.txt"
+  ]
+}

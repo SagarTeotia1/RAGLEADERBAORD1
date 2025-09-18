@@ -1,0 +1,10 @@
+{
+  "query": "What type of building was the Hyatt Centric French Quarter New Orleans Hotel before it was redeveloped?",
+  "response": [
+    "doc_23406.txt",
+    "doc_6860.txt",
+    "doc_6853.txt",
+    "doc_6856.txt",
+    "doc_6841.txt"
+  ]
+}

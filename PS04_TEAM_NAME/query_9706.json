@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what musical element is associated with “Hill Street Blues”?",
+  "response": [
+    "doc_5593.txt",
+    "doc_5605.txt",
+    "doc_5603.txt",
+    "doc_5601.txt",
+    "doc_5596.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the CHMP’s conclusion regarding the benefit-risk balance of rosiglitazone and pioglitazone after their re-evaluation in October 2007?",
+  "response": [
+    "doc_15324.txt",
+    "doc_15323.txt",
+    "doc_5122.txt",
+    "doc_24003.txt",
+    "doc_23044.txt"
+  ]
+}

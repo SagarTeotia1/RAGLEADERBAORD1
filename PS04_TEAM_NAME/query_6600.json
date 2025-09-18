@@ -1,0 +1,10 @@
+{
+  "query": "What film features Walter Matthau as Coach Buttermaker?",
+  "response": [
+    "doc_3778.txt",
+    "doc_3782.txt",
+    "doc_3789.txt",
+    "doc_3780.txt",
+    "doc_3773.txt"
+  ]
+}

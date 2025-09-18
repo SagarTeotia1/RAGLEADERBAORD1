@@ -1,0 +1,10 @@
+{
+  "query": "What languages are associated with specific books (Luther’s and Ostervald’s)?",
+  "response": [
+    "doc_18406.txt",
+    "doc_18407.txt",
+    "doc_18404.txt",
+    "doc_18408.txt",
+    "doc_18405.txt"
+  ]
+}

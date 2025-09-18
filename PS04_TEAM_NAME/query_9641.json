@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Paul McCartney in 2002 regarding his performance of a song?",
+  "response": [
+    "doc_5568.txt",
+    "doc_5567.txt",
+    "doc_908.txt",
+    "doc_5570.txt",
+    "doc_5569.txt"
+  ]
+}

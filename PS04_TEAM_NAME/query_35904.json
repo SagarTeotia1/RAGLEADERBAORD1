@@ -1,0 +1,10 @@
+{
+  "query": "Which film earned the composer a Golden Globe award and two Grammy awards?",
+  "response": [
+    "doc_12359.txt",
+    "doc_20928.txt",
+    "doc_12363.txt",
+    "doc_16034.txt",
+    "doc_16035.txt"
+  ]
+}

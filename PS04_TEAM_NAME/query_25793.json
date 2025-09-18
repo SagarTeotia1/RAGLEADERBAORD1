@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the science fiction novel “Stand On Zanzibar” published?",
+  "response": [
+    "doc_14988.txt",
+    "doc_14265.txt",
+    "doc_14264.txt",
+    "doc_14263.txt",
+    "doc_14266.txt"
+  ]
+}

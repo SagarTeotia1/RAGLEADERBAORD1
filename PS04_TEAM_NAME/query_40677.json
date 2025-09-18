@@ -1,0 +1,10 @@
+{
+  "query": "When was Pierce Brosnan’s birthdate, and in what county in Ireland was he born?",
+  "response": [
+    "doc_23808.txt",
+    "doc_23799.txt",
+    "doc_23809.txt",
+    "doc_23810.txt",
+    "doc_23806.txt"
+  ]
+}

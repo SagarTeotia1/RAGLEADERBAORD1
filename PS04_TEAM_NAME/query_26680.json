@@ -1,0 +1,10 @@
+{
+  "query": "How many spectators attended the 1924 Chamonix games?",
+  "response": [
+    "doc_15505.txt",
+    "doc_15504.txt",
+    "doc_15522.txt",
+    "doc_15520.txt",
+    "doc_15513.txt"
+  ]
+}

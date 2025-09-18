@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Walt Whitman’s grandfather purchase a chicken farm?",
+  "response": [
+    "doc_10080.txt",
+    "doc_4165.txt",
+    "doc_4170.txt",
+    "doc_4167.txt",
+    "doc_22450.txt"
+  ]
+}

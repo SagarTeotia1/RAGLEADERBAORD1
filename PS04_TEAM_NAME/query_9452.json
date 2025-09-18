@@ -1,0 +1,10 @@
+{
+  "query": "What specific issue led to China banning imports of Belgian chocolate?",
+  "response": [
+    "doc_5455.txt",
+    "doc_18124.txt",
+    "doc_2944.txt",
+    "doc_18117.txt",
+    "doc_18123.txt"
+  ]
+}

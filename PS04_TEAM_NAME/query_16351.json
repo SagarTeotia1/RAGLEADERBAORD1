@@ -1,0 +1,10 @@
+{
+  "query": "What ceremony was taking place in Bavaria on the same day as Liszt’s birthday?",
+  "response": [
+    "doc_9487.txt",
+    "doc_9483.txt",
+    "doc_9484.txt",
+    "doc_9477.txt",
+    "doc_14564.txt"
+  ]
+}

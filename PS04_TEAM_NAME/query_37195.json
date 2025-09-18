@@ -1,0 +1,10 @@
+{
+  "query": "In 1933, what commission did Constantin Brncui receive?",
+  "response": [
+    "doc_21747.txt",
+    "doc_21751.txt",
+    "doc_21750.txt",
+    "doc_21753.txt",
+    "doc_21752.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to multiple sources, including Robert Christgau and Johnny Ramone, what was the critical reception of the album *Road to Ruin*?",
+  "response": [
+    "doc_16702.txt",
+    "doc_16701.txt",
+    "doc_16705.txt",
+    "doc_16703.txt",
+    "doc_16700.txt"
+  ]
+}

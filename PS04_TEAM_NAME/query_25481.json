@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what is Aurora’s role in announcing the arrival of the sun?",
+  "response": [
+    "doc_14771.txt",
+    "doc_14772.txt",
+    "doc_14773.txt",
+    "doc_14774.txt",
+    "doc_14770.txt"
+  ]
+}

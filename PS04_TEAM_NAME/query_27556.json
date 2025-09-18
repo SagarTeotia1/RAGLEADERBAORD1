@@ -1,0 +1,10 @@
+{
+  "query": "What was the person who died in the Clinton presidential campaign finance committee involved with?",
+  "response": [
+    "doc_16617.txt",
+    "doc_16022.txt",
+    "doc_19515.txt",
+    "doc_16024.txt",
+    "doc_2034.txt"
+  ]
+}

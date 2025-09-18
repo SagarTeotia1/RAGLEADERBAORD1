@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how far east of Dakar is the city of Thiès?",
+  "response": [
+    "doc_21164.txt",
+    "doc_21161.txt",
+    "doc_10128.txt",
+    "doc_10132.txt",
+    "doc_10129.txt"
+  ]
+}

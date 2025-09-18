@@ -1,0 +1,10 @@
+{
+  "query": "What are some other German surnames mentioned in the text that relate to occupations?",
+  "response": [
+    "doc_8296.txt",
+    "doc_1079.txt",
+    "doc_1083.txt",
+    "doc_1077.txt",
+    "doc_1080.txt"
+  ]
+}

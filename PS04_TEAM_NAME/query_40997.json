@@ -1,0 +1,10 @@
+{
+  "query": "Besides acting, what other role did Bruce Campbell have in the production of *Crimewave*?",
+  "response": [
+    "doc_8459.txt",
+    "doc_8460.txt",
+    "doc_23570.txt",
+    "doc_23571.txt",
+    "doc_4984.txt"
+  ]
+}

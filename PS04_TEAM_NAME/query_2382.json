@@ -1,0 +1,10 @@
+{
+  "query": "What restriction did the British government impose on salt production and sale?",
+  "response": [
+    "doc_1414.txt",
+    "doc_1415.txt",
+    "doc_1402.txt",
+    "doc_1418.txt",
+    "doc_1403.txt"
+  ]
+}

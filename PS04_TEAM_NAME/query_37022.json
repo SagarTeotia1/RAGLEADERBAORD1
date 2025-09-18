@@ -1,0 +1,10 @@
+{
+  "query": "What two movements are mentioned as being part of the “New Wave” movement?",
+  "response": [
+    "doc_21659.txt",
+    "doc_21654.txt",
+    "doc_23303.txt",
+    "doc_23312.txt",
+    "doc_23300.txt"
+  ]
+}

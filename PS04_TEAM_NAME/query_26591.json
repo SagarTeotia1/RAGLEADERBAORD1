@@ -1,0 +1,10 @@
+{
+  "query": "What type of instrument is the bouzouki, and when was it introduced to Greece?",
+  "response": [
+    "doc_15462.txt",
+    "doc_15466.txt",
+    "doc_15463.txt",
+    "doc_15465.txt",
+    "doc_15464.txt"
+  ]
+}

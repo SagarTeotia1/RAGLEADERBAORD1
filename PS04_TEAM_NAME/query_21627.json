@@ -1,0 +1,10 @@
+{
+  "query": "What type of art is featured in the new space at the Sunset Center?",
+  "response": [
+    "doc_13544.txt",
+    "doc_20381.txt",
+    "doc_20391.txt",
+    "doc_9364.txt",
+    "doc_5590.txt"
+  ]
+}

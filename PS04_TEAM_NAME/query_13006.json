@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a characteristic that Michael Jackson possessed?",
+  "response": [
+    "doc_7609.txt",
+    "doc_7608.txt",
+    "doc_7606.txt",
+    "doc_7619.txt",
+    "doc_7610.txt"
+  ]
+}

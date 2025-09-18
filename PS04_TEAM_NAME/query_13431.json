@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which musician influenced Billie Holiday and Frank Sinatra?",
+  "response": [
+    "doc_9465.txt",
+    "doc_9467.txt",
+    "doc_9464.txt",
+    "doc_9460.txt",
+    "doc_9455.txt"
+  ]
+}

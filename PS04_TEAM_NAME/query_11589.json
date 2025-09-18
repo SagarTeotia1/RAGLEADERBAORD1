@@ -1,0 +1,10 @@
+{
+  "query": "What kind of performance did the Brandywine Bulldog Band give at halftime?",
+  "response": [
+    "doc_22651.txt",
+    "doc_6211.txt",
+    "doc_22650.txt",
+    "doc_22638.txt",
+    "doc_6832.txt"
+  ]
+}

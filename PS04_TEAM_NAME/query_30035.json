@@ -1,0 +1,10 @@
+{
+  "query": "How quickly does Oregon Medical Group deliver mammogram test results?",
+  "response": [
+    "doc_17464.txt",
+    "doc_17463.txt",
+    "doc_892.txt",
+    "doc_17455.txt",
+    "doc_17451.txt"
+  ]
+}

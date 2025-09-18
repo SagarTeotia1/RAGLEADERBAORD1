@@ -1,0 +1,10 @@
+{
+  "query": "Which family, besides the Bardi and Peruzzi, contributed to the growth of Florence in the 14th century?",
+  "response": [
+    "doc_23746.txt",
+    "doc_23747.txt",
+    "doc_23753.txt",
+    "doc_23757.txt",
+    "doc_23748.txt"
+  ]
+}

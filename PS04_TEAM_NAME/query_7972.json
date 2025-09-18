@@ -1,0 +1,10 @@
+{
+  "query": "Which organizations issued appeals regarding increased international support for refugees from Iraq?",
+  "response": [
+    "doc_5076.txt",
+    "doc_5074.txt",
+    "doc_4628.txt",
+    "doc_5075.txt",
+    "doc_5073.txt"
+  ]
+}

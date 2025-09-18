@@ -1,0 +1,10 @@
+{
+  "query": "Which country is FN Herstal located in?",
+  "response": [
+    "doc_14622.txt",
+    "doc_16643.txt",
+    "doc_9419.txt",
+    "doc_13505.txt",
+    "doc_18651.txt"
+  ]
+}

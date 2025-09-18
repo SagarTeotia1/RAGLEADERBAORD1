@@ -1,0 +1,10 @@
+{
+  "query": "When did “Magdalena” premiere at the Los Angeles Civic Light Opera?",
+  "response": [
+    "doc_10468.txt",
+    "doc_22630.txt",
+    "doc_22627.txt",
+    "doc_22626.txt",
+    "doc_10469.txt"
+  ]
+}

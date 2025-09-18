@@ -1,0 +1,10 @@
+{
+  "query": "Which goddess is described as “Queen of Heaven” across multiple of the referenced sources, including Apuleius’ *The Golden Ass*?",
+  "response": [
+    "doc_12555.txt",
+    "doc_12566.txt",
+    "doc_12557.txt",
+    "doc_12559.txt",
+    "doc_12560.txt"
+  ]
+}

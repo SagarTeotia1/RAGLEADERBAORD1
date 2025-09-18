@@ -1,0 +1,10 @@
+{
+  "query": "Which film directed by Hal Ashby is based on a 1966 novel?",
+  "response": [
+    "doc_9229.txt",
+    "doc_9244.txt",
+    "doc_9233.txt",
+    "doc_9230.txt",
+    "doc_3523.txt"
+  ]
+}

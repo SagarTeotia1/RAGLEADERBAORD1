@@ -1,0 +1,10 @@
+{
+  "query": "Does English law currently recognize a duty to rescue strangers in peril?",
+  "response": [
+    "doc_10126.txt",
+    "doc_12516.txt",
+    "doc_2173.txt",
+    "doc_4851.txt",
+    "doc_9540.txt"
+  ]
+}

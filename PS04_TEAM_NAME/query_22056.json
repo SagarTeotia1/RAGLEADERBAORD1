@@ -1,0 +1,10 @@
+{
+  "query": "Who voiced the character Kent Brockman in “The Simpsons”?",
+  "response": [
+    "doc_12732.txt",
+    "doc_12734.txt",
+    "doc_10902.txt",
+    "doc_12733.txt",
+    "doc_484.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Canada win their third gold medal in the Winter Games?",
+  "response": [
+    "doc_15514.txt",
+    "doc_15513.txt",
+    "doc_15505.txt",
+    "doc_15508.txt",
+    "doc_15509.txt"
+  ]
+}

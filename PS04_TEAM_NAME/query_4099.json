@@ -1,0 +1,10 @@
+{
+  "query": "What is a rumor circulating about Led Zeppelin?",
+  "response": [
+    "doc_2395.txt",
+    "doc_2392.txt",
+    "doc_2405.txt",
+    "doc_2407.txt",
+    "doc_2394.txt"
+  ]
+}

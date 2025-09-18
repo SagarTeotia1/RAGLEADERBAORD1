@@ -1,0 +1,10 @@
+{
+  "query": "What type of business did Dick and his wife own in the television series *Newhart*?",
+  "response": [
+    "doc_12928.txt",
+    "doc_12927.txt",
+    "doc_22896.txt",
+    "doc_21992.txt",
+    "doc_12270.txt"
+  ]
+}

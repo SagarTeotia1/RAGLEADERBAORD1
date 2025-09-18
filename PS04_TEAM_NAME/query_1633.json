@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what specific foods were deficient in vitamin B2 among the Cretans?",
+  "response": [
+    "doc_934.txt",
+    "doc_929.txt",
+    "doc_932.txt",
+    "doc_923.txt",
+    "doc_931.txt"
+  ]
+}

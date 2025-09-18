@@ -1,0 +1,10 @@
+{
+  "query": "Is Thor associated with any other major god, and if so, which one?",
+  "response": [
+    "doc_6090.txt",
+    "doc_6084.txt",
+    "doc_6081.txt",
+    "doc_6077.txt",
+    "doc_6078.txt"
+  ]
+}

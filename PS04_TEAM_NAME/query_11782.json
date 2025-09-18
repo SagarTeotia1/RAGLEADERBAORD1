@@ -1,0 +1,10 @@
+{
+  "query": "What event attracted over 4,000 guests in 2010, related to National Wildlife Refuge Week?",
+  "response": [
+    "doc_5267.txt",
+    "doc_4490.txt",
+    "doc_16272.txt",
+    "doc_4485.txt",
+    "doc_16263.txt"
+  ]
+}

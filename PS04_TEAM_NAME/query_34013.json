@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of survey participants expressed dissatisfaction with the degree of transparency in the European administration?",
+  "response": [
+    "doc_19802.txt",
+    "doc_2202.txt",
+    "doc_23213.txt",
+    "doc_18744.txt",
+    "doc_2200.txt"
+  ]
+}

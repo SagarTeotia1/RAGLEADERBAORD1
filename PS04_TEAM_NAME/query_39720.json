@@ -1,0 +1,10 @@
+{
+  "query": "What was the relationship between Alice Walker and Mel Leventhal?",
+  "response": [
+    "doc_23256.txt",
+    "doc_23259.txt",
+    "doc_23254.txt",
+    "doc_23253.txt",
+    "doc_23257.txt"
+  ]
+}

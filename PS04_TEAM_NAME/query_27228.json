@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s stance regarding the Icelandic Government’s decision to resume commercial whaling?",
+  "response": [
+    "doc_15818.txt",
+    "doc_3829.txt",
+    "doc_10819.txt",
+    "doc_7434.txt",
+    "doc_24110.txt"
+  ]
+}

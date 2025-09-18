@@ -1,0 +1,10 @@
+{
+  "query": "Which articles of the Interim Agreement and SAA are referenced in relation to the adoption procedures outlined in the amendments?",
+  "response": [
+    "doc_20812.txt",
+    "doc_20776.txt",
+    "doc_20792.txt",
+    "doc_20793.txt",
+    "doc_20811.txt"
+  ]
+}

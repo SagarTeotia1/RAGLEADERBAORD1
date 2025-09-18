@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the anthology Ella Fitzgerald created?",
+  "response": [
+    "doc_9458.txt",
+    "doc_9465.txt",
+    "doc_9460.txt",
+    "doc_9466.txt",
+    "doc_9469.txt"
+  ]
+}

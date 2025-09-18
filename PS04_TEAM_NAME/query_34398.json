@@ -1,0 +1,10 @@
+{
+  "query": "What ship does young Jim Hawkins initially board?",
+  "response": [
+    "doc_20023.txt",
+    "doc_20008.txt",
+    "doc_20012.txt",
+    "doc_20007.txt",
+    "doc_20006.txt"
+  ]
+}

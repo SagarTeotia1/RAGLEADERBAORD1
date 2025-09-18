@@ -1,0 +1,10 @@
+{
+  "query": "Besides “Sea Pictures,” what other musical works did Edward Elgar compose, and which of those works were written around the same time as the song cycle?",
+  "response": [
+    "doc_2374.txt",
+    "doc_2375.txt",
+    "doc_2373.txt",
+    "doc_2376.txt",
+    "doc_2377.txt"
+  ]
+}

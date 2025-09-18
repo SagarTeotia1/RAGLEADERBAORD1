@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate amount of gold stored at Fort Knox eighty years ago?",
+  "response": [
+    "doc_22305.txt",
+    "doc_22304.txt",
+    "doc_2943.txt",
+    "doc_5923.txt",
+    "doc_15860.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate time period covered by the visual arts discussion related to Rome?",
+  "response": [
+    "doc_14745.txt",
+    "doc_20240.txt",
+    "doc_10764.txt",
+    "doc_5585.txt",
+    "doc_5591.txt"
+  ]
+}

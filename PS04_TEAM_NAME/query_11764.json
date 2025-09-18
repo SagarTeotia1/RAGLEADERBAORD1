@@ -1,0 +1,10 @@
+{
+  "query": "When was the person last in New Orleans?",
+  "response": [
+    "doc_6842.txt",
+    "doc_3512.txt",
+    "doc_3500.txt",
+    "doc_6845.txt",
+    "doc_6843.txt"
+  ]
+}

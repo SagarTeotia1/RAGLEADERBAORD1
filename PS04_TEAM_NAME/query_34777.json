@@ -1,0 +1,10 @@
+{
+  "query": "What river does the Naviglio Grande join in Lombardy, northern Italy?",
+  "response": [
+    "doc_20243.txt",
+    "doc_20235.txt",
+    "doc_20240.txt",
+    "doc_20236.txt",
+    "doc_20245.txt"
+  ]
+}

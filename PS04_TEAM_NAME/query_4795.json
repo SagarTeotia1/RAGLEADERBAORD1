@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the recording technique Phil Spector is famous for developing?",
+  "response": [
+    "doc_2783.txt",
+    "doc_2785.txt",
+    "doc_2788.txt",
+    "doc_2784.txt",
+    "doc_2795.txt"
+  ]
+}

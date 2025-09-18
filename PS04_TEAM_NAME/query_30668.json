@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what kind of author is Michael Crichton typically associated with?",
+  "response": [
+    "doc_8319.txt",
+    "doc_8320.txt",
+    "doc_8318.txt",
+    "doc_17849.txt",
+    "doc_17842.txt"
+  ]
+}

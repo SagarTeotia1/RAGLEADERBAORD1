@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, who boycotted the 1968 Summer Olympics?",
+  "response": [
+    "doc_22758.txt",
+    "doc_10981.txt",
+    "doc_20996.txt",
+    "doc_4782.txt",
+    "doc_20987.txt"
+  ]
+}

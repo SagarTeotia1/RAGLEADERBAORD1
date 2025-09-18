@@ -1,0 +1,10 @@
+{
+  "query": "What is the RRP (Retail Ready Price) of the Dior products?",
+  "response": [
+    "doc_10811.txt",
+    "doc_10808.txt",
+    "doc_10816.txt",
+    "doc_10809.txt",
+    "doc_10810.txt"
+  ]
+}

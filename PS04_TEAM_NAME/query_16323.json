@@ -1,0 +1,10 @@
+{
+  "query": "Frank Sinatra made his first studio recordings in July 1939 with a band led by whom?",
+  "response": [
+    "doc_9468.txt",
+    "doc_9455.txt",
+    "doc_9463.txt",
+    "doc_9454.txt",
+    "doc_9456.txt"
+  ]
+}

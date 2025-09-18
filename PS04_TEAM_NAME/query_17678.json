@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate number of pieces of debris larger than a softball orbiting Earth, as mentioned in the NASA passage?",
+  "response": [
+    "doc_16077.txt",
+    "doc_16074.txt",
+    "doc_16090.txt",
+    "doc_16076.txt",
+    "doc_16080.txt"
+  ]
+}

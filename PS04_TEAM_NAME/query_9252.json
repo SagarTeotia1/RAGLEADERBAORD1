@@ -1,0 +1,10 @@
+{
+  "query": "What song references the “bonnie bonnie banks of Loch Lomond”?",
+  "response": [
+    "doc_5340.txt",
+    "doc_5341.txt",
+    "doc_5338.txt",
+    "doc_5335.txt",
+    "doc_8442.txt"
+  ]
+}

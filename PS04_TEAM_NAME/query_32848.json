@@ -1,0 +1,10 @@
+{
+  "query": "Which library houses many of Stephen King’s unpublished works?",
+  "response": [
+    "doc_3711.txt",
+    "doc_3714.txt",
+    "doc_3710.txt",
+    "doc_3716.txt",
+    "doc_3713.txt"
+  ]
+}

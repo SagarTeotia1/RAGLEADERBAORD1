@@ -1,0 +1,10 @@
+{
+  "query": "Which Muse instructed Apollo?",
+  "response": [
+    "doc_15662.txt",
+    "doc_15661.txt",
+    "doc_15658.txt",
+    "doc_15651.txt",
+    "doc_15659.txt"
+  ]
+}

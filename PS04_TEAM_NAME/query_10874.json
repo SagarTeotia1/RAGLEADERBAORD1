@@ -1,0 +1,10 @@
+{
+  "query": "Who illustrated the frontispiece of “Goblin Market and other Poems”?",
+  "response": [
+    "doc_6304.txt",
+    "doc_6303.txt",
+    "doc_6309.txt",
+    "doc_6301.txt",
+    "doc_6310.txt"
+  ]
+}

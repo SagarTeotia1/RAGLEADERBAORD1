@@ -1,0 +1,10 @@
+{
+  "query": "What was the structure where Hitler and Eva Braun committed suicide described as?",
+  "response": [
+    "doc_4346.txt",
+    "doc_4350.txt",
+    "doc_4345.txt",
+    "doc_4344.txt",
+    "doc_4349.txt"
+  ]
+}

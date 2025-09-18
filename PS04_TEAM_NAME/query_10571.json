@@ -1,0 +1,10 @@
+{
+  "query": "When was the Essex Junction Amtrak train station originally built?",
+  "response": [
+    "doc_6115.txt",
+    "doc_11204.txt",
+    "doc_11199.txt",
+    "doc_22424.txt",
+    "doc_12167.txt"
+  ]
+}

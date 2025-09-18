@@ -1,0 +1,10 @@
+{
+  "query": "What is Mark Twain’s opinion regarding the need to suppress one’s truth and conscience?",
+  "response": [
+    "doc_17764.txt",
+    "doc_14084.txt",
+    "doc_20258.txt",
+    "doc_20548.txt",
+    "doc_7523.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the worrying aspect related to the payment, specifically concerning Iran?",
+  "response": [
+    "doc_2064.txt",
+    "doc_9584.txt",
+    "doc_2063.txt",
+    "doc_5519.txt",
+    "doc_2065.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the Court of Auditors’ opinion regarding the legality and regularity of transactions related to pre-accession aid?",
+  "response": [
+    "doc_9147.txt",
+    "doc_9145.txt",
+    "doc_9146.txt",
+    "doc_9151.txt",
+    "doc_63.txt"
+  ]
+}

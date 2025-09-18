@@ -1,0 +1,10 @@
+{
+  "query": "When did Frank Sinatra record his first sides with Harry James’s band?",
+  "response": [
+    "doc_9468.txt",
+    "doc_9456.txt",
+    "doc_9455.txt",
+    "doc_9453.txt",
+    "doc_9467.txt"
+  ]
+}

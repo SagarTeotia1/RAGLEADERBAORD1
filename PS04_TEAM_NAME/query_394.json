@@ -1,0 +1,10 @@
+{
+  "query": "Where was King John born, according to the provided text?",
+  "response": [
+    "doc_460.txt",
+    "doc_22251.txt",
+    "doc_461.txt",
+    "doc_7327.txt",
+    "doc_458.txt"
+  ]
+}

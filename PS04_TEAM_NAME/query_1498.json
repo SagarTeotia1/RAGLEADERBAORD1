@@ -1,0 +1,10 @@
+{
+  "query": "Where can you find a veterinarian list for bovine TB testing in Southeast Indiana?",
+  "response": [
+    "doc_853.txt",
+    "doc_854.txt",
+    "doc_4674.txt",
+    "doc_23397.txt",
+    "doc_4673.txt"
+  ]
+}

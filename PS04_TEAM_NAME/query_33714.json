@@ -1,0 +1,10 @@
+{
+  "query": "In 1954, what was Gene’s score in the Dogwood competition?",
+  "response": [
+    "doc_19637.txt",
+    "doc_19636.txt",
+    "doc_7230.txt",
+    "doc_19641.txt",
+    "doc_7232.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the novella “Mile 81” originally published?",
+  "response": [
+    "doc_19140.txt",
+    "doc_3924.txt",
+    "doc_3925.txt",
+    "doc_5772.txt",
+    "doc_20376.txt"
+  ]
+}

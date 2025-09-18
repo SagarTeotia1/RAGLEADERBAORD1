@@ -1,0 +1,10 @@
+{
+  "query": "Who directed the 1955 Japanese film “Princess Yang Kwei-Fei”?",
+  "response": [
+    "doc_12347.txt",
+    "doc_8812.txt",
+    "doc_8799.txt",
+    "doc_8798.txt",
+    "doc_8813.txt"
+  ]
+}

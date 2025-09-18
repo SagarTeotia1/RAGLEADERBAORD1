@@ -1,0 +1,10 @@
+{
+  "query": "What is the famous landmark in Prague associated with the composer Antonn Dvok?",
+  "response": [
+    "doc_16209.txt",
+    "doc_16211.txt",
+    "doc_16215.txt",
+    "doc_16208.txt",
+    "doc_16210.txt"
+  ]
+}

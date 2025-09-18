@@ -1,0 +1,10 @@
+{
+  "query": "What percentage was the reported value of the EDFs overstated?",
+  "response": [
+    "doc_9146.txt",
+    "doc_9145.txt",
+    "doc_9147.txt",
+    "doc_9152.txt",
+    "doc_9149.txt"
+  ]
+}

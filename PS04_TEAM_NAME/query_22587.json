@@ -1,0 +1,10 @@
+{
+  "query": "What was the nickname of the Pittsburgh Steelers defense?",
+  "response": [
+    "doc_12999.txt",
+    "doc_22638.txt",
+    "doc_22639.txt",
+    "doc_12993.txt",
+    "doc_12994.txt"
+  ]
+}

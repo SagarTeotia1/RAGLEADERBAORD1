@@ -1,0 +1,10 @@
+{
+  "query": "What short story by Edgar Allen Poe inspired the script for *Invisible Glass*?",
+  "response": [
+    "doc_8166.txt",
+    "doc_8178.txt",
+    "doc_8165.txt",
+    "doc_8169.txt",
+    "doc_8179.txt"
+  ]
+}

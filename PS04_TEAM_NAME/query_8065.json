@@ -1,0 +1,10 @@
+{
+  "query": "According to the USPS, what type of merchandise is specifically mentioned as needing expedited mail service?",
+  "response": [
+    "doc_4668.txt",
+    "doc_4669.txt",
+    "doc_4670.txt",
+    "doc_4675.txt",
+    "doc_4672.txt"
+  ]
+}

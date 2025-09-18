@@ -1,0 +1,10 @@
+{
+  "query": "Who was Vincent Massey?",
+  "response": [
+    "doc_21258.txt",
+    "doc_21251.txt",
+    "doc_21261.txt",
+    "doc_21249.txt",
+    "doc_21260.txt"
+  ]
+}

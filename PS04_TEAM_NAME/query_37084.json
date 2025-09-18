@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary difference in the historical records regarding Arthur Campbell’s first name?",
+  "response": [
+    "doc_9256.txt",
+    "doc_9250.txt",
+    "doc_19370.txt",
+    "doc_15346.txt",
+    "doc_11824.txt"
+  ]
+}

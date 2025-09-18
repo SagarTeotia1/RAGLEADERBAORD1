@@ -1,0 +1,10 @@
+{
+  "query": "How much did each of John Henry’s hammers weigh?",
+  "response": [
+    "doc_1946.txt",
+    "doc_1945.txt",
+    "doc_1958.txt",
+    "doc_1959.txt",
+    "doc_1950.txt"
+  ]
+}

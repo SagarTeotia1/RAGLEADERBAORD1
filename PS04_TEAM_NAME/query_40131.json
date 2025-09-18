@@ -1,0 +1,10 @@
+{
+  "query": "Which companies are associated with the Dow Jones wire service, according to the provided links?",
+  "response": [
+    "doc_23501.txt",
+    "doc_23502.txt",
+    "doc_23496.txt",
+    "doc_23494.txt",
+    "doc_23500.txt"
+  ]
+}

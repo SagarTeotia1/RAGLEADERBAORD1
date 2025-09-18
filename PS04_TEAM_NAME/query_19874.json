@@ -1,0 +1,10 @@
+{
+  "query": "Who succeeded Pierre Trudeau as Prime Minister of Canada?",
+  "response": [
+    "doc_11468.txt",
+    "doc_11473.txt",
+    "doc_11471.txt",
+    "doc_11479.txt",
+    "doc_11476.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Mr. Christian’s last name?",
+  "response": [
+    "doc_18435.txt",
+    "doc_18439.txt",
+    "doc_18440.txt",
+    "doc_18436.txt",
+    "doc_18434.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which album by Diana Ross reached number 2 on the Billboard albums chart?",
+  "response": [
+    "doc_7544.txt",
+    "doc_7542.txt",
+    "doc_7541.txt",
+    "doc_7537.txt",
+    "doc_7536.txt"
+  ]
+}

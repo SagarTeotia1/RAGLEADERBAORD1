@@ -1,0 +1,10 @@
+{
+  "query": "What branch of the U.S. Armed Forces was formed on September 18, 1947?",
+  "response": [
+    "doc_21650.txt",
+    "doc_21642.txt",
+    "doc_21646.txt",
+    "doc_18899.txt",
+    "doc_3418.txt"
+  ]
+}

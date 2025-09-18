@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the town of Pendleton, Oregon founded?",
+  "response": [
+    "doc_674.txt",
+    "doc_660.txt",
+    "doc_661.txt",
+    "doc_666.txt",
+    "doc_659.txt"
+  ]
+}

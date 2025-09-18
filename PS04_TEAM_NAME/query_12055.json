@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, who declared Stonewall Jackson to be the “very best soldier that I ever saw in the field”?",
+  "response": [
+    "doc_7052.txt",
+    "doc_22454.txt",
+    "doc_4975.txt",
+    "doc_22459.txt",
+    "doc_7053.txt"
+  ]
+}

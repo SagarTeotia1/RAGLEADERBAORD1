@@ -1,0 +1,10 @@
+{
+  "query": "What type of art was used to create Xavier Roberts’ dolls?",
+  "response": [
+    "doc_22781.txt",
+    "doc_22782.txt",
+    "doc_17232.txt",
+    "doc_6741.txt",
+    "doc_21753.txt"
+  ]
+}

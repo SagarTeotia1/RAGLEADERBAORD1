@@ -1,0 +1,10 @@
+{
+  "query": "What type of financial treatment is proposed for extremely sparsely populated areas of Northern Finland?",
+  "response": [
+    "doc_4904.txt",
+    "doc_10190.txt",
+    "doc_10084.txt",
+    "doc_12615.txt",
+    "doc_9963.txt"
+  ]
+}

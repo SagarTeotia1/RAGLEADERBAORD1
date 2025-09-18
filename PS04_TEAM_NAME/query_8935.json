@@ -1,0 +1,10 @@
+{
+  "query": "What desert is the Chuquicamata open-pit copper mine located in?",
+  "response": [
+    "doc_5143.txt",
+    "doc_5151.txt",
+    "doc_5141.txt",
+    "doc_5142.txt",
+    "doc_5152.txt"
+  ]
+}

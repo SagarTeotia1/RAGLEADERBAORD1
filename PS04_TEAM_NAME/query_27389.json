@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the invasion of Sicily?",
+  "response": [
+    "doc_15921.txt",
+    "doc_14198.txt",
+    "doc_8356.txt",
+    "doc_7575.txt",
+    "doc_7570.txt"
+  ]
+}

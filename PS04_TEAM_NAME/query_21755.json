@@ -1,0 +1,10 @@
+{
+  "query": "What event led to Adolf Hitler’s visit to Prague Castle?",
+  "response": [
+    "doc_10771.txt",
+    "doc_10772.txt",
+    "doc_10773.txt",
+    "doc_10770.txt",
+    "doc_10775.txt"
+  ]
+}

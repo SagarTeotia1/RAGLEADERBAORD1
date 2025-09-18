@@ -1,0 +1,10 @@
+{
+  "query": "What specific book is mentioned as potentially being ghostwritten by David Burtka?",
+  "response": [
+    "doc_3924.txt",
+    "doc_16144.txt",
+    "doc_3712.txt",
+    "doc_22314.txt",
+    "doc_16136.txt"
+  ]
+}

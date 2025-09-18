@@ -1,0 +1,10 @@
+{
+  "query": "What specific EU treaty articles are relevant to the Commission’s concern about Deutsche Telekom’s potential actions?",
+  "response": [
+    "doc_866.txt",
+    "doc_867.txt",
+    "doc_18314.txt",
+    "doc_14814.txt",
+    "doc_23887.txt"
+  ]
+}

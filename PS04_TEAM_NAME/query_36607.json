@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the television series “American Horror Story” first broadcast?",
+  "response": [
+    "doc_21379.txt",
+    "doc_21378.txt",
+    "doc_23795.txt",
+    "doc_8179.txt",
+    "doc_8180.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where did Buddha first investigate, according to the provided information?",
+  "response": [
+    "doc_1193.txt",
+    "doc_1195.txt",
+    "doc_1192.txt",
+    "doc_1191.txt",
+    "doc_1199.txt"
+  ]
+}

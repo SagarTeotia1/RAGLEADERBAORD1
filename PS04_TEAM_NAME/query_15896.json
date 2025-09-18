@@ -1,0 +1,10 @@
+{
+  "query": "What are some of the sustainable fisheries labels currently found across Europe, as mentioned in the passage?",
+  "response": [
+    "doc_9202.txt",
+    "doc_12071.txt",
+    "doc_22027.txt",
+    "doc_5123.txt",
+    "doc_20138.txt"
+  ]
+}

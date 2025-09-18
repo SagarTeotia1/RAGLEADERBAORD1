@@ -1,0 +1,10 @@
+{
+  "query": "How much investment is planned for European projects between now and 2020, according to the text?",
+  "response": [
+    "doc_5121.txt",
+    "doc_14291.txt",
+    "doc_14215.txt",
+    "doc_14217.txt",
+    "doc_8814.txt"
+  ]
+}

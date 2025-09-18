@@ -1,0 +1,10 @@
+{
+  "query": "What band did Billy play in after The Marked disbanded?",
+  "response": [
+    "doc_24147.txt",
+    "doc_24149.txt",
+    "doc_12714.txt",
+    "doc_12715.txt",
+    "doc_2398.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which character, besides Superman, appeared in adventures alongside him on “The Adventures of Superman” series?",
+  "response": [
+    "doc_21372.txt",
+    "doc_21363.txt",
+    "doc_21366.txt",
+    "doc_21362.txt",
+    "doc_21371.txt"
+  ]
+}

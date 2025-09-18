@@ -1,0 +1,10 @@
+{
+  "query": "What is Le Guin’s writing style described as?",
+  "response": [
+    "doc_14977.txt",
+    "doc_14976.txt",
+    "doc_14978.txt",
+    "doc_14991.txt",
+    "doc_14975.txt"
+  ]
+}

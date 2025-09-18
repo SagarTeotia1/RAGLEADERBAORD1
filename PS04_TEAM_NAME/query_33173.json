@@ -1,0 +1,10 @@
+{
+  "query": "What did Mike Nichols’s business card say?",
+  "response": [
+    "doc_19310.txt",
+    "doc_19311.txt",
+    "doc_19300.txt",
+    "doc_19304.txt",
+    "doc_19305.txt"
+  ]
+}

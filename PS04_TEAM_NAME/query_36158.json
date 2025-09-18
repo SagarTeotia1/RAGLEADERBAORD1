@@ -1,0 +1,10 @@
+{
+  "query": "Which American author is best known for writing the autobiographical short stories that formed the basis of *My Sister Eileen*?",
+  "response": [
+    "doc_21089.txt",
+    "doc_21087.txt",
+    "doc_21086.txt",
+    "doc_21090.txt",
+    "doc_21091.txt"
+  ]
+}

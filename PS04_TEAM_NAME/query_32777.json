@@ -1,0 +1,10 @@
+{
+  "query": "Which individuals are associated with the Mayors' Institute on City Design, as listed in the National Endowment for the Arts document?",
+  "response": [
+    "doc_13065.txt",
+    "doc_13060.txt",
+    "doc_13055.txt",
+    "doc_13054.txt",
+    "doc_8954.txt"
+  ]
+}

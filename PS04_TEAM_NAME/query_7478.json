@@ -1,0 +1,10 @@
+{
+  "query": "Which two rivers are mentioned as being located in southwestern Asia?",
+  "response": [
+    "doc_4337.txt",
+    "doc_4336.txt",
+    "doc_4338.txt",
+    "doc_4335.txt",
+    "doc_4339.txt"
+  ]
+}

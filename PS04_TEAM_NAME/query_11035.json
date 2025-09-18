@@ -1,0 +1,10 @@
+{
+  "query": "What genre of music is Kenny Rogers primarily known for?",
+  "response": [
+    "doc_6389.txt",
+    "doc_6386.txt",
+    "doc_6383.txt",
+    "doc_6385.txt",
+    "doc_6390.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which animation is associated with Adobe?",
+  "response": [
+    "doc_423.txt",
+    "doc_424.txt",
+    "doc_429.txt",
+    "doc_17197.txt",
+    "doc_425.txt"
+  ]
+}

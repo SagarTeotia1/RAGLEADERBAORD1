@@ -1,0 +1,10 @@
+{
+  "query": "What types of animals are mentioned as being part of the main cast of the game “Frogger 2”?",
+  "response": [
+    "doc_16547.txt",
+    "doc_16546.txt",
+    "doc_16555.txt",
+    "doc_3467.txt",
+    "doc_3465.txt"
+  ]
+}

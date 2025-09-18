@@ -1,0 +1,10 @@
+{
+  "query": "What was identified as Alan Kurdi in a photograph from Turkey?",
+  "response": [
+    "doc_5699.txt",
+    "doc_5703.txt",
+    "doc_5704.txt",
+    "doc_5702.txt",
+    "doc_5698.txt"
+  ]
+}

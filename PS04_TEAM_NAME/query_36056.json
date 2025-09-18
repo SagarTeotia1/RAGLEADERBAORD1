@@ -1,0 +1,10 @@
+{
+  "query": "What specific information is required in a risk assessment concerning the deliberate release of GMOs, as outlined in the passage?",
+  "response": [
+    "doc_21033.txt",
+    "doc_21032.txt",
+    "doc_3075.txt",
+    "doc_20346.txt",
+    "doc_3662.txt"
+  ]
+}

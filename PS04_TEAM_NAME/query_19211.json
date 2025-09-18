@@ -1,0 +1,10 @@
+{
+  "query": "Which band did Keith and John consider leaving in 1966 to form “Led Zep”?",
+  "response": [
+    "doc_11128.txt",
+    "doc_11127.txt",
+    "doc_8025.txt",
+    "doc_20899.txt",
+    "doc_20902.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What team did Dusty Baker initially coach before moving to the Atlanta Braves?",
+  "response": [
+    "doc_23054.txt",
+    "doc_23053.txt",
+    "doc_3782.txt",
+    "doc_3783.txt",
+    "doc_22501.txt"
+  ]
+}

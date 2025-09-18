@@ -1,0 +1,10 @@
+{
+  "query": "Besides Daufuskie & Hilton Head Islands, what other location is mentioned in relation to the beach house?",
+  "response": [
+    "doc_3711.txt",
+    "doc_9599.txt",
+    "doc_9598.txt",
+    "doc_9607.txt",
+    "doc_9602.txt"
+  ]
+}

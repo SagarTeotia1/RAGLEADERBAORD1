@@ -1,0 +1,10 @@
+{
+  "query": "What is the scope of the report’s analysis regarding the European retail sector?",
+  "response": [
+    "doc_20217.txt",
+    "doc_2552.txt",
+    "doc_2551.txt",
+    "doc_4011.txt",
+    "doc_19526.txt"
+  ]
+}

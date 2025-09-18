@@ -1,0 +1,10 @@
+{
+  "query": "When was Gian Carlo Menotti’s opera, *Amahl and the Night Visitors*, written?",
+  "response": [
+    "doc_10455.txt",
+    "doc_10464.txt",
+    "doc_10459.txt",
+    "doc_10466.txt",
+    "doc_10471.txt"
+  ]
+}

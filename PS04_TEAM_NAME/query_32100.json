@@ -1,0 +1,10 @@
+{
+  "query": "Does the Commission believe the price differences observed in this ferry route could be considered price fixing?",
+  "response": [
+    "doc_18712.txt",
+    "doc_7963.txt",
+    "doc_3922.txt",
+    "doc_5722.txt",
+    "doc_21030.txt"
+  ]
+}

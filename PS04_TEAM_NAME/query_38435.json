@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Joan Jett release the album “Fetish,” and how many new songs were included on it?",
+  "response": [
+    "doc_22549.txt",
+    "doc_22553.txt",
+    "doc_22551.txt",
+    "doc_22547.txt",
+    "doc_22550.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, how was Cosmo Kramer initially based?",
+  "response": [
+    "doc_478.txt",
+    "doc_487.txt",
+    "doc_479.txt",
+    "doc_4471.txt",
+    "doc_4463.txt"
+  ]
+}

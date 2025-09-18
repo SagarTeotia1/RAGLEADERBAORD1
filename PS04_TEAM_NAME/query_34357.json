@@ -1,0 +1,10 @@
+{
+  "query": "What song by the Beach Boys included the march “On Wisconsin” and cheerleader chants?",
+  "response": [
+    "doc_19988.txt",
+    "doc_19990.txt",
+    "doc_19989.txt",
+    "doc_19993.txt",
+    "doc_19987.txt"
+  ]
+}

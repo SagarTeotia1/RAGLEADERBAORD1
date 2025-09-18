@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the Denver Broncos’ defense?",
+  "response": [
+    "doc_22650.txt",
+    "doc_6194.txt",
+    "doc_6195.txt",
+    "doc_22637.txt",
+    "doc_22642.txt"
+  ]
+}

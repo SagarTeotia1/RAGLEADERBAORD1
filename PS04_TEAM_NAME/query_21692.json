@@ -1,0 +1,10 @@
+{
+  "query": "In the movie quotes, what unusual attire are the Penguins wearing when “Sprechen Sie Englisch?” is mentioned?",
+  "response": [
+    "doc_12499.txt",
+    "doc_11150.txt",
+    "doc_12504.txt",
+    "doc_10029.txt",
+    "doc_15425.txt"
+  ]
+}

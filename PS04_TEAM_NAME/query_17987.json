@@ -1,0 +1,10 @@
+{
+  "query": "Who was considered a “traitor” involved in the events at Groton Heights, and what was his role?",
+  "response": [
+    "doc_10407.txt",
+    "doc_10408.txt",
+    "doc_10420.txt",
+    "doc_10419.txt",
+    "doc_10416.txt"
+  ]
+}

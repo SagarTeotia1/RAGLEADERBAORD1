@@ -1,0 +1,10 @@
+{
+  "query": "What specific passenger rights were strengthened as a result of legislation adopted by the European Parliament in the field of transport?",
+  "response": [
+    "doc_5616.txt",
+    "doc_15606.txt",
+    "doc_15605.txt",
+    "doc_15604.txt",
+    "doc_21904.txt"
+  ]
+}

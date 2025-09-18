@@ -1,0 +1,10 @@
+{
+  "query": "In what national park did Dian Fossey establish her research center, and when did she shift her operations there?",
+  "response": [
+    "doc_19862.txt",
+    "doc_19867.txt",
+    "doc_19865.txt",
+    "doc_19868.txt",
+    "doc_19861.txt"
+  ]
+}

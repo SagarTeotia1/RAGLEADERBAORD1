@@ -1,0 +1,10 @@
+{
+  "query": "According to one study, what percentage of U.S. earners derive income from accumulated investments?",
+  "response": [
+    "doc_21438.txt",
+    "doc_21430.txt",
+    "doc_21434.txt",
+    "doc_24191.txt",
+    "doc_5224.txt"
+  ]
+}

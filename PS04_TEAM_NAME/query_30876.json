@@ -1,0 +1,10 @@
+{
+  "query": "What was the final request Nelson made of Thomas Hardy?",
+  "response": [
+    "doc_17982.txt",
+    "doc_17983.txt",
+    "doc_17986.txt",
+    "doc_17980.txt",
+    "doc_17984.txt"
+  ]
+}

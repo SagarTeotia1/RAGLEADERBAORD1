@@ -1,0 +1,10 @@
+{
+  "query": "What is Rick’s final remark to Isla?",
+  "response": [
+    "doc_18760.txt",
+    "doc_18756.txt",
+    "doc_18748.txt",
+    "doc_18749.txt",
+    "doc_18747.txt"
+  ]
+}

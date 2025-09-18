@@ -1,0 +1,10 @@
+{
+  "query": "How old was Anne Lee when she married Charles?",
+  "response": [
+    "doc_19536.txt",
+    "doc_17293.txt",
+    "doc_19538.txt",
+    "doc_19547.txt",
+    "doc_19537.txt"
+  ]
+}

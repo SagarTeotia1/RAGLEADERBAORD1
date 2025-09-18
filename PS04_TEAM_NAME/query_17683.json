@@ -1,0 +1,10 @@
+{
+  "query": "How many plums did Dan pick?",
+  "response": [
+    "doc_10233.txt",
+    "doc_8226.txt",
+    "doc_10232.txt",
+    "doc_1060.txt",
+    "doc_4105.txt"
+  ]
+}

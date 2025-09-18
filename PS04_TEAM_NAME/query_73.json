@@ -1,0 +1,10 @@
+{
+  "query": "What is the total area of Shenzhou City in square kilometers?",
+  "response": [
+    "doc_39.txt",
+    "doc_38.txt",
+    "doc_67.txt",
+    "doc_65.txt",
+    "doc_4542.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What year did the New Orleans Pelicans’ club first open?",
+  "response": [
+    "doc_11269.txt",
+    "doc_11265.txt",
+    "doc_10513.txt",
+    "doc_8058.txt",
+    "doc_11262.txt"
+  ]
+}

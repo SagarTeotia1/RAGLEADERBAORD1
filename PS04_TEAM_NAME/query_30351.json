@@ -1,0 +1,10 @@
+{
+  "query": "What type of train was used in January 2004 to travel from the capital to Chamartn station?",
+  "response": [
+    "doc_2718.txt",
+    "doc_17648.txt",
+    "doc_17655.txt",
+    "doc_17656.txt",
+    "doc_17647.txt"
+  ]
+}

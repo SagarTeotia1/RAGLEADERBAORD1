@@ -1,0 +1,10 @@
+{
+  "query": "For which film did George Segal receive a BAFTA award alongside Richard Burton?",
+  "response": [
+    "doc_1486.txt",
+    "doc_1485.txt",
+    "doc_1487.txt",
+    "doc_1492.txt",
+    "doc_1489.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What did Morrison include in his new book, “What Happened”?",
+  "response": [
+    "doc_19951.txt",
+    "doc_2074.txt",
+    "doc_11154.txt",
+    "doc_14081.txt",
+    "doc_5300.txt"
+  ]
+}

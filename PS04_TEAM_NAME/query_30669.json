@@ -1,0 +1,10 @@
+{
+  "query": "Robin Cook cooked up the story for this ‘78 thriller; Michael Crichton directed it.",
+  "response": [
+    "doc_17842.txt",
+    "doc_17850.txt",
+    "doc_17843.txt",
+    "doc_17846.txt",
+    "doc_17844.txt"
+  ]
+}

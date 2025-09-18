@@ -1,0 +1,10 @@
+{
+  "query": "Which television show originally ran on Nickelodeon from 1996 to 2006 and featured “Blue”?",
+  "response": [
+    "doc_20438.txt",
+    "doc_20440.txt",
+    "doc_20439.txt",
+    "doc_10569.txt",
+    "doc_20437.txt"
+  ]
+}

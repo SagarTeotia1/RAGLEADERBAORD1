@@ -1,0 +1,10 @@
+{
+  "query": "What type of vehicle did Mark Twain and his friends reportedly not want to use?",
+  "response": [
+    "doc_5165.txt",
+    "doc_17154.txt",
+    "doc_17150.txt",
+    "doc_17153.txt",
+    "doc_17163.txt"
+  ]
+}

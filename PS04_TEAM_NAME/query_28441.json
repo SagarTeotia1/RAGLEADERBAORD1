@@ -1,0 +1,10 @@
+{
+  "query": "What items did Ashe borrow from the Henderson’s mess hall?",
+  "response": [
+    "doc_16575.txt",
+    "doc_16574.txt",
+    "doc_1391.txt",
+    "doc_1395.txt",
+    "doc_1394.txt"
+  ]
+}

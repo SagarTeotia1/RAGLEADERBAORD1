@@ -1,0 +1,10 @@
+{
+  "query": "Which band was considered a rival to The Who in the passage?",
+  "response": [
+    "doc_11127.txt",
+    "doc_11128.txt",
+    "doc_11123.txt",
+    "doc_11131.txt",
+    "doc_11133.txt"
+  ]
+}

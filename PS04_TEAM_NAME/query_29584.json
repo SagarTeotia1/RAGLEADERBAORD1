@@ -1,0 +1,10 @@
+{
+  "query": "When did Tokyo Disneyland open, and how was its opening received?",
+  "response": [
+    "doc_11767.txt",
+    "doc_17207.txt",
+    "doc_17206.txt",
+    "doc_17200.txt",
+    "doc_17192.txt"
+  ]
+}

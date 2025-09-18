@@ -1,0 +1,10 @@
+{
+  "query": "What is “German” referring to according to the passage?",
+  "response": [
+    "doc_12501.txt",
+    "doc_12503.txt",
+    "doc_1079.txt",
+    "doc_23825.txt",
+    "doc_12502.txt"
+  ]
+}

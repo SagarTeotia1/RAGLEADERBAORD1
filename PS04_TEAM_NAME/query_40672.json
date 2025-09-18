@@ -1,0 +1,10 @@
+{
+  "query": "Which actors reprised a role from a previous Stephen King film in “The Rage: Carrie 2”?",
+  "response": [
+    "doc_23796.txt",
+    "doc_23795.txt",
+    "doc_3717.txt",
+    "doc_3728.txt",
+    "doc_3718.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the date of the draft agreement that did not reflect the European Parliament’s proposals?",
+  "response": [
+    "doc_11020.txt",
+    "doc_13350.txt",
+    "doc_13373.txt",
+    "doc_13372.txt",
+    "doc_13349.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific action did the High Representative of the Union take regarding the flotilla incident?",
+  "response": [
+    "doc_19684.txt",
+    "doc_2903.txt",
+    "doc_5817.txt",
+    "doc_17208.txt",
+    "doc_987.txt"
+  ]
+}

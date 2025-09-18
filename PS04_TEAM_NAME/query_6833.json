@@ -1,0 +1,10 @@
+{
+  "query": "What are the Commission’s current activities related to Intelligent Speed Adaptation (ISA) devices?",
+  "response": [
+    "doc_3921.txt",
+    "doc_22475.txt",
+    "doc_21793.txt",
+    "doc_11959.txt",
+    "doc_18312.txt"
+  ]
+}

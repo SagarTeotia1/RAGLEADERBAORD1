@@ -1,0 +1,10 @@
+{
+  "query": "What was the young man’s initial plan regarding education, including his consideration of Harvard?",
+  "response": [
+    "doc_21972.txt",
+    "doc_14453.txt",
+    "doc_21977.txt",
+    "doc_21980.txt",
+    "doc_21940.txt"
+  ]
+}

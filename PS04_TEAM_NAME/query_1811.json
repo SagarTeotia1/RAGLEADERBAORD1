@@ -1,0 +1,10 @@
+{
+  "query": "Who inaugurated the road-cum-rail bridge on the River Godadvari?",
+  "response": [
+    "doc_1024.txt",
+    "doc_15956.txt",
+    "doc_9866.txt",
+    "doc_9863.txt",
+    "doc_18997.txt"
+  ]
+}

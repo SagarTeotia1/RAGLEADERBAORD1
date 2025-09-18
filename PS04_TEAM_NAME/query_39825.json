@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the links, where was a New York City nightclub located in the late 1970s?",
+  "response": [
+    "doc_21991.txt",
+    "doc_7550.txt",
+    "doc_23300.txt",
+    "doc_21996.txt",
+    "doc_21997.txt"
+  ]
+}

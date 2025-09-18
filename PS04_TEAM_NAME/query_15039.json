@@ -1,0 +1,10 @@
+{
+  "query": "Which European funds are the small projects co-financed by under this revision?",
+  "response": [
+    "doc_945.txt",
+    "doc_17518.txt",
+    "doc_23643.txt",
+    "doc_17607.txt",
+    "doc_17499.txt"
+  ]
+}

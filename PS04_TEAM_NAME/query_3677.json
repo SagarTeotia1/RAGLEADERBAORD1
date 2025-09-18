@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was the cost of the movie Titanic compared to the actual ship?",
+  "response": [
+    "doc_8476.txt",
+    "doc_8475.txt",
+    "doc_8471.txt",
+    "doc_8482.txt",
+    "doc_8481.txt"
+  ]
+}

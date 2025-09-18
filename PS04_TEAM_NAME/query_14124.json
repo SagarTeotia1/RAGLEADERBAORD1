@@ -1,0 +1,10 @@
+{
+  "query": "What is Ada Calhoun’s profession, as described in the passage?",
+  "response": [
+    "doc_19543.txt",
+    "doc_4980.txt",
+    "doc_4507.txt",
+    "doc_15414.txt",
+    "doc_19547.txt"
+  ]
+}

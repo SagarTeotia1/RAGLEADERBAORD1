@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which ancient Greek figure is associated with Aesop’s Fables?",
+  "response": [
+    "doc_18207.txt",
+    "doc_18195.txt",
+    "doc_18199.txt",
+    "doc_8267.txt",
+    "doc_8268.txt"
+  ]
+}

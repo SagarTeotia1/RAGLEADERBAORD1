@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the movie “Letters from Iwo Jima” released?",
+  "response": [
+    "doc_1576.txt",
+    "doc_1580.txt",
+    "doc_1575.txt",
+    "doc_1577.txt",
+    "doc_1570.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What river flows out of the south end of Loch Lomond?",
+  "response": [
+    "doc_8426.txt",
+    "doc_8432.txt",
+    "doc_5333.txt",
+    "doc_8429.txt",
+    "doc_8431.txt"
+  ]
+}

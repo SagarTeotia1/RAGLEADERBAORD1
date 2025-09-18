@@ -1,0 +1,10 @@
+{
+  "query": "What team did Dave Pear formerly play for?",
+  "response": [
+    "doc_12998.txt",
+    "doc_5573.txt",
+    "doc_12997.txt",
+    "doc_1994.txt",
+    "doc_22636.txt"
+  ]
+}

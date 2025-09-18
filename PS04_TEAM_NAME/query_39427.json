@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is Antwerp known for?",
+  "response": [
+    "doc_14622.txt",
+    "doc_20236.txt",
+    "doc_14623.txt",
+    "doc_14616.txt",
+    "doc_14621.txt"
+  ]
+}

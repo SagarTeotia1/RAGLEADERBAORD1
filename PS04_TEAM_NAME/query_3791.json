@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how far is Pitcairn Island from Easter Island?",
+  "response": [
+    "doc_2238.txt",
+    "doc_2243.txt",
+    "doc_2237.txt",
+    "doc_2245.txt",
+    "doc_2253.txt"
+  ]
+}

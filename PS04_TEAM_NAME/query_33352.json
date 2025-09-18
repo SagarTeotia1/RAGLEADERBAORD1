@@ -1,0 +1,10 @@
+{
+  "query": "John Steinbeck’s novel *Of Mice and Men* utilizes biblical allegories. What is one example of this, as mentioned in the text?",
+  "response": [
+    "doc_19430.txt",
+    "doc_19423.txt",
+    "doc_19429.txt",
+    "doc_21761.txt",
+    "doc_19434.txt"
+  ]
+}

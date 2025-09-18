@@ -1,0 +1,10 @@
+{
+  "query": "What sport did Thomas Somers initially participate in before switching to athletics?",
+  "response": [
+    "doc_13774.txt",
+    "doc_15519.txt",
+    "doc_13769.txt",
+    "doc_15521.txt",
+    "doc_15520.txt"
+  ]
+}

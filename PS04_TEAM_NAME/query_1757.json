@@ -1,0 +1,10 @@
+{
+  "query": "Besides Barcelona, which other provinces are part of Catalonia?",
+  "response": [
+    "doc_1006.txt",
+    "doc_1005.txt",
+    "doc_1001.txt",
+    "doc_1007.txt",
+    "doc_1003.txt"
+  ]
+}

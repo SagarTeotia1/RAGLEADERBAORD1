@@ -1,0 +1,10 @@
+{
+  "query": "What action does Medea take that is described as removing a “smile” from someone?",
+  "response": [
+    "doc_9556.txt",
+    "doc_9547.txt",
+    "doc_9555.txt",
+    "doc_9554.txt",
+    "doc_9548.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year will Rosenborg BK celebrate its 100th anniversary, and what event is planned to mark the occasion?",
+  "response": [
+    "doc_3972.txt",
+    "doc_3973.txt",
+    "doc_3971.txt",
+    "doc_3975.txt",
+    "doc_3974.txt"
+  ]
+}

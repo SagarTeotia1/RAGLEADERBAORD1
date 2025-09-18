@@ -1,0 +1,10 @@
+{
+  "query": "How do verbs conjugate in Latin, according to the passage?",
+  "response": [
+    "doc_20883.txt",
+    "doc_20892.txt",
+    "doc_20885.txt",
+    "doc_20878.txt",
+    "doc_20876.txt"
+  ]
+}

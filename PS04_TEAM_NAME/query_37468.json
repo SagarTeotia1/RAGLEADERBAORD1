@@ -1,0 +1,10 @@
+{
+  "query": "In what year did he win a gold medal playing for the United States national baseball team?",
+  "response": [
+    "doc_13774.txt",
+    "doc_15519.txt",
+    "doc_13765.txt",
+    "doc_364.txt",
+    "doc_15521.txt"
+  ]
+}

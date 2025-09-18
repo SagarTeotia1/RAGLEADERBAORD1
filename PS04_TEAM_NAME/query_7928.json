@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Westlife’s “Greatest Hits” album released, and what label produced it?",
+  "response": [
+    "doc_4603.txt",
+    "doc_8006.txt",
+    "doc_4606.txt",
+    "doc_6772.txt",
+    "doc_15742.txt"
+  ]
+}

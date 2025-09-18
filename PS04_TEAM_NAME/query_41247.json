@@ -1,0 +1,10 @@
+{
+  "query": "In what years did Andy Kapp win the U.S. curling championship?",
+  "response": [
+    "doc_24160.txt",
+    "doc_15521.txt",
+    "doc_15515.txt",
+    "doc_15506.txt",
+    "doc_2008.txt"
+  ]
+}

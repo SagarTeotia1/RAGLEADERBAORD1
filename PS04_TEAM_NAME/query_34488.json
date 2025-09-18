@@ -1,0 +1,10 @@
+{
+  "query": "Which band performed at the Vans Warped Tour in 2015, and which song did The Word Alive perform?",
+  "response": [
+    "doc_20053.txt",
+    "doc_20050.txt",
+    "doc_20052.txt",
+    "doc_20047.txt",
+    "doc_20049.txt"
+  ]
+}

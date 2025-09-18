@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of Amendment 7, as described in the passage?",
+  "response": [
+    "doc_4214.txt",
+    "doc_4204.txt",
+    "doc_10990.txt",
+    "doc_4203.txt",
+    "doc_4201.txt"
+  ]
+}

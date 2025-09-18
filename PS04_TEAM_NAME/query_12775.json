@@ -1,0 +1,10 @@
+{
+  "query": "Which individuals, such as W.E.B. Du Bois, were recognized for their contributions to the movement?",
+  "response": [
+    "doc_7425.txt",
+    "doc_7414.txt",
+    "doc_7429.txt",
+    "doc_7416.txt",
+    "doc_7415.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What steps is the European Commission taking in this area, specifically concerning industrialised countries?",
+  "response": [
+    "doc_12955.txt",
+    "doc_9874.txt",
+    "doc_16441.txt",
+    "doc_14226.txt",
+    "doc_281.txt"
+  ]
+}

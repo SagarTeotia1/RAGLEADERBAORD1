@@ -1,0 +1,10 @@
+{
+  "query": "What is the value associated with ID 199325?",
+  "response": [
+    "doc_7469.txt",
+    "doc_8976.txt",
+    "doc_16071.txt",
+    "doc_24225.txt",
+    "doc_8970.txt"
+  ]
+}

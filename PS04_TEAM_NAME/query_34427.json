@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate time period in which the events of *Treasure Island* take place?",
+  "response": [
+    "doc_20011.txt",
+    "doc_20015.txt",
+    "doc_20016.txt",
+    "doc_20014.txt",
+    "doc_20009.txt"
+  ]
+}

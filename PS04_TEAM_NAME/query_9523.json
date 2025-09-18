@@ -1,0 +1,10 @@
+{
+  "query": "Besides *Playboy*, what other publications featured Mikula’s modeling work?",
+  "response": [
+    "doc_5492.txt",
+    "doc_5491.txt",
+    "doc_5490.txt",
+    "doc_5493.txt",
+    "doc_7749.txt"
+  ]
+}

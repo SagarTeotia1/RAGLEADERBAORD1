@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Al Capone arrested for income tax evasion?",
+  "response": [
+    "doc_12242.txt",
+    "doc_7720.txt",
+    "doc_7723.txt",
+    "doc_7727.txt",
+    "doc_7728.txt"
+  ]
+}

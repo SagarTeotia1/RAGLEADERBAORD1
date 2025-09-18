@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary purpose of a Bangalore torpedo?",
+  "response": [
+    "doc_1481.txt",
+    "doc_13902.txt",
+    "doc_24086.txt",
+    "doc_24087.txt",
+    "doc_13901.txt"
+  ]
+}

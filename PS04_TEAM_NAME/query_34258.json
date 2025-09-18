@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the book “Racism in a…” authored by Diana Putman?",
+  "response": [
+    "doc_19915.txt",
+    "doc_12887.txt",
+    "doc_22102.txt",
+    "doc_16141.txt",
+    "doc_19910.txt"
+  ]
+}

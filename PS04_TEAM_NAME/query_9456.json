@@ -1,0 +1,10 @@
+{
+  "query": "Which ship, named the “Mermayd,” was described as being a barke of 60 tunnes?",
+  "response": [
+    "doc_5456.txt",
+    "doc_5457.txt",
+    "doc_19233.txt",
+    "doc_19234.txt",
+    "doc_15802.txt"
+  ]
+}

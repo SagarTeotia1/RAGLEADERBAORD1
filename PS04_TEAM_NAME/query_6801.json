@@ -1,0 +1,10 @@
+{
+  "query": "The passage mentions a connection between the American flag and a specific political figure; who is associated with this imagery?",
+  "response": [
+    "doc_21640.txt",
+    "doc_21641.txt",
+    "doc_21634.txt",
+    "doc_21646.txt",
+    "doc_6911.txt"
+  ]
+}

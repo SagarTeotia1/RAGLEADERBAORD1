@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the “Watchmen” comic-book limited series originally published?",
+  "response": [
+    "doc_11155.txt",
+    "doc_9073.txt",
+    "doc_14278.txt",
+    "doc_8405.txt",
+    "doc_3162.txt"
+  ]
+}

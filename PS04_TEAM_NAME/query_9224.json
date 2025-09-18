@@ -1,0 +1,10 @@
+{
+  "query": "How are the colleges within the University of Oxford governed?",
+  "response": [
+    "doc_5312.txt",
+    "doc_5307.txt",
+    "doc_5315.txt",
+    "doc_5310.txt",
+    "doc_5309.txt"
+  ]
+}

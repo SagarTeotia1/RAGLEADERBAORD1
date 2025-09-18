@@ -1,0 +1,10 @@
+{
+  "query": "What is the length of the Tumen Border Bridge?",
+  "response": [
+    "doc_6314.txt",
+    "doc_22938.txt",
+    "doc_22940.txt",
+    "doc_22941.txt",
+    "doc_22942.txt"
+  ]
+}

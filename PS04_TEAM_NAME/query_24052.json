@@ -1,0 +1,10 @@
+{
+  "query": "What is Mayo’s current occupation?",
+  "response": [
+    "doc_8988.txt",
+    "doc_8989.txt",
+    "doc_10545.txt",
+    "doc_10538.txt",
+    "doc_8994.txt"
+  ]
+}

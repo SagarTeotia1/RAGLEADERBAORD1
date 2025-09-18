@@ -1,0 +1,10 @@
+{
+  "query": "What position did William hold after his father’s death?",
+  "response": [
+    "doc_7324.txt",
+    "doc_7332.txt",
+    "doc_7331.txt",
+    "doc_10143.txt",
+    "doc_7323.txt"
+  ]
+}

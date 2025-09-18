@@ -1,0 +1,10 @@
+{
+  "query": "What is the significance of the “Earthrise” image captured by Anders?",
+  "response": [
+    "doc_5700.txt",
+    "doc_23486.txt",
+    "doc_2583.txt",
+    "doc_2589.txt",
+    "doc_2590.txt"
+  ]
+}

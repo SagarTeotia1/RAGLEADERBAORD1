@@ -1,0 +1,10 @@
+{
+  "query": "What awards did *Le Divorce* receive?",
+  "response": [
+    "doc_19909.txt",
+    "doc_19911.txt",
+    "doc_19912.txt",
+    "doc_9706.txt",
+    "doc_9707.txt"
+  ]
+}

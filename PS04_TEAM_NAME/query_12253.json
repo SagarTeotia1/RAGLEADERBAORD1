@@ -1,0 +1,10 @@
+{
+  "query": "What ancient Greek symbol is associated with astrology?",
+  "response": [
+    "doc_15886.txt",
+    "doc_21300.txt",
+    "doc_7154.txt",
+    "doc_3877.txt",
+    "doc_9932.txt"
+  ]
+}

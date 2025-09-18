@@ -1,0 +1,10 @@
+{
+  "query": "Which submarine was sunk approximately 90 nautical miles north of Cape Bon, Tunisia?",
+  "response": [
+    "doc_14203.txt",
+    "doc_14202.txt",
+    "doc_14194.txt",
+    "doc_14200.txt",
+    "doc_14204.txt"
+  ]
+}

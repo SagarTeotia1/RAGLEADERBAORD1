@@ -1,0 +1,10 @@
+{
+  "query": "What type of show was *Legally Blonde* described as being markedly different from previous productions?",
+  "response": [
+    "doc_7753.txt",
+    "doc_7754.txt",
+    "doc_7755.txt",
+    "doc_7741.txt",
+    "doc_7739.txt"
+  ]
+}

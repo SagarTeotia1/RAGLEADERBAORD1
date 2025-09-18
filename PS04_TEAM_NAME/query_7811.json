@@ -1,0 +1,10 @@
+{
+  "query": "What is the geographical location of Narlıdere, and how does it relate to the city of İzmir?",
+  "response": [
+    "doc_4546.txt",
+    "doc_4545.txt",
+    "doc_3658.txt",
+    "doc_15057.txt",
+    "doc_15045.txt"
+  ]
+}

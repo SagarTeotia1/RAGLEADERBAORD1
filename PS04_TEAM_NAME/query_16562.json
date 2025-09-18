@@ -1,0 +1,10 @@
+{
+  "query": "What areas are associated with stranded California sea lions and northern elephant seals?",
+  "response": [
+    "doc_9617.txt",
+    "doc_9616.txt",
+    "doc_2743.txt",
+    "doc_9621.txt",
+    "doc_9615.txt"
+  ]
+}

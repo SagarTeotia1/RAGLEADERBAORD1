@@ -1,0 +1,10 @@
+{
+  "query": "Which actor played Henry Hill in the movie “Goodfellas”?",
+  "response": [
+    "doc_18481.txt",
+    "doc_18483.txt",
+    "doc_4871.txt",
+    "doc_18479.txt",
+    "doc_18482.txt"
+  ]
+}

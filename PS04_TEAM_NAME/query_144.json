@@ -1,0 +1,10 @@
+{
+  "query": "What was the capital city of Sparta?",
+  "response": [
+    "doc_11059.txt",
+    "doc_22656.txt",
+    "doc_11050.txt",
+    "doc_5424.txt",
+    "doc_10878.txt"
+  ]
+}

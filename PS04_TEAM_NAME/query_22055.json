@@ -1,0 +1,10 @@
+{
+  "query": "On what date did “Bart the Daredevil” originally air on the Fox network?",
+  "response": [
+    "doc_12732.txt",
+    "doc_6681.txt",
+    "doc_19703.txt",
+    "doc_12733.txt",
+    "doc_12734.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was Hans-Dietrich Genscher and what was a significant achievement related to him?",
+  "response": [
+    "doc_21732.txt",
+    "doc_21731.txt",
+    "doc_21742.txt",
+    "doc_21734.txt",
+    "doc_21739.txt"
+  ]
+}

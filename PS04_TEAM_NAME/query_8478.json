@@ -1,0 +1,10 @@
+{
+  "query": "What film did Welles make, and with whom did he share the writing?",
+  "response": [
+    "doc_4926.txt",
+    "doc_4912.txt",
+    "doc_4916.txt",
+    "doc_4910.txt",
+    "doc_4922.txt"
+  ]
+}

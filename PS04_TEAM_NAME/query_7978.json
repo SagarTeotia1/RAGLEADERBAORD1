@@ -1,0 +1,10 @@
+{
+  "query": "When was the international conference on refugee needs in Iraq scheduled to take place?",
+  "response": [
+    "doc_4628.txt",
+    "doc_5078.txt",
+    "doc_5073.txt",
+    "doc_5076.txt",
+    "doc_5077.txt"
+  ]
+}

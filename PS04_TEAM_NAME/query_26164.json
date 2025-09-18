@@ -1,0 +1,10 @@
+{
+  "query": "What year did Edwin A. Quick take over the work begun by his predecessor?",
+  "response": [
+    "doc_16674.txt",
+    "doc_12843.txt",
+    "doc_15826.txt",
+    "doc_19468.txt",
+    "doc_12833.txt"
+  ]
+}

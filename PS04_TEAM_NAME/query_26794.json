@@ -1,0 +1,10 @@
+{
+  "query": "Which book in *The Lord of the Rings* trilogy is specifically referenced as Volume 2?",
+  "response": [
+    "doc_15550.txt",
+    "doc_15551.txt",
+    "doc_15545.txt",
+    "doc_15555.txt",
+    "doc_15546.txt"
+  ]
+}

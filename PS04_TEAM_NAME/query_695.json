@@ -1,0 +1,10 @@
+{
+  "query": "On what date were celebrations held in Budapest to mark the 50th anniversary of the 1956 uprising?",
+  "response": [
+    "doc_397.txt",
+    "doc_16315.txt",
+    "doc_15249.txt",
+    "doc_1628.txt",
+    "doc_19045.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What year was the Lucille Fletcher story introduced?",
+  "response": [
+    "doc_12270.txt",
+    "doc_10360.txt",
+    "doc_6878.txt",
+    "doc_14267.txt",
+    "doc_14275.txt"
+  ]
+}

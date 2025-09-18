@@ -1,0 +1,10 @@
+{
+  "query": "Which Court of Auditors issued a statement of assurance regarding the accounts’ reliability?",
+  "response": [
+    "doc_7811.txt",
+    "doc_9146.txt",
+    "doc_12147.txt",
+    "doc_62.txt",
+    "doc_7813.txt"
+  ]
+}

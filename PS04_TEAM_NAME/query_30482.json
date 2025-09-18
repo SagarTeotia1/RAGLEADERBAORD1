@@ -1,0 +1,10 @@
+{
+  "query": "What genres of music does The Prodigy’s music utilize?",
+  "response": [
+    "doc_17718.txt",
+    "doc_17719.txt",
+    "doc_17722.txt",
+    "doc_17721.txt",
+    "doc_17728.txt"
+  ]
+}

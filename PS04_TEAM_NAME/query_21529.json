@@ -1,0 +1,10 @@
+{
+  "query": "Where is the seat of the Supervisory Authority located?",
+  "response": [
+    "doc_12417.txt",
+    "doc_12418.txt",
+    "doc_3806.txt",
+    "doc_12496.txt",
+    "doc_21819.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What instrument was popular for African Americans to play in string bands?",
+  "response": [
+    "doc_5860.txt",
+    "doc_15246.txt",
+    "doc_15463.txt",
+    "doc_5253.txt",
+    "doc_5853.txt"
+  ]
+}

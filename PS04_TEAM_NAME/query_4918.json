@@ -1,0 +1,10 @@
+{
+  "query": "Which Carl Barks comic book story featured a treasure hunt led by Uncle Scrooge through an old castle in Scotland?",
+  "response": [
+    "doc_2857.txt",
+    "doc_2858.txt",
+    "doc_2856.txt",
+    "doc_20011.txt",
+    "doc_7838.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which film featured Jeanne Tripplehorn as Jacqueline Kennedy Onassis?",
+  "response": [
+    "doc_16189.txt",
+    "doc_20928.txt",
+    "doc_20924.txt",
+    "doc_16184.txt",
+    "doc_20927.txt"
+  ]
+}

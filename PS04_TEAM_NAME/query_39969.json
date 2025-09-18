@@ -1,0 +1,10 @@
+{
+  "query": "What sea is appropriately named and kept open in winter by icebreakers due to the Port of Archangel?",
+  "response": [
+    "doc_23408.txt",
+    "doc_23409.txt",
+    "doc_23412.txt",
+    "doc_23416.txt",
+    "doc_9609.txt"
+  ]
+}

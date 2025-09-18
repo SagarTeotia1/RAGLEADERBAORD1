@@ -1,0 +1,10 @@
+{
+  "query": "What is the current limitation of power for the European Systemic Risk Board (ESRB)?",
+  "response": [
+    "doc_18127.txt",
+    "doc_5708.txt",
+    "doc_20432.txt",
+    "doc_14841.txt",
+    "doc_5623.txt"
+  ]
+}

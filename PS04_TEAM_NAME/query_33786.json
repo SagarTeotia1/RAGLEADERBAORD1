@@ -1,0 +1,10 @@
+{
+  "query": "What song, officially released on “The Jimi Hendrix Collection,” was originally released on “Are You Experienced”?",
+  "response": [
+    "doc_19668.txt",
+    "doc_19669.txt",
+    "doc_11132.txt",
+    "doc_11124.txt",
+    "doc_11122.txt"
+  ]
+}

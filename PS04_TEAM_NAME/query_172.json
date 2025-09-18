@@ -1,0 +1,10 @@
+{
+  "query": "What is the Danube River primarily known for in Europe?",
+  "response": [
+    "doc_82.txt",
+    "doc_78.txt",
+    "doc_80.txt",
+    "doc_77.txt",
+    "doc_81.txt"
+  ]
+}

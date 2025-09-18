@@ -1,0 +1,10 @@
+{
+  "query": "What is the definition of the acronym \"BTA\" according to the passage?",
+  "response": [
+    "doc_17735.txt",
+    "doc_1590.txt",
+    "doc_12132.txt",
+    "doc_1589.txt",
+    "doc_8735.txt"
+  ]
+}

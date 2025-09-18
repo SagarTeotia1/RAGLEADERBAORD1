@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Parliament’s stance regarding organ donation, as stated in the provided text?",
+  "response": [
+    "doc_24060.txt",
+    "doc_24019.txt",
+    "doc_24042.txt",
+    "doc_24058.txt",
+    "doc_5631.txt"
+  ]
+}

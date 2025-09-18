@@ -1,0 +1,10 @@
+{
+  "query": "In what year was *The Political History of the Devil* published?",
+  "response": [
+    "doc_17767.txt",
+    "doc_17757.txt",
+    "doc_17756.txt",
+    "doc_17768.txt",
+    "doc_17758.txt"
+  ]
+}

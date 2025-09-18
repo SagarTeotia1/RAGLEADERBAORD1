@@ -1,0 +1,10 @@
+{
+  "query": "What catchphrase did Kenny Mayne begin on ESPN’s *SportsCenter*?",
+  "response": [
+    "doc_13006.txt",
+    "doc_12991.txt",
+    "doc_12990.txt",
+    "doc_24248.txt",
+    "doc_23064.txt"
+  ]
+}

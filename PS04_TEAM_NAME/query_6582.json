@@ -1,0 +1,10 @@
+{
+  "query": "What is Morris Buttermaker’s profession before he agrees to coach the Little League team?",
+  "response": [
+    "doc_3778.txt",
+    "doc_3784.txt",
+    "doc_3774.txt",
+    "doc_3773.txt",
+    "doc_3780.txt"
+  ]
+}

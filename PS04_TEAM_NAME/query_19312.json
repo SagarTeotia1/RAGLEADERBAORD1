@@ -1,0 +1,10 @@
+{
+  "query": "Which five Member States were brought before the Court of Justice regarding the transposition of directives?",
+  "response": [
+    "doc_11194.txt",
+    "doc_13820.txt",
+    "doc_9977.txt",
+    "doc_8324.txt",
+    "doc_18984.txt"
+  ]
+}

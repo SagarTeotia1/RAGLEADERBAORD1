@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, which city is the most populous in Canada?",
+  "response": [
+    "doc_21465.txt",
+    "doc_9250.txt",
+    "doc_10052.txt",
+    "doc_10051.txt",
+    "doc_10050.txt"
+  ]
+}

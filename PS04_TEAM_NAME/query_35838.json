@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how does adding “ra” change the Japanese verb “itta”?",
+  "response": [
+    "doc_20889.txt",
+    "doc_20888.txt",
+    "doc_20877.txt",
+    "doc_20882.txt",
+    "doc_20881.txt"
+  ]
+}

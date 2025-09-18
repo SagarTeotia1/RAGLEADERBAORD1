@@ -1,0 +1,10 @@
+{
+  "query": "What ingredients are typically used to make Kulfi?",
+  "response": [
+    "doc_21690.txt",
+    "doc_21689.txt",
+    "doc_21692.txt",
+    "doc_21686.txt",
+    "doc_21699.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Millard Fillmore’s role as president before 1850?",
+  "response": [
+    "doc_2778.txt",
+    "doc_2776.txt",
+    "doc_2779.txt",
+    "doc_2773.txt",
+    "doc_2771.txt"
+  ]
+}

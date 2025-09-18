@@ -1,0 +1,10 @@
+{
+  "query": "What profession did Jack Benny consider himself to be, according to the provided text?",
+  "response": [
+    "doc_21980.txt",
+    "doc_3742.txt",
+    "doc_3741.txt",
+    "doc_17421.txt",
+    "doc_9965.txt"
+  ]
+}

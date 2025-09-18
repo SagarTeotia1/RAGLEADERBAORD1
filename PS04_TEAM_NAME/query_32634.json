@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the House of Blues host an event in Houston, Texas?",
+  "response": [
+    "doc_1140.txt",
+    "doc_12399.txt",
+    "doc_8014.txt",
+    "doc_3501.txt",
+    "doc_3512.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which city in Montana experienced significant growth in the late 1870s, and what was its approximate population?",
+  "response": [
+    "doc_18131.txt",
+    "doc_18142.txt",
+    "doc_18133.txt",
+    "doc_18135.txt",
+    "doc_18132.txt"
+  ]
+}

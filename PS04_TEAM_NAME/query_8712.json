@@ -1,0 +1,10 @@
+{
+  "query": "Which river is mentioned in relation to the indigenous peoples of Mid-Orinoquia?",
+  "response": [
+    "doc_4337.txt",
+    "doc_4336.txt",
+    "doc_20163.txt",
+    "doc_4338.txt",
+    "doc_5031.txt"
+  ]
+}

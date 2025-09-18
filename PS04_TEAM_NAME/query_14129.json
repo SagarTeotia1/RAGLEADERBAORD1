@@ -1,0 +1,10 @@
+{
+  "query": "According to the Ministry of Interior, what was their assessment of the report regarding the alleged trafficking?",
+  "response": [
+    "doc_8186.txt",
+    "doc_9168.txt",
+    "doc_4428.txt",
+    "doc_5561.txt",
+    "doc_3142.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "For what role was Katie Volding nominated for a Young Artist Award?",
+  "response": [
+    "doc_20928.txt",
+    "doc_19282.txt",
+    "doc_1488.txt",
+    "doc_22745.txt",
+    "doc_22753.txt"
+  ]
+}

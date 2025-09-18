@@ -1,0 +1,10 @@
+{
+  "query": "In what archive can a copy of “The Valley of the Giants” be found?",
+  "response": [
+    "doc_3328.txt",
+    "doc_16263.txt",
+    "doc_3323.txt",
+    "doc_9337.txt",
+    "doc_3320.txt"
+  ]
+}

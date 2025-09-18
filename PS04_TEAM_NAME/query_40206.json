@@ -1,0 +1,10 @@
+{
+  "query": "What area of Catalonia is prominently featured due to its mountainous terrain and tourism industry?",
+  "response": [
+    "doc_1006.txt",
+    "doc_1005.txt",
+    "doc_1007.txt",
+    "doc_1003.txt",
+    "doc_1002.txt"
+  ]
+}

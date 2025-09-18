@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “Burn After Reading” released in the United States?",
+  "response": [
+    "doc_2548.txt",
+    "doc_19880.txt",
+    "doc_16652.txt",
+    "doc_19881.txt",
+    "doc_19888.txt"
+  ]
+}

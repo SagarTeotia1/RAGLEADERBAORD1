@@ -1,0 +1,10 @@
+{
+  "query": "What sportscaster currently hosts the interview show “Studio 42”?",
+  "response": [
+    "doc_10557.txt",
+    "doc_5582.txt",
+    "doc_10555.txt",
+    "doc_13006.txt",
+    "doc_10554.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the Council’s stance on the relationship between climate change and development?",
+  "response": [
+    "doc_8466.txt",
+    "doc_8465.txt",
+    "doc_21633.txt",
+    "doc_4750.txt",
+    "doc_15928.txt"
+  ]
+}

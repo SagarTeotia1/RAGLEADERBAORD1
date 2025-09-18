@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject matter of the article from K&L Gates regarding international wrongful acts?",
+  "response": [
+    "doc_10602.txt",
+    "doc_10606.txt",
+    "doc_14436.txt",
+    "doc_10603.txt",
+    "doc_22128.txt"
+  ]
+}

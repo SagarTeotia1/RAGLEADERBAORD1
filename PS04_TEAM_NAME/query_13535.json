@@ -1,0 +1,10 @@
+{
+  "query": "What materials were used to imitate a French bobbin lace, as referenced in one of the linked documents?",
+  "response": [
+    "doc_1071.txt",
+    "doc_10787.txt",
+    "doc_10786.txt",
+    "doc_1086.txt",
+    "doc_10781.txt"
+  ]
+}

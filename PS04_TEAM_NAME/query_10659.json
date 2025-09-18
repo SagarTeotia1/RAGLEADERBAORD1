@@ -1,0 +1,10 @@
+{
+  "query": "Can you identify any towns within the Black Forest that are specifically recognized as spa resorts?",
+  "response": [
+    "doc_6192.txt",
+    "doc_6188.txt",
+    "doc_6191.txt",
+    "doc_6189.txt",
+    "doc_6190.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What did Sylvester Stallone do with the directions Huston gave him?",
+  "response": [
+    "doc_16966.txt",
+    "doc_16965.txt",
+    "doc_16951.txt",
+    "doc_16950.txt",
+    "doc_16961.txt"
+  ]
+}

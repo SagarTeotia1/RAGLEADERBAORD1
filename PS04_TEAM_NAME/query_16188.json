@@ -1,0 +1,10 @@
+{
+  "query": "What was the focus of the workshop discussed in the “Print Matters” article?",
+  "response": [
+    "doc_22036.txt",
+    "doc_22037.txt",
+    "doc_19198.txt",
+    "doc_22038.txt",
+    "doc_22041.txt"
+  ]
+}

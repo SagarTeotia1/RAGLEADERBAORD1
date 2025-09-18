@@ -1,0 +1,10 @@
+{
+  "query": "Which articles require the Commission to consult with Member States regarding investigation findings?",
+  "response": [
+    "doc_20845.txt",
+    "doc_20829.txt",
+    "doc_13324.txt",
+    "doc_20842.txt",
+    "doc_20827.txt"
+  ]
+}

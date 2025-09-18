@@ -1,0 +1,10 @@
+{
+  "query": "What is the provisional death toll reported in Thailand following the tsunami?",
+  "response": [
+    "doc_22727.txt",
+    "doc_15953.txt",
+    "doc_3709.txt",
+    "doc_3708.txt",
+    "doc_15954.txt"
+  ]
+}

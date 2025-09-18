@@ -1,0 +1,10 @@
+{
+  "query": "What does the name Carl mean according to the passage?",
+  "response": [
+    "doc_15416.txt",
+    "doc_528.txt",
+    "doc_21320.txt",
+    "doc_15405.txt",
+    "doc_527.txt"
+  ]
+}

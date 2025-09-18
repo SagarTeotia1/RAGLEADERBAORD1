@@ -1,0 +1,10 @@
+{
+  "query": "Who was involved in the deed between David McKinney and Ellen Holbrook?",
+  "response": [
+    "doc_15210.txt",
+    "doc_15209.txt",
+    "doc_15202.txt",
+    "doc_15208.txt",
+    "doc_15200.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many people are employed by the Commission, either directly or indirectly, in the field of non-discrimination?",
+  "response": [
+    "doc_996.txt",
+    "doc_3806.txt",
+    "doc_2409.txt",
+    "doc_16597.txt",
+    "doc_2655.txt"
+  ]
+}

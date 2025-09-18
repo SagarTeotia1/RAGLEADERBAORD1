@@ -1,0 +1,10 @@
+{
+  "query": "Does the Commission have an opinion on the Glass-Steagall Act?",
+  "response": [
+    "doc_10496.txt",
+    "doc_18307.txt",
+    "doc_23845.txt",
+    "doc_14841.txt",
+    "doc_23407.txt"
+  ]
+}

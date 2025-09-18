@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary reason the British government needed more money?",
+  "response": [
+    "doc_23008.txt",
+    "doc_23006.txt",
+    "doc_23005.txt",
+    "doc_23007.txt",
+    "doc_23004.txt"
+  ]
+}

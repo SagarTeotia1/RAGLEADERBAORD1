@@ -1,0 +1,10 @@
+{
+  "query": "What kind of event might a Mariachi Band be hired for?",
+  "response": [
+    "doc_16530.txt",
+    "doc_12184.txt",
+    "doc_3501.txt",
+    "doc_10223.txt",
+    "doc_6598.txt"
+  ]
+}

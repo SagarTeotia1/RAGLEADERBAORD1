@@ -1,0 +1,10 @@
+{
+  "query": "In 1957 the USSR had placed an unmanned spacecraft (Sputnik) into orbit, ______.",
+  "response": [
+    "doc_618.txt",
+    "doc_619.txt",
+    "doc_602.txt",
+    "doc_616.txt",
+    "doc_21646.txt"
+  ]
+}

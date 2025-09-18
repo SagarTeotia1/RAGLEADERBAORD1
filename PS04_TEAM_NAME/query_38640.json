@@ -1,0 +1,10 @@
+{
+  "query": "In 2006, what tradition associated with the University of Nebraska football team came to an end?",
+  "response": [
+    "doc_24251.txt",
+    "doc_24250.txt",
+    "doc_24240.txt",
+    "doc_24238.txt",
+    "doc_24233.txt"
+  ]
+}

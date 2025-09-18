@@ -1,0 +1,10 @@
+{
+  "query": "Who is Helen Reddy?",
+  "response": [
+    "doc_16666.txt",
+    "doc_16668.txt",
+    "doc_16667.txt",
+    "doc_16669.txt",
+    "doc_16670.txt"
+  ]
+}

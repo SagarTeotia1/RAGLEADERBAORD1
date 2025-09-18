@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is one of the Man of Steel’s recognitions as a pop culture icon?",
+  "response": [
+    "doc_21362.txt",
+    "doc_21359.txt",
+    "doc_21373.txt",
+    "doc_21363.txt",
+    "doc_21375.txt"
+  ]
+}

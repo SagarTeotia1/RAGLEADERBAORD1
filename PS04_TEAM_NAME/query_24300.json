@@ -1,0 +1,10 @@
+{
+  "query": "What do experts claim about the current situation regarding deaths in the Atlantic?",
+  "response": [
+    "doc_15797.txt",
+    "doc_15795.txt",
+    "doc_15799.txt",
+    "doc_15801.txt",
+    "doc_21105.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what qualities are often associated with Russian interior design?",
+  "response": [
+    "doc_2546.txt",
+    "doc_5586.txt",
+    "doc_2545.txt",
+    "doc_2533.txt",
+    "doc_2536.txt"
+  ]
+}

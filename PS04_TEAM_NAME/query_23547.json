@@ -1,0 +1,10 @@
+{
+  "query": "Which individuals, besides Stanley Hallett, collaborated on the creation of Chicago's Center for Neighborhood Technology?",
+  "response": [
+    "doc_12813.txt",
+    "doc_12824.txt",
+    "doc_10091.txt",
+    "doc_10037.txt",
+    "doc_10040.txt"
+  ]
+}

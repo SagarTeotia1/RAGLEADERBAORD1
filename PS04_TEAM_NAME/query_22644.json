@@ -1,0 +1,10 @@
+{
+  "query": "What conference is mentioned as a tradition that has taken place at the Ritz-Carlton Resort in Rancho Mirage?",
+  "response": [
+    "doc_13024.txt",
+    "doc_13020.txt",
+    "doc_13030.txt",
+    "doc_16985.txt",
+    "doc_23837.txt"
+  ]
+}

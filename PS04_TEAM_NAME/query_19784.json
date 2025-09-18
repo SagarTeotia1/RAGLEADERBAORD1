@@ -1,0 +1,10 @@
+{
+  "query": "What was the highest chart position reached by Bessie Smith’s version of a particular song?",
+  "response": [
+    "doc_11430.txt",
+    "doc_11425.txt",
+    "doc_11417.txt",
+    "doc_11429.txt",
+    "doc_11424.txt"
+  ]
+}

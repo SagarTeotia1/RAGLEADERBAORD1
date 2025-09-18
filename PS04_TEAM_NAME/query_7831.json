@@ -1,0 +1,10 @@
+{
+  "query": "Approximately when was Hieronymus Bosch’s “Garden of Earthly Delights” painted?",
+  "response": [
+    "doc_4560.txt",
+    "doc_4551.txt",
+    "doc_4561.txt",
+    "doc_4554.txt",
+    "doc_4564.txt"
+  ]
+}

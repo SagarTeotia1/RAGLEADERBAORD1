@@ -1,0 +1,10 @@
+{
+  "query": "Which rappers appeared as guest artists on the mixtape “Y.R.N. (Young Rich Niggas)”?",
+  "response": [
+    "doc_11678.txt",
+    "doc_19923.txt",
+    "doc_19922.txt",
+    "doc_4735.txt",
+    "doc_4737.txt"
+  ]
+}

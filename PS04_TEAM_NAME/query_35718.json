@@ -1,0 +1,10 @@
+{
+  "query": "Which specific products are subject to reduced Common Customs Tariff duties under this regulation?",
+  "response": [
+    "doc_20819.txt",
+    "doc_20815.txt",
+    "doc_20795.txt",
+    "doc_20772.txt",
+    "doc_20814.txt"
+  ]
+}

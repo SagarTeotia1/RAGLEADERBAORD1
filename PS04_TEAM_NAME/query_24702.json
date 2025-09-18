@@ -1,0 +1,10 @@
+{
+  "query": "What is described as “a recipe that my Nonna made that we all adored growing up”?",
+  "response": [
+    "doc_23458.txt",
+    "doc_23457.txt",
+    "doc_23461.txt",
+    "doc_23447.txt",
+    "doc_23446.txt"
+  ]
+}

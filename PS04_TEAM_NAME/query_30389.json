@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is Pittsburgh’s relationship to the Rust Belt?",
+  "response": [
+    "doc_17680.txt",
+    "doc_17685.txt",
+    "doc_17681.txt",
+    "doc_17690.txt",
+    "doc_17687.txt"
+  ]
+}

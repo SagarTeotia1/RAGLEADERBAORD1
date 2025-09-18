@@ -1,0 +1,10 @@
+{
+  "query": "Which television network televised the 16th AVN Awards ceremony?",
+  "response": [
+    "doc_14337.txt",
+    "doc_8982.txt",
+    "doc_5443.txt",
+    "doc_8985.txt",
+    "doc_15014.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was Carlos Alberto Ayala murdered?",
+  "response": [
+    "doc_21184.txt",
+    "doc_7731.txt",
+    "doc_7724.txt",
+    "doc_21183.txt",
+    "doc_7723.txt"
+  ]
+}

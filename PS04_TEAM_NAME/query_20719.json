@@ -1,0 +1,10 @@
+{
+  "query": "Which committee was responsible for the report on the proposal for a regulation of the European Aviation Safety Agency?",
+  "response": [
+    "doc_9429.txt",
+    "doc_6983.txt",
+    "doc_4525.txt",
+    "doc_23542.txt",
+    "doc_23671.txt"
+  ]
+}

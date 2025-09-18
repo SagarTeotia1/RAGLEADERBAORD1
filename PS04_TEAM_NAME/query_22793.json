@@ -1,0 +1,10 @@
+{
+  "query": "What is the WWE’s John Cena doing in the passage?",
+  "response": [
+    "doc_3119.txt",
+    "doc_1463.txt",
+    "doc_15017.txt",
+    "doc_12656.txt",
+    "doc_17308.txt"
+  ]
+}

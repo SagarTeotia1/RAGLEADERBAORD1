@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what type of research is the Mayo Clinic undertaking?",
+  "response": [
+    "doc_11.txt",
+    "doc_17451.txt",
+    "doc_2658.txt",
+    "doc_18228.txt",
+    "doc_18224.txt"
+  ]
+}

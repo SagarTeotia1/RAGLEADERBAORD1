@@ -1,0 +1,10 @@
+{
+  "query": "In what region of North America can Gila monsters be found?",
+  "response": [
+    "doc_12294.txt",
+    "doc_12295.txt",
+    "doc_12296.txt",
+    "doc_12300.txt",
+    "doc_12298.txt"
+  ]
+}

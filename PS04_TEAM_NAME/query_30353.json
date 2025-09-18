@@ -1,0 +1,10 @@
+{
+  "query": "In which country were trading stations and trade routes located within Africa?",
+  "response": [
+    "doc_8787.txt",
+    "doc_8786.txt",
+    "doc_8784.txt",
+    "doc_8789.txt",
+    "doc_8788.txt"
+  ]
+}

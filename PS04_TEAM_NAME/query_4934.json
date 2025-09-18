@@ -1,0 +1,10 @@
+{
+  "query": "What is the Kelvin temperature scale named after, as described in one of the linked documents?",
+  "response": [
+    "doc_4285.txt",
+    "doc_4286.txt",
+    "doc_4292.txt",
+    "doc_4293.txt",
+    "doc_4287.txt"
+  ]
+}

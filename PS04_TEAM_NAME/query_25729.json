@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did Governor Romney vow to do?",
+  "response": [
+    "doc_14926.txt",
+    "doc_14925.txt",
+    "doc_23876.txt",
+    "doc_10708.txt",
+    "doc_17415.txt"
+  ]
+}

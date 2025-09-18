@@ -1,0 +1,10 @@
+{
+  "query": "When did the illusionist reproduce the article in Goldston's Magical Quarterly?",
+  "response": [
+    "doc_20136.txt",
+    "doc_20128.txt",
+    "doc_20134.txt",
+    "doc_13110.txt",
+    "doc_20131.txt"
+  ]
+}

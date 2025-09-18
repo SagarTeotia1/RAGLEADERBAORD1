@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of several European Parliament recommendations directed to the European Council and the Council?",
+  "response": [
+    "doc_3092.txt",
+    "doc_5650.txt",
+    "doc_3090.txt",
+    "doc_9874.txt",
+    "doc_17251.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where was Rita Chowdhury born?",
+  "response": [
+    "doc_22172.txt",
+    "doc_14424.txt",
+    "doc_14425.txt",
+    "doc_22173.txt",
+    "doc_22174.txt"
+  ]
+}

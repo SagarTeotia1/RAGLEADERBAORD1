@@ -1,0 +1,10 @@
+{
+  "query": "What greeting is used when entering a restaurant in Finland?",
+  "response": [
+    "doc_9259.txt",
+    "doc_9260.txt",
+    "doc_9263.txt",
+    "doc_9268.txt",
+    "doc_9262.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Ed McMahon born?",
+  "response": [
+    "doc_10539.txt",
+    "doc_10538.txt",
+    "doc_10537.txt",
+    "doc_10546.txt",
+    "doc_10547.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Parliament’s concern regarding frontal protection systems on vehicles?",
+  "response": [
+    "doc_318.txt",
+    "doc_317.txt",
+    "doc_8445.txt",
+    "doc_21801.txt",
+    "doc_10290.txt"
+  ]
+}

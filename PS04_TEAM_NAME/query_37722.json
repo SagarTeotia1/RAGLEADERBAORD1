@@ -1,0 +1,10 @@
+{
+  "query": "What was the price of Disney’s *Kidnapped* on Videodisc?",
+  "response": [
+    "doc_22116.txt",
+    "doc_22115.txt",
+    "doc_22122.txt",
+    "doc_8415.txt",
+    "doc_21619.txt"
+  ]
+}

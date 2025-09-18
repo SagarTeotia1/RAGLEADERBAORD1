@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the learning programme package’s funding was allocated to the Erasmus programme?",
+  "response": [
+    "doc_5643.txt",
+    "doc_17486.txt",
+    "doc_17625.txt",
+    "doc_17489.txt",
+    "doc_17485.txt"
+  ]
+}

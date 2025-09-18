@@ -1,0 +1,10 @@
+{
+  "query": "Is *The Fellowship of the Ring* considered a trilogy, or a single novel?",
+  "response": [
+    "doc_15546.txt",
+    "doc_15555.txt",
+    "doc_15549.txt",
+    "doc_15548.txt",
+    "doc_15556.txt"
+  ]
+}

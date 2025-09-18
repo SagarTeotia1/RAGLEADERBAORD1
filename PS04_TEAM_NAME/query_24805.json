@@ -1,0 +1,10 @@
+{
+  "query": "What area was not covered by Sir Francis Bacon, according to Robert Bowman?",
+  "response": [
+    "doc_17765.txt",
+    "doc_21075.txt",
+    "doc_21072.txt",
+    "doc_17766.txt",
+    "doc_21064.txt"
+  ]
+}

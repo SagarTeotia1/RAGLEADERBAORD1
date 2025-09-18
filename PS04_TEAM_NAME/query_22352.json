@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s current status regarding the analysis of France’s notification of measures in favour of the French port sector?",
+  "response": [
+    "doc_12881.txt",
+    "doc_21030.txt",
+    "doc_20766.txt",
+    "doc_8157.txt",
+    "doc_8139.txt"
+  ]
+}

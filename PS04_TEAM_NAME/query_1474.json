@@ -1,0 +1,10 @@
+{
+  "query": "What are some of the most dangerous snakes found in Costa Rica?",
+  "response": [
+    "doc_837.txt",
+    "doc_846.txt",
+    "doc_836.txt",
+    "doc_835.txt",
+    "doc_844.txt"
+  ]
+}

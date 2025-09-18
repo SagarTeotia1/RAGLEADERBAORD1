@@ -1,0 +1,10 @@
+{
+  "query": "In 2014, who was the highest paid person at Prudential plc and how much did they earn?",
+  "response": [
+    "doc_276.txt",
+    "doc_3672.txt",
+    "doc_275.txt",
+    "doc_273.txt",
+    "doc_21495.txt"
+  ]
+}

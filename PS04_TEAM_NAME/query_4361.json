@@ -1,0 +1,10 @@
+{
+  "query": "Besides Red Square, what other significant landmark is located in Moscow?",
+  "response": [
+    "doc_2537.txt",
+    "doc_2538.txt",
+    "doc_2536.txt",
+    "doc_2533.txt",
+    "doc_2539.txt"
+  ]
+}

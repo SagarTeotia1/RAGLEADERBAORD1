@@ -1,0 +1,10 @@
+{
+  "query": "Which composer created an operatic version of “The Fall of the House of Usher” in 1987?",
+  "response": [
+    "doc_8171.txt",
+    "doc_8165.txt",
+    "doc_8166.txt",
+    "doc_8162.txt",
+    "doc_8163.txt"
+  ]
+}

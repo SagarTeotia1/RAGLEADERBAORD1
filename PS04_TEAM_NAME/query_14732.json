@@ -1,0 +1,10 @@
+{
+  "query": "What book did Lewis Milestone direct that was banned in Germany?",
+  "response": [
+    "doc_8517.txt",
+    "doc_8518.txt",
+    "doc_8520.txt",
+    "doc_10625.txt",
+    "doc_10631.txt"
+  ]
+}

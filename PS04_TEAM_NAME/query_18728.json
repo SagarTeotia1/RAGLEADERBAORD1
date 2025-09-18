@@ -1,0 +1,10 @@
+{
+  "query": "Which Olympian gods were the parents of both Ares and Aphrodite?",
+  "response": [
+    "doc_10869.txt",
+    "doc_10874.txt",
+    "doc_10877.txt",
+    "doc_10878.txt",
+    "doc_10876.txt"
+  ]
+}

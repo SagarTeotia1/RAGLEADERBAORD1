@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the television show initially named in honor of Daisy Moses?",
+  "response": [
+    "doc_17178.txt",
+    "doc_17179.txt",
+    "doc_17182.txt",
+    "doc_17181.txt",
+    "doc_17180.txt"
+  ]
+}

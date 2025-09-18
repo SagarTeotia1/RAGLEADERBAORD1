@@ -1,0 +1,10 @@
+{
+  "query": "What sensation does Ruth still experience on difficult days?",
+  "response": [
+    "doc_21092.txt",
+    "doc_21091.txt",
+    "doc_21087.txt",
+    "doc_21089.txt",
+    "doc_20593.txt"
+  ]
+}

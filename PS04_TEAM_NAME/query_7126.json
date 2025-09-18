@@ -1,0 +1,10 @@
+{
+  "query": "What is Oprah Winfrey credited with?",
+  "response": [
+    "doc_11079.txt",
+    "doc_4086.txt",
+    "doc_4091.txt",
+    "doc_4098.txt",
+    "doc_4099.txt"
+  ]
+}

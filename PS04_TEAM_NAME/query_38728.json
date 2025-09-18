@@ -1,0 +1,10 @@
+{
+  "query": "Which countries were selected by the European Commission for the period 2013-2017?",
+  "response": [
+    "doc_14226.txt",
+    "doc_9874.txt",
+    "doc_11332.txt",
+    "doc_14624.txt",
+    "doc_9747.txt"
+  ]
+}

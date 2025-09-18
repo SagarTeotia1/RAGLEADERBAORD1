@@ -1,0 +1,10 @@
+{
+  "query": "What denomination of U.S. currency currently features Alexander Hamilton’s portrait?",
+  "response": [
+    "doc_2906.txt",
+    "doc_2905.txt",
+    "doc_2907.txt",
+    "doc_2908.txt",
+    "doc_2918.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What does the French word “apparition” often signify, based on the provided text?",
+  "response": [
+    "doc_12626.txt",
+    "doc_12597.txt",
+    "doc_9447.txt",
+    "doc_962.txt",
+    "doc_9446.txt"
+  ]
+}

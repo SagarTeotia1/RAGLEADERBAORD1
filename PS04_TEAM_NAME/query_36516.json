@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Albertini Dow, a retired Air Force colonel, pilot Air Force One for President Nixon?",
+  "response": [
+    "doc_1331.txt",
+    "doc_5921.txt",
+    "doc_24007.txt",
+    "doc_22759.txt",
+    "doc_22755.txt"
+  ]
+}

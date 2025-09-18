@@ -1,0 +1,10 @@
+{
+  "query": "Who became the German republic chancellor in 1862?",
+  "response": [
+    "doc_21732.txt",
+    "doc_23516.txt",
+    "doc_21731.txt",
+    "doc_9490.txt",
+    "doc_9478.txt"
+  ]
+}

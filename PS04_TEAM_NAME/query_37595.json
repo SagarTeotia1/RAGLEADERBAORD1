@@ -1,0 +1,10 @@
+{
+  "query": "Which German band collaborated with Despina Vandi on the song “Destiny”?",
+  "response": [
+    "doc_22030.txt",
+    "doc_22029.txt",
+    "doc_1425.txt",
+    "doc_1423.txt",
+    "doc_6766.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the value of several of the paintings seized in Paris in 1985?",
+  "response": [
+    "doc_4037.txt",
+    "doc_4055.txt",
+    "doc_4040.txt",
+    "doc_4284.txt",
+    "doc_4053.txt"
+  ]
+}

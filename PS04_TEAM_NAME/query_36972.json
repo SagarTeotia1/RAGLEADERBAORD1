@@ -1,0 +1,10 @@
+{
+  "query": "Where did Alex Johnson attend university?",
+  "response": [
+    "doc_8990.txt",
+    "doc_18077.txt",
+    "doc_5316.txt",
+    "doc_5308.txt",
+    "doc_19361.txt"
+  ]
+}

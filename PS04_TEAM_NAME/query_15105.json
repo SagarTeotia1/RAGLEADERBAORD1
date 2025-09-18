@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how much paper is used each year by the Commission (including in various publications)?",
+  "response": [
+    "doc_8768.txt",
+    "doc_23243.txt",
+    "doc_3536.txt",
+    "doc_13375.txt",
+    "doc_19591.txt"
+  ]
+}

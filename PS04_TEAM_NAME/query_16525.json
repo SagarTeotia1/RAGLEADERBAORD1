@@ -1,0 +1,10 @@
+{
+  "query": "What city is the setting of *Midnight in the Garden of Good and Evil*?",
+  "response": [
+    "doc_9601.txt",
+    "doc_9602.txt",
+    "doc_9598.txt",
+    "doc_9599.txt",
+    "doc_9607.txt"
+  ]
+}

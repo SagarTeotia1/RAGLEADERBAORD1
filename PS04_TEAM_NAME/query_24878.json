@@ -1,0 +1,10 @@
+{
+  "query": "What is the focus of the reviews mentioned in the USPS documents regarding physical security controls?",
+  "response": [
+    "doc_4668.txt",
+    "doc_15033.txt",
+    "doc_4670.txt",
+    "doc_11379.txt",
+    "doc_15037.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "From which geographical regions are elements identified as part of dust carried to the Pyrenean chain?",
+  "response": [
+    "doc_23531.txt",
+    "doc_23532.txt",
+    "doc_23528.txt",
+    "doc_23535.txt",
+    "doc_23529.txt"
+  ]
+}

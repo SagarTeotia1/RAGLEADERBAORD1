@@ -1,0 +1,10 @@
+{
+  "query": "What year was the “Psycho Killer” single by Talking Heads released?",
+  "response": [
+    "doc_21659.txt",
+    "doc_21654.txt",
+    "doc_21658.txt",
+    "doc_2785.txt",
+    "doc_2782.txt"
+  ]
+}

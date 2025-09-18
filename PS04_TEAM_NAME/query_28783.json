@@ -1,0 +1,10 @@
+{
+  "query": "What groups submitted motions regarding the EU-Russia summit?",
+  "response": [
+    "doc_18357.txt",
+    "doc_5888.txt",
+    "doc_16786.txt",
+    "doc_1035.txt",
+    "doc_16794.txt"
+  ]
+}

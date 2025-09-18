@@ -1,0 +1,10 @@
+{
+  "query": "What is Feuerbach’s initial proposal regarding an alliance, as mentioned in the Stanford Encyclopedia entry?",
+  "response": [
+    "doc_12140.txt",
+    "doc_124.txt",
+    "doc_111.txt",
+    "doc_109.txt",
+    "doc_115.txt"
+  ]
+}

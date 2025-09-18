@@ -1,0 +1,10 @@
+{
+  "query": "What is the price of the “Pop/Rock” album mentioned in the text?",
+  "response": [
+    "doc_9077.txt",
+    "doc_912.txt",
+    "doc_9075.txt",
+    "doc_16705.txt",
+    "doc_9071.txt"
+  ]
+}

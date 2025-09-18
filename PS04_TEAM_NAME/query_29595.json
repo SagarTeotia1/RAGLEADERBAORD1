@@ -1,0 +1,10 @@
+{
+  "query": "What was a critical reaction to Disney’s film *Snow White* shortly after its release?",
+  "response": [
+    "doc_23866.txt",
+    "doc_22314.txt",
+    "doc_17199.txt",
+    "doc_17198.txt",
+    "doc_22319.txt"
+  ]
+}

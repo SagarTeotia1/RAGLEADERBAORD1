@@ -1,0 +1,10 @@
+{
+  "query": "What action does Caesar take regarding Pompey, as described in one of the provided sources?",
+  "response": [
+    "doc_16731.txt",
+    "doc_16729.txt",
+    "doc_16732.txt",
+    "doc_16728.txt",
+    "doc_16730.txt"
+  ]
+}

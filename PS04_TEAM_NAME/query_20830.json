@@ -1,0 +1,10 @@
+{
+  "query": "How many people were estimated to be watching Live Aid simultaneously around the world?",
+  "response": [
+    "doc_12024.txt",
+    "doc_12010.txt",
+    "doc_12014.txt",
+    "doc_12023.txt",
+    "doc_12019.txt"
+  ]
+}

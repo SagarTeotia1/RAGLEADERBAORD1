@@ -1,0 +1,10 @@
+{
+  "query": "What musical genre did David Bowie combine in his work, according to the provided links?",
+  "response": [
+    "doc_15064.txt",
+    "doc_15061.txt",
+    "doc_15065.txt",
+    "doc_15060.txt",
+    "doc_15062.txt"
+  ]
+}

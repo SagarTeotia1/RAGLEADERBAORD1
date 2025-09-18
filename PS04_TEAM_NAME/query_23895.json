@@ -1,0 +1,10 @@
+{
+  "query": "What was the year in which a person became a naturalized U.S. citizen, according to one of the linked documents?",
+  "response": [
+    "doc_18665.txt",
+    "doc_18664.txt",
+    "doc_12537.txt",
+    "doc_12544.txt",
+    "doc_8938.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What are three things Laurie is a fan of?",
+  "response": [
+    "doc_7704.txt",
+    "doc_3723.txt",
+    "doc_15313.txt",
+    "doc_3714.txt",
+    "doc_3719.txt"
+  ]
+}

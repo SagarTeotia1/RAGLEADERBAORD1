@@ -1,0 +1,10 @@
+{
+  "query": "Which Norwegian football club did Ole Gunnar Solskjær and Øyvind Leonhardsen play for?",
+  "response": [
+    "doc_10404.txt",
+    "doc_10403.txt",
+    "doc_1883.txt",
+    "doc_9360.txt",
+    "doc_9359.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the links, what city was formerly known as Saigon?",
+  "response": [
+    "doc_15222.txt",
+    "doc_24012.txt",
+    "doc_2630.txt",
+    "doc_2626.txt",
+    "doc_6483.txt"
+  ]
+}

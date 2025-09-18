@@ -1,0 +1,10 @@
+{
+  "query": "What type of dish was traditionally served for Christmas dinner in northern England?",
+  "response": [
+    "doc_19449.txt",
+    "doc_19436.txt",
+    "doc_19448.txt",
+    "doc_19444.txt",
+    "doc_19437.txt"
+  ]
+}

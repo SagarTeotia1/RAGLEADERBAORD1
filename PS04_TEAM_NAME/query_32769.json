@@ -1,0 +1,10 @@
+{
+  "query": "What names are associated with the Dalton family?",
+  "response": [
+    "doc_19099.txt",
+    "doc_19104.txt",
+    "doc_19100.txt",
+    "doc_19098.txt",
+    "doc_19105.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, what are the three main sources of heat within the Earth?",
+  "response": [
+    "doc_12274.txt",
+    "doc_12283.txt",
+    "doc_12273.txt",
+    "doc_12280.txt",
+    "doc_12290.txt"
+  ]
+}

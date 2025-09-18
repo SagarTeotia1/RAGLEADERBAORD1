@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the Billboard magazine publication from November 12, 1983?",
+  "response": [
+    "doc_6771.txt",
+    "doc_6767.txt",
+    "doc_6769.txt",
+    "doc_6770.txt",
+    "doc_15740.txt"
+  ]
+}

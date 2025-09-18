@@ -1,0 +1,10 @@
+{
+  "query": "Who is A.J. Edds described as?",
+  "response": [
+    "doc_5410.txt",
+    "doc_19592.txt",
+    "doc_22594.txt",
+    "doc_19602.txt",
+    "doc_949.txt"
+  ]
+}

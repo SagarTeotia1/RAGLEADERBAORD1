@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, what was a recurring element in John Wayne’s film roles?",
+  "response": [
+    "doc_23288.txt",
+    "doc_23291.txt",
+    "doc_23286.txt",
+    "doc_23285.txt",
+    "doc_23278.txt"
+  ]
+}

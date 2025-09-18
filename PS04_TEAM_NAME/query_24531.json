@@ -1,0 +1,10 @@
+{
+  "query": "What does Cipher force Dominic Toretto to do in “The Fate of the Furious”?",
+  "response": [
+    "doc_14260.txt",
+    "doc_14259.txt",
+    "doc_5201.txt",
+    "doc_5203.txt",
+    "doc_5204.txt"
+  ]
+}

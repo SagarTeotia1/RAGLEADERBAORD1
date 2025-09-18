@@ -1,0 +1,10 @@
+{
+  "query": "Approximately when did Marco Polo and his family return to Venice after their travels?",
+  "response": [
+    "doc_2298.txt",
+    "doc_2300.txt",
+    "doc_2299.txt",
+    "doc_2297.txt",
+    "doc_2308.txt"
+  ]
+}

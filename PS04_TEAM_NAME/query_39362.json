@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s position on parallel trade in medicines and its role in patient safety?",
+  "response": [
+    "doc_23044.txt",
+    "doc_17841.txt",
+    "doc_12941.txt",
+    "doc_24003.txt",
+    "doc_19746.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, who was the leader of the Taiping revolt?",
+  "response": [
+    "doc_9854.txt",
+    "doc_9841.txt",
+    "doc_9847.txt",
+    "doc_9843.txt",
+    "doc_9842.txt"
+  ]
+}

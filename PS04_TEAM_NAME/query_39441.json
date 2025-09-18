@@ -1,0 +1,10 @@
+{
+  "query": "What action did the United States take regarding citrus imports?",
+  "response": [
+    "doc_2556.txt",
+    "doc_8221.txt",
+    "doc_8222.txt",
+    "doc_10789.txt",
+    "doc_11142.txt"
+  ]
+}

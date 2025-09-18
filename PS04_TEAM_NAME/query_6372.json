@@ -1,0 +1,10 @@
+{
+  "query": "What kind of items were collected and displayed at the South Kensington Museum?",
+  "response": [
+    "doc_3693.txt",
+    "doc_14739.txt",
+    "doc_3692.txt",
+    "doc_3876.txt",
+    "doc_15835.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific European Parliament resolutions have requested the Commission to provide clearer information on the state of implementation of equal treatment legislation?",
+  "response": [
+    "doc_2268.txt",
+    "doc_5286.txt",
+    "doc_5097.txt",
+    "doc_12005.txt",
+    "doc_17261.txt"
+  ]
+}

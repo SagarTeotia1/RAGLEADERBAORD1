@@ -1,0 +1,10 @@
+{
+  "query": "What profession did the late Texas author/columnist A. C. Greene have?",
+  "response": [
+    "doc_5071.txt",
+    "doc_5053.txt",
+    "doc_3041.txt",
+    "doc_5767.txt",
+    "doc_3040.txt"
+  ]
+}

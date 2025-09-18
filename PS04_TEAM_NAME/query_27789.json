@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Lewis Black voted 51st of the 100 greatest stand-up comedians of all time?",
+  "response": [
+    "doc_16168.txt",
+    "doc_16167.txt",
+    "doc_5774.txt",
+    "doc_14676.txt",
+    "doc_18854.txt"
+  ]
+}

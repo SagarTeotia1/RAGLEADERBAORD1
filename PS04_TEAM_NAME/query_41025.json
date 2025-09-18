@@ -1,0 +1,10 @@
+{
+  "query": "What was the location of a settlement near present-day East St. Louis, mentioned in the text?",
+  "response": [
+    "doc_21161.txt",
+    "doc_24009.txt",
+    "doc_21162.txt",
+    "doc_21167.txt",
+    "doc_21164.txt"
+  ]
+}

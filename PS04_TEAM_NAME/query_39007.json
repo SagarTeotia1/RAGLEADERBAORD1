@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate budget for the film *The Squaw Man*?",
+  "response": [
+    "doc_22833.txt",
+    "doc_22834.txt",
+    "doc_22836.txt",
+    "doc_22838.txt",
+    "doc_22831.txt"
+  ]
+}

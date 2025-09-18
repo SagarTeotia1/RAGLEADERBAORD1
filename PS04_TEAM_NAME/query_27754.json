@@ -1,0 +1,10 @@
+{
+  "query": "What is Gouda, South Holland, Netherlands, famous for?",
+  "response": [
+    "doc_4562.txt",
+    "doc_11946.txt",
+    "doc_4561.txt",
+    "doc_4560.txt",
+    "doc_4565.txt"
+  ]
+}

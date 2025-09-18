@@ -1,0 +1,10 @@
+{
+  "query": "What is *Son of Rosemary* described as in relation to *Rosemary’s Baby*?",
+  "response": [
+    "doc_3865.txt",
+    "doc_3863.txt",
+    "doc_3864.txt",
+    "doc_3866.txt",
+    "doc_3868.txt"
+  ]
+}

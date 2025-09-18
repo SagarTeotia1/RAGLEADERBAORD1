@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, when was the Fudge chocolate bar launched and what was its original name?",
+  "response": [
+    "doc_12195.txt",
+    "doc_12197.txt",
+    "doc_12192.txt",
+    "doc_12191.txt",
+    "doc_12199.txt"
+  ]
+}

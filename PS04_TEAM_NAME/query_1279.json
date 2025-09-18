@@ -1,0 +1,10 @@
+{
+  "query": "Which singer recorded the song “I’ll Be Seing You”?",
+  "response": [
+    "doc_11425.txt",
+    "doc_18968.txt",
+    "doc_11420.txt",
+    "doc_18972.txt",
+    "doc_18969.txt"
+  ]
+}

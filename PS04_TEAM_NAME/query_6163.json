@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Parliament’s stance regarding the negotiations for Cyprus’s potential EU membership?",
+  "response": [
+    "doc_3582.txt",
+    "doc_1272.txt",
+    "doc_5453.txt",
+    "doc_5648.txt",
+    "doc_7786.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Al Capone doing in 1939?",
+  "response": [
+    "doc_7727.txt",
+    "doc_7729.txt",
+    "doc_7730.txt",
+    "doc_7728.txt",
+    "doc_7723.txt"
+  ]
+}

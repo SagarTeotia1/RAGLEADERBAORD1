@@ -1,0 +1,10 @@
+{
+  "query": "Who are the actors playing the father and son in the Nebraska scene?",
+  "response": [
+    "doc_7548.txt",
+    "doc_16653.txt",
+    "doc_11738.txt",
+    "doc_18863.txt",
+    "doc_20160.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the game “Hop Ching Checkers” first introduced in the United States?",
+  "response": [
+    "doc_12427.txt",
+    "doc_12428.txt",
+    "doc_12429.txt",
+    "doc_12424.txt",
+    "doc_12426.txt"
+  ]
+}

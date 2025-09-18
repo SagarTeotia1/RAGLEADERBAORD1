@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Barbara Mikulski first win a Senate seat?",
+  "response": [
+    "doc_19318.txt",
+    "doc_19315.txt",
+    "doc_19316.txt",
+    "doc_19314.txt",
+    "doc_19325.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which plant is currently displacing native understory species in the forests of northeastern America?",
+  "response": [
+    "doc_6637.txt",
+    "doc_18188.txt",
+    "doc_18179.txt",
+    "doc_4228.txt",
+    "doc_18182.txt"
+  ]
+}

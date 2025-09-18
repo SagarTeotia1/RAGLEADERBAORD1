@@ -1,0 +1,10 @@
+{
+  "query": "What role does Helen play in Jane’s development throughout the novel, as described in the passage?",
+  "response": [
+    "doc_632.txt",
+    "doc_645.txt",
+    "doc_634.txt",
+    "doc_641.txt",
+    "doc_642.txt"
+  ]
+}

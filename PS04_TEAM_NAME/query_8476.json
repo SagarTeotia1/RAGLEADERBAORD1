@@ -1,0 +1,10 @@
+{
+  "query": "Who did Bender know that helped him learn about Harvey Keitel?",
+  "response": [
+    "doc_478.txt",
+    "doc_479.txt",
+    "doc_481.txt",
+    "doc_4875.txt",
+    "doc_4871.txt"
+  ]
+}

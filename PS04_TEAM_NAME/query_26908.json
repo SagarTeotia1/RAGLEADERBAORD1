@@ -1,0 +1,10 @@
+{
+  "query": "Which city is described as being “gathered high on a rocky hill” near Enna?",
+  "response": [
+    "doc_8351.txt",
+    "doc_5428.txt",
+    "doc_14210.txt",
+    "doc_8356.txt",
+    "doc_8357.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the connection between the St. Marys River and the other Great Lakes, and how does this connection facilitate shipping?",
+  "response": [
+    "doc_1637.txt",
+    "doc_1641.txt",
+    "doc_1636.txt",
+    "doc_1645.txt",
+    "doc_1647.txt"
+  ]
+}

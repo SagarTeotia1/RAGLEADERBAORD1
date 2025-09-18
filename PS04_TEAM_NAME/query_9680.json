@@ -1,0 +1,10 @@
+{
+  "query": "Where did David Caruso leave “NYPD Blue”?",
+  "response": [
+    "doc_5596.txt",
+    "doc_5598.txt",
+    "doc_5594.txt",
+    "doc_5605.txt",
+    "doc_5593.txt"
+  ]
+}

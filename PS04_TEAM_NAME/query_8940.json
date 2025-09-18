@@ -1,0 +1,10 @@
+{
+  "query": "Which actress played Norma in the 1976 film “Carrie”?",
+  "response": [
+    "doc_5157.txt",
+    "doc_20927.txt",
+    "doc_7078.txt",
+    "doc_7779.txt",
+    "doc_4649.txt"
+  ]
+}

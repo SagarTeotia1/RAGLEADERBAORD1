@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the wealthy entrepreneur who created *Jurassic Park*?",
+  "response": [
+    "doc_23740.txt",
+    "doc_23741.txt",
+    "doc_23742.txt",
+    "doc_8694.txt",
+    "doc_12870.txt"
+  ]
+}

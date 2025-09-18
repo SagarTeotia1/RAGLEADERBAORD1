@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the collision between the USS Midway and USS Great in February 1954?",
+  "response": [
+    "doc_16041.txt",
+    "doc_16045.txt",
+    "doc_16037.txt",
+    "doc_16043.txt",
+    "doc_16044.txt"
+  ]
+}

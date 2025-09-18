@@ -1,0 +1,10 @@
+{
+  "query": "What was the original name of the game produced by the Pressman company?",
+  "response": [
+    "doc_12427.txt",
+    "doc_12429.txt",
+    "doc_12423.txt",
+    "doc_12428.txt",
+    "doc_12425.txt"
+  ]
+}

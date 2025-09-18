@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the “Tale of King Arthur” completed, according to Sir Thomas Maleore?",
+  "response": [
+    "doc_22245.txt",
+    "doc_22246.txt",
+    "doc_22248.txt",
+    "doc_22255.txt",
+    "doc_22259.txt"
+  ]
+}

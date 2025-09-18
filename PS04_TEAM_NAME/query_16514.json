@@ -1,0 +1,10 @@
+{
+  "query": "What is the book “Midnight in the Garden of Good and Evil” based on, and who wrote it?",
+  "response": [
+    "doc_9598.txt",
+    "doc_9605.txt",
+    "doc_9599.txt",
+    "doc_9601.txt",
+    "doc_9602.txt"
+  ]
+}

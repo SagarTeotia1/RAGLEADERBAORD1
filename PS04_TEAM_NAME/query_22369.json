@@ -1,0 +1,10 @@
+{
+  "query": "What stance does the passage indicate the United States currently holds regarding the equality of races?",
+  "response": [
+    "doc_12892.txt",
+    "doc_12890.txt",
+    "doc_22921.txt",
+    "doc_12889.txt",
+    "doc_12884.txt"
+  ]
+}

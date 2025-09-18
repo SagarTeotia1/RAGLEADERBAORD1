@@ -1,0 +1,10 @@
+{
+  "query": "Which continents does Topray Solar have a global presence in?",
+  "response": [
+    "doc_2590.txt",
+    "doc_2583.txt",
+    "doc_2588.txt",
+    "doc_2589.txt",
+    "doc_8847.txt"
+  ]
+}

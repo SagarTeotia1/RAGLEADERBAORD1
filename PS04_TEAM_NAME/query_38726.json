@@ -1,0 +1,10 @@
+{
+  "query": "Which countries are explicitly mentioned as forming a security hotline related to Libya?",
+  "response": [
+    "doc_22691.txt",
+    "doc_5454.txt",
+    "doc_22688.txt",
+    "doc_22694.txt",
+    "doc_3277.txt"
+  ]
+}

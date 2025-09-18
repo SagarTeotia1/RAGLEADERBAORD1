@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the ballet company associated with Gasparo Angiolini?",
+  "response": [
+    "doc_15658.txt",
+    "doc_15663.txt",
+    "doc_15652.txt",
+    "doc_18766.txt",
+    "doc_15654.txt"
+  ]
+}

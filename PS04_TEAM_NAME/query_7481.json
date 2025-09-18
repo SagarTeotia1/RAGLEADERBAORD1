@@ -1,0 +1,10 @@
+{
+  "query": "What countries border the Uruguay and Brazil rivers?",
+  "response": [
+    "doc_4336.txt",
+    "doc_4338.txt",
+    "doc_4340.txt",
+    "doc_4337.txt",
+    "doc_14306.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which museums are mentioned as being branches of the Metropolitan Museum of Art?",
+  "response": [
+    "doc_14736.txt",
+    "doc_14742.txt",
+    "doc_20379.txt",
+    "doc_14737.txt",
+    "doc_14739.txt"
+  ]
+}

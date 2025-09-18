@@ -1,0 +1,10 @@
+{
+  "query": "Who was awarded the inaugural Dean Smith Award in 2015?",
+  "response": [
+    "doc_20189.txt",
+    "doc_20190.txt",
+    "doc_20188.txt",
+    "doc_20203.txt",
+    "doc_20200.txt"
+  ]
+}

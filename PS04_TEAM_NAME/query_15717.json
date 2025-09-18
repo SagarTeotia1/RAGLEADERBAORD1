@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of the meeting of the Codex Alimentarius Commission held in Chiba, Japan?",
+  "response": [
+    "doc_9113.txt",
+    "doc_9361.txt",
+    "doc_12480.txt",
+    "doc_6417.txt",
+    "doc_12681.txt"
+  ]
+}

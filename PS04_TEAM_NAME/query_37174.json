@@ -1,0 +1,10 @@
+{
+  "query": "What role did Willy Brandt play in West Germany’s foreign policy during the Cold War?",
+  "response": [
+    "doc_21739.txt",
+    "doc_21744.txt",
+    "doc_21731.txt",
+    "doc_21742.txt",
+    "doc_21743.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Ambrose E. Burnside’s role in the events described?",
+  "response": [
+    "doc_22449.txt",
+    "doc_22457.txt",
+    "doc_16057.txt",
+    "doc_22453.txt",
+    "doc_22446.txt"
+  ]
+}

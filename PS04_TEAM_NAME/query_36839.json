@@ -1,0 +1,10 @@
+{
+  "query": "What did Robert Campin create that was distributed across Europe?",
+  "response": [
+    "doc_21928.txt",
+    "doc_16321.txt",
+    "doc_20267.txt",
+    "doc_15845.txt",
+    "doc_5851.txt"
+  ]
+}

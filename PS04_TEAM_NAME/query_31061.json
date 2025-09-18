@@ -1,0 +1,10 @@
+{
+  "query": "What is the central theme emphasized in the new Animal Health Strategy?",
+  "response": [
+    "doc_18113.txt",
+    "doc_8717.txt",
+    "doc_17364.txt",
+    "doc_16154.txt",
+    "doc_4864.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many solar workers were employed in the U.S. in 2013?",
+  "response": [
+    "doc_2758.txt",
+    "doc_11173.txt",
+    "doc_11162.txt",
+    "doc_2750.txt",
+    "doc_20233.txt"
+  ]
+}

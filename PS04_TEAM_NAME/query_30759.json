@@ -1,0 +1,10 @@
+{
+  "query": "Which composer wrote the song “The Folks Who Live on the Hill”?",
+  "response": [
+    "doc_17914.txt",
+    "doc_17913.txt",
+    "doc_10470.txt",
+    "doc_11428.txt",
+    "doc_10455.txt"
+  ]
+}

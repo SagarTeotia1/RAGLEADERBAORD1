@@ -1,0 +1,10 @@
+{
+  "query": "What was Tiffani-Amber Thiessen’s character’s name on *Beverly Hills, 90210*?",
+  "response": [
+    "doc_1624.txt",
+    "doc_15007.txt",
+    "doc_1622.txt",
+    "doc_1623.txt",
+    "doc_1621.txt"
+  ]
+}

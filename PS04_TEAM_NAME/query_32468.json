@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what was Bernie Taupin doing at his ranch in California?",
+  "response": [
+    "doc_9012.txt",
+    "doc_18943.txt",
+    "doc_17794.txt",
+    "doc_7505.txt",
+    "doc_9016.txt"
+  ]
+}

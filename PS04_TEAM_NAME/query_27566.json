@@ -1,0 +1,10 @@
+{
+  "query": "What was Richard Nixon’s response to criticism regarding expenses related to his family dog, Checkers?",
+  "response": [
+    "doc_16023.txt",
+    "doc_16028.txt",
+    "doc_16027.txt",
+    "doc_16024.txt",
+    "doc_16473.txt"
+  ]
+}

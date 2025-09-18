@@ -1,0 +1,10 @@
+{
+  "query": "What type of job did Mr. Gettelfinger wear a navy suit to when meeting with General Motors?",
+  "response": [
+    "doc_23487.txt",
+    "doc_23490.txt",
+    "doc_22763.txt",
+    "doc_23485.txt",
+    "doc_14758.txt"
+  ]
+}

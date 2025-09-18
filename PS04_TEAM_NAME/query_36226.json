@@ -1,0 +1,10 @@
+{
+  "query": "What company owned the Titanic?",
+  "response": [
+    "doc_21098.txt",
+    "doc_21097.txt",
+    "doc_21110.txt",
+    "doc_21108.txt",
+    "doc_18157.txt"
+  ]
+}

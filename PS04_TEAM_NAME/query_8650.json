@@ -1,0 +1,10 @@
+{
+  "query": "Which films did James Cameron work on during the time he began working on 'Piranha II: The Spawning'?",
+  "response": [
+    "doc_4984.txt",
+    "doc_4990.txt",
+    "doc_4991.txt",
+    "doc_4987.txt",
+    "doc_4992.txt"
+  ]
+}

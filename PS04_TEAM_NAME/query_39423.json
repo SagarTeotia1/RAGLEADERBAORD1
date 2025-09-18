@@ -1,0 +1,10 @@
+{
+  "query": "How many years has Panama had control of the canal?",
+  "response": [
+    "doc_23073.txt",
+    "doc_20654.txt",
+    "doc_14306.txt",
+    "doc_11640.txt",
+    "doc_19476.txt"
+  ]
+}

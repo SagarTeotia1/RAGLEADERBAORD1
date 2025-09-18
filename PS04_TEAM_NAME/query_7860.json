@@ -1,0 +1,10 @@
+{
+  "query": "Who co-hosted the AVN Awards ceremony?",
+  "response": [
+    "doc_4572.txt",
+    "doc_4571.txt",
+    "doc_5443.txt",
+    "doc_4570.txt",
+    "doc_14337.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "On what date was the Preliminary Draft Budget (PDB) for 2006 adopted by the Commission?",
+  "response": [
+    "doc_10308.txt",
+    "doc_17550.txt",
+    "doc_17517.txt",
+    "doc_17617.txt",
+    "doc_17578.txt"
+  ]
+}

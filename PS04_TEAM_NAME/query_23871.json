@@ -1,0 +1,10 @@
+{
+  "query": "Where is Mount Rainier located?",
+  "response": [
+    "doc_13848.txt",
+    "doc_13849.txt",
+    "doc_13850.txt",
+    "doc_18544.txt",
+    "doc_18545.txt"
+  ]
+}

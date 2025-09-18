@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked articles, what was the context of the founding of Sabugal?",
+  "response": [
+    "doc_1197.txt",
+    "doc_5565.txt",
+    "doc_23439.txt",
+    "doc_19739.txt",
+    "doc_15616.txt"
+  ]
+}

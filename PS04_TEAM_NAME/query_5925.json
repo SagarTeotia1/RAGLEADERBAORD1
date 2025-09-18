@@ -1,0 +1,10 @@
+{
+  "query": "What Fleetwood Mac album released in 1981 featured the Top Ten single “Trouble”?",
+  "response": [
+    "doc_3471.txt",
+    "doc_3472.txt",
+    "doc_3470.txt",
+    "doc_3476.txt",
+    "doc_3477.txt"
+  ]
+}

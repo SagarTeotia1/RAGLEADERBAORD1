@@ -1,0 +1,10 @@
+{
+  "query": "What is the relationship between population growth in sub-Saharan Africa and urban areas?",
+  "response": [
+    "doc_3270.txt",
+    "doc_16292.txt",
+    "doc_22410.txt",
+    "doc_10159.txt",
+    "doc_3283.txt"
+  ]
+}

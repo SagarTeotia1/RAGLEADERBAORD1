@@ -1,0 +1,10 @@
+{
+  "query": "What was Ronald Reagan’s role during his time as student body president?",
+  "response": [
+    "doc_3564.txt",
+    "doc_3569.txt",
+    "doc_3566.txt",
+    "doc_20675.txt",
+    "doc_3571.txt"
+  ]
+}

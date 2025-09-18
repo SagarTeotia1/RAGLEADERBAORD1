@@ -1,0 +1,10 @@
+{
+  "query": "What is King Hamlet’s relationship to Laertes?",
+  "response": [
+    "doc_7109.txt",
+    "doc_7107.txt",
+    "doc_7117.txt",
+    "doc_7115.txt",
+    "doc_7104.txt"
+  ]
+}

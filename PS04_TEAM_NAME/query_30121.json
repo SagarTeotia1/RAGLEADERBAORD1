@@ -1,0 +1,10 @@
+{
+  "query": "What were the budget amounts for the Pilot project on quality promotion in 2005?",
+  "response": [
+    "doc_17518.txt",
+    "doc_17514.txt",
+    "doc_17516.txt",
+    "doc_17517.txt",
+    "doc_17520.txt"
+  ]
+}

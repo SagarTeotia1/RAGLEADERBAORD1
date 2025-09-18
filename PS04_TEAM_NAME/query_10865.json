@@ -1,0 +1,10 @@
+{
+  "query": "What was Christina Rossetti’s father’s profession?",
+  "response": [
+    "doc_6309.txt",
+    "doc_6300.txt",
+    "doc_6303.txt",
+    "doc_6311.txt",
+    "doc_6301.txt"
+  ]
+}

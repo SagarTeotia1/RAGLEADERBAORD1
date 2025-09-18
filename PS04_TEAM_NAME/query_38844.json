@@ -1,0 +1,10 @@
+{
+  "query": "What film was Natalie Portman’s first film?",
+  "response": [
+    "doc_3224.txt",
+    "doc_20928.txt",
+    "doc_3226.txt",
+    "doc_3228.txt",
+    "doc_22749.txt"
+  ]
+}

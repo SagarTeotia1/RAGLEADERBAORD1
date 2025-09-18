@@ -1,0 +1,10 @@
+{
+  "query": "What was Leslie Van Houten’s role in relation to Charles Manson?",
+  "response": [
+    "doc_9008.txt",
+    "doc_9003.txt",
+    "doc_9006.txt",
+    "doc_9010.txt",
+    "doc_9013.txt"
+  ]
+}

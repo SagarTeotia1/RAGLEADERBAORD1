@@ -1,0 +1,10 @@
+{
+  "query": "What film was “Drama Queen” loosely based on?",
+  "response": [
+    "doc_248.txt",
+    "doc_247.txt",
+    "doc_244.txt",
+    "doc_7743.txt",
+    "doc_245.txt"
+  ]
+}

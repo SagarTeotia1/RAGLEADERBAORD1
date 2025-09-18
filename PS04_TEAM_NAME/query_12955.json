@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the film set at the Twin Cities Music Highlights venue?",
+  "response": [
+    "doc_17102.txt",
+    "doc_23513.txt",
+    "doc_18213.txt",
+    "doc_7548.txt",
+    "doc_19022.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to one scientist, what characteristic do the Araucano people share with the Rhesus negative blood type?",
+  "response": [
+    "doc_2252.txt",
+    "doc_2239.txt",
+    "doc_2242.txt",
+    "doc_8850.txt",
+    "doc_2251.txt"
+  ]
+}

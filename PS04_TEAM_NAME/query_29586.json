@@ -1,0 +1,10 @@
+{
+  "query": "Where did Walt Disney film “Walt Before Mickey”?",
+  "response": [
+    "doc_17195.txt",
+    "doc_17197.txt",
+    "doc_17200.txt",
+    "doc_17196.txt",
+    "doc_17203.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where was the Titanic Quarter planned to be built?",
+  "response": [
+    "doc_21108.txt",
+    "doc_21099.txt",
+    "doc_21109.txt",
+    "doc_21097.txt",
+    "doc_21107.txt"
+  ]
+}

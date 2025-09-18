@@ -1,0 +1,10 @@
+{
+  "query": "In George Foreman’s autobiography, what did he threaten to do if he didn’t receive a higher salary?",
+  "response": [
+    "doc_22046.txt",
+    "doc_22045.txt",
+    "doc_22047.txt",
+    "doc_22060.txt",
+    "doc_22052.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What system is used for Japanese romanization?",
+  "response": [
+    "doc_798.txt",
+    "doc_797.txt",
+    "doc_7132.txt",
+    "doc_7144.txt",
+    "doc_7130.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What report is Eva Joly presenting?",
+  "response": [
+    "doc_2458.txt",
+    "doc_23715.txt",
+    "doc_3090.txt",
+    "doc_17265.txt",
+    "doc_1146.txt"
+  ]
+}

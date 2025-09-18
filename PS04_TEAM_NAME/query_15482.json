@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the US population tests positive for the HLA-B27 gene?",
+  "response": [
+    "doc_18082.txt",
+    "doc_8972.txt",
+    "doc_23892.txt",
+    "doc_8962.txt",
+    "doc_20087.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what state is Bloomfield Village located?",
+  "response": [
+    "doc_767.txt",
+    "doc_18086.txt",
+    "doc_18083.txt",
+    "doc_765.txt",
+    "doc_24009.txt"
+  ]
+}

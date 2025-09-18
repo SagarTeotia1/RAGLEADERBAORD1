@@ -1,0 +1,10 @@
+{
+  "query": "What genre of literature did Gross popularize via his book *The Virginian*?",
+  "response": [
+    "doc_751.txt",
+    "doc_750.txt",
+    "doc_12787.txt",
+    "doc_19892.txt",
+    "doc_12786.txt"
+  ]
+}

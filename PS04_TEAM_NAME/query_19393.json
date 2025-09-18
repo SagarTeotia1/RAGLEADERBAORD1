@@ -1,0 +1,10 @@
+{
+  "query": "What is a forceps defined as according to Merriam-Webster?",
+  "response": [
+    "doc_11230.txt",
+    "doc_11233.txt",
+    "doc_11232.txt",
+    "doc_11234.txt",
+    "doc_11231.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the Newser article, how many delegates did Clinton have based on primaries and caucuses in June 2016?",
+  "response": [
+    "doc_3813.txt",
+    "doc_16623.txt",
+    "doc_10676.txt",
+    "doc_20229.txt",
+    "doc_5975.txt"
+  ]
+}

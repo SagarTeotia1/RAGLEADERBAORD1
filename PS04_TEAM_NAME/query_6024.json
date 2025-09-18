@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the first ‘Krewe’ founded?",
+  "response": [
+    "doc_3512.txt",
+    "doc_3510.txt",
+    "doc_3498.txt",
+    "doc_3514.txt",
+    "doc_3513.txt"
+  ]
+}

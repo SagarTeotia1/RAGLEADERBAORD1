@@ -1,0 +1,10 @@
+{
+  "query": "What did Cynthia Asquith write in her biography of Barrie?",
+  "response": [
+    "doc_7887.txt",
+    "doc_7886.txt",
+    "doc_7885.txt",
+    "doc_641.txt",
+    "doc_7884.txt"
+  ]
+}

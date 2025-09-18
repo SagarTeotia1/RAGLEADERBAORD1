@@ -1,0 +1,10 @@
+{
+  "query": "Who are some of the participants in the European Parliament’s citizen forum in Bialystok, Poland?",
+  "response": [
+    "doc_20526.txt",
+    "doc_23975.txt",
+    "doc_19294.txt",
+    "doc_17351.txt",
+    "doc_8340.txt"
+  ]
+}

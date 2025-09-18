@@ -1,0 +1,10 @@
+{
+  "query": "In what time period did the play “Teahouse of the August Moon” primarily take place?",
+  "response": [
+    "doc_8805.txt",
+    "doc_8807.txt",
+    "doc_8809.txt",
+    "doc_8804.txt",
+    "doc_8810.txt"
+  ]
+}

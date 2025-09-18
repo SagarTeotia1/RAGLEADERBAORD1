@@ -1,0 +1,10 @@
+{
+  "query": "When did Dan marry Heather Wade?",
+  "response": [
+    "doc_8983.txt",
+    "doc_8982.txt",
+    "doc_18968.txt",
+    "doc_18970.txt",
+    "doc_18972.txt"
+  ]
+}

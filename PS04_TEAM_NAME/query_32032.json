@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred more than a year after the delegates debated and wrote the United States Constitution?",
+  "response": [
+    "doc_19852.txt",
+    "doc_19847.txt",
+    "doc_19842.txt",
+    "doc_19850.txt",
+    "doc_19845.txt"
+  ]
+}

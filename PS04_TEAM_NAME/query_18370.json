@@ -1,0 +1,10 @@
+{
+  "query": "Which World War II novel served as a basis for the title of *Catch-22*?",
+  "response": [
+    "doc_10629.txt",
+    "doc_10623.txt",
+    "doc_10615.txt",
+    "doc_10630.txt",
+    "doc_10628.txt"
+  ]
+}

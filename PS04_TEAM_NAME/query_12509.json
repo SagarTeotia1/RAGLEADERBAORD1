@@ -1,0 +1,10 @@
+{
+  "query": "What Council report covered the situation at the external borders of states participating in the Schengen Convention between January 1998 and December 1998?",
+  "response": [
+    "doc_7288.txt",
+    "doc_14254.txt",
+    "doc_7909.txt",
+    "doc_7294.txt",
+    "doc_7287.txt"
+  ]
+}

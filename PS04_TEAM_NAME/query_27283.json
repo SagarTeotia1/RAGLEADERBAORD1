@@ -1,0 +1,10 @@
+{
+  "query": "What type of art was being produced in Europe during the 17th century, as referenced in one of the linked documents?",
+  "response": [
+    "doc_15837.txt",
+    "doc_15841.txt",
+    "doc_5860.txt",
+    "doc_5855.txt",
+    "doc_20394.txt"
+  ]
+}

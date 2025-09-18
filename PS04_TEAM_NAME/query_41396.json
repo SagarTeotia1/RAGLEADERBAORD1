@@ -1,0 +1,10 @@
+{
+  "query": "In what conference did the Cornhuskers participate?",
+  "response": [
+    "doc_24251.txt",
+    "doc_24240.txt",
+    "doc_24238.txt",
+    "doc_24250.txt",
+    "doc_24234.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which political group does Ilda Figueiredo belong to?",
+  "response": [
+    "doc_12163.txt",
+    "doc_17270.txt",
+    "doc_21186.txt",
+    "doc_12162.txt",
+    "doc_23708.txt"
+  ]
+}

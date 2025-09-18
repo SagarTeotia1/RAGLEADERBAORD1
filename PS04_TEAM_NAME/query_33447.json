@@ -1,0 +1,10 @@
+{
+  "query": "What happened at the farmhouse before reaching Grassy Butte?",
+  "response": [
+    "doc_9003.txt",
+    "doc_8998.txt",
+    "doc_20372.txt",
+    "doc_8999.txt",
+    "doc_9006.txt"
+  ]
+}

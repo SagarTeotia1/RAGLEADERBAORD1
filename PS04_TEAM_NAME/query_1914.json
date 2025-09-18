@@ -1,0 +1,10 @@
+{
+  "query": "Which committee was reviewing progress towards the Millennium Development Goals?",
+  "response": [
+    "doc_12568.txt",
+    "doc_10079.txt",
+    "doc_12348.txt",
+    "doc_13305.txt",
+    "doc_18529.txt"
+  ]
+}

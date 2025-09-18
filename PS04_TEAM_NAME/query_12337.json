@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the relationship between Rory and Lorelai?",
+  "response": [
+    "doc_7189.txt",
+    "doc_7179.txt",
+    "doc_7186.txt",
+    "doc_7188.txt",
+    "doc_7192.txt"
+  ]
+}

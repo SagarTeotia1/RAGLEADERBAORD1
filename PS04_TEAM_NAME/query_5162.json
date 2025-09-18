@@ -1,0 +1,10 @@
+{
+  "query": "What are the potential reasons a requested authority might refuse to provide information under Article 6?",
+  "response": [
+    "doc_13380.txt",
+    "doc_13382.txt",
+    "doc_13381.txt",
+    "doc_13379.txt",
+    "doc_3016.txt"
+  ]
+}

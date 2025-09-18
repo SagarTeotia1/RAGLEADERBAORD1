@@ -1,0 +1,10 @@
+{
+  "query": "Which Greek poetess is referenced as an inspiration for female authors, as noted in one of the linked articles?",
+  "response": [
+    "doc_20483.txt",
+    "doc_20481.txt",
+    "doc_20471.txt",
+    "doc_20478.txt",
+    "doc_20469.txt"
+  ]
+}

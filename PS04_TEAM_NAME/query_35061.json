@@ -1,0 +1,10 @@
+{
+  "query": "What is the length of the movie “Nickelodeon”?",
+  "response": [
+    "doc_20443.txt",
+    "doc_20442.txt",
+    "doc_20444.txt",
+    "doc_20437.txt",
+    "doc_20440.txt"
+  ]
+}

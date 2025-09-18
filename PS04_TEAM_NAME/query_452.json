@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked resources, how many stars comprise the pole in the Indian and Arabian divisions of the zodiac?",
+  "response": [
+    "doc_262.txt",
+    "doc_3114.txt",
+    "doc_259.txt",
+    "doc_1203.txt",
+    "doc_256.txt"
+  ]
+}

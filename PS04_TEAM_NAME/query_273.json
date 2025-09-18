@@ -1,0 +1,10 @@
+{
+  "query": "What month is referred to as the 1st KISLEV in the passage?",
+  "response": [
+    "doc_19762.txt",
+    "doc_18618.txt",
+    "doc_19769.txt",
+    "doc_19773.txt",
+    "doc_512.txt"
+  ]
+}

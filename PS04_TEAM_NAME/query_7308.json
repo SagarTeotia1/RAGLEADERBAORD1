@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Stephen King's \"Storm of the Century\" rain over the airwaves?",
+  "response": [
+    "doc_4240.txt",
+    "doc_4236.txt",
+    "doc_3728.txt",
+    "doc_4238.txt",
+    "doc_4237.txt"
+  ]
+}

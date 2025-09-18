@@ -1,0 +1,10 @@
+{
+  "query": "What Japanese traditional customs are shared by the Center?",
+  "response": [
+    "doc_791.txt",
+    "doc_788.txt",
+    "doc_7134.txt",
+    "doc_798.txt",
+    "doc_795.txt"
+  ]
+}

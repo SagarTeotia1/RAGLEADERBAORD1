@@ -1,0 +1,10 @@
+{
+  "query": "When did the Dodge Ram 50 and Plymouth Arrow Truck, based on the referenced vehicle, first become available?",
+  "response": [
+    "doc_17157.txt",
+    "doc_17158.txt",
+    "doc_17162.txt",
+    "doc_17150.txt",
+    "doc_17151.txt"
+  ]
+}

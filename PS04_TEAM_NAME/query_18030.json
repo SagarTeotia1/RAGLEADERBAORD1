@@ -1,0 +1,10 @@
+{
+  "query": "What ingredients are typically used to make “colorful” Southern gravy?",
+  "response": [
+    "doc_10427.txt",
+    "doc_10426.txt",
+    "doc_10430.txt",
+    "doc_10445.txt",
+    "doc_10444.txt"
+  ]
+}

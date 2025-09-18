@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is required if employment is in Canada, regardless of the employer’s location?",
+  "response": [
+    "doc_19837.txt",
+    "doc_15473.txt",
+    "doc_12932.txt",
+    "doc_3015.txt",
+    "doc_19657.txt"
+  ]
+}

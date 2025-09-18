@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of Robert Pollard’s highest-rated album overall, according to metacritic?",
+  "response": [
+    "doc_7719.txt",
+    "doc_7718.txt",
+    "doc_2793.txt",
+    "doc_20051.txt",
+    "doc_5568.txt"
+  ]
+}

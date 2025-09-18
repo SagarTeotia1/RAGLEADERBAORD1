@@ -1,0 +1,10 @@
+{
+  "query": "Which island occupies the northern tip of Scotland?",
+  "response": [
+    "doc_8429.txt",
+    "doc_8430.txt",
+    "doc_8434.txt",
+    "doc_8439.txt",
+    "doc_8433.txt"
+  ]
+}

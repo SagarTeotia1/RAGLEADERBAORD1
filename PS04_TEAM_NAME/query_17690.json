@@ -1,0 +1,10 @@
+{
+  "query": "What is the location of Madison Square Garden’s Box Office?",
+  "response": [
+    "doc_575.txt",
+    "doc_574.txt",
+    "doc_2423.txt",
+    "doc_22433.txt",
+    "doc_22587.txt"
+  ]
+}

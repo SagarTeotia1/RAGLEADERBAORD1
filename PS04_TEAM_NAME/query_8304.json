@@ -1,0 +1,10 @@
+{
+  "query": "What was the FBI’s perspective on the United States’ role in international terrorism, as referenced in one of the documents?",
+  "response": [
+    "doc_20687.txt",
+    "doc_20673.txt",
+    "doc_19900.txt",
+    "doc_18775.txt",
+    "doc_20676.txt"
+  ]
+}

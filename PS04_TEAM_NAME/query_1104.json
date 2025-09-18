@@ -1,0 +1,10 @@
+{
+  "query": "What is the Museo di Storia della Scienza located in?",
+  "response": [
+    "doc_20237.txt",
+    "doc_627.txt",
+    "doc_623.txt",
+    "doc_624.txt",
+    "doc_20246.txt"
+  ]
+}

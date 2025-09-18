@@ -1,0 +1,10 @@
+{
+  "query": "Which novel by Romain Rolland was translated into English by Gilbert Cannan?",
+  "response": [
+    "doc_5106.txt",
+    "doc_5098.txt",
+    "doc_5107.txt",
+    "doc_5102.txt",
+    "doc_5099.txt"
+  ]
+}

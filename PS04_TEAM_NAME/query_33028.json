@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of Zheng He’s voyages, as indicated by the passage?",
+  "response": [
+    "doc_19233.txt",
+    "doc_19232.txt",
+    "doc_19234.txt",
+    "doc_19238.txt",
+    "doc_19235.txt"
+  ]
+}

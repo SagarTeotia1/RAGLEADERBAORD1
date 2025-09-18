@@ -1,0 +1,10 @@
+{
+  "query": "What was the weight of Ben, the bear?",
+  "response": [
+    "doc_3797.txt",
+    "doc_3798.txt",
+    "doc_7960.txt",
+    "doc_7953.txt",
+    "doc_3802.txt"
+  ]
+}

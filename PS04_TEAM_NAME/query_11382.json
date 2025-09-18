@@ -1,0 +1,10 @@
+{
+  "query": "Besides being a capital city, what other significant historical feature does Boston possess, as indicated by the provided links?",
+  "response": [
+    "doc_22814.txt",
+    "doc_22815.txt",
+    "doc_6609.txt",
+    "doc_6608.txt",
+    "doc_6610.txt"
+  ]
+}

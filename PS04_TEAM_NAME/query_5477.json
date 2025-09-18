@@ -1,0 +1,10 @@
+{
+  "query": "What are some of the neighborhoods located north and south of Downtown Albany, New York?",
+  "response": [
+    "doc_22424.txt",
+    "doc_22431.txt",
+    "doc_22432.txt",
+    "doc_22423.txt",
+    "doc_22427.txt"
+  ]
+}

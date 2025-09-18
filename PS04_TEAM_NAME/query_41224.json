@@ -1,0 +1,10 @@
+{
+  "query": "What year was Billy Corgan born?",
+  "response": [
+    "doc_24147.txt",
+    "doc_24157.txt",
+    "doc_24156.txt",
+    "doc_24149.txt",
+    "doc_24150.txt"
+  ]
+}

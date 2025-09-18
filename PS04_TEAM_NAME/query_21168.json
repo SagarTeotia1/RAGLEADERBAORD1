@@ -1,0 +1,10 @@
+{
+  "query": "In what city and state is the Maine Eye and Ear Infirmary located?",
+  "response": [
+    "doc_12230.txt",
+    "doc_12229.txt",
+    "doc_893.txt",
+    "doc_18577.txt",
+    "doc_18578.txt"
+  ]
+}

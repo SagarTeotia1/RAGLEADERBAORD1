@@ -1,0 +1,10 @@
+{
+  "query": "How much sediment is deposited annually at the mouth of the Mississippi River?",
+  "response": [
+    "doc_21168.txt",
+    "doc_21162.txt",
+    "doc_14048.txt",
+    "doc_14036.txt",
+    "doc_14039.txt"
+  ]
+}

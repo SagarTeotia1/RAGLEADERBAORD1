@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of European Union citizens favor increased integration within the Union, according to the Eurobarometer survey?",
+  "response": [
+    "doc_17381.txt",
+    "doc_17382.txt",
+    "doc_2929.txt",
+    "doc_17369.txt",
+    "doc_17352.txt"
+  ]
+}

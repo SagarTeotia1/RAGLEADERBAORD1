@@ -1,0 +1,10 @@
+{
+  "query": "Which specific emissions are associated with carbon dioxide from business practices, as mentioned in the Green Mountain Energy report?",
+  "response": [
+    "doc_19791.txt",
+    "doc_6175.txt",
+    "doc_19789.txt",
+    "doc_16114.txt",
+    "doc_19787.txt"
+  ]
+}

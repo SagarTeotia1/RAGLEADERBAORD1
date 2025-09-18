@@ -1,0 +1,10 @@
+{
+  "query": "What year was the film “Above the Law” directed by Andrew Davis?",
+  "response": [
+    "doc_19892.txt",
+    "doc_19888.txt",
+    "doc_19893.txt",
+    "doc_11736.txt",
+    "doc_23570.txt"
+  ]
+}

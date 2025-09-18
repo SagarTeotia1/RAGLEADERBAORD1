@@ -1,0 +1,10 @@
+{
+  "query": "What type of film is “A Fantastic Fear of Everything” described as, and who wrote it?",
+  "response": [
+    "doc_1486.txt",
+    "doc_1487.txt",
+    "doc_21658.txt",
+    "doc_7554.txt",
+    "doc_17844.txt"
+  ]
+}

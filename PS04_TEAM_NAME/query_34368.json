@@ -1,0 +1,10 @@
+{
+  "query": "In what month was the song “In My Room” by The Beach Boys first released?",
+  "response": [
+    "doc_19992.txt",
+    "doc_19993.txt",
+    "doc_19994.txt",
+    "doc_19991.txt",
+    "doc_19997.txt"
+  ]
+}

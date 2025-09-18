@@ -1,0 +1,10 @@
+{
+  "query": "What caucus became the largest in Congress?",
+  "response": [
+    "doc_19327.txt",
+    "doc_19315.txt",
+    "doc_1925.txt",
+    "doc_19325.txt",
+    "doc_1926.txt"
+  ]
+}

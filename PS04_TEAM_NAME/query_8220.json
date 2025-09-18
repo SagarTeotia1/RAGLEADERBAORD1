@@ -1,0 +1,10 @@
+{
+  "query": "What city serves as the location of The Salvation Army’s International Headquarters?",
+  "response": [
+    "doc_4762.txt",
+    "doc_4756.txt",
+    "doc_4759.txt",
+    "doc_4758.txt",
+    "doc_4761.txt"
+  ]
+}

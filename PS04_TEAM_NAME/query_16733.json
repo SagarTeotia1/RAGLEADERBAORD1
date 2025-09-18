@@ -1,0 +1,10 @@
+{
+  "query": "What song title does Garth Brooks reference when he puts his hands together at the Ryman Auditorium?",
+  "response": [
+    "doc_9698.txt",
+    "doc_9697.txt",
+    "doc_9704.txt",
+    "doc_9703.txt",
+    "doc_9702.txt"
+  ]
+}

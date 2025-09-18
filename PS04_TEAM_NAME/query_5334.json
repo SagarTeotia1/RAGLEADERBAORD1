@@ -1,0 +1,10 @@
+{
+  "query": "What phrase does Jeff Probst deliver to losing contestants on *Survivor*?",
+  "response": [
+    "doc_3103.txt",
+    "doc_468.txt",
+    "doc_469.txt",
+    "doc_3122.txt",
+    "doc_13697.txt"
+  ]
+}

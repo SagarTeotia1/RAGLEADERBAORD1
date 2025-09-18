@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what types of literature are included in \"Afro-Asian literature\"?",
+  "response": [
+    "doc_16756.txt",
+    "doc_7426.txt",
+    "doc_7420.txt",
+    "doc_7140.txt",
+    "doc_15839.txt"
+  ]
+}

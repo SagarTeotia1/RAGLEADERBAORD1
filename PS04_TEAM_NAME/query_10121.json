@@ -1,0 +1,10 @@
+{
+  "query": "On what date did a political discussion occur between the Commission and the INTA committee?",
+  "response": [
+    "doc_5874.txt",
+    "doc_11142.txt",
+    "doc_11102.txt",
+    "doc_20849.txt",
+    "doc_9300.txt"
+  ]
+}

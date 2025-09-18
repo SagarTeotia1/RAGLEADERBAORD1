@@ -1,0 +1,10 @@
+{
+  "query": "Which Council of Europe conventions are referenced in the motion for a resolution?",
+  "response": [
+    "doc_4666.txt",
+    "doc_4663.txt",
+    "doc_4132.txt",
+    "doc_22877.txt",
+    "doc_4130.txt"
+  ]
+}

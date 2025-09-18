@@ -1,0 +1,10 @@
+{
+  "query": "What is Valenzuela City’s population according to data from August 2015?",
+  "response": [
+    "doc_2630.txt",
+    "doc_2633.txt",
+    "doc_2626.txt",
+    "doc_2629.txt",
+    "doc_5566.txt"
+  ]
+}

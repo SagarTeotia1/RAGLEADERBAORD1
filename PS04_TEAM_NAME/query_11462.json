@@ -1,0 +1,10 @@
+{
+  "query": "What year did Joan Didion become a writer featured in a publication similar to The New York Times book review section?",
+  "response": [
+    "doc_19190.txt",
+    "doc_23494.txt",
+    "doc_19189.txt",
+    "doc_5772.txt",
+    "doc_19909.txt"
+  ]
+}

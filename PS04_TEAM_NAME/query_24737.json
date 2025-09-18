@@ -1,0 +1,10 @@
+{
+  "query": "In what year did W.C. Fields team up with Mae West in the film *Little Chickadee*?",
+  "response": [
+    "doc_14394.txt",
+    "doc_14393.txt",
+    "doc_14389.txt",
+    "doc_14398.txt",
+    "doc_14385.txt"
+  ]
+}

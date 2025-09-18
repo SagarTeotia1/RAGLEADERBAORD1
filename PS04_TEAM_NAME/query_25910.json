@@ -1,0 +1,10 @@
+{
+  "query": "According to Rayvon’s song, what should people not do due to worrying about others’ opinions?",
+  "response": [
+    "doc_20180.txt",
+    "doc_11030.txt",
+    "doc_9681.txt",
+    "doc_3350.txt",
+    "doc_23908.txt"
+  ]
+}

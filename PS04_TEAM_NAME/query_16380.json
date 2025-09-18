@@ -1,0 +1,10 @@
+{
+  "query": "What historical event led to an increased awareness of Vitamin C?",
+  "response": [
+    "doc_9501.txt",
+    "doc_9505.txt",
+    "doc_9513.txt",
+    "doc_9506.txt",
+    "doc_9512.txt"
+  ]
+}

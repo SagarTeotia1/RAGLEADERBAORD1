@@ -1,0 +1,10 @@
+{
+  "query": "What directive was the recently adopted Commission proposal for avian influenza based on?",
+  "response": [
+    "doc_16154.txt",
+    "doc_9080.txt",
+    "doc_8727.txt",
+    "doc_19876.txt",
+    "doc_19506.txt"
+  ]
+}

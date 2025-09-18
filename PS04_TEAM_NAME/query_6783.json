@@ -1,0 +1,10 @@
+{
+  "query": "What was the highest terror threat level in Europe at the time of one article’s publication?",
+  "response": [
+    "doc_22581.txt",
+    "doc_15132.txt",
+    "doc_15134.txt",
+    "doc_22582.txt",
+    "doc_22579.txt"
+  ]
+}

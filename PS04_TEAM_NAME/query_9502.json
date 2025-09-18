@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what are some of the potential symptoms experienced by individuals sensitive to MSG?",
+  "response": [
+    "doc_5480.txt",
+    "doc_5483.txt",
+    "doc_5484.txt",
+    "doc_5481.txt",
+    "doc_5482.txt"
+  ]
+}

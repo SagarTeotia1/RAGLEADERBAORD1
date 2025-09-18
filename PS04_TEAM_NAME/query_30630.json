@@ -1,0 +1,10 @@
+{
+  "query": "Which hotels are listed in San Francisco?",
+  "response": [
+    "doc_17817.txt",
+    "doc_17818.txt",
+    "doc_17812.txt",
+    "doc_17813.txt",
+    "doc_17816.txt"
+  ]
+}

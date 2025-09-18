@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate distance between India and Bangladesh?",
+  "response": [
+    "doc_15956.txt",
+    "doc_15953.txt",
+    "doc_15954.txt",
+    "doc_15960.txt",
+    "doc_15955.txt"
+  ]
+}

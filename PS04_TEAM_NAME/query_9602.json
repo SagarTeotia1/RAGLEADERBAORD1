@@ -1,0 +1,10 @@
+{
+  "query": "What is a quote attributed to the French regarding the number of sexes?",
+  "response": [
+    "doc_5546.txt",
+    "doc_20354.txt",
+    "doc_6258.txt",
+    "doc_20367.txt",
+    "doc_20359.txt"
+  ]
+}

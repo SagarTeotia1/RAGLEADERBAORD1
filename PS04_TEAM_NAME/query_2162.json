@@ -1,0 +1,10 @@
+{
+  "query": "What is the current state of Jupiter’s Great Red Spot regarding its intensity?",
+  "response": [
+    "doc_1289.txt",
+    "doc_1285.txt",
+    "doc_1292.txt",
+    "doc_1281.txt",
+    "doc_1282.txt"
+  ]
+}

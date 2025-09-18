@@ -1,0 +1,10 @@
+{
+  "query": "Who played the pregnant Minnesota police chief in \"Fargo\"?",
+  "response": [
+    "doc_20927.txt",
+    "doc_20928.txt",
+    "doc_4871.txt",
+    "doc_7777.txt",
+    "doc_10362.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Patrick Henry’s role in Virginia politics for thirty years?",
+  "response": [
+    "doc_10062.txt",
+    "doc_10066.txt",
+    "doc_10067.txt",
+    "doc_10063.txt",
+    "doc_10065.txt"
+  ]
+}

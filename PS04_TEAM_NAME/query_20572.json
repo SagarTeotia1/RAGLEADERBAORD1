@@ -1,0 +1,10 @@
+{
+  "query": "What is Heidi Klum’s reported sense of humor like, according to the article?",
+  "response": [
+    "doc_11865.txt",
+    "doc_11864.txt",
+    "doc_6740.txt",
+    "doc_6730.txt",
+    "doc_18104.txt"
+  ]
+}

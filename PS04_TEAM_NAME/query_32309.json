@@ -1,0 +1,10 @@
+{
+  "query": "When did Bill Cosby first gain prominence as a comedian?",
+  "response": [
+    "doc_18854.txt",
+    "doc_18836.txt",
+    "doc_18837.txt",
+    "doc_18835.txt",
+    "doc_18843.txt"
+  ]
+}

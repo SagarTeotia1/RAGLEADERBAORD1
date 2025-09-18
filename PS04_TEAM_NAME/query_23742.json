@@ -1,0 +1,10 @@
+{
+  "query": "In what city was the St. Michael’s Church featured in the “Father Dowling Mysteries” television show?",
+  "response": [
+    "doc_13781.txt",
+    "doc_13783.txt",
+    "doc_13782.txt",
+    "doc_13789.txt",
+    "doc_13787.txt"
+  ]
+}

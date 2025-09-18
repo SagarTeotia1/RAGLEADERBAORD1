@@ -1,0 +1,10 @@
+{
+  "query": "How did Talia Shire first learn about the *Rocky* project?",
+  "response": [
+    "doc_10922.txt",
+    "doc_16953.txt",
+    "doc_10923.txt",
+    "doc_10924.txt",
+    "doc_16961.txt"
+  ]
+}

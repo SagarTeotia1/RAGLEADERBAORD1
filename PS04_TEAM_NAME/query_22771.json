@@ -1,0 +1,10 @@
+{
+  "query": "What was Mickey Rooney’s first film appearance?",
+  "response": [
+    "doc_17197.txt",
+    "doc_17196.txt",
+    "doc_17195.txt",
+    "doc_10358.txt",
+    "doc_17199.txt"
+  ]
+}

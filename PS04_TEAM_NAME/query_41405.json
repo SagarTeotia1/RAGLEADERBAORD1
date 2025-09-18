@@ -1,0 +1,10 @@
+{
+  "query": "What is the only credit listed for the film “Red Harvest”?",
+  "response": [
+    "doc_9710.txt",
+    "doc_9706.txt",
+    "doc_9707.txt",
+    "doc_18823.txt",
+    "doc_17843.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of plants and trees are native to Bermuda?",
+  "response": [
+    "doc_4417.txt",
+    "doc_4419.txt",
+    "doc_4413.txt",
+    "doc_20973.txt",
+    "doc_4414.txt"
+  ]
+}

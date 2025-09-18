@@ -1,0 +1,10 @@
+{
+  "query": "What was Kim Gordon's sarcastic comment about the Manson murders?",
+  "response": [
+    "doc_9005.txt",
+    "doc_9009.txt",
+    "doc_9012.txt",
+    "doc_9003.txt",
+    "doc_9004.txt"
+  ]
+}

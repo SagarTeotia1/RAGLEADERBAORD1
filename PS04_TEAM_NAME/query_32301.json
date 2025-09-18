@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the Jersey Shore Area School District population (25 years old and over) has a college degree?",
+  "response": [
+    "doc_8986.txt",
+    "doc_8985.txt",
+    "doc_10549.txt",
+    "doc_10918.txt",
+    "doc_5224.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific illness afflicted the Philistines following the Ark’s arrival in their territory?",
+  "response": [
+    "doc_1813.txt",
+    "doc_1814.txt",
+    "doc_1822.txt",
+    "doc_1817.txt",
+    "doc_1818.txt"
+  ]
+}

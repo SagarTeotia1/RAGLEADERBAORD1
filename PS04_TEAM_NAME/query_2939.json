@@ -1,0 +1,10 @@
+{
+  "query": "Which town in Queensland was named after its founder, Robert Towns?",
+  "response": [
+    "doc_1764.txt",
+    "doc_1781.txt",
+    "doc_1765.txt",
+    "doc_1776.txt",
+    "doc_1775.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the \"Abstract Book - American Astronomical Society\" document, what celestial objects are scientists tracking in relation to the innermost planet?",
+  "response": [
+    "doc_1292.txt",
+    "doc_16079.txt",
+    "doc_1285.txt",
+    "doc_16073.txt",
+    "doc_16074.txt"
+  ]
+}

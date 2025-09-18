@@ -1,0 +1,10 @@
+{
+  "query": "Which language was primarily spoken in the literary works of the Classical period?",
+  "response": [
+    "doc_15373.txt",
+    "doc_15374.txt",
+    "doc_15382.txt",
+    "doc_15379.txt",
+    "doc_15376.txt"
+  ]
+}

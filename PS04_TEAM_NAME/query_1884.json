@@ -1,0 +1,10 @@
+{
+  "query": "The Pinterest article discusses different hair cut styles – what are two examples of cut styles mentioned?",
+  "response": [
+    "doc_1087.txt",
+    "doc_1118.txt",
+    "doc_19946.txt",
+    "doc_19944.txt",
+    "doc_11052.txt"
+  ]
+}

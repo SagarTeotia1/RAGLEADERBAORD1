@@ -1,0 +1,10 @@
+{
+  "query": "What university did Professor Charles W. Kingsfield Jr. teach at?",
+  "response": [
+    "doc_8989.txt",
+    "doc_8981.txt",
+    "doc_8990.txt",
+    "doc_8980.txt",
+    "doc_8984.txt"
+  ]
+}

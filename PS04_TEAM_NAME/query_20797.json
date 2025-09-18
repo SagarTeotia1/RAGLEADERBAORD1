@@ -1,0 +1,10 @@
+{
+  "query": "According to Mr. Andor, what specific actions are being proposed to support older workers?",
+  "response": [
+    "doc_14131.txt",
+    "doc_14132.txt",
+    "doc_14130.txt",
+    "doc_12004.txt",
+    "doc_14147.txt"
+  ]
+}

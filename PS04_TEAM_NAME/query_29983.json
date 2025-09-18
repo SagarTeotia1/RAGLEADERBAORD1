@@ -1,0 +1,10 @@
+{
+  "query": "Which politician did Senator Byrd directly compare himself to in the quote provided?",
+  "response": [
+    "doc_17412.txt",
+    "doc_17416.txt",
+    "doc_17414.txt",
+    "doc_17417.txt",
+    "doc_3815.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What event led to Helmut Schmidt becoming Chancellor of West Germany?",
+  "response": [
+    "doc_21734.txt",
+    "doc_21736.txt",
+    "doc_21733.txt",
+    "doc_21739.txt",
+    "doc_21735.txt"
+  ]
+}

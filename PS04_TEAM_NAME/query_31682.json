@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what is a notable element of a scene from *Goodfellas* involving Joe Pesci’s character?",
+  "response": [
+    "doc_18478.txt",
+    "doc_18483.txt",
+    "doc_18479.txt",
+    "doc_18481.txt",
+    "doc_18484.txt"
+  ]
+}

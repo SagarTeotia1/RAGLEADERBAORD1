@@ -1,0 +1,10 @@
+{
+  "query": "What is the current business status of the Reddy Team?",
+  "response": [
+    "doc_16661.txt",
+    "doc_16660.txt",
+    "doc_16668.txt",
+    "doc_16662.txt",
+    "doc_692.txt"
+  ]
+}

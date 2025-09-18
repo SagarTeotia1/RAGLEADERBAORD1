@@ -1,0 +1,10 @@
+{
+  "query": "What is the start and end date of the 2017–18 NHL season?",
+  "response": [
+    "doc_16876.txt",
+    "doc_16877.txt",
+    "doc_2616.txt",
+    "doc_16875.txt",
+    "doc_16879.txt"
+  ]
+}

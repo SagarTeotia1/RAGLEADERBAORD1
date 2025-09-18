@@ -1,0 +1,10 @@
+{
+  "query": "What year was the album “Silverfish Trivia” released?",
+  "response": [
+    "doc_10937.txt",
+    "doc_7718.txt",
+    "doc_10938.txt",
+    "doc_22732.txt",
+    "doc_9786.txt"
+  ]
+}

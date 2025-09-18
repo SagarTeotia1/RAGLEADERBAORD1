@@ -1,0 +1,10 @@
+{
+  "query": "Which band did Roger Daltrey switch to vocals for after Dawson left?",
+  "response": [
+    "doc_19016.txt",
+    "doc_11136.txt",
+    "doc_19017.txt",
+    "doc_11127.txt",
+    "doc_11128.txt"
+  ]
+}

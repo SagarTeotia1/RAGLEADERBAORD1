@@ -1,0 +1,10 @@
+{
+  "query": "Which famous boxers are featured in the “Hands of Stone” film?",
+  "response": [
+    "doc_10586.txt",
+    "doc_10584.txt",
+    "doc_10575.txt",
+    "doc_10580.txt",
+    "doc_10582.txt"
+  ]
+}

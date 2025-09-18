@@ -1,0 +1,10 @@
+{
+  "query": "What is the first phrase included in the Miranda warnings?",
+  "response": [
+    "doc_8568.txt",
+    "doc_8567.txt",
+    "doc_8565.txt",
+    "doc_8570.txt",
+    "doc_8583.txt"
+  ]
+}

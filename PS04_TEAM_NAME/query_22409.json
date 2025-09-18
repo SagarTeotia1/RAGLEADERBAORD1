@@ -1,0 +1,10 @@
+{
+  "query": "What is the potential consequence for Raytheon at the start of the U.S. fiscal year on October 1?",
+  "response": [
+    "doc_12910.txt",
+    "doc_16850.txt",
+    "doc_10346.txt",
+    "doc_10343.txt",
+    "doc_16851.txt"
+  ]
+}

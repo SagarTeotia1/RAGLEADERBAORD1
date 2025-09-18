@@ -1,0 +1,10 @@
+{
+  "query": "Who purchased the Yankees in 1915?",
+  "response": [
+    "doc_12435.txt",
+    "doc_12432.txt",
+    "doc_12438.txt",
+    "doc_12436.txt",
+    "doc_12434.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to Ms. Kroes, what is the Commission’s stance on promoting specific technologies for its policies?",
+  "response": [
+    "doc_943.txt",
+    "doc_942.txt",
+    "doc_7320.txt",
+    "doc_19508.txt",
+    "doc_15006.txt"
+  ]
+}

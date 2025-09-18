@@ -1,0 +1,10 @@
+{
+  "query": "What theater was Lincoln at on April 14, 1865?",
+  "response": [
+    "doc_7935.txt",
+    "doc_7931.txt",
+    "doc_7922.txt",
+    "doc_7938.txt",
+    "doc_7924.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where is the American population primarily located, according to the text?",
+  "response": [
+    "doc_544.txt",
+    "doc_2707.txt",
+    "doc_2709.txt",
+    "doc_2708.txt",
+    "doc_543.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many children were born into slavery in Ulster County, NY?",
+  "response": [
+    "doc_4965.txt",
+    "doc_4964.txt",
+    "doc_4979.txt",
+    "doc_4972.txt",
+    "doc_15205.txt"
+  ]
+}

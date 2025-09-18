@@ -1,0 +1,10 @@
+{
+  "query": "Which Confederate military engineer ringed Cumberland Gap with defensive works?",
+  "response": [
+    "doc_16062.txt",
+    "doc_16063.txt",
+    "doc_22454.txt",
+    "doc_16059.txt",
+    "doc_20725.txt"
+  ]
+}

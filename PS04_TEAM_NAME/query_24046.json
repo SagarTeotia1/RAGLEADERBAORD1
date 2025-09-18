@@ -1,0 +1,10 @@
+{
+  "query": "Who made film history as the Marine drill instructor?",
+  "response": [
+    "doc_13935.txt",
+    "doc_13426.txt",
+    "doc_13430.txt",
+    "doc_13934.txt",
+    "doc_13427.txt"
+  ]
+}

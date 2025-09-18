@@ -1,0 +1,10 @@
+{
+  "query": "How many total clubs participated in the 2014 Major League Soccer season?",
+  "response": [
+    "doc_12780.txt",
+    "doc_12778.txt",
+    "doc_12779.txt",
+    "doc_22500.txt",
+    "doc_21627.txt"
+  ]
+}

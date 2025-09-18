@@ -1,0 +1,10 @@
+{
+  "query": "What nights of the week were *ER* originally broadcast?",
+  "response": [
+    "doc_5054.txt",
+    "doc_5053.txt",
+    "doc_3738.txt",
+    "doc_5072.txt",
+    "doc_3741.txt"
+  ]
+}

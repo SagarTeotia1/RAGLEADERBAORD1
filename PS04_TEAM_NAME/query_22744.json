@@ -1,0 +1,10 @@
+{
+  "query": "What is the tail of a Conger conger (European conger) like?",
+  "response": [
+    "doc_13078.txt",
+    "doc_13071.txt",
+    "doc_13075.txt",
+    "doc_13076.txt",
+    "doc_13081.txt"
+  ]
+}

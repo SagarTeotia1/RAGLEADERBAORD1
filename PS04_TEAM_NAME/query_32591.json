@@ -1,0 +1,10 @@
+{
+  "query": "When was the 15th SAARC Summit held?",
+  "response": [
+    "doc_19002.txt",
+    "doc_18990.txt",
+    "doc_18986.txt",
+    "doc_18997.txt",
+    "doc_18992.txt"
+  ]
+}

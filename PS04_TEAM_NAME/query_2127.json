@@ -1,0 +1,10 @@
+{
+  "query": "Which political groups were represented in the European Parliament as of December 9, 2002?",
+  "response": [
+    "doc_23708.txt",
+    "doc_1270.txt",
+    "doc_17270.txt",
+    "doc_3578.txt",
+    "doc_12163.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of media does Red Bull produce?",
+  "response": [
+    "doc_21133.txt",
+    "doc_3355.txt",
+    "doc_23500.txt",
+    "doc_19113.txt",
+    "doc_8413.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Allyson Felix won championships in which events during her career?",
+  "response": [
+    "doc_13766.txt",
+    "doc_13764.txt",
+    "doc_13774.txt",
+    "doc_13775.txt",
+    "doc_13772.txt"
+  ]
+}

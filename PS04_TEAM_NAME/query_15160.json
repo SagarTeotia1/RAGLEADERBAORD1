@@ -1,0 +1,10 @@
+{
+  "query": "Which regions were conquered by empires extending from the Middle East, including Babylon, Egypt, and parts of Palestine?",
+  "response": [
+    "doc_8790.txt",
+    "doc_7211.txt",
+    "doc_22398.txt",
+    "doc_22403.txt",
+    "doc_8352.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What role did Samson fulfill according to the text?",
+  "response": [
+    "doc_8908.txt",
+    "doc_8905.txt",
+    "doc_14526.txt",
+    "doc_14536.txt",
+    "doc_14535.txt"
+  ]
+}

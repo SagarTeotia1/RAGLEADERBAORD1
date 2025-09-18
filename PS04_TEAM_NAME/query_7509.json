@@ -1,0 +1,10 @@
+{
+  "query": "When did Hitler and Eva Braun commit suicide in the bunker?",
+  "response": [
+    "doc_4346.txt",
+    "doc_4344.txt",
+    "doc_4350.txt",
+    "doc_4345.txt",
+    "doc_4348.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where did Edward Dmytryk visit in 1928, and what was his destination after that?",
+  "response": [
+    "doc_16208.txt",
+    "doc_16209.txt",
+    "doc_16215.txt",
+    "doc_16211.txt",
+    "doc_9634.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the date of the EU-Russia Summit discussed in the passage?",
+  "response": [
+    "doc_18357.txt",
+    "doc_5888.txt",
+    "doc_16786.txt",
+    "doc_16789.txt",
+    "doc_16787.txt"
+  ]
+}

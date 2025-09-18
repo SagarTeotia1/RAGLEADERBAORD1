@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the individual who appeared as Major Strasser leave Germany?",
+  "response": [
+    "doc_9907.txt",
+    "doc_23803.txt",
+    "doc_14686.txt",
+    "doc_15021.txt",
+    "doc_23798.txt"
+  ]
+}

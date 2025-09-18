@@ -1,0 +1,10 @@
+{
+  "query": "Who killed Doyle Hargraves, and how?",
+  "response": [
+    "doc_17183.txt",
+    "doc_17180.txt",
+    "doc_4722.txt",
+    "doc_17175.txt",
+    "doc_17181.txt"
+  ]
+}

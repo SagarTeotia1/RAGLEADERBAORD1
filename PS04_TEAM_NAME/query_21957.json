@@ -1,0 +1,10 @@
+{
+  "query": "What is happening to Axl Rose’s foot?",
+  "response": [
+    "doc_12663.txt",
+    "doc_12662.txt",
+    "doc_678.txt",
+    "doc_679.txt",
+    "doc_680.txt"
+  ]
+}

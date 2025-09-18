@@ -1,0 +1,10 @@
+{
+  "query": "What events of 1989 were framed as a Democracy Movement by the Western public and media?",
+  "response": [
+    "doc_10977.txt",
+    "doc_10975.txt",
+    "doc_10982.txt",
+    "doc_10976.txt",
+    "doc_10985.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was the marine park around Lord Howe Island established?",
+  "response": [
+    "doc_22339.txt",
+    "doc_22340.txt",
+    "doc_11012.txt",
+    "doc_11011.txt",
+    "doc_11010.txt"
+  ]
+}

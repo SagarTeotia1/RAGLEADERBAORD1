@@ -1,0 +1,10 @@
+{
+  "query": "What role did Khalid Qazi hold at Sisters of Charity Hospital?",
+  "response": [
+    "doc_19.txt",
+    "doc_10549.txt",
+    "doc_13785.txt",
+    "doc_10539.txt",
+    "doc_23756.txt"
+  ]
+}

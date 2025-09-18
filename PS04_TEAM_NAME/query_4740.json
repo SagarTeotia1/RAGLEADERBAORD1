@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of emissions cuts has the Netherlands mandated by 2020?",
+  "response": [
+    "doc_6686.txt",
+    "doc_10597.txt",
+    "doc_5614.txt",
+    "doc_5613.txt",
+    "doc_4315.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the passage’s primary concern regarding differing road traffic rules across Member States?",
+  "response": [
+    "doc_21798.txt",
+    "doc_5541.txt",
+    "doc_21791.txt",
+    "doc_6486.txt",
+    "doc_18313.txt"
+  ]
+}

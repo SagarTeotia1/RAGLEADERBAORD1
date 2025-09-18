@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Elizabeth Taylor star in the film *Cleopatra*?",
+  "response": [
+    "doc_745.txt",
+    "doc_13940.txt",
+    "doc_16189.txt",
+    "doc_18215.txt",
+    "doc_730.txt"
+  ]
+}

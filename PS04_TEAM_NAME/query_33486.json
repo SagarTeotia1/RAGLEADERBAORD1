@@ -1,0 +1,10 @@
+{
+  "query": "What company owned American Continental Corp.?",
+  "response": [
+    "doc_1332.txt",
+    "doc_19515.txt",
+    "doc_2990.txt",
+    "doc_11380.txt",
+    "doc_11378.txt"
+  ]
+}

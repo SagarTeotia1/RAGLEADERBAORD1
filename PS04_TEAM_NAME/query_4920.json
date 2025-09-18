@@ -1,0 +1,10 @@
+{
+  "query": "Besides Carl Barks, who wrote the Christmas story “Special Delivery” included in Four Color #203?",
+  "response": [
+    "doc_2857.txt",
+    "doc_2858.txt",
+    "doc_2856.txt",
+    "doc_16144.txt",
+    "doc_12270.txt"
+  ]
+}

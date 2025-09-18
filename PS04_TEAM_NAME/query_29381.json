@@ -1,0 +1,10 @@
+{
+  "query": "When was the DVD of “Annie” released?",
+  "response": [
+    "doc_17097.txt",
+    "doc_1966.txt",
+    "doc_22628.txt",
+    "doc_17920.txt",
+    "doc_17094.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What nationality was the artist who painted the most famous image of Henry VIII, Hans Holbein?",
+  "response": [
+    "doc_21505.txt",
+    "doc_21501.txt",
+    "doc_21503.txt",
+    "doc_21502.txt",
+    "doc_21506.txt"
+  ]
+}

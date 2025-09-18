@@ -1,0 +1,10 @@
+{
+  "query": "What is the common name for the *Betta splendens* fish in the United States?",
+  "response": [
+    "doc_1155.txt",
+    "doc_1158.txt",
+    "doc_1166.txt",
+    "doc_1154.txt",
+    "doc_1157.txt"
+  ]
+}

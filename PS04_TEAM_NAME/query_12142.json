@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Ophelia after her father’s death?",
+  "response": [
+    "doc_7104.txt",
+    "doc_7118.txt",
+    "doc_7105.txt",
+    "doc_7117.txt",
+    "doc_7103.txt"
+  ]
+}

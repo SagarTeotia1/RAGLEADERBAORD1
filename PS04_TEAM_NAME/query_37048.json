@@ -1,0 +1,10 @@
+{
+  "query": "What does the Avisynth function BitLShift(5, 2) return?",
+  "response": [
+    "doc_21674.txt",
+    "doc_21667.txt",
+    "doc_14965.txt",
+    "doc_21672.txt",
+    "doc_21670.txt"
+  ]
+}

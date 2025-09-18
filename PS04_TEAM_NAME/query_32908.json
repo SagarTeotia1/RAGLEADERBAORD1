@@ -1,0 +1,10 @@
+{
+  "query": "In 1975, what significant achievement did a San Diego pitcher accomplish?",
+  "response": [
+    "doc_2356.txt",
+    "doc_2365.txt",
+    "doc_2353.txt",
+    "doc_2352.txt",
+    "doc_2369.txt"
+  ]
+}

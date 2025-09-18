@@ -1,0 +1,10 @@
+{
+  "query": "What is the total budget allocated to the Environment theme within the 7th Framework Programme?",
+  "response": [
+    "doc_18733.txt",
+    "doc_5642.txt",
+    "doc_8889.txt",
+    "doc_17551.txt",
+    "doc_17586.txt"
+  ]
+}

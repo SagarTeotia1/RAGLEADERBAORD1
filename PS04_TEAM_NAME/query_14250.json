@@ -1,0 +1,10 @@
+{
+  "query": "What was used to record stage performances in the 20th century, as referenced in the BFI catalogue?",
+  "response": [
+    "doc_12773.txt",
+    "doc_12776.txt",
+    "doc_12775.txt",
+    "doc_12774.txt",
+    "doc_12771.txt"
+  ]
+}

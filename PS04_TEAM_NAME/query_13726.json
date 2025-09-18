@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the individual attend the Horace Mann School for Boys?",
+  "response": [
+    "doc_21980.txt",
+    "doc_21972.txt",
+    "doc_21978.txt",
+    "doc_21941.txt",
+    "doc_21977.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was J.M. Coetzee awarded the Nobel Prize in Literature?",
+  "response": [
+    "doc_22577.txt",
+    "doc_22569.txt",
+    "doc_22576.txt",
+    "doc_22574.txt",
+    "doc_22575.txt"
+  ]
+}

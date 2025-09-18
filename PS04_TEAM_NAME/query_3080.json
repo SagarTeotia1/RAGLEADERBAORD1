@@ -1,0 +1,10 @@
+{
+  "query": "What was the final score of the 2009 FA Community Shield match?",
+  "response": [
+    "doc_1884.txt",
+    "doc_10378.txt",
+    "doc_1883.txt",
+    "doc_18531.txt",
+    "doc_13651.txt"
+  ]
+}

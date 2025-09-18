@@ -1,0 +1,10 @@
+{
+  "query": "Who is Dr. Robert Ballard, and what is he known for?",
+  "response": [
+    "doc_21107.txt",
+    "doc_21095.txt",
+    "doc_21094.txt",
+    "doc_21108.txt",
+    "doc_21100.txt"
+  ]
+}

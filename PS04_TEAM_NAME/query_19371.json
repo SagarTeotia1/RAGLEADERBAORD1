@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Union’s goal regarding the New Agreement with Russia?",
+  "response": [
+    "doc_16789.txt",
+    "doc_5892.txt",
+    "doc_5891.txt",
+    "doc_16788.txt",
+    "doc_5890.txt"
+  ]
+}

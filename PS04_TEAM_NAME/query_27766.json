@@ -1,0 +1,10 @@
+{
+  "query": "What specific actions were observed in Istanbul related to this event?",
+  "response": [
+    "doc_16156.txt",
+    "doc_15045.txt",
+    "doc_17466.txt",
+    "doc_17465.txt",
+    "doc_15051.txt"
+  ]
+}

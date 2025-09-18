@@ -1,0 +1,10 @@
+{
+  "query": "What ancient civilization is Athens considered the cradle of?",
+  "response": [
+    "doc_15374.txt",
+    "doc_15373.txt",
+    "doc_20299.txt",
+    "doc_15379.txt",
+    "doc_15382.txt"
+  ]
+}

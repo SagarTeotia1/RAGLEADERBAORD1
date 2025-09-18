@@ -1,0 +1,10 @@
+{
+  "query": "What recommendation did the World Health Organisation present in its 2002 report on violence and health?",
+  "response": [
+    "doc_9742.txt",
+    "doc_9171.txt",
+    "doc_9743.txt",
+    "doc_23122.txt",
+    "doc_23117.txt"
+  ]
+}

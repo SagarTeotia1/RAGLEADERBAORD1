@@ -1,0 +1,10 @@
+{
+  "query": "What iconic scene from the film *Pretty Woman* involves Julia Roberts' character's first foray into the world of opera?",
+  "response": [
+    "doc_22840.txt",
+    "doc_22850.txt",
+    "doc_22839.txt",
+    "doc_22846.txt",
+    "doc_22848.txt"
+  ]
+}

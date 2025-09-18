@@ -1,0 +1,10 @@
+{
+  "query": "What specific financial amount has the Greek Government recently agreed to, and what is the breakdown of that amount?",
+  "response": [
+    "doc_14033.txt",
+    "doc_19535.txt",
+    "doc_17771.txt",
+    "doc_3828.txt",
+    "doc_10890.txt"
+  ]
+}

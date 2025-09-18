@@ -1,0 +1,10 @@
+{
+  "query": "What warning did Dr. Turi offer on June 8, 2015?",
+  "response": [
+    "doc_299.txt",
+    "doc_5674.txt",
+    "doc_2074.txt",
+    "doc_10.txt",
+    "doc_7571.txt"
+  ]
+}

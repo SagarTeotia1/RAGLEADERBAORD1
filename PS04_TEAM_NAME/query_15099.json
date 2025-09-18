@@ -1,0 +1,10 @@
+{
+  "query": "What types of vegetables are included in the Chicken-Quinoa Soup recipe?",
+  "response": [
+    "doc_4885.txt",
+    "doc_8752.txt",
+    "doc_8763.txt",
+    "doc_8766.txt",
+    "doc_15001.txt"
+  ]
+}

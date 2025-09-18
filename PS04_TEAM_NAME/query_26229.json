@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was Marian Anderson’s profession?",
+  "response": [
+    "doc_15239.txt",
+    "doc_15240.txt",
+    "doc_15241.txt",
+    "doc_3842.txt",
+    "doc_15247.txt"
+  ]
+}

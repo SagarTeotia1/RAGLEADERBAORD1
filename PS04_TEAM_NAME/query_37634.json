@@ -1,0 +1,10 @@
+{
+  "query": "What city was Louis Armstrong born in?",
+  "response": [
+    "doc_15334.txt",
+    "doc_15331.txt",
+    "doc_15333.txt",
+    "doc_7738.txt",
+    "doc_9469.txt"
+  ]
+}

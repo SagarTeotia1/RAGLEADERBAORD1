@@ -1,0 +1,10 @@
+{
+  "query": "What is one of the events celebrated with a golden bottle of Youth Dew?",
+  "response": [
+    "doc_21149.txt",
+    "doc_21141.txt",
+    "doc_21137.txt",
+    "doc_21133.txt",
+    "doc_21142.txt"
+  ]
+}

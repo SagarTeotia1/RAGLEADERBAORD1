@@ -1,0 +1,10 @@
+{
+  "query": "What was the estimated population of China in 2005, according to the United Nations?",
+  "response": [
+    "doc_10979.txt",
+    "doc_2581.txt",
+    "doc_2588.txt",
+    "doc_2582.txt",
+    "doc_10977.txt"
+  ]
+}

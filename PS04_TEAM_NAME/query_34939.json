@@ -1,0 +1,10 @@
+{
+  "query": "What historical period does the passage connect to the status of drawing in Europe?",
+  "response": [
+    "doc_20387.txt",
+    "doc_20394.txt",
+    "doc_5585.txt",
+    "doc_5591.txt",
+    "doc_20395.txt"
+  ]
+}

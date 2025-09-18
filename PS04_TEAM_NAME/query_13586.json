@@ -1,0 +1,10 @@
+{
+  "query": "What was the date of Abraham Lincoln’s assassination?",
+  "response": [
+    "doc_6110.txt",
+    "doc_7926.txt",
+    "doc_7931.txt",
+    "doc_7930.txt",
+    "doc_6109.txt"
+  ]
+}

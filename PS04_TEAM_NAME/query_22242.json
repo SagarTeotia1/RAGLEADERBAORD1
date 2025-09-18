@@ -1,0 +1,10 @@
+{
+  "query": "What university was established in 1943 at Iowa State College (now Iowa State University)?",
+  "response": [
+    "doc_8868.txt",
+    "doc_14767.txt",
+    "doc_19359.txt",
+    "doc_4623.txt",
+    "doc_22510.txt"
+  ]
+}

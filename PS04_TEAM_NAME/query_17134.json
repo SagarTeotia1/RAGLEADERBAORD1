@@ -1,0 +1,10 @@
+{
+  "query": "Who voiced the character of Cheburashka in the original story?",
+  "response": [
+    "doc_9909.txt",
+    "doc_9908.txt",
+    "doc_3308.txt",
+    "doc_3312.txt",
+    "doc_3307.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What happened to a bird species in Mauritius?",
+  "response": [
+    "doc_14063.txt",
+    "doc_14062.txt",
+    "doc_14066.txt",
+    "doc_14071.txt",
+    "doc_14064.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What event is the passage primarily discussing – the Baltimore riots of 1968?",
+  "response": [
+    "doc_18248.txt",
+    "doc_18249.txt",
+    "doc_18247.txt",
+    "doc_18255.txt",
+    "doc_18254.txt"
+  ]
+}

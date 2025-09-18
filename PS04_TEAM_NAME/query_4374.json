@@ -1,0 +1,10 @@
+{
+  "query": "Which film won Joel Coen the Best Director Award at the 2001 Cannes Film Festival?",
+  "response": [
+    "doc_23292.txt",
+    "doc_4924.txt",
+    "doc_4919.txt",
+    "doc_23282.txt",
+    "doc_4916.txt"
+  ]
+}

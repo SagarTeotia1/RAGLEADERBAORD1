@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the vote by the Regulatory Committee regarding the draft Commission decision?",
+  "response": [
+    "doc_20830.txt",
+    "doc_20829.txt",
+    "doc_20795.txt",
+    "doc_20809.txt",
+    "doc_20849.txt"
+  ]
+}

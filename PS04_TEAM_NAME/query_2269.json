@@ -1,0 +1,10 @@
+{
+  "query": "According to Kinney’s book, *Forest and Water*, when was the worker employed between 1931 and 1936?",
+  "response": [
+    "doc_15346.txt",
+    "doc_672.txt",
+    "doc_7729.txt",
+    "doc_15342.txt",
+    "doc_7737.txt"
+  ]
+}

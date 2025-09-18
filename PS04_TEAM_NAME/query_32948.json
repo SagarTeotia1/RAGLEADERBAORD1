@@ -1,0 +1,10 @@
+{
+  "query": "According to the Shorenstein Center article, what functions did Jann Wenner perform?",
+  "response": [
+    "doc_19187.txt",
+    "doc_19202.txt",
+    "doc_19191.txt",
+    "doc_19203.txt",
+    "doc_19190.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which delegation expressed support for a ‘wider Community initiative on the transport of animals and on an EU ban on imports of cat and dog fur’?",
+  "response": [
+    "doc_23244.txt",
+    "doc_18508.txt",
+    "doc_16479.txt",
+    "doc_12867.txt",
+    "doc_9977.txt"
+  ]
+}

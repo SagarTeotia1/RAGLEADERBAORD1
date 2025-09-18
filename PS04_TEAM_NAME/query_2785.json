@@ -1,0 +1,10 @@
+{
+  "query": "What was the name given to the waltz by Marjorie, as mentioned in the IANDS article?",
+  "response": [
+    "doc_12705.txt",
+    "doc_12707.txt",
+    "doc_12706.txt",
+    "doc_12710.txt",
+    "doc_12704.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was a common characteristic of ancient Egyptian objects?",
+  "response": [
+    "doc_13957.txt",
+    "doc_5430.txt",
+    "doc_5425.txt",
+    "doc_1301.txt",
+    "doc_5424.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many miles long is the Georgia coast bordered by more than a dozen other areas?",
+  "response": [
+    "doc_19075.txt",
+    "doc_971.txt",
+    "doc_969.txt",
+    "doc_970.txt",
+    "doc_973.txt"
+  ]
+}

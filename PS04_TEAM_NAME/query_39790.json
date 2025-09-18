@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the role that earned John Wayne his Oscar?",
+  "response": [
+    "doc_23291.txt",
+    "doc_23288.txt",
+    "doc_23287.txt",
+    "doc_23277.txt",
+    "doc_23284.txt"
+  ]
+}

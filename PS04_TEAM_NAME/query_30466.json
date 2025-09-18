@@ -1,0 +1,10 @@
+{
+  "query": "Who does the postman, Mario, deliver mail to?",
+  "response": [
+    "doc_17706.txt",
+    "doc_17701.txt",
+    "doc_17714.txt",
+    "doc_17699.txt",
+    "doc_17709.txt"
+  ]
+}

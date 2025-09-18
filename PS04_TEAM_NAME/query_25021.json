@@ -1,0 +1,10 @@
+{
+  "query": "According to the Commission’s 2009 proposal, what is the primary goal of the long-term plan for managing the anchovy population?",
+  "response": [
+    "doc_14542.txt",
+    "doc_22009.txt",
+    "doc_22008.txt",
+    "doc_12107.txt",
+    "doc_5123.txt"
+  ]
+}

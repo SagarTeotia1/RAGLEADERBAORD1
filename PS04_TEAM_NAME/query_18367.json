@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of Leon Uris’s novel published around the time Joseph Heller released *Catch-22*?",
+  "response": [
+    "doc_10625.txt",
+    "doc_10621.txt",
+    "doc_10627.txt",
+    "doc_10629.txt",
+    "doc_10630.txt"
+  ]
+}

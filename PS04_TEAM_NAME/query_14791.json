@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is one characteristic of the “Water Is Wide” folk song?",
+  "response": [
+    "doc_22380.txt",
+    "doc_10098.txt",
+    "doc_22373.txt",
+    "doc_22379.txt",
+    "doc_22497.txt"
+  ]
+}

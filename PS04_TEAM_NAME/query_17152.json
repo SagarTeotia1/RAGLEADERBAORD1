@@ -1,0 +1,10 @@
+{
+  "query": "What specific human rights abuses does the passage condemn in Bahrain?",
+  "response": [
+    "doc_6489.txt",
+    "doc_6490.txt",
+    "doc_6493.txt",
+    "doc_6488.txt",
+    "doc_9926.txt"
+  ]
+}

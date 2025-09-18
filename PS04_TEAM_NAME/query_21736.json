@@ -1,0 +1,10 @@
+{
+  "query": "Who was promising imminent liberation from Vichy rule?",
+  "response": [
+    "doc_12526.txt",
+    "doc_16651.txt",
+    "doc_10143.txt",
+    "doc_12535.txt",
+    "doc_10148.txt"
+  ]
+}

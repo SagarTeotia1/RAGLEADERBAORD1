@@ -1,0 +1,10 @@
+{
+  "query": "In what location were studies associated with Sar, Pennak, Sanders, and Zinn conducted?",
+  "response": [
+    "doc_14377.txt",
+    "doc_18222.txt",
+    "doc_13862.txt",
+    "doc_14369.txt",
+    "doc_18223.txt"
+  ]
+}

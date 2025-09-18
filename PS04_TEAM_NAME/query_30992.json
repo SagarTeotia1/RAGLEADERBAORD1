@@ -1,0 +1,10 @@
+{
+  "query": "What historical period is mentioned in relation to the Society of Jesus?",
+  "response": [
+    "doc_15626.txt",
+    "doc_15616.txt",
+    "doc_7140.txt",
+    "doc_5100.txt",
+    "doc_16496.txt"
+  ]
+}

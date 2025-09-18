@@ -1,0 +1,10 @@
+{
+  "query": "Which film earned Cate Blanchett her first Academy Award nomination for Best Actress?",
+  "response": [
+    "doc_21156.txt",
+    "doc_20924.txt",
+    "doc_3224.txt",
+    "doc_12637.txt",
+    "doc_20925.txt"
+  ]
+}

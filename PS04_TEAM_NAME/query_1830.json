@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was the initial label applied to the events unfolding during the Tiananmen Square protests?",
+  "response": [
+    "doc_10975.txt",
+    "doc_10976.txt",
+    "doc_1042.txt",
+    "doc_10982.txt",
+    "doc_10972.txt"
+  ]
+}

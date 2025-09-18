@@ -1,0 +1,10 @@
+{
+  "query": "What type of animal did Dian Fossey primarily study?",
+  "response": [
+    "doc_19865.txt",
+    "doc_19870.txt",
+    "doc_19864.txt",
+    "doc_19867.txt",
+    "doc_19861.txt"
+  ]
+}

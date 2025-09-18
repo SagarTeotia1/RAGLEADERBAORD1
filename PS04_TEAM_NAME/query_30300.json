@@ -1,0 +1,10 @@
+{
+  "query": "Which Committee drafted the opinion on the draft general budget, and what was the date they were appointed?",
+  "response": [
+    "doc_13224.txt",
+    "doc_13305.txt",
+    "doc_17578.txt",
+    "doc_13221.txt",
+    "doc_13220.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What art did The Metropolitan Museum of Art dedicate to medieval Europe?",
+  "response": [
+    "doc_14737.txt",
+    "doc_20384.txt",
+    "doc_20382.txt",
+    "doc_20381.txt",
+    "doc_20379.txt"
+  ]
+}

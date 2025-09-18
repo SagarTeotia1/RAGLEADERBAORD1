@@ -1,0 +1,10 @@
+{
+  "query": "According to the WSJ article, what caused a rift in the town of Goldenstedt?",
+  "response": [
+    "doc_18471.txt",
+    "doc_7518.txt",
+    "doc_669.txt",
+    "doc_7402.txt",
+    "doc_6001.txt"
+  ]
+}

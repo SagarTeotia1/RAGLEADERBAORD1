@@ -1,0 +1,10 @@
+{
+  "query": "Which artist created the 1976 portrait of Michel Leiris?",
+  "response": [
+    "doc_17271.txt",
+    "doc_355.txt",
+    "doc_4284.txt",
+    "doc_4283.txt",
+    "doc_4280.txt"
+  ]
+}

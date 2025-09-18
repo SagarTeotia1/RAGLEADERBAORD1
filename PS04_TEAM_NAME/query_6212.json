@@ -1,0 +1,10 @@
+{
+  "query": "In what decade was the last full 2005 Micropedia article about a person focused on a Russian-born inventor?",
+  "response": [
+    "doc_3603.txt",
+    "doc_3604.txt",
+    "doc_7170.txt",
+    "doc_12813.txt",
+    "doc_19812.txt"
+  ]
+}

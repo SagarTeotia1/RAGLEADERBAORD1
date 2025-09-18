@@ -1,0 +1,10 @@
+{
+  "query": "Who is Lampwick and what happens to him?",
+  "response": [
+    "doc_20611.txt",
+    "doc_20609.txt",
+    "doc_20610.txt",
+    "doc_20612.txt",
+    "doc_20622.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who won a Caldecott Honor for the book “Old Mother Hubbard and her wonderful dog”?",
+  "response": [
+    "doc_5767.txt",
+    "doc_3040.txt",
+    "doc_16131.txt",
+    "doc_5769.txt",
+    "doc_12270.txt"
+  ]
+}

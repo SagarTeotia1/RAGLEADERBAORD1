@@ -1,0 +1,10 @@
+{
+  "query": "Which companies were competing to purchase UPI?",
+  "response": [
+    "doc_23500.txt",
+    "doc_23499.txt",
+    "doc_10347.txt",
+    "doc_23582.txt",
+    "doc_23579.txt"
+  ]
+}

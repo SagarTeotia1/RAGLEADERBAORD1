@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the film starring Billy Bob Thornton, featuring Karl Childers?",
+  "response": [
+    "doc_10179.txt",
+    "doc_10184.txt",
+    "doc_10183.txt",
+    "doc_10187.txt",
+    "doc_3774.txt"
+  ]
+}

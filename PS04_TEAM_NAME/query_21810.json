@@ -1,0 +1,10 @@
+{
+  "query": "Which Roman writer recorded aspects of the cult of Isis, referencing her as “Queen of Heaven”?",
+  "response": [
+    "doc_12550.txt",
+    "doc_12566.txt",
+    "doc_12557.txt",
+    "doc_12552.txt",
+    "doc_12551.txt"
+  ]
+}

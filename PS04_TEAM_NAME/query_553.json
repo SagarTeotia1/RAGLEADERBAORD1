@@ -1,0 +1,10 @@
+{
+  "query": "What does the term “Rustic Chivalry” refer to in the context of the opera?",
+  "response": [
+    "doc_329.txt",
+    "doc_322.txt",
+    "doc_323.txt",
+    "doc_333.txt",
+    "doc_324.txt"
+  ]
+}

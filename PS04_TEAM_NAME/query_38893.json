@@ -1,0 +1,10 @@
+{
+  "query": "What kind of vehicles does Chevrolet sell?",
+  "response": [
+    "doc_17153.txt",
+    "doc_17158.txt",
+    "doc_17161.txt",
+    "doc_17151.txt",
+    "doc_17154.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What did Herodotus say about the skin and hair of Egyptians?",
+  "response": [
+    "doc_11060.txt",
+    "doc_11048.txt",
+    "doc_11053.txt",
+    "doc_11055.txt",
+    "doc_11050.txt"
+  ]
+}

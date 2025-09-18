@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the publication of the Daytonian begin?",
+  "response": [
+    "doc_19376.txt",
+    "doc_19362.txt",
+    "doc_19192.txt",
+    "doc_19375.txt",
+    "doc_23498.txt"
+  ]
+}

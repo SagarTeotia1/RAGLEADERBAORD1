@@ -1,0 +1,10 @@
+{
+  "query": "What manufacturing capabilities does the company have in the UK, the U.S., and Australia?",
+  "response": [
+    "doc_692.txt",
+    "doc_273.txt",
+    "doc_691.txt",
+    "doc_21861.txt",
+    "doc_23483.txt"
+  ]
+}

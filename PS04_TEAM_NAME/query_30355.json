@@ -1,0 +1,10 @@
+{
+  "query": "Which region in Portugal is associated with the earliest Portuguese settlers arriving from the Algarve?",
+  "response": [
+    "doc_17639.txt",
+    "doc_17640.txt",
+    "doc_10367.txt",
+    "doc_10371.txt",
+    "doc_17641.txt"
+  ]
+}

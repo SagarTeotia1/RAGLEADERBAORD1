@@ -1,0 +1,10 @@
+{
+  "query": "What requirement will Article 11(4) second sentence of the Third Driving Licence Directive introduce regarding restricted, suspended, or withdrawn licenses?",
+  "response": [
+    "doc_10226.txt",
+    "doc_5122.txt",
+    "doc_5617.txt",
+    "doc_18312.txt",
+    "doc_17247.txt"
+  ]
+}

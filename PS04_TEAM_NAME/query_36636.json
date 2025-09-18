@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of a film featuring Cary Grant and directed by Stanley Donen, according to the text?",
+  "response": [
+    "doc_18829.txt",
+    "doc_21389.txt",
+    "doc_21393.txt",
+    "doc_21394.txt",
+    "doc_23558.txt"
+  ]
+}

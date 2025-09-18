@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what type of ruler existed in the land of Aksum?",
+  "response": [
+    "doc_18485.txt",
+    "doc_18486.txt",
+    "doc_18493.txt",
+    "doc_18487.txt",
+    "doc_18498.txt"
+  ]
+}

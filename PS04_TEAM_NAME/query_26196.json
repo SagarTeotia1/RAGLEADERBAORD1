@@ -1,0 +1,10 @@
+{
+  "query": "Which country’s representative served as Chair of the Designated Body?",
+  "response": [
+    "doc_3255.txt",
+    "doc_14299.txt",
+    "doc_10308.txt",
+    "doc_19135.txt",
+    "doc_8324.txt"
+  ]
+}

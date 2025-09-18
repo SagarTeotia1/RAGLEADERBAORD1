@@ -1,0 +1,10 @@
+{
+  "query": "Which financial institution was involved in the sale of Fuhu’s assets (specifically, the Wells Fargo account)?",
+  "response": [
+    "doc_3674.txt",
+    "doc_3673.txt",
+    "doc_3671.txt",
+    "doc_3681.txt",
+    "doc_3678.txt"
+  ]
+}

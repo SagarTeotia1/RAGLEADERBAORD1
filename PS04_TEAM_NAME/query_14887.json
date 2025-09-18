@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary collection of the museum located within the Hofburg Imperial Palace?",
+  "response": [
+    "doc_8636.txt",
+    "doc_8634.txt",
+    "doc_8635.txt",
+    "doc_8642.txt",
+    "doc_8640.txt"
+  ]
+}

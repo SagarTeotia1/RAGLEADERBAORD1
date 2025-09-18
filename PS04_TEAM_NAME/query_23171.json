@@ -1,0 +1,10 @@
+{
+  "query": "Which institution is referenced in relation to “postponement of vote (amendment not taken over by Commission)”?",
+  "response": [
+    "doc_13208.txt",
+    "doc_20771.txt",
+    "doc_20770.txt",
+    "doc_20809.txt",
+    "doc_20830.txt"
+  ]
+}

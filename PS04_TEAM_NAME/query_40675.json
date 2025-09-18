@@ -1,0 +1,10 @@
+{
+  "query": "What is Pierce Brosnan’s birthplace?",
+  "response": [
+    "doc_23808.txt",
+    "doc_23799.txt",
+    "doc_23809.txt",
+    "doc_23810.txt",
+    "doc_23800.txt"
+  ]
+}

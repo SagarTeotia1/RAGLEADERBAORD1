@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the band Liam Gallagher formed after Oasis?",
+  "response": [
+    "doc_16352.txt",
+    "doc_6059.txt",
+    "doc_17716.txt",
+    "doc_17723.txt",
+    "doc_17720.txt"
+  ]
+}

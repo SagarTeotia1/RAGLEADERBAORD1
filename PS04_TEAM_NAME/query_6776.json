@@ -1,0 +1,10 @@
+{
+  "query": "Which film starred Tom Noonan and was based on his original stage play, “What Happened Was”?",
+  "response": [
+    "doc_8807.txt",
+    "doc_8808.txt",
+    "doc_8809.txt",
+    "doc_1486.txt",
+    "doc_3523.txt"
+  ]
+}

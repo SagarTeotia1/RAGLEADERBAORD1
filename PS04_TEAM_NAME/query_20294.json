@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Harry Eugene Walker leave Alabama?",
+  "response": [
+    "doc_1908.txt",
+    "doc_13597.txt",
+    "doc_8213.txt",
+    "doc_13598.txt",
+    "doc_8216.txt"
+  ]
+}

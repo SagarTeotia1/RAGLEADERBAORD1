@@ -1,0 +1,10 @@
+{
+  "query": "What was the punchline that John Denver sang about in \"Take Me Home Country Roads\"?",
+  "response": [
+    "doc_5120.txt",
+    "doc_16340.txt",
+    "doc_17421.txt",
+    "doc_14929.txt",
+    "doc_23291.txt"
+  ]
+}

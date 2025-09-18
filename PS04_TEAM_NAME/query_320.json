@@ -1,0 +1,10 @@
+{
+  "query": "Which countries are considered important partners for energy supply, and why is Norway particularly significant?",
+  "response": [
+    "doc_177.txt",
+    "doc_24182.txt",
+    "doc_6656.txt",
+    "doc_24178.txt",
+    "doc_5891.txt"
+  ]
+}

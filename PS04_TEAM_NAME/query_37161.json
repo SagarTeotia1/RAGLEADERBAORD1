@@ -1,0 +1,10 @@
+{
+  "query": "Who was Willy Brandt and what role did he hold?",
+  "response": [
+    "doc_21729.txt",
+    "doc_21745.txt",
+    "doc_21741.txt",
+    "doc_21744.txt",
+    "doc_21740.txt"
+  ]
+}

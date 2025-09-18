@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many miles could the Israelites travel in a day according to the information presented?",
+  "response": [
+    "doc_7919.txt",
+    "doc_7914.txt",
+    "doc_13522.txt",
+    "doc_22403.txt",
+    "doc_13517.txt"
+  ]
+}

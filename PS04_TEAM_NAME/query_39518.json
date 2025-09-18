@@ -1,0 +1,10 @@
+{
+  "query": "What initiative was about to be unveiled by the House Republicans in 1997?",
+  "response": [
+    "doc_1926.txt",
+    "doc_1937.txt",
+    "doc_1936.txt",
+    "doc_5972.txt",
+    "doc_23353.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was Augusto Pinochet indicted for human rights violations?",
+  "response": [
+    "doc_20681.txt",
+    "doc_8839.txt",
+    "doc_8847.txt",
+    "doc_14306.txt",
+    "doc_20678.txt"
+  ]
+}

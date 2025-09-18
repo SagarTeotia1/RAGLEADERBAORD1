@@ -1,0 +1,10 @@
+{
+  "query": "What was the role of Edward I, as described in the inscription on his tomb?",
+  "response": [
+    "doc_22257.txt",
+    "doc_462.txt",
+    "doc_7335.txt",
+    "doc_7333.txt",
+    "doc_22251.txt"
+  ]
+}

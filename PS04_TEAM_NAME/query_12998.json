@@ -1,0 +1,10 @@
+{
+  "query": "When was Michael first met by the author?",
+  "response": [
+    "doc_14372.txt",
+    "doc_17035.txt",
+    "doc_14382.txt",
+    "doc_480.txt",
+    "doc_17046.txt"
+  ]
+}

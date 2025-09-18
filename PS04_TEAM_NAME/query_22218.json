@@ -1,0 +1,10 @@
+{
+  "query": "How long did Milton Friedman teach at the University of Chicago?",
+  "response": [
+    "doc_12812.txt",
+    "doc_12825.txt",
+    "doc_12821.txt",
+    "doc_12813.txt",
+    "doc_12819.txt"
+  ]
+}

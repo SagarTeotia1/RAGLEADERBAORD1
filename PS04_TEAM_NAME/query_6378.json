@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary focus of the magazine *Saveur*?",
+  "response": [
+    "doc_12851.txt",
+    "doc_7823.txt",
+    "doc_4892.txt",
+    "doc_21929.txt",
+    "doc_12208.txt"
+  ]
+}

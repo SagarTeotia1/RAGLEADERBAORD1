@@ -1,0 +1,10 @@
+{
+  "query": "Which show won 22 Emmy Awards, including one for Pee-Wee’s Playhouse?",
+  "response": [
+    "doc_12928.txt",
+    "doc_3738.txt",
+    "doc_12270.txt",
+    "doc_3741.txt",
+    "doc_3742.txt"
+  ]
+}

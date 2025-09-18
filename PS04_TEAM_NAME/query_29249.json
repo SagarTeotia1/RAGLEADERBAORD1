@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “The People vs. Larry Flynt” released, and what type of story is it presented as (e.g., bio-pic, courtroom drama)?",
+  "response": [
+    "doc_17031.txt",
+    "doc_17022.txt",
+    "doc_17030.txt",
+    "doc_17026.txt",
+    "doc_17024.txt"
+  ]
+}

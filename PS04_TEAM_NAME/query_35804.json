@@ -1,0 +1,10 @@
+{
+  "query": "Which company did Burley work for from 1931 until 1940?",
+  "response": [
+    "doc_16677.txt",
+    "doc_11380.txt",
+    "doc_19230.txt",
+    "doc_4292.txt",
+    "doc_7172.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Phyllis Schlafly known for, according to one of the linked resources?",
+  "response": [
+    "doc_775.txt",
+    "doc_777.txt",
+    "doc_778.txt",
+    "doc_776.txt",
+    "doc_10038.txt"
+  ]
+}

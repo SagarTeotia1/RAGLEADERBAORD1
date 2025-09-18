@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “The One and Only, Genuine, Original Family Band” released?",
+  "response": [
+    "doc_19993.txt",
+    "doc_20000.txt",
+    "doc_19987.txt",
+    "doc_8025.txt",
+    "doc_9468.txt"
+  ]
+}

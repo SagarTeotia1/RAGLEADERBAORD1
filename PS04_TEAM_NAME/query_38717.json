@@ -1,0 +1,10 @@
+{
+  "query": "What were the leaders from which countries meeting in Libya in January 2007 discussing?",
+  "response": [
+    "doc_11018.txt",
+    "doc_5454.txt",
+    "doc_18366.txt",
+    "doc_3277.txt",
+    "doc_5346.txt"
+  ]
+}

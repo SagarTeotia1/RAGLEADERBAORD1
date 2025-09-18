@@ -1,0 +1,10 @@
+{
+  "query": "What is the court’s concern regarding Mr. Allen’s ability to communicate with doctors?",
+  "response": [
+    "doc_8570.txt",
+    "doc_8581.txt",
+    "doc_15993.txt",
+    "doc_5064.txt",
+    "doc_8573.txt"
+  ]
+}

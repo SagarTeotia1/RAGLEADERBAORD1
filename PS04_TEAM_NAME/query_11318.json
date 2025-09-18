@@ -1,0 +1,10 @@
+{
+  "query": "What happened in South Molton Street?",
+  "response": [
+    "doc_6565.txt",
+    "doc_18255.txt",
+    "doc_211.txt",
+    "doc_22295.txt",
+    "doc_20412.txt"
+  ]
+}

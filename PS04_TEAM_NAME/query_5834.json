@@ -1,0 +1,10 @@
+{
+  "query": "According to the Minding The Campus article, what did Obama acknowledge about his college days?",
+  "response": [
+    "doc_21936.txt",
+    "doc_11695.txt",
+    "doc_8991.txt",
+    "doc_21941.txt",
+    "doc_8981.txt"
+  ]
+}

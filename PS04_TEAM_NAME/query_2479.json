@@ -1,0 +1,10 @@
+{
+  "query": "Which authors are specifically cited as examples of influential figures in the Victorian era, according to the passage?",
+  "response": [
+    "doc_7980.txt",
+    "doc_967.txt",
+    "doc_1444.txt",
+    "doc_952.txt",
+    "doc_20542.txt"
+  ]
+}

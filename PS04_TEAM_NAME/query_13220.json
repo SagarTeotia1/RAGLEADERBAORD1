@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what was Reese Witherspoon’s performance described as in *Legally Blonde*?",
+  "response": [
+    "doc_7746.txt",
+    "doc_7739.txt",
+    "doc_7745.txt",
+    "doc_7741.txt",
+    "doc_7740.txt"
+  ]
+}

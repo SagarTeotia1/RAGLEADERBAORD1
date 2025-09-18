@@ -1,0 +1,10 @@
+{
+  "query": "What was John Philip Sousa’s role with the U.S. Marine Band before he formed his own band?",
+  "response": [
+    "doc_21907.txt",
+    "doc_21906.txt",
+    "doc_21912.txt",
+    "doc_21908.txt",
+    "doc_21910.txt"
+  ]
+}

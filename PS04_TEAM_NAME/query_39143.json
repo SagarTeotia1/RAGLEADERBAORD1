@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the Reddit playlist?",
+  "response": [
+    "doc_16279.txt",
+    "doc_915.txt",
+    "doc_20314.txt",
+    "doc_20315.txt",
+    "doc_20316.txt"
+  ]
+}

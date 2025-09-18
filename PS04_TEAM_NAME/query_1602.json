@@ -1,0 +1,10 @@
+{
+  "query": "What Billboard Hot 100 chart position did “Stayin’ Alive” achieve in 1990?",
+  "response": [
+    "doc_903.txt",
+    "doc_904.txt",
+    "doc_6767.txt",
+    "doc_899.txt",
+    "doc_20560.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the film based on John Grisham’s novel released?",
+  "response": [
+    "doc_19888.txt",
+    "doc_19881.txt",
+    "doc_19880.txt",
+    "doc_19885.txt",
+    "doc_19884.txt"
+  ]
+}

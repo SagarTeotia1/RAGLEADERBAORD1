@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the Institute of Human Virology (IHV) achieving?",
+  "response": [
+    "doc_13857.txt",
+    "doc_13861.txt",
+    "doc_13856.txt",
+    "doc_22615.txt",
+    "doc_8.txt"
+  ]
+}

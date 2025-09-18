@@ -1,0 +1,10 @@
+{
+  "query": "What phrases are included in the lyrics of “America the Beautiful”?",
+  "response": [
+    "doc_5120.txt",
+    "doc_5116.txt",
+    "doc_5118.txt",
+    "doc_5117.txt",
+    "doc_5119.txt"
+  ]
+}

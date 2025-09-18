@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a theatrical version of *Pride and Prejudice* adapted by Simon Reade?",
+  "response": [
+    "doc_2329.txt",
+    "doc_2322.txt",
+    "doc_2321.txt",
+    "doc_2325.txt",
+    "doc_2328.txt"
+  ]
+}

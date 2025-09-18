@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what role does Bill Murray play in the movie *Scrooged*?",
+  "response": [
+    "doc_10022.txt",
+    "doc_10018.txt",
+    "doc_10015.txt",
+    "doc_7838.txt",
+    "doc_7839.txt"
+  ]
+}

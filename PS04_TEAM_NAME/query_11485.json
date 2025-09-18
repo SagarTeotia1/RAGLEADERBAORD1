@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject matter of Jerzy Kozinski’s novel, “The Painted Bird”?",
+  "response": [
+    "doc_6672.txt",
+    "doc_6677.txt",
+    "doc_6676.txt",
+    "doc_6671.txt",
+    "doc_6674.txt"
+  ]
+}

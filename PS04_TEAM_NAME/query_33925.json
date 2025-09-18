@@ -1,0 +1,10 @@
+{
+  "query": "What is served before the BBQ Festival?",
+  "response": [
+    "doc_14353.txt",
+    "doc_5267.txt",
+    "doc_9978.txt",
+    "doc_5262.txt",
+    "doc_16375.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What does the abbreviation “AN” stand for, according to the passage?",
+  "response": [
+    "doc_12132.txt",
+    "doc_12136.txt",
+    "doc_1589.txt",
+    "doc_12131.txt",
+    "doc_9417.txt"
+  ]
+}

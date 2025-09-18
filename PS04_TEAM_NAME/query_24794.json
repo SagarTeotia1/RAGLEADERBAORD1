@@ -1,0 +1,10 @@
+{
+  "query": "What musical works are associated with Robert Taub (piano)?",
+  "response": [
+    "doc_15242.txt",
+    "doc_3838.txt",
+    "doc_21524.txt",
+    "doc_19619.txt",
+    "doc_21522.txt"
+  ]
+}

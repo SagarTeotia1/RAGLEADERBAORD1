@@ -1,0 +1,10 @@
+{
+  "query": "What size FLOR tiles are packaged in an oversized pizza box?",
+  "response": [
+    "doc_10238.txt",
+    "doc_10235.txt",
+    "doc_10236.txt",
+    "doc_10230.txt",
+    "doc_10237.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What encryption methods are mentioned in the passage, specifically alongside “GoldBug”?",
+  "response": [
+    "doc_14018.txt",
+    "doc_14015.txt",
+    "doc_14019.txt",
+    "doc_14014.txt",
+    "doc_18794.txt"
+  ]
+}

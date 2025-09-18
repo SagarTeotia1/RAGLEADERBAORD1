@@ -1,0 +1,10 @@
+{
+  "query": "What is the Wadsworth Atheneum’s significance in the United States?",
+  "response": [
+    "doc_11197.txt",
+    "doc_11201.txt",
+    "doc_11198.txt",
+    "doc_11199.txt",
+    "doc_11200.txt"
+  ]
+}

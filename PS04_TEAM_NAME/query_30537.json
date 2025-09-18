@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of one of Daniel Defoe’s works published in 1726, besides *Robinson Crusoe*?",
+  "response": [
+    "doc_17762.txt",
+    "doc_17767.txt",
+    "doc_17757.txt",
+    "doc_17756.txt",
+    "doc_17754.txt"
+  ]
+}

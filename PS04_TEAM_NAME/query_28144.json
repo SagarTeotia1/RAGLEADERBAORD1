@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did Jerry Cook say God is?",
+  "response": [
+    "doc_16344.txt",
+    "doc_16343.txt",
+    "doc_7533.txt",
+    "doc_20641.txt",
+    "doc_5045.txt"
+  ]
+}

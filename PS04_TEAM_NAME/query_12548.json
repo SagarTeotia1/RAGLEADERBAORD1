@@ -1,0 +1,10 @@
+{
+  "query": "What style of architecture is associated with Frank Lloyd Wright?",
+  "response": [
+    "doc_10093.txt",
+    "doc_10089.txt",
+    "doc_10088.txt",
+    "doc_10091.txt",
+    "doc_10090.txt"
+  ]
+}

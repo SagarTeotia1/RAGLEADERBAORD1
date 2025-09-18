@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred on May 23, 1964, involving a member of the Cumbrian fire service?",
+  "response": [
+    "doc_4784.txt",
+    "doc_16461.txt",
+    "doc_7572.txt",
+    "doc_4775.txt",
+    "doc_9636.txt"
+  ]
+}

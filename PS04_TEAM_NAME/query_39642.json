@@ -1,0 +1,10 @@
+{
+  "query": "What year was Lake Forest, Illinois founded?",
+  "response": [
+    "doc_4507.txt",
+    "doc_10089.txt",
+    "doc_18077.txt",
+    "doc_12814.txt",
+    "doc_3320.txt"
+  ]
+}

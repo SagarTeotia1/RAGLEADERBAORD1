@@ -1,0 +1,10 @@
+{
+  "query": "Who was the manager of Huddersfield Town during the 1976-77 season, and what was the team’s outcome?",
+  "response": [
+    "doc_10886.txt",
+    "doc_10381.txt",
+    "doc_18531.txt",
+    "doc_2703.txt",
+    "doc_3777.txt"
+  ]
+}

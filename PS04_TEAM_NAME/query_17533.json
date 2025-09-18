@@ -1,0 +1,10 @@
+{
+  "query": "What type of toleration was present in France during the revolution?",
+  "response": [
+    "doc_10149.txt",
+    "doc_10148.txt",
+    "doc_10145.txt",
+    "doc_10146.txt",
+    "doc_10147.txt"
+  ]
+}

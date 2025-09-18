@@ -1,0 +1,10 @@
+{
+  "query": "Who played the role of Stark in the political movie?",
+  "response": [
+    "doc_16179.txt",
+    "doc_16180.txt",
+    "doc_16178.txt",
+    "doc_16173.txt",
+    "doc_16177.txt"
+  ]
+}

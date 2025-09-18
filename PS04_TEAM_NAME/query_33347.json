@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of John Steinbeck’s last novel?",
+  "response": [
+    "doc_19428.txt",
+    "doc_20574.txt",
+    "doc_12793.txt",
+    "doc_20575.txt",
+    "doc_19429.txt"
+  ]
+}

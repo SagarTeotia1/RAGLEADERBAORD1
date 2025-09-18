@@ -1,0 +1,10 @@
+{
+  "query": "What is recommended to do with the clock face on a Brighton jewelry item?",
+  "response": [
+    "doc_1713.txt",
+    "doc_1712.txt",
+    "doc_10645.txt",
+    "doc_14109.txt",
+    "doc_18961.txt"
+  ]
+}

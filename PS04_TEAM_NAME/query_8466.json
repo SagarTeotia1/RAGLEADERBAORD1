@@ -1,0 +1,10 @@
+{
+  "query": "What other item related to *Citizen Kane* did Orson Welles reportedly own?",
+  "response": [
+    "doc_4911.txt",
+    "doc_4912.txt",
+    "doc_4926.txt",
+    "doc_4910.txt",
+    "doc_4916.txt"
+  ]
+}

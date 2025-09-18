@@ -1,0 +1,10 @@
+{
+  "query": "How far does the person live from Pagosa Springs?",
+  "response": [
+    "doc_8544.txt",
+    "doc_18538.txt",
+    "doc_16487.txt",
+    "doc_8956.txt",
+    "doc_8957.txt"
+  ]
+}

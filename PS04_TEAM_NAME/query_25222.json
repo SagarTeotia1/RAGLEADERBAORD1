@@ -1,0 +1,10 @@
+{
+  "query": "What role was President Mandela prepared to play?",
+  "response": [
+    "doc_14636.txt",
+    "doc_14637.txt",
+    "doc_21272.txt",
+    "doc_20676.txt",
+    "doc_21275.txt"
+  ]
+}

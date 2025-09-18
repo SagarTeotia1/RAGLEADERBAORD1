@@ -1,0 +1,10 @@
+{
+  "query": "Has Ecuador formally requested to re-join negotiations for a trade agreement?",
+  "response": [
+    "doc_11588.txt",
+    "doc_5874.txt",
+    "doc_11142.txt",
+    "doc_12781.txt",
+    "doc_10789.txt"
+  ]
+}

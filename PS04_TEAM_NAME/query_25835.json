@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the show “Love me Licia” air on Mediaset Italy 1?",
+  "response": [
+    "doc_15007.txt",
+    "doc_21313.txt",
+    "doc_244.txt",
+    "doc_243.txt",
+    "doc_15021.txt"
+  ]
+}

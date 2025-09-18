@@ -1,0 +1,10 @@
+{
+  "query": "What specific information does the Commission need to determine if the reported case qualifies for the museum/monument exemption?",
+  "response": [
+    "doc_10501.txt",
+    "doc_15589.txt",
+    "doc_18290.txt",
+    "doc_11948.txt",
+    "doc_16598.txt"
+  ]
+}

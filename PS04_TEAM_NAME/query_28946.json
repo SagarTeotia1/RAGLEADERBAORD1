@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what color is the center-ice line in Buffalo’s HSBC Arena?",
+  "response": [
+    "doc_16876.txt",
+    "doc_16878.txt",
+    "doc_16877.txt",
+    "doc_16875.txt",
+    "doc_16879.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What geographical feature borders Nepal to the south?",
+  "response": [
+    "doc_2590.txt",
+    "doc_23791.txt",
+    "doc_2594.txt",
+    "doc_8860.txt",
+    "doc_8838.txt"
+  ]
+}

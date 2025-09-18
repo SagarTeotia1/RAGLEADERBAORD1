@@ -1,0 +1,10 @@
+{
+  "query": "What type of item did the ceramic Dalmatians become after the format change?",
+  "response": [
+    "doc_19397.txt",
+    "doc_4675.txt",
+    "doc_11779.txt",
+    "doc_2291.txt",
+    "doc_11076.txt"
+  ]
+}

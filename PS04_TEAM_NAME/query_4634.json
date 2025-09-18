@@ -1,0 +1,10 @@
+{
+  "query": "What was General Hal Moore disqualified from due to?",
+  "response": [
+    "doc_2683.txt",
+    "doc_2682.txt",
+    "doc_2681.txt",
+    "doc_18394.txt",
+    "doc_14757.txt"
+  ]
+}

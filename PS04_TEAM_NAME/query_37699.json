@@ -1,0 +1,10 @@
+{
+  "query": "Which actor was initially considered for a role in *The Bostonians* but was replaced by Mel Gibson?",
+  "response": [
+    "doc_22120.txt",
+    "doc_22109.txt",
+    "doc_22119.txt",
+    "doc_22116.txt",
+    "doc_22108.txt"
+  ]
+}

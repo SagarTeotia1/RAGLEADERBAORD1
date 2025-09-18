@@ -1,0 +1,10 @@
+{
+  "query": "When was the first volume of the comic series \"Shaman calls grapefruit\" published?",
+  "response": [
+    "doc_999.txt",
+    "doc_998.txt",
+    "doc_8227.txt",
+    "doc_16138.txt",
+    "doc_9074.txt"
+  ]
+}

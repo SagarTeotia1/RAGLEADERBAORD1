@@ -1,0 +1,10 @@
+{
+  "query": "What is Sverige primarily known as, according to the Dictionary.com entry?",
+  "response": [
+    "doc_22770.txt",
+    "doc_15502.txt",
+    "doc_22771.txt",
+    "doc_15494.txt",
+    "doc_15497.txt"
+  ]
+}

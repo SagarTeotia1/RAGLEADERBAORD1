@@ -1,0 +1,10 @@
+{
+  "query": "What was Linda Ham’s role within NASA regarding the Space Shuttle Columbia mission STS-107?",
+  "response": [
+    "doc_4163.txt",
+    "doc_23948.txt",
+    "doc_23947.txt",
+    "doc_5704.txt",
+    "doc_4162.txt"
+  ]
+}

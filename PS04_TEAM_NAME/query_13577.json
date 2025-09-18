@@ -1,0 +1,10 @@
+{
+  "query": "What was Ulysses S. Grant’s role in the events leading up to the assassination?",
+  "response": [
+    "doc_7928.txt",
+    "doc_7926.txt",
+    "doc_7931.txt",
+    "doc_7929.txt",
+    "doc_7936.txt"
+  ]
+}

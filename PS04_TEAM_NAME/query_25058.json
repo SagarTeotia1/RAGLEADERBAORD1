@@ -1,0 +1,10 @@
+{
+  "query": "Which symphony did Ludwig van Beethoven dedicate to someone associated with the King of Prussia?",
+  "response": [
+    "doc_14564.txt",
+    "doc_14557.txt",
+    "doc_14556.txt",
+    "doc_14554.txt",
+    "doc_14558.txt"
+  ]
+}

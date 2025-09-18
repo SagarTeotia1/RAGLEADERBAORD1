@@ -1,0 +1,10 @@
+{
+  "query": "Does the passage mention whether the European Commission is considering imposing sanctions on financial institutions?",
+  "response": [
+    "doc_18127.txt",
+    "doc_22799.txt",
+    "doc_18309.txt",
+    "doc_5622.txt",
+    "doc_8698.txt"
+  ]
+}

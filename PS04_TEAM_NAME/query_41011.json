@@ -1,0 +1,10 @@
+{
+  "query": "What is Penelope’s weaving described as in the passage?",
+  "response": [
+    "doc_21607.txt",
+    "doc_11046.txt",
+    "doc_11052.txt",
+    "doc_11054.txt",
+    "doc_1071.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Pete Rose banned from baseball, and what was the reason for the ban?",
+  "response": [
+    "doc_10955.txt",
+    "doc_10954.txt",
+    "doc_10956.txt",
+    "doc_10960.txt",
+    "doc_10958.txt"
+  ]
+}

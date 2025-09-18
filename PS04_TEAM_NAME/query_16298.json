@@ -1,0 +1,10 @@
+{
+  "query": "For whom had Harry previously made several records?",
+  "response": [
+    "doc_9462.txt",
+    "doc_9471.txt",
+    "doc_9457.txt",
+    "doc_9468.txt",
+    "doc_9469.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What EU aviation security regulations were introduced on 6 November last?",
+  "response": [
+    "doc_14894.txt",
+    "doc_584.txt",
+    "doc_5636.txt",
+    "doc_5616.txt",
+    "doc_5617.txt"
+  ]
+}

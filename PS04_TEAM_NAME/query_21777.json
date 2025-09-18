@@ -1,0 +1,10 @@
+{
+  "query": "Which ancient goddesses, besides Isis, are mentioned as being associated with the title “Queen of Heaven”?",
+  "response": [
+    "doc_12550.txt",
+    "doc_12551.txt",
+    "doc_12553.txt",
+    "doc_12552.txt",
+    "doc_12566.txt"
+  ]
+}

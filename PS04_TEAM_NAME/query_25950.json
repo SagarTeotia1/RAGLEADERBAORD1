@@ -1,0 +1,10 @@
+{
+  "query": "The Parkrun South Africa article mentions how many years parkrun has been in South Africa, and how many events Delta parkrun has held.",
+  "response": [
+    "doc_21272.txt",
+    "doc_21281.txt",
+    "doc_21277.txt",
+    "doc_21279.txt",
+    "doc_21275.txt"
+  ]
+}

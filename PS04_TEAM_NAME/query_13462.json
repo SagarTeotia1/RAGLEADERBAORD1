@@ -1,0 +1,10 @@
+{
+  "query": "Which Council Directive does the infringement procedure relate to?",
+  "response": [
+    "doc_16441.txt",
+    "doc_8398.txt",
+    "doc_7873.txt",
+    "doc_18984.txt",
+    "doc_3008.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who directed the films “Sympathy for Mr. Vengeance,” “Oldboy,” and “Lady Vengeance”?",
+  "response": [
+    "doc_9646.txt",
+    "doc_9645.txt",
+    "doc_7546.txt",
+    "doc_1561.txt",
+    "doc_16055.txt"
+  ]
+}

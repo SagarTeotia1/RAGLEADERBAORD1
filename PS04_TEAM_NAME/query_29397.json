@@ -1,0 +1,10 @@
+{
+  "query": "In 2006, why did John Bolton resign as U.S. ambassador to the United Nations?",
+  "response": [
+    "doc_15234.txt",
+    "doc_22758.txt",
+    "doc_17115.txt",
+    "doc_22759.txt",
+    "doc_22755.txt"
+  ]
+}

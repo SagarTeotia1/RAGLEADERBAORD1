@@ -1,0 +1,10 @@
+{
+  "query": "What event did André the Giant successfully defend his title against?",
+  "response": [
+    "doc_7234.txt",
+    "doc_7237.txt",
+    "doc_7233.txt",
+    "doc_7236.txt",
+    "doc_7232.txt"
+  ]
+}

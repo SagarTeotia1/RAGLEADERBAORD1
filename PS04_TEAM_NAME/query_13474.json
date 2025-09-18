@@ -1,0 +1,10 @@
+{
+  "query": "Which actor won the Olivier Award for Best Actor in 2014 for his role as Iago?",
+  "response": [
+    "doc_7878.txt",
+    "doc_15706.txt",
+    "doc_19427.txt",
+    "doc_7877.txt",
+    "doc_19432.txt"
+  ]
+}

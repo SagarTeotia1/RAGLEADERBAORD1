@@ -1,0 +1,10 @@
+{
+  "query": "What two United Nations Security Council resolutions are cited as being relevant to finding a solution to the Israeli-Palestinian conflict?",
+  "response": [
+    "doc_4825.txt",
+    "doc_5824.txt",
+    "doc_16748.txt",
+    "doc_22719.txt",
+    "doc_1987.txt"
+  ]
+}

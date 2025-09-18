@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Beethoven doing in 1802?",
+  "response": [
+    "doc_19937.txt",
+    "doc_19935.txt",
+    "doc_14557.txt",
+    "doc_19938.txt",
+    "doc_14555.txt"
+  ]
+}

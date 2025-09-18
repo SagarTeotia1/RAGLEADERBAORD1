@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is a potential negative consequence of riding the brakes in “D” while descending?",
+  "response": [
+    "doc_10481.txt",
+    "doc_10476.txt",
+    "doc_10486.txt",
+    "doc_10480.txt",
+    "doc_10483.txt"
+  ]
+}

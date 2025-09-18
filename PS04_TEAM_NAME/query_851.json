@@ -1,0 +1,10 @@
+{
+  "query": "Which television series featured Jason Alexander and Jerry Seinfeld?",
+  "response": [
+    "doc_22894.txt",
+    "doc_4464.txt",
+    "doc_4459.txt",
+    "doc_479.txt",
+    "doc_4473.txt"
+  ]
+}

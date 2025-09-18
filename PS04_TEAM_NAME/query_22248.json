@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Ringo Starr sing “They’re gonna put me in the movies”?",
+  "response": [
+    "doc_12826.txt",
+    "doc_12827.txt",
+    "doc_19992.txt",
+    "doc_908.txt",
+    "doc_5568.txt"
+  ]
+}

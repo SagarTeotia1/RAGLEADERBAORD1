@@ -1,0 +1,10 @@
+{
+  "query": "What international bodies have issued statements regarding the human rights situation in Syria, as mentioned in the passage?",
+  "response": [
+    "doc_15257.txt",
+    "doc_15258.txt",
+    "doc_987.txt",
+    "doc_15262.txt",
+    "doc_15263.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission doing regarding the EU Strategy for the Danube Region?",
+  "response": [
+    "doc_6294.txt",
+    "doc_1506.txt",
+    "doc_5124.txt",
+    "doc_2148.txt",
+    "doc_170.txt"
+  ]
+}

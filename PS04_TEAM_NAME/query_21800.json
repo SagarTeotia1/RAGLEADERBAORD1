@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, what Roman writer identified Isis with Cybele?",
+  "response": [
+    "doc_12559.txt",
+    "doc_12557.txt",
+    "doc_12551.txt",
+    "doc_12556.txt",
+    "doc_12552.txt"
+  ]
+}

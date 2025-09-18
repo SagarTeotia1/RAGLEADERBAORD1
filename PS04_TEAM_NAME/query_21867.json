@@ -1,0 +1,10 @@
+{
+  "query": "In what location is the \"Honey Scape\" Landscape Pavilion situated?",
+  "response": [
+    "doc_3614.txt",
+    "doc_22433.txt",
+    "doc_22434.txt",
+    "doc_22431.txt",
+    "doc_3615.txt"
+  ]
+}

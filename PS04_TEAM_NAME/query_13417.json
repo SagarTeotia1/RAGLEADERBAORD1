@@ -1,0 +1,10 @@
+{
+  "query": "What was the date on which Parliament previously decided to uphold Jean-Claude Marchiani’s immunity?",
+  "response": [
+    "doc_7848.txt",
+    "doc_20103.txt",
+    "doc_20108.txt",
+    "doc_8362.txt",
+    "doc_20105.txt"
+  ]
+}

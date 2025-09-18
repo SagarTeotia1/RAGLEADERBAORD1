@@ -1,0 +1,10 @@
+{
+  "query": "What types of meat were regularly included in Louisiana breakfasts according to the passage?",
+  "response": [
+    "doc_8921.txt",
+    "doc_8926.txt",
+    "doc_8923.txt",
+    "doc_8924.txt",
+    "doc_8920.txt"
+  ]
+}

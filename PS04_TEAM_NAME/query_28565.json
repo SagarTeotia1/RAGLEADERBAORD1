@@ -1,0 +1,10 @@
+{
+  "query": "In what year did events related to conscription and the Chamber of Deputies occur?",
+  "response": [
+    "doc_16648.txt",
+    "doc_16651.txt",
+    "doc_16647.txt",
+    "doc_10145.txt",
+    "doc_21276.txt"
+  ]
+}

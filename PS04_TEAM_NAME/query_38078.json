@@ -1,0 +1,10 @@
+{
+  "query": "Where did the Woodroffe High School production of *Into the Woods* take place?",
+  "response": [
+    "doc_22324.txt",
+    "doc_22320.txt",
+    "doc_22323.txt",
+    "doc_22315.txt",
+    "doc_22317.txt"
+  ]
+}

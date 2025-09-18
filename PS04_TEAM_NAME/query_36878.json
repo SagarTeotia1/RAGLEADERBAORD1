@@ -1,0 +1,10 @@
+{
+  "query": "Which actors star together in *The Big Sleep*?",
+  "response": [
+    "doc_21530.txt",
+    "doc_21536.txt",
+    "doc_21532.txt",
+    "doc_21531.txt",
+    "doc_21529.txt"
+  ]
+}

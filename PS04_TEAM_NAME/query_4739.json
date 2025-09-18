@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a concern for scientists regarding the Gulf of Mexico oil spill?",
+  "response": [
+    "doc_2752.txt",
+    "doc_2750.txt",
+    "doc_2749.txt",
+    "doc_2742.txt",
+    "doc_7278.txt"
+  ]
+}

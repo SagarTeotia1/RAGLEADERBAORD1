@@ -1,0 +1,10 @@
+{
+  "query": "Which song was Captain & Tennille's second chart-topping hit in the U.S.?",
+  "response": [
+    "doc_20559.txt",
+    "doc_20558.txt",
+    "doc_20561.txt",
+    "doc_20565.txt",
+    "doc_20566.txt"
+  ]
+}

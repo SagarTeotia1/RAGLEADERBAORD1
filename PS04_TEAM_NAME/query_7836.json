@@ -1,0 +1,10 @@
+{
+  "query": "What specific painting by Hieronymus Bosch is mentioned as being in the Thyssen-Bornemisza museum?",
+  "response": [
+    "doc_4558.txt",
+    "doc_4554.txt",
+    "doc_4565.txt",
+    "doc_4555.txt",
+    "doc_4564.txt"
+  ]
+}

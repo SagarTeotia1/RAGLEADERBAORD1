@@ -1,0 +1,10 @@
+{
+  "query": "How many rooms does the Tudor mansion at Knole have?",
+  "response": [
+    "doc_3624.txt",
+    "doc_3616.txt",
+    "doc_3615.txt",
+    "doc_3618.txt",
+    "doc_3617.txt"
+  ]
+}

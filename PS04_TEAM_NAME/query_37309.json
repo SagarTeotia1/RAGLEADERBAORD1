@@ -1,0 +1,10 @@
+{
+  "query": "How long does it take for sunlight to reach the Earth’s surface?",
+  "response": [
+    "doc_21845.txt",
+    "doc_12688.txt",
+    "doc_21833.txt",
+    "doc_21837.txt",
+    "doc_12690.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Theodore Engberg’s profession?",
+  "response": [
+    "doc_19550.txt",
+    "doc_16674.txt",
+    "doc_19549.txt",
+    "doc_12674.txt",
+    "doc_22080.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "During which time of year does the museum in Milan host the Festival di Morgana?",
+  "response": [
+    "doc_20251.txt",
+    "doc_20249.txt",
+    "doc_20240.txt",
+    "doc_20244.txt",
+    "doc_20239.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which actress played Meredith in the 1973 PBS production of “Steambath”?",
+  "response": [
+    "doc_6878.txt",
+    "doc_18824.txt",
+    "doc_6882.txt",
+    "doc_18827.txt",
+    "doc_18825.txt"
+  ]
+}

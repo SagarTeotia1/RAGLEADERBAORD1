@@ -1,0 +1,10 @@
+{
+  "query": "Where did Angela Merkel grow up?",
+  "response": [
+    "doc_23825.txt",
+    "doc_21736.txt",
+    "doc_3335.txt",
+    "doc_23824.txt",
+    "doc_3334.txt"
+  ]
+}

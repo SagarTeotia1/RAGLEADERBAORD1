@@ -1,0 +1,10 @@
+{
+  "query": "Is Sir Lancelot one of the knights of the round table?",
+  "response": [
+    "doc_1835.txt",
+    "doc_1841.txt",
+    "doc_1846.txt",
+    "doc_1848.txt",
+    "doc_1849.txt"
+  ]
+}

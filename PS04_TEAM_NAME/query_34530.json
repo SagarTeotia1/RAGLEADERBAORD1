@@ -1,0 +1,10 @@
+{
+  "query": "What football teams were mentioned as having a player who played for the Los Angeles Kings’ 1993 Stanley Cup runner-up team?",
+  "response": [
+    "doc_20063.txt",
+    "doc_20067.txt",
+    "doc_20064.txt",
+    "doc_1994.txt",
+    "doc_1995.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What organizations are referenced in the text that cover topics related to violence in Juarez, Mexico?",
+  "response": [
+    "doc_21177.txt",
+    "doc_21178.txt",
+    "doc_21184.txt",
+    "doc_21176.txt",
+    "doc_21175.txt"
+  ]
+}

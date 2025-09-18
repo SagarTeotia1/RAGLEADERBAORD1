@@ -1,0 +1,10 @@
+{
+  "query": "What year is generally cited as the birth year of Buddha, based on scholarly consensus presented in the documents?",
+  "response": [
+    "doc_1193.txt",
+    "doc_1192.txt",
+    "doc_1195.txt",
+    "doc_1199.txt",
+    "doc_1203.txt"
+  ]
+}

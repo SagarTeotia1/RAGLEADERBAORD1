@@ -1,0 +1,10 @@
+{
+  "query": "According to the second URL, what is the alternative title of the movie “An Innocent Heart”?",
+  "response": [
+    "doc_11144.txt",
+    "doc_8486.txt",
+    "doc_8482.txt",
+    "doc_8483.txt",
+    "doc_23573.txt"
+  ]
+}

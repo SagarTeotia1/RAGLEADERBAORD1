@@ -1,0 +1,10 @@
+{
+  "query": "In what year was *The Teahouse of the August Moon* first performed?",
+  "response": [
+    "doc_8807.txt",
+    "doc_8805.txt",
+    "doc_8812.txt",
+    "doc_8808.txt",
+    "doc_8809.txt"
+  ]
+}

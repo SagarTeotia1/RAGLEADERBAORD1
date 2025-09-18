@@ -1,0 +1,10 @@
+{
+  "query": "What was General Grant and his wife scheduled to do this evening?",
+  "response": [
+    "doc_7928.txt",
+    "doc_7931.txt",
+    "doc_7924.txt",
+    "doc_7929.txt",
+    "doc_7926.txt"
+  ]
+}

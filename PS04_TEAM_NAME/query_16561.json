@@ -1,0 +1,10 @@
+{
+  "query": "What evidence suggests a connection between fossils found in Africa and South America, and those located in the Aleutian Islands?",
+  "response": [
+    "doc_9612.txt",
+    "doc_9614.txt",
+    "doc_9613.txt",
+    "doc_9608.txt",
+    "doc_9619.txt"
+  ]
+}

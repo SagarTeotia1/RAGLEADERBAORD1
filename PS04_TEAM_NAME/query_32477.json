@@ -1,0 +1,10 @@
+{
+  "query": "What genres does the Texas musician incorporate into his recordings?",
+  "response": [
+    "doc_18947.txt",
+    "doc_21409.txt",
+    "doc_22805.txt",
+    "doc_23303.txt",
+    "doc_9697.txt"
+  ]
+}

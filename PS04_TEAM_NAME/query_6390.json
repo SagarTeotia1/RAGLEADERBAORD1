@@ -1,0 +1,10 @@
+{
+  "query": "What is one specific provision within the e-privacy Directive that prohibits certain types of communication?",
+  "response": [
+    "doc_183.txt",
+    "doc_23887.txt",
+    "doc_182.txt",
+    "doc_3701.txt",
+    "doc_3702.txt"
+  ]
+}

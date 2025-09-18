@@ -1,0 +1,10 @@
+{
+  "query": "Where is wheat primarily grown in China?",
+  "response": [
+    "doc_9289.txt",
+    "doc_9290.txt",
+    "doc_9281.txt",
+    "doc_9283.txt",
+    "doc_9279.txt"
+  ]
+}

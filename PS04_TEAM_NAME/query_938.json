@@ -1,0 +1,10 @@
+{
+  "query": "What middle name did Carver give himself?",
+  "response": [
+    "doc_528.txt",
+    "doc_522.txt",
+    "doc_527.txt",
+    "doc_521.txt",
+    "doc_520.txt"
+  ]
+}

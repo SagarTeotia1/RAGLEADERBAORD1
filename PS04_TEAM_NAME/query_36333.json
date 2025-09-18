@@ -1,0 +1,10 @@
+{
+  "query": "How many inhabitants does Mexico have per car, according to the McGraw-Hill eBook Library?",
+  "response": [
+    "doc_21180.txt",
+    "doc_551.txt",
+    "doc_539.txt",
+    "doc_540.txt",
+    "doc_543.txt"
+  ]
+}

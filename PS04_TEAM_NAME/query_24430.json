@@ -1,0 +1,10 @@
+{
+  "query": "What is Salieri considered a pivotal figure in the development of?",
+  "response": [
+    "doc_14189.txt",
+    "doc_14184.txt",
+    "doc_14187.txt",
+    "doc_14183.txt",
+    "doc_14182.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where do most residents of Tumen purchase their food?",
+  "response": [
+    "doc_15004.txt",
+    "doc_19522.txt",
+    "doc_67.txt",
+    "doc_5800.txt",
+    "doc_5799.txt"
+  ]
+}

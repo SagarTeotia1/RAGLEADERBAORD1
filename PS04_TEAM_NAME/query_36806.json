@@ -1,0 +1,10 @@
+{
+  "query": "Where did King Henry VIII send Hans Holbein the Younger to commission a portrait of Anne of Cleves?",
+  "response": [
+    "doc_21503.txt",
+    "doc_21505.txt",
+    "doc_21516.txt",
+    "doc_21501.txt",
+    "doc_21515.txt"
+  ]
+}

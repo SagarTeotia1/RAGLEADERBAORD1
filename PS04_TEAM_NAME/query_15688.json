@@ -1,0 +1,10 @@
+{
+  "query": "Which university defeated Harvard in an eight-oared race in 1852?",
+  "response": [
+    "doc_19377.txt",
+    "doc_19366.txt",
+    "doc_19363.txt",
+    "doc_5316.txt",
+    "doc_19359.txt"
+  ]
+}

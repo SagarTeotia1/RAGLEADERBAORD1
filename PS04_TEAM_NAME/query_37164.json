@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was Willy Brandt attempting to achieve through his political reforms?",
+  "response": [
+    "doc_21744.txt",
+    "doc_21742.txt",
+    "doc_21739.txt",
+    "doc_21745.txt",
+    "doc_21729.txt"
+  ]
+}

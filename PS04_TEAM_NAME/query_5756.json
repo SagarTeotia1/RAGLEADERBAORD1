@@ -1,0 +1,10 @@
+{
+  "query": "Which song by Kelly Clarkson features an experimental piano bridge based on Wolfgang Amadeus Mozart’s works?",
+  "response": [
+    "doc_3338.txt",
+    "doc_5371.txt",
+    "doc_7536.txt",
+    "doc_17802.txt",
+    "doc_19617.txt"
+  ]
+}

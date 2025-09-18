@@ -1,0 +1,10 @@
+{
+  "query": "What lyric from “Let’s Dance” does the article on AXS.com highlight as a favorite of David Bowie?",
+  "response": [
+    "doc_15060.txt",
+    "doc_15061.txt",
+    "doc_15064.txt",
+    "doc_15062.txt",
+    "doc_15067.txt"
+  ]
+}

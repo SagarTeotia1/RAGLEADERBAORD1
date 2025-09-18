@@ -1,0 +1,10 @@
+{
+  "query": "What role did Ethan Allen and Benedict Arnold play in the capture of Fort Ticonderoga?",
+  "response": [
+    "doc_4302.txt",
+    "doc_4313.txt",
+    "doc_4301.txt",
+    "doc_4305.txt",
+    "doc_4300.txt"
+  ]
+}

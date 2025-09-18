@@ -1,0 +1,10 @@
+{
+  "query": "What was Miss Kitty’s profession at the beginning of the *Gunsmoke* series?",
+  "response": [
+    "doc_22684.txt",
+    "doc_22680.txt",
+    "doc_22681.txt",
+    "doc_22682.txt",
+    "doc_22683.txt"
+  ]
+}

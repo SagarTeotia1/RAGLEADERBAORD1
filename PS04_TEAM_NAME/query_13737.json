@@ -1,0 +1,10 @@
+{
+  "query": "When was the album “Bridge over Troubled Water” released?",
+  "response": [
+    "doc_5568.txt",
+    "doc_3486.txt",
+    "doc_12024.txt",
+    "doc_8006.txt",
+    "doc_11428.txt"
+  ]
+}

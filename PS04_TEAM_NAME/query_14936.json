@@ -1,0 +1,10 @@
+{
+  "query": "Who chaired the Economic and Monetary Affairs Committee meeting?",
+  "response": [
+    "doc_13307.txt",
+    "doc_20669.txt",
+    "doc_1145.txt",
+    "doc_23677.txt",
+    "doc_7950.txt"
+  ]
+}

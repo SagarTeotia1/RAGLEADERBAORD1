@@ -1,0 +1,10 @@
+{
+  "query": "What is mentioned in the passage regarding Jack Frost and the weather?",
+  "response": [
+    "doc_700.txt",
+    "doc_702.txt",
+    "doc_703.txt",
+    "doc_699.txt",
+    "doc_698.txt"
+  ]
+}

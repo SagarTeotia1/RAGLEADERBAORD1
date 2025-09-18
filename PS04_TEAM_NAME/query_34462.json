@@ -1,0 +1,10 @@
+{
+  "query": "What songs were included on Pearl Jam’s debut album, *Ten*?",
+  "response": [
+    "doc_20043.txt",
+    "doc_20047.txt",
+    "doc_20042.txt",
+    "doc_20041.txt",
+    "doc_20044.txt"
+  ]
+}

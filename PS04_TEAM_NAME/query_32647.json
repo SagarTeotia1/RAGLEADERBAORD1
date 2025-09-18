@@ -1,0 +1,10 @@
+{
+  "query": "What type of comedy album did Mr. Benny create?",
+  "response": [
+    "doc_3742.txt",
+    "doc_9459.txt",
+    "doc_7551.txt",
+    "doc_14831.txt",
+    "doc_3741.txt"
+  ]
+}

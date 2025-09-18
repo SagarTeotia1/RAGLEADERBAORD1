@@ -1,0 +1,10 @@
+{
+  "query": "What instrument did Meryl Streep play in the film *One True Thing*?",
+  "response": [
+    "doc_19012.txt",
+    "doc_20924.txt",
+    "doc_20929.txt",
+    "doc_20927.txt",
+    "doc_20928.txt"
+  ]
+}

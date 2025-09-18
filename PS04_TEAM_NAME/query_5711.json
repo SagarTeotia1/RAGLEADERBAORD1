@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the total EU budget does the translation and interpretation service represent?",
+  "response": [
+    "doc_3316.txt",
+    "doc_10306.txt",
+    "doc_8814.txt",
+    "doc_22190.txt",
+    "doc_8793.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What honor did Rusty Russell receive in 1990?",
+  "response": [
+    "doc_10357.txt",
+    "doc_22646.txt",
+    "doc_15808.txt",
+    "doc_23291.txt",
+    "doc_4026.txt"
+  ]
+}

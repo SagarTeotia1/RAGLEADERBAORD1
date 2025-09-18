@@ -1,0 +1,10 @@
+{
+  "query": "For which television film was the actress nominated for a Golden Globe Award?",
+  "response": [
+    "doc_20928.txt",
+    "doc_20925.txt",
+    "doc_20927.txt",
+    "doc_20924.txt",
+    "doc_20926.txt"
+  ]
+}

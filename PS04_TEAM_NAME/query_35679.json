@@ -1,0 +1,10 @@
+{
+  "query": "According to Recital 8, what is required for the implementation of this Regulation?",
+  "response": [
+    "doc_20832.txt",
+    "doc_20812.txt",
+    "doc_14226.txt",
+    "doc_9874.txt",
+    "doc_20775.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Jack Rains’s personal stance on a lottery game, as reported in The Kerrville Times from Kerrville, Texas?",
+  "response": [
+    "doc_8073.txt",
+    "doc_8074.txt",
+    "doc_8075.txt",
+    "doc_8076.txt",
+    "doc_19886.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to several of the links, what action is someone intending to take regarding the Declaration of Independence?",
+  "response": [
+    "doc_19850.txt",
+    "doc_19854.txt",
+    "doc_19844.txt",
+    "doc_19849.txt",
+    "doc_19848.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what were the box office numbers for “Avatar” and “Titanic”?",
+  "response": [
+    "doc_8478.txt",
+    "doc_4996.txt",
+    "doc_8482.txt",
+    "doc_8476.txt",
+    "doc_8477.txt"
+  ]
+}

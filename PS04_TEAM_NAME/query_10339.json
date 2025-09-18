@@ -1,0 +1,10 @@
+{
+  "query": "Which indigenous peoples inhabit St. Lawrence Island?",
+  "response": [
+    "doc_5989.txt",
+    "doc_6001.txt",
+    "doc_5988.txt",
+    "doc_5990.txt",
+    "doc_6000.txt"
+  ]
+}

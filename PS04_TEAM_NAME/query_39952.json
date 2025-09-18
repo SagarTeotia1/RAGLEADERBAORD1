@@ -1,0 +1,10 @@
+{
+  "query": "What is the Tamiami Canal’s general direction of flow?",
+  "response": [
+    "doc_15796.txt",
+    "doc_15793.txt",
+    "doc_15792.txt",
+    "doc_1641.txt",
+    "doc_1640.txt"
+  ]
+}

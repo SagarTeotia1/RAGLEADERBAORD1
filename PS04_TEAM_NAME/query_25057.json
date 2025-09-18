@@ -1,0 +1,10 @@
+{
+  "query": "When did Frederick William III become King of Prussia?",
+  "response": [
+    "doc_14558.txt",
+    "doc_14557.txt",
+    "doc_14564.txt",
+    "doc_14556.txt",
+    "doc_14562.txt"
+  ]
+}

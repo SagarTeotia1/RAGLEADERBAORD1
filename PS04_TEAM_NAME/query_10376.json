@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, how many fairies are invited to the ceremony in *The Sleeping Beauty*?",
+  "response": [
+    "doc_6016.txt",
+    "doc_6014.txt",
+    "doc_6018.txt",
+    "doc_6022.txt",
+    "doc_6015.txt"
+  ]
+}

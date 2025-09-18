@@ -1,0 +1,10 @@
+{
+  "query": "What products are associated with both Nickelodeon and the character Spongebob Squarepants, according to the provided links?",
+  "response": [
+    "doc_20437.txt",
+    "doc_20438.txt",
+    "doc_20443.txt",
+    "doc_20436.txt",
+    "doc_20446.txt"
+  ]
+}

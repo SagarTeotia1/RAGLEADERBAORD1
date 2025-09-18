@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was a key characteristic of Bobby Darin’s songs?",
+  "response": [
+    "doc_17784.txt",
+    "doc_17789.txt",
+    "doc_17797.txt",
+    "doc_17785.txt",
+    "doc_17798.txt"
+  ]
+}

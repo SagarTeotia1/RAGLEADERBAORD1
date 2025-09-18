@@ -1,0 +1,10 @@
+{
+  "query": "What resolutions did the European Parliament adopt regarding the interception of bank transfer data in 2006 and 2007?",
+  "response": [
+    "doc_14344.txt",
+    "doc_17627.txt",
+    "doc_16294.txt",
+    "doc_15737.txt",
+    "doc_23887.txt"
+  ]
+}

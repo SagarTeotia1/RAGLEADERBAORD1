@@ -1,0 +1,10 @@
+{
+  "query": "What organization is responsible for hosting the Nike Basketball 3ON3 Tournament in Los Angeles?",
+  "response": [
+    "doc_10517.txt",
+    "doc_8062.txt",
+    "doc_10511.txt",
+    "doc_8056.txt",
+    "doc_10516.txt"
+  ]
+}

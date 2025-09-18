@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Faulkner like to pose for photographs?",
+  "response": [
+    "doc_5168.txt",
+    "doc_5772.txt",
+    "doc_3031.txt",
+    "doc_962.txt",
+    "doc_3028.txt"
+  ]
+}

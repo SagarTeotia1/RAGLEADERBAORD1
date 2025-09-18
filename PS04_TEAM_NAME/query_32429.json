@@ -1,0 +1,10 @@
+{
+  "query": "Where is Panther Mountain located?",
+  "response": [
+    "doc_18131.txt",
+    "doc_18552.txt",
+    "doc_18142.txt",
+    "doc_4068.txt",
+    "doc_18542.txt"
+  ]
+}

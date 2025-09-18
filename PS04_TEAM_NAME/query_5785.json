@@ -1,0 +1,10 @@
+{
+  "query": "What is Raven worried about in the episode \"That's So Raven\"?",
+  "response": [
+    "doc_3342.txt",
+    "doc_3350.txt",
+    "doc_3346.txt",
+    "doc_3352.txt",
+    "doc_3358.txt"
+  ]
+}

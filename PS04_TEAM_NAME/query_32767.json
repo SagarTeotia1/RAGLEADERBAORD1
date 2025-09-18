@@ -1,0 +1,10 @@
+{
+  "query": "What is Timothy Hutton’s profession, according to the Wikipedia article about him?",
+  "response": [
+    "doc_19096.txt",
+    "doc_19097.txt",
+    "doc_19102.txt",
+    "doc_19095.txt",
+    "doc_8994.txt"
+  ]
+}

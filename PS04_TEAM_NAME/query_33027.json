@@ -1,0 +1,10 @@
+{
+  "query": "Which regions did Zheng He’s fleet visit during its voyages?",
+  "response": [
+    "doc_19233.txt",
+    "doc_19232.txt",
+    "doc_19234.txt",
+    "doc_19235.txt",
+    "doc_19238.txt"
+  ]
+}

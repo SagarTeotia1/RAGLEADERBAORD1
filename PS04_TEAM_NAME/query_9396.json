@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what architectural elements were used in ancient Egyptian complexes like pyramids?",
+  "response": [
+    "doc_5430.txt",
+    "doc_5427.txt",
+    "doc_23073.txt",
+    "doc_18487.txt",
+    "doc_5425.txt"
+  ]
+}

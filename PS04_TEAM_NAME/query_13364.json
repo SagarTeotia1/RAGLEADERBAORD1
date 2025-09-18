@@ -1,0 +1,10 @@
+{
+  "query": "Which TV show did Jeff Smith recommend a garlic press on?",
+  "response": [
+    "doc_7821.txt",
+    "doc_7825.txt",
+    "doc_7826.txt",
+    "doc_7831.txt",
+    "doc_7822.txt"
+  ]
+}

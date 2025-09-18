@@ -1,0 +1,10 @@
+{
+  "query": "What was Beaux’s sister’s profession?",
+  "response": [
+    "doc_19547.txt",
+    "doc_19546.txt",
+    "doc_4650.txt",
+    "doc_4647.txt",
+    "doc_4643.txt"
+  ]
+}

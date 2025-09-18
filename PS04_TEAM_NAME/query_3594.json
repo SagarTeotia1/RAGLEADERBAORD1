@@ -1,0 +1,10 @@
+{
+  "query": "What designation did Alcatraz Island receive in 1986?",
+  "response": [
+    "doc_2121.txt",
+    "doc_16681.txt",
+    "doc_16695.txt",
+    "doc_16691.txt",
+    "doc_16686.txt"
+  ]
+}

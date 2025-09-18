@@ -1,0 +1,10 @@
+{
+  "query": "Who owns the Portland Trail Blazers, and what is the nickname associated with the team?",
+  "response": [
+    "doc_18335.txt",
+    "doc_10517.txt",
+    "doc_8062.txt",
+    "doc_6780.txt",
+    "doc_10519.txt"
+  ]
+}

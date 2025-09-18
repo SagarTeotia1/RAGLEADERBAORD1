@@ -1,0 +1,10 @@
+{
+  "query": "What words are related to “California”?",
+  "response": [
+    "doc_12855.txt",
+    "doc_3153.txt",
+    "doc_19676.txt",
+    "doc_3147.txt",
+    "doc_19675.txt"
+  ]
+}

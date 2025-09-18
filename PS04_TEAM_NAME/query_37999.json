@@ -1,0 +1,10 @@
+{
+  "query": "When did Greg pass away according to the Crescent Tide obituary?",
+  "response": [
+    "doc_22282.txt",
+    "doc_22294.txt",
+    "doc_22288.txt",
+    "doc_20069.txt",
+    "doc_22293.txt"
+  ]
+}

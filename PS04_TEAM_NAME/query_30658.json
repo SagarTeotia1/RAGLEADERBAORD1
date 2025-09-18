@@ -1,0 +1,10 @@
+{
+  "query": "What is Michael Crichton known for, besides being an author?",
+  "response": [
+    "doc_8319.txt",
+    "doc_8320.txt",
+    "doc_17842.txt",
+    "doc_8318.txt",
+    "doc_17850.txt"
+  ]
+}

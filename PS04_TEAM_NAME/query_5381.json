@@ -1,0 +1,10 @@
+{
+  "query": "What type of lettuce is described as “Dolly”?",
+  "response": [
+    "doc_3137.txt",
+    "doc_9720.txt",
+    "doc_9717.txt",
+    "doc_9730.txt",
+    "doc_9713.txt"
+  ]
+}

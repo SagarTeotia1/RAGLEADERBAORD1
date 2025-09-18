@@ -1,0 +1,10 @@
+{
+  "query": "What was Suzanne assigning a class of high school students to do?",
+  "response": [
+    "doc_5067.txt",
+    "doc_19491.txt",
+    "doc_22283.txt",
+    "doc_22099.txt",
+    "doc_22098.txt"
+  ]
+}

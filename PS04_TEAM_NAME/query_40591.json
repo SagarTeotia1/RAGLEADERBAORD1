@@ -1,0 +1,10 @@
+{
+  "query": "What was Marie de’ Medici’s relationship to Henry IV of France?",
+  "response": [
+    "doc_23746.txt",
+    "doc_23747.txt",
+    "doc_23760.txt",
+    "doc_23748.txt",
+    "doc_23754.txt"
+  ]
+}

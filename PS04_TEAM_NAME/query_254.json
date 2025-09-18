@@ -1,0 +1,10 @@
+{
+  "query": "When did Union Graduate College merge into Clarkson University?",
+  "response": [
+    "doc_134.txt",
+    "doc_9024.txt",
+    "doc_8981.txt",
+    "doc_8990.txt",
+    "doc_10309.txt"
+  ]
+}

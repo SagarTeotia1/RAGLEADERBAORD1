@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what historical event was labeled as the Boston Massacre?",
+  "response": [
+    "doc_11210.txt",
+    "doc_12368.txt",
+    "doc_11209.txt",
+    "doc_11212.txt",
+    "doc_4303.txt"
+  ]
+}

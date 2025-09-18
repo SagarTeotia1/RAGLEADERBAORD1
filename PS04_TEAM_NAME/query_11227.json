@@ -1,0 +1,10 @@
+{
+  "query": "What system of thought did the person in Paris believe in?",
+  "response": [
+    "doc_14621.txt",
+    "doc_4045.txt",
+    "doc_14620.txt",
+    "doc_15529.txt",
+    "doc_20263.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What legislative procedure was used for this European Parliament resolution?",
+  "response": [
+    "doc_15419.txt",
+    "doc_19820.txt",
+    "doc_1677.txt",
+    "doc_11101.txt",
+    "doc_16744.txt"
+  ]
+}

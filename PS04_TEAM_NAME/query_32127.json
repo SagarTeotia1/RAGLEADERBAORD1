@@ -1,0 +1,10 @@
+{
+  "query": "What is the market share of Volaris within the Mexican domestic airline market?",
+  "response": [
+    "doc_18728.txt",
+    "doc_10220.txt",
+    "doc_18729.txt",
+    "doc_21181.txt",
+    "doc_21180.txt"
+  ]
+}

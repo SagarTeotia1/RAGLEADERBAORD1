@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided snippets, what was one of Jarman’s interests explored in “part one of the season”?",
+  "response": [
+    "doc_6563.txt",
+    "doc_14667.txt",
+    "doc_1525.txt",
+    "doc_21615.txt",
+    "doc_4266.txt"
+  ]
+}

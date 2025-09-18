@@ -1,0 +1,10 @@
+{
+  "query": "What type of dog was described in Emily Dickinson’s letters, and what was its size?",
+  "response": [
+    "doc_17018.txt",
+    "doc_5509.txt",
+    "doc_17019.txt",
+    "doc_4127.txt",
+    "doc_5513.txt"
+  ]
+}

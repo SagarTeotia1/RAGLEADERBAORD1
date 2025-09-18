@@ -1,0 +1,10 @@
+{
+  "query": "What record did Ohio hold according to the provided links?",
+  "response": [
+    "doc_19366.txt",
+    "doc_19359.txt",
+    "doc_24251.txt",
+    "doc_24239.txt",
+    "doc_19368.txt"
+  ]
+}

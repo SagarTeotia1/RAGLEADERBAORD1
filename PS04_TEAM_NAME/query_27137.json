@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was Bill Clinton’s campaign’s mantra in 1992?",
+  "response": [
+    "doc_15747.txt",
+    "doc_15750.txt",
+    "doc_15751.txt",
+    "doc_15748.txt",
+    "doc_15746.txt"
+  ]
+}

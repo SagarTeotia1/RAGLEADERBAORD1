@@ -1,0 +1,10 @@
+{
+  "query": "What geographical feature is described as “shimmering Painted Desert” in relation to the Grand Canyon?",
+  "response": [
+    "doc_9331.txt",
+    "doc_9325.txt",
+    "doc_9326.txt",
+    "doc_9336.txt",
+    "doc_9338.txt"
+  ]
+}

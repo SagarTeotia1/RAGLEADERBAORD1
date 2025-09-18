@@ -1,0 +1,10 @@
+{
+  "query": "Who was the King of the Medes during the events described?",
+  "response": [
+    "doc_513.txt",
+    "doc_506.txt",
+    "doc_504.txt",
+    "doc_511.txt",
+    "doc_507.txt"
+  ]
+}

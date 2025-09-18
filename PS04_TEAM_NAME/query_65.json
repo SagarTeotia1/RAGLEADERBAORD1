@@ -1,0 +1,10 @@
+{
+  "query": "In which Indian state is the city of Rourkela located?",
+  "response": [
+    "doc_36.txt",
+    "doc_15955.txt",
+    "doc_15960.txt",
+    "doc_15953.txt",
+    "doc_15956.txt"
+  ]
+}

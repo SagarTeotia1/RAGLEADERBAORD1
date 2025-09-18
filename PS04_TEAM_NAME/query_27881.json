@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what kind of cuisine is offered in Prague?",
+  "response": [
+    "doc_16215.txt",
+    "doc_16211.txt",
+    "doc_16212.txt",
+    "doc_16213.txt",
+    "doc_16210.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What are the counties listed under the “Elder Rights VA” section?",
+  "response": [
+    "doc_10504.txt",
+    "doc_10503.txt",
+    "doc_10502.txt",
+    "doc_10505.txt",
+    "doc_10506.txt"
+  ]
+}

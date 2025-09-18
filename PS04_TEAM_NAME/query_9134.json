@@ -1,0 +1,10 @@
+{
+  "query": "Where did Jesse Ventura speak to farmers and have a potluck luncheon?",
+  "response": [
+    "doc_5276.txt",
+    "doc_5261.txt",
+    "doc_5259.txt",
+    "doc_5272.txt",
+    "doc_5271.txt"
+  ]
+}

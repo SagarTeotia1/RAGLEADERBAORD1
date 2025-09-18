@@ -1,0 +1,10 @@
+{
+  "query": "What type of vehicle did Gerry's father take him to dinner in?",
+  "response": [
+    "doc_3483.txt",
+    "doc_3489.txt",
+    "doc_3484.txt",
+    "doc_6619.txt",
+    "doc_3493.txt"
+  ]
+}

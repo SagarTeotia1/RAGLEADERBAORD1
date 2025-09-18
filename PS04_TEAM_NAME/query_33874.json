@@ -1,0 +1,10 @@
+{
+  "query": "Which EU Directives govern public procurement procedures, according to Mr. Bolkestein’s answer?",
+  "response": [
+    "doc_19723.txt",
+    "doc_5726.txt",
+    "doc_15684.txt",
+    "doc_8049.txt",
+    "doc_4755.txt"
+  ]
+}

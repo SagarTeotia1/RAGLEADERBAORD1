@@ -1,0 +1,10 @@
+{
+  "query": "On which U.S. currency does the portrait of Alexander Hamilton appear, and what building is featured on the reverse of that bill?",
+  "response": [
+    "doc_2905.txt",
+    "doc_2906.txt",
+    "doc_44.txt",
+    "doc_2706.txt",
+    "doc_47.txt"
+  ]
+}

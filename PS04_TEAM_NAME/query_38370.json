@@ -1,0 +1,10 @@
+{
+  "query": "Name three companies with a significant presence in the British aerospace industry.",
+  "response": [
+    "doc_22505.txt",
+    "doc_19230.txt",
+    "doc_19228.txt",
+    "doc_8672.txt",
+    "doc_19229.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did Patrick Henry urge people to do in his speech?",
+  "response": [
+    "doc_345.txt",
+    "doc_339.txt",
+    "doc_346.txt",
+    "doc_340.txt",
+    "doc_338.txt"
+  ]
+}

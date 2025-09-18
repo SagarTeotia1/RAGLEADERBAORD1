@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided documents, what was Fuji Film’s approximate price per square meter for mm color negative film in 1995?",
+  "response": [
+    "doc_10600.txt",
+    "doc_10609.txt",
+    "doc_10601.txt",
+    "doc_10608.txt",
+    "doc_10604.txt"
+  ]
+}

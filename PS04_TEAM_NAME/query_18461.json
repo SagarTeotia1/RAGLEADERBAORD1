@@ -1,0 +1,10 @@
+{
+  "query": "What is one negative aspect mentioned regarding Guantanamo Bay?",
+  "response": [
+    "doc_2799.txt",
+    "doc_1762.txt",
+    "doc_1763.txt",
+    "doc_11846.txt",
+    "doc_22395.txt"
+  ]
+}

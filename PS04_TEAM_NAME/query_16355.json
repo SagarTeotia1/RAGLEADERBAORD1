@@ -1,0 +1,10 @@
+{
+  "query": "In 1915, what happened to Flashman?",
+  "response": [
+    "doc_9485.txt",
+    "doc_423.txt",
+    "doc_9486.txt",
+    "doc_15343.txt",
+    "doc_556.txt"
+  ]
+}

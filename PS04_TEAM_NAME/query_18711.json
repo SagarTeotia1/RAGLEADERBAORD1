@@ -1,0 +1,10 @@
+{
+  "query": "What is Mars the god of?",
+  "response": [
+    "doc_10869.txt",
+    "doc_10873.txt",
+    "doc_10872.txt",
+    "doc_10868.txt",
+    "doc_10874.txt"
+  ]
+}

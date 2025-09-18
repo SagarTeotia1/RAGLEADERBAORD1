@@ -1,0 +1,10 @@
+{
+  "query": "What did Ged do in *A Wizard of Earthsea* to defend his village?",
+  "response": [
+    "doc_14976.txt",
+    "doc_14978.txt",
+    "doc_14980.txt",
+    "doc_14989.txt",
+    "doc_14987.txt"
+  ]
+}

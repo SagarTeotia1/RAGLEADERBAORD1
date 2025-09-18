@@ -1,0 +1,10 @@
+{
+  "query": "Which sport event promotions company is responsible for organizing the 2010 and 2011 WPA World Nine-ball Championships?",
+  "response": [
+    "doc_15973.txt",
+    "doc_15971.txt",
+    "doc_16833.txt",
+    "doc_15972.txt",
+    "doc_10517.txt"
+  ]
+}

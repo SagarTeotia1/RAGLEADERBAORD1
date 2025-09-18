@@ -1,0 +1,10 @@
+{
+  "query": "What notable film directed by Patricio Guzmán is mentioned as being screened to Chileans in 1996?",
+  "response": [
+    "doc_10750.txt",
+    "doc_17707.txt",
+    "doc_17711.txt",
+    "doc_10749.txt",
+    "doc_17706.txt"
+  ]
+}

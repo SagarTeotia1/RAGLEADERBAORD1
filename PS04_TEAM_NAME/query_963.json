@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate population ratio of Muslims to Christians in Nigeria?",
+  "response": [
+    "doc_1825.txt",
+    "doc_2315.txt",
+    "doc_2316.txt",
+    "doc_7808.txt",
+    "doc_1824.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many Lebanese citizens are currently listed as missing, according to the committee?",
+  "response": [
+    "doc_17255.txt",
+    "doc_4809.txt",
+    "doc_4810.txt",
+    "doc_5369.txt",
+    "doc_11973.txt"
+  ]
+}

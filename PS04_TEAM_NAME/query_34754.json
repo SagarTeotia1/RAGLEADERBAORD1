@@ -1,0 +1,10 @@
+{
+  "query": "According to the Shift Washington article, what was the first casualty of Seattle’s $15 minimum wage?",
+  "response": [
+    "doc_20231.txt",
+    "doc_11922.txt",
+    "doc_11923.txt",
+    "doc_11921.txt",
+    "doc_11919.txt"
+  ]
+}

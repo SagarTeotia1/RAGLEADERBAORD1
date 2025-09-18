@@ -1,0 +1,10 @@
+{
+  "query": "How many of the tallest mountains in the lower 48 United States are located in Colorado?",
+  "response": [
+    "doc_18536.txt",
+    "doc_18543.txt",
+    "doc_18537.txt",
+    "doc_18542.txt",
+    "doc_18552.txt"
+  ]
+}

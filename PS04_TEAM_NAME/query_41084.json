@@ -1,0 +1,10 @@
+{
+  "query": "What is the Committee’s stance on respecting individual choice regarding organ donation after death?",
+  "response": [
+    "doc_24060.txt",
+    "doc_24061.txt",
+    "doc_24042.txt",
+    "doc_24058.txt",
+    "doc_24024.txt"
+  ]
+}

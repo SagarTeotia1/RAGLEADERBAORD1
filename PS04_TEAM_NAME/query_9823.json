@@ -1,0 +1,10 @@
+{
+  "query": "What might cause someone to act impulsively, as exemplified by the character in “Tsotsi”?",
+  "response": [
+    "doc_5691.txt",
+    "doc_20505.txt",
+    "doc_20503.txt",
+    "doc_20499.txt",
+    "doc_20500.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How often should temporary MRLs established under paragraph 1 be re-assessed?",
+  "response": [
+    "doc_12490.txt",
+    "doc_12486.txt",
+    "doc_12484.txt",
+    "doc_12485.txt",
+    "doc_12487.txt"
+  ]
+}

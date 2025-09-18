@@ -1,0 +1,10 @@
+{
+  "query": "What is Paso Robles best known for?",
+  "response": [
+    "doc_12849.txt",
+    "doc_7800.txt",
+    "doc_7801.txt",
+    "doc_892.txt",
+    "doc_12848.txt"
+  ]
+}

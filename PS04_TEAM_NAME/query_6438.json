@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what Stephen King novels was someone binging on?",
+  "response": [
+    "doc_3713.txt",
+    "doc_3728.txt",
+    "doc_3924.txt",
+    "doc_3716.txt",
+    "doc_3719.txt"
+  ]
+}

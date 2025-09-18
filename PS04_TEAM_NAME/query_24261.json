@@ -1,0 +1,10 @@
+{
+  "query": "Who is referred to as “God” in the passage?",
+  "response": [
+    "doc_7528.txt",
+    "doc_20641.txt",
+    "doc_7533.txt",
+    "doc_14469.txt",
+    "doc_7913.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where was the “Heart of the Ocean” found after being in Jack’s coat?",
+  "response": [
+    "doc_8479.txt",
+    "doc_8475.txt",
+    "doc_8477.txt",
+    "doc_8474.txt",
+    "doc_8484.txt"
+  ]
+}

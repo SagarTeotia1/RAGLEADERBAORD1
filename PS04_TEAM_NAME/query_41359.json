@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Nebraska Cornhuskers win their only major national trophy?",
+  "response": [
+    "doc_24250.txt",
+    "doc_24240.txt",
+    "doc_24232.txt",
+    "doc_24252.txt",
+    "doc_24251.txt"
+  ]
+}

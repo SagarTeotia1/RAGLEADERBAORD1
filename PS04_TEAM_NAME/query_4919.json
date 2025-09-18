@@ -1,0 +1,10 @@
+{
+  "query": "In what Four Color issue was “The Old Castle’s Secret” first published?",
+  "response": [
+    "doc_22598.txt",
+    "doc_22261.txt",
+    "doc_8458.txt",
+    "doc_3723.txt",
+    "doc_8455.txt"
+  ]
+}

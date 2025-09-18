@@ -1,0 +1,10 @@
+{
+  "query": "According to the Council’s conclusions, what should European authorities visiting Cuba do?",
+  "response": [
+    "doc_14365.txt",
+    "doc_13826.txt",
+    "doc_10337.txt",
+    "doc_4297.txt",
+    "doc_9170.txt"
+  ]
+}

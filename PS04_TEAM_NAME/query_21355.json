@@ -1,0 +1,10 @@
+{
+  "query": "In which work by Alexander Pope does the phrase “All seems infected that the infected spy, As all looks yellow to the jaundiced eye” appear?",
+  "response": [
+    "doc_12322.txt",
+    "doc_12325.txt",
+    "doc_12324.txt",
+    "doc_12323.txt",
+    "doc_12321.txt"
+  ]
+}

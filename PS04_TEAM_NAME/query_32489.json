@@ -1,0 +1,10 @@
+{
+  "query": "Who portrayed Dr. Watson in the films and radio series “The New Adventures of Sherlock Holmes”?",
+  "response": [
+    "doc_18954.txt",
+    "doc_15278.txt",
+    "doc_18829.txt",
+    "doc_18823.txt",
+    "doc_15110.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What state contains Ohio County, Kentucky, and what mountain range is it far from?",
+  "response": [
+    "doc_4068.txt",
+    "doc_18551.txt",
+    "doc_18553.txt",
+    "doc_18420.txt",
+    "doc_2882.txt"
+  ]
+}

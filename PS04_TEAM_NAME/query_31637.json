@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which racial or ethnic groups are featured in some of the literary works discussed (e.g., colonists, Algerians)?",
+  "response": [
+    "doc_7426.txt",
+    "doc_5107.txt",
+    "doc_8789.txt",
+    "doc_22689.txt",
+    "doc_22690.txt"
+  ]
+}

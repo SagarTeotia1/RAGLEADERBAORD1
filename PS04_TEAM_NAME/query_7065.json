@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Art Rogers create the photograph \"Puppies\"?",
+  "response": [
+    "doc_4039.txt",
+    "doc_23767.txt",
+    "doc_18939.txt",
+    "doc_22055.txt",
+    "doc_17019.txt"
+  ]
+}

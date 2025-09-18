@@ -1,0 +1,10 @@
+{
+  "query": "What movies are mentioned in the passage (e.g., “Porgy and Bess,” “Island in the Sun,” and “Tamango”)?",
+  "response": [
+    "doc_3846.txt",
+    "doc_7550.txt",
+    "doc_7551.txt",
+    "doc_3842.txt",
+    "doc_7552.txt"
+  ]
+}

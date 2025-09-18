@@ -1,0 +1,10 @@
+{
+  "query": "What awards did Jamie Foxx win for his role as Ray Charles?",
+  "response": [
+    "doc_1488.txt",
+    "doc_16175.txt",
+    "doc_16188.txt",
+    "doc_7546.txt",
+    "doc_1967.txt"
+  ]
+}

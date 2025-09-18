@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what does God do for America?",
+  "response": [
+    "doc_5117.txt",
+    "doc_5119.txt",
+    "doc_5118.txt",
+    "doc_5120.txt",
+    "doc_23876.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the nickname for the Federal Home Loan Mortgage Corporation?",
+  "response": [
+    "doc_5008.txt",
+    "doc_5009.txt",
+    "doc_5016.txt",
+    "doc_5007.txt",
+    "doc_5010.txt"
+  ]
+}

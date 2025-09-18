@@ -1,0 +1,10 @@
+{
+  "query": "Which actress played Rosalie in the 1989 film “Rosalie Goes Shopping”?",
+  "response": [
+    "doc_5157.txt",
+    "doc_13824.txt",
+    "doc_20927.txt",
+    "doc_7749.txt",
+    "doc_7741.txt"
+  ]
+}

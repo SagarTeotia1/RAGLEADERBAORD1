@@ -1,0 +1,10 @@
+{
+  "query": "What condition is stated as necessary for a peacekeeping mission in Chad and CAR to be successful?",
+  "response": [
+    "doc_780.txt",
+    "doc_19183.txt",
+    "doc_19181.txt",
+    "doc_19185.txt",
+    "doc_19182.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the 2011 Census, what is the total population of Adat (Thrissur)?",
+  "response": [
+    "doc_14852.txt",
+    "doc_14854.txt",
+    "doc_14851.txt",
+    "doc_14853.txt",
+    "doc_21705.txt"
+  ]
+}

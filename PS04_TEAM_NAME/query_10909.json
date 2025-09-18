@@ -1,0 +1,10 @@
+{
+  "query": "Who is the sister of Dante Gabriel Rossetti who wrote “Goblin Market”?",
+  "response": [
+    "doc_6309.txt",
+    "doc_6297.txt",
+    "doc_6304.txt",
+    "doc_6311.txt",
+    "doc_6310.txt"
+  ]
+}

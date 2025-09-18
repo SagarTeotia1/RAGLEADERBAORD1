@@ -1,0 +1,10 @@
+{
+  "query": "What type of regulation does Regulation (EU) concern regarding motor vehicle towing devices?",
+  "response": [
+    "doc_14566.txt",
+    "doc_4547.txt",
+    "doc_10290.txt",
+    "doc_21424.txt",
+    "doc_3020.txt"
+  ]
+}

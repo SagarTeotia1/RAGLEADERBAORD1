@@ -1,0 +1,10 @@
+{
+  "query": "What was the difference in commitment appropriations between 2006 and 2005 for California (CA)?",
+  "response": [
+    "doc_17598.txt",
+    "doc_17558.txt",
+    "doc_17620.txt",
+    "doc_17503.txt",
+    "doc_17604.txt"
+  ]
+}

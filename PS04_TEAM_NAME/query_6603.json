@@ -1,0 +1,10 @@
+{
+  "query": "Who played the drunken minor-league washout coach in \"The Bad News Bears\"?",
+  "response": [
+    "doc_3782.txt",
+    "doc_3777.txt",
+    "doc_3784.txt",
+    "doc_3783.txt",
+    "doc_3781.txt"
+  ]
+}

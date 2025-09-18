@@ -1,0 +1,10 @@
+{
+  "query": "According to research in the UK, how much did throwing away avoidable food waste cost consumers in 2010?",
+  "response": [
+    "doc_19591.txt",
+    "doc_22669.txt",
+    "doc_9111.txt",
+    "doc_23276.txt",
+    "doc_5096.txt"
+  ]
+}

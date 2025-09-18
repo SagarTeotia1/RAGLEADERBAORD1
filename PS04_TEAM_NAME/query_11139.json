@@ -1,0 +1,10 @@
+{
+  "query": "What was the gross electricity production for Ireland in 2013?",
+  "response": [
+    "doc_7964.txt",
+    "doc_3496.txt",
+    "doc_11194.txt",
+    "doc_22337.txt",
+    "doc_174.txt"
+  ]
+}

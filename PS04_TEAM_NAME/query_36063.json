@@ -1,0 +1,10 @@
+{
+  "query": "On what date and time is the hearing of the candidate for the position of EFSA Executive Director scheduled?",
+  "response": [
+    "doc_21037.txt",
+    "doc_12314.txt",
+    "doc_23670.txt",
+    "doc_8153.txt",
+    "doc_6401.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What city is Roxas Boulevard located in?",
+  "response": [
+    "doc_2619.txt",
+    "doc_2630.txt",
+    "doc_2629.txt",
+    "doc_2634.txt",
+    "doc_2626.txt"
+  ]
+}

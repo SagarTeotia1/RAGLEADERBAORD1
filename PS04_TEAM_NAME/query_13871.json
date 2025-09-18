@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the film “Summer School” released?",
+  "response": [
+    "doc_15251.txt",
+    "doc_8066.txt",
+    "doc_15252.txt",
+    "doc_15253.txt",
+    "doc_15254.txt"
+  ]
+}

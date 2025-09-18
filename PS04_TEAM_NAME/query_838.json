@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the first episode not written by Jerry Seinfeld and Larry David?",
+  "response": [
+    "doc_480.txt",
+    "doc_479.txt",
+    "doc_478.txt",
+    "doc_4467.txt",
+    "doc_4459.txt"
+  ]
+}

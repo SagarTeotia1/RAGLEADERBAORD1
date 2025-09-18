@@ -1,0 +1,10 @@
+{
+  "query": "What year was Emerson’s essay “Self-Reliance” first published?",
+  "response": [
+    "doc_12353.txt",
+    "doc_12354.txt",
+    "doc_12350.txt",
+    "doc_12352.txt",
+    "doc_12355.txt"
+  ]
+}

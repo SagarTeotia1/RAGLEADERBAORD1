@@ -1,0 +1,10 @@
+{
+  "query": "For how many centuries was the Imperial Palace (Hofburg) of Vienna the seat of the Habsburg dynasty?",
+  "response": [
+    "doc_8638.txt",
+    "doc_8634.txt",
+    "doc_8635.txt",
+    "doc_8645.txt",
+    "doc_8636.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What agreements have been successfully negotiated between the country and the European Union, such as the Stabilisation and Association Agreement (SAA)?",
+  "response": [
+    "doc_22966.txt",
+    "doc_22970.txt",
+    "doc_10289.txt",
+    "doc_24072.txt",
+    "doc_947.txt"
+  ]
+}

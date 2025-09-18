@@ -1,0 +1,10 @@
+{
+  "query": "Which Mexican newspapers are mentioned as part of a surveillance network, according to one document?",
+  "response": [
+    "doc_21175.txt",
+    "doc_21174.txt",
+    "doc_21177.txt",
+    "doc_21189.txt",
+    "doc_21191.txt"
+  ]
+}

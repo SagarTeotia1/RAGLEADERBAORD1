@@ -1,0 +1,10 @@
+{
+  "query": "Which university did James Ussher attend, and when did he begin his studies there?",
+  "response": [
+    "doc_18610.txt",
+    "doc_18611.txt",
+    "doc_18619.txt",
+    "doc_18613.txt",
+    "doc_18612.txt"
+  ]
+}

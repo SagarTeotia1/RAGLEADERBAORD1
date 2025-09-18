@@ -1,0 +1,10 @@
+{
+  "query": "What city was Cardinal George born in?",
+  "response": [
+    "doc_15624.txt",
+    "doc_15623.txt",
+    "doc_16353.txt",
+    "doc_16359.txt",
+    "doc_16358.txt"
+  ]
+}

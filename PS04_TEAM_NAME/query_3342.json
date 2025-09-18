@@ -1,0 +1,10 @@
+{
+  "query": "How many first-round draft picks did the Kings receive when they traded Wayne Gretzky?",
+  "response": [
+    "doc_1995.txt",
+    "doc_1996.txt",
+    "doc_1999.txt",
+    "doc_1993.txt",
+    "doc_2001.txt"
+  ]
+}

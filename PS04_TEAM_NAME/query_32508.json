@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many songs were featured on the soundtrack albums related to *Ally McBeal*?",
+  "response": [
+    "doc_18970.txt",
+    "doc_18969.txt",
+    "doc_18972.txt",
+    "doc_18965.txt",
+    "doc_18966.txt"
+  ]
+}

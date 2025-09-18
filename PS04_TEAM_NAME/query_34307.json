@@ -1,0 +1,10 @@
+{
+  "query": "What career did the individual have in the Afghan parliament?",
+  "response": [
+    "doc_3082.txt",
+    "doc_3084.txt",
+    "doc_20653.txt",
+    "doc_17113.txt",
+    "doc_3085.txt"
+  ]
+}

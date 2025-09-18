@@ -1,0 +1,10 @@
+{
+  "query": "Which high school is associated with a track 4x100 relay team that was ranked 4th in the United States?",
+  "response": [
+    "doc_13774.txt",
+    "doc_13766.txt",
+    "doc_10511.txt",
+    "doc_8056.txt",
+    "doc_13772.txt"
+  ]
+}

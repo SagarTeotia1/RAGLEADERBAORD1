@@ -1,0 +1,10 @@
+{
+  "query": "When was the Bramble cocktail created?",
+  "response": [
+    "doc_21551.txt",
+    "doc_15189.txt",
+    "doc_21561.txt",
+    "doc_21552.txt",
+    "doc_3192.txt"
+  ]
+}

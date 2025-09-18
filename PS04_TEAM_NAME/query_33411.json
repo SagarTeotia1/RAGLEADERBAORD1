@@ -1,0 +1,10 @@
+{
+  "query": "What was the first capital of Texas?",
+  "response": [
+    "doc_20369.txt",
+    "doc_20375.txt",
+    "doc_19468.txt",
+    "doc_13611.txt",
+    "doc_14308.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was a notable characteristic of the team Walter Matthau coached – specifically regarding the players?",
+  "response": [
+    "doc_3782.txt",
+    "doc_3783.txt",
+    "doc_3776.txt",
+    "doc_3771.txt",
+    "doc_3777.txt"
+  ]
+}

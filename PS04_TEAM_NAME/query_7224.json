@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the volume containing Whitman’s “Drum Taps”?",
+  "response": [
+    "doc_4165.txt",
+    "doc_4169.txt",
+    "doc_4171.txt",
+    "doc_4166.txt",
+    "doc_4168.txt"
+  ]
+}

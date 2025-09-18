@@ -1,0 +1,10 @@
+{
+  "query": "What is the Staten Island Ferry’s distance in New York Harbor?",
+  "response": [
+    "doc_1511.txt",
+    "doc_18344.txt",
+    "doc_18343.txt",
+    "doc_16493.txt",
+    "doc_18345.txt"
+  ]
+}

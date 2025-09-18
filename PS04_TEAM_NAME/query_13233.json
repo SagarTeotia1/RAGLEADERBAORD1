@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of the upcoming summer production at the Voorhees Theatre Company?",
+  "response": [
+    "doc_22311.txt",
+    "doc_2513.txt",
+    "doc_22315.txt",
+    "doc_8805.txt",
+    "doc_22313.txt"
+  ]
+}

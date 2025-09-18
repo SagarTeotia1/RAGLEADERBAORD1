@@ -1,0 +1,10 @@
+{
+  "query": "According to Mr. Delbeke, what is the standard procedure regarding the text in question?",
+  "response": [
+    "doc_9428.txt",
+    "doc_19820.txt",
+    "doc_23886.txt",
+    "doc_8444.txt",
+    "doc_22043.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the first megaresort in Las Vegas, and what effect did it have on the city?",
+  "response": [
+    "doc_16830.txt",
+    "doc_16833.txt",
+    "doc_16832.txt",
+    "doc_16831.txt",
+    "doc_16836.txt"
+  ]
+}

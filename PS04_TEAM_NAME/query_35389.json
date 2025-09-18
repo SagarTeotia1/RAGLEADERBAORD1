@@ -1,0 +1,10 @@
+{
+  "query": "What is Pinocchio’s place in the Disney animated features canon?",
+  "response": [
+    "doc_20622.txt",
+    "doc_20620.txt",
+    "doc_20618.txt",
+    "doc_20623.txt",
+    "doc_20616.txt"
+  ]
+}

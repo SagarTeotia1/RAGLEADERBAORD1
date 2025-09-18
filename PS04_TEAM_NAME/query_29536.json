@@ -1,0 +1,10 @@
+{
+  "query": "What was Donna Douglas’s birthplace?",
+  "response": [
+    "doc_17174.txt",
+    "doc_17183.txt",
+    "doc_17175.txt",
+    "doc_17180.txt",
+    "doc_17179.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where is the Stratford Inn located?",
+  "response": [
+    "doc_11202.txt",
+    "doc_17816.txt",
+    "doc_3617.txt",
+    "doc_17806.txt",
+    "doc_3615.txt"
+  ]
+}

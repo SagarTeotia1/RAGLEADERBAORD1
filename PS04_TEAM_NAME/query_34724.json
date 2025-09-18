@@ -1,0 +1,10 @@
+{
+  "query": "Besides Cibo Matto, for which virtual band did Miho Hatori provide a voice?",
+  "response": [
+    "doc_20218.txt",
+    "doc_20219.txt",
+    "doc_594.txt",
+    "doc_595.txt",
+    "doc_16276.txt"
+  ]
+}

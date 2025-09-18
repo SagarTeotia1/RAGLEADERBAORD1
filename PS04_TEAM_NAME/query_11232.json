@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate area of Armenia’s agricultural land?",
+  "response": [
+    "doc_9283.txt",
+    "doc_9278.txt",
+    "doc_4702.txt",
+    "doc_9280.txt",
+    "doc_3067.txt"
+  ]
+}

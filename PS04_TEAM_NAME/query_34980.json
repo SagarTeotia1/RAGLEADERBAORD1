@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what type of art was limited during the 18th century in England?",
+  "response": [
+    "doc_15837.txt",
+    "doc_5858.txt",
+    "doc_20408.txt",
+    "doc_5860.txt",
+    "doc_20415.txt"
+  ]
+}

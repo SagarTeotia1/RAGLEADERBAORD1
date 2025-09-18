@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what happened to the Ark of the Covenant during the Midian war?",
+  "response": [
+    "doc_1816.txt",
+    "doc_1822.txt",
+    "doc_1817.txt",
+    "doc_1814.txt",
+    "doc_1815.txt"
+  ]
+}

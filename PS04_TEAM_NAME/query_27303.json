@@ -1,0 +1,10 @@
+{
+  "query": "Has the Federal Government notified Brussels of this plan?",
+  "response": [
+    "doc_21624.txt",
+    "doc_12942.txt",
+    "doc_15460.txt",
+    "doc_19120.txt",
+    "doc_20824.txt"
+  ]
+}

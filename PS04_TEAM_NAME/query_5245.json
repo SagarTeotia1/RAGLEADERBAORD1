@@ -1,0 +1,10 @@
+{
+  "query": "What type of creature are the United States Army soldiers fighting in Iraq?",
+  "response": [
+    "doc_12299.txt",
+    "doc_13072.txt",
+    "doc_12295.txt",
+    "doc_12300.txt",
+    "doc_12294.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Al Joyner telling Jackie about?",
+  "response": [
+    "doc_1515.txt",
+    "doc_17312.txt",
+    "doc_20256.txt",
+    "doc_20194.txt",
+    "doc_6796.txt"
+  ]
+}

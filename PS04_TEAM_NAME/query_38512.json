@@ -1,0 +1,10 @@
+{
+  "query": "Which Treaty articles does the European Parliament have regard to in relation to this recommendation?",
+  "response": [
+    "doc_9874.txt",
+    "doc_21624.txt",
+    "doc_13219.txt",
+    "doc_13227.txt",
+    "doc_19662.txt"
+  ]
+}

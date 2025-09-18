@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the album *Blazon Stone* released by Running Wild?",
+  "response": [
+    "doc_22028.txt",
+    "doc_15739.txt",
+    "doc_20047.txt",
+    "doc_20046.txt",
+    "doc_15743.txt"
+  ]
+}

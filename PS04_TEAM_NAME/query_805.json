@@ -1,0 +1,10 @@
+{
+  "query": "What religious practices were King Henry VI frequently observed participating in?",
+  "response": [
+    "doc_463.txt",
+    "doc_23548.txt",
+    "doc_23552.txt",
+    "doc_23554.txt",
+    "doc_23551.txt"
+  ]
+}

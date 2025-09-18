@@ -1,0 +1,10 @@
+{
+  "query": "What was the initial reason for May Jones receiving a letter?",
+  "response": [
+    "doc_12270.txt",
+    "doc_4725.txt",
+    "doc_11374.txt",
+    "doc_11382.txt",
+    "doc_15832.txt"
+  ]
+}

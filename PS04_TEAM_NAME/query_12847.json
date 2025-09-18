@@ -1,0 +1,10 @@
+{
+  "query": "What substance did Vincent Schaefer use to induce precipitation?",
+  "response": [
+    "doc_7492.txt",
+    "doc_7487.txt",
+    "doc_7490.txt",
+    "doc_7479.txt",
+    "doc_7491.txt"
+  ]
+}

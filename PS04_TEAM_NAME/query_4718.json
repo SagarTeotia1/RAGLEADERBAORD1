@@ -1,0 +1,10 @@
+{
+  "query": "What structure has the OFO been aligned to?",
+  "response": [
+    "doc_19980.txt",
+    "doc_16065.txt",
+    "doc_20787.txt",
+    "doc_16149.txt",
+    "doc_19979.txt"
+  ]
+}

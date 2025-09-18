@@ -1,0 +1,10 @@
+{
+  "query": "During what month did a capital city in Greece experience hazardous smog conditions?",
+  "response": [
+    "doc_20207.txt",
+    "doc_12917.txt",
+    "doc_12926.txt",
+    "doc_11048.txt",
+    "doc_12908.txt"
+  ]
+}

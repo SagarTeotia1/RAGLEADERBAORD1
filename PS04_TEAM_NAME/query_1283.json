@@ -1,0 +1,10 @@
+{
+  "query": "What movie did Sandra appear in alongside Lana Turner?",
+  "response": [
+    "doc_736.txt",
+    "doc_744.txt",
+    "doc_13622.txt",
+    "doc_735.txt",
+    "doc_13629.txt"
+  ]
+}

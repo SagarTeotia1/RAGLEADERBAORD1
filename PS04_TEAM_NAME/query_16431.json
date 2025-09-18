@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of the cup placed in the sky, as described in the passage about Greek constellations?",
+  "response": [
+    "doc_14774.txt",
+    "doc_18196.txt",
+    "doc_15886.txt",
+    "doc_15887.txt",
+    "doc_14772.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the United States Air Force become an independent entity, according to one of the documents?",
+  "response": [
+    "doc_21646.txt",
+    "doc_21642.txt",
+    "doc_11373.txt",
+    "doc_21650.txt",
+    "doc_21638.txt"
+  ]
+}

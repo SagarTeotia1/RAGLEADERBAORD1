@@ -1,0 +1,10 @@
+{
+  "query": "What type of movie is \"Ghostbusters II\"?",
+  "response": [
+    "doc_10018.txt",
+    "doc_8392.txt",
+    "doc_10016.txt",
+    "doc_10013.txt",
+    "doc_4993.txt"
+  ]
+}

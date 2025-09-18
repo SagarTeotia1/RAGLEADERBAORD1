@@ -1,0 +1,10 @@
+{
+  "query": "When was *Paradise Lost* first published?",
+  "response": [
+    "doc_8729.txt",
+    "doc_8728.txt",
+    "doc_17767.txt",
+    "doc_17770.txt",
+    "doc_17757.txt"
+  ]
+}

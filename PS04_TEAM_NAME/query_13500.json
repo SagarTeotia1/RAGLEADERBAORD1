@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the novel Daphne du Maurier wrote when she was 21?",
+  "response": [
+    "doc_7884.txt",
+    "doc_7883.txt",
+    "doc_7882.txt",
+    "doc_7885.txt",
+    "doc_7886.txt"
+  ]
+}

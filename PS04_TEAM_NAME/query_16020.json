@@ -1,0 +1,10 @@
+{
+  "query": "Which late-night talk show did Chris Spencer host?",
+  "response": [
+    "doc_12267.txt",
+    "doc_14337.txt",
+    "doc_20608.txt",
+    "doc_9273.txt",
+    "doc_9396.txt"
+  ]
+}

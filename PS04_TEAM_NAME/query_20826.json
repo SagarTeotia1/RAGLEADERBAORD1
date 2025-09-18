@@ -1,0 +1,10 @@
+{
+  "query": "In what decade did the event known as Live Aid take place?",
+  "response": [
+    "doc_12014.txt",
+    "doc_12024.txt",
+    "doc_12013.txt",
+    "doc_12007.txt",
+    "doc_12023.txt"
+  ]
+}

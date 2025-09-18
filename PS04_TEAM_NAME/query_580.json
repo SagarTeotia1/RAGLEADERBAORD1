@@ -1,0 +1,10 @@
+{
+  "query": "What question does Patrick Henry pose in his speech regarding military action, asking if “fleets and armies” are necessary?",
+  "response": [
+    "doc_345.txt",
+    "doc_338.txt",
+    "doc_341.txt",
+    "doc_342.txt",
+    "doc_339.txt"
+  ]
+}

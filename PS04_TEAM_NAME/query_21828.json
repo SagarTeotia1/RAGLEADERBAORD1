@@ -1,0 +1,10 @@
+{
+  "query": "Who helped Stevie Wonder with the recording of “Superstition”?",
+  "response": [
+    "doc_12572.txt",
+    "doc_12571.txt",
+    "doc_12578.txt",
+    "doc_12577.txt",
+    "doc_12579.txt"
+  ]
+}

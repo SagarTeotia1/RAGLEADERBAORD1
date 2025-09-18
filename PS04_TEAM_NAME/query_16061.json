@@ -1,0 +1,10 @@
+{
+  "query": "What was the focus of the hearing regarding China and the EU?",
+  "response": [
+    "doc_9300.txt",
+    "doc_18117.txt",
+    "doc_805.txt",
+    "doc_23720.txt",
+    "doc_18116.txt"
+  ]
+}

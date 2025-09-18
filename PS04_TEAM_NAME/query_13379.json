@@ -1,0 +1,10 @@
+{
+  "query": "What type of television program did Jeff Smith star in, and what was its focus?",
+  "response": [
+    "doc_7825.txt",
+    "doc_7818.txt",
+    "doc_7830.txt",
+    "doc_7822.txt",
+    "doc_7826.txt"
+  ]
+}

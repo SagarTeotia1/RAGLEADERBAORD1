@@ -1,0 +1,10 @@
+{
+  "query": "What actions were Chinese officials conducting in Tibet since October 2005, according to the text?",
+  "response": [
+    "doc_18126.txt",
+    "doc_2593.txt",
+    "doc_18574.txt",
+    "doc_18575.txt",
+    "doc_8864.txt"
+  ]
+}

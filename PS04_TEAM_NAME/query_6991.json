@@ -1,0 +1,10 @@
+{
+  "query": "What was constructed in 1632 CE and completed in 1643 CE?",
+  "response": [
+    "doc_4001.txt",
+    "doc_3990.txt",
+    "doc_20252.txt",
+    "doc_3618.txt",
+    "doc_3994.txt"
+  ]
+}

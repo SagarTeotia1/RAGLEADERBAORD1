@@ -1,0 +1,10 @@
+{
+  "query": "In what city was the Single Market Forum held?",
+  "response": [
+    "doc_8340.txt",
+    "doc_1145.txt",
+    "doc_4081.txt",
+    "doc_1144.txt",
+    "doc_15389.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Cohen and Greenfield begin packaging their ice cream?",
+  "response": [
+    "doc_11890.txt",
+    "doc_11889.txt",
+    "doc_11891.txt",
+    "doc_11901.txt",
+    "doc_11906.txt"
+  ]
+}

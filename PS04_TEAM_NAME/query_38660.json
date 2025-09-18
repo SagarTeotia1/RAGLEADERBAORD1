@@ -1,0 +1,10 @@
+{
+  "query": "What is located on the hill known as the Acropolis?",
+  "response": [
+    "doc_22656.txt",
+    "doc_22657.txt",
+    "doc_22654.txt",
+    "doc_22653.txt",
+    "doc_22655.txt"
+  ]
+}

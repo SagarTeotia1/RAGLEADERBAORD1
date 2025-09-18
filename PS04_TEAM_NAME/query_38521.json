@@ -1,0 +1,10 @@
+{
+  "query": "Which avenue is Eighth Avenue north of 59th Street commonly called?",
+  "response": [
+    "doc_22586.txt",
+    "doc_22587.txt",
+    "doc_22585.txt",
+    "doc_22588.txt",
+    "doc_21992.txt"
+  ]
+}

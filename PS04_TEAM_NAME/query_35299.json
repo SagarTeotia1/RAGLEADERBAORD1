@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is Ma Joad’s role within her family?",
+  "response": [
+    "doc_20572.txt",
+    "doc_20573.txt",
+    "doc_20579.txt",
+    "doc_20571.txt",
+    "doc_20577.txt"
+  ]
+}

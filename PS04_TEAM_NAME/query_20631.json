@@ -1,0 +1,10 @@
+{
+  "query": "What was the Standard & Poor's 500 Index doing on October 20, 2008?",
+  "response": [
+    "doc_23501.txt",
+    "doc_19517.txt",
+    "doc_23496.txt",
+    "doc_16853.txt",
+    "doc_18621.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what document was the European Endowment for Democracy first mentioned?",
+  "response": [
+    "doc_22878.txt",
+    "doc_22883.txt",
+    "doc_22884.txt",
+    "doc_22882.txt",
+    "doc_22880.txt"
+  ]
+}

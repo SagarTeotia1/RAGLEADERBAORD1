@@ -1,0 +1,10 @@
+{
+  "query": "What was the earliest human presence in the largest city of Greece?",
+  "response": [
+    "doc_22656.txt",
+    "doc_11059.txt",
+    "doc_8344.txt",
+    "doc_15374.txt",
+    "doc_11048.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Grantland Rice's nickname for the football player in the movie excerpt?",
+  "response": [
+    "doc_20067.txt",
+    "doc_22651.txt",
+    "doc_20074.txt",
+    "doc_23056.txt",
+    "doc_22645.txt"
+  ]
+}

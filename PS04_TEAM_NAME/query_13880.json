@@ -1,0 +1,10 @@
+{
+  "query": "What is the motto of Union College, as mentioned in the provided document?",
+  "response": [
+    "doc_10704.txt",
+    "doc_10710.txt",
+    "doc_10702.txt",
+    "doc_12984.txt",
+    "doc_23876.txt"
+  ]
+}

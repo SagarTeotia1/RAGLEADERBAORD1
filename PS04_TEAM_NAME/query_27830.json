@@ -1,0 +1,10 @@
+{
+  "query": "Who starred alongside William Holden in an Oscar-winning performance?",
+  "response": [
+    "doc_16189.txt",
+    "doc_16171.txt",
+    "doc_4924.txt",
+    "doc_16183.txt",
+    "doc_16182.txt"
+  ]
+}

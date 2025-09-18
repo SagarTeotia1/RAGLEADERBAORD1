@@ -1,0 +1,10 @@
+{
+  "query": "Who defeated Sugar Ray Leonard in a fight dedicated to posterity?",
+  "response": [
+    "doc_7235.txt",
+    "doc_7234.txt",
+    "doc_7230.txt",
+    "doc_10577.txt",
+    "doc_7237.txt"
+  ]
+}

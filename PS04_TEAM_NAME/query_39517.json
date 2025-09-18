@@ -1,0 +1,10 @@
+{
+  "query": "What year did the Hibernation Ale receive a Gold Medal?",
+  "response": [
+    "doc_20916.txt",
+    "doc_7178.txt",
+    "doc_20915.txt",
+    "doc_7172.txt",
+    "doc_7174.txt"
+  ]
+}

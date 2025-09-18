@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what does the acronym “KISS” stand for?",
+  "response": [
+    "doc_1589.txt",
+    "doc_1594.txt",
+    "doc_1585.txt",
+    "doc_1590.txt",
+    "doc_1599.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When were the last technical discussions between the US and the EU?",
+  "response": [
+    "doc_12805.txt",
+    "doc_19905.txt",
+    "doc_19904.txt",
+    "doc_5984.txt",
+    "doc_14723.txt"
+  ]
+}

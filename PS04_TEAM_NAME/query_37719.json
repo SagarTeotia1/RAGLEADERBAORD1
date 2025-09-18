@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Christopher Reeve have a role in the film “Adventures of Superman”?",
+  "response": [
+    "doc_22118.txt",
+    "doc_21372.txt",
+    "doc_22110.txt",
+    "doc_22117.txt",
+    "doc_22122.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the final score of the game where the United States beat Finland for the gold medal?",
+  "response": [
+    "doc_11343.txt",
+    "doc_11351.txt",
+    "doc_11342.txt",
+    "doc_11353.txt",
+    "doc_11344.txt"
+  ]
+}

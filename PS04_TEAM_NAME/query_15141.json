@@ -1,0 +1,10 @@
+{
+  "query": "Which empires had control over this North African region before the Roman Empire?",
+  "response": [
+    "doc_8788.txt",
+    "doc_8786.txt",
+    "doc_8785.txt",
+    "doc_8784.txt",
+    "doc_8789.txt"
+  ]
+}

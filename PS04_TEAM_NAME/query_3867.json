@@ -1,0 +1,10 @@
+{
+  "query": "Are the volcanoes Mawenzi and Shira considered active or extinct?",
+  "response": [
+    "doc_2278.txt",
+    "doc_2276.txt",
+    "doc_2279.txt",
+    "doc_2280.txt",
+    "doc_2273.txt"
+  ]
+}

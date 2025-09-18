@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many illegal immigrants are estimated to be working in sectors like construction and agriculture within the EU?",
+  "response": [
+    "doc_5635.txt",
+    "doc_16390.txt",
+    "doc_2740.txt",
+    "doc_5634.txt",
+    "doc_855.txt"
+  ]
+}

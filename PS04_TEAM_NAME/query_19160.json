@@ -1,0 +1,10 @@
+{
+  "query": "According to the Economic and Monetary Affairs Committee, what action should the ECB take regarding exchange rates?",
+  "response": [
+    "doc_22797.txt",
+    "doc_22796.txt",
+    "doc_22798.txt",
+    "doc_22800.txt",
+    "doc_7950.txt"
+  ]
+}

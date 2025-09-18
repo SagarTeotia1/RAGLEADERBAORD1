@@ -1,0 +1,10 @@
+{
+  "query": "How many battle stars did the USS Enterprise (CV-6) earn during World War II, and what was it nicknamed?",
+  "response": [
+    "doc_23249.txt",
+    "doc_21684.txt",
+    "doc_6213.txt",
+    "doc_6218.txt",
+    "doc_6220.txt"
+  ]
+}

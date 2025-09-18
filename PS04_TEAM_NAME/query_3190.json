@@ -1,0 +1,10 @@
+{
+  "query": "Who is Frank, and what is the nature of the “hold” being transformed?",
+  "response": [
+    "doc_15342.txt",
+    "doc_13950.txt",
+    "doc_7306.txt",
+    "doc_1970.txt",
+    "doc_3723.txt"
+  ]
+}

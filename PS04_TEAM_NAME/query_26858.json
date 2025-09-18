@@ -1,0 +1,10 @@
+{
+  "query": "What is the timeframe for Member States to inform the Commission of exemptions granted, as outlined in the passage?",
+  "response": [
+    "doc_20823.txt",
+    "doc_15589.txt",
+    "doc_20819.txt",
+    "doc_13348.txt",
+    "doc_20824.txt"
+  ]
+}

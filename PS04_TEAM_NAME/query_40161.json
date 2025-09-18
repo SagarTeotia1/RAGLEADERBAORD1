@@ -1,0 +1,10 @@
+{
+  "query": "What Academy Award did the film *The Last Emperor* win in 1987?",
+  "response": [
+    "doc_4924.txt",
+    "doc_5768.txt",
+    "doc_16189.txt",
+    "doc_1050.txt",
+    "doc_16188.txt"
+  ]
+}

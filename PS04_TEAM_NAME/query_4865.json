@@ -1,0 +1,10 @@
+{
+  "query": "What was Ronald Reagan’s previous role before becoming President of the United States?",
+  "response": [
+    "doc_3564.txt",
+    "doc_20675.txt",
+    "doc_3571.txt",
+    "doc_3569.txt",
+    "doc_3568.txt"
+  ]
+}

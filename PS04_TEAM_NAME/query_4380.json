@@ -1,0 +1,10 @@
+{
+  "query": "In \"Suburbicon,\" who directed the film and what year was it released?",
+  "response": [
+    "doc_9004.txt",
+    "doc_3521.txt",
+    "doc_7551.txt",
+    "doc_9009.txt",
+    "doc_5324.txt"
+  ]
+}

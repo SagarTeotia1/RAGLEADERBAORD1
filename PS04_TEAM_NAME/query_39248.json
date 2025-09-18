@@ -1,0 +1,10 @@
+{
+  "query": "What does the passage recommend the country should do to improve its European prospects?",
+  "response": [
+    "doc_15135.txt",
+    "doc_17366.txt",
+    "doc_3580.txt",
+    "doc_17361.txt",
+    "doc_17350.txt"
+  ]
+}

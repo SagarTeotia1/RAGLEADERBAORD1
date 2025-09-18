@@ -1,0 +1,10 @@
+{
+  "query": "What is a well-known Sichuan-style Chinese dish?",
+  "response": [
+    "doc_65.txt",
+    "doc_66.txt",
+    "doc_8757.txt",
+    "doc_8755.txt",
+    "doc_16765.txt"
+  ]
+}

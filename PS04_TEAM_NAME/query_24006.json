@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Roy Buchanan appear on the PBS music program “Austin City Limits”?",
+  "response": [
+    "doc_13923.txt",
+    "doc_17789.txt",
+    "doc_15740.txt",
+    "doc_9697.txt",
+    "doc_9700.txt"
+  ]
+}

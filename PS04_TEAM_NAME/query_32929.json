@@ -1,0 +1,10 @@
+{
+  "query": "What areas in Chad have experienced fighting, and where are the refugee camps located?",
+  "response": [
+    "doc_19182.txt",
+    "doc_19183.txt",
+    "doc_19181.txt",
+    "doc_780.txt",
+    "doc_19185.txt"
+  ]
+}

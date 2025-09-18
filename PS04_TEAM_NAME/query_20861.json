@@ -1,0 +1,10 @@
+{
+  "query": "What type of print (poster) depicts sailors loading and firing guns on deck of a ship, as shown in the Library of Congress document?",
+  "response": [
+    "doc_12027.txt",
+    "doc_13497.txt",
+    "doc_13494.txt",
+    "doc_13503.txt",
+    "doc_13505.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Within what range is Israel’s military located?",
+  "response": [
+    "doc_11851.txt",
+    "doc_22940.txt",
+    "doc_22947.txt",
+    "doc_3417.txt",
+    "doc_22949.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was the Bible translated, according to the provided text?",
+  "response": [
+    "doc_1225.txt",
+    "doc_18616.txt",
+    "doc_18626.txt",
+    "doc_18618.txt",
+    "doc_7132.txt"
+  ]
+}

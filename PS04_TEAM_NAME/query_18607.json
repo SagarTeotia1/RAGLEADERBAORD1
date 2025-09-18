@@ -1,0 +1,10 @@
+{
+  "query": "What shade of MAC lipstick was created in collaboration with Rihanna?",
+  "response": [
+    "doc_10809.txt",
+    "doc_10810.txt",
+    "doc_10804.txt",
+    "doc_10814.txt",
+    "doc_10813.txt"
+  ]
+}

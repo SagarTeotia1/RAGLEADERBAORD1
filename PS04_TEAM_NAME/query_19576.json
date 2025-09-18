@@ -1,0 +1,10 @@
+{
+  "query": "What year did Louisa May Alcott publish her bestselling novel?",
+  "response": [
+    "doc_2333.txt",
+    "doc_11316.txt",
+    "doc_2322.txt",
+    "doc_11309.txt",
+    "doc_2332.txt"
+  ]
+}

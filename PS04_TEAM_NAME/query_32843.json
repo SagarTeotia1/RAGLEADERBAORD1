@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what are some of Walter Piston’s notable students?",
+  "response": [
+    "doc_20196.txt",
+    "doc_5590.txt",
+    "doc_14077.txt",
+    "doc_14079.txt",
+    "doc_20198.txt"
+  ]
+}

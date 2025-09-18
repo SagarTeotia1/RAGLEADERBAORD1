@@ -1,0 +1,10 @@
+{
+  "query": "According to the 1988 memoir, who was the Air Force general who ranked the officer?",
+  "response": [
+    "doc_6481.txt",
+    "doc_14751.txt",
+    "doc_14752.txt",
+    "doc_2682.txt",
+    "doc_6483.txt"
+  ]
+}

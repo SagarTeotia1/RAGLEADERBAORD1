@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was TJ’s previous home like?",
+  "response": [
+    "doc_20277.txt",
+    "doc_7303.txt",
+    "doc_18629.txt",
+    "doc_7304.txt",
+    "doc_6559.txt"
+  ]
+}

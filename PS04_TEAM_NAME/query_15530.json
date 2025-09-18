@@ -1,0 +1,10 @@
+{
+  "query": "What event led to a police raid at Spahn Ranch in 1973?",
+  "response": [
+    "doc_8997.txt",
+    "doc_9006.txt",
+    "doc_9000.txt",
+    "doc_9003.txt",
+    "doc_9004.txt"
+  ]
+}

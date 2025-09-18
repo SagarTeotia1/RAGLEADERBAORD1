@@ -1,0 +1,10 @@
+{
+  "query": "Who did George Foreman lose his heavyweight boxing title to before retiring from professional boxing?",
+  "response": [
+    "doc_7230.txt",
+    "doc_22046.txt",
+    "doc_22045.txt",
+    "doc_22047.txt",
+    "doc_7238.txt"
+  ]
+}

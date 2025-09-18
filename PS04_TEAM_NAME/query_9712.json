@@ -1,0 +1,10 @@
+{
+  "query": "Which geographical feature in South Africa was named after a 17th-century Huguenot pioneer?",
+  "response": [
+    "doc_21713.txt",
+    "doc_21715.txt",
+    "doc_21283.txt",
+    "doc_21281.txt",
+    "doc_21275.txt"
+  ]
+}

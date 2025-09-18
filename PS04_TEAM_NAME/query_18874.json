@@ -1,0 +1,10 @@
+{
+  "query": "What was Pete Rose’s stance on betting on baseball for 14 years before publishing his autobiography?",
+  "response": [
+    "doc_10955.txt",
+    "doc_10960.txt",
+    "doc_10962.txt",
+    "doc_10954.txt",
+    "doc_10956.txt"
+  ]
+}

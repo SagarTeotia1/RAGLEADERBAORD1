@@ -1,0 +1,10 @@
+{
+  "query": "According to the Wikipedia article on Howard Hughes, when was he born?",
+  "response": [
+    "doc_19227.txt",
+    "doc_22086.txt",
+    "doc_4250.txt",
+    "doc_19224.txt",
+    "doc_16984.txt"
+  ]
+}

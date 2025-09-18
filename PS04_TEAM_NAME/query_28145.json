@@ -1,0 +1,10 @@
+{
+  "query": "What was Noah Nochasak doing in northern Quebec, as described in one of the linked articles?",
+  "response": [
+    "doc_21264.txt",
+    "doc_22496.txt",
+    "doc_18427.txt",
+    "doc_18426.txt",
+    "doc_3411.txt"
+  ]
+}

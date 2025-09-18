@@ -1,0 +1,10 @@
+{
+  "query": "Has the European Commission explored alternative methods for calculating population density, such as using total surface area instead of just land surface area?",
+  "response": [
+    "doc_1494.txt",
+    "doc_22723.txt",
+    "doc_8880.txt",
+    "doc_4540.txt",
+    "doc_6167.txt"
+  ]
+}

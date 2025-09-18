@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, where was Richard White Boy Rick Wershe, Jr. born?",
+  "response": [
+    "doc_769.txt",
+    "doc_7315.txt",
+    "doc_7734.txt",
+    "doc_7409.txt",
+    "doc_2564.txt"
+  ]
+}

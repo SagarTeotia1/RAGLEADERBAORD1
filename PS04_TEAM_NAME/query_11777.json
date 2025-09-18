@@ -1,0 +1,10 @@
+{
+  "query": "What kind of business was located on Summit Street?",
+  "response": [
+    "doc_2180.txt",
+    "doc_10528.txt",
+    "doc_4177.txt",
+    "doc_21993.txt",
+    "doc_21996.txt"
+  ]
+}

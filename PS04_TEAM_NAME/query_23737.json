@@ -1,0 +1,10 @@
+{
+  "query": "Which offices are monitoring the situation in Hebron?",
+  "response": [
+    "doc_13780.txt",
+    "doc_17974.txt",
+    "doc_5822.txt",
+    "doc_1277.txt",
+    "doc_12515.txt"
+  ]
+}

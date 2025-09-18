@@ -1,0 +1,10 @@
+{
+  "query": "What is the total amount of expenditure related to Article 13 05 01?",
+  "response": [
+    "doc_22202.txt",
+    "doc_22214.txt",
+    "doc_17484.txt",
+    "doc_22228.txt",
+    "doc_22210.txt"
+  ]
+}

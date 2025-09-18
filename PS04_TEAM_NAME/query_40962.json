@@ -1,0 +1,10 @@
+{
+  "query": "What type of cloth was used in the “Byrd” material described in the passage?",
+  "response": [
+    "doc_1086.txt",
+    "doc_1071.txt",
+    "doc_21616.txt",
+    "doc_21610.txt",
+    "doc_21598.txt"
+  ]
+}

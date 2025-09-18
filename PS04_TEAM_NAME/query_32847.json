@@ -1,0 +1,10 @@
+{
+  "query": "When was the television mini-series “Storm of the Century” released?",
+  "response": [
+    "doc_4240.txt",
+    "doc_4236.txt",
+    "doc_4237.txt",
+    "doc_4238.txt",
+    "doc_4239.txt"
+  ]
+}

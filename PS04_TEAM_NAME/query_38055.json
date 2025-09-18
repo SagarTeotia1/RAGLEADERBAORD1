@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what role does Milky-white play in *Into the Woods*?",
+  "response": [
+    "doc_22315.txt",
+    "doc_22310.txt",
+    "doc_22311.txt",
+    "doc_22314.txt",
+    "doc_22323.txt"
+  ]
+}

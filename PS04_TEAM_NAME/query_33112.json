@@ -1,0 +1,10 @@
+{
+  "query": "What is Scott Wolf’s wife’s name?",
+  "response": [
+    "doc_19272.txt",
+    "doc_19271.txt",
+    "doc_19280.txt",
+    "doc_19273.txt",
+    "doc_19283.txt"
+  ]
+}

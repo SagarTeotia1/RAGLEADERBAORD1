@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the person who set a UK record for the fastest selling download-only music in 2008?",
+  "response": [
+    "doc_17720.txt",
+    "doc_17722.txt",
+    "doc_17730.txt",
+    "doc_17727.txt",
+    "doc_17724.txt"
+  ]
+}

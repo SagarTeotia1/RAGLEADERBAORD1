@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of the debate involving “Situation in Iraq”?",
+  "response": [
+    "doc_1760.txt",
+    "doc_17567.txt",
+    "doc_24082.txt",
+    "doc_4628.txt",
+    "doc_5073.txt"
+  ]
+}

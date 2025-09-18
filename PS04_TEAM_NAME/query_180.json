@@ -1,0 +1,10 @@
+{
+  "query": "What is King Goldemar known for, according to the provided text?",
+  "response": [
+    "doc_1848.txt",
+    "doc_1843.txt",
+    "doc_1838.txt",
+    "doc_1837.txt",
+    "doc_1835.txt"
+  ]
+}

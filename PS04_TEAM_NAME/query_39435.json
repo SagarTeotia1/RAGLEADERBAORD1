@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is ISIS claiming about the Orlando attack?",
+  "response": [
+    "doc_23081.txt",
+    "doc_18785.txt",
+    "doc_22922.txt",
+    "doc_20684.txt",
+    "doc_5703.txt"
+  ]
+}

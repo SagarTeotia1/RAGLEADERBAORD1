@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what are some of the common causes of violence in Southern Sudan?",
+  "response": [
+    "doc_19581.txt",
+    "doc_19185.txt",
+    "doc_6750.txt",
+    "doc_19182.txt",
+    "doc_23114.txt"
+  ]
+}

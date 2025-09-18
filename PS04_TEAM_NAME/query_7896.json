@@ -1,0 +1,10 @@
+{
+  "query": "Which of Grace Kelly’s early films was described as “brooding western”?",
+  "response": [
+    "doc_18826.txt",
+    "doc_4587.txt",
+    "doc_4595.txt",
+    "doc_18827.txt",
+    "doc_18828.txt"
+  ]
+}

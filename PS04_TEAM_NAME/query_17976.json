@@ -1,0 +1,10 @@
+{
+  "query": "Name at least two of Isaac Singer’s novels mentioned in the passage.",
+  "response": [
+    "doc_10394.txt",
+    "doc_10391.txt",
+    "doc_10393.txt",
+    "doc_10398.txt",
+    "doc_10396.txt"
+  ]
+}

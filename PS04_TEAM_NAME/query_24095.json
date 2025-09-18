@@ -1,0 +1,10 @@
+{
+  "query": "What are the three main types of rocks identified on the Earth’s surface, according to the provided text?",
+  "response": [
+    "doc_13981.txt",
+    "doc_12277.txt",
+    "doc_12274.txt",
+    "doc_12280.txt",
+    "doc_12276.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what has the Belgian intelligence agencies reported regarding the Aksahum association?",
+  "response": [
+    "doc_8161.txt",
+    "doc_6728.txt",
+    "doc_12030.txt",
+    "doc_1314.txt",
+    "doc_22694.txt"
+  ]
+}

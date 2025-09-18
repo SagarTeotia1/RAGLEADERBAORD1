@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what geographical features influenced navigation in the Pacific Northwest?",
+  "response": [
+    "doc_15793.txt",
+    "doc_15794.txt",
+    "doc_15792.txt",
+    "doc_15804.txt",
+    "doc_9254.txt"
+  ]
+}

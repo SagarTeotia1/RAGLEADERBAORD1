@@ -1,0 +1,10 @@
+{
+  "query": "What is the Metropolitan Museum of Art’s permanent medieval art collection located in?",
+  "response": [
+    "doc_20379.txt",
+    "doc_14737.txt",
+    "doc_14736.txt",
+    "doc_14738.txt",
+    "doc_14729.txt"
+  ]
+}

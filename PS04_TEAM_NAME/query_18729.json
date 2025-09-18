@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, who are the parents of the Amazon Princess?",
+  "response": [
+    "doc_10882.txt",
+    "doc_10877.txt",
+    "doc_10878.txt",
+    "doc_10879.txt",
+    "doc_10867.txt"
+  ]
+}

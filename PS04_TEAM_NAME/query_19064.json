@@ -1,0 +1,10 @@
+{
+  "query": "What color was used to dye the hair of people in Britain, according to one of the linked documents?",
+  "response": [
+    "doc_11051.txt",
+    "doc_11052.txt",
+    "doc_11048.txt",
+    "doc_11047.txt",
+    "doc_11046.txt"
+  ]
+}

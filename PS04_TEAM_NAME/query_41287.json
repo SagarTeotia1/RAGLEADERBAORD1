@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the 1932 version of “The Three Musketeers” released?",
+  "response": [
+    "doc_24187.txt",
+    "doc_21247.txt",
+    "doc_24188.txt",
+    "doc_21246.txt",
+    "doc_21248.txt"
+  ]
+}

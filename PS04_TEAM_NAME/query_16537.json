@@ -1,0 +1,10 @@
+{
+  "query": "In what city does John Berendt’s novel, *Midnight in the Garden of Good and Evil*, primarily take place?",
+  "response": [
+    "doc_9601.txt",
+    "doc_9602.txt",
+    "doc_9598.txt",
+    "doc_9599.txt",
+    "doc_9600.txt"
+  ]
+}

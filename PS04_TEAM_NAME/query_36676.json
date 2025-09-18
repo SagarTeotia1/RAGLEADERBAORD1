@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the pasta plant started by Uncle Tom?",
+  "response": [
+    "doc_7550.txt",
+    "doc_0.txt",
+    "doc_10529.txt",
+    "doc_15337.txt",
+    "doc_7559.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What state is Tennessee located in?",
+  "response": [
+    "doc_6724.txt",
+    "doc_16590.txt",
+    "doc_16586.txt",
+    "doc_16796.txt",
+    "doc_5161.txt"
+  ]
+}

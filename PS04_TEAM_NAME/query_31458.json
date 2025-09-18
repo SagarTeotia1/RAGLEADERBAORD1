@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the book that details the lives of Roger Williamson, Tony Brise, and Tom Pryce?",
+  "response": [
+    "doc_10953.txt",
+    "doc_10954.txt",
+    "doc_10952.txt",
+    "doc_10955.txt",
+    "doc_3531.txt"
+  ]
+}

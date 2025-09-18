@@ -1,0 +1,10 @@
+{
+  "query": "What is David Bowie instructed to do in his will, as reported in one of the linked articles?",
+  "response": [
+    "doc_15064.txt",
+    "doc_15065.txt",
+    "doc_15067.txt",
+    "doc_15061.txt",
+    "doc_15066.txt"
+  ]
+}

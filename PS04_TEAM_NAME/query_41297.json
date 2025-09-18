@@ -1,0 +1,10 @@
+{
+  "query": "What are some of the requirements for traveling to Mexico, as mentioned in the Wikitravel article?",
+  "response": [
+    "doc_21712.txt",
+    "doc_14433.txt",
+    "doc_539.txt",
+    "doc_14430.txt",
+    "doc_10216.txt"
+  ]
+}

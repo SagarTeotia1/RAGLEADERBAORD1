@@ -1,0 +1,10 @@
+{
+  "query": "What regulatory framework governs the hygiene requirements for food of animal origin relevant to the import of bivalve molluscs into the EU?",
+  "response": [
+    "doc_17301.txt",
+    "doc_19876.txt",
+    "doc_2824.txt",
+    "doc_4409.txt",
+    "doc_12330.txt"
+  ]
+}

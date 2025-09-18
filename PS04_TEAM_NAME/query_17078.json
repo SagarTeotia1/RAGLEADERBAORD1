@@ -1,0 +1,10 @@
+{
+  "query": "Which ballet did Ghislaine Thesmar famously perform the roles of Odette/Odile in?",
+  "response": [
+    "doc_6022.txt",
+    "doc_6014.txt",
+    "doc_18765.txt",
+    "doc_9887.txt",
+    "doc_3973.txt"
+  ]
+}

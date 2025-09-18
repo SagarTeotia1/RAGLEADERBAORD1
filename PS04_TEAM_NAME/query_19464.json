@@ -1,0 +1,10 @@
+{
+  "query": "What significant event was held at Tulane Stadium on New Orleans’ first Mardi Gras?",
+  "response": [
+    "doc_11265.txt",
+    "doc_11260.txt",
+    "doc_11266.txt",
+    "doc_11255.txt",
+    "doc_11267.txt"
+  ]
+}

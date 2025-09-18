@@ -1,0 +1,10 @@
+{
+  "query": "Which country is mentioned in connection with Javier Jara?",
+  "response": [
+    "doc_6526.txt",
+    "doc_14506.txt",
+    "doc_14306.txt",
+    "doc_548.txt",
+    "doc_8852.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What directives are the European Commission being asked to amend regarding safety belts?",
+  "response": [
+    "doc_8445.txt",
+    "doc_8446.txt",
+    "doc_10910.txt",
+    "doc_8444.txt",
+    "doc_8450.txt"
+  ]
+}

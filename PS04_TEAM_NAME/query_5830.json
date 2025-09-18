@@ -1,0 +1,10 @@
+{
+  "query": "Who was appointed as Benjamin Lightfoot in the documents referenced?",
+  "response": [
+    "doc_12843.txt",
+    "doc_12837.txt",
+    "doc_18465.txt",
+    "doc_3396.txt",
+    "doc_18471.txt"
+  ]
+}

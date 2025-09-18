@@ -1,0 +1,10 @@
+{
+  "query": "What are some of the coffee origins mentioned in the text, such as those previously famous before Medellin?",
+  "response": [
+    "doc_23960.txt",
+    "doc_23959.txt",
+    "doc_23958.txt",
+    "doc_23963.txt",
+    "doc_23962.txt"
+  ]
+}

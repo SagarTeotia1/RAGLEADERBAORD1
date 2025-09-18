@@ -1,0 +1,10 @@
+{
+  "query": "Who is Waylon Payne the son of?",
+  "response": [
+    "doc_9183.txt",
+    "doc_9182.txt",
+    "doc_23289.txt",
+    "doc_23291.txt",
+    "doc_744.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of performances are mentioned as being available in Anchorage, Alaska?",
+  "response": [
+    "doc_17097.txt",
+    "doc_17098.txt",
+    "doc_9828.txt",
+    "doc_14495.txt",
+    "doc_13549.txt"
+  ]
+}

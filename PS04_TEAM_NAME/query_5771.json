@@ -1,0 +1,10 @@
+{
+  "query": "What is mentioned as a location in the Philippines that is considered mystical?",
+  "response": [
+    "doc_12061.txt",
+    "doc_12063.txt",
+    "doc_12062.txt",
+    "doc_12059.txt",
+    "doc_5562.txt"
+  ]
+}

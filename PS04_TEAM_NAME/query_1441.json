@@ -1,0 +1,10 @@
+{
+  "query": "According to the “Cmulex.0.6” document, what are some common words listed?",
+  "response": [
+    "doc_16497.txt",
+    "doc_12383.txt",
+    "doc_12590.txt",
+    "doc_12854.txt",
+    "doc_14493.txt"
+  ]
+}

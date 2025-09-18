@@ -1,0 +1,10 @@
+{
+  "query": "What historical event is featured in a History Channel episode referenced in the provided links?",
+  "response": [
+    "doc_2111.txt",
+    "doc_2121.txt",
+    "doc_2122.txt",
+    "doc_206.txt",
+    "doc_516.txt"
+  ]
+}

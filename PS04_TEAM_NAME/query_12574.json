@@ -1,0 +1,10 @@
+{
+  "query": "According to the Chronicle in 1087, what were William’s characteristics?",
+  "response": [
+    "doc_7322.txt",
+    "doc_7331.txt",
+    "doc_7327.txt",
+    "doc_7325.txt",
+    "doc_7336.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of decisions is the Council unable to comment on?",
+  "response": [
+    "doc_8324.txt",
+    "doc_10501.txt",
+    "doc_8513.txt",
+    "doc_10308.txt",
+    "doc_23886.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What year was the album \"Isolate and Medicate\" released?",
+  "response": [
+    "doc_5820.txt",
+    "doc_5819.txt",
+    "doc_17720.txt",
+    "doc_17732.txt",
+    "doc_15010.txt"
+  ]
+}

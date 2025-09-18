@@ -1,0 +1,10 @@
+{
+  "query": "What number was retired by the Portland Trail Blazers in honor of their 1977 NBA Finals victory?",
+  "response": [
+    "doc_5573.txt",
+    "doc_18335.txt",
+    "doc_18338.txt",
+    "doc_18336.txt",
+    "doc_20198.txt"
+  ]
+}

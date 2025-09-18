@@ -1,0 +1,10 @@
+{
+  "query": "Which championships are supported by the 2018 FIA World Rally Championship?",
+  "response": [
+    "doc_8855.txt",
+    "doc_8854.txt",
+    "doc_8853.txt",
+    "doc_9406.txt",
+    "doc_9403.txt"
+  ]
+}

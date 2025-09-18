@@ -1,0 +1,10 @@
+{
+  "query": "What was John Barrymore’s profession?",
+  "response": [
+    "doc_23194.txt",
+    "doc_23198.txt",
+    "doc_23199.txt",
+    "doc_23195.txt",
+    "doc_23196.txt"
+  ]
+}

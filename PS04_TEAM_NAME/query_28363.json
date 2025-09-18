@@ -1,0 +1,10 @@
+{
+  "query": "In Arabic, what does the word “circumcise” derive from?",
+  "response": [
+    "doc_16502.txt",
+    "doc_12139.txt",
+    "doc_15056.txt",
+    "doc_15884.txt",
+    "doc_15898.txt"
+  ]
+}

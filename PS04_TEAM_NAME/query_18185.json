@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Walt Whitman’s *Leaves of Grass* first published?",
+  "response": [
+    "doc_4165.txt",
+    "doc_4172.txt",
+    "doc_4170.txt",
+    "doc_4168.txt",
+    "doc_10080.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, which ancient empires ruled much of North Africa?",
+  "response": [
+    "doc_8786.txt",
+    "doc_8788.txt",
+    "doc_8790.txt",
+    "doc_8784.txt",
+    "doc_8787.txt"
+  ]
+}

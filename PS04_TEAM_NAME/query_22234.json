@@ -1,0 +1,10 @@
+{
+  "query": "What Nobel Prize winner is mentioned in relation to economists like Gary Becker and Richard Posner?",
+  "response": [
+    "doc_12825.txt",
+    "doc_12812.txt",
+    "doc_12821.txt",
+    "doc_12813.txt",
+    "doc_12819.txt"
+  ]
+}

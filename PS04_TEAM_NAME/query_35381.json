@@ -1,0 +1,10 @@
+{
+  "query": "What role does Stromboli play in Pinocchio’s story, according to the provided texts?",
+  "response": [
+    "doc_20619.txt",
+    "doc_20622.txt",
+    "doc_20611.txt",
+    "doc_20615.txt",
+    "doc_20614.txt"
+  ]
+}

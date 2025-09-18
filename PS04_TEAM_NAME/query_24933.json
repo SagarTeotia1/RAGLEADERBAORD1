@@ -1,0 +1,10 @@
+{
+  "query": "What accusation has been thrown around regarding graffiti in Nicaragua?",
+  "response": [
+    "doc_14507.txt",
+    "doc_14506.txt",
+    "doc_14500.txt",
+    "doc_14508.txt",
+    "doc_14504.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was \"Terminator 2: Judgment Day\" released?",
+  "response": [
+    "doc_4987.txt",
+    "doc_4993.txt",
+    "doc_4988.txt",
+    "doc_4994.txt",
+    "doc_4996.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What did Jerry Jones state was the biggest difference between the Giants and the Cowboys?",
+  "response": [
+    "doc_16342.txt",
+    "doc_16343.txt",
+    "doc_6829.txt",
+    "doc_11286.txt",
+    "doc_12444.txt"
+  ]
+}

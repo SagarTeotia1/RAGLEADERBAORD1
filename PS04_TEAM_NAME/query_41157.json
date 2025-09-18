@@ -1,0 +1,10 @@
+{
+  "query": "Which television series did Jeffrey Tambor portray George Bluth Sr. and Oscar Bluth in?",
+  "response": [
+    "doc_24098.txt",
+    "doc_24097.txt",
+    "doc_5204.txt",
+    "doc_5203.txt",
+    "doc_5202.txt"
+  ]
+}

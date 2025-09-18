@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how long after “Hill Street Blues” premiered did “NYPD Blue” debut?",
+  "response": [
+    "doc_5596.txt",
+    "doc_5593.txt",
+    "doc_5605.txt",
+    "doc_5598.txt",
+    "doc_5597.txt"
+  ]
+}

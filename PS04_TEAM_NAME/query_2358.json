@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how long was Gandhi’s march to the sea in 1930?",
+  "response": [
+    "doc_1402.txt",
+    "doc_1418.txt",
+    "doc_1414.txt",
+    "doc_1411.txt",
+    "doc_1410.txt"
+  ]
+}

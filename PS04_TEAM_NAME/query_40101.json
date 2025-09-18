@@ -1,0 +1,10 @@
+{
+  "query": "When did the Bill regarding seat belts become law?",
+  "response": [
+    "doc_23477.txt",
+    "doc_23481.txt",
+    "doc_8445.txt",
+    "doc_23475.txt",
+    "doc_8446.txt"
+  ]
+}

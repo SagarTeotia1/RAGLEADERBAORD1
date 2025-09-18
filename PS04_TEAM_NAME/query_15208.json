@@ -1,0 +1,10 @@
+{
+  "query": "What type of play was John Patrick’s *Teahouse of the August Moon*?",
+  "response": [
+    "doc_8805.txt",
+    "doc_8807.txt",
+    "doc_8804.txt",
+    "doc_8808.txt",
+    "doc_8796.txt"
+  ]
+}

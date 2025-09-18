@@ -1,0 +1,10 @@
+{
+  "query": "What is Woodsy Owl’s famous motto?",
+  "response": [
+    "doc_19206.txt",
+    "doc_19213.txt",
+    "doc_19211.txt",
+    "doc_19205.txt",
+    "doc_19216.txt"
+  ]
+}

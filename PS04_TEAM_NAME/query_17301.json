@@ -1,0 +1,10 @@
+{
+  "query": "What movie was playing over the sound system during the Michael Griswold blog post?",
+  "response": [
+    "doc_19884.txt",
+    "doc_23574.txt",
+    "doc_17850.txt",
+    "doc_19883.txt",
+    "doc_19882.txt"
+  ]
+}

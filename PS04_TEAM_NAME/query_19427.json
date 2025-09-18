@@ -1,0 +1,10 @@
+{
+  "query": "What city in Cyprus is associated with the events surrounding Berengaria’s marriage?",
+  "response": [
+    "doc_11246.txt",
+    "doc_11240.txt",
+    "doc_11243.txt",
+    "doc_11241.txt",
+    "doc_11249.txt"
+  ]
+}

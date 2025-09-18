@@ -1,0 +1,10 @@
+{
+  "query": "How is the square occupied by the King’s Rook identified in descriptive notation?",
+  "response": [
+    "doc_8732.txt",
+    "doc_8734.txt",
+    "doc_8731.txt",
+    "doc_8739.txt",
+    "doc_8730.txt"
+  ]
+}

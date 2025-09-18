@@ -1,0 +1,10 @@
+{
+  "query": "What significant event occurred after the Battle of Antietam that shifted the nature of the Civil War?",
+  "response": [
+    "doc_192.txt",
+    "doc_194.txt",
+    "doc_206.txt",
+    "doc_197.txt",
+    "doc_190.txt"
+  ]
+}

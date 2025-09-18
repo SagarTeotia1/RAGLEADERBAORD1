@@ -1,0 +1,10 @@
+{
+  "query": "What significant event occurred between East and West Germany during Willy Brandt’s time as chancellor?",
+  "response": [
+    "doc_21739.txt",
+    "doc_21742.txt",
+    "doc_21744.txt",
+    "doc_21735.txt",
+    "doc_21743.txt"
+  ]
+}

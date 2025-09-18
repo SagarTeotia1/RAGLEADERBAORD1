@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of one of W.C. Handy’s most famous compositions?",
+  "response": [
+    "doc_1907.txt",
+    "doc_1908.txt",
+    "doc_1911.txt",
+    "doc_1910.txt",
+    "doc_1906.txt"
+  ]
+}

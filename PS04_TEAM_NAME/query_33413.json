@@ -1,0 +1,10 @@
+{
+  "query": "What position did James Logan hold in Pennsylvania in 1731?",
+  "response": [
+    "doc_19469.txt",
+    "doc_17295.txt",
+    "doc_2714.txt",
+    "doc_2710.txt",
+    "doc_2713.txt"
+  ]
+}

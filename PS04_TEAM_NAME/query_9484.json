@@ -1,0 +1,10 @@
+{
+  "query": "What directives are addressed to publicly traded EU companies?",
+  "response": [
+    "doc_5472.txt",
+    "doc_5476.txt",
+    "doc_5477.txt",
+    "doc_18305.txt",
+    "doc_5475.txt"
+  ]
+}

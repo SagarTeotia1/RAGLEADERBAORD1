@@ -1,0 +1,10 @@
+{
+  "query": "What movie is Clint Eastwood's \"Flags of Our Fathers and Letters from Iwo Jima\" described as?",
+  "response": [
+    "doc_1578.txt",
+    "doc_1576.txt",
+    "doc_1580.txt",
+    "doc_1574.txt",
+    "doc_1577.txt"
+  ]
+}

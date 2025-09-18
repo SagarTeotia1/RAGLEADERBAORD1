@@ -1,0 +1,10 @@
+{
+  "query": "Which actors portrayed Midge and Bob Pinciotti?",
+  "response": [
+    "doc_18863.txt",
+    "doc_15854.txt",
+    "doc_7078.txt",
+    "doc_3741.txt",
+    "doc_15853.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of work has Mark Hamill been involved in?",
+  "response": [
+    "doc_16137.txt",
+    "doc_16136.txt",
+    "doc_1570.txt",
+    "doc_17132.txt",
+    "doc_1568.txt"
+  ]
+}

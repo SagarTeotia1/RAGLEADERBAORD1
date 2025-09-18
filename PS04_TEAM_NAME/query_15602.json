@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Naumann’s condition after detailing the CIA involvement?",
+  "response": [
+    "doc_19256.txt",
+    "doc_20672.txt",
+    "doc_20678.txt",
+    "doc_19255.txt",
+    "doc_19559.txt"
+  ]
+}

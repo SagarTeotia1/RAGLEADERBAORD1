@@ -1,0 +1,10 @@
+{
+  "query": "What was a common practice regarding ale and beer brewing in England, as described in the “Beer in England” Wikipedia article?",
+  "response": [
+    "doc_11720.txt",
+    "doc_2209.txt",
+    "doc_2212.txt",
+    "doc_11718.txt",
+    "doc_11721.txt"
+  ]
+}

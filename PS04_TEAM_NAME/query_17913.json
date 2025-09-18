@@ -1,0 +1,10 @@
+{
+  "query": "What monarchies are specifically mentioned in the passage (e.g., Austria, Czechoslovakia)?",
+  "response": [
+    "doc_10372.txt",
+    "doc_10374.txt",
+    "doc_10370.txt",
+    "doc_7206.txt",
+    "doc_7201.txt"
+  ]
+}

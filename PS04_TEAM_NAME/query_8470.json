@@ -1,0 +1,10 @@
+{
+  "query": "What movie did Orson Welles direct when he was 25 years old, and initially wasn't recognized as *Citizen Kane*?",
+  "response": [
+    "doc_4926.txt",
+    "doc_4910.txt",
+    "doc_4922.txt",
+    "doc_4912.txt",
+    "doc_4916.txt"
+  ]
+}

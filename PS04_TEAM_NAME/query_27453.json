@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of the Common Emergency Communication and Information System (CECIS)?",
+  "response": [
+    "doc_15950.txt",
+    "doc_15949.txt",
+    "doc_11886.txt",
+    "doc_18904.txt",
+    "doc_6820.txt"
+  ]
+}

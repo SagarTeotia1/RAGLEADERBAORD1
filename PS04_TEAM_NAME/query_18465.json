@@ -1,0 +1,10 @@
+{
+  "query": "What does the First Amendment protect, as described in one of the linked documents, regarding the ability to speak publicly?",
+  "response": [
+    "doc_8576.txt",
+    "doc_8575.txt",
+    "doc_8579.txt",
+    "doc_8565.txt",
+    "doc_8583.txt"
+  ]
+}

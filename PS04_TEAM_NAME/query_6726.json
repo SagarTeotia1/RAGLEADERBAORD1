@@ -1,0 +1,10 @@
+{
+  "query": "According to reviews, what is a notable element of the plot in *Son of Rosemary*?",
+  "response": [
+    "doc_3863.txt",
+    "doc_3861.txt",
+    "doc_3865.txt",
+    "doc_3868.txt",
+    "doc_3862.txt"
+  ]
+}

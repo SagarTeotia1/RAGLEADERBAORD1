@@ -1,0 +1,10 @@
+{
+  "query": "What type of tribute band is described as “one of the world’s finest all-metal Bee Gees tribute bands”?",
+  "response": [
+    "doc_903.txt",
+    "doc_904.txt",
+    "doc_2406.txt",
+    "doc_19995.txt",
+    "doc_19987.txt"
+  ]
+}

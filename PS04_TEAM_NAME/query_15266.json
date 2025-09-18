@@ -1,0 +1,10 @@
+{
+  "query": "Which countries border Argentina, according to the provided text?",
+  "response": [
+    "doc_8851.txt",
+    "doc_23423.txt",
+    "doc_8841.txt",
+    "doc_8850.txt",
+    "doc_8842.txt"
+  ]
+}

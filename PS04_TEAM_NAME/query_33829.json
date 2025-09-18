@@ -1,0 +1,10 @@
+{
+  "query": "According to multiple references, what phrase does Harry Callahan often say to the audience?",
+  "response": [
+    "doc_19687.txt",
+    "doc_19690.txt",
+    "doc_19686.txt",
+    "doc_19692.txt",
+    "doc_19689.txt"
+  ]
+}

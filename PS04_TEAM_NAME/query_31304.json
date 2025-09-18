@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did Keynes describe the environment as?",
+  "response": [
+    "doc_18261.txt",
+    "doc_9957.txt",
+    "doc_9298.txt",
+    "doc_9299.txt",
+    "doc_6166.txt"
+  ]
+}

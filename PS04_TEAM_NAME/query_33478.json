@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate cost to the federal government when Lincoln Savings and Loan failed?",
+  "response": [
+    "doc_19511.txt",
+    "doc_19513.txt",
+    "doc_19515.txt",
+    "doc_19517.txt",
+    "doc_19512.txt"
+  ]
+}

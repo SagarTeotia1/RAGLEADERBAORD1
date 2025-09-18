@@ -1,0 +1,10 @@
+{
+  "query": "What are William and Katherine discussing about Thomasin?",
+  "response": [
+    "doc_11318.txt",
+    "doc_23755.txt",
+    "doc_9988.txt",
+    "doc_22257.txt",
+    "doc_4692.txt"
+  ]
+}

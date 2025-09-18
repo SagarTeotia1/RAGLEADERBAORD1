@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of EU GDP does tourism account for?",
+  "response": [
+    "doc_7949.txt",
+    "doc_15326.txt",
+    "doc_12940.txt",
+    "doc_15648.txt",
+    "doc_12615.txt"
+  ]
+}

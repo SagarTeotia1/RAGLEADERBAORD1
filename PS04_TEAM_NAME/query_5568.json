@@ -1,0 +1,10 @@
+{
+  "query": "What action is the European Parliament requesting the Commission to undertake regarding data related to EGF funding?",
+  "response": [
+    "doc_3250.txt",
+    "doc_3251.txt",
+    "doc_3247.txt",
+    "doc_9151.txt",
+    "doc_3249.txt"
+  ]
+}

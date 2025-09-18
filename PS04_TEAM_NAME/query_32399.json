@@ -1,0 +1,10 @@
+{
+  "query": "What year was the 101st Airborne Division removed from parachute status?",
+  "response": [
+    "doc_18899.txt",
+    "doc_6483.txt",
+    "doc_14752.txt",
+    "doc_6478.txt",
+    "doc_18399.txt"
+  ]
+}

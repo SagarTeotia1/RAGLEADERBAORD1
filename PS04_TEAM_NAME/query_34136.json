@@ -1,0 +1,10 @@
+{
+  "query": "For how long did Dian Fossey live amongst the mountain gorillas?",
+  "response": [
+    "doc_19865.txt",
+    "doc_19867.txt",
+    "doc_19861.txt",
+    "doc_19862.txt",
+    "doc_19870.txt"
+  ]
+}

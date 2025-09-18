@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which national emblem has been used in Canada since 1860?",
+  "response": [
+    "doc_7890.txt",
+    "doc_7891.txt",
+    "doc_7895.txt",
+    "doc_7893.txt",
+    "doc_7889.txt"
+  ]
+}

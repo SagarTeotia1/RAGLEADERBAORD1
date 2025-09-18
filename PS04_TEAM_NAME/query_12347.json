@@ -1,0 +1,10 @@
+{
+  "query": "What roles do Lauren Graham and Alexis Bledel reprise in the revival of *Gilmore Girls*?",
+  "response": [
+    "doc_7180.txt",
+    "doc_7182.txt",
+    "doc_7186.txt",
+    "doc_7188.txt",
+    "doc_7193.txt"
+  ]
+}

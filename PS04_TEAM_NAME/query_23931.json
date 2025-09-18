@@ -1,0 +1,10 @@
+{
+  "query": "What was the cause of death for Natasha Richardson, according to the article from Today.com?",
+  "response": [
+    "doc_13882.txt",
+    "doc_445.txt",
+    "doc_435.txt",
+    "doc_444.txt",
+    "doc_13879.txt"
+  ]
+}

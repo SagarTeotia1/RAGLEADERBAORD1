@@ -1,0 +1,10 @@
+{
+  "query": "What is the location of the Bardenas area?",
+  "response": [
+    "doc_23533.txt",
+    "doc_23532.txt",
+    "doc_23536.txt",
+    "doc_1006.txt",
+    "doc_1002.txt"
+  ]
+}

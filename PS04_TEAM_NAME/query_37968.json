@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, who excluded Sir Thomas Maleore/Malory from pardon?",
+  "response": [
+    "doc_22258.txt",
+    "doc_22260.txt",
+    "doc_22255.txt",
+    "doc_22250.txt",
+    "doc_22254.txt"
+  ]
+}

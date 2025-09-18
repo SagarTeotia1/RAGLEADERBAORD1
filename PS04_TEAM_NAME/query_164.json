@@ -1,0 +1,10 @@
+{
+  "query": "What important institutions are located in Dresden?",
+  "response": [
+    "doc_79.txt",
+    "doc_23824.txt",
+    "doc_23825.txt",
+    "doc_23820.txt",
+    "doc_23819.txt"
+  ]
+}

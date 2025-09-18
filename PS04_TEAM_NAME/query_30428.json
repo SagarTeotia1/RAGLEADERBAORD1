@@ -1,0 +1,10 @@
+{
+  "query": "What job was Mario Ruoppolo given in the film?",
+  "response": [
+    "doc_17698.txt",
+    "doc_17699.txt",
+    "doc_17708.txt",
+    "doc_17706.txt",
+    "doc_17701.txt"
+  ]
+}

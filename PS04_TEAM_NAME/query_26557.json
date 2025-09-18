@@ -1,0 +1,10 @@
+{
+  "query": "What activities was the person involved in during high school, as indicated by the Great Neck Record Index?",
+  "response": [
+    "doc_15445.txt",
+    "doc_15440.txt",
+    "doc_15441.txt",
+    "doc_8676.txt",
+    "doc_15444.txt"
+  ]
+}

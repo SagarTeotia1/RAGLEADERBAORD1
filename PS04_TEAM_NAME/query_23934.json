@@ -1,0 +1,10 @@
+{
+  "query": "What crime was Willie convicted of?",
+  "response": [
+    "doc_13883.txt",
+    "doc_22297.txt",
+    "doc_10837.txt",
+    "doc_16997.txt",
+    "doc_10961.txt"
+  ]
+}

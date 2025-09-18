@@ -1,0 +1,10 @@
+{
+  "query": "What length does an ElkRidge trailer extend to?",
+  "response": [
+    "doc_8245.txt",
+    "doc_8244.txt",
+    "doc_21858.txt",
+    "doc_21859.txt",
+    "doc_21856.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Carmen dealing with while running a goat dairy?",
+  "response": [
+    "doc_863.txt",
+    "doc_860.txt",
+    "doc_859.txt",
+    "doc_861.txt",
+    "doc_864.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was the first holder of the OVW Women's Championship?",
+  "response": [
+    "doc_17052.txt",
+    "doc_17053.txt",
+    "doc_22684.txt",
+    "doc_17055.txt",
+    "doc_15017.txt"
+  ]
+}

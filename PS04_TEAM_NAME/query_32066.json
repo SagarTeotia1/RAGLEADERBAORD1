@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many employees does the U.S. government have?",
+  "response": [
+    "doc_9120.txt",
+    "doc_11920.txt",
+    "doc_46.txt",
+    "doc_18683.txt",
+    "doc_9116.txt"
+  ]
+}

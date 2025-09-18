@@ -1,0 +1,10 @@
+{
+  "query": "What statute was used by Eastman Kodak to file a complaint regarding Japanese trade practices in 1995?",
+  "response": [
+    "doc_10600.txt",
+    "doc_10602.txt",
+    "doc_10604.txt",
+    "doc_10601.txt",
+    "doc_10605.txt"
+  ]
+}

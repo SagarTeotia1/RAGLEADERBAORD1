@@ -1,0 +1,10 @@
+{
+  "query": "What is Richard Caldwell known for doing with rawhide?",
+  "response": [
+    "doc_2282.txt",
+    "doc_2288.txt",
+    "doc_2284.txt",
+    "doc_2285.txt",
+    "doc_2287.txt"
+  ]
+}

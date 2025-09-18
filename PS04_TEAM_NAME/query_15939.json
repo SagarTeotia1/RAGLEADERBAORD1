@@ -1,0 +1,10 @@
+{
+  "query": "In what year were Kerouac and Ginsberg visiting someone?",
+  "response": [
+    "doc_9241.txt",
+    "doc_9235.txt",
+    "doc_9245.txt",
+    "doc_9237.txt",
+    "doc_9234.txt"
+  ]
+}

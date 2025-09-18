@@ -1,0 +1,10 @@
+{
+  "query": "What was the key focus of the meeting regarding Somalia?",
+  "response": [
+    "doc_21403.txt",
+    "doc_17133.txt",
+    "doc_14403.txt",
+    "doc_14401.txt",
+    "doc_17134.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What geographical region is Iran located in, and what bodies of water border it?",
+  "response": [
+    "doc_22940.txt",
+    "doc_22941.txt",
+    "doc_9584.txt",
+    "doc_22945.txt",
+    "doc_22938.txt"
+  ]
+}

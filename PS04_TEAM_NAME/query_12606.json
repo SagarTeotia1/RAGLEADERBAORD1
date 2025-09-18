@@ -1,0 +1,10 @@
+{
+  "query": "In what year did William the Conqueror burn the town of Mantes?",
+  "response": [
+    "doc_7336.txt",
+    "doc_7332.txt",
+    "doc_7330.txt",
+    "doc_7331.txt",
+    "doc_7329.txt"
+  ]
+}

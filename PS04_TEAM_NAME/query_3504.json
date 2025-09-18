@@ -1,0 +1,10 @@
+{
+  "query": "What type of ceremony took place in New York City in 2005, involving a seeing eye dog?",
+  "response": [
+    "doc_2069.txt",
+    "doc_2067.txt",
+    "doc_2085.txt",
+    "doc_12181.txt",
+    "doc_2074.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What position does Tom Sharky hold at the beginning of *Sharky’s Machine*?",
+  "response": [
+    "doc_4577.txt",
+    "doc_4578.txt",
+    "doc_4582.txt",
+    "doc_4581.txt",
+    "doc_4583.txt"
+  ]
+}

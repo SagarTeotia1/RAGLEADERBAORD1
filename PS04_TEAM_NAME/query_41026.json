@@ -1,0 +1,10 @@
+{
+  "query": "What cities experienced significant immigration in the mid-19th century, such as Saint Louis and Chicago?",
+  "response": [
+    "doc_21162.txt",
+    "doc_21161.txt",
+    "doc_21168.txt",
+    "doc_21167.txt",
+    "doc_2716.txt"
+  ]
+}

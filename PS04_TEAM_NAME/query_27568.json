@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of facts presented by Fox News are identified as “pants on fire” in one of the linked articles?",
+  "response": [
+    "doc_16029.txt",
+    "doc_3903.txt",
+    "doc_16030.txt",
+    "doc_3893.txt",
+    "doc_3909.txt"
+  ]
+}

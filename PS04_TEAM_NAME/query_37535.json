@@ -1,0 +1,10 @@
+{
+  "query": "What company was founded by Charles Tiffany in downtown New York?",
+  "response": [
+    "doc_21992.txt",
+    "doc_21996.txt",
+    "doc_21994.txt",
+    "doc_21995.txt",
+    "doc_21991.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Besides English, what is the official language of one of the countries in Central America?",
+  "response": [
+    "doc_536.txt",
+    "doc_537.txt",
+    "doc_534.txt",
+    "doc_535.txt",
+    "doc_539.txt"
+  ]
+}

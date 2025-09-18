@@ -1,0 +1,10 @@
+{
+  "query": "Which president was targeted by John Hinckley Jr. in 1981?",
+  "response": [
+    "doc_20671.txt",
+    "doc_20670.txt",
+    "doc_20681.txt",
+    "doc_20674.txt",
+    "doc_20688.txt"
+  ]
+}

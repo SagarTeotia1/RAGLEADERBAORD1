@@ -1,0 +1,10 @@
+{
+  "query": "What type of requests are transmitted to the Director of the Office for their opinion?",
+  "response": [
+    "doc_13338.txt",
+    "doc_13331.txt",
+    "doc_13332.txt",
+    "doc_13335.txt",
+    "doc_13336.txt"
+  ]
+}

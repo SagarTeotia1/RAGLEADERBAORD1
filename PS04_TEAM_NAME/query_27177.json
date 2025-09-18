@@ -1,0 +1,10 @@
+{
+  "query": "What ingredients are commonly used in a Greek salad, according to the provided links?",
+  "response": [
+    "doc_15779.txt",
+    "doc_9718.txt",
+    "doc_15786.txt",
+    "doc_15784.txt",
+    "doc_15780.txt"
+  ]
+}

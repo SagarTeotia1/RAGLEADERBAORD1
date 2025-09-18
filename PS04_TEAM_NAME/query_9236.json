@@ -1,0 +1,10 @@
+{
+  "query": "What was the original inspiration for Alfred Hitchcock’s film *Rope*?",
+  "response": [
+    "doc_5324.txt",
+    "doc_5325.txt",
+    "doc_5327.txt",
+    "doc_5323.txt",
+    "doc_5326.txt"
+  ]
+}

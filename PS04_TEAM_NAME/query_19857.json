@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is the origin of the Santa Claus tradition?",
+  "response": [
+    "doc_11446.txt",
+    "doc_11450.txt",
+    "doc_11461.txt",
+    "doc_11442.txt",
+    "doc_11455.txt"
+  ]
+}

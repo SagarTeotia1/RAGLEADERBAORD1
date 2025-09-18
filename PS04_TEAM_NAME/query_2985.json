@@ -1,0 +1,10 @@
+{
+  "query": "What was the location of Shiloh, and what action did the people take regarding the ark there?",
+  "response": [
+    "doc_200.txt",
+    "doc_192.txt",
+    "doc_206.txt",
+    "doc_194.txt",
+    "doc_193.txt"
+  ]
+}

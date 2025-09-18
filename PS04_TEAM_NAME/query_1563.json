@@ -1,0 +1,10 @@
+{
+  "query": "For how many years did U.S. officials organize the Berlin Airlift?",
+  "response": [
+    "doc_886.txt",
+    "doc_883.txt",
+    "doc_875.txt",
+    "doc_878.txt",
+    "doc_876.txt"
+  ]
+}

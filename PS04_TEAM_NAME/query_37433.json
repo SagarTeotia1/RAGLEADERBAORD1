@@ -1,0 +1,10 @@
+{
+  "query": "What is the French word for coffee?",
+  "response": [
+    "doc_21925.txt",
+    "doc_21924.txt",
+    "doc_5462.txt",
+    "doc_5112.txt",
+    "doc_21919.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific issue does the draft resolution criticize regarding the EU institutions’ online presence?",
+  "response": [
+    "doc_18351.txt",
+    "doc_23231.txt",
+    "doc_2201.txt",
+    "doc_2200.txt",
+    "doc_16887.txt"
+  ]
+}

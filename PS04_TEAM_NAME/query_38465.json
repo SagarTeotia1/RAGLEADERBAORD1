@@ -1,0 +1,10 @@
+{
+  "query": "What band shared a stage with Journey in a 2014 concert review, alongside Joan Jett and the Blackhearts?",
+  "response": [
+    "doc_22558.txt",
+    "doc_22556.txt",
+    "doc_22559.txt",
+    "doc_22554.txt",
+    "doc_22561.txt"
+  ]
+}

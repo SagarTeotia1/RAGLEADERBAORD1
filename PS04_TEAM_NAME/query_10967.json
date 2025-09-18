@@ -1,0 +1,10 @@
+{
+  "query": "Which baseball player is referred to as \"Mad Dog\" or \"The Professor\"?",
+  "response": [
+    "doc_23047.txt",
+    "doc_23046.txt",
+    "doc_6350.txt",
+    "doc_359.txt",
+    "doc_364.txt"
+  ]
+}

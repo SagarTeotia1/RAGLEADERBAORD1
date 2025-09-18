@@ -1,0 +1,10 @@
+{
+  "query": "Where are whale watching tours predominantly offered in New Zealand?",
+  "response": [
+    "doc_22342.txt",
+    "doc_22341.txt",
+    "doc_22339.txt",
+    "doc_8847.txt",
+    "doc_22340.txt"
+  ]
+}

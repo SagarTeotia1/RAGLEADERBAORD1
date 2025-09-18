@@ -1,0 +1,10 @@
+{
+  "query": "What did the Italian Court of Cassation find regarding emissions from the thermal power station?",
+  "response": [
+    "doc_8893.txt",
+    "doc_7964.txt",
+    "doc_16709.txt",
+    "doc_20110.txt",
+    "doc_7873.txt"
+  ]
+}

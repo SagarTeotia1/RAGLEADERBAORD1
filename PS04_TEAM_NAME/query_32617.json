@@ -1,0 +1,10 @@
+{
+  "query": "What was Jack Benny considered as?",
+  "response": [
+    "doc_3742.txt",
+    "doc_3741.txt",
+    "doc_22906.txt",
+    "doc_17421.txt",
+    "doc_9965.txt"
+  ]
+}

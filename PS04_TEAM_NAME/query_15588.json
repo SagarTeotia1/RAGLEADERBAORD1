@@ -1,0 +1,10 @@
+{
+  "query": "What was Charles Tufts’s motivation for donating the land for the university campus?",
+  "response": [
+    "doc_12230.txt",
+    "doc_14453.txt",
+    "doc_12229.txt",
+    "doc_9024.txt",
+    "doc_14450.txt"
+  ]
+}

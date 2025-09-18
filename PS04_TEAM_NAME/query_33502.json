@@ -1,0 +1,10 @@
+{
+  "query": "What specific Commission communications are included in this analysis?",
+  "response": [
+    "doc_23845.txt",
+    "doc_16655.txt",
+    "doc_2635.txt",
+    "doc_21624.txt",
+    "doc_23870.txt"
+  ]
+}

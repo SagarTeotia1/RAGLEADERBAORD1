@@ -1,0 +1,10 @@
+{
+  "query": "When did Marco Polo and his father and uncle arrive at the court of Kublai Khan?",
+  "response": [
+    "doc_2300.txt",
+    "doc_2298.txt",
+    "doc_2299.txt",
+    "doc_2297.txt",
+    "doc_2308.txt"
+  ]
+}

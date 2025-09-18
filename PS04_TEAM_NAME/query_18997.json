@@ -1,0 +1,10 @@
+{
+  "query": "What was the name given to the area of Australia by Captain Cook?",
+  "response": [
+    "doc_11010.txt",
+    "doc_11012.txt",
+    "doc_11008.txt",
+    "doc_11011.txt",
+    "doc_11009.txt"
+  ]
+}

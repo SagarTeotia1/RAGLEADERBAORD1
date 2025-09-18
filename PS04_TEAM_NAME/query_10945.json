@@ -1,0 +1,10 @@
+{
+  "query": "What legal issue led to Lennon including three Levy-owned songs on “Rock ‘n’ Roll”?",
+  "response": [
+    "doc_11426.txt",
+    "doc_8025.txt",
+    "doc_19998.txt",
+    "doc_11418.txt",
+    "doc_2796.txt"
+  ]
+}

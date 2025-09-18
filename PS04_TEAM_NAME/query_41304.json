@@ -1,0 +1,10 @@
+{
+  "query": "What is the current status of the US dollar’s marketability internationally?",
+  "response": [
+    "doc_2946.txt",
+    "doc_24196.txt",
+    "doc_21726.txt",
+    "doc_24212.txt",
+    "doc_5917.txt"
+  ]
+}

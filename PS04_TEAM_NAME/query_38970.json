@@ -1,0 +1,10 @@
+{
+  "query": "What year were the oldest bells in North America installed?",
+  "response": [
+    "doc_22821.txt",
+    "doc_22826.txt",
+    "doc_22815.txt",
+    "doc_22813.txt",
+    "doc_22814.txt"
+  ]
+}

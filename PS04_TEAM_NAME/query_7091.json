@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the second-largest city in Arizona?",
+  "response": [
+    "doc_4059.txt",
+    "doc_9336.txt",
+    "doc_9338.txt",
+    "doc_9335.txt",
+    "doc_9331.txt"
+  ]
+}

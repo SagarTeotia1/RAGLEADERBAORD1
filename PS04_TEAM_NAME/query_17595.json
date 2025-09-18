@@ -1,0 +1,10 @@
+{
+  "query": "What date was the Territory Stories paper delivered on May 12, 2003?",
+  "response": [
+    "doc_1774.txt",
+    "doc_1781.txt",
+    "doc_2085.txt",
+    "doc_1770.txt",
+    "doc_1765.txt"
+  ]
+}

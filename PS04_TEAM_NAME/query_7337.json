@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Conrad Hilton start his hotel business?",
+  "response": [
+    "doc_4250.txt",
+    "doc_4253.txt",
+    "doc_4261.txt",
+    "doc_4262.txt",
+    "doc_4255.txt"
+  ]
+}

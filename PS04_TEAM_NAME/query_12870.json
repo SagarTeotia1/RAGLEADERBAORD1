@@ -1,0 +1,10 @@
+{
+  "query": "During which time period did Jerry Lee Lewis and Ray Charles become known to him?",
+  "response": [
+    "doc_9471.txt",
+    "doc_15907.txt",
+    "doc_9469.txt",
+    "doc_9454.txt",
+    "doc_9459.txt"
+  ]
+}

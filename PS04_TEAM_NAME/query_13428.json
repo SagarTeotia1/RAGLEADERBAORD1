@@ -1,0 +1,10 @@
+{
+  "query": "What was Steve Bonino’s father’s profession?",
+  "response": [
+    "doc_5598.txt",
+    "doc_5595.txt",
+    "doc_5605.txt",
+    "doc_5604.txt",
+    "doc_7856.txt"
+  ]
+}

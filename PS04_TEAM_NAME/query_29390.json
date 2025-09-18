@@ -1,0 +1,10 @@
+{
+  "query": "What types of activities did Susan Salter enjoy with her friends, according to one of the linked articles?",
+  "response": [
+    "doc_9733.txt",
+    "doc_17107.txt",
+    "doc_13547.txt",
+    "doc_10830.txt",
+    "doc_9562.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Patrick Henry’s famous quote regarding liberty and death?",
+  "response": [
+    "doc_339.txt",
+    "doc_338.txt",
+    "doc_345.txt",
+    "doc_341.txt",
+    "doc_340.txt"
+  ]
+}

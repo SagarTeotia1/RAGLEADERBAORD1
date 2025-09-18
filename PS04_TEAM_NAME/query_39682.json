@@ -1,0 +1,10 @@
+{
+  "query": "What specific difficulty related to residence documents was highlighted by petitioners in the \"Stockholm Program\"?",
+  "response": [
+    "doc_7910.txt",
+    "doc_23237.txt",
+    "doc_18726.txt",
+    "doc_23236.txt",
+    "doc_12006.txt"
+  ]
+}

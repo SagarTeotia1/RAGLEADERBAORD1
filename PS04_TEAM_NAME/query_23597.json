@@ -1,0 +1,10 @@
+{
+  "query": "According to the Guardian article, what was Keegan’s characteristic demeanor?",
+  "response": [
+    "doc_13650.txt",
+    "doc_7714.txt",
+    "doc_12659.txt",
+    "doc_9562.txt",
+    "doc_6564.txt"
+  ]
+}

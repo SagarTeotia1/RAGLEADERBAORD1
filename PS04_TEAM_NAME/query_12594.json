@@ -1,0 +1,10 @@
+{
+  "query": "At what age did William succeed his father as Duke of Normandy?",
+  "response": [
+    "doc_7333.txt",
+    "doc_7331.txt",
+    "doc_7323.txt",
+    "doc_7336.txt",
+    "doc_7324.txt"
+  ]
+}

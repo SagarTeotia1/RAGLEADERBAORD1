@@ -1,0 +1,10 @@
+{
+  "query": "What types of food were preferred in medieval Europe?",
+  "response": [
+    "doc_19449.txt",
+    "doc_21929.txt",
+    "doc_21932.txt",
+    "doc_10687.txt",
+    "doc_19441.txt"
+  ]
+}

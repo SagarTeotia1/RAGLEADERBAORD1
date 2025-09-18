@@ -1,0 +1,10 @@
+{
+  "query": "Who wrote the song “Dear John”?",
+  "response": [
+    "doc_23434.txt",
+    "doc_23433.txt",
+    "doc_23435.txt",
+    "doc_11430.txt",
+    "doc_20742.txt"
+  ]
+}

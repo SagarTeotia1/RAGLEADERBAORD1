@@ -1,0 +1,10 @@
+{
+  "query": "How many teams are in the Big Ten conference?",
+  "response": [
+    "doc_24239.txt",
+    "doc_24251.txt",
+    "doc_24240.txt",
+    "doc_24250.txt",
+    "doc_24237.txt"
+  ]
+}

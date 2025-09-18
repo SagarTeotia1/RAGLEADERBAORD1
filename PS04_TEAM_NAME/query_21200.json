@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the movie that inspired the nickname “Scarface,” and what era does it depict?",
+  "response": [
+    "doc_12242.txt",
+    "doc_12243.txt",
+    "doc_12240.txt",
+    "doc_12249.txt",
+    "doc_12237.txt"
+  ]
+}

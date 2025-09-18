@@ -1,0 +1,10 @@
+{
+  "query": "To whom was the European Parliament instructed to send its position regarding the agreement?",
+  "response": [
+    "doc_13231.txt",
+    "doc_11020.txt",
+    "doc_13350.txt",
+    "doc_13356.txt",
+    "doc_4868.txt"
+  ]
+}

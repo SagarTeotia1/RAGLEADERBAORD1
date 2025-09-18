@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of Republicans voted for the Act?",
+  "response": [
+    "doc_3814.txt",
+    "doc_8941.txt",
+    "doc_1924.txt",
+    "doc_8938.txt",
+    "doc_1937.txt"
+  ]
+}

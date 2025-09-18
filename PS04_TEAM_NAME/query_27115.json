@@ -1,0 +1,10 @@
+{
+  "query": "Who led Big Country on a reunion tour of Europe last year?",
+  "response": [
+    "doc_15739.txt",
+    "doc_15741.txt",
+    "doc_15744.txt",
+    "doc_15742.txt",
+    "doc_15743.txt"
+  ]
+}

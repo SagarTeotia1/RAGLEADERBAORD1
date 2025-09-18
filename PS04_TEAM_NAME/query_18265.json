@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of Ray Mancini’s father?",
+  "response": [
+    "doc_10579.txt",
+    "doc_10583.txt",
+    "doc_10577.txt",
+    "doc_21313.txt",
+    "doc_21314.txt"
+  ]
+}

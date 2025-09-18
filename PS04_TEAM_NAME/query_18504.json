@@ -1,0 +1,10 @@
+{
+  "query": "What was Manny Cotto’s role in the events described?",
+  "response": [
+    "doc_10586.txt",
+    "doc_10583.txt",
+    "doc_10726.txt",
+    "doc_10578.txt",
+    "doc_10574.txt"
+  ]
+}

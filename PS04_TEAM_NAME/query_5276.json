@@ -1,0 +1,10 @@
+{
+  "query": "In what year was SV Darmstadt 98 founded?",
+  "response": [
+    "doc_3072.txt",
+    "doc_3073.txt",
+    "doc_24004.txt",
+    "doc_657.txt",
+    "doc_6207.txt"
+  ]
+}

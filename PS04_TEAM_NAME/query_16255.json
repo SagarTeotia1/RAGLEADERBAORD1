@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate size of the land area associated with TNT?",
+  "response": [
+    "doc_9412.txt",
+    "doc_9419.txt",
+    "doc_9417.txt",
+    "doc_9414.txt",
+    "doc_9426.txt"
+  ]
+}

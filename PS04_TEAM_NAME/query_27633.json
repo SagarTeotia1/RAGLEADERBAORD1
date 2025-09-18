@@ -1,0 +1,10 @@
+{
+  "query": "Who was the President of the United States during the period described in the passage?",
+  "response": [
+    "doc_3762.txt",
+    "doc_3757.txt",
+    "doc_3764.txt",
+    "doc_3763.txt",
+    "doc_3765.txt"
+  ]
+}

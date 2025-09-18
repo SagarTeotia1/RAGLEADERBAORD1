@@ -1,0 +1,10 @@
+{
+  "query": "What are the three distinct volcanic cones that make up Kilimanjaro?",
+  "response": [
+    "doc_2280.txt",
+    "doc_2273.txt",
+    "doc_2276.txt",
+    "doc_2278.txt",
+    "doc_2274.txt"
+  ]
+}

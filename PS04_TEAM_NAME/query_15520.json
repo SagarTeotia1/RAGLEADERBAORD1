@@ -1,0 +1,10 @@
+{
+  "query": "What was the location of the Spahn Movie Ranch, and what type of establishment was it?",
+  "response": [
+    "doc_8997.txt",
+    "doc_8999.txt",
+    "doc_9001.txt",
+    "doc_9000.txt",
+    "doc_9004.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the average viewership for the television program “(Get to) The Point” during its brief run?",
+  "response": [
+    "doc_3742.txt",
+    "doc_12270.txt",
+    "doc_3738.txt",
+    "doc_4026.txt",
+    "doc_4027.txt"
+  ]
+}

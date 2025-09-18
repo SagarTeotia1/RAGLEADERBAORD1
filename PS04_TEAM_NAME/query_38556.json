@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what happens when Prince Adam puts on his He-Man outfit?",
+  "response": [
+    "doc_22595.txt",
+    "doc_22596.txt",
+    "doc_22600.txt",
+    "doc_22599.txt",
+    "doc_22598.txt"
+  ]
+}

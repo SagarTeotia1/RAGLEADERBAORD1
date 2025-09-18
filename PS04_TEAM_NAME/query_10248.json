@@ -1,0 +1,10 @@
+{
+  "query": "What are the results of the individual tests (in terms of the detection of GMO impurities, frequency and quantity etc.)?",
+  "response": [
+    "doc_5949.txt",
+    "doc_3075.txt",
+    "doc_3661.txt",
+    "doc_21033.txt",
+    "doc_3662.txt"
+  ]
+}

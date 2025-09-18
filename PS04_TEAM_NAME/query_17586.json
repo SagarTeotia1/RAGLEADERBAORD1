@@ -1,0 +1,10 @@
+{
+  "query": "According to the Wikipedia article, what method did Karl Childers use to kill Doyle?",
+  "response": [
+    "doc_10179.txt",
+    "doc_5329.txt",
+    "doc_10183.txt",
+    "doc_11731.txt",
+    "doc_13781.txt"
+  ]
+}

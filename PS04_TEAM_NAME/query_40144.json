@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the company that publishes the DJSI?",
+  "response": [
+    "doc_23502.txt",
+    "doc_23501.txt",
+    "doc_23500.txt",
+    "doc_23494.txt",
+    "doc_23496.txt"
+  ]
+}

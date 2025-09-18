@@ -1,0 +1,10 @@
+{
+  "query": "When did the Duchy of Lucca exist, and what event led to its dissolution?",
+  "response": [
+    "doc_20240.txt",
+    "doc_20237.txt",
+    "doc_20245.txt",
+    "doc_23747.txt",
+    "doc_20242.txt"
+  ]
+}

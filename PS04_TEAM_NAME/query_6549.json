@@ -1,0 +1,10 @@
+{
+  "query": "When did Santa Anna sign the document mentioned in the passage?",
+  "response": [
+    "doc_3766.txt",
+    "doc_3762.txt",
+    "doc_3755.txt",
+    "doc_3756.txt",
+    "doc_3765.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Napoleon’s army crossing the Alps?",
+  "response": [
+    "doc_23516.txt",
+    "doc_23518.txt",
+    "doc_10145.txt",
+    "doc_10154.txt",
+    "doc_23521.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what three Council Regulations govern Community aid payable to livestock farmers?",
+  "response": [
+    "doc_18375.txt",
+    "doc_17064.txt",
+    "doc_7995.txt",
+    "doc_6763.txt",
+    "doc_3243.txt"
+  ]
+}

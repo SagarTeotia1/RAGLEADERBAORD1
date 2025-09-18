@@ -1,0 +1,10 @@
+{
+  "query": "What types of paintings did Cornelius create besides portraits?",
+  "response": [
+    "doc_21508.txt",
+    "doc_21509.txt",
+    "doc_9492.txt",
+    "doc_21505.txt",
+    "doc_21506.txt"
+  ]
+}

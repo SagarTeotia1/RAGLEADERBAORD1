@@ -1,0 +1,10 @@
+{
+  "query": "In what historical period is the novel *Robinson Crusoe* set?",
+  "response": [
+    "doc_17757.txt",
+    "doc_18444.txt",
+    "doc_17770.txt",
+    "doc_17762.txt",
+    "doc_17763.txt"
+  ]
+}

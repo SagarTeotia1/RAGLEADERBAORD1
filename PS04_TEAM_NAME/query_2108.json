@@ -1,0 +1,10 @@
+{
+  "query": "Who was Kish, and what was he described as?",
+  "response": [
+    "doc_1249.txt",
+    "doc_1239.txt",
+    "doc_1241.txt",
+    "doc_1236.txt",
+    "doc_1252.txt"
+  ]
+}

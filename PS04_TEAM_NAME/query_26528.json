@@ -1,0 +1,10 @@
+{
+  "query": "What professions were represented in the Village People’s music video?",
+  "response": [
+    "doc_15421.txt",
+    "doc_15422.txt",
+    "doc_15420.txt",
+    "doc_15425.txt",
+    "doc_15423.txt"
+  ]
+}

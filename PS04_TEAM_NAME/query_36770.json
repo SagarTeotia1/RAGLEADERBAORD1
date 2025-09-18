@@ -1,0 +1,10 @@
+{
+  "query": "In “Three Men and a Baby,” who had the baby?",
+  "response": [
+    "doc_21489.txt",
+    "doc_21483.txt",
+    "doc_21484.txt",
+    "doc_21485.txt",
+    "doc_21486.txt"
+  ]
+}

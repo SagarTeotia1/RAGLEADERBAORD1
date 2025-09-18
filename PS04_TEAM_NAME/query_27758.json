@@ -1,0 +1,10 @@
+{
+  "query": "What type of terrain is found to the north of Levidi?",
+  "response": [
+    "doc_23535.txt",
+    "doc_3271.txt",
+    "doc_3270.txt",
+    "doc_23533.txt",
+    "doc_3268.txt"
+  ]
+}

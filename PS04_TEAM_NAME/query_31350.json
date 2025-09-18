@@ -1,0 +1,10 @@
+{
+  "query": "What comparison is being requested regarding the EU’s regulatory framework for electronic commerce versus the US legal framework?",
+  "response": [
+    "doc_23275.txt",
+    "doc_3021.txt",
+    "doc_19904.txt",
+    "doc_16600.txt",
+    "doc_18307.txt"
+  ]
+}

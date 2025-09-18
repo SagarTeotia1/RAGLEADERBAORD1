@@ -1,0 +1,10 @@
+{
+  "query": "What amount was the UN appealing for in 2010 to support humanitarian work in the eastern DRC?",
+  "response": [
+    "doc_12632.txt",
+    "doc_12631.txt",
+    "doc_12630.txt",
+    "doc_8114.txt",
+    "doc_13872.txt"
+  ]
+}

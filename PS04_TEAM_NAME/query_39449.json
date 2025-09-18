@@ -1,0 +1,10 @@
+{
+  "query": "What role do leaders within Vanuatu’s “Council of” play according to the provided documents?",
+  "response": [
+    "doc_23103.txt",
+    "doc_23094.txt",
+    "doc_23097.txt",
+    "doc_23093.txt",
+    "doc_23090.txt"
+  ]
+}

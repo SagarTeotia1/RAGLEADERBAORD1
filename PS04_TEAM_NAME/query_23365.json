@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the singing legend who left his heart in San Francisco, as mentioned in a news article?",
+  "response": [
+    "doc_10196.txt",
+    "doc_9458.txt",
+    "doc_2111.txt",
+    "doc_9455.txt",
+    "doc_9460.txt"
+  ]
+}

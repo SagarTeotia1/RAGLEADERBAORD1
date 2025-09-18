@@ -1,0 +1,10 @@
+{
+  "query": "What specific lines from Dickinson’s poems are referenced in several of the provided texts?",
+  "response": [
+    "doc_5509.txt",
+    "doc_5517.txt",
+    "doc_5508.txt",
+    "doc_5511.txt",
+    "doc_5513.txt"
+  ]
+}

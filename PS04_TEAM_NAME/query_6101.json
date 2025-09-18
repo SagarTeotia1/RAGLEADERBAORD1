@@ -1,0 +1,10 @@
+{
+  "query": "What collection of writings does the text reference, specifically mentioning John Adams’ letters and state papers?",
+  "response": [
+    "doc_53.txt",
+    "doc_41.txt",
+    "doc_19850.txt",
+    "doc_18673.txt",
+    "doc_57.txt"
+  ]
+}

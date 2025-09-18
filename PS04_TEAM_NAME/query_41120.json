@@ -1,0 +1,10 @@
+{
+  "query": "How many European countries contributed assistance to the EU Civil Protection Mechanism in response to the Haiti earthquake?",
+  "response": [
+    "doc_24079.txt",
+    "doc_24080.txt",
+    "doc_3598.txt",
+    "doc_15949.txt",
+    "doc_5137.txt"
+  ]
+}

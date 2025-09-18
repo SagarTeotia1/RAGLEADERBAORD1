@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, does Morocco receive special treatment in its relations with the EU?",
+  "response": [
+    "doc_1180.txt",
+    "doc_14518.txt",
+    "doc_3139.txt",
+    "doc_21150.txt",
+    "doc_4957.txt"
+  ]
+}

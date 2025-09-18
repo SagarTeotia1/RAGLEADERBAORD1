@@ -1,0 +1,10 @@
+{
+  "query": "Who presented the history of Mary Wade in Jane Whiting’s name?",
+  "response": [
+    "doc_17287.txt",
+    "doc_18976.txt",
+    "doc_14668.txt",
+    "doc_533.txt",
+    "doc_14661.txt"
+  ]
+}

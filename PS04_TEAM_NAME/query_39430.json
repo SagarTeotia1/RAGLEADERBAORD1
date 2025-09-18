@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate size of the Cahokia mound?",
+  "response": [
+    "doc_23078.txt",
+    "doc_14051.txt",
+    "doc_14035.txt",
+    "doc_14048.txt",
+    "doc_14047.txt"
+  ]
+}

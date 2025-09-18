@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the distinct area located at the eastern end of the Pyrenees Mountains?",
+  "response": [
+    "doc_23532.txt",
+    "doc_23526.txt",
+    "doc_23531.txt",
+    "doc_23525.txt",
+    "doc_23529.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of terrain is found along the Upper Applegate drainage?",
+  "response": [
+    "doc_18421.txt",
+    "doc_895.txt",
+    "doc_3329.txt",
+    "doc_23535.txt",
+    "doc_3328.txt"
+  ]
+}

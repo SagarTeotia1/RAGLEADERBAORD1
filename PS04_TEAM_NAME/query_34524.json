@@ -1,0 +1,10 @@
+{
+  "query": "What year was the Notre Dame Glee Club founded?",
+  "response": [
+    "doc_20073.txt",
+    "doc_20068.txt",
+    "doc_20080.txt",
+    "doc_20064.txt",
+    "doc_20063.txt"
+  ]
+}

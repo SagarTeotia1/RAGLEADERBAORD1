@@ -1,0 +1,10 @@
+{
+  "query": "What role does a Council of Ministers play?",
+  "response": [
+    "doc_23467.txt",
+    "doc_13189.txt",
+    "doc_13190.txt",
+    "doc_23103.txt",
+    "doc_18908.txt"
+  ]
+}

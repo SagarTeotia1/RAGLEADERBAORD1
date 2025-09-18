@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what actions are being taken to protect bears in Alaska?",
+  "response": [
+    "doc_2743.txt",
+    "doc_9609.txt",
+    "doc_18141.txt",
+    "doc_2746.txt",
+    "doc_9610.txt"
+  ]
+}

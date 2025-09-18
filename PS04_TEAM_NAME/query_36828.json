@@ -1,0 +1,10 @@
+{
+  "query": "Which German-born artist created portraits for Henry VIII’s court?",
+  "response": [
+    "doc_21505.txt",
+    "doc_21506.txt",
+    "doc_21512.txt",
+    "doc_21514.txt",
+    "doc_21501.txt"
+  ]
+}

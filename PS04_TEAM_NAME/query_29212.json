@@ -1,0 +1,10 @@
+{
+  "query": "Which dog breeds are included within the “Sporting Group” according to the American Kennel Club?",
+  "response": [
+    "doc_17017.txt",
+    "doc_17013.txt",
+    "doc_17014.txt",
+    "doc_17015.txt",
+    "doc_17019.txt"
+  ]
+}

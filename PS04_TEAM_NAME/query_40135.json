@@ -1,0 +1,10 @@
+{
+  "query": "Which news organization, as referenced in the Washington Post link, is reporting a DJIA increase of 0.04% today?",
+  "response": [
+    "doc_23499.txt",
+    "doc_23494.txt",
+    "doc_23501.txt",
+    "doc_23502.txt",
+    "doc_23503.txt"
+  ]
+}

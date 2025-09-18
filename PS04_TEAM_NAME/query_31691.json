@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Joe Pesci play a “murderous loose-cannon mobster” in the film *Goodfellas*?",
+  "response": [
+    "doc_18481.txt",
+    "doc_18479.txt",
+    "doc_18483.txt",
+    "doc_18482.txt",
+    "doc_18484.txt"
+  ]
+}

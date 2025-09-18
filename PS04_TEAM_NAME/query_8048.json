@@ -1,0 +1,10 @@
+{
+  "query": "What specific environmental concern is highlighted regarding the Rosia Montana project?",
+  "response": [
+    "doc_6033.txt",
+    "doc_19796.txt",
+    "doc_19784.txt",
+    "doc_19078.txt",
+    "doc_18549.txt"
+  ]
+}

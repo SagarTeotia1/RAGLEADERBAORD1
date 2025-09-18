@@ -1,0 +1,10 @@
+{
+  "query": "Which Spanish word is used to describe a mountain chain?",
+  "response": [
+    "doc_23531.txt",
+    "doc_23536.txt",
+    "doc_23532.txt",
+    "doc_23530.txt",
+    "doc_23525.txt"
+  ]
+}

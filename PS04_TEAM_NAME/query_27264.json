@@ -1,0 +1,10 @@
+{
+  "query": "When was the word “Kraak” not used in relation to Chinese porcelain?",
+  "response": [
+    "doc_15836.txt",
+    "doc_15835.txt",
+    "doc_15840.txt",
+    "doc_15834.txt",
+    "doc_15839.txt"
+  ]
+}

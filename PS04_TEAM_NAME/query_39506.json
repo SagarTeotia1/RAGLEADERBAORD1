@@ -1,0 +1,10 @@
+{
+  "query": "What was the Netherlands known for in terms of subjects studied?",
+  "response": [
+    "doc_15837.txt",
+    "doc_4562.txt",
+    "doc_18085.txt",
+    "doc_18088.txt",
+    "doc_20387.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is a notable feature of Cambridge?",
+  "response": [
+    "doc_5308.txt",
+    "doc_5309.txt",
+    "doc_5316.txt",
+    "doc_5312.txt",
+    "doc_5311.txt"
+  ]
+}

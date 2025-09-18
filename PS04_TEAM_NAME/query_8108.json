@@ -1,0 +1,10 @@
+{
+  "query": "According to the UN Secretary-General’s speech, what new technologies pose a threat to the environment?",
+  "response": [
+    "doc_8383.txt",
+    "doc_181.txt",
+    "doc_18734.txt",
+    "doc_14289.txt",
+    "doc_8380.txt"
+  ]
+}

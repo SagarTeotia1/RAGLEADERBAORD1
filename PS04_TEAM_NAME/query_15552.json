@@ -1,0 +1,10 @@
+{
+  "query": "Where did Charles Manson initially dream of pursuing a singing career?",
+  "response": [
+    "doc_9012.txt",
+    "doc_9007.txt",
+    "doc_9010.txt",
+    "doc_9011.txt",
+    "doc_8999.txt"
+  ]
+}

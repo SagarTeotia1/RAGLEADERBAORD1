@@ -1,0 +1,10 @@
+{
+  "query": "What amendment does the Committee on Legal Affairs and the Internal Market propose to address racist or xenophobic motivation?",
+  "response": [
+    "doc_21017.txt",
+    "doc_21002.txt",
+    "doc_21001.txt",
+    "doc_21005.txt",
+    "doc_21006.txt"
+  ]
+}

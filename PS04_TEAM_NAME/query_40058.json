@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what texture are Italian macaroons typically described as?",
+  "response": [
+    "doc_23451.txt",
+    "doc_23454.txt",
+    "doc_23446.txt",
+    "doc_23449.txt",
+    "doc_23452.txt"
+  ]
+}

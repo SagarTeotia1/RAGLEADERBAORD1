@@ -1,0 +1,10 @@
+{
+  "query": "What preparatory action is listed under the heading \"SANCO\" for Public Health?",
+  "response": [
+    "doc_17515.txt",
+    "doc_17586.txt",
+    "doc_17589.txt",
+    "doc_15949.txt",
+    "doc_19722.txt"
+  ]
+}

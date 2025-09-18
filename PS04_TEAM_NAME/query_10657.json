@@ -1,0 +1,10 @@
+{
+  "query": "What is the Black Forest known for, particularly in relation to its climate?",
+  "response": [
+    "doc_6188.txt",
+    "doc_6187.txt",
+    "doc_6190.txt",
+    "doc_6189.txt",
+    "doc_6191.txt"
+  ]
+}

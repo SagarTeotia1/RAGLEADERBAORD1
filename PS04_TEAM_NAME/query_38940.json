@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was the GDP growth rate of the eurozone in 2006?",
+  "response": [
+    "doc_22794.txt",
+    "doc_22793.txt",
+    "doc_22795.txt",
+    "doc_10081.txt",
+    "doc_22796.txt"
+  ]
+}

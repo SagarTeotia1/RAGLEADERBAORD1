@@ -1,0 +1,10 @@
+{
+  "query": "What was the highest position “Valleri” reached on the Billboard Hot 100?",
+  "response": [
+    "doc_15322.txt",
+    "doc_6767.txt",
+    "doc_6772.txt",
+    "doc_6766.txt",
+    "doc_6768.txt"
+  ]
+}

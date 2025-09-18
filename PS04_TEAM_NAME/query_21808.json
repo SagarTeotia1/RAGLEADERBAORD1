@@ -1,0 +1,10 @@
+{
+  "query": "According to Lucius Apuleius, what is the name Isis is referred to as?",
+  "response": [
+    "doc_12559.txt",
+    "doc_12557.txt",
+    "doc_12554.txt",
+    "doc_12556.txt",
+    "doc_12552.txt"
+  ]
+}

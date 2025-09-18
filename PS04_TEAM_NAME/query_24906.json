@@ -1,0 +1,10 @@
+{
+  "query": "What is the price increase for Compass tickets?",
+  "response": [
+    "doc_5616.txt",
+    "doc_6994.txt",
+    "doc_6993.txt",
+    "doc_7464.txt",
+    "doc_7012.txt"
+  ]
+}

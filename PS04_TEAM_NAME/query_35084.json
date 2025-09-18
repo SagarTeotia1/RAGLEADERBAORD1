@@ -1,0 +1,10 @@
+{
+  "query": "What kind of instruction did Sappho give to her acolytes?",
+  "response": [
+    "doc_20483.txt",
+    "doc_20478.txt",
+    "doc_20471.txt",
+    "doc_20470.txt",
+    "doc_20467.txt"
+  ]
+}

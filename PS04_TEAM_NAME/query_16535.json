@@ -1,0 +1,10 @@
+{
+  "query": "What city did John Berendt return to in March?",
+  "response": [
+    "doc_9606.txt",
+    "doc_9601.txt",
+    "doc_9600.txt",
+    "doc_9602.txt",
+    "doc_9598.txt"
+  ]
+}

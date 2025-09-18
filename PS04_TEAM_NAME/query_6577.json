@@ -1,0 +1,10 @@
+{
+  "query": "In the original *Bad News Bears* film, what was a notable subplot involving female pitching?",
+  "response": [
+    "doc_3776.txt",
+    "doc_3782.txt",
+    "doc_3777.txt",
+    "doc_3781.txt",
+    "doc_3774.txt"
+  ]
+}

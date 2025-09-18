@@ -1,0 +1,10 @@
+{
+  "query": "What is the current number of employees at Orange S.A.?",
+  "response": [
+    "doc_10603.txt",
+    "doc_996.txt",
+    "doc_16597.txt",
+    "doc_2656.txt",
+    "doc_23471.txt"
+  ]
+}

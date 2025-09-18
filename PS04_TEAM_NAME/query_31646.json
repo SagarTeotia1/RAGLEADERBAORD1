@@ -1,0 +1,10 @@
+{
+  "query": "How long did Coetzee’s *Crusoe* live on the island compared to Defoe’s *Crusoe*?",
+  "response": [
+    "doc_18462.txt",
+    "doc_18454.txt",
+    "doc_18461.txt",
+    "doc_18450.txt",
+    "doc_17757.txt"
+  ]
+}

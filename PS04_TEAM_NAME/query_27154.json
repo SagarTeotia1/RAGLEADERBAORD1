@@ -1,0 +1,10 @@
+{
+  "query": "What are some Scottish terms used to describe someone important?",
+  "response": [
+    "doc_5341.txt",
+    "doc_16456.txt",
+    "doc_16451.txt",
+    "doc_16452.txt",
+    "doc_16455.txt"
+  ]
+}

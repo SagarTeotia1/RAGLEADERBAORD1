@@ -1,0 +1,10 @@
+{
+  "query": "In ancient Greece, who was typically in charge within a home?",
+  "response": [
+    "doc_11059.txt",
+    "doc_11053.txt",
+    "doc_11047.txt",
+    "doc_11048.txt",
+    "doc_11052.txt"
+  ]
+}

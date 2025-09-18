@@ -1,0 +1,10 @@
+{
+  "query": "In what city is *Brave New World* primarily set?",
+  "response": [
+    "doc_14265.txt",
+    "doc_14263.txt",
+    "doc_14262.txt",
+    "doc_14264.txt",
+    "doc_14261.txt"
+  ]
+}

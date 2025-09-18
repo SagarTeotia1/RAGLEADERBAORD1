@@ -1,0 +1,10 @@
+{
+  "query": "What is another name for the Battle of Antietam?",
+  "response": [
+    "doc_194.txt",
+    "doc_190.txt",
+    "doc_195.txt",
+    "doc_197.txt",
+    "doc_196.txt"
+  ]
+}

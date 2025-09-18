@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the band that Roger Kammerer formed?",
+  "response": [
+    "doc_15907.txt",
+    "doc_11136.txt",
+    "doc_15906.txt",
+    "doc_15739.txt",
+    "doc_15904.txt"
+  ]
+}

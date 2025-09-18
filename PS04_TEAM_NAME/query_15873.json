@@ -1,0 +1,10 @@
+{
+  "query": "What types of presentations were given (e.g., Powerpoint, Notes)?",
+  "response": [
+    "doc_21475.txt",
+    "doc_21474.txt",
+    "doc_21476.txt",
+    "doc_21469.txt",
+    "doc_10661.txt"
+  ]
+}

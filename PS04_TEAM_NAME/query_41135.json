@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what type of weapon was the Claymore mine used as in the United States Army?",
+  "response": [
+    "doc_24088.txt",
+    "doc_24084.txt",
+    "doc_24089.txt",
+    "doc_24085.txt",
+    "doc_24083.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many Oscars did Citizen Kane win?",
+  "response": [
+    "doc_4912.txt",
+    "doc_4919.txt",
+    "doc_4911.txt",
+    "doc_4923.txt",
+    "doc_4926.txt"
+  ]
+}

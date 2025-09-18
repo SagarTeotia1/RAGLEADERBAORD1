@@ -1,0 +1,10 @@
+{
+  "query": "Which composer wrote the music and lyrics for *Sweeney Todd: The Demon Barber of Fleet Street*?",
+  "response": [
+    "doc_9835.txt",
+    "doc_244.txt",
+    "doc_1966.txt",
+    "doc_247.txt",
+    "doc_248.txt"
+  ]
+}

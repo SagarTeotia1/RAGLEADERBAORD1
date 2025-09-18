@@ -1,0 +1,10 @@
+{
+  "query": "What European Parliament resolutions specifically addressed origin marking?",
+  "response": [
+    "doc_21427.txt",
+    "doc_21425.txt",
+    "doc_21426.txt",
+    "doc_6943.txt",
+    "doc_939.txt"
+  ]
+}

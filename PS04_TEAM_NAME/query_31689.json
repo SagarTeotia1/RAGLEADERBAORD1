@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the movie *Goodfellas* released?",
+  "response": [
+    "doc_18481.txt",
+    "doc_18483.txt",
+    "doc_18484.txt",
+    "doc_18479.txt",
+    "doc_18478.txt"
+  ]
+}

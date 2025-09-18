@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the album review for “Jeremy Redmore - Clouds Are Alive”?",
+  "response": [
+    "doc_20045.txt",
+    "doc_20046.txt",
+    "doc_20053.txt",
+    "doc_20050.txt",
+    "doc_20048.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who has been a previous Secretary-General of the United Nations from Norway?",
+  "response": [
+    "doc_15231.txt",
+    "doc_15238.txt",
+    "doc_15227.txt",
+    "doc_15236.txt",
+    "doc_15226.txt"
+  ]
+}

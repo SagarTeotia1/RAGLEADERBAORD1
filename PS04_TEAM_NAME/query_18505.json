@@ -1,0 +1,10 @@
+{
+  "query": "Victor Sifuentes played on “L.A. Law”.",
+  "response": [
+    "doc_10719.txt",
+    "doc_10727.txt",
+    "doc_10720.txt",
+    "doc_10721.txt",
+    "doc_10723.txt"
+  ]
+}

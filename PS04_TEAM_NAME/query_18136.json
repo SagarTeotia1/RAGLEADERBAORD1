@@ -1,0 +1,10 @@
+{
+  "query": "What area codes are associated with Bridgewater and Chester Gap?",
+  "response": [
+    "doc_10504.txt",
+    "doc_10505.txt",
+    "doc_10506.txt",
+    "doc_20722.txt",
+    "doc_20728.txt"
+  ]
+}

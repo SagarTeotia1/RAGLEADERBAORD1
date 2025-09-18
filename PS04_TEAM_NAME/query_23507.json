@@ -1,0 +1,10 @@
+{
+  "query": "For which film was Carey Villegas nominated for the 83rd Academy Awards in the category of Best Visual Effects?",
+  "response": [
+    "doc_13633.txt",
+    "doc_6663.txt",
+    "doc_14444.txt",
+    "doc_13632.txt",
+    "doc_3059.txt"
+  ]
+}

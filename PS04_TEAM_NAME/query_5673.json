@@ -1,0 +1,10 @@
+{
+  "query": "In the 2016 US Open, how many Europeans were among the top seven players?",
+  "response": [
+    "doc_3297.txt",
+    "doc_3296.txt",
+    "doc_6288.txt",
+    "doc_6289.txt",
+    "doc_3303.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Astor, and what might have occurred if he had not died on the Titanic?",
+  "response": [
+    "doc_571.txt",
+    "doc_2775.txt",
+    "doc_21108.txt",
+    "doc_21109.txt",
+    "doc_21099.txt"
+  ]
+}

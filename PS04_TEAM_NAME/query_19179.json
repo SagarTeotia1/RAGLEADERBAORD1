@@ -1,0 +1,10 @@
+{
+  "query": "What action will the Commission take after completing its investigation into the Romanian amendments?",
+  "response": [
+    "doc_20842.txt",
+    "doc_20827.txt",
+    "doc_20828.txt",
+    "doc_11119.txt",
+    "doc_20807.txt"
+  ]
+}

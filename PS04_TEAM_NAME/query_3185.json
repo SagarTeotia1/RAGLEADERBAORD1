@@ -1,0 +1,10 @@
+{
+  "query": "Which representative introduced H.R. 5005?",
+  "response": [
+    "doc_1937.txt",
+    "doc_5966.txt",
+    "doc_5965.txt",
+    "doc_2755.txt",
+    "doc_1926.txt"
+  ]
+}

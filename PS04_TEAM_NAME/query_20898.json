@@ -1,0 +1,10 @@
+{
+  "query": "How many singles did Fall Out Boy release?",
+  "response": [
+    "doc_12044.txt",
+    "doc_12045.txt",
+    "doc_20315.txt",
+    "doc_3477.txt",
+    "doc_17717.txt"
+  ]
+}

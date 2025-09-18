@@ -1,0 +1,10 @@
+{
+  "query": "What does the abbreviation “QB” refer to in the context of chess notation?",
+  "response": [
+    "doc_8735.txt",
+    "doc_8736.txt",
+    "doc_8731.txt",
+    "doc_8732.txt",
+    "doc_8743.txt"
+  ]
+}

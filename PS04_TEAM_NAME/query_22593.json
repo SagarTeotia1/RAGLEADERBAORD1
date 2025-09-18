@@ -1,0 +1,10 @@
+{
+  "query": "According to Pro Football Focus, what was the ranking of the Pittsburgh Steelers' offensive line in the 2015-16 season?",
+  "response": [
+    "doc_12999.txt",
+    "doc_13001.txt",
+    "doc_13002.txt",
+    "doc_12989.txt",
+    "doc_13000.txt"
+  ]
+}

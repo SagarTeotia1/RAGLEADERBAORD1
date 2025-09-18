@@ -1,0 +1,10 @@
+{
+  "query": "On which river is Brussels located?",
+  "response": [
+    "doc_14623.txt",
+    "doc_14617.txt",
+    "doc_14622.txt",
+    "doc_14620.txt",
+    "doc_14619.txt"
+  ]
+}

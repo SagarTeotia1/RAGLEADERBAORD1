@@ -1,0 +1,10 @@
+{
+  "query": "Does the Commission believe it should participate in an EU-wide campaign?",
+  "response": [
+    "doc_9111.txt",
+    "doc_9587.txt",
+    "doc_16441.txt",
+    "doc_24206.txt",
+    "doc_14226.txt"
+  ]
+}

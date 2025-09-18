@@ -1,0 +1,10 @@
+{
+  "query": "What was the Keith Warner production featuring the “Ring” performed last autumn?",
+  "response": [
+    "doc_1966.txt",
+    "doc_1965.txt",
+    "doc_17094.txt",
+    "doc_1972.txt",
+    "doc_1971.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did Thomas Sackville acquire Knole?",
+  "response": [
+    "doc_3618.txt",
+    "doc_3613.txt",
+    "doc_3616.txt",
+    "doc_3609.txt",
+    "doc_3617.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What grade level does Mrs. Olson teach at Emmetsburg Community School District?",
+  "response": [
+    "doc_15181.txt",
+    "doc_15180.txt",
+    "doc_15179.txt",
+    "doc_18422.txt",
+    "doc_22493.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What role did Ronald Reagan play in films like “Brass Bancroft”?",
+  "response": [
+    "doc_19556.txt",
+    "doc_19560.txt",
+    "doc_19558.txt",
+    "doc_19559.txt",
+    "doc_19571.txt"
+  ]
+}

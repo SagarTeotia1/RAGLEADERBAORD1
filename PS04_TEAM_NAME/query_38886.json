@@ -1,0 +1,10 @@
+{
+  "query": "How many gold medals did Huang Wenpan win at the 2016 Summer Paralympics?",
+  "response": [
+    "doc_15517.txt",
+    "doc_15510.txt",
+    "doc_15509.txt",
+    "doc_15512.txt",
+    "doc_15511.txt"
+  ]
+}

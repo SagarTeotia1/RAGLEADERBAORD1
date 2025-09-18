@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the film *Smilin' Through* released, and who were three of its stars?",
+  "response": [
+    "doc_10357.txt",
+    "doc_18863.txt",
+    "doc_15853.txt",
+    "doc_5156.txt",
+    "doc_18860.txt"
+  ]
+}

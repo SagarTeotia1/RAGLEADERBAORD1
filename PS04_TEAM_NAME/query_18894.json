@@ -1,0 +1,10 @@
+{
+  "query": "After the release of Pete Rose’s book, where did he spend six years selling memorabilia?",
+  "response": [
+    "doc_10955.txt",
+    "doc_10965.txt",
+    "doc_10954.txt",
+    "doc_10956.txt",
+    "doc_10962.txt"
+  ]
+}

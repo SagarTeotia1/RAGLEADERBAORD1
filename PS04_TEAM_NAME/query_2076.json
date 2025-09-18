@@ -1,0 +1,10 @@
+{
+  "query": "What was Kish’s social status, as described in the passage?",
+  "response": [
+    "doc_1249.txt",
+    "doc_1239.txt",
+    "doc_1250.txt",
+    "doc_1236.txt",
+    "doc_1241.txt"
+  ]
+}

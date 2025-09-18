@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, which city is considered Bolivia’s constitutional capital?",
+  "response": [
+    "doc_6515.txt",
+    "doc_6518.txt",
+    "doc_6516.txt",
+    "doc_6514.txt",
+    "doc_6525.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was mentioned as being located near the Acropolis wall?",
+  "response": [
+    "doc_22657.txt",
+    "doc_22654.txt",
+    "doc_22653.txt",
+    "doc_22656.txt",
+    "doc_22660.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what argument did Staples and Office Depot make regarding the FTC’s actions?",
+  "response": [
+    "doc_10346.txt",
+    "doc_10342.txt",
+    "doc_10344.txt",
+    "doc_10339.txt",
+    "doc_10343.txt"
+  ]
+}

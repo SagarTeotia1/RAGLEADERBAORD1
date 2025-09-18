@@ -1,0 +1,10 @@
+{
+  "query": "Which actors starred in “Les Misérables: The Dream Cast in Concert”?",
+  "response": [
+    "doc_248.txt",
+    "doc_1966.txt",
+    "doc_17926.txt",
+    "doc_1968.txt",
+    "doc_1965.txt"
+  ]
+}

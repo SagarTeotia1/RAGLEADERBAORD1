@@ -1,0 +1,10 @@
+{
+  "query": "According to several sources, including Amnesty International’s website, what specific issue did Amnesty International apologize to Iggy Pop for in 2014?",
+  "response": [
+    "doc_12011.txt",
+    "doc_12018.txt",
+    "doc_12019.txt",
+    "doc_12022.txt",
+    "doc_12015.txt"
+  ]
+}

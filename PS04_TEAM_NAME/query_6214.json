@@ -1,0 +1,10 @@
+{
+  "query": "Who was Isaac Babel, and what was his nationality and language?",
+  "response": [
+    "doc_22399.txt",
+    "doc_22402.txt",
+    "doc_10387.txt",
+    "doc_10396.txt",
+    "doc_22403.txt"
+  ]
+}

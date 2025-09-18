@@ -1,0 +1,10 @@
+{
+  "query": "Who did Elaine Marshall run against in the 1996 election for North Carolina Secretary of State?",
+  "response": [
+    "doc_9082.txt",
+    "doc_9094.txt",
+    "doc_9095.txt",
+    "doc_9084.txt",
+    "doc_9083.txt"
+  ]
+}

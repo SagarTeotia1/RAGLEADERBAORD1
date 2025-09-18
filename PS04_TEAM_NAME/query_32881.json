@@ -1,0 +1,10 @@
+{
+  "query": "What electoral votes did Franklin receive earlier?",
+  "response": [
+    "doc_3807.txt",
+    "doc_3813.txt",
+    "doc_3814.txt",
+    "doc_3808.txt",
+    "doc_2763.txt"
+  ]
+}

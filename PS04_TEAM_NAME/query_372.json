@@ -1,0 +1,10 @@
+{
+  "query": "What battle is associated with the town of Sharpsburg, Maryland?",
+  "response": [
+    "doc_200.txt",
+    "doc_202.txt",
+    "doc_192.txt",
+    "doc_194.txt",
+    "doc_195.txt"
+  ]
+}

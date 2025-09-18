@@ -1,0 +1,10 @@
+{
+  "query": "What type of body was offered on the Chevrolet Suburban, and on what type of frame was it built?",
+  "response": [
+    "doc_17161.txt",
+    "doc_17152.txt",
+    "doc_17149.txt",
+    "doc_17160.txt",
+    "doc_17151.txt"
+  ]
+}

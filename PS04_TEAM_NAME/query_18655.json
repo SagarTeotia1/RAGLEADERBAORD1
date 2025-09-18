@@ -1,0 +1,10 @@
+{
+  "query": "What is the rapporteur’s opinion regarding the TEN-T programme?",
+  "response": [
+    "doc_10838.txt",
+    "doc_17600.txt",
+    "doc_3590.txt",
+    "doc_6422.txt",
+    "doc_1364.txt"
+  ]
+}

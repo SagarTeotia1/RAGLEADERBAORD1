@@ -1,0 +1,10 @@
+{
+  "query": "In which novel does the character Oliver Twist appear?",
+  "response": [
+    "doc_20538.txt",
+    "doc_20550.txt",
+    "doc_20546.txt",
+    "doc_20539.txt",
+    "doc_20547.txt"
+  ]
+}

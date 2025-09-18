@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, at what age did Lola Montez die?",
+  "response": [
+    "doc_9474.txt",
+    "doc_9476.txt",
+    "doc_9485.txt",
+    "doc_9475.txt",
+    "doc_9484.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific action has the EU Commission taken to address problems with rules of origin concerning products from Israeli settlements?",
+  "response": [
+    "doc_1213.txt",
+    "doc_1217.txt",
+    "doc_1218.txt",
+    "doc_6877.txt",
+    "doc_1216.txt"
+  ]
+}

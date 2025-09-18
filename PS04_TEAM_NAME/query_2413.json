@@ -1,0 +1,10 @@
+{
+  "query": "Which song was a \"smash hit\" released by Technotronic in 1989?",
+  "response": [
+    "doc_1424.txt",
+    "doc_1421.txt",
+    "doc_1425.txt",
+    "doc_1426.txt",
+    "doc_1423.txt"
+  ]
+}

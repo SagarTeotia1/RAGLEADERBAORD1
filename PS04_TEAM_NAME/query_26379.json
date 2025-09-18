@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the Royal Navy’s HMS vessel?",
+  "response": [
+    "doc_9632.txt",
+    "doc_9631.txt",
+    "doc_9642.txt",
+    "doc_21112.txt",
+    "doc_9641.txt"
+  ]
+}

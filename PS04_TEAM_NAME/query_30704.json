@@ -1,0 +1,10 @@
+{
+  "query": "What is the unique design of the Holmenkollen Airbnb penthouse?",
+  "response": [
+    "doc_17864.txt",
+    "doc_17855.txt",
+    "doc_17853.txt",
+    "doc_17854.txt",
+    "doc_17852.txt"
+  ]
+}

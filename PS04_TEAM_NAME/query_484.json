@@ -1,0 +1,10 @@
+{
+  "query": "What is an example of a word listed in the provided text that begins with the letter \"C\"?",
+  "response": [
+    "doc_1119.txt",
+    "doc_1120.txt",
+    "doc_21320.txt",
+    "doc_16368.txt",
+    "doc_18315.txt"
+  ]
+}

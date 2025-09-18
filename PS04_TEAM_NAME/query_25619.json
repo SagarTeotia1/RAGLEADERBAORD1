@@ -1,0 +1,10 @@
+{
+  "query": "What is the reported level of investigation conducted by Italian authorities when coaches belonging to foreign companies are stolen?",
+  "response": [
+    "doc_14849.txt",
+    "doc_242.txt",
+    "doc_10909.txt",
+    "doc_2228.txt",
+    "doc_3602.txt"
+  ]
+}

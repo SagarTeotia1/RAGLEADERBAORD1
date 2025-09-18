@@ -1,0 +1,10 @@
+{
+  "query": "Who portrayed Hugh Fullerton in the film “Eight Men Out”?",
+  "response": [
+    "doc_4871.txt",
+    "doc_10357.txt",
+    "doc_3788.txt",
+    "doc_18829.txt",
+    "doc_3786.txt"
+  ]
+}

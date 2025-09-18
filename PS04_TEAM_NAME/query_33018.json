@@ -1,0 +1,10 @@
+{
+  "query": "Which company was headed by E. Gross, and what activities were conducted there?",
+  "response": [
+    "doc_19229.txt",
+    "doc_19228.txt",
+    "doc_19230.txt",
+    "doc_19227.txt",
+    "doc_691.txt"
+  ]
+}

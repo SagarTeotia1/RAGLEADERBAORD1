@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of California does the watershed of San Francisco Bay include?",
+  "response": [
+    "doc_3146.txt",
+    "doc_3149.txt",
+    "doc_3145.txt",
+    "doc_3153.txt",
+    "doc_3144.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to a study by AIMS, what proportion of insomniacs have never discussed their sleep difficulties with a doctor?",
+  "response": [
+    "doc_10790.txt",
+    "doc_6142.txt",
+    "doc_6141.txt",
+    "doc_6125.txt",
+    "doc_6146.txt"
+  ]
+}

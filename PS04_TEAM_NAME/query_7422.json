@@ -1,0 +1,10 @@
+{
+  "query": "In what month and year did the British capture Fort Ticonderoga sans firing a shot?",
+  "response": [
+    "doc_4300.txt",
+    "doc_4310.txt",
+    "doc_4307.txt",
+    "doc_4302.txt",
+    "doc_4303.txt"
+  ]
+}

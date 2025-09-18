@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the first cash machine installed in Australia?",
+  "response": [
+    "doc_6241.txt",
+    "doc_6229.txt",
+    "doc_6237.txt",
+    "doc_6240.txt",
+    "doc_6228.txt"
+  ]
+}

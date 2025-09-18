@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Neil Young perform an all-acoustic set?",
+  "response": [
+    "doc_12401.txt",
+    "doc_12024.txt",
+    "doc_12019.txt",
+    "doc_2792.txt",
+    "doc_16312.txt"
+  ]
+}

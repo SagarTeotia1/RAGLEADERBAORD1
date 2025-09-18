@@ -1,0 +1,10 @@
+{
+  "query": "What weapons is Abby proficient in using, according to the passage?",
+  "response": [
+    "doc_6452.txt",
+    "doc_24086.txt",
+    "doc_6451.txt",
+    "doc_24088.txt",
+    "doc_24085.txt"
+  ]
+}

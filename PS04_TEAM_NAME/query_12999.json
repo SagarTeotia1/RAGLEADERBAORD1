@@ -1,0 +1,10 @@
+{
+  "query": "What was Michael described as having in relation to the other individuals mentioned?",
+  "response": [
+    "doc_17042.txt",
+    "doc_17037.txt",
+    "doc_17038.txt",
+    "doc_7609.txt",
+    "doc_17045.txt"
+  ]
+}

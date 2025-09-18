@@ -1,0 +1,10 @@
+{
+  "query": "What is the percentage of New Zealanders who have had a macula check?",
+  "response": [
+    "doc_8961.txt",
+    "doc_1688.txt",
+    "doc_9735.txt",
+    "doc_9736.txt",
+    "doc_8962.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which snake is considered the largest venomous snake in Africa?",
+  "response": [
+    "doc_835.txt",
+    "doc_830.txt",
+    "doc_833.txt",
+    "doc_832.txt",
+    "doc_840.txt"
+  ]
+}

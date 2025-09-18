@@ -1,0 +1,10 @@
+{
+  "query": "Where did Eric fly to by helicopter?",
+  "response": [
+    "doc_24012.txt",
+    "doc_24007.txt",
+    "doc_1342.txt",
+    "doc_24010.txt",
+    "doc_24004.txt"
+  ]
+}

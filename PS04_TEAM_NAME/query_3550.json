@@ -1,0 +1,10 @@
+{
+  "query": "What was Senator Joseph McCarthy’s role in the 1950s?",
+  "response": [
+    "doc_2088.txt",
+    "doc_2093.txt",
+    "doc_2089.txt",
+    "doc_2095.txt",
+    "doc_2098.txt"
+  ]
+}

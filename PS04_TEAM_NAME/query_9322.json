@@ -1,0 +1,10 @@
+{
+  "query": "What resolutions did the European Parliament adopt in 2001 and 2002, as indicated in the passage?",
+  "response": [
+    "doc_19662.txt",
+    "doc_4666.txt",
+    "doc_4663.txt",
+    "doc_9171.txt",
+    "doc_18429.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What color was the cross on Ireland’s original national flag?",
+  "response": [
+    "doc_16462.txt",
+    "doc_16457.txt",
+    "doc_16453.txt",
+    "doc_16448.txt",
+    "doc_16464.txt"
+  ]
+}

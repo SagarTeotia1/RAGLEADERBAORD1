@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of the wool-scouring plant that opened in Pendleton in 1893?",
+  "response": [
+    "doc_674.txt",
+    "doc_660.txt",
+    "doc_673.txt",
+    "doc_661.txt",
+    "doc_659.txt"
+  ]
+}

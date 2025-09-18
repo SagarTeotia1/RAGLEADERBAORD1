@@ -1,0 +1,10 @@
+{
+  "query": "What is a notable characteristic of snakes in Tanzania, as described in one of the linked articles?",
+  "response": [
+    "doc_847.txt",
+    "doc_834.txt",
+    "doc_837.txt",
+    "doc_835.txt",
+    "doc_848.txt"
+  ]
+}

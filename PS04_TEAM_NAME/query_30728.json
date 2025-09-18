@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of the “ManServant” featured in the Amazon book review?",
+  "response": [
+    "doc_17881.txt",
+    "doc_17884.txt",
+    "doc_17880.txt",
+    "doc_17882.txt",
+    "doc_17883.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who co-created Woodsy Owl and when was he originally created?",
+  "response": [
+    "doc_17203.txt",
+    "doc_17196.txt",
+    "doc_17193.txt",
+    "doc_17199.txt",
+    "doc_17195.txt"
+  ]
+}

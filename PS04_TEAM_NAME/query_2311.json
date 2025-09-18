@@ -1,0 +1,10 @@
+{
+  "query": "According to the CNN article, what is a characteristic of red pandas?",
+  "response": [
+    "doc_16545.txt",
+    "doc_1368.txt",
+    "doc_21584.txt",
+    "doc_6641.txt",
+    "doc_5087.txt"
+  ]
+}

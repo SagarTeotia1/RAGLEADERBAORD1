@@ -1,0 +1,10 @@
+{
+  "query": "Which hotels are listed as being part of the Waldorf Astoria brand?",
+  "response": [
+    "doc_573.txt",
+    "doc_563.txt",
+    "doc_569.txt",
+    "doc_567.txt",
+    "doc_565.txt"
+  ]
+}

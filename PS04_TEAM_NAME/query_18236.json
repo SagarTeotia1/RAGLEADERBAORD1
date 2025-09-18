@@ -1,0 +1,10 @@
+{
+  "query": "(Johnny Gilbert reads the clue, with organ music in the background.)",
+  "response": [
+    "doc_13789.txt",
+    "doc_22034.txt",
+    "doc_14015.txt",
+    "doc_5964.txt",
+    "doc_3538.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What Nobel Prize did Milton Friedman win, and in what year?",
+  "response": [
+    "doc_12812.txt",
+    "doc_12825.txt",
+    "doc_12821.txt",
+    "doc_12813.txt",
+    "doc_18251.txt"
+  ]
+}

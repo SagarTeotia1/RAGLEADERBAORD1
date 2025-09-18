@@ -1,0 +1,10 @@
+{
+  "query": "What is Brett Favre’s NFL record regarding passing yards?",
+  "response": [
+    "doc_6201.txt",
+    "doc_6202.txt",
+    "doc_6198.txt",
+    "doc_6203.txt",
+    "doc_6199.txt"
+  ]
+}

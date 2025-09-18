@@ -1,0 +1,10 @@
+{
+  "query": "What city was attacked during Major General Dearborn’s 26 April 1813 American invasion of ‘Muddy’ York?",
+  "response": [
+    "doc_10053.txt",
+    "doc_10057.txt",
+    "doc_10058.txt",
+    "doc_10052.txt",
+    "doc_10050.txt"
+  ]
+}

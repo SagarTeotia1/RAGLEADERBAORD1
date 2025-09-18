@@ -1,0 +1,10 @@
+{
+  "query": "In what year did John Scopes publish his memoir, *Center of the Storm*?",
+  "response": [
+    "doc_22418.txt",
+    "doc_22416.txt",
+    "doc_22417.txt",
+    "doc_22419.txt",
+    "doc_22415.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the song \"Tere Bina Mein Kuch Bhi Nahi Hoon\" released, and who performed it?",
+  "response": [
+    "doc_7543.txt",
+    "doc_17109.txt",
+    "doc_908.txt",
+    "doc_15021.txt",
+    "doc_20566.txt"
+  ]
+}

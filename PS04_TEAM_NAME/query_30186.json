@@ -1,0 +1,10 @@
+{
+  "query": "Which European Centre is located in Thessaloniki?",
+  "response": [
+    "doc_19622.txt",
+    "doc_16565.txt",
+    "doc_20157.txt",
+    "doc_20320.txt",
+    "doc_9276.txt"
+  ]
+}

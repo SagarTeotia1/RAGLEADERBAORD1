@@ -1,0 +1,10 @@
+{
+  "query": "Where and when was the 30th AVN Awards ceremony held?",
+  "response": [
+    "doc_4572.txt",
+    "doc_4571.txt",
+    "doc_4570.txt",
+    "doc_5441.txt",
+    "doc_453.txt"
+  ]
+}

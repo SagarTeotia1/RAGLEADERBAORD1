@@ -1,0 +1,10 @@
+{
+  "query": "What type of film was “The Unknown Terror” and in what year was it released?",
+  "response": [
+    "doc_1230.txt",
+    "doc_17843.txt",
+    "doc_12870.txt",
+    "doc_8321.txt",
+    "doc_23795.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What record did Guinness World Records bestow on the event “Guinness World Records Day”?",
+  "response": [
+    "doc_12726.txt",
+    "doc_12723.txt",
+    "doc_12727.txt",
+    "doc_12722.txt",
+    "doc_12728.txt"
+  ]
+}

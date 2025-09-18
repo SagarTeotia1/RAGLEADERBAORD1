@@ -1,0 +1,10 @@
+{
+  "query": "According to multiple sources, what is a key consideration when selecting a player in the top five of a draft (e.g., NFL draft)?",
+  "response": [
+    "doc_11287.txt",
+    "doc_11288.txt",
+    "doc_4367.txt",
+    "doc_8033.txt",
+    "doc_11291.txt"
+  ]
+}

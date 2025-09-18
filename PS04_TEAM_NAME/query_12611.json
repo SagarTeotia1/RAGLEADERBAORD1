@@ -1,0 +1,10 @@
+{
+  "query": "When did William of Normandy become William I, King of England?",
+  "response": [
+    "doc_7324.txt",
+    "doc_7331.txt",
+    "doc_7333.txt",
+    "doc_7323.txt",
+    "doc_7336.txt"
+  ]
+}

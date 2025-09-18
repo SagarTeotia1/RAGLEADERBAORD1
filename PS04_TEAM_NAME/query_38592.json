@@ -1,0 +1,10 @@
+{
+  "query": "Which musical, originating in 1980, featured a performance at the O’Keefe Theatre in Toronto for a summer-long run?",
+  "response": [
+    "doc_17920.txt",
+    "doc_1972.txt",
+    "doc_22629.txt",
+    "doc_9828.txt",
+    "doc_22622.txt"
+  ]
+}

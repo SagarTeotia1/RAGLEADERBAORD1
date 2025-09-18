@@ -1,0 +1,10 @@
+{
+  "query": "What was the total EU grant amount audited by 31 December 2009?",
+  "response": [
+    "doc_12810.txt",
+    "doc_12809.txt",
+    "doc_829.txt",
+    "doc_10314.txt",
+    "doc_7813.txt"
+  ]
+}

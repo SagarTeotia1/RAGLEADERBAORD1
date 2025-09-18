@@ -1,0 +1,10 @@
+{
+  "query": "Which film stars Andy Samberg and was released in 2016?",
+  "response": [
+    "doc_13825.txt",
+    "doc_14445.txt",
+    "doc_13823.txt",
+    "doc_2550.txt",
+    "doc_10904.txt"
+  ]
+}

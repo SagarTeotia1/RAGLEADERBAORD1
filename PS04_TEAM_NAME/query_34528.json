@@ -1,0 +1,10 @@
+{
+  "query": "What happened to the coach who was on the bench of the NBA team?",
+  "response": [
+    "doc_5576.txt",
+    "doc_5573.txt",
+    "doc_5579.txt",
+    "doc_5578.txt",
+    "doc_20075.txt"
+  ]
+}

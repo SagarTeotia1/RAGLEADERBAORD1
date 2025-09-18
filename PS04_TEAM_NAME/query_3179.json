@@ -1,0 +1,10 @@
+{
+  "query": "Who was the first GOP majority leader in 40 years, according to the provided sources?",
+  "response": [
+    "doc_5966.txt",
+    "doc_1926.txt",
+    "doc_1925.txt",
+    "doc_5965.txt",
+    "doc_5968.txt"
+  ]
+}

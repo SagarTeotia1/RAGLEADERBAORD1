@@ -1,0 +1,10 @@
+{
+  "query": "In what city were scenes from “A Sense of Freedom” filmed due to difficulties obtaining access to a Scottish prison?",
+  "response": [
+    "doc_7554.txt",
+    "doc_211.txt",
+    "doc_215.txt",
+    "doc_7556.txt",
+    "doc_22295.txt"
+  ]
+}

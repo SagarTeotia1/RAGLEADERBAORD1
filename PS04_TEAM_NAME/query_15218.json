@@ -1,0 +1,10 @@
+{
+  "query": "Which designers are featured (e.g., Oscar de la Renta)?",
+  "response": [
+    "doc_8833.txt",
+    "doc_8818.txt",
+    "doc_8821.txt",
+    "doc_8832.txt",
+    "doc_8817.txt"
+  ]
+}

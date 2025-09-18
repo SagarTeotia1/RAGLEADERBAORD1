@@ -1,0 +1,10 @@
+{
+  "query": "Which European Parliament resolutions, dated 27 October 2005 and 25 November 2009, are referenced in this resolution?",
+  "response": [
+    "doc_22885.txt",
+    "doc_6425.txt",
+    "doc_17402.txt",
+    "doc_8324.txt",
+    "doc_5229.txt"
+  ]
+}

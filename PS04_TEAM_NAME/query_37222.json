@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what was carried on the Ark?",
+  "response": [
+    "doc_7441.txt",
+    "doc_7438.txt",
+    "doc_7436.txt",
+    "doc_7447.txt",
+    "doc_7437.txt"
+  ]
+}

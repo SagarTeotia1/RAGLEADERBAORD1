@@ -1,0 +1,10 @@
+{
+  "query": "During which decade did the economy boom in America, leading to increased automobile purchases?",
+  "response": [
+    "doc_5166.txt",
+    "doc_5165.txt",
+    "doc_17154.txt",
+    "doc_5161.txt",
+    "doc_17151.txt"
+  ]
+}

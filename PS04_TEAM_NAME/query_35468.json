@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what is likened to a “game of Hungry Hungry Hippos” in terms of resource competition?",
+  "response": [
+    "doc_20661.txt",
+    "doc_20663.txt",
+    "doc_20665.txt",
+    "doc_10167.txt",
+    "doc_19343.txt"
+  ]
+}

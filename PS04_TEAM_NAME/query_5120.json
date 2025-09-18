@@ -1,0 +1,10 @@
+{
+  "query": "What type of aircraft crashed on takeoff in Detroit on October 16, 1987?",
+  "response": [
+    "doc_2988.txt",
+    "doc_2984.txt",
+    "doc_2985.txt",
+    "doc_2992.txt",
+    "doc_2987.txt"
+  ]
+}

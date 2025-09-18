@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked articles, what percentage of children in Africa and South Asia are girls?",
+  "response": [
+    "doc_14807.txt",
+    "doc_14806.txt",
+    "doc_14812.txt",
+    "doc_16895.txt",
+    "doc_22102.txt"
+  ]
+}

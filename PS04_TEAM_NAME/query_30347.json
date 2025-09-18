@@ -1,0 +1,10 @@
+{
+  "query": "What is the capital city of Portugal according to the travel guide?",
+  "response": [
+    "doc_17641.txt",
+    "doc_17640.txt",
+    "doc_17645.txt",
+    "doc_17646.txt",
+    "doc_17642.txt"
+  ]
+}

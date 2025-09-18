@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, who was featured in commercials promoting Eastern Airlines’ “We Have To Earn Our Wings Every Day” campaign?",
+  "response": [
+    "doc_14880.txt",
+    "doc_14882.txt",
+    "doc_14879.txt",
+    "doc_14881.txt",
+    "doc_14883.txt"
+  ]
+}

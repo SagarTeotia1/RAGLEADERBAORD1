@@ -1,0 +1,10 @@
+{
+  "query": "On what occasion did a formal sitting of the European Parliament take place in 2008?",
+  "response": [
+    "doc_5649.txt",
+    "doc_2292.txt",
+    "doc_5647.txt",
+    "doc_2058.txt",
+    "doc_20514.txt"
+  ]
+}

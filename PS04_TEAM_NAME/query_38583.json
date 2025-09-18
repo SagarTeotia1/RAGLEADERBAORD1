@@ -1,0 +1,10 @@
+{
+  "query": "In what year did “Evita” win the Best Original Score award according to the provided links?",
+  "response": [
+    "doc_22622.txt",
+    "doc_22624.txt",
+    "doc_22628.txt",
+    "doc_22621.txt",
+    "doc_22630.txt"
+  ]
+}

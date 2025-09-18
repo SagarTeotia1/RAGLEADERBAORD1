@@ -1,0 +1,10 @@
+{
+  "query": "When did the article \"Keep an Eye on the Sky\" by Big Star publish?",
+  "response": [
+    "doc_8014.txt",
+    "doc_8013.txt",
+    "doc_8026.txt",
+    "doc_15739.txt",
+    "doc_19195.txt"
+  ]
+}

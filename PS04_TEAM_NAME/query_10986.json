@@ -1,0 +1,10 @@
+{
+  "query": "For which film did Famke Janssen portray the character of Jean Grey?",
+  "response": [
+    "doc_6368.txt",
+    "doc_6367.txt",
+    "doc_6369.txt",
+    "doc_18875.txt",
+    "doc_23564.txt"
+  ]
+}

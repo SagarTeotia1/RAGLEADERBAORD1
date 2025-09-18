@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was Liam’s preference regarding music – a big rave or a chart single?",
+  "response": [
+    "doc_17724.txt",
+    "doc_17715.txt",
+    "doc_17723.txt",
+    "doc_17716.txt",
+    "doc_17722.txt"
+  ]
+}

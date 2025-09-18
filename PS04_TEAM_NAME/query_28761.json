@@ -1,0 +1,10 @@
+{
+  "query": "What was Zheng Lin’s profession?",
+  "response": [
+    "doc_16759.txt",
+    "doc_19233.txt",
+    "doc_19232.txt",
+    "doc_9851.txt",
+    "doc_9857.txt"
+  ]
+}

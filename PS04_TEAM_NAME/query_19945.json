@@ -1,0 +1,10 @@
+{
+  "query": "What action did Haru perform regarding Shiba?",
+  "response": [
+    "doc_11507.txt",
+    "doc_2967.txt",
+    "doc_2970.txt",
+    "doc_9644.txt",
+    "doc_595.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the score in the Yankees series mentioned in the passage?",
+  "response": [
+    "doc_12437.txt",
+    "doc_2440.txt",
+    "doc_12438.txt",
+    "doc_12447.txt",
+    "doc_12441.txt"
+  ]
+}

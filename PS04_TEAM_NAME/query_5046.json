@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was a traditional practice during Ancient Roman festivals?",
+  "response": [
+    "doc_20492.txt",
+    "doc_20496.txt",
+    "doc_20497.txt",
+    "doc_20488.txt",
+    "doc_11047.txt"
+  ]
+}

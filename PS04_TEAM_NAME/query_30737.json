@@ -1,0 +1,10 @@
+{
+  "query": "What was Andrew Lancel’s role in the television series “Cardiac Arrest”?",
+  "response": [
+    "doc_13787.txt",
+    "doc_11732.txt",
+    "doc_10357.txt",
+    "doc_3738.txt",
+    "doc_17034.txt"
+  ]
+}

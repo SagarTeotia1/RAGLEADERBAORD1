@@ -1,0 +1,10 @@
+{
+  "query": "If the police fail to read you the Miranda Warning, must your case be dismissed?",
+  "response": [
+    "doc_8570.txt",
+    "doc_8567.txt",
+    "doc_8566.txt",
+    "doc_8568.txt",
+    "doc_8572.txt"
+  ]
+}

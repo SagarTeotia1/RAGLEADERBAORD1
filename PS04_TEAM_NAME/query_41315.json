@@ -1,0 +1,10 @@
+{
+  "query": "What is the estimated number of lives lost in the province of Miyagi due to the earthquake and tsunami?",
+  "response": [
+    "doc_7565.txt",
+    "doc_15953.txt",
+    "doc_15955.txt",
+    "doc_19084.txt",
+    "doc_22727.txt"
+  ]
+}

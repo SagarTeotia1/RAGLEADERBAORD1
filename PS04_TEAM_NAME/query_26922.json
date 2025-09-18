@@ -1,0 +1,10 @@
+{
+  "query": "What role does Apollo play in the ballet, as described in the passage?",
+  "response": [
+    "doc_15658.txt",
+    "doc_15661.txt",
+    "doc_15651.txt",
+    "doc_15660.txt",
+    "doc_15663.txt"
+  ]
+}

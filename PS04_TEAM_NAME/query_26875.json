@@ -1,0 +1,10 @@
+{
+  "query": "Who collaborated with Madonna on “Take a Bow”?",
+  "response": [
+    "doc_15611.txt",
+    "doc_15610.txt",
+    "doc_1421.txt",
+    "doc_6766.txt",
+    "doc_22242.txt"
+  ]
+}

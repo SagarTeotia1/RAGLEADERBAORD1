@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what is a common term for a Navy ship?",
+  "response": [
+    "doc_15283.txt",
+    "doc_15286.txt",
+    "doc_15284.txt",
+    "doc_6579.txt",
+    "doc_13911.txt"
+  ]
+}

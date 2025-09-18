@@ -1,0 +1,10 @@
+{
+  "query": "When was the construction of the Hofburg Palace begun?",
+  "response": [
+    "doc_8634.txt",
+    "doc_8642.txt",
+    "doc_8645.txt",
+    "doc_8635.txt",
+    "doc_8633.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "For which film did Zack Hemsey compose the piece “Mind Heist”?",
+  "response": [
+    "doc_14258.txt",
+    "doc_3059.txt",
+    "doc_1811.txt",
+    "doc_14444.txt",
+    "doc_6369.txt"
+  ]
+}

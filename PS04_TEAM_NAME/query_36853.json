@@ -1,0 +1,10 @@
+{
+  "query": "Which of Chopin’s compositions, listed in the text, are for piano and orchestra?",
+  "response": [
+    "doc_21522.txt",
+    "doc_21521.txt",
+    "doc_21524.txt",
+    "doc_21525.txt",
+    "doc_21526.txt"
+  ]
+}

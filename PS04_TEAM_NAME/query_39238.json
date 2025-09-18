@@ -1,0 +1,10 @@
+{
+  "query": "What is the proper name for the “Hill Country” mentioned in the text?",
+  "response": [
+    "doc_23538.txt",
+    "doc_4068.txt",
+    "doc_8842.txt",
+    "doc_2590.txt",
+    "doc_8838.txt"
+  ]
+}

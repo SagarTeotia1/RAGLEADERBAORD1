@@ -1,0 +1,10 @@
+{
+  "query": "What type of event is featured in the \"Redneck Games\" video?",
+  "response": [
+    "doc_5439.txt",
+    "doc_5443.txt",
+    "doc_5441.txt",
+    "doc_5442.txt",
+    "doc_5440.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, when did Joseph McCarthy die and where was he buried?",
+  "response": [
+    "doc_2093.txt",
+    "doc_2089.txt",
+    "doc_2095.txt",
+    "doc_2088.txt",
+    "doc_2101.txt"
+  ]
+}

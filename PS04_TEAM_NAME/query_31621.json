@@ -1,0 +1,10 @@
+{
+  "query": "What action does Crusoe take after encountering cannibals on the island?",
+  "response": [
+    "doc_18444.txt",
+    "doc_18458.txt",
+    "doc_18451.txt",
+    "doc_18455.txt",
+    "doc_18447.txt"
+  ]
+}

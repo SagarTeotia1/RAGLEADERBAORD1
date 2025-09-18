@@ -1,0 +1,10 @@
+{
+  "query": "Where is the Greme Open Air Museum located?",
+  "response": [
+    "doc_14732.txt",
+    "doc_5416.txt",
+    "doc_22656.txt",
+    "doc_14731.txt",
+    "doc_7356.txt"
+  ]
+}

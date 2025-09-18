@@ -1,0 +1,10 @@
+{
+  "query": "What is the process described in the Peachpit article for importing media into Adobe Premiere Pro?",
+  "response": [
+    "doc_3981.txt",
+    "doc_3983.txt",
+    "doc_3982.txt",
+    "doc_14965.txt",
+    "doc_3984.txt"
+  ]
+}

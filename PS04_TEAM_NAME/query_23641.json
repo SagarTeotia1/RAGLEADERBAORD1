@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how much time is recommended to properly see Petra?",
+  "response": [
+    "doc_13718.txt",
+    "doc_23693.txt",
+    "doc_5428.txt",
+    "doc_23078.txt",
+    "doc_13712.txt"
+  ]
+}

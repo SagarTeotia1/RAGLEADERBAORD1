@@ -1,0 +1,10 @@
+{
+  "query": "What was Kyung Joon Kim investigated for?",
+  "response": [
+    "doc_10861.txt",
+    "doc_10860.txt",
+    "doc_16054.txt",
+    "doc_18390.txt",
+    "doc_18394.txt"
+  ]
+}

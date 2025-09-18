@@ -1,0 +1,10 @@
+{
+  "query": "What is the significance of the number 18 in the context of Japanese plays mentioned?",
+  "response": [
+    "doc_790.txt",
+    "doc_791.txt",
+    "doc_7140.txt",
+    "doc_10617.txt",
+    "doc_789.txt"
+  ]
+}

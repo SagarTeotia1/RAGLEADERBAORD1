@@ -1,0 +1,10 @@
+{
+  "query": "What recommendations did the EU Working Group suggest to increase technical efficiency in motorbikes?",
+  "response": [
+    "doc_17779.txt",
+    "doc_7874.txt",
+    "doc_23787.txt",
+    "doc_14448.txt",
+    "doc_21795.txt"
+  ]
+}

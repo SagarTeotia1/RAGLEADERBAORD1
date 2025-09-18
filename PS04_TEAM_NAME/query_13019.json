@@ -1,0 +1,10 @@
+{
+  "query": "According to the 2016 Fox News article, what has Donald Trump been doing for nine months?",
+  "response": [
+    "doc_603.txt",
+    "doc_11078.txt",
+    "doc_7064.txt",
+    "doc_23499.txt",
+    "doc_3896.txt"
+  ]
+}

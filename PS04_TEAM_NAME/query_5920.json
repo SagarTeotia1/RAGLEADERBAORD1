@@ -1,0 +1,10 @@
+{
+  "query": "What do the Japanese words “shigo” and “fumi” combine to form the title *Shigofumi*?",
+  "response": [
+    "doc_3450.txt",
+    "doc_3451.txt",
+    "doc_12054.txt",
+    "doc_7139.txt",
+    "doc_7134.txt"
+  ]
+}

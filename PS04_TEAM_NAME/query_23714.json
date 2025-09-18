@@ -1,0 +1,10 @@
+{
+  "query": "Since what year has Tennessee consistently had at least one representative on the U.S. track and field team?",
+  "response": [
+    "doc_13768.txt",
+    "doc_13774.txt",
+    "doc_13765.txt",
+    "doc_13773.txt",
+    "doc_6724.txt"
+  ]
+}

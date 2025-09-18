@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was Francis Ford Coppola’s initial project after *Apocalypse Now*?",
+  "response": [
+    "doc_10925.txt",
+    "doc_10926.txt",
+    "doc_10930.txt",
+    "doc_10924.txt",
+    "doc_10928.txt"
+  ]
+}

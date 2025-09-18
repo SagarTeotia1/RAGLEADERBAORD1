@@ -1,0 +1,10 @@
+{
+  "query": "When did the Commission first contact the French authorities regarding the Renault Clio Mark II?",
+  "response": [
+    "doc_6371.txt",
+    "doc_6372.txt",
+    "doc_16996.txt",
+    "doc_11948.txt",
+    "doc_16441.txt"
+  ]
+}

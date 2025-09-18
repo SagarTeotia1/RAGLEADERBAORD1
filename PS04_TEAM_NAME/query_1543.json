@@ -1,0 +1,10 @@
+{
+  "query": "When did the closure of road, rail, and canal links between West Berlin and West Germany occur?",
+  "response": [
+    "doc_876.txt",
+    "doc_3333.txt",
+    "doc_21739.txt",
+    "doc_870.txt",
+    "doc_875.txt"
+  ]
+}

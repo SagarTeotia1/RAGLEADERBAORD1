@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was the primary concern of the characters in *A Very Brady Sequel*?",
+  "response": [
+    "doc_15854.txt",
+    "doc_15853.txt",
+    "doc_15852.txt",
+    "doc_15856.txt",
+    "doc_15855.txt"
+  ]
+}

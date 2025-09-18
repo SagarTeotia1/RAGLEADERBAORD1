@@ -1,0 +1,10 @@
+{
+  "query": "Which actresses are reprising their roles in the Gilmore Girls reboot?",
+  "response": [
+    "doc_7182.txt",
+    "doc_7191.txt",
+    "doc_7188.txt",
+    "doc_7194.txt",
+    "doc_7193.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who succeeded George Bush as President?",
+  "response": [
+    "doc_2647.txt",
+    "doc_2559.txt",
+    "doc_5982.txt",
+    "doc_2644.txt",
+    "doc_23347.txt"
+  ]
+}

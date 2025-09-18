@@ -1,0 +1,10 @@
+{
+  "query": "What communication from the Commission, dated 2007, served as the basis for the European Parliament’s resolution?",
+  "response": [
+    "doc_14226.txt",
+    "doc_9874.txt",
+    "doc_24096.txt",
+    "doc_10308.txt",
+    "doc_14624.txt"
+  ]
+}

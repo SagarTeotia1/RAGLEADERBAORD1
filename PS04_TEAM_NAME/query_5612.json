@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate total land area of South Africa?",
+  "response": [
+    "doc_21274.txt",
+    "doc_21283.txt",
+    "doc_21281.txt",
+    "doc_21272.txt",
+    "doc_21271.txt"
+  ]
+}

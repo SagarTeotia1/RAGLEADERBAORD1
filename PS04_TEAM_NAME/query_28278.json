@@ -1,0 +1,10 @@
+{
+  "query": "Which country’s flag includes the St. George’s Cross alongside the St. Andrew’s flag?",
+  "response": [
+    "doc_16455.txt",
+    "doc_16456.txt",
+    "doc_16462.txt",
+    "doc_16452.txt",
+    "doc_16465.txt"
+  ]
+}

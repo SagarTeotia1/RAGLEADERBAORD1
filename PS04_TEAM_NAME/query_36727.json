@@ -1,0 +1,10 @@
+{
+  "query": "What is Detroit known for, according to the passage?",
+  "response": [
+    "doc_773.txt",
+    "doc_18253.txt",
+    "doc_768.txt",
+    "doc_765.txt",
+    "doc_767.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a book related to “Tinseltown”?",
+  "response": [
+    "doc_4456.txt",
+    "doc_4454.txt",
+    "doc_4457.txt",
+    "doc_4455.txt",
+    "doc_4453.txt"
+  ]
+}

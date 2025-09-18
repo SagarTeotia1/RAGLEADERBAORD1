@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the film featuring Massimo Troisi?",
+  "response": [
+    "doc_17713.txt",
+    "doc_17705.txt",
+    "doc_17703.txt",
+    "doc_17708.txt",
+    "doc_17697.txt"
+  ]
+}

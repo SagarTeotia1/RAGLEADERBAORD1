@@ -1,0 +1,10 @@
+{
+  "query": "What is Buffalo, New York’s location in relation to Lake Erie and the Niagara River?",
+  "response": [
+    "doc_11304.txt",
+    "doc_11303.txt",
+    "doc_11306.txt",
+    "doc_1636.txt",
+    "doc_1647.txt"
+  ]
+}

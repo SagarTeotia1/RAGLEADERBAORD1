@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of Leon Uris’s novel that prompted a change in the title of *Catch-22*?",
+  "response": [
+    "doc_10629.txt",
+    "doc_10623.txt",
+    "doc_10630.txt",
+    "doc_10625.txt",
+    "doc_10622.txt"
+  ]
+}

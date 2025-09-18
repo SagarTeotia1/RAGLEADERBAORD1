@@ -1,0 +1,10 @@
+{
+  "query": "What groups fought against American patriots during the American Revolution, according to the text?",
+  "response": [
+    "doc_4303.txt",
+    "doc_4312.txt",
+    "doc_19845.txt",
+    "doc_4310.txt",
+    "doc_4308.txt"
+  ]
+}

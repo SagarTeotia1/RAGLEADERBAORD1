@@ -1,0 +1,10 @@
+{
+  "query": "What television show did Raven star in, and on which channel?",
+  "response": [
+    "doc_3342.txt",
+    "doc_3343.txt",
+    "doc_3352.txt",
+    "doc_3346.txt",
+    "doc_3349.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what state was Walter Van Tilburg Clark born?",
+  "response": [
+    "doc_12783.txt",
+    "doc_12788.txt",
+    "doc_12784.txt",
+    "doc_12791.txt",
+    "doc_12789.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the river that flows through Brussels?",
+  "response": [
+    "doc_14617.txt",
+    "doc_14619.txt",
+    "doc_14622.txt",
+    "doc_14620.txt",
+    "doc_14618.txt"
+  ]
+}

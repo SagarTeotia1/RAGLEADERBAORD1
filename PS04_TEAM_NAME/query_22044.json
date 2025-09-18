@@ -1,0 +1,10 @@
+{
+  "query": "Which museum in Pasadena holds the Guinness World Record for housing the largest collection of bunny-related items?",
+  "response": [
+    "doc_12727.txt",
+    "doc_12724.txt",
+    "doc_12731.txt",
+    "doc_12722.txt",
+    "doc_12728.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What illness did St. Faustina Kowalska die from?",
+  "response": [
+    "doc_13890.txt",
+    "doc_9315.txt",
+    "doc_23756.txt",
+    "doc_9308.txt",
+    "doc_9316.txt"
+  ]
+}

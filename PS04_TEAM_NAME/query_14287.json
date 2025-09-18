@@ -1,0 +1,10 @@
+{
+  "query": "What is Minnesota’s ranking as a northernmost U.S. state?",
+  "response": [
+    "doc_8278.txt",
+    "doc_8280.txt",
+    "doc_8279.txt",
+    "doc_8277.txt",
+    "doc_8283.txt"
+  ]
+}

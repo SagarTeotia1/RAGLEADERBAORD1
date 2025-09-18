@@ -1,0 +1,10 @@
+{
+  "query": "According to the Pew Hispanic Center, what percentage of immigrants in the U.S. are projected to be Asian?",
+  "response": [
+    "doc_20231.txt",
+    "doc_543.txt",
+    "doc_12537.txt",
+    "doc_20227.txt",
+    "doc_8777.txt"
+  ]
+}

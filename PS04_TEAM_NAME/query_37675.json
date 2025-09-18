@@ -1,0 +1,10 @@
+{
+  "query": "When did Jenny Lind travel to America?",
+  "response": [
+    "doc_22078.txt",
+    "doc_22083.txt",
+    "doc_22084.txt",
+    "doc_22080.txt",
+    "doc_22082.txt"
+  ]
+}

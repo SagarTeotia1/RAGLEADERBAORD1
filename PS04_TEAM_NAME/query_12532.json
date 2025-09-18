@@ -1,0 +1,10 @@
+{
+  "query": "How many people typically attend the Southeast Unitarian Universalist Summer Institute?",
+  "response": [
+    "doc_4510.txt",
+    "doc_4612.txt",
+    "doc_4619.txt",
+    "doc_12178.txt",
+    "doc_4611.txt"
+  ]
+}

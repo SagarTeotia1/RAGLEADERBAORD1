@@ -1,0 +1,10 @@
+{
+  "query": "What was “The Foxy Merkins”’s budget status relative to other films at the Sundance Film Festival in 2014?",
+  "response": [
+    "doc_7749.txt",
+    "doc_22835.txt",
+    "doc_8418.txt",
+    "doc_14400.txt",
+    "doc_21657.txt"
+  ]
+}

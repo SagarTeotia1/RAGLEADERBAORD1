@@ -1,0 +1,10 @@
+{
+  "query": "What significant event occurred in China in 1964, as highlighted by multiple sources?",
+  "response": [
+    "doc_20997.txt",
+    "doc_20996.txt",
+    "doc_20986.txt",
+    "doc_10976.txt",
+    "doc_10972.txt"
+  ]
+}

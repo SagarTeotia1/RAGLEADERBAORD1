@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Tammany Hall building’s revival begin?",
+  "response": [
+    "doc_2423.txt",
+    "doc_21992.txt",
+    "doc_10091.txt",
+    "doc_7737.txt",
+    "doc_3514.txt"
+  ]
+}

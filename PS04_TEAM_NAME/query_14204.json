@@ -1,0 +1,10 @@
+{
+  "query": "What was the Penguins’ record during the 1967-68 season?",
+  "response": [
+    "doc_1993.txt",
+    "doc_1994.txt",
+    "doc_2003.txt",
+    "doc_1997.txt",
+    "doc_2001.txt"
+  ]
+}

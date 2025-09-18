@@ -1,0 +1,10 @@
+{
+  "query": "What is the relationship between Laertes and Ophelia?",
+  "response": [
+    "doc_7104.txt",
+    "doc_7109.txt",
+    "doc_7105.txt",
+    "doc_7115.txt",
+    "doc_7106.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Besides Nature Magazine, what are the names of the two companion magazines published by the United States National Wildlife Federation?",
+  "response": [
+    "doc_14331.txt",
+    "doc_14328.txt",
+    "doc_19333.txt",
+    "doc_19334.txt",
+    "doc_14329.txt"
+  ]
+}

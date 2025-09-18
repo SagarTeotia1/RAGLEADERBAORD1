@@ -1,0 +1,10 @@
+{
+  "query": "What was Anne Foster’s role in the ITV soap opera, “Coronation Street”?",
+  "response": [
+    "doc_17888.txt",
+    "doc_17887.txt",
+    "doc_17889.txt",
+    "doc_3737.txt",
+    "doc_18829.txt"
+  ]
+}

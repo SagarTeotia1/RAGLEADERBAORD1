@@ -1,0 +1,10 @@
+{
+  "query": "What was Sgt. Tom Sharky doing when another officer unexpectedly arrived?",
+  "response": [
+    "doc_4583.txt",
+    "doc_4585.txt",
+    "doc_4577.txt",
+    "doc_4581.txt",
+    "doc_4578.txt"
+  ]
+}

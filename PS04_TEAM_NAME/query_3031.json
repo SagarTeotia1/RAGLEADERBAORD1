@@ -1,0 +1,10 @@
+{
+  "query": "What did Arthur do to Mordred?",
+  "response": [
+    "doc_1843.txt",
+    "doc_1846.txt",
+    "doc_1849.txt",
+    "doc_22256.txt",
+    "doc_1844.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who voices the character Figaro in the 1940 film?",
+  "response": [
+    "doc_20609.txt",
+    "doc_20611.txt",
+    "doc_20625.txt",
+    "doc_20618.txt",
+    "doc_20620.txt"
+  ]
+}

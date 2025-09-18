@@ -1,0 +1,10 @@
+{
+  "query": "What television networks aired “The High Fructose Adventures of Annoying Orange”?",
+  "response": [
+    "doc_12721.txt",
+    "doc_12719.txt",
+    "doc_20439.txt",
+    "doc_8276.txt",
+    "doc_20438.txt"
+  ]
+}

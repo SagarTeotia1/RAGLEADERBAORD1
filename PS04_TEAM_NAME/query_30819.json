@@ -1,0 +1,10 @@
+{
+  "query": "Which two nations were involved in the War of 1812?",
+  "response": [
+    "doc_10052.txt",
+    "doc_17954.txt",
+    "doc_10053.txt",
+    "doc_17957.txt",
+    "doc_10054.txt"
+  ]
+}

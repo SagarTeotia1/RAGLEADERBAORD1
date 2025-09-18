@@ -1,0 +1,10 @@
+{
+  "query": "What financial perspective is the Commission proposal compatible with?",
+  "response": [
+    "doc_17604.txt",
+    "doc_23243.txt",
+    "doc_15326.txt",
+    "doc_4864.txt",
+    "doc_5473.txt"
+  ]
+}

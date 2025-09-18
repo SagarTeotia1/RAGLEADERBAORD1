@@ -1,0 +1,10 @@
+{
+  "query": "Which committee was chaired by Senator Richard Shelby?",
+  "response": [
+    "doc_1924.txt",
+    "doc_1925.txt",
+    "doc_1926.txt",
+    "doc_1923.txt",
+    "doc_1928.txt"
+  ]
+}

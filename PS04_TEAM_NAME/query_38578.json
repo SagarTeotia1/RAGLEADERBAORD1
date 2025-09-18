@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a 2006 article referencing recordings from the 1980 *Evita* production?",
+  "response": [
+    "doc_22624.txt",
+    "doc_22622.txt",
+    "doc_22630.txt",
+    "doc_22628.txt",
+    "doc_22626.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What year was the automobile marketed in the United States?",
+  "response": [
+    "doc_17162.txt",
+    "doc_17154.txt",
+    "doc_17163.txt",
+    "doc_17151.txt",
+    "doc_17150.txt"
+  ]
+}

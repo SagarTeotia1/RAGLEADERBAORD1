@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the book discussed in relation to the Dalai Lama’s ethics?",
+  "response": [
+    "doc_22710.txt",
+    "doc_22702.txt",
+    "doc_22703.txt",
+    "doc_22705.txt",
+    "doc_22707.txt"
+  ]
+}

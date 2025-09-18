@@ -1,0 +1,10 @@
+{
+  "query": "What was Young Tom Morris known for?",
+  "response": [
+    "doc_7804.txt",
+    "doc_15346.txt",
+    "doc_7803.txt",
+    "doc_15341.txt",
+    "doc_15342.txt"
+  ]
+}

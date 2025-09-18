@@ -1,0 +1,10 @@
+{
+  "query": "Which proposals involve the French overseas departments?",
+  "response": [
+    "doc_17354.txt",
+    "doc_12161.txt",
+    "doc_8335.txt",
+    "doc_14255.txt",
+    "doc_17251.txt"
+  ]
+}

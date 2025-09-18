@@ -1,0 +1,10 @@
+{
+  "query": "What specific warning is given regarding keyboard patterns in the zxcvbn JavaScript file?",
+  "response": [
+    "doc_1587.txt",
+    "doc_18806.txt",
+    "doc_8738.txt",
+    "doc_14598.txt",
+    "doc_8737.txt"
+  ]
+}

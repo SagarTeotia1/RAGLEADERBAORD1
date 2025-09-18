@@ -1,0 +1,10 @@
+{
+  "query": "Which mountain is associated with Moses and the location of St. Catherine’s Monastery?",
+  "response": [
+    "doc_23683.txt",
+    "doc_23681.txt",
+    "doc_23678.txt",
+    "doc_23691.txt",
+    "doc_23682.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which Italian composer wrote the opera “Cavalleria Rusticana”?",
+  "response": [
+    "doc_326.txt",
+    "doc_322.txt",
+    "doc_333.txt",
+    "doc_323.txt",
+    "doc_331.txt"
+  ]
+}

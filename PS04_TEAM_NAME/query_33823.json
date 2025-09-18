@@ -1,0 +1,10 @@
+{
+  "query": "What did Clint Eastwood say he had “forgotten” in the passage?",
+  "response": [
+    "doc_19689.txt",
+    "doc_19693.txt",
+    "doc_19691.txt",
+    "doc_19686.txt",
+    "doc_19688.txt"
+  ]
+}

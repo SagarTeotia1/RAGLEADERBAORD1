@@ -1,0 +1,10 @@
+{
+  "query": "Which actor portrays Bruce Wayne in the “Gotham” television series?",
+  "response": [
+    "doc_19057.txt",
+    "doc_19058.txt",
+    "doc_8458.txt",
+    "doc_8452.txt",
+    "doc_8455.txt"
+  ]
+}

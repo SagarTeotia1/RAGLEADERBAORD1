@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the free weekly film series hosted at the ATLANTA Emory Cinematheque?",
+  "response": [
+    "doc_11738.txt",
+    "doc_21657.txt",
+    "doc_1894.txt",
+    "doc_11735.txt",
+    "doc_23562.txt"
+  ]
+}

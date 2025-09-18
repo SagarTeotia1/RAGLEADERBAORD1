@@ -1,0 +1,10 @@
+{
+  "query": "What is Robin considered to be in the context of superhero comics?",
+  "response": [
+    "doc_21363.txt",
+    "doc_8452.txt",
+    "doc_8456.txt",
+    "doc_8455.txt",
+    "doc_8458.txt"
+  ]
+}

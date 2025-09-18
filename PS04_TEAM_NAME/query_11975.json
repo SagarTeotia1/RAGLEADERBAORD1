@@ -1,0 +1,10 @@
+{
+  "query": "In what two specific situations does the Commission propose to extend provisions related to denied boarding?",
+  "response": [
+    "doc_7008.txt",
+    "doc_7007.txt",
+    "doc_7010.txt",
+    "doc_7003.txt",
+    "doc_6993.txt"
+  ]
+}

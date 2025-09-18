@@ -1,0 +1,10 @@
+{
+  "query": "Which medical drama did Alan Shore, a former “The Practice” character, appear in?",
+  "response": [
+    "doc_3738.txt",
+    "doc_3737.txt",
+    "doc_3745.txt",
+    "doc_3741.txt",
+    "doc_3739.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "To what continent does the Atacama Desert, a largely hot and dry region, belong?",
+  "response": [
+    "doc_8843.txt",
+    "doc_8838.txt",
+    "doc_8842.txt",
+    "doc_8847.txt",
+    "doc_8851.txt"
+  ]
+}

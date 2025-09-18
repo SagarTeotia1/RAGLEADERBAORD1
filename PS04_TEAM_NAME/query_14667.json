@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what color is the fictional diamond, the “Heart of the Ocean”?",
+  "response": [
+    "doc_8479.txt",
+    "doc_8475.txt",
+    "doc_8478.txt",
+    "doc_8477.txt",
+    "doc_8474.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Name one of the island groups located off the Scottish coast.",
+  "response": [
+    "doc_8430.txt",
+    "doc_8431.txt",
+    "doc_8434.txt",
+    "doc_8429.txt",
+    "doc_8432.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which language family did the word “Algonquin” originate from, as indicated in the provided sources?",
+  "response": [
+    "doc_15362.txt",
+    "doc_15356.txt",
+    "doc_18679.txt",
+    "doc_15363.txt",
+    "doc_15358.txt"
+  ]
+}

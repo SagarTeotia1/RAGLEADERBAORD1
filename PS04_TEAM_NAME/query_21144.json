@@ -1,0 +1,10 @@
+{
+  "query": "What cookbook is frequently cited as a “Bible” for chefs by many great chefs?",
+  "response": [
+    "doc_3663.txt",
+    "doc_3665.txt",
+    "doc_3664.txt",
+    "doc_7822.txt",
+    "doc_7823.txt"
+  ]
+}

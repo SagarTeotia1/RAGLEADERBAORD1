@@ -1,0 +1,10 @@
+{
+  "query": "Besides the St. Regis, what other hotel is listed as being in the same group as the Plaza, Garden City Hotel, and Waldorf-Astoria?",
+  "response": [
+    "doc_573.txt",
+    "doc_563.txt",
+    "doc_572.txt",
+    "doc_570.txt",
+    "doc_565.txt"
+  ]
+}

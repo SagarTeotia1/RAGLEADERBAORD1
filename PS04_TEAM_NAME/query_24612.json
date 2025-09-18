@@ -1,0 +1,10 @@
+{
+  "query": "Are there slaughterhouses in Greece which are in breach of the European directive's provisions on exporting red meat to the Community market?",
+  "response": [
+    "doc_14302.txt",
+    "doc_19241.txt",
+    "doc_20004.txt",
+    "doc_20298.txt",
+    "doc_11948.txt"
+  ]
+}

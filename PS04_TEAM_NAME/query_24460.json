@@ -1,0 +1,10 @@
+{
+  "query": "Where in Tunisia was there a French presence, relevant to naval operations?",
+  "response": [
+    "doc_14194.txt",
+    "doc_14202.txt",
+    "doc_14204.txt",
+    "doc_14193.txt",
+    "doc_14206.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Heinz Kerry’s political position?",
+  "response": [
+    "doc_2036.txt",
+    "doc_2035.txt",
+    "doc_2045.txt",
+    "doc_2037.txt",
+    "doc_2038.txt"
+  ]
+}

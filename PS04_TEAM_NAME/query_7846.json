@@ -1,0 +1,10 @@
+{
+  "query": "What art gallery houses “The Garden of Earthly Delights”?",
+  "response": [
+    "doc_4560.txt",
+    "doc_4568.txt",
+    "doc_4561.txt",
+    "doc_4563.txt",
+    "doc_4567.txt"
+  ]
+}

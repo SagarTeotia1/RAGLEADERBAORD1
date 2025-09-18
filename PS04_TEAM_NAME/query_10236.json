@@ -1,0 +1,10 @@
+{
+  "query": "What is the message being conveyed to Britain?",
+  "response": [
+    "doc_14099.txt",
+    "doc_7067.txt",
+    "doc_4771.txt",
+    "doc_406.txt",
+    "doc_120.txt"
+  ]
+}

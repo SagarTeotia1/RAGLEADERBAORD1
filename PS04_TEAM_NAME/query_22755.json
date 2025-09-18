@@ -1,0 +1,10 @@
+{
+  "query": "What song did Madisen Ward and the Mama Bear release called “Dreams”?",
+  "response": [
+    "doc_20001.txt",
+    "doc_19993.txt",
+    "doc_19997.txt",
+    "doc_8586.txt",
+    "doc_19994.txt"
+  ]
+}

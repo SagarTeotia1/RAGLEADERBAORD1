@@ -1,0 +1,10 @@
+{
+  "query": "What event led to the recovery of the “Mona Lisa” in 1911?",
+  "response": [
+    "doc_4037.txt",
+    "doc_4041.txt",
+    "doc_20249.txt",
+    "doc_23521.txt",
+    "doc_4282.txt"
+  ]
+}

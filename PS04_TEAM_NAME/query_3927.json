@@ -1,0 +1,10 @@
+{
+  "query": "What was the relationship between Marco Polo, his father, and his uncle?",
+  "response": [
+    "doc_2302.txt",
+    "doc_2300.txt",
+    "doc_2308.txt",
+    "doc_2309.txt",
+    "doc_2298.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the Battle of Stalingrad, and when did it conclude?",
+  "response": [
+    "doc_15910.txt",
+    "doc_15911.txt",
+    "doc_15918.txt",
+    "doc_15908.txt",
+    "doc_15916.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is VOSA’s primary explanation for the problems reported by vehicle owners?",
+  "response": [
+    "doc_6372.txt",
+    "doc_6371.txt",
+    "doc_21796.txt",
+    "doc_15753.txt",
+    "doc_10290.txt"
+  ]
+}

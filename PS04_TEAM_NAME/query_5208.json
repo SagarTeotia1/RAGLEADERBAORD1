@@ -1,0 +1,10 @@
+{
+  "query": "What kind of group are the Southern women described as?",
+  "response": [
+    "doc_6470.txt",
+    "doc_6461.txt",
+    "doc_6466.txt",
+    "doc_6473.txt",
+    "doc_6465.txt"
+  ]
+}

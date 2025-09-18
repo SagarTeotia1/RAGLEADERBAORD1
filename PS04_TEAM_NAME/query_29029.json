@@ -1,0 +1,10 @@
+{
+  "query": "Which director made their directorial debut with the film “The Wrath of the Gods”?",
+  "response": [
+    "doc_4984.txt",
+    "doc_4990.txt",
+    "doc_15484.txt",
+    "doc_15487.txt",
+    "doc_7546.txt"
+  ]
+}

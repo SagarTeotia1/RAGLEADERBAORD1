@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was being destroyed alongside buildings in Beijing?",
+  "response": [
+    "doc_1046.txt",
+    "doc_1044.txt",
+    "doc_1053.txt",
+    "doc_1050.txt",
+    "doc_1051.txt"
+  ]
+}

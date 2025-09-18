@@ -1,0 +1,10 @@
+{
+  "query": "The passage mentions six Russian letters that match English counterparts. What are they?",
+  "response": [
+    "doc_12380.txt",
+    "doc_2538.txt",
+    "doc_12379.txt",
+    "doc_12381.txt",
+    "doc_12393.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the *Trojan Family Magazine* published in Spring 2016?",
+  "response": [
+    "doc_11692.txt",
+    "doc_11705.txt",
+    "doc_11693.txt",
+    "doc_11709.txt",
+    "doc_11695.txt"
+  ]
+}

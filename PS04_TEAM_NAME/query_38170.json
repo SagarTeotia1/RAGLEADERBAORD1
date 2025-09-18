@@ -1,0 +1,10 @@
+{
+  "query": "What specific United Nations General Assembly resolutions does the European Parliament cite regarding the death penalty?",
+  "response": [
+    "doc_4666.txt",
+    "doc_19353.txt",
+    "doc_5986.txt",
+    "doc_14901.txt",
+    "doc_22392.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How are the cities of Sault Ste. Marie, Michigan and Sault Ste. Marie, Ontario separated?",
+  "response": [
+    "doc_1646.txt",
+    "doc_1647.txt",
+    "doc_1636.txt",
+    "doc_1633.txt",
+    "doc_1637.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was Pierce Butler, and what is his relationship to Owen Wister?",
+  "response": [
+    "doc_762.txt",
+    "doc_756.txt",
+    "doc_750.txt",
+    "doc_754.txt",
+    "doc_757.txt"
+  ]
+}

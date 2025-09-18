@@ -1,0 +1,10 @@
+{
+  "query": "What type of event is \"The Big Sleep\" held every winter?",
+  "response": [
+    "doc_21532.txt",
+    "doc_21535.txt",
+    "doc_21536.txt",
+    "doc_21534.txt",
+    "doc_21533.txt"
+  ]
+}

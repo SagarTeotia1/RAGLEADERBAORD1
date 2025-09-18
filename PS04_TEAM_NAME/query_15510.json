@@ -1,0 +1,10 @@
+{
+  "query": "What television show featured Halle Berry as Dorothy Dandridge?",
+  "response": [
+    "doc_3738.txt",
+    "doc_1624.txt",
+    "doc_3739.txt",
+    "doc_1625.txt",
+    "doc_3742.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Free have difficulty finding a job in the United States?",
+  "response": [
+    "doc_5569.txt",
+    "doc_17107.txt",
+    "doc_8387.txt",
+    "doc_12812.txt",
+    "doc_8986.txt"
+  ]
+}

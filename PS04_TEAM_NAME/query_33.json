@@ -1,0 +1,10 @@
+{
+  "query": "Who directed HealthSouth to provide the first $1 million in seed money?",
+  "response": [
+    "doc_13600.txt",
+    "doc_13596.txt",
+    "doc_13599.txt",
+    "doc_16627.txt",
+    "doc_14767.txt"
+  ]
+}

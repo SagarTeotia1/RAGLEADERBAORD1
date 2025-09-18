@@ -1,0 +1,10 @@
+{
+  "query": "When did Lance Armstrong return to the pro peloton?",
+  "response": [
+    "doc_19164.txt",
+    "doc_19163.txt",
+    "doc_19165.txt",
+    "doc_19169.txt",
+    "doc_19167.txt"
+  ]
+}

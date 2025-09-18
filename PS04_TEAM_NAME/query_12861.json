@@ -1,0 +1,10 @@
+{
+  "query": "Who officiated the funeral for Charles O. Babcock?",
+  "response": [
+    "doc_7501.txt",
+    "doc_2920.txt",
+    "doc_4616.txt",
+    "doc_19540.txt",
+    "doc_4609.txt"
+  ]
+}

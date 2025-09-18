@@ -1,0 +1,10 @@
+{
+  "query": "Who was Gottfried Wilhelm Leibniz, and what was his area of expertise?",
+  "response": [
+    "doc_11881.txt",
+    "doc_11876.txt",
+    "doc_11878.txt",
+    "doc_11880.txt",
+    "doc_11874.txt"
+  ]
+}

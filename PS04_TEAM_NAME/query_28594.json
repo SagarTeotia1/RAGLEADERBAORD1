@@ -1,0 +1,10 @@
+{
+  "query": "Which individuals are listed as graduates in the University of Central Missouri’s academic standing records?",
+  "response": [
+    "doc_8990.txt",
+    "doc_8991.txt",
+    "doc_14767.txt",
+    "doc_8981.txt",
+    "doc_8982.txt"
+  ]
+}

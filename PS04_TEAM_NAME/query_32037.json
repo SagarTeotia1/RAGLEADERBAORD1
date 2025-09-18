@@ -1,0 +1,10 @@
+{
+  "query": "What document was presented to be signed by Josiah Sandborn?",
+  "response": [
+    "doc_19850.txt",
+    "doc_10531.txt",
+    "doc_19852.txt",
+    "doc_19853.txt",
+    "doc_19845.txt"
+  ]
+}

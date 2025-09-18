@@ -1,0 +1,10 @@
+{
+  "query": "Who presented the 27th annual report on the application of EU law?",
+  "response": [
+    "doc_13814.txt",
+    "doc_3090.txt",
+    "doc_13819.txt",
+    "doc_13393.txt",
+    "doc_13820.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What treaty agreement was established between Argentina, Brazil, and Paraguay concerning the Parana River?",
+  "response": [
+    "doc_4340.txt",
+    "doc_14306.txt",
+    "doc_4342.txt",
+    "doc_4338.txt",
+    "doc_4339.txt"
+  ]
+}

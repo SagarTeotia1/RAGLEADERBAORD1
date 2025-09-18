@@ -1,0 +1,10 @@
+{
+  "query": "According to the Bösch report, what was suggested for OLAF to effectively combat fraud?",
+  "response": [
+    "doc_12146.txt",
+    "doc_17577.txt",
+    "doc_1915.txt",
+    "doc_13342.txt",
+    "doc_12147.txt"
+  ]
+}

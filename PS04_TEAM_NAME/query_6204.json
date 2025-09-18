@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Parliament’s stance regarding the upcoming presidential elections in Ukraine?",
+  "response": [
+    "doc_3599.txt",
+    "doc_14687.txt",
+    "doc_14688.txt",
+    "doc_14690.txt",
+    "doc_14689.txt"
+  ]
+}

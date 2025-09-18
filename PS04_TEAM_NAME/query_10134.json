@@ -1,0 +1,10 @@
+{
+  "query": "What factors were blamed for the failure of park planning in Fairmount Park?",
+  "response": [
+    "doc_18250.txt",
+    "doc_2425.txt",
+    "doc_5881.txt",
+    "doc_4175.txt",
+    "doc_17692.txt"
+  ]
+}

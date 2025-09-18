@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided information, what happened to The Chill Grill?",
+  "response": [
+    "doc_3342.txt",
+    "doc_12262.txt",
+    "doc_2216.txt",
+    "doc_3361.txt",
+    "doc_11892.txt"
+  ]
+}

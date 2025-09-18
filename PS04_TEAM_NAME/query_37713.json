@@ -1,0 +1,10 @@
+{
+  "query": "What film features Mel Gibson and was referenced in a discussion about casting choices?",
+  "response": [
+    "doc_22112.txt",
+    "doc_22108.txt",
+    "doc_16097.txt",
+    "doc_16102.txt",
+    "doc_22117.txt"
+  ]
+}

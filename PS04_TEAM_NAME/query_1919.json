@@ -1,0 +1,10 @@
+{
+  "query": "What workshop is being held in Brussels on May 11, 2010, focusing on the impact of EU standards?",
+  "response": [
+    "doc_14723.txt",
+    "doc_86.txt",
+    "doc_5520.txt",
+    "doc_23028.txt",
+    "doc_20217.txt"
+  ]
+}

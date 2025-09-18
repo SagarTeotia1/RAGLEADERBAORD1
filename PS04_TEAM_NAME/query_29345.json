@@ -1,0 +1,10 @@
+{
+  "query": "What two legal documents were cited in the European Parliament’s decision regarding Cohn-Bendit’s immunity?",
+  "response": [
+    "doc_17079.txt",
+    "doc_12957.txt",
+    "doc_8362.txt",
+    "doc_24081.txt",
+    "doc_20105.txt"
+  ]
+}

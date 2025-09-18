@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of clearing the area for construction near the Hudson River?",
+  "response": [
+    "doc_18340.txt",
+    "doc_18345.txt",
+    "doc_18339.txt",
+    "doc_12981.txt",
+    "doc_18344.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where did Lee elect to march?",
+  "response": [
+    "doc_206.txt",
+    "doc_7932.txt",
+    "doc_22445.txt",
+    "doc_22444.txt",
+    "doc_20718.txt"
+  ]
+}

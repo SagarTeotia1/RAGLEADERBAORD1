@@ -1,0 +1,10 @@
+{
+  "query": "What television series is David Milch known for co-creating, alongside David Milch and Stephen Bochco?",
+  "response": [
+    "doc_5601.txt",
+    "doc_5595.txt",
+    "doc_5593.txt",
+    "doc_5602.txt",
+    "doc_5605.txt"
+  ]
+}

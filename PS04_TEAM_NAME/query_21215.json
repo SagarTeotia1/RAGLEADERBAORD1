@@ -1,0 +1,10 @@
+{
+  "query": "What was the name given to Capone’s children, according to the text?",
+  "response": [
+    "doc_12234.txt",
+    "doc_12233.txt",
+    "doc_12236.txt",
+    "doc_12244.txt",
+    "doc_12243.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What radio networks does the BBC News Channel operate alongside?",
+  "response": [
+    "doc_2025.txt",
+    "doc_8468.txt",
+    "doc_2023.txt",
+    "doc_19004.txt",
+    "doc_4902.txt"
+  ]
+}

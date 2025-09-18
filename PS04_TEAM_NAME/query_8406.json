@@ -1,0 +1,10 @@
+{
+  "query": "When was the document referencing the Community method first mentioned?",
+  "response": [
+    "doc_17401.txt",
+    "doc_6763.txt",
+    "doc_20027.txt",
+    "doc_17365.txt",
+    "doc_17392.txt"
+  ]
+}

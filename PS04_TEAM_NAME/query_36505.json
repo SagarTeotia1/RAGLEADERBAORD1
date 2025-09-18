@@ -1,0 +1,10 @@
+{
+  "query": "What was Greek-Fire, a weapon used by the Byzantines, described as?",
+  "response": [
+    "doc_21300.txt",
+    "doc_24086.txt",
+    "doc_11497.txt",
+    "doc_24083.txt",
+    "doc_18680.txt"
+  ]
+}

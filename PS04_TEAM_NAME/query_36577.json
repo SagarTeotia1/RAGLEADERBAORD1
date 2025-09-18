@@ -1,0 +1,10 @@
+{
+  "query": "What phrase is repeatedly referenced in several of the linked articles, often associated with Superman?",
+  "response": [
+    "doc_21362.txt",
+    "doc_21368.txt",
+    "doc_21363.txt",
+    "doc_21359.txt",
+    "doc_21366.txt"
+  ]
+}

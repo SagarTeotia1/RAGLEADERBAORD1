@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what type of work was Erik and Marty focusing on?",
+  "response": [
+    "doc_18090.txt",
+    "doc_21977.txt",
+    "doc_1098.txt",
+    "doc_24009.txt",
+    "doc_2663.txt"
+  ]
+}

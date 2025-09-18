@@ -1,0 +1,10 @@
+{
+  "query": "In what city did Michael currently live while working on episodes of “Modern Marvels”?",
+  "response": [
+    "doc_2114.txt",
+    "doc_2113.txt",
+    "doc_2121.txt",
+    "doc_15402.txt",
+    "doc_15399.txt"
+  ]
+}

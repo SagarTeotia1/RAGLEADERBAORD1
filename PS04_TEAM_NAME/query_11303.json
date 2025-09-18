@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, who is considered more emblematically American – Robert Frost or another poet?",
+  "response": [
+    "doc_6553.txt",
+    "doc_6552.txt",
+    "doc_6548.txt",
+    "doc_6547.txt",
+    "doc_6554.txt"
+  ]
+}

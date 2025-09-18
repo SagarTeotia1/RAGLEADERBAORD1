@@ -1,0 +1,10 @@
+{
+  "query": "What was the significance of safety-belts being introduced in Sweden in 1959?",
+  "response": [
+    "doc_23481.txt",
+    "doc_23475.txt",
+    "doc_23477.txt",
+    "doc_23479.txt",
+    "doc_23476.txt"
+  ]
+}

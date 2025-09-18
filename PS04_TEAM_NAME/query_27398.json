@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what should one not expect to find in Russian histories of the battle?",
+  "response": [
+    "doc_15908.txt",
+    "doc_15910.txt",
+    "doc_15909.txt",
+    "doc_15918.txt",
+    "doc_15919.txt"
+  ]
+}

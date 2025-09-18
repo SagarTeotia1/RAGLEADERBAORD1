@@ -1,0 +1,10 @@
+{
+  "query": "What role did Bokor Hill Station play in the movie “Trouble Maker”?",
+  "response": [
+    "doc_221.txt",
+    "doc_7546.txt",
+    "doc_4716.txt",
+    "doc_10016.txt",
+    "doc_1894.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Philip Glass widely regarded as?",
+  "response": [
+    "doc_8172.txt",
+    "doc_8176.txt",
+    "doc_8168.txt",
+    "doc_8165.txt",
+    "doc_8166.txt"
+  ]
+}

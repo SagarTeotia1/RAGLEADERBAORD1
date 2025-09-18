@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate age range of the individuals involved in the “BILL-OF-WRONGS” outing described in the Flickr photos?",
+  "response": [
+    "doc_10016.txt",
+    "doc_21148.txt",
+    "doc_559.txt",
+    "doc_9805.txt",
+    "doc_15435.txt"
+  ]
+}

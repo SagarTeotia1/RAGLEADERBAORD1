@@ -1,0 +1,10 @@
+{
+  "query": "What was Gaddafi’s initial claim regarding the revolt in Libya?",
+  "response": [
+    "doc_5349.txt",
+    "doc_5345.txt",
+    "doc_5346.txt",
+    "doc_5343.txt",
+    "doc_5344.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what city is the Beijing International MBA at Peking University located?",
+  "response": [
+    "doc_20399.txt",
+    "doc_1053.txt",
+    "doc_39.txt",
+    "doc_67.txt",
+    "doc_66.txt"
+  ]
+}

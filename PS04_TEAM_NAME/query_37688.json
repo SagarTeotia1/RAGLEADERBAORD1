@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what impact did the Yahooligans! design have on library collections?",
+  "response": [
+    "doc_22091.txt",
+    "doc_22090.txt",
+    "doc_5405.txt",
+    "doc_11157.txt",
+    "doc_22103.txt"
+  ]
+}

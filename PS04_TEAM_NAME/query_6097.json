@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was the Obama administration involved in during 2016?",
+  "response": [
+    "doc_11843.txt",
+    "doc_11846.txt",
+    "doc_11853.txt",
+    "doc_20676.txt",
+    "doc_11841.txt"
+  ]
+}

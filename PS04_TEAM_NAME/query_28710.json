@@ -1,0 +1,10 @@
+{
+  "query": "What is the context surrounding the use of the phrase “dogs of war” as spoken by Mark Antony?",
+  "response": [
+    "doc_16728.txt",
+    "doc_16737.txt",
+    "doc_16729.txt",
+    "doc_16731.txt",
+    "doc_16738.txt"
+  ]
+}

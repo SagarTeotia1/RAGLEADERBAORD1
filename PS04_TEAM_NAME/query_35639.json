@@ -1,0 +1,10 @@
+{
+  "query": "What specific articles of Regulation (EU) No [xxxx/2011] are referenced in conjunction with Article [5] of the same regulation?",
+  "response": [
+    "doc_14624.txt",
+    "doc_9874.txt",
+    "doc_14226.txt",
+    "doc_20831.txt",
+    "doc_20775.txt"
+  ]
+}

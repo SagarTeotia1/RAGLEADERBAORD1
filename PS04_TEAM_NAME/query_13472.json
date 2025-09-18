@@ -1,0 +1,10 @@
+{
+  "query": "Besides the National Theatre of the Deaf, name at least three other famous actors who have collaborated with the NTD.",
+  "response": [
+    "doc_7876.txt",
+    "doc_7875.txt",
+    "doc_17098.txt",
+    "doc_17702.txt",
+    "doc_1968.txt"
+  ]
+}

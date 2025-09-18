@@ -1,0 +1,10 @@
+{
+  "query": "What is the port city of Ajaccio known for?",
+  "response": [
+    "doc_14205.txt",
+    "doc_14208.txt",
+    "doc_14206.txt",
+    "doc_14202.txt",
+    "doc_14209.txt"
+  ]
+}

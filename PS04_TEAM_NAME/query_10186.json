@@ -1,0 +1,10 @@
+{
+  "query": "Who is Morales?",
+  "response": [
+    "doc_21176.txt",
+    "doc_21173.txt",
+    "doc_21177.txt",
+    "doc_21175.txt",
+    "doc_21183.txt"
+  ]
+}

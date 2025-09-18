@@ -1,0 +1,10 @@
+{
+  "query": "How many hockey teams were there in Florida compared to Canada around a specific date?",
+  "response": [
+    "doc_15516.txt",
+    "doc_11358.txt",
+    "doc_11347.txt",
+    "doc_15514.txt",
+    "doc_15521.txt"
+  ]
+}

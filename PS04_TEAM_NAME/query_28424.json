@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s knowledge regarding the total amount spent to date on the ‘phantom’ building project, including the Community’s contribution?",
+  "response": [
+    "doc_16565.txt",
+    "doc_22214.txt",
+    "doc_9276.txt",
+    "doc_19722.txt",
+    "doc_22192.txt"
+  ]
+}

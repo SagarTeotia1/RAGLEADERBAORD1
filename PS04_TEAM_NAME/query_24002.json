@@ -1,0 +1,10 @@
+{
+  "query": "What music movement was Johnny Paycheck a part of during the 1970s?",
+  "response": [
+    "doc_13922.txt",
+    "doc_23303.txt",
+    "doc_8025.txt",
+    "doc_23299.txt",
+    "doc_10070.txt"
+  ]
+}

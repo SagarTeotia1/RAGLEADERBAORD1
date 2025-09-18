@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, where can one find a statement issued by Amnesty International on Bahrain?",
+  "response": [
+    "doc_6490.txt",
+    "doc_6488.txt",
+    "doc_9926.txt",
+    "doc_6493.txt",
+    "doc_6489.txt"
+  ]
+}

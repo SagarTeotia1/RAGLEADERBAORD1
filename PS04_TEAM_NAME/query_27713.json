@@ -1,0 +1,10 @@
+{
+  "query": "What was Lord Denman’s role in Australia between 1911 and 1914?",
+  "response": [
+    "doc_16127.txt",
+    "doc_9631.txt",
+    "doc_9632.txt",
+    "doc_11016.txt",
+    "doc_21251.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Tulane host its inaugural Sugar Bowl?",
+  "response": [
+    "doc_11266.txt",
+    "doc_11269.txt",
+    "doc_11262.txt",
+    "doc_11270.txt",
+    "doc_11258.txt"
+  ]
+}

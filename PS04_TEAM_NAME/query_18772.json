@@ -1,0 +1,10 @@
+{
+  "query": "Besides directing “Interview,” what other film did Steve Buscemi direct?",
+  "response": [
+    "doc_10901.txt",
+    "doc_10903.txt",
+    "doc_10904.txt",
+    "doc_10902.txt",
+    "doc_3203.txt"
+  ]
+}

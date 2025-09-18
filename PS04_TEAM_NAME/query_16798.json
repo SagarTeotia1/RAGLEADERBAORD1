@@ -1,0 +1,10 @@
+{
+  "query": "At what age did Bill Haley die?",
+  "response": [
+    "doc_9731.txt",
+    "doc_9732.txt",
+    "doc_9460.txt",
+    "doc_9465.txt",
+    "doc_9464.txt"
+  ]
+}

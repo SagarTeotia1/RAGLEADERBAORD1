@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate price of a 6-oz. Baccarat flask of men’s perfume?",
+  "response": [
+    "doc_23937.txt",
+    "doc_23938.txt",
+    "doc_23945.txt",
+    "doc_23940.txt",
+    "doc_23939.txt"
+  ]
+}

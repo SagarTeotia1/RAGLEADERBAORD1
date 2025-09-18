@@ -1,0 +1,10 @@
+{
+  "query": "Which Stephen King story, released in 1993, was discussed in a July 2015 podcast episode?",
+  "response": [
+    "doc_3728.txt",
+    "doc_3722.txt",
+    "doc_3714.txt",
+    "doc_3712.txt",
+    "doc_3717.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was the lifestyle of the people who were likely the Huns?",
+  "response": [
+    "doc_7205.txt",
+    "doc_7214.txt",
+    "doc_7208.txt",
+    "doc_7204.txt",
+    "doc_7202.txt"
+  ]
+}

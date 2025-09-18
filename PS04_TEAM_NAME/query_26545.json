@@ -1,0 +1,10 @@
+{
+  "query": "What type of event is the 2016 Cowboy Festival?",
+  "response": [
+    "doc_15438.txt",
+    "doc_15434.txt",
+    "doc_2287.txt",
+    "doc_2166.txt",
+    "doc_15435.txt"
+  ]
+}

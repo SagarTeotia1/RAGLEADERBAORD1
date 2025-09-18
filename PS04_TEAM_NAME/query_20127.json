@@ -1,0 +1,10 @@
+{
+  "query": "What role did Julia Sweeney play in “Monsters University”?",
+  "response": [
+    "doc_11627.txt",
+    "doc_11624.txt",
+    "doc_11622.txt",
+    "doc_11623.txt",
+    "doc_11626.txt"
+  ]
+}

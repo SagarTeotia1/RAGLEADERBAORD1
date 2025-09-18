@@ -1,0 +1,10 @@
+{
+  "query": "Which interstate highway leads to Petrified Forest National Park?",
+  "response": [
+    "doc_9335.txt",
+    "doc_9331.txt",
+    "doc_9333.txt",
+    "doc_9334.txt",
+    "doc_9329.txt"
+  ]
+}

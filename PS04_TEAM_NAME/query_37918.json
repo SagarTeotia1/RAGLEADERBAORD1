@@ -1,0 +1,10 @@
+{
+  "query": "Which organization did Jamie Kelso formerly belong to, and what role did he play on the Stormfront website?",
+  "response": [
+    "doc_19267.txt",
+    "doc_19264.txt",
+    "doc_3897.txt",
+    "doc_22461.txt",
+    "doc_1461.txt"
+  ]
+}

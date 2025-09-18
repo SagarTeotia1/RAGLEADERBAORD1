@@ -1,0 +1,10 @@
+{
+  "query": "What is the passage’s recommendation regarding the funding of projects promoting the teaching of European integration?",
+  "response": [
+    "doc_17625.txt",
+    "doc_17486.txt",
+    "doc_17489.txt",
+    "doc_10364.txt",
+    "doc_17366.txt"
+  ]
+}

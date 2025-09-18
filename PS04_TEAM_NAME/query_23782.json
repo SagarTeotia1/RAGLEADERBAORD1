@@ -1,0 +1,10 @@
+{
+  "query": "What year did J.M.W. Turner paint “The Blue Rigi: Lake of Lucerne”?",
+  "response": [
+    "doc_13801.txt",
+    "doc_13800.txt",
+    "doc_13794.txt",
+    "doc_13807.txt",
+    "doc_13797.txt"
+  ]
+}

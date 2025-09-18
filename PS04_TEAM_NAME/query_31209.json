@@ -1,0 +1,10 @@
+{
+  "query": "Who imprisoned Daedalus and his son Icarus?",
+  "response": [
+    "doc_18195.txt",
+    "doc_18207.txt",
+    "doc_18204.txt",
+    "doc_18193.txt",
+    "doc_18208.txt"
+  ]
+}

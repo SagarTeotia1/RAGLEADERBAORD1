@@ -1,0 +1,10 @@
+{
+  "query": "What were some of Henry VIII’s primary artistic interests?",
+  "response": [
+    "doc_21505.txt",
+    "doc_21503.txt",
+    "doc_21512.txt",
+    "doc_21501.txt",
+    "doc_21513.txt"
+  ]
+}

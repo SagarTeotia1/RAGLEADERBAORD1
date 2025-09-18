@@ -1,0 +1,10 @@
+{
+  "query": "What was Bea Arthur’s profession, according to the provided text?",
+  "response": [
+    "doc_4648.txt",
+    "doc_4651.txt",
+    "doc_4643.txt",
+    "doc_4646.txt",
+    "doc_4641.txt"
+  ]
+}

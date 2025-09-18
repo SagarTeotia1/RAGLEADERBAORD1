@@ -1,0 +1,10 @@
+{
+  "query": "Can you identify any examples of heraldry from specific countries, like Scotland or England, mentioned in the text?",
+  "response": [
+    "doc_7891.txt",
+    "doc_7905.txt",
+    "doc_7895.txt",
+    "doc_7904.txt",
+    "doc_7892.txt"
+  ]
+}

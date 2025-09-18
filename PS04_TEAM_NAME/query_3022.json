@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what is a key characteristic of the knights at the Round Table?",
+  "response": [
+    "doc_1841.txt",
+    "doc_1833.txt",
+    "doc_1838.txt",
+    "doc_1839.txt",
+    "doc_1837.txt"
+  ]
+}

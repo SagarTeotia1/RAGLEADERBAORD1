@@ -1,0 +1,10 @@
+{
+  "query": "What Broadway musical, based on an Italian film, did Stephen Sondheim create?",
+  "response": [
+    "doc_244.txt",
+    "doc_245.txt",
+    "doc_248.txt",
+    "doc_247.txt",
+    "doc_246.txt"
+  ]
+}

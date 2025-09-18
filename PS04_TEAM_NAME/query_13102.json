@@ -1,0 +1,10 @@
+{
+  "query": "What is Quinton Jackson’s profession, as stated in the provided text?",
+  "response": [
+    "doc_12842.txt",
+    "doc_8986.txt",
+    "doc_12846.txt",
+    "doc_12843.txt",
+    "doc_12840.txt"
+  ]
+}

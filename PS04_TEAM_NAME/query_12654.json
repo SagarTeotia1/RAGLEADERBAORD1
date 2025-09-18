@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what does Smithson aim for in relation to the Spiral Jetty?",
+  "response": [
+    "doc_7362.txt",
+    "doc_7368.txt",
+    "doc_7363.txt",
+    "doc_354.txt",
+    "doc_9447.txt"
+  ]
+}

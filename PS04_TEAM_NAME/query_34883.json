@@ -1,0 +1,10 @@
+{
+  "query": "What is the tagline associated with *The Lord of the Rings: The Fellowship of the Ring*?",
+  "response": [
+    "doc_20322.txt",
+    "doc_4434.txt",
+    "doc_4432.txt",
+    "doc_15560.txt",
+    "doc_4431.txt"
+  ]
+}

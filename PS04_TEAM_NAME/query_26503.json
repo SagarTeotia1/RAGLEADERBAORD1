@@ -1,0 +1,10 @@
+{
+  "query": "What was the first novel written by John Grisham?",
+  "response": [
+    "doc_19888.txt",
+    "doc_19884.txt",
+    "doc_19885.txt",
+    "doc_19883.txt",
+    "doc_19880.txt"
+  ]
+}

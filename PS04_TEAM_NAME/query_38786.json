@@ -1,0 +1,10 @@
+{
+  "query": "What was the European Parliament’s assessment of the Palestinian legislative elections regarding democratic institutions?",
+  "response": [
+    "doc_22717.txt",
+    "doc_22718.txt",
+    "doc_22719.txt",
+    "doc_17974.txt",
+    "doc_2049.txt"
+  ]
+}

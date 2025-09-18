@@ -1,0 +1,10 @@
+{
+  "query": "What year was the \"Biography of Frenchman Louis Braille\" published?",
+  "response": [
+    "doc_22051.txt",
+    "doc_20266.txt",
+    "doc_20270.txt",
+    "doc_20267.txt",
+    "doc_20271.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific issue regarding corruption prompted concern among MEPs, leading to a call for investigation?",
+  "response": [
+    "doc_3585.txt",
+    "doc_3584.txt",
+    "doc_13927.txt",
+    "doc_19835.txt",
+    "doc_16654.txt"
+  ]
+}

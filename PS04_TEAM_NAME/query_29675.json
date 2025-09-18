@@ -1,0 +1,10 @@
+{
+  "query": "According to Mr. Watson’s oral question, what should repatriation measures and readmission agreements be integrated with?",
+  "response": [
+    "doc_17250.txt",
+    "doc_17249.txt",
+    "doc_21114.txt",
+    "doc_11817.txt",
+    "doc_2740.txt"
+  ]
+}

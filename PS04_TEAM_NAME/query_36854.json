@@ -1,0 +1,10 @@
+{
+  "query": "What did the European Parliament call for in 2007 regarding existing cancer measures?",
+  "response": [
+    "doc_21528.txt",
+    "doc_5630.txt",
+    "doc_5629.txt",
+    "doc_13931.txt",
+    "doc_5650.txt"
+  ]
+}

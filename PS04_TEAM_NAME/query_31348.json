@@ -1,0 +1,10 @@
+{
+  "query": "What legal proposals does the passage call upon the Commission to prepare regarding investor protection?",
+  "response": [
+    "doc_18305.txt",
+    "doc_5622.txt",
+    "doc_18306.txt",
+    "doc_18310.txt",
+    "doc_18304.txt"
+  ]
+}

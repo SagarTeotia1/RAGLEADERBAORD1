@@ -1,0 +1,10 @@
+{
+  "query": "What health problems, according to Frederick vom Saal’s research, might be linked to long-term exposure to bisphenol A?",
+  "response": [
+    "doc_11229.txt",
+    "doc_19789.txt",
+    "doc_314.txt",
+    "doc_18283.txt",
+    "doc_6125.txt"
+  ]
+}

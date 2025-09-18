@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Jeff Probst born?",
+  "response": [
+    "doc_3103.txt",
+    "doc_3122.txt",
+    "doc_4027.txt",
+    "doc_5443.txt",
+    "doc_12879.txt"
+  ]
+}

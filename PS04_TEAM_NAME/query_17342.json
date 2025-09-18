@@ -1,0 +1,10 @@
+{
+  "query": "What year was Public Citizen founded?",
+  "response": [
+    "doc_10036.txt",
+    "doc_10038.txt",
+    "doc_10037.txt",
+    "doc_10041.txt",
+    "doc_10040.txt"
+  ]
+}

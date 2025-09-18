@@ -1,0 +1,10 @@
+{
+  "query": "What television shows did Steven Bochco co-create?",
+  "response": [
+    "doc_5604.txt",
+    "doc_5605.txt",
+    "doc_5597.txt",
+    "doc_5596.txt",
+    "doc_5603.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which actor is associated with the character “Oliver Wendell Douglas” from *Green Acres* and also had a partnership with his sister Adele Astaire?",
+  "response": [
+    "doc_18934.txt",
+    "doc_10351.txt",
+    "doc_18860.txt",
+    "doc_18935.txt",
+    "doc_18936.txt"
+  ]
+}

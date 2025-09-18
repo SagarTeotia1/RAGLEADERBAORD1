@@ -1,0 +1,10 @@
+{
+  "query": "How wide was the swath of destruction caused by General William’s troops?",
+  "response": [
+    "doc_19093.txt",
+    "doc_19075.txt",
+    "doc_7322.txt",
+    "doc_10409.txt",
+    "doc_10410.txt"
+  ]
+}

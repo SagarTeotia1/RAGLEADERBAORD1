@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Logan Lerman born?",
+  "response": [
+    "doc_24189.txt",
+    "doc_5239.txt",
+    "doc_5238.txt",
+    "doc_24188.txt",
+    "doc_7190.txt"
+  ]
+}

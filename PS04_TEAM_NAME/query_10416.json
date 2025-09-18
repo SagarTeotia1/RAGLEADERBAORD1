@@ -1,0 +1,10 @@
+{
+  "query": "What kind of environment is described as a “Welcome Haven”?",
+  "response": [
+    "doc_5743.txt",
+    "doc_23075.txt",
+    "doc_5742.txt",
+    "doc_6043.txt",
+    "doc_17431.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which train lines stop at the Lexington Avenue-59th Street station?",
+  "response": [
+    "doc_22586.txt",
+    "doc_22588.txt",
+    "doc_22585.txt",
+    "doc_22587.txt",
+    "doc_1614.txt"
+  ]
+}

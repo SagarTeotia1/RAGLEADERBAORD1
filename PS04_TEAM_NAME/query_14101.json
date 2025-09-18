@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Rossini’s orchestration performed at the Metropolitan Opera?",
+  "response": [
+    "doc_322.txt",
+    "doc_327.txt",
+    "doc_323.txt",
+    "doc_20427.txt",
+    "doc_321.txt"
+  ]
+}

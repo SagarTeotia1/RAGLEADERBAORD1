@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Defauw have a successful concert with the NBC Symphony?",
+  "response": [
+    "doc_15242.txt",
+    "doc_12401.txt",
+    "doc_19027.txt",
+    "doc_15243.txt",
+    "doc_15246.txt"
+  ]
+}

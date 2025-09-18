@@ -1,0 +1,10 @@
+{
+  "query": "What is the location of Oral Roberts University?",
+  "response": [
+    "doc_4608.txt",
+    "doc_4609.txt",
+    "doc_4607.txt",
+    "doc_4610.txt",
+    "doc_4611.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What event, featuring artists and celebrities, is held annually in East Dublin, and is associated with the “Redneck Games”?",
+  "response": [
+    "doc_5439.txt",
+    "doc_5443.txt",
+    "doc_5442.txt",
+    "doc_5441.txt",
+    "doc_5440.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the oldest known independent Hanuman statue mentioned in the provided links?",
+  "response": [
+    "doc_1203.txt",
+    "doc_1206.txt",
+    "doc_1193.txt",
+    "doc_1196.txt",
+    "doc_1204.txt"
+  ]
+}

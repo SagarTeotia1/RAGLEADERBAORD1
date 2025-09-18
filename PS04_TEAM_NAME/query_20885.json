@@ -1,0 +1,10 @@
+{
+  "query": "What type of vessel was Captain FitzRoy initially in command of?",
+  "response": [
+    "doc_12036.txt",
+    "doc_12034.txt",
+    "doc_12038.txt",
+    "doc_12037.txt",
+    "doc_12040.txt"
+  ]
+}

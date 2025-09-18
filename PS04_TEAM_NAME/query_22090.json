@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “Every Time We Say Goodbye” released?",
+  "response": [
+    "doc_20560.txt",
+    "doc_18972.txt",
+    "doc_20561.txt",
+    "doc_18968.txt",
+    "doc_20559.txt"
+  ]
+}

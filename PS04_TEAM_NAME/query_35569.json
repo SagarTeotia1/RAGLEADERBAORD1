@@ -1,0 +1,10 @@
+{
+  "query": "Where did the Virginia State Police move their offices from?",
+  "response": [
+    "doc_20719.txt",
+    "doc_20722.txt",
+    "doc_20729.txt",
+    "doc_20728.txt",
+    "doc_10504.txt"
+  ]
+}

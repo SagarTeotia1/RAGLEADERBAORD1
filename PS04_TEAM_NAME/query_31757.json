@@ -1,0 +1,10 @@
+{
+  "query": "According to Paragraph 18 of the Beijing Declaration, what areas are considered fundamental forces beyond family and education?",
+  "response": [
+    "doc_18519.txt",
+    "doc_4534.txt",
+    "doc_18119.txt",
+    "doc_11815.txt",
+    "doc_4533.txt"
+  ]
+}

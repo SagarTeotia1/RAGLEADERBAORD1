@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the European Economic Recovery Plan (COM(2008) 800 final) considered?",
+  "response": [
+    "doc_15419.txt",
+    "doc_2456.txt",
+    "doc_15082.txt",
+    "doc_5649.txt",
+    "doc_5643.txt"
+  ]
+}

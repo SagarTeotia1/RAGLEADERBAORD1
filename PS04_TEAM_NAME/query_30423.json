@@ -1,0 +1,10 @@
+{
+  "query": "Where did Pablo Neruda live in exile before moving to Italy?",
+  "response": [
+    "doc_17704.txt",
+    "doc_17699.txt",
+    "doc_17707.txt",
+    "doc_17701.txt",
+    "doc_14509.txt"
+  ]
+}

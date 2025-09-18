@@ -1,0 +1,10 @@
+{
+  "query": "In South Africa, is murder considered a more serious crime if it is premeditated?",
+  "response": [
+    "doc_18923.txt",
+    "doc_18916.txt",
+    "doc_18922.txt",
+    "doc_18919.txt",
+    "doc_18914.txt"
+  ]
+}

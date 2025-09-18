@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s intention behind the Smart Mobility Challenge, as stated in the passage?",
+  "response": [
+    "doc_19968.txt",
+    "doc_11959.txt",
+    "doc_16996.txt",
+    "doc_3921.txt",
+    "doc_22475.txt"
+  ]
+}

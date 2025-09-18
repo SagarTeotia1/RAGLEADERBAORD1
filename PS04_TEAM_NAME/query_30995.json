@@ -1,0 +1,10 @@
+{
+  "query": "In which century did European colonization begin in the United States?",
+  "response": [
+    "doc_14451.txt",
+    "doc_18083.txt",
+    "doc_18087.txt",
+    "doc_2716.txt",
+    "doc_19364.txt"
+  ]
+}

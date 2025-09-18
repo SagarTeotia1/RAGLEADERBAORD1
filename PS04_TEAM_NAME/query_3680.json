@@ -1,0 +1,10 @@
+{
+  "query": "What type of breweries were prevalent in England during Richard III’s time, according to the Suffolk Migration resource?",
+  "response": [
+    "doc_460.txt",
+    "doc_461.txt",
+    "doc_3950.txt",
+    "doc_3951.txt",
+    "doc_462.txt"
+  ]
+}

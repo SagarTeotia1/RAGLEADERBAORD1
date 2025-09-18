@@ -1,0 +1,10 @@
+{
+  "query": "What was the initial news leaked to the employees of the DHL site at Blanc Mesnil?",
+  "response": [
+    "doc_8250.txt",
+    "doc_8251.txt",
+    "doc_20801.txt",
+    "doc_3000.txt",
+    "doc_19815.txt"
+  ]
+}

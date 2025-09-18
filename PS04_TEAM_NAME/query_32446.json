@@ -1,0 +1,10 @@
+{
+  "query": "What is the EEOC’s stance on employment applications?",
+  "response": [
+    "doc_18687.txt",
+    "doc_12313.txt",
+    "doc_18683.txt",
+    "doc_12005.txt",
+    "doc_18699.txt"
+  ]
+}

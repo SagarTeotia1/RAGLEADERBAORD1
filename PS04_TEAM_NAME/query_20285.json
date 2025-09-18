@@ -1,0 +1,10 @@
+{
+  "query": "What university is associated with the “Trojan Family Magazine”?",
+  "response": [
+    "doc_11692.txt",
+    "doc_11705.txt",
+    "doc_11693.txt",
+    "doc_11709.txt",
+    "doc_9362.txt"
+  ]
+}

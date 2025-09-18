@@ -1,0 +1,10 @@
+{
+  "query": "What was Anders Behring Breivik’s alias during a period of time?",
+  "response": [
+    "doc_15499.txt",
+    "doc_15500.txt",
+    "doc_15494.txt",
+    "doc_15496.txt",
+    "doc_6080.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which family band was formed in Meadows of Dan, Virginia, and what was a significant recording period for them?",
+  "response": [
+    "doc_19993.txt",
+    "doc_19992.txt",
+    "doc_8025.txt",
+    "doc_20560.txt",
+    "doc_9697.txt"
+  ]
+}

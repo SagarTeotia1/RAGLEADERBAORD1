@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what was Axl Rose’s reaction to Kurt Cobain after a Nirvana show?",
+  "response": [
+    "doc_678.txt",
+    "doc_679.txt",
+    "doc_683.txt",
+    "doc_681.txt",
+    "doc_680.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What are some of the other famous boxers mentioned in the text (besides Ray “Boom Boom” Mancini and Roberto Duran)?",
+  "response": [
+    "doc_10581.txt",
+    "doc_10577.txt",
+    "doc_10574.txt",
+    "doc_10580.txt",
+    "doc_10583.txt"
+  ]
+}

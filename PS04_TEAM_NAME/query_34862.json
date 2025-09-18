@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the animated film “Alice in Wonderland” released?",
+  "response": [
+    "doc_20310.txt",
+    "doc_20309.txt",
+    "doc_20311.txt",
+    "doc_17197.txt",
+    "doc_17205.txt"
+  ]
+}

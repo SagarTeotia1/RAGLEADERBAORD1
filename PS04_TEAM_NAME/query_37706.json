@@ -1,0 +1,10 @@
+{
+  "query": "What role did Mel Gibson play in the 2004 film about Jesus Christ?",
+  "response": [
+    "doc_22112.txt",
+    "doc_9321.txt",
+    "doc_22108.txt",
+    "doc_22110.txt",
+    "doc_22121.txt"
+  ]
+}

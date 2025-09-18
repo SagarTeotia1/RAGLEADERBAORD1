@@ -1,0 +1,10 @@
+{
+  "query": "How many women served in the 113th Congress?",
+  "response": [
+    "doc_19315.txt",
+    "doc_19325.txt",
+    "doc_19312.txt",
+    "doc_9116.txt",
+    "doc_19317.txt"
+  ]
+}

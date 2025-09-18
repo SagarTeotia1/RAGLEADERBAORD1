@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Grantland Rice’s biography published?",
+  "response": [
+    "doc_10953.txt",
+    "doc_10952.txt",
+    "doc_10955.txt",
+    "doc_10954.txt",
+    "doc_10961.txt"
+  ]
+}

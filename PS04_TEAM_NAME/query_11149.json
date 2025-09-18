@@ -1,0 +1,10 @@
+{
+  "query": "How did the Taliban’s restrictions impact young women in Afghanistan, as described in one of the linked documents?",
+  "response": [
+    "doc_3084.txt",
+    "doc_3085.txt",
+    "doc_18533.txt",
+    "doc_20656.txt",
+    "doc_3081.txt"
+  ]
+}

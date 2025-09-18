@@ -1,0 +1,10 @@
+{
+  "query": "What happened to the French team Festina?",
+  "response": [
+    "doc_16321.txt",
+    "doc_12909.txt",
+    "doc_8855.txt",
+    "doc_12922.txt",
+    "doc_14202.txt"
+  ]
+}

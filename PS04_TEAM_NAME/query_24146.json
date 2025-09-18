@@ -1,0 +1,10 @@
+{
+  "query": "What inspired Friedman’s initial interest in cryptography?",
+  "response": [
+    "doc_14013.txt",
+    "doc_14014.txt",
+    "doc_14012.txt",
+    "doc_14018.txt",
+    "doc_14007.txt"
+  ]
+}

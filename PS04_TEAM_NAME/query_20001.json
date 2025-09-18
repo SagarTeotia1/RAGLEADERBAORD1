@@ -1,0 +1,10 @@
+{
+  "query": "What were the initial results of the experiment involving airborne lead conducted by Mr. Midgley?",
+  "response": [
+    "doc_19800.txt",
+    "doc_19787.txt",
+    "doc_18281.txt",
+    "doc_11542.txt",
+    "doc_19789.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was the song “Shrimp Boats” originally recorded?",
+  "response": [
+    "doc_22729.txt",
+    "doc_22732.txt",
+    "doc_22733.txt",
+    "doc_22734.txt",
+    "doc_22736.txt"
+  ]
+}

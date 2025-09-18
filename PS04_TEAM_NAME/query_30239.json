@@ -1,0 +1,10 @@
+{
+  "query": "What is the proposed subsidy for the European Environment Agency (EEA)?",
+  "response": [
+    "doc_2953.txt",
+    "doc_17537.txt",
+    "doc_17587.txt",
+    "doc_5613.txt",
+    "doc_8155.txt"
+  ]
+}

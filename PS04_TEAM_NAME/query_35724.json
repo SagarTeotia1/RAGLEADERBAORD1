@@ -1,0 +1,10 @@
+{
+  "query": "According to Article 11, what is the Commission empowered to do regarding detailed rules for implementing specific provisions?",
+  "response": [
+    "doc_20809.txt",
+    "doc_20826.txt",
+    "doc_20768.txt",
+    "doc_20771.txt",
+    "doc_20783.txt"
+  ]
+}

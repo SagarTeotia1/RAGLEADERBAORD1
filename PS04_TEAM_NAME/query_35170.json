@@ -1,0 +1,10 @@
+{
+  "query": "Who was the President of the European Parliament during the 2009-2010 session?",
+  "response": [
+    "doc_20514.txt",
+    "doc_20515.txt",
+    "doc_23601.txt",
+    "doc_20519.txt",
+    "doc_20871.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which actress is known for her role as “Hari” in Andrei Tarkovsky’s “Solaris”?",
+  "response": [
+    "doc_9908.txt",
+    "doc_20927.txt",
+    "doc_10768.txt",
+    "doc_20928.txt",
+    "doc_7777.txt"
+  ]
+}

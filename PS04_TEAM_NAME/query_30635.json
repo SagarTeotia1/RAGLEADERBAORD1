@@ -1,0 +1,10 @@
+{
+  "query": "What is the recommended way to get to Tower Tours for Wharf hotels?",
+  "response": [
+    "doc_17814.txt",
+    "doc_17813.txt",
+    "doc_1614.txt",
+    "doc_17808.txt",
+    "doc_17806.txt"
+  ]
+}

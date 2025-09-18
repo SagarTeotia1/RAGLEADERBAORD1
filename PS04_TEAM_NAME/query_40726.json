@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is the Brandenburg Gate’s original location?",
+  "response": [
+    "doc_23824.txt",
+    "doc_23818.txt",
+    "doc_23814.txt",
+    "doc_23816.txt",
+    "doc_23815.txt"
+  ]
+}

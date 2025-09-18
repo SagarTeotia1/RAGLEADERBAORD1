@@ -1,0 +1,10 @@
+{
+  "query": "When was the decision to open a Commission office in the occupied city of Nicosia made?",
+  "response": [
+    "doc_9276.txt",
+    "doc_21234.txt",
+    "doc_3796.txt",
+    "doc_19257.txt",
+    "doc_5453.txt"
+  ]
+}

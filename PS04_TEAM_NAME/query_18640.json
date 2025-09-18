@@ -1,0 +1,10 @@
+{
+  "query": "According to the lyrics of “Sadie, Sadie,” who is Sadie married to?",
+  "response": [
+    "doc_10834.txt",
+    "doc_10829.txt",
+    "doc_10833.txt",
+    "doc_10837.txt",
+    "doc_3260.txt"
+  ]
+}

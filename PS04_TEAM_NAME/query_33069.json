@@ -1,0 +1,10 @@
+{
+  "query": "Before becoming a Senator, what was one of Fred Thompson’s earlier professional experiences?",
+  "response": [
+    "doc_19249.txt",
+    "doc_19247.txt",
+    "doc_19256.txt",
+    "doc_19250.txt",
+    "doc_16627.txt"
+  ]
+}

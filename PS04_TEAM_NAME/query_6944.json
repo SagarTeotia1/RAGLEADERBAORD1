@@ -1,0 +1,10 @@
+{
+  "query": "What types of performances does the Royal Theater in Copenhagen present?",
+  "response": [
+    "doc_3976.txt",
+    "doc_3973.txt",
+    "doc_3971.txt",
+    "doc_3975.txt",
+    "doc_3974.txt"
+  ]
+}

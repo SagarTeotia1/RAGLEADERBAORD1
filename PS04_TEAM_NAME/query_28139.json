@@ -1,0 +1,10 @@
+{
+  "query": "Where was Porter Wagoner born?",
+  "response": [
+    "doc_18943.txt",
+    "doc_1913.txt",
+    "doc_1128.txt",
+    "doc_6389.txt",
+    "doc_13600.txt"
+  ]
+}

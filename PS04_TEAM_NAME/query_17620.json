@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate year that “Alexander’s Ragtime Band” was published and copyrighted?",
+  "response": [
+    "doc_10201.txt",
+    "doc_10200.txt",
+    "doc_3837.txt",
+    "doc_3840.txt",
+    "doc_3838.txt"
+  ]
+}

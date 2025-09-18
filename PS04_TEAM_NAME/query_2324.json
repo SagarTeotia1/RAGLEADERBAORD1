@@ -1,0 +1,10 @@
+{
+  "query": "When did the person move to Chicago?",
+  "response": [
+    "doc_14927.txt",
+    "doc_12824.txt",
+    "doc_22496.txt",
+    "doc_24009.txt",
+    "doc_768.txt"
+  ]
+}

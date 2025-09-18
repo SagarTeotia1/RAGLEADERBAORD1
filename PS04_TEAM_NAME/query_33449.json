@@ -1,0 +1,10 @@
+{
+  "query": "What types of products are manufactured in the USA according to the passage?",
+  "response": [
+    "doc_19486.txt",
+    "doc_23979.txt",
+    "doc_23986.txt",
+    "doc_23977.txt",
+    "doc_19500.txt"
+  ]
+}

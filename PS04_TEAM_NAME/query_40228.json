@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary purpose of the ECAA agreement, as stated in the passage?",
+  "response": [
+    "doc_23542.txt",
+    "doc_4031.txt",
+    "doc_23541.txt",
+    "doc_4030.txt",
+    "doc_23431.txt"
+  ]
+}

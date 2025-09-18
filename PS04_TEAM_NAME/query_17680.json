@@ -1,0 +1,10 @@
+{
+  "query": "What is PepsiCo doing to change its products?",
+  "response": [
+    "doc_21136.txt",
+    "doc_21137.txt",
+    "doc_18723.txt",
+    "doc_926.txt",
+    "doc_8220.txt"
+  ]
+}

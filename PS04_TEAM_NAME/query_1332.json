@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the novel authored by Owen Wister?",
+  "response": [
+    "doc_12790.txt",
+    "doc_750.txt",
+    "doc_12797.txt",
+    "doc_12786.txt",
+    "doc_751.txt"
+  ]
+}

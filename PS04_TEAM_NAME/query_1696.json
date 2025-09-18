@@ -1,0 +1,10 @@
+{
+  "query": "What year was the state of Georgia founded?",
+  "response": [
+    "doc_971.txt",
+    "doc_974.txt",
+    "doc_969.txt",
+    "doc_973.txt",
+    "doc_985.txt"
+  ]
+}

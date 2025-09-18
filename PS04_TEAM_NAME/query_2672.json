@@ -1,0 +1,10 @@
+{
+  "query": "Which Boston hotels are located near Copley Square?",
+  "response": [
+    "doc_1610.txt",
+    "doc_1608.txt",
+    "doc_1607.txt",
+    "doc_1606.txt",
+    "doc_1605.txt"
+  ]
+}

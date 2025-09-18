@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the film that *Motor Psycho* is related to?",
+  "response": [
+    "doc_21655.txt",
+    "doc_5325.txt",
+    "doc_21654.txt",
+    "doc_1888.txt",
+    "doc_5324.txt"
+  ]
+}

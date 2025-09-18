@@ -1,0 +1,10 @@
+{
+  "query": "What kind of facility has accumulated over 50 years of meteorological data on Stonington Island?",
+  "response": [
+    "doc_1511.txt",
+    "doc_10333.txt",
+    "doc_3420.txt",
+    "doc_5989.txt",
+    "doc_3419.txt"
+  ]
+}

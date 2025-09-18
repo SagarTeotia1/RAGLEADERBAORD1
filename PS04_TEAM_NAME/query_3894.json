@@ -1,0 +1,10 @@
+{
+  "query": "What university rankings are the Commission aware of?",
+  "response": [
+    "doc_2293.txt",
+    "doc_12546.txt",
+    "doc_5376.txt",
+    "doc_5379.txt",
+    "doc_5373.txt"
+  ]
+}

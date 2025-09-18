@@ -1,0 +1,10 @@
+{
+  "query": "For what team did Daisuke Matsuzaka play in Nippon Professional Baseball (NPB)?",
+  "response": [
+    "doc_18715.txt",
+    "doc_18714.txt",
+    "doc_22499.txt",
+    "doc_22500.txt",
+    "doc_23054.txt"
+  ]
+}

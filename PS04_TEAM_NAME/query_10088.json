@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the dance described as “small” in French?",
+  "response": [
+    "doc_5849.txt",
+    "doc_5851.txt",
+    "doc_5854.txt",
+    "doc_5848.txt",
+    "doc_5861.txt"
+  ]
+}

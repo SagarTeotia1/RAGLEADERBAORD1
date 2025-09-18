@@ -1,0 +1,10 @@
+{
+  "query": "What animals are considered the most dangerous to hunt on foot in the Kruger National Park?",
+  "response": [
+    "doc_835.txt",
+    "doc_23394.txt",
+    "doc_847.txt",
+    "doc_844.txt",
+    "doc_840.txt"
+  ]
+}

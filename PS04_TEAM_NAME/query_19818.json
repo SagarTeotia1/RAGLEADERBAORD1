@@ -1,0 +1,10 @@
+{
+  "query": "During which century was the area farmed by Walloons?",
+  "response": [
+    "doc_14622.txt",
+    "doc_7354.txt",
+    "doc_14621.txt",
+    "doc_7342.txt",
+    "doc_14617.txt"
+  ]
+}

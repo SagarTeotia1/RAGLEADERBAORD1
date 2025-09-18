@@ -1,0 +1,10 @@
+{
+  "query": "What Commission document served as the basis for this proposal, and what year was it published?",
+  "response": [
+    "doc_20830.txt",
+    "doc_23845.txt",
+    "doc_13147.txt",
+    "doc_9874.txt",
+    "doc_19662.txt"
+  ]
+}

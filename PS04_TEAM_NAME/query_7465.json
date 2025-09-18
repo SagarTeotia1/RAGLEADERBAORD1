@@ -1,0 +1,10 @@
+{
+  "query": "What two Greek words combine to form the word “geometry,” and what do those words individually represent in terms of measurement?",
+  "response": [
+    "doc_4319.txt",
+    "doc_4321.txt",
+    "doc_4323.txt",
+    "doc_4325.txt",
+    "doc_4330.txt"
+  ]
+}

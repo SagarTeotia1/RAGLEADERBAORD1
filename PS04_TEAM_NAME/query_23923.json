@@ -1,0 +1,10 @@
+{
+  "query": "How long did Mary Lincoln remain in the house after her husband’s assassination?",
+  "response": [
+    "doc_7937.txt",
+    "doc_7925.txt",
+    "doc_7926.txt",
+    "doc_7931.txt",
+    "doc_7923.txt"
+  ]
+}

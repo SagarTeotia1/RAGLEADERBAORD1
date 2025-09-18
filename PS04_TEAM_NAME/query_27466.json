@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, which bodies of water border India to the south and west?",
+  "response": [
+    "doc_15955.txt",
+    "doc_15956.txt",
+    "doc_15958.txt",
+    "doc_15953.txt",
+    "doc_22940.txt"
+  ]
+}

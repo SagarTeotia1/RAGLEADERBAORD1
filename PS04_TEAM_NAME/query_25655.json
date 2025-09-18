@@ -1,0 +1,10 @@
+{
+  "query": "What event led Smith to write his version of history in 1624, potentially silencing any dissenters?",
+  "response": [
+    "doc_14862.txt",
+    "doc_14858.txt",
+    "doc_14859.txt",
+    "doc_14863.txt",
+    "doc_14861.txt"
+  ]
+}

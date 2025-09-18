@@ -1,0 +1,10 @@
+{
+  "query": "In 2006, what was Ralphie May doing as a 17-year-old?",
+  "response": [
+    "doc_6880.txt",
+    "doc_4878.txt",
+    "doc_208.txt",
+    "doc_2696.txt",
+    "doc_5212.txt"
+  ]
+}

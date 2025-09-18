@@ -1,0 +1,10 @@
+{
+  "query": "Which countries, besides Egypt, were experiencing growth in internet usage?",
+  "response": [
+    "doc_6437.txt",
+    "doc_22691.txt",
+    "doc_22688.txt",
+    "doc_3274.txt",
+    "doc_3270.txt"
+  ]
+}

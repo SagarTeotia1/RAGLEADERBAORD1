@@ -1,0 +1,10 @@
+{
+  "query": "What facilities are available at the Rif Fort?",
+  "response": [
+    "doc_10129.txt",
+    "doc_10128.txt",
+    "doc_23078.txt",
+    "doc_16695.txt",
+    "doc_10132.txt"
+  ]
+}

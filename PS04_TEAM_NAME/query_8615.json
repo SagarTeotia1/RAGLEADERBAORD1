@@ -1,0 +1,10 @@
+{
+  "query": "Which films, besides *Piranha II: The Spawning*, were explicitly compared to it in critical reception analyses?",
+  "response": [
+    "doc_4993.txt",
+    "doc_4991.txt",
+    "doc_4983.txt",
+    "doc_4992.txt",
+    "doc_4988.txt"
+  ]
+}

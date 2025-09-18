@@ -1,0 +1,10 @@
+{
+  "query": "What film did Christopher Reeve star in alongside Vanessa Redgrave as Basil Ransom?",
+  "response": [
+    "doc_22113.txt",
+    "doc_22118.txt",
+    "doc_22111.txt",
+    "doc_22110.txt",
+    "doc_22117.txt"
+  ]
+}

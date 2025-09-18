@@ -1,0 +1,10 @@
+{
+  "query": "When was the individual appointed to the U.S. Marine Corps?",
+  "response": [
+    "doc_13491.txt",
+    "doc_13492.txt",
+    "doc_13430.txt",
+    "doc_21650.txt",
+    "doc_13498.txt"
+  ]
+}

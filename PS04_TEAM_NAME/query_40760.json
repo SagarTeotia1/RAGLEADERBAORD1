@@ -1,0 +1,10 @@
+{
+  "query": "What subjects did Alice Hamilton avoid studying?",
+  "response": [
+    "doc_19537.txt",
+    "doc_19536.txt",
+    "doc_20951.txt",
+    "doc_19538.txt",
+    "doc_3560.txt"
+  ]
+}

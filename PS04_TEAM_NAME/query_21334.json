@@ -1,0 +1,10 @@
+{
+  "query": "What types of animals do the Gila Monster and Mexican Beaded Lizard prey upon?",
+  "response": [
+    "doc_12294.txt",
+    "doc_12298.txt",
+    "doc_12300.txt",
+    "doc_12295.txt",
+    "doc_12299.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What significant earthquakes have occurred in Kazakhstan in the late 20th and early 21st centuries?",
+  "response": [
+    "doc_19740.txt",
+    "doc_19734.txt",
+    "doc_19737.txt",
+    "doc_19733.txt",
+    "doc_19738.txt"
+  ]
+}

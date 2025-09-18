@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the French phrase referenced in the passage?",
+  "response": [
+    "doc_23169.txt",
+    "doc_6253.txt",
+    "doc_23172.txt",
+    "doc_6963.txt",
+    "doc_23174.txt"
+  ]
+}

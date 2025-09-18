@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of Guns N' Roses' debut album, and when was it released?",
+  "response": [
+    "doc_684.txt",
+    "doc_679.txt",
+    "doc_683.txt",
+    "doc_685.txt",
+    "doc_681.txt"
+  ]
+}

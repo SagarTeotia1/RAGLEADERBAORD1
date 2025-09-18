@@ -1,0 +1,10 @@
+{
+  "query": "What committees are holding discussions regarding the Polish presidency of the Council?",
+  "response": [
+    "doc_13374.txt",
+    "doc_13387.txt",
+    "doc_8513.txt",
+    "doc_10189.txt",
+    "doc_13190.txt"
+  ]
+}

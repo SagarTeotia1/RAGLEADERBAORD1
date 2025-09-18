@@ -1,0 +1,10 @@
+{
+  "query": "According to the Commission’s communication, what is the current assessment being undertaken regarding CRAs, and when are conclusions expected to be presented?",
+  "response": [
+    "doc_18300.txt",
+    "doc_8698.txt",
+    "doc_23845.txt",
+    "doc_20829.txt",
+    "doc_4353.txt"
+  ]
+}

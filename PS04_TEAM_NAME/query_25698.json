@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of the Council draft framework decision?",
+  "response": [
+    "doc_18908.txt",
+    "doc_10308.txt",
+    "doc_8324.txt",
+    "doc_3243.txt",
+    "doc_15460.txt"
+  ]
+}

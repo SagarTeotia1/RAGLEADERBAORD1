@@ -1,0 +1,10 @@
+{
+  "query": "What is Poland’s border control budget?",
+  "response": [
+    "doc_21304.txt",
+    "doc_3584.txt",
+    "doc_17627.txt",
+    "doc_17554.txt",
+    "doc_3585.txt"
+  ]
+}

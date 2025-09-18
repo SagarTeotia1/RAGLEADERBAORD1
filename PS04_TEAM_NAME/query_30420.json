@@ -1,0 +1,10 @@
+{
+  "query": "What event is taking place on September 19, 2013, at Carnegie Mellon University?",
+  "response": [
+    "doc_17695.txt",
+    "doc_17688.txt",
+    "doc_17682.txt",
+    "doc_17683.txt",
+    "doc_17680.txt"
+  ]
+}

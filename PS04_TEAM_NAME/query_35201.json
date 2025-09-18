@@ -1,0 +1,10 @@
+{
+  "query": "What question does the speaker repeatedly pose in “The Tyger” about the creator of both the Lamb and the Tiger?",
+  "response": [
+    "doc_20531.txt",
+    "doc_20534.txt",
+    "doc_20532.txt",
+    "doc_20537.txt",
+    "doc_20536.txt"
+  ]
+}

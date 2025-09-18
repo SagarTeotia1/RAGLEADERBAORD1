@@ -1,0 +1,10 @@
+{
+  "query": "Who was killed at Fort Griswold?",
+  "response": [
+    "doc_10409.txt",
+    "doc_10420.txt",
+    "doc_10419.txt",
+    "doc_10410.txt",
+    "doc_10408.txt"
+  ]
+}

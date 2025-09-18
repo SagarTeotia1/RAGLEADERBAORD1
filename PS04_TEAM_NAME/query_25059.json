@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Beethoven’s Ninth Symphony performed publicly?",
+  "response": [
+    "doc_14554.txt",
+    "doc_14557.txt",
+    "doc_14555.txt",
+    "doc_14552.txt",
+    "doc_14556.txt"
+  ]
+}

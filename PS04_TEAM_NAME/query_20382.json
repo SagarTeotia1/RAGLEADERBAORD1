@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the welcome mat in Hollywood?",
+  "response": [
+    "doc_11757.txt",
+    "doc_11751.txt",
+    "doc_11755.txt",
+    "doc_11747.txt",
+    "doc_11752.txt"
+  ]
+}

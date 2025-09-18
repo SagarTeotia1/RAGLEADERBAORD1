@@ -1,0 +1,10 @@
+{
+  "query": "Who recruited Joe DiMaggio for Mr. Coffee commercials?",
+  "response": [
+    "doc_10533.txt",
+    "doc_19108.txt",
+    "doc_19575.txt",
+    "doc_10527.txt",
+    "doc_19112.txt"
+  ]
+}

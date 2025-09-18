@@ -1,0 +1,10 @@
+{
+  "query": "From which Native American tribe does the word “powwow” originate?",
+  "response": [
+    "doc_15367.txt",
+    "doc_15368.txt",
+    "doc_15352.txt",
+    "doc_15364.txt",
+    "doc_15357.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How long is the Mississippi River?",
+  "response": [
+    "doc_14048.txt",
+    "doc_19083.txt",
+    "doc_8278.txt",
+    "doc_21168.txt",
+    "doc_21167.txt"
+  ]
+}

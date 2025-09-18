@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was the year of Riccardo’s 25th Anniversary reception?",
+  "response": [
+    "doc_12179.txt",
+    "doc_12182.txt",
+    "doc_21133.txt",
+    "doc_12176.txt",
+    "doc_21134.txt"
+  ]
+}

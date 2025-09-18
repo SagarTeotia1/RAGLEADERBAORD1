@@ -1,0 +1,10 @@
+{
+  "query": "What is Frasier’s profession, as described in the text?",
+  "response": [
+    "doc_16903.txt",
+    "doc_16899.txt",
+    "doc_16901.txt",
+    "doc_16900.txt",
+    "doc_16897.txt"
+  ]
+}

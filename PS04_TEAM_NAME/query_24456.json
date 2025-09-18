@@ -1,0 +1,10 @@
+{
+  "query": "What type of natural treasures can be found on Florida beaches, according to one of the linked articles?",
+  "response": [
+    "doc_2749.txt",
+    "doc_7269.txt",
+    "doc_7276.txt",
+    "doc_23217.txt",
+    "doc_19079.txt"
+  ]
+}

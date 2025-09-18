@@ -1,0 +1,10 @@
+{
+  "query": "What geographical features are associated with the Orkney Islands?",
+  "response": [
+    "doc_8430.txt",
+    "doc_8440.txt",
+    "doc_8429.txt",
+    "doc_8439.txt",
+    "doc_8427.txt"
+  ]
+}

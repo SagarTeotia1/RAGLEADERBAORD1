@@ -1,0 +1,10 @@
+{
+  "query": "Can you list some individuals whose names appear alongside the term \"Helen\" in the provided text?",
+  "response": [
+    "doc_16665.txt",
+    "doc_16664.txt",
+    "doc_16670.txt",
+    "doc_16666.txt",
+    "doc_16669.txt"
+  ]
+}

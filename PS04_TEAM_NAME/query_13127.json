@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the opening and closing passage of *The Seventh Seal* based on?",
+  "response": [
+    "doc_7677.txt",
+    "doc_7679.txt",
+    "doc_7686.txt",
+    "doc_7691.txt",
+    "doc_7688.txt"
+  ]
+}

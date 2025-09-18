@@ -1,0 +1,10 @@
+{
+  "query": "What was Robert E. Lee’s role in Virginia, as described in one of the provided sources?",
+  "response": [
+    "doc_7052.txt",
+    "doc_20718.txt",
+    "doc_22445.txt",
+    "doc_20725.txt",
+    "doc_7053.txt"
+  ]
+}

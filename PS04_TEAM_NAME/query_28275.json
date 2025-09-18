@@ -1,0 +1,10 @@
+{
+  "query": "What is the patron saint of Scotland, and what is the symbol associated with them on the national flag?",
+  "response": [
+    "doc_16463.txt",
+    "doc_16453.txt",
+    "doc_16448.txt",
+    "doc_16455.txt",
+    "doc_16457.txt"
+  ]
+}

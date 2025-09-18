@@ -1,0 +1,10 @@
+{
+  "query": "What type of book was printed in America in 1770, according to the Lawbook Exchange?",
+  "response": [
+    "doc_17298.txt",
+    "doc_17289.txt",
+    "doc_20271.txt",
+    "doc_22823.txt",
+    "doc_14858.txt"
+  ]
+}

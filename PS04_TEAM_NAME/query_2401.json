@@ -1,0 +1,10 @@
+{
+  "query": "What song, featuring Kamosi, was part of the “Pump Up The Jam” album?",
+  "response": [
+    "doc_1425.txt",
+    "doc_1421.txt",
+    "doc_1422.txt",
+    "doc_1424.txt",
+    "doc_1423.txt"
+  ]
+}

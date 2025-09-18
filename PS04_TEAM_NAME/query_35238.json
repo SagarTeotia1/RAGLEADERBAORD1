@@ -1,0 +1,10 @@
+{
+  "query": "When was Charles Dickens' novel, *Oliver Twist*, first published?",
+  "response": [
+    "doc_20538.txt",
+    "doc_20550.txt",
+    "doc_20546.txt",
+    "doc_20544.txt",
+    "doc_20548.txt"
+  ]
+}

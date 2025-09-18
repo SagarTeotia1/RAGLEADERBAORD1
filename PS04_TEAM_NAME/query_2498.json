@@ -1,0 +1,10 @@
+{
+  "query": "What word is being used in an argument that Shepard does not support?",
+  "response": [
+    "doc_22892.txt",
+    "doc_22893.txt",
+    "doc_9451.txt",
+    "doc_14030.txt",
+    "doc_22888.txt"
+  ]
+}

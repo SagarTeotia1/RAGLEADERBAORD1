@@ -1,0 +1,10 @@
+{
+  "query": "What architectural styles are associated with the High Museum of Art?",
+  "response": [
+    "doc_17314.txt",
+    "doc_17316.txt",
+    "doc_17315.txt",
+    "doc_17313.txt",
+    "doc_17317.txt"
+  ]
+}

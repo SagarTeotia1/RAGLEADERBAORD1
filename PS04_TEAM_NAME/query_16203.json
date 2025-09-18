@@ -1,0 +1,10 @@
+{
+  "query": "What song, originally written by Leonard Cohen, was frequently played with its English lyrics despite the show being in French?",
+  "response": [
+    "doc_9382.txt",
+    "doc_248.txt",
+    "doc_1972.txt",
+    "doc_19019.txt",
+    "doc_19721.txt"
+  ]
+}

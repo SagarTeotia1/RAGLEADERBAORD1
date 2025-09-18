@@ -1,0 +1,10 @@
+{
+  "query": "According to the 2016 Arizona Football Media Guide, what was the primary goal of Coach Rodriguez’s offense?",
+  "response": [
+    "doc_13002.txt",
+    "doc_12989.txt",
+    "doc_13005.txt",
+    "doc_15808.txt",
+    "doc_11292.txt"
+  ]
+}

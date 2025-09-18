@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what were the names of the pillars standing beside the Temple?",
+  "response": [
+    "doc_1816.txt",
+    "doc_1815.txt",
+    "doc_23682.txt",
+    "doc_22399.txt",
+    "doc_1822.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who is Ivar Ekeland and what is he known for?",
+  "response": [
+    "doc_12172.txt",
+    "doc_6495.txt",
+    "doc_12169.txt",
+    "doc_6496.txt",
+    "doc_6503.txt"
+  ]
+}

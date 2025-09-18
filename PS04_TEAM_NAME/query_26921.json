@@ -1,0 +1,10 @@
+{
+  "query": "In which ballet does Polyhymnia, the Muse of Mime, have a specific variation highlighted?",
+  "response": [
+    "doc_15654.txt",
+    "doc_15658.txt",
+    "doc_15651.txt",
+    "doc_15657.txt",
+    "doc_15659.txt"
+  ]
+}

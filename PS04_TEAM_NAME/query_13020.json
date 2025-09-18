@@ -1,0 +1,10 @@
+{
+  "query": "What was Michael Jackson shown in an image referenced in the NPR article from August 15, 2007?",
+  "response": [
+    "doc_7609.txt",
+    "doc_7603.txt",
+    "doc_7623.txt",
+    "doc_7608.txt",
+    "doc_7610.txt"
+  ]
+}

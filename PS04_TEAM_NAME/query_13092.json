@@ -1,0 +1,10 @@
+{
+  "query": "Which film featured Barbara Stanwyck alongside other stars like Humphrey Bogart and Katharine Hepburn?",
+  "response": [
+    "doc_21530.txt",
+    "doc_21536.txt",
+    "doc_16171.txt",
+    "doc_16185.txt",
+    "doc_21532.txt"
+  ]
+}

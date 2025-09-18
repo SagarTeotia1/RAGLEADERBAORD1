@@ -1,0 +1,10 @@
+{
+  "query": "What album featured The Who’s first hit, “I Can’t Explain,” and led to frequent television appearances?",
+  "response": [
+    "doc_11128.txt",
+    "doc_11126.txt",
+    "doc_11124.txt",
+    "doc_11127.txt",
+    "doc_11125.txt"
+  ]
+}

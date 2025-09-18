@@ -1,0 +1,10 @@
+{
+  "query": "What award did Strader receive in 2017, recognizing his contributions to ice hockey broadcasting?",
+  "response": [
+    "doc_10555.txt",
+    "doc_10554.txt",
+    "doc_1995.txt",
+    "doc_1999.txt",
+    "doc_2008.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where did the Battle of Antietam (or Sharpsburg) take place geographically?",
+  "response": [
+    "doc_190.txt",
+    "doc_198.txt",
+    "doc_194.txt",
+    "doc_202.txt",
+    "doc_196.txt"
+  ]
+}

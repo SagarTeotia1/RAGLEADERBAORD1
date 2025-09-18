@@ -1,0 +1,10 @@
+{
+  "query": "According to the Alabama State Port Authority document, what was the estimated economic impact of a specific program?",
+  "response": [
+    "doc_21030.txt",
+    "doc_8137.txt",
+    "doc_23625.txt",
+    "doc_19648.txt",
+    "doc_23219.txt"
+  ]
+}

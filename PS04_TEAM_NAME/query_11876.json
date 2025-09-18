@@ -1,0 +1,10 @@
+{
+  "query": "According to Wikipedia, what is the official name of the state within the Republic of China?",
+  "response": [
+    "doc_6908.txt",
+    "doc_38.txt",
+    "doc_12061.txt",
+    "doc_9857.txt",
+    "doc_11640.txt"
+  ]
+}

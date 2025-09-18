@@ -1,0 +1,10 @@
+{
+  "query": "What specific ingredients are used in a New Brunswick dish featuring fiddleheads?",
+  "response": [
+    "doc_14355.txt",
+    "doc_8760.txt",
+    "doc_14350.txt",
+    "doc_14359.txt",
+    "doc_8749.txt"
+  ]
+}

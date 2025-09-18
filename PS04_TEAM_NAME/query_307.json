@@ -1,0 +1,10 @@
+{
+  "query": "What financial instrument was primarily used to fund projects aimed at Roma integration?",
+  "response": [
+    "doc_171.txt",
+    "doc_3791.txt",
+    "doc_6803.txt",
+    "doc_169.txt",
+    "doc_3792.txt"
+  ]
+}

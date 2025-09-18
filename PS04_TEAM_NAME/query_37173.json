@@ -1,0 +1,10 @@
+{
+  "query": "What was Willy Brandt’s policy known as, which began in the spring of 1974?",
+  "response": [
+    "doc_21744.txt",
+    "doc_21742.txt",
+    "doc_21745.txt",
+    "doc_21735.txt",
+    "doc_21739.txt"
+  ]
+}

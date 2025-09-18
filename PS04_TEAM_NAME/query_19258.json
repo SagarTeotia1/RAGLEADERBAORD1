@@ -1,0 +1,10 @@
+{
+  "query": "Which organization, based in Washington, D.C., is identified as a major lobbying group representing the financial industry?",
+  "response": [
+    "doc_11164.txt",
+    "doc_11168.txt",
+    "doc_11175.txt",
+    "doc_11161.txt",
+    "doc_11167.txt"
+  ]
+}

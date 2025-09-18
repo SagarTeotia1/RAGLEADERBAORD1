@@ -1,0 +1,10 @@
+{
+  "query": "What decade was Keith David a famous performer in?",
+  "response": [
+    "doc_12928.txt",
+    "doc_3741.txt",
+    "doc_10357.txt",
+    "doc_17034.txt",
+    "doc_15013.txt"
+  ]
+}

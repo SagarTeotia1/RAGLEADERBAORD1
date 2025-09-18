@@ -1,0 +1,10 @@
+{
+  "query": "What type of education was common in ancient Greece, as mentioned in the provided texts?",
+  "response": [
+    "doc_16940.txt",
+    "doc_15373.txt",
+    "doc_15379.txt",
+    "doc_16941.txt",
+    "doc_8268.txt"
+  ]
+}

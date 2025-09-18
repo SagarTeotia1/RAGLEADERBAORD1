@@ -1,0 +1,10 @@
+{
+  "query": "Who is Nicaragua’s greatest poet, and what is the name of the park dedicated to him?",
+  "response": [
+    "doc_14504.txt",
+    "doc_14503.txt",
+    "doc_14511.txt",
+    "doc_14500.txt",
+    "doc_14509.txt"
+  ]
+}

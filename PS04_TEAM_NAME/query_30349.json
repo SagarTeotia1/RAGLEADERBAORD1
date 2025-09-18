@@ -1,0 +1,10 @@
+{
+  "query": "What city in Portugal is the Tagus River located in?",
+  "response": [
+    "doc_17641.txt",
+    "doc_17647.txt",
+    "doc_17642.txt",
+    "doc_17640.txt",
+    "doc_17645.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What television show did Ben Best co-create and co-write?",
+  "response": [
+    "doc_5602.txt",
+    "doc_5605.txt",
+    "doc_19594.txt",
+    "doc_3738.txt",
+    "doc_8120.txt"
+  ]
+}

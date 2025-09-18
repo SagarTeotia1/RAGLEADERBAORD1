@@ -1,0 +1,10 @@
+{
+  "query": "What was the woman’s primary motivation for visiting Lethe?",
+  "response": [
+    "doc_20481.txt",
+    "doc_20478.txt",
+    "doc_9548.txt",
+    "doc_20475.txt",
+    "doc_20480.txt"
+  ]
+}

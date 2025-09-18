@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Dian Fossey establish the Karisoke Research Center?",
+  "response": [
+    "doc_19868.txt",
+    "doc_19865.txt",
+    "doc_19867.txt",
+    "doc_19862.txt",
+    "doc_19860.txt"
+  ]
+}

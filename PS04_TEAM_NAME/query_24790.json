@@ -1,0 +1,10 @@
+{
+  "query": "Who designed the Crystal Palace?",
+  "response": [
+    "doc_14407.txt",
+    "doc_14408.txt",
+    "doc_20253.txt",
+    "doc_3693.txt",
+    "doc_3618.txt"
+  ]
+}

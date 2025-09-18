@@ -1,0 +1,10 @@
+{
+  "query": "When were the offices in Washington under arrest?",
+  "response": [
+    "doc_2706.txt",
+    "doc_20719.txt",
+    "doc_57.txt",
+    "doc_2715.txt",
+    "doc_2713.txt"
+  ]
+}

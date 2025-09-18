@@ -1,0 +1,10 @@
+{
+  "query": "What was the street vendor’s employment status in Puebla?",
+  "response": [
+    "doc_21176.txt",
+    "doc_21180.txt",
+    "doc_21173.txt",
+    "doc_21175.txt",
+    "doc_21181.txt"
+  ]
+}

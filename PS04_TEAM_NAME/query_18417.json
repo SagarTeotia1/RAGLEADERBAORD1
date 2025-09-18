@@ -1,0 +1,10 @@
+{
+  "query": "Who was speaking at a podium when the Clintons met?",
+  "response": [
+    "doc_3335.txt",
+    "doc_17416.txt",
+    "doc_20676.txt",
+    "doc_10676.txt",
+    "doc_16022.txt"
+  ]
+}

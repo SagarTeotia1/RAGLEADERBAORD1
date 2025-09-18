@@ -1,0 +1,10 @@
+{
+  "query": "What musical did Sharon Lawrence appear in, described as “Broadway’s Best in Los Angeles”?",
+  "response": [
+    "doc_17094.txt",
+    "doc_9828.txt",
+    "doc_17919.txt",
+    "doc_17920.txt",
+    "doc_17111.txt"
+  ]
+}

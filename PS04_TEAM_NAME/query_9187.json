@@ -1,0 +1,10 @@
+{
+  "query": "Which playwright collaborated with Paul Green on the play *The House of Connelly*?",
+  "response": [
+    "doc_5301.txt",
+    "doc_5298.txt",
+    "doc_5295.txt",
+    "doc_5294.txt",
+    "doc_5300.txt"
+  ]
+}

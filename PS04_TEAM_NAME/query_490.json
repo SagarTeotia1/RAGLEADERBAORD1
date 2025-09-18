@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is the title of the Dinosaur Comics text released as XML?",
+  "response": [
+    "doc_293.txt",
+    "doc_8455.txt",
+    "doc_8620.txt",
+    "doc_16138.txt",
+    "doc_8458.txt"
+  ]
+}

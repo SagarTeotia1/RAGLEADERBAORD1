@@ -1,0 +1,10 @@
+{
+  "query": "What company published “Incursion”?",
+  "response": [
+    "doc_21444.txt",
+    "doc_21445.txt",
+    "doc_11774.txt",
+    "doc_691.txt",
+    "doc_11769.txt"
+  ]
+}

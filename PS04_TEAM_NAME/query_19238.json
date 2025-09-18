@@ -1,0 +1,10 @@
+{
+  "query": "According to the New Yorker article, what inspired Walter Mitty’s planned title sequence?",
+  "response": [
+    "doc_21089.txt",
+    "doc_5324.txt",
+    "doc_16144.txt",
+    "doc_4924.txt",
+    "doc_4917.txt"
+  ]
+}

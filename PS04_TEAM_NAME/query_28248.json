@@ -1,0 +1,10 @@
+{
+  "query": "What types of natural hazards are associated with Houghton Lake?",
+  "response": [
+    "doc_16445.txt",
+    "doc_1636.txt",
+    "doc_1648.txt",
+    "doc_1646.txt",
+    "doc_18426.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Amelia Earhart and her navigator attempt to fly around the world?",
+  "response": [
+    "doc_1335.txt",
+    "doc_5789.txt",
+    "doc_5782.txt",
+    "doc_5784.txt",
+    "doc_1330.txt"
+  ]
+}

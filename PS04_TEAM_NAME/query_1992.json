@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what is the approximate date of Buddha’s life?",
+  "response": [
+    "doc_1193.txt",
+    "doc_1192.txt",
+    "doc_1195.txt",
+    "doc_1199.txt",
+    "doc_1201.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Henry Ford’s initial suggestion regarding fuel?",
+  "response": [
+    "doc_11528.txt",
+    "doc_11534.txt",
+    "doc_11533.txt",
+    "doc_11537.txt",
+    "doc_11529.txt"
+  ]
+}

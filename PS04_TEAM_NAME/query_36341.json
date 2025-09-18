@@ -1,0 +1,10 @@
+{
+  "query": "What types of language are spoken in Mexico besides Spanish?",
+  "response": [
+    "doc_21181.txt",
+    "doc_21180.txt",
+    "doc_10213.txt",
+    "doc_10211.txt",
+    "doc_15377.txt"
+  ]
+}

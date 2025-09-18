@@ -1,0 +1,10 @@
+{
+  "query": "Which band released the song “A Breathtaking Guy”?",
+  "response": [
+    "doc_15739.txt",
+    "doc_20050.txt",
+    "doc_20047.txt",
+    "doc_15741.txt",
+    "doc_16526.txt"
+  ]
+}

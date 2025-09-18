@@ -1,0 +1,10 @@
+{
+  "query": "Which articles of the EC Treaty were considered in relation to this legislative resolution?",
+  "response": [
+    "doc_19662.txt",
+    "doc_13140.txt",
+    "doc_16744.txt",
+    "doc_18908.txt",
+    "doc_13675.txt"
+  ]
+}

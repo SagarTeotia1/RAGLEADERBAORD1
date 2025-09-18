@@ -1,0 +1,10 @@
+{
+  "query": "In 1856, who was the Republican Party’s first vice presidential nominee?",
+  "response": [
+    "doc_16805.txt",
+    "doc_16811.txt",
+    "doc_16810.txt",
+    "doc_16808.txt",
+    "doc_16812.txt"
+  ]
+}

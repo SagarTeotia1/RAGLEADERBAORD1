@@ -1,0 +1,10 @@
+{
+  "query": "According to Pearl Bowser, how many “race pictures” did Oscar Micheaux direct between 1918 and 1940?",
+  "response": [
+    "doc_402.txt",
+    "doc_400.txt",
+    "doc_401.txt",
+    "doc_22830.txt",
+    "doc_22833.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was Louis-Napoleon Bonaparte’s uncle?",
+  "response": [
+    "doc_10141.txt",
+    "doc_10146.txt",
+    "doc_10143.txt",
+    "doc_10150.txt",
+    "doc_10148.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the Spanish expression used to describe the practice of “Big Bottle” mentioned in one of the linked articles?",
+  "response": [
+    "doc_10223.txt",
+    "doc_10220.txt",
+    "doc_10212.txt",
+    "doc_10219.txt",
+    "doc_10213.txt"
+  ]
+}

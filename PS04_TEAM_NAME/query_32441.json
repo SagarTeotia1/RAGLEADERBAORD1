@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what legal action was Hillary Clinton accused of, and what law was potentially involved?",
+  "response": [
+    "doc_10676.txt",
+    "doc_9994.txt",
+    "doc_10002.txt",
+    "doc_10671.txt",
+    "doc_18924.txt"
+  ]
+}

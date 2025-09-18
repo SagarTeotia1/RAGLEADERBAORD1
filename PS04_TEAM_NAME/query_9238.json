@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what type of film is *Rear Window*?",
+  "response": [
+    "doc_5324.txt",
+    "doc_5327.txt",
+    "doc_18825.txt",
+    "doc_18823.txt",
+    "doc_18828.txt"
+  ]
+}

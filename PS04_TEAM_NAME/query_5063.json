@@ -1,0 +1,10 @@
+{
+  "query": "What is the relationship between the store mentioned in the passage and The Gap?",
+  "response": [
+    "doc_2179.txt",
+    "doc_2961.txt",
+    "doc_6734.txt",
+    "doc_1103.txt",
+    "doc_2958.txt"
+  ]
+}

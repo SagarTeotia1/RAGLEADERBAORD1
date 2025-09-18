@@ -1,0 +1,10 @@
+{
+  "query": "What phrase is repeatedly associated with Superman in the provided text?",
+  "response": [
+    "doc_21362.txt",
+    "doc_21364.txt",
+    "doc_21363.txt",
+    "doc_21366.txt",
+    "doc_21359.txt"
+  ]
+}

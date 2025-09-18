@@ -1,0 +1,10 @@
+{
+  "query": "What was the reported change in the number of murders in Mexico between 2010 and 2011, according to El Heraldo?",
+  "response": [
+    "doc_21183.txt",
+    "doc_21191.txt",
+    "doc_21177.txt",
+    "doc_21184.txt",
+    "doc_21189.txt"
+  ]
+}

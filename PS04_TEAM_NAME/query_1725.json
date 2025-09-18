@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many English colonists arrived in Georgia in 1733?",
+  "response": [
+    "doc_972.txt",
+    "doc_973.txt",
+    "doc_969.txt",
+    "doc_970.txt",
+    "doc_968.txt"
+  ]
+}

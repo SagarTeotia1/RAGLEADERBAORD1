@@ -1,0 +1,10 @@
+{
+  "query": "Which director is modeled on John Huston in a film from the 1980s?",
+  "response": [
+    "doc_22105.txt",
+    "doc_19256.txt",
+    "doc_19883.txt",
+    "doc_23291.txt",
+    "doc_4873.txt"
+  ]
+}

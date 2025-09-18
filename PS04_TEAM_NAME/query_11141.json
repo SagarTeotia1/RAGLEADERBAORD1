@@ -1,0 +1,10 @@
+{
+  "query": "What is the term Londoners use for the subway system?",
+  "response": [
+    "doc_23167.txt",
+    "doc_18249.txt",
+    "doc_23172.txt",
+    "doc_10191.txt",
+    "doc_1501.txt"
+  ]
+}

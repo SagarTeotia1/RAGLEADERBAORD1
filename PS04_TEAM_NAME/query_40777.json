@@ -1,0 +1,10 @@
+{
+  "query": "What is the length of time the current President of Yemen has ruled the country?",
+  "response": [
+    "doc_23843.txt",
+    "doc_9923.txt",
+    "doc_9924.txt",
+    "doc_16440.txt",
+    "doc_5346.txt"
+  ]
+}

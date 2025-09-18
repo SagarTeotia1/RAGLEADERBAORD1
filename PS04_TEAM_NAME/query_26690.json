@@ -1,0 +1,10 @@
+{
+  "query": "When was the first team to go unbeaten through the Olympic tournament since the NHL era?",
+  "response": [
+    "doc_15514.txt",
+    "doc_15515.txt",
+    "doc_15513.txt",
+    "doc_15509.txt",
+    "doc_11351.txt"
+  ]
+}

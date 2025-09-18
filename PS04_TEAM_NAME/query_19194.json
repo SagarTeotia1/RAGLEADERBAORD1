@@ -1,0 +1,10 @@
+{
+  "query": "Which song’s opening guitar riff was inspired by The Kinks, according to one source?",
+  "response": [
+    "doc_11131.txt",
+    "doc_11122.txt",
+    "doc_11126.txt",
+    "doc_11123.txt",
+    "doc_11127.txt"
+  ]
+}

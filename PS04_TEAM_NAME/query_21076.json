@@ -1,0 +1,10 @@
+{
+  "query": "Which political group includes the British Liberal Democrats?",
+  "response": [
+    "doc_9774.txt",
+    "doc_17270.txt",
+    "doc_23708.txt",
+    "doc_4784.txt",
+    "doc_5934.txt"
+  ]
+}

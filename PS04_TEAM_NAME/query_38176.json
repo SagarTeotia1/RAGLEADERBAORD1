@@ -1,0 +1,10 @@
+{
+  "query": "What action does the passage call for regarding the US military commissions system and Guantánamo detainees?",
+  "response": [
+    "doc_1763.txt",
+    "doc_2799.txt",
+    "doc_22392.txt",
+    "doc_1762.txt",
+    "doc_22396.txt"
+  ]
+}

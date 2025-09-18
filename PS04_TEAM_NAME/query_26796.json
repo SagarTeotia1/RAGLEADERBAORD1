@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the trilogy that *The Two Towers* is a part of?",
+  "response": [
+    "doc_15546.txt",
+    "doc_15545.txt",
+    "doc_15555.txt",
+    "doc_15559.txt",
+    "doc_15550.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of television program did Jeff Smith host, and what was his approach to cooking?",
+  "response": [
+    "doc_7818.txt",
+    "doc_7822.txt",
+    "doc_7821.txt",
+    "doc_7827.txt",
+    "doc_7830.txt"
+  ]
+}

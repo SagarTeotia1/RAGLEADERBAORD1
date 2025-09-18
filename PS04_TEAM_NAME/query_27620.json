@@ -1,0 +1,10 @@
+{
+  "query": "Who commanded the Army of the Cumberland, and what was his relationship to a former U.S. President?",
+  "response": [
+    "doc_16063.txt",
+    "doc_16061.txt",
+    "doc_16062.txt",
+    "doc_16059.txt",
+    "doc_16056.txt"
+  ]
+}

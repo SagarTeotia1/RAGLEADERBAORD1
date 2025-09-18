@@ -1,0 +1,10 @@
+{
+  "query": "What was recently demolished in Pittsburgh, according to one of the linked documents?",
+  "response": [
+    "doc_17687.txt",
+    "doc_17693.txt",
+    "doc_17694.txt",
+    "doc_17682.txt",
+    "doc_17679.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the typeface Slender Gold created?",
+  "response": [
+    "doc_7907.txt",
+    "doc_7906.txt",
+    "doc_10782.txt",
+    "doc_10781.txt",
+    "doc_10786.txt"
+  ]
+}

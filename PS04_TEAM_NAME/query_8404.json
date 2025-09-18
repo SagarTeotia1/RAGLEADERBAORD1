@@ -1,0 +1,10 @@
+{
+  "query": "Which government agency sent Mr. Parrucci to Laboratoires Boironm for employment?",
+  "response": [
+    "doc_11471.txt",
+    "doc_12538.txt",
+    "doc_11478.txt",
+    "doc_14331.txt",
+    "doc_11852.txt"
+  ]
+}

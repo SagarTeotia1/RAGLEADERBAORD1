@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what does the word \"kanata\" mean in the context of early Canadian naming?",
+  "response": [
+    "doc_6910.txt",
+    "doc_9251.txt",
+    "doc_9250.txt",
+    "doc_9249.txt",
+    "doc_10051.txt"
+  ]
+}

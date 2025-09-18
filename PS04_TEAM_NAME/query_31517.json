@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was Martin Luther’s position regarding the singing of the parishioners during church service?",
+  "response": [
+    "doc_18404.txt",
+    "doc_18408.txt",
+    "doc_18407.txt",
+    "doc_18406.txt",
+    "doc_18418.txt"
+  ]
+}

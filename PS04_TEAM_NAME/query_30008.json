@@ -1,0 +1,10 @@
+{
+  "query": "Who is primarily responsible for enforcing the national laws implementing the EU directives related to consumer protection?",
+  "response": [
+    "doc_3007.txt",
+    "doc_3009.txt",
+    "doc_3008.txt",
+    "doc_3017.txt",
+    "doc_3018.txt"
+  ]
+}

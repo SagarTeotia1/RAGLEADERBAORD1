@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was Michael Richards’ reputation on the *Seinfeld* set?",
+  "response": [
+    "doc_4463.txt",
+    "doc_4467.txt",
+    "doc_4465.txt",
+    "doc_4460.txt",
+    "doc_4459.txt"
+  ]
+}

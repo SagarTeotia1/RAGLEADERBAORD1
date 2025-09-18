@@ -1,0 +1,10 @@
+{
+  "query": "What are the five scenarios included in *Star Wars Battle Pod* that correspond to battles from the original *Star Wars* trilogy?",
+  "response": [
+    "doc_17129.txt",
+    "doc_7627.txt",
+    "doc_17130.txt",
+    "doc_8403.txt",
+    "doc_17131.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was the motion for a resolution adopted by the Committee on Fisheries?",
+  "response": [
+    "doc_20092.txt",
+    "doc_19979.txt",
+    "doc_13460.txt",
+    "doc_4498.txt",
+    "doc_19981.txt"
+  ]
+}

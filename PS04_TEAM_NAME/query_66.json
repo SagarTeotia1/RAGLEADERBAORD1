@@ -1,0 +1,10 @@
+{
+  "query": "What is Takamatsu, Kagawa, designated as by the Japanese Government?",
+  "response": [
+    "doc_22023.txt",
+    "doc_37.txt",
+    "doc_36.txt",
+    "doc_22022.txt",
+    "doc_22021.txt"
+  ]
+}

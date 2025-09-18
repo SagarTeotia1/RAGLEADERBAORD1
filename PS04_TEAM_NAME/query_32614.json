@@ -1,0 +1,10 @@
+{
+  "query": "In 1995, Kelsey Grammer hosted a tribute to which comedian?",
+  "response": [
+    "doc_19011.txt",
+    "doc_19029.txt",
+    "doc_19012.txt",
+    "doc_18854.txt",
+    "doc_4472.txt"
+  ]
+}

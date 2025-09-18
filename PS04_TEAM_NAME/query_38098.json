@@ -1,0 +1,10 @@
+{
+  "query": "What does the European Parliament call for concerning allegations of torture in Iraq?",
+  "response": [
+    "doc_24082.txt",
+    "doc_1762.txt",
+    "doc_13538.txt",
+    "doc_5076.txt",
+    "doc_5073.txt"
+  ]
+}

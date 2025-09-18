@@ -1,0 +1,10 @@
+{
+  "query": "What evidence suggests the Moon’s core is different from Earth’s core?",
+  "response": [
+    "doc_12277.txt",
+    "doc_12274.txt",
+    "doc_12280.txt",
+    "doc_12285.txt",
+    "doc_12276.txt"
+  ]
+}

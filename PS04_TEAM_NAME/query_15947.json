@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, what was a key element of Jack Kerouac’s writing process for *On the Road*?",
+  "response": [
+    "doc_9246.txt",
+    "doc_9243.txt",
+    "doc_9241.txt",
+    "doc_9237.txt",
+    "doc_9234.txt"
+  ]
+}

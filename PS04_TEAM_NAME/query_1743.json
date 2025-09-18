@@ -1,0 +1,10 @@
+{
+  "query": "According to Radio Free Europe, how many ethnic Azeris were detained by Iran’s Ministry of Intelligence?",
+  "response": [
+    "doc_995.txt",
+    "doc_4901.txt",
+    "doc_8770.txt",
+    "doc_7525.txt",
+    "doc_4902.txt"
+  ]
+}

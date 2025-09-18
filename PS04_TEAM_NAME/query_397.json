@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what role did Hugh Grant take on in 1982?",
+  "response": [
+    "doc_212.txt",
+    "doc_208.txt",
+    "doc_215.txt",
+    "doc_225.txt",
+    "doc_211.txt"
+  ]
+}

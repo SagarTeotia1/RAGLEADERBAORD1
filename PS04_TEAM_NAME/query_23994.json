@@ -1,0 +1,10 @@
+{
+  "query": "According to the Economic Intelligence Unit (EIU) database, did the introduction of the euro increase product market integration across 18 European cities?",
+  "response": [
+    "doc_13918.txt",
+    "doc_2929.txt",
+    "doc_23716.txt",
+    "doc_15648.txt",
+    "doc_2254.txt"
+  ]
+}

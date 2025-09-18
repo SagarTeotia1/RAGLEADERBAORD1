@@ -1,0 +1,10 @@
+{
+  "query": "Which artist, besides the Beastie Boys, contributed writing to the song “Don’t Play No Game That I Can’t Win”?",
+  "response": [
+    "doc_4269.txt",
+    "doc_4270.txt",
+    "doc_2796.txt",
+    "doc_1421.txt",
+    "doc_12577.txt"
+  ]
+}

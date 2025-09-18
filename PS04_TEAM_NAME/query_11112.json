@@ -1,0 +1,10 @@
+{
+  "query": "What did the Secretary-General of the Council/High Representative of the European Union state about the announcement?",
+  "response": [
+    "doc_6425.txt",
+    "doc_8324.txt",
+    "doc_18908.txt",
+    "doc_3595.txt",
+    "doc_10308.txt"
+  ]
+}

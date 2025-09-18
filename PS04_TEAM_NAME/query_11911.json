@@ -1,0 +1,10 @@
+{
+  "query": "What type of novel is described as being about the Crucifixion of Jesus?",
+  "response": [
+    "doc_6923.txt",
+    "doc_6930.txt",
+    "doc_6921.txt",
+    "doc_6936.txt",
+    "doc_6922.txt"
+  ]
+}

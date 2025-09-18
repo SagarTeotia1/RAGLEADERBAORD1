@@ -1,0 +1,10 @@
+{
+  "query": "What type of pet did Woodrow Wilson grow up with, according to one of the provided links?",
+  "response": [
+    "doc_1012.txt",
+    "doc_1017.txt",
+    "doc_1013.txt",
+    "doc_12673.txt",
+    "doc_19549.txt"
+  ]
+}

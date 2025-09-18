@@ -1,0 +1,10 @@
+{
+  "query": "What musical styles did Ricky mention that the musicians were influenced by (e.g., Led Zeppelin, Bad Company)?",
+  "response": [
+    "doc_11128.txt",
+    "doc_11129.txt",
+    "doc_20902.txt",
+    "doc_18353.txt",
+    "doc_20899.txt"
+  ]
+}

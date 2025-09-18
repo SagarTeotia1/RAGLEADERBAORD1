@@ -1,0 +1,10 @@
+{
+  "query": "What hotels are mentioned in connection with Boston’s Old Town Trolley Tours?",
+  "response": [
+    "doc_1606.txt",
+    "doc_1605.txt",
+    "doc_1610.txt",
+    "doc_1611.txt",
+    "doc_1612.txt"
+  ]
+}

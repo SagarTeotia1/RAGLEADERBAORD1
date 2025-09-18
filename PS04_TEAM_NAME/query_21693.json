@@ -1,0 +1,10 @@
+{
+  "query": "According to the article “The Language of a Relationship,” what might be a factor influencing someone’s willingness to speak German?",
+  "response": [
+    "doc_12503.txt",
+    "doc_12500.txt",
+    "doc_12502.txt",
+    "doc_12499.txt",
+    "doc_12501.txt"
+  ]
+}

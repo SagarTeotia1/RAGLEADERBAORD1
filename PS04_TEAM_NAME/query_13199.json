@@ -1,0 +1,10 @@
+{
+  "query": "In what year did John King Cheyney come to Tarpon Springs?",
+  "response": [
+    "doc_7735.txt",
+    "doc_2569.txt",
+    "doc_7304.txt",
+    "doc_15209.txt",
+    "doc_20732.txt"
+  ]
+}

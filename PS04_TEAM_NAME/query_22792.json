@@ -1,0 +1,10 @@
+{
+  "query": "What color barrier is saluted in the new two-part bio-doc “Jackie Robinson”?",
+  "response": [
+    "doc_20256.txt",
+    "doc_9363.txt",
+    "doc_23062.txt",
+    "doc_20194.txt",
+    "doc_6780.txt"
+  ]
+}

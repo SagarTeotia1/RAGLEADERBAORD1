@@ -1,0 +1,10 @@
+{
+  "query": "What was the United States’ decision to invade Iraq based upon?",
+  "response": [
+    "doc_17959.txt",
+    "doc_9582.txt",
+    "doc_9585.txt",
+    "doc_24082.txt",
+    "doc_3763.txt"
+  ]
+}

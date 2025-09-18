@@ -1,0 +1,10 @@
+{
+  "query": "What role did Charles Keating play in the savings and loan crisis of the 1980s?",
+  "response": [
+    "doc_19515.txt",
+    "doc_19512.txt",
+    "doc_19510.txt",
+    "doc_19511.txt",
+    "doc_19513.txt"
+  ]
+}

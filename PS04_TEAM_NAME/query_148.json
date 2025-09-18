@@ -1,0 +1,10 @@
+{
+  "query": "What is the capital and largest city of Ivory Coast?",
+  "response": [
+    "doc_10174.txt",
+    "doc_10128.txt",
+    "doc_22130.txt",
+    "doc_10132.txt",
+    "doc_10134.txt"
+  ]
+}

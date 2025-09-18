@@ -1,0 +1,10 @@
+{
+  "query": "For what type of music did Marvin Hamlisch win an Oscar?",
+  "response": [
+    "doc_12363.txt",
+    "doc_9824.txt",
+    "doc_12360.txt",
+    "doc_9830.txt",
+    "doc_12358.txt"
+  ]
+}

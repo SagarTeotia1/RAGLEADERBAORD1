@@ -1,0 +1,10 @@
+{
+  "query": "What does the passage state “Expired Homo sapiens don’t relate fables” means?",
+  "response": [
+    "doc_16069.txt",
+    "doc_16071.txt",
+    "doc_16066.txt",
+    "doc_16067.txt",
+    "doc_16070.txt"
+  ]
+}

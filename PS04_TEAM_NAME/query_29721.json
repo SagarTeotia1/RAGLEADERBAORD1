@@ -1,0 +1,10 @@
+{
+  "query": "What political group does the Irish Fianna Fail member belong to?",
+  "response": [
+    "doc_14793.txt",
+    "doc_17270.txt",
+    "doc_9340.txt",
+    "doc_23708.txt",
+    "doc_3578.txt"
+  ]
+}

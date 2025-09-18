@@ -1,0 +1,10 @@
+{
+  "query": "Who was offered the role of Paul Sheldon, and why did he decline it?",
+  "response": [
+    "doc_22111.txt",
+    "doc_22117.txt",
+    "doc_4468.txt",
+    "doc_213.txt",
+    "doc_22116.txt"
+  ]
+}

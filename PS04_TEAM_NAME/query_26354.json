@@ -1,0 +1,10 @@
+{
+  "query": "Which committee produced the report on the Agreement between the EC and Mauritius on the short-stay visa waiver?",
+  "response": [
+    "doc_15328.txt",
+    "doc_20518.txt",
+    "doc_2409.txt",
+    "doc_13307.txt",
+    "doc_13305.txt"
+  ]
+}

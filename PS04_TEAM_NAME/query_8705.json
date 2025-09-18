@@ -1,0 +1,10 @@
+{
+  "query": "What bird species have been spotted at the Centre between the mouth of the Caroni and Madame Espagnole rivers?",
+  "response": [
+    "doc_5029.txt",
+    "doc_5030.txt",
+    "doc_14063.txt",
+    "doc_4601.txt",
+    "doc_14062.txt"
+  ]
+}

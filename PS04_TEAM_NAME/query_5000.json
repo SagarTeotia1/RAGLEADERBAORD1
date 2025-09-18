@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate ratio of gold to silver in British coins before the Florin?",
+  "response": [
+    "doc_24222.txt",
+    "doc_12746.txt",
+    "doc_24219.txt",
+    "doc_23004.txt",
+    "doc_7904.txt"
+  ]
+}

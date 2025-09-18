@@ -1,0 +1,10 @@
+{
+  "query": "When was the Chevrolet Corvette (C1) first produced and through what year?",
+  "response": [
+    "doc_9876.txt",
+    "doc_9878.txt",
+    "doc_17154.txt",
+    "doc_17161.txt",
+    "doc_17151.txt"
+  ]
+}

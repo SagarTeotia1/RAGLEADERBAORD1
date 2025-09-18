@@ -1,0 +1,10 @@
+{
+  "query": "What nationality was Sheena Easton?",
+  "response": [
+    "doc_6380.txt",
+    "doc_6384.txt",
+    "doc_6381.txt",
+    "doc_6382.txt",
+    "doc_6389.txt"
+  ]
+}

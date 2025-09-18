@@ -1,0 +1,10 @@
+{
+  "query": "Which albums by Tim McGraw have achieved number one on the Top Country Albums charts?",
+  "response": [
+    "doc_12251.txt",
+    "doc_12253.txt",
+    "doc_12254.txt",
+    "doc_9697.txt",
+    "doc_12252.txt"
+  ]
+}

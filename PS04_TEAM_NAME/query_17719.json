@@ -1,0 +1,10 @@
+{
+  "query": "What is Van’s plan regarding Heidelberg University?",
+  "response": [
+    "doc_10280.txt",
+    "doc_10274.txt",
+    "doc_10273.txt",
+    "doc_10281.txt",
+    "doc_5385.txt"
+  ]
+}

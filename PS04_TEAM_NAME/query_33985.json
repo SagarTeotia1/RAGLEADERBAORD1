@@ -1,0 +1,10 @@
+{
+  "query": "Which Jewish holidays commemorate a victory over a Greek-Syrian king?",
+  "response": [
+    "doc_19774.txt",
+    "doc_19763.txt",
+    "doc_19758.txt",
+    "doc_19768.txt",
+    "doc_19766.txt"
+  ]
+}

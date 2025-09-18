@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate length of the carpets mentioned in the Naples document?",
+  "response": [
+    "doc_8352.txt",
+    "doc_2312.txt",
+    "doc_8354.txt",
+    "doc_2300.txt",
+    "doc_2308.txt"
+  ]
+}

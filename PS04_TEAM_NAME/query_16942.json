@@ -1,0 +1,10 @@
+{
+  "query": "When did Marvin Hamlisch’s musical, *A Chorus Line*, win its first Tony Award?",
+  "response": [
+    "doc_9821.txt",
+    "doc_9819.txt",
+    "doc_9820.txt",
+    "doc_9827.txt",
+    "doc_9822.txt"
+  ]
+}

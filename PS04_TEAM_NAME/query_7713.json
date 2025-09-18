@@ -1,0 +1,10 @@
+{
+  "query": "Which horror film features both Giovanni Ribisi and Lance Henriksen?",
+  "response": [
+    "doc_4476.txt",
+    "doc_4475.txt",
+    "doc_4994.txt",
+    "doc_3203.txt",
+    "doc_3201.txt"
+  ]
+}

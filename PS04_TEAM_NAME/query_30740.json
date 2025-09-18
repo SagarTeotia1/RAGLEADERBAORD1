@@ -1,0 +1,10 @@
+{
+  "query": "What is “Melvin Goes to Dinner” based on?",
+  "response": [
+    "doc_6878.txt",
+    "doc_12262.txt",
+    "doc_17844.txt",
+    "doc_22115.txt",
+    "doc_479.txt"
+  ]
+}

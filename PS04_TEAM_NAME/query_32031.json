@@ -1,0 +1,10 @@
+{
+  "query": "Which individual authored the Declaration of Independence, as mentioned in Jefferson’s autobiography?",
+  "response": [
+    "doc_19850.txt",
+    "doc_18677.txt",
+    "doc_19845.txt",
+    "doc_19851.txt",
+    "doc_19854.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked documents, how long did it take for the Niagara Falls barrier to be completed?",
+  "response": [
+    "doc_3409.txt",
+    "doc_1647.txt",
+    "doc_19087.txt",
+    "doc_1635.txt",
+    "doc_1638.txt"
+  ]
+}

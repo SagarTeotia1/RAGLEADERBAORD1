@@ -1,0 +1,10 @@
+{
+  "query": "What concert featured pieces from Beethoven and Howard Shore's \"The Enchanted Lake\"?",
+  "response": [
+    "doc_13804.txt",
+    "doc_13808.txt",
+    "doc_13805.txt",
+    "doc_13797.txt",
+    "doc_13801.txt"
+  ]
+}

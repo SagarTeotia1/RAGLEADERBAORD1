@@ -1,0 +1,10 @@
+{
+  "query": "What is the instructor at the Naval Academy located in?",
+  "response": [
+    "doc_12983.txt",
+    "doc_13426.txt",
+    "doc_12982.txt",
+    "doc_13430.txt",
+    "doc_12978.txt"
+  ]
+}

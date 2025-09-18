@@ -1,0 +1,10 @@
+{
+  "query": "What year did John Wayne win his only Oscar?",
+  "response": [
+    "doc_23291.txt",
+    "doc_23281.txt",
+    "doc_23283.txt",
+    "doc_23288.txt",
+    "doc_23284.txt"
+  ]
+}

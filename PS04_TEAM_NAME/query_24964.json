@@ -1,0 +1,10 @@
+{
+  "query": "What year was Robert Oberst awarded his “Pro Card”?",
+  "response": [
+    "doc_19625.txt",
+    "doc_11154.txt",
+    "doc_15009.txt",
+    "doc_2792.txt",
+    "doc_19638.txt"
+  ]
+}

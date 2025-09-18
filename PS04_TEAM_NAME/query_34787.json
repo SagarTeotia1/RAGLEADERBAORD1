@@ -1,0 +1,10 @@
+{
+  "query": "What cultural event supported the cultural offer during Milan EXPO2015?",
+  "response": [
+    "doc_20246.txt",
+    "doc_20240.txt",
+    "doc_20245.txt",
+    "doc_20253.txt",
+    "doc_20251.txt"
+  ]
+}

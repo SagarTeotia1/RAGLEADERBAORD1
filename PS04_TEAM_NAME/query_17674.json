@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what vehicle did Domino’s use for delivery in its early days, represented by the three white dots on the pizza boxes?",
+  "response": [
+    "doc_10227.txt",
+    "doc_10228.txt",
+    "doc_10235.txt",
+    "doc_10230.txt",
+    "doc_10229.txt"
+  ]
+}

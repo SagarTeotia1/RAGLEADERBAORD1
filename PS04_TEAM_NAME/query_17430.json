@@ -1,0 +1,10 @@
+{
+  "query": "Which novel by John Gardner features James Bond and includes the novelizations of \"Licence to Kill\" and \"GoldenEye\"?",
+  "response": [
+    "doc_9786.txt",
+    "doc_9788.txt",
+    "doc_9787.txt",
+    "doc_21343.txt",
+    "doc_9794.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What are the two official languages spoken in Tumen?",
+  "response": [
+    "doc_19522.txt",
+    "doc_23861.txt",
+    "doc_19737.txt",
+    "doc_19742.txt",
+    "doc_4336.txt"
+  ]
+}

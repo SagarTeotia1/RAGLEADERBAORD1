@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Hiram Ulysses Grant’s relationship to the Greek hero Ulysses?",
+  "response": [
+    "doc_11832.txt",
+    "doc_11831.txt",
+    "doc_11824.txt",
+    "doc_11833.txt",
+    "doc_11823.txt"
+  ]
+}

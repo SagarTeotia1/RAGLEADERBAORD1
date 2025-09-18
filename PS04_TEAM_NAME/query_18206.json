@@ -1,0 +1,10 @@
+{
+  "query": "What year did Reid and Riley were born?",
+  "response": [
+    "doc_1625.txt",
+    "doc_1626.txt",
+    "doc_10544.txt",
+    "doc_7184.txt",
+    "doc_18630.txt"
+  ]
+}

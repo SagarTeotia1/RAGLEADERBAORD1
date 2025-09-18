@@ -1,0 +1,10 @@
+{
+  "query": "What is the Bologna Process and when was it initiated?",
+  "response": [
+    "doc_5383.txt",
+    "doc_5382.txt",
+    "doc_5640.txt",
+    "doc_5384.txt",
+    "doc_5376.txt"
+  ]
+}

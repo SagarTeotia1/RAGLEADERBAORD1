@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Nike become a struggling shoe company?",
+  "response": [
+    "doc_20203.txt",
+    "doc_20192.txt",
+    "doc_20189.txt",
+    "doc_20198.txt",
+    "doc_20201.txt"
+  ]
+}

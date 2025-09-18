@@ -1,0 +1,10 @@
+{
+  "query": "What organization sponsored a series of opera performances inspired by Edgar Allan Poe’s work?",
+  "response": [
+    "doc_8171.txt",
+    "doc_8166.txt",
+    "doc_8173.txt",
+    "doc_8164.txt",
+    "doc_8177.txt"
+  ]
+}

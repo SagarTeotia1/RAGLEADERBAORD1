@@ -1,0 +1,10 @@
+{
+  "query": "In which film did John Travolta star alongside Olivia Newton-John?",
+  "response": [
+    "doc_11195.txt",
+    "doc_11196.txt",
+    "doc_902.txt",
+    "doc_11145.txt",
+    "doc_20560.txt"
+  ]
+}

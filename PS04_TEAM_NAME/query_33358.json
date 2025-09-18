@@ -1,0 +1,10 @@
+{
+  "query": "Where does the story of *Of Mice and Men* take place, as described in the passage?",
+  "response": [
+    "doc_19429.txt",
+    "doc_19423.txt",
+    "doc_19434.txt",
+    "doc_19430.txt",
+    "doc_19433.txt"
+  ]
+}

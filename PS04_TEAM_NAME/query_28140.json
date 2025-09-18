@@ -1,0 +1,10 @@
+{
+  "query": "What did Porter Wagoner say about the Ozarks compared to Tennessee?",
+  "response": [
+    "doc_16340.txt",
+    "doc_17186.txt",
+    "doc_16341.txt",
+    "doc_1913.txt",
+    "doc_7502.txt"
+  ]
+}

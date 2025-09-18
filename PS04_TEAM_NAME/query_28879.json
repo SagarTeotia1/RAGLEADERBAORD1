@@ -1,0 +1,10 @@
+{
+  "query": "Which hotels did MGM ownership include (besides the MGM Grand)?",
+  "response": [
+    "doc_16833.txt",
+    "doc_16832.txt",
+    "doc_16829.txt",
+    "doc_16835.txt",
+    "doc_16830.txt"
+  ]
+}

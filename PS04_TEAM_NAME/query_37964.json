@@ -1,0 +1,10 @@
+{
+  "query": "What year did the Ming dynasty establish?",
+  "response": [
+    "doc_15834.txt",
+    "doc_15850.txt",
+    "doc_15847.txt",
+    "doc_15848.txt",
+    "doc_15835.txt"
+  ]
+}

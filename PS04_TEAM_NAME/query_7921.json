@@ -1,0 +1,10 @@
+{
+  "query": "When was the Parc National du Banc d’Arguin designated as a wetland of international importance?",
+  "response": [
+    "doc_4601.txt",
+    "doc_6008.txt",
+    "doc_827.txt",
+    "doc_4602.txt",
+    "doc_10822.txt"
+  ]
+}

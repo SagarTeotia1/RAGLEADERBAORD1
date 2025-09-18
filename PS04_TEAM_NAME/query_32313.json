@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, when did Bill Cosby meet Kaya Thompson?",
+  "response": [
+    "doc_18837.txt",
+    "doc_18836.txt",
+    "doc_18843.txt",
+    "doc_18845.txt",
+    "doc_18844.txt"
+  ]
+}

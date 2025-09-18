@@ -1,0 +1,10 @@
+{
+  "query": "Who shared the Best Original Screenplay Oscar with Herman Mankiewicz?",
+  "response": [
+    "doc_4914.txt",
+    "doc_4912.txt",
+    "doc_4924.txt",
+    "doc_4920.txt",
+    "doc_4909.txt"
+  ]
+}

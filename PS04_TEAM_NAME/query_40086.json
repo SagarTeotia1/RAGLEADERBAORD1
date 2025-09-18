@@ -1,0 +1,10 @@
+{
+  "query": "What recognition did Anatole France receive in 1921?",
+  "response": [
+    "doc_16643.txt",
+    "doc_12526.txt",
+    "doc_23468.txt",
+    "doc_10141.txt",
+    "doc_20266.txt"
+  ]
+}

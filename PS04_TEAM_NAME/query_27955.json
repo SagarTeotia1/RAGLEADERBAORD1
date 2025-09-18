@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what does Pope Francis consider to be a risk to the Earth?",
+  "response": [
+    "doc_5985.txt",
+    "doc_16235.txt",
+    "doc_16244.txt",
+    "doc_16243.txt",
+    "doc_16239.txt"
+  ]
+}

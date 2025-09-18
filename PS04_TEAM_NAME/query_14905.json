@@ -1,0 +1,10 @@
+{
+  "query": "According to Elmar Brok, what percentage of EU law does the European Parliament co-legislate?",
+  "response": [
+    "doc_161.txt",
+    "doc_8652.txt",
+    "doc_13359.txt",
+    "doc_17251.txt",
+    "doc_17252.txt"
+  ]
+}

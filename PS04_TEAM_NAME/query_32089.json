@@ -1,0 +1,10 @@
+{
+  "query": "According to the Food and Agriculture Organization document, what role do marginalized crops play in some countries?",
+  "response": [
+    "doc_9278.txt",
+    "doc_7865.txt",
+    "doc_9285.txt",
+    "doc_10802.txt",
+    "doc_10803.txt"
+  ]
+}

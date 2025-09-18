@@ -1,0 +1,10 @@
+{
+  "query": "What is mentioned about the age of trees in one of the Moscow parks described in the passage?",
+  "response": [
+    "doc_8191.txt",
+    "doc_19932.txt",
+    "doc_19931.txt",
+    "doc_8190.txt",
+    "doc_2545.txt"
+  ]
+}

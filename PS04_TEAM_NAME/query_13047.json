@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the amateur ice hockey team based in Pittsburgh, Pennsylvania?",
+  "response": [
+    "doc_7630.txt",
+    "doc_17687.txt",
+    "doc_17689.txt",
+    "doc_17688.txt",
+    "doc_1994.txt"
+  ]
+}

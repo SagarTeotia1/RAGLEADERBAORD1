@@ -1,0 +1,10 @@
+{
+  "query": "What Stephen King novel did Bill, a retired cop, read before watching King films set in Wilmington?",
+  "response": [
+    "doc_3712.txt",
+    "doc_3725.txt",
+    "doc_3711.txt",
+    "doc_3716.txt",
+    "doc_3717.txt"
+  ]
+}

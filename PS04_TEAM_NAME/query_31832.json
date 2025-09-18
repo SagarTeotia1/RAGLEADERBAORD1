@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how many food booths were at Brighton Middle School’s annual carnival?",
+  "response": [
+    "doc_5275.txt",
+    "doc_3514.txt",
+    "doc_18561.txt",
+    "doc_5262.txt",
+    "doc_3501.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the song “Luton Airport” by Cats U.K. released?",
+  "response": [
+    "doc_17720.txt",
+    "doc_15741.txt",
+    "doc_17724.txt",
+    "doc_17723.txt",
+    "doc_17721.txt"
+  ]
+}

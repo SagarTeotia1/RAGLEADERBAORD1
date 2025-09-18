@@ -1,0 +1,10 @@
+{
+  "query": "Which entities are exempt from notification requirements according to Article 88(3) of the Treaty?",
+  "response": [
+    "doc_10800.txt",
+    "doc_7773.txt",
+    "doc_10858.txt",
+    "doc_15503.txt",
+    "doc_10795.txt"
+  ]
+}

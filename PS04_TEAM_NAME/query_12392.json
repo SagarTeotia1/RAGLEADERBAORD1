@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, which groups did the Slavs play a crucial role in balancing the power between?",
+  "response": [
+    "doc_7217.txt",
+    "doc_7205.txt",
+    "doc_7216.txt",
+    "doc_7210.txt",
+    "doc_7209.txt"
+  ]
+}

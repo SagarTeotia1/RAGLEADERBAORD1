@@ -1,0 +1,10 @@
+{
+  "query": "What types of animals live in shrub-lands, temperate grasslands, and the Savannah, according to one of the passages?",
+  "response": [
+    "doc_6631.txt",
+    "doc_23392.txt",
+    "doc_23393.txt",
+    "doc_23394.txt",
+    "doc_864.txt"
+  ]
+}

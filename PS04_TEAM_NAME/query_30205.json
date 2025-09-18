@@ -1,0 +1,10 @@
+{
+  "query": "Besides Iraq, what other region does the passage call for continued financial support for, and what specific goals are associated with that support?",
+  "response": [
+    "doc_17567.txt",
+    "doc_5076.txt",
+    "doc_17566.txt",
+    "doc_15140.txt",
+    "doc_5075.txt"
+  ]
+}

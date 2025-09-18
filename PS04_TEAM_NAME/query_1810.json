@@ -1,0 +1,10 @@
+{
+  "query": "Who hosted the British factual show “I Never Knew That About Britain”?",
+  "response": [
+    "doc_2025.txt",
+    "doc_17118.txt",
+    "doc_16465.txt",
+    "doc_1023.txt",
+    "doc_8468.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What record did Amelia Earhart and Blanche Noyes achieve in 1937?",
+  "response": [
+    "doc_5777.txt",
+    "doc_1330.txt",
+    "doc_1335.txt",
+    "doc_1342.txt",
+    "doc_5784.txt"
+  ]
+}

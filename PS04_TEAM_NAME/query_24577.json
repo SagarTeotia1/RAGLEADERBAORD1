@@ -1,0 +1,10 @@
+{
+  "query": "In what state is Griffiss Air Force Base located?",
+  "response": [
+    "doc_14281.txt",
+    "doc_14280.txt",
+    "doc_22431.txt",
+    "doc_8080.txt",
+    "doc_11306.txt"
+  ]
+}

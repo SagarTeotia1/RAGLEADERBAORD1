@@ -1,0 +1,10 @@
+{
+  "query": "What type of film is *Tout Va Bien* described as?",
+  "response": [
+    "doc_9708.txt",
+    "doc_9709.txt",
+    "doc_21655.txt",
+    "doc_21654.txt",
+    "doc_11144.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who did Gardner's contribution in this field relate to, according to the passage?",
+  "response": [
+    "doc_10826.txt",
+    "doc_10824.txt",
+    "doc_21980.txt",
+    "doc_1827.txt",
+    "doc_10825.txt"
+  ]
+}

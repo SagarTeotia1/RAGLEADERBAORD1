@@ -1,0 +1,10 @@
+{
+  "query": "From what historical origin do today’s political divisions in America stem, as indicated in one of the linked articles?",
+  "response": [
+    "doc_7518.txt",
+    "doc_5931.txt",
+    "doc_20302.txt",
+    "doc_5936.txt",
+    "doc_20305.txt"
+  ]
+}

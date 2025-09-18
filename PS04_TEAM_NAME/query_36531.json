@@ -1,0 +1,10 @@
+{
+  "query": "What words contain the sequence “Cole”?",
+  "response": [
+    "doc_21319.txt",
+    "doc_21331.txt",
+    "doc_21318.txt",
+    "doc_21320.txt",
+    "doc_21321.txt"
+  ]
+}

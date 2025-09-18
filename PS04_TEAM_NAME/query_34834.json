@@ -1,0 +1,10 @@
+{
+  "query": "What activity did the author take time to do while driving from Toledo?",
+  "response": [
+    "doc_18427.txt",
+    "doc_18425.txt",
+    "doc_1645.txt",
+    "doc_18422.txt",
+    "doc_13691.txt"
+  ]
+}

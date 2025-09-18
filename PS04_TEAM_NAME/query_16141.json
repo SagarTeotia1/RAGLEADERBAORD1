@@ -1,0 +1,10 @@
+{
+  "query": "What areas of the Painted Desert National Park are accessible to tribal members?",
+  "response": [
+    "doc_9325.txt",
+    "doc_9332.txt",
+    "doc_9331.txt",
+    "doc_9330.txt",
+    "doc_9327.txt"
+  ]
+}

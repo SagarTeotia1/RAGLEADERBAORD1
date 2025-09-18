@@ -1,0 +1,10 @@
+{
+  "query": "According to the International Encyclopedia of the Social Sciences, what is a current trend in the United States regarding incarceration rates?",
+  "response": [
+    "doc_18927.txt",
+    "doc_10998.txt",
+    "doc_18247.txt",
+    "doc_11001.txt",
+    "doc_10999.txt"
+  ]
+}

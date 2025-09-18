@@ -1,0 +1,10 @@
+{
+  "query": "Which regions are identified as requiring peace and stability efforts by the EU and Russia?",
+  "response": [
+    "doc_16794.txt",
+    "doc_16787.txt",
+    "doc_18360.txt",
+    "doc_23113.txt",
+    "doc_16788.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of work did George Duning do for NBC, alongside Kay Kyser?",
+  "response": [
+    "doc_15906.txt",
+    "doc_15904.txt",
+    "doc_15907.txt",
+    "doc_15902.txt",
+    "doc_15905.txt"
+  ]
+}

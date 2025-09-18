@@ -1,0 +1,10 @@
+{
+  "query": "What financial support has been allocated to Greece for asylum applicants, specifically mentioning the year and amount?",
+  "response": [
+    "doc_17771.txt",
+    "doc_20321.txt",
+    "doc_20320.txt",
+    "doc_16467.txt",
+    "doc_4690.txt"
+  ]
+}

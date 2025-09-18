@@ -1,0 +1,10 @@
+{
+  "query": "Which Belgian city became the capital and seat of government after Brussels became the capital?",
+  "response": [
+    "doc_14623.txt",
+    "doc_14622.txt",
+    "doc_14617.txt",
+    "doc_14621.txt",
+    "doc_14616.txt"
+  ]
+}

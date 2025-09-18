@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the film “Doomsday” directed by Neil Marshall, and where does the film take place?",
+  "response": [
+    "doc_184.txt",
+    "doc_185.txt",
+    "doc_14710.txt",
+    "doc_5739.txt",
+    "doc_17070.txt"
+  ]
+}

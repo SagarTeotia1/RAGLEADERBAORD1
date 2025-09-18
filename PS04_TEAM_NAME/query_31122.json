@@ -1,0 +1,10 @@
+{
+  "query": "Where is the 50-mile stretch of park that crosses the Continental Divide located?",
+  "response": [
+    "doc_18133.txt",
+    "doc_18142.txt",
+    "doc_18134.txt",
+    "doc_18137.txt",
+    "doc_18141.txt"
+  ]
+}

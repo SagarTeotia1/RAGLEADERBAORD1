@@ -1,0 +1,10 @@
+{
+  "query": "What band did C. Z. Bronson join in New York City?",
+  "response": [
+    "doc_21909.txt",
+    "doc_8025.txt",
+    "doc_8020.txt",
+    "doc_9464.txt",
+    "doc_8021.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who is the center fielder for the Cubs, and what is his last name?",
+  "response": [
+    "doc_2360.txt",
+    "doc_2364.txt",
+    "doc_361.txt",
+    "doc_2362.txt",
+    "doc_2363.txt"
+  ]
+}

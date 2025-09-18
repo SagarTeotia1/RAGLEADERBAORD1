@@ -1,0 +1,10 @@
+{
+  "query": "Who is currently coached by Fabrice Santoro?",
+  "response": [
+    "doc_18356.txt",
+    "doc_18355.txt",
+    "doc_15536.txt",
+    "doc_15537.txt",
+    "doc_15538.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of EU companies currently apply for patents on new products?",
+  "response": [
+    "doc_23793.txt",
+    "doc_23976.txt",
+    "doc_23712.txt",
+    "doc_14287.txt",
+    "doc_23713.txt"
+  ]
+}

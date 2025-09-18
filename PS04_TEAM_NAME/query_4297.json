@@ -1,0 +1,10 @@
+{
+  "query": "What type of game involves building a monster park and is available as an Android download?",
+  "response": [
+    "doc_2501.txt",
+    "doc_2496.txt",
+    "doc_2497.txt",
+    "doc_2499.txt",
+    "doc_2500.txt"
+  ]
+}

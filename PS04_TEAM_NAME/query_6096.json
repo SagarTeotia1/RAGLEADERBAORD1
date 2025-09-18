@@ -1,0 +1,10 @@
+{
+  "query": "What type of event did approximately 12,000 Australian fans participate in during 1914?",
+  "response": [
+    "doc_15505.txt",
+    "doc_2695.txt",
+    "doc_2692.txt",
+    "doc_23516.txt",
+    "doc_2693.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which Super Bowl did Chris Griffin play on?",
+  "response": [
+    "doc_6195.txt",
+    "doc_20064.txt",
+    "doc_12994.txt",
+    "doc_20063.txt",
+    "doc_6196.txt"
+  ]
+}

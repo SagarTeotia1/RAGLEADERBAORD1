@@ -1,0 +1,10 @@
+{
+  "query": "What specific UN resolutions are mentioned regarding the responsibility to protect populations?",
+  "response": [
+    "doc_23113.txt",
+    "doc_4666.txt",
+    "doc_23108.txt",
+    "doc_14581.txt",
+    "doc_23123.txt"
+  ]
+}

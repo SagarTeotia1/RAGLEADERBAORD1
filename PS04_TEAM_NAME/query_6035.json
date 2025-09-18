@@ -1,0 +1,10 @@
+{
+  "query": "What novel did Francis Ford Coppola adapt to create the film *The Outsiders*?",
+  "response": [
+    "doc_3518.txt",
+    "doc_3522.txt",
+    "doc_3519.txt",
+    "doc_3520.txt",
+    "doc_3521.txt"
+  ]
+}

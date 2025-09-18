@@ -1,0 +1,10 @@
+{
+  "query": "Where was Janis Joplin born?",
+  "response": [
+    "doc_1128.txt",
+    "doc_8019.txt",
+    "doc_1129.txt",
+    "doc_8012.txt",
+    "doc_8011.txt"
+  ]
+}

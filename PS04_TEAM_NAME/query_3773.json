@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Mexican musical film *Ya nunca más* released, and who starred in it?",
+  "response": [
+    "doc_22630.txt",
+    "doc_22622.txt",
+    "doc_22785.txt",
+    "doc_22628.txt",
+    "doc_8896.txt"
+  ]
+}

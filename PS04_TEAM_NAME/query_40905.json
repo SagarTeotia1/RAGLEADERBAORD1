@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the article published in Fortune regarding President Obama’s views on climate change?",
+  "response": [
+    "doc_9298.txt",
+    "doc_16241.txt",
+    "doc_2750.txt",
+    "doc_2751.txt",
+    "doc_19489.txt"
+  ]
+}

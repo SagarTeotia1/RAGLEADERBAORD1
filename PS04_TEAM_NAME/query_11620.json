@@ -1,0 +1,10 @@
+{
+  "query": "What procedure did the European Parliament utilize regarding the Commission proposal?",
+  "response": [
+    "doc_19662.txt",
+    "doc_16744.txt",
+    "doc_12330.txt",
+    "doc_18908.txt",
+    "doc_3243.txt"
+  ]
+}

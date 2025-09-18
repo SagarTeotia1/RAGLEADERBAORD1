@@ -1,0 +1,10 @@
+{
+  "query": "What type of storm caused significant damage in China during September 2016?",
+  "response": [
+    "doc_12602.txt",
+    "doc_12611.txt",
+    "doc_12608.txt",
+    "doc_2588.txt",
+    "doc_12689.txt"
+  ]
+}

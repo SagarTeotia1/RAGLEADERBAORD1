@@ -1,0 +1,10 @@
+{
+  "query": "What was the USDA scientist muzzled because of?",
+  "response": [
+    "doc_18812.txt",
+    "doc_926.txt",
+    "doc_931.txt",
+    "doc_927.txt",
+    "doc_930.txt"
+  ]
+}

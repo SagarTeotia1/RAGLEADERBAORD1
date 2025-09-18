@@ -1,0 +1,10 @@
+{
+  "query": "What was the Boston Tea Party a protest against?",
+  "response": [
+    "doc_11209.txt",
+    "doc_11214.txt",
+    "doc_11207.txt",
+    "doc_11206.txt",
+    "doc_11210.txt"
+  ]
+}

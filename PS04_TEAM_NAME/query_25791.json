@@ -1,0 +1,10 @@
+{
+  "query": "Which author wrote *A Wizard of Earthsea*?",
+  "response": [
+    "doc_14989.txt",
+    "doc_14975.txt",
+    "doc_14978.txt",
+    "doc_14976.txt",
+    "doc_14979.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Marie Duplessis’s profession?",
+  "response": [
+    "doc_7882.txt",
+    "doc_20266.txt",
+    "doc_16324.txt",
+    "doc_19915.txt",
+    "doc_8367.txt"
+  ]
+}

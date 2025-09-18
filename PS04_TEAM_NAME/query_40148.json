@@ -1,0 +1,10 @@
+{
+  "query": "What geographical feature surrounds Farndale, contributing to its description as having “some of the wildest moorland in England”?",
+  "response": [
+    "doc_21028.txt",
+    "doc_21029.txt",
+    "doc_12641.txt",
+    "doc_23504.txt",
+    "doc_8429.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of event is the “Tomorrow Never Dies - Queen of the Night Bond-Inspired NYE Gala”?",
+  "response": [
+    "doc_17070.txt",
+    "doc_17069.txt",
+    "doc_17074.txt",
+    "doc_17075.txt",
+    "doc_17068.txt"
+  ]
+}

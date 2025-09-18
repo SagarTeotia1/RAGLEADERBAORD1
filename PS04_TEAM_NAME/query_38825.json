@@ -1,0 +1,10 @@
+{
+  "query": "Where do shrimp boats dock in New Orleans, according to one of the linked articles?",
+  "response": [
+    "doc_22739.txt",
+    "doc_21162.txt",
+    "doc_21161.txt",
+    "doc_22736.txt",
+    "doc_21163.txt"
+  ]
+}

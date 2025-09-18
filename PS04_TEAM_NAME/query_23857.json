@@ -1,0 +1,10 @@
+{
+  "query": "What is Henry Ford seeking to implement?",
+  "response": [
+    "doc_16107.txt",
+    "doc_13840.txt",
+    "doc_14279.txt",
+    "doc_14262.txt",
+    "doc_13843.txt"
+  ]
+}

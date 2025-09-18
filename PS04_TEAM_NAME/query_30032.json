@@ -1,0 +1,10 @@
+{
+  "query": "What is a common preparation required for a pelvic MRI scan, as described in one of the links?",
+  "response": [
+    "doc_17462.txt",
+    "doc_17457.txt",
+    "doc_17452.txt",
+    "doc_17458.txt",
+    "doc_17459.txt"
+  ]
+}

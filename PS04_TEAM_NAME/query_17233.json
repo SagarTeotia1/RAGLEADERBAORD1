@@ -1,0 +1,10 @@
+{
+  "query": "Who played the Pirate King in the production of *The Pirates of Penzance*?",
+  "response": [
+    "doc_9966.txt",
+    "doc_9965.txt",
+    "doc_9975.txt",
+    "doc_9970.txt",
+    "doc_9976.txt"
+  ]
+}

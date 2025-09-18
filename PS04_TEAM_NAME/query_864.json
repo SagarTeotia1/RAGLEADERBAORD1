@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what is Lana Lang’s relationship to Clark Kent?",
+  "response": [
+    "doc_493.txt",
+    "doc_500.txt",
+    "doc_494.txt",
+    "doc_497.txt",
+    "doc_498.txt"
+  ]
+}

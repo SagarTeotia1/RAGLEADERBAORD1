@@ -1,0 +1,10 @@
+{
+  "query": "What specific agreement is referenced in relation to the implementation of the Regulation outlined in Recital 8?",
+  "response": [
+    "doc_20812.txt",
+    "doc_20811.txt",
+    "doc_20775.txt",
+    "doc_20814.txt",
+    "doc_20825.txt"
+  ]
+}

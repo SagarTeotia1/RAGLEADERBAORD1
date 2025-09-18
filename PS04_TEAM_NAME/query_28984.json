@@ -1,0 +1,10 @@
+{
+  "query": "What is Roz Doyle’s role in relation to Frasier’s show?",
+  "response": [
+    "doc_16900.txt",
+    "doc_16903.txt",
+    "doc_16899.txt",
+    "doc_16898.txt",
+    "doc_16897.txt"
+  ]
+}

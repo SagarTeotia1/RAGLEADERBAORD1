@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what type of cipher was used by British forces in the Crimea, and how was it applied?",
+  "response": [
+    "doc_18793.txt",
+    "doc_18794.txt",
+    "doc_18792.txt",
+    "doc_18796.txt",
+    "doc_18791.txt"
+  ]
+}

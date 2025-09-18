@@ -1,0 +1,10 @@
+{
+  "query": "In what year was TRIUMF’s cyclotron recognized as an IEEE Milestone?",
+  "response": [
+    "doc_16592.txt",
+    "doc_8700.txt",
+    "doc_8703.txt",
+    "doc_22608.txt",
+    "doc_12813.txt"
+  ]
+}

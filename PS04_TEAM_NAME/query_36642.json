@@ -1,0 +1,10 @@
+{
+  "query": "Which films are listed as part of Frank Capra’s directing credits?",
+  "response": [
+    "doc_21387.txt",
+    "doc_21386.txt",
+    "doc_21385.txt",
+    "doc_21388.txt",
+    "doc_21394.txt"
+  ]
+}

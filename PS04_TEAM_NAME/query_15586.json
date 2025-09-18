@@ -1,0 +1,10 @@
+{
+  "query": "In what state is Clarkson University’s main campus located?",
+  "response": [
+    "doc_134.txt",
+    "doc_9024.txt",
+    "doc_22431.txt",
+    "doc_11305.txt",
+    "doc_10309.txt"
+  ]
+}

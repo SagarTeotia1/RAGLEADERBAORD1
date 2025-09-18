@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of the “police action” in Korea, as described in the American RadioWorks report?",
+  "response": [
+    "doc_16200.txt",
+    "doc_18396.txt",
+    "doc_16207.txt",
+    "doc_18394.txt",
+    "doc_18391.txt"
+  ]
+}

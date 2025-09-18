@@ -1,0 +1,10 @@
+{
+  "query": "What stage names was Lola Montez known by?",
+  "response": [
+    "doc_9474.txt",
+    "doc_9476.txt",
+    "doc_744.txt",
+    "doc_9475.txt",
+    "doc_9485.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the date of the REGI meeting where these documents were voted on?",
+  "response": [
+    "doc_13723.txt",
+    "doc_10900.txt",
+    "doc_1507.txt",
+    "doc_19135.txt",
+    "doc_8718.txt"
+  ]
+}

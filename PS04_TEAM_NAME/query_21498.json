@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what does the Latin word \"et\" mean?",
+  "response": [
+    "doc_12394.txt",
+    "doc_15889.txt",
+    "doc_18198.txt",
+    "doc_15888.txt",
+    "doc_15886.txt"
+  ]
+}

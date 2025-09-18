@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, how much revenue did taxes on pulque provide to the Spanish Crown?",
+  "response": [
+    "doc_10212.txt",
+    "doc_10211.txt",
+    "doc_10223.txt",
+    "doc_10214.txt",
+    "doc_10220.txt"
+  ]
+}

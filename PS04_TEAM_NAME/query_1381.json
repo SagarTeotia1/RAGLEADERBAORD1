@@ -1,0 +1,10 @@
+{
+  "query": "According to Wiktionary, what mythological event led to the name “Phyllis”?",
+  "response": [
+    "doc_775.txt",
+    "doc_778.txt",
+    "doc_10870.txt",
+    "doc_10881.txt",
+    "doc_10878.txt"
+  ]
+}

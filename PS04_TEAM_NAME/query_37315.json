@@ -1,0 +1,10 @@
+{
+  "query": "According to the United Nations, what is the status of LGBT rights in Malta?",
+  "response": [
+    "doc_14364.txt",
+    "doc_21150.txt",
+    "doc_23220.txt",
+    "doc_3091.txt",
+    "doc_2473.txt"
+  ]
+}

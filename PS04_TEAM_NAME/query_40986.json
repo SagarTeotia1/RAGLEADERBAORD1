@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary use of corn grown in Nebraska?",
+  "response": [
+    "doc_23980.txt",
+    "doc_9288.txt",
+    "doc_23979.txt",
+    "doc_23983.txt",
+    "doc_23985.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which Hall of Famers were selected by the Pittsburgh Steelers in 1969?",
+  "response": [
+    "doc_12999.txt",
+    "doc_12994.txt",
+    "doc_12991.txt",
+    "doc_12990.txt",
+    "doc_12995.txt"
+  ]
+}

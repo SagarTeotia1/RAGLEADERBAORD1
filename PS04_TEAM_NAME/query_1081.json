@@ -1,0 +1,10 @@
+{
+  "query": "On what date did Yuri Gagarin become the first human in space?",
+  "response": [
+    "doc_600.txt",
+    "doc_604.txt",
+    "doc_607.txt",
+    "doc_608.txt",
+    "doc_605.txt"
+  ]
+}

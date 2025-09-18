@@ -1,0 +1,10 @@
+{
+  "query": "In 1987, what song reached No. 6 on the Billboard pop charts, featuring Vonda Shepard?",
+  "response": [
+    "doc_18968.txt",
+    "doc_18966.txt",
+    "doc_18969.txt",
+    "doc_18970.txt",
+    "doc_18967.txt"
+  ]
+}

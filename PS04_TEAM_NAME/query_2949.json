@@ -1,0 +1,10 @@
+{
+  "query": "In what decade did *Vriesea splendens* first become available in Europe?",
+  "response": [
+    "doc_18711.txt",
+    "doc_8219.txt",
+    "doc_18706.txt",
+    "doc_18705.txt",
+    "doc_18707.txt"
+  ]
+}

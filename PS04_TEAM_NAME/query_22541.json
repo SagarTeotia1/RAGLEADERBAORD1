@@ -1,0 +1,10 @@
+{
+  "query": "Which river does Constitution Island lie in?",
+  "response": [
+    "doc_12986.txt",
+    "doc_12981.txt",
+    "doc_12979.txt",
+    "doc_12978.txt",
+    "doc_12984.txt"
+  ]
+}

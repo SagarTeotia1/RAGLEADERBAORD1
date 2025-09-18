@@ -1,0 +1,10 @@
+{
+  "query": "According to the document, what was the Detroit Titans’ performance in field goal percentage in the 2012-13 season?",
+  "response": [
+    "doc_8631.txt",
+    "doc_6831.txt",
+    "doc_8630.txt",
+    "doc_6725.txt",
+    "doc_8628.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the distance from the Strait of Gibraltar to port La Valletta, Malta?",
+  "response": [
+    "doc_14194.txt",
+    "doc_14198.txt",
+    "doc_14193.txt",
+    "doc_14200.txt",
+    "doc_14207.txt"
+  ]
+}

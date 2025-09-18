@@ -1,0 +1,10 @@
+{
+  "query": "When were the findings of the US military investigation communicated to the press?",
+  "response": [
+    "doc_6483.txt",
+    "doc_21650.txt",
+    "doc_2977.txt",
+    "doc_18394.txt",
+    "doc_18399.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was in charge of the United States for forty-four days after President Reagan was shot?",
+  "response": [
+    "doc_20671.txt",
+    "doc_20676.txt",
+    "doc_20674.txt",
+    "doc_20675.txt",
+    "doc_20682.txt"
+  ]
+}

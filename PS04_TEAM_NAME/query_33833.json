@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was Clint Eastwood playing in the film *Dirty Harry*?",
+  "response": [
+    "doc_19687.txt",
+    "doc_19693.txt",
+    "doc_19691.txt",
+    "doc_19686.txt",
+    "doc_19694.txt"
+  ]
+}

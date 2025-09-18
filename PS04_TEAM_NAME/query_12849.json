@@ -1,0 +1,10 @@
+{
+  "query": "What is the Arcada Theatre’s location?",
+  "response": [
+    "doc_12167.txt",
+    "doc_4821.txt",
+    "doc_17102.txt",
+    "doc_18216.txt",
+    "doc_6880.txt"
+  ]
+}

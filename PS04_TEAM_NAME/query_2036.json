@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Gaspar Karolyi’s Hungarian translation of the Bible first published?",
+  "response": [
+    "doc_1226.txt",
+    "doc_1225.txt",
+    "doc_1224.txt",
+    "doc_1228.txt",
+    "doc_1227.txt"
+  ]
+}

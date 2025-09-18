@@ -1,0 +1,10 @@
+{
+  "query": "What specific regulations apply to development aid granted by the European Commission itself?",
+  "response": [
+    "doc_19723.txt",
+    "doc_5190.txt",
+    "doc_9028.txt",
+    "doc_19724.txt",
+    "doc_4811.txt"
+  ]
+}

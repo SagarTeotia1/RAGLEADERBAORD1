@@ -1,0 +1,10 @@
+{
+  "query": "How many ballots were needed to elect a new Speaker of the House after the initial round of voting?",
+  "response": [
+    "doc_5966.txt",
+    "doc_5982.txt",
+    "doc_5968.txt",
+    "doc_5973.txt",
+    "doc_5976.txt"
+  ]
+}

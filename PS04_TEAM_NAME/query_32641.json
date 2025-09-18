@@ -1,0 +1,10 @@
+{
+  "query": "What did Bing Crosby give to his friend?",
+  "response": [
+    "doc_12271.txt",
+    "doc_15906.txt",
+    "doc_17794.txt",
+    "doc_18859.txt",
+    "doc_17788.txt"
+  ]
+}

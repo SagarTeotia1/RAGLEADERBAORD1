@@ -1,0 +1,10 @@
+{
+  "query": "According to Bruce Willis’s memoir, who is he married to?",
+  "response": [
+    "doc_3258.txt",
+    "doc_3259.txt",
+    "doc_3263.txt",
+    "doc_3261.txt",
+    "doc_3260.txt"
+  ]
+}

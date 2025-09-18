@@ -1,0 +1,10 @@
+{
+  "query": "What two reports did Parliament request the Romanian government to publish, and what were they concerning?",
+  "response": [
+    "doc_3588.txt",
+    "doc_4659.txt",
+    "doc_3587.txt",
+    "doc_3589.txt",
+    "doc_4660.txt"
+  ]
+}

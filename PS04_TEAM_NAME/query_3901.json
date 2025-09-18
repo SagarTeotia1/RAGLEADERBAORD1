@@ -1,0 +1,10 @@
+{
+  "query": "Who did Marco Polo travel with to China, and what was their initial purpose for traveling eastward?",
+  "response": [
+    "doc_2300.txt",
+    "doc_2308.txt",
+    "doc_2298.txt",
+    "doc_2297.txt",
+    "doc_2299.txt"
+  ]
+}

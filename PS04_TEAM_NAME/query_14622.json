@@ -1,0 +1,10 @@
+{
+  "query": "Where do Batman and Robin clash with the Sheriff of Nottingham?",
+  "response": [
+    "doc_8453.txt",
+    "doc_8454.txt",
+    "doc_8452.txt",
+    "doc_8456.txt",
+    "doc_8459.txt"
+  ]
+}

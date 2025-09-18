@@ -1,0 +1,10 @@
+{
+  "query": "What is the prize money awarded in the Call of Duty World League?",
+  "response": [
+    "doc_24195.txt",
+    "doc_1871.txt",
+    "doc_1863.txt",
+    "doc_1862.txt",
+    "doc_1864.txt"
+  ]
+}

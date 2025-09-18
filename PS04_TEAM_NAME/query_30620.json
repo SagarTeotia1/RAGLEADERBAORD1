@@ -1,0 +1,10 @@
+{
+  "query": "Does the Commission believe that recycling contributes to greenhouse gas emissions?",
+  "response": [
+    "doc_17804.txt",
+    "doc_8065.txt",
+    "doc_8768.txt",
+    "doc_19508.txt",
+    "doc_8451.txt"
+  ]
+}

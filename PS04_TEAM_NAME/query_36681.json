@@ -1,0 +1,10 @@
+{
+  "query": "What type of dwelling is described as charming in Macau?",
+  "response": [
+    "doc_2623.txt",
+    "doc_18125.txt",
+    "doc_15848.txt",
+    "doc_1050.txt",
+    "doc_15838.txt"
+  ]
+}

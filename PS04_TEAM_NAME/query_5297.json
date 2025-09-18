@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the vote regarding the resolution on Afghanistan in January 2003?",
+  "response": [
+    "doc_3081.txt",
+    "doc_3080.txt",
+    "doc_3082.txt",
+    "doc_3085.txt",
+    "doc_9171.txt"
+  ]
+}

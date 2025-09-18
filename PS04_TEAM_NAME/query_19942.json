@@ -1,0 +1,10 @@
+{
+  "query": "What weapons are Sikhs described as using, according to the passage?",
+  "response": [
+    "doc_11502.txt",
+    "doc_12962.txt",
+    "doc_12966.txt",
+    "doc_12964.txt",
+    "doc_24086.txt"
+  ]
+}

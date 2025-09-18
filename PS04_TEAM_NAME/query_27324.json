@@ -1,0 +1,10 @@
+{
+  "query": "What is the origin of the word “Christ”?",
+  "response": [
+    "doc_12128.txt",
+    "doc_12129.txt",
+    "doc_12132.txt",
+    "doc_12141.txt",
+    "doc_12136.txt"
+  ]
+}

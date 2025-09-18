@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Sandy Martin elected as the Member of Parliament for Ipswich?",
+  "response": [
+    "doc_9772.txt",
+    "doc_4773.txt",
+    "doc_1926.txt",
+    "doc_4772.txt",
+    "doc_1774.txt"
+  ]
+}

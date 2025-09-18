@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Hornnes Church built, and by whom were the plans for its construction?",
+  "response": [
+    "doc_3616.txt",
+    "doc_3624.txt",
+    "doc_21501.txt",
+    "doc_3613.txt",
+    "doc_21503.txt"
+  ]
+}

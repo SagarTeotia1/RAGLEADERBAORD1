@@ -1,0 +1,10 @@
+{
+  "query": "Who succeeded Mike Cavan as the head football coach at SMU, and what was his tenure with the team?",
+  "response": [
+    "doc_75.txt",
+    "doc_24240.txt",
+    "doc_20067.txt",
+    "doc_2011.txt",
+    "doc_14819.txt"
+  ]
+}

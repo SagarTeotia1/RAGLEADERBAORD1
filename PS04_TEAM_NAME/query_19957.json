@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Ami’s hip in the provided text?",
+  "response": [
+    "doc_15274.txt",
+    "doc_15269.txt",
+    "doc_15265.txt",
+    "doc_15273.txt",
+    "doc_15268.txt"
+  ]
+}

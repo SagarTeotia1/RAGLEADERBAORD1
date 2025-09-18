@@ -1,0 +1,10 @@
+{
+  "query": "What specific piece by Chopin, featuring a \"Grand rondeau de concert,\" is mentioned, and what is its opus number?",
+  "response": [
+    "doc_21522.txt",
+    "doc_21524.txt",
+    "doc_21523.txt",
+    "doc_21527.txt",
+    "doc_21521.txt"
+  ]
+}

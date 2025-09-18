@@ -1,0 +1,10 @@
+{
+  "query": "What type of establishment is described as “Cheers”?",
+  "response": [
+    "doc_9396.txt",
+    "doc_9382.txt",
+    "doc_21566.txt",
+    "doc_9384.txt",
+    "doc_9222.txt"
+  ]
+}

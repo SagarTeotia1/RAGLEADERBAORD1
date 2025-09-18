@@ -1,0 +1,10 @@
+{
+  "query": "According to Article 9, what types of sanctions can be applied in addition to custodial sentences for offenses related to racism and xenophobia?",
+  "response": [
+    "doc_21014.txt",
+    "doc_21005.txt",
+    "doc_21003.txt",
+    "doc_21021.txt",
+    "doc_21022.txt"
+  ]
+}

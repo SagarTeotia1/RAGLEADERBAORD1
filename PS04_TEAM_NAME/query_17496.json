@@ -1,0 +1,10 @@
+{
+  "query": "What is the capital city of Morocco, and where is the headquarters of ADM located?",
+  "response": [
+    "doc_10129.txt",
+    "doc_10132.txt",
+    "doc_10134.txt",
+    "doc_2026.txt",
+    "doc_10127.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was H.P. Hunnicutt Field built?",
+  "response": [
+    "doc_2413.txt",
+    "doc_11260.txt",
+    "doc_15808.txt",
+    "doc_11261.txt",
+    "doc_15812.txt"
+  ]
+}

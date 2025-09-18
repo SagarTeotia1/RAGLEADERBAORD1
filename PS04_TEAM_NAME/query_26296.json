@@ -1,0 +1,10 @@
+{
+  "query": "How many buildings does the Commission occupy in Luxembourg?",
+  "response": [
+    "doc_15281.txt",
+    "doc_3806.txt",
+    "doc_11858.txt",
+    "doc_9276.txt",
+    "doc_22214.txt"
+  ]
+}

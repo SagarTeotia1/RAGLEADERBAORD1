@@ -1,0 +1,10 @@
+{
+  "query": "What event prompted the European Parliament to vote on 22 July 2004?",
+  "response": [
+    "doc_6425.txt",
+    "doc_8324.txt",
+    "doc_5647.txt",
+    "doc_15131.txt",
+    "doc_10308.txt"
+  ]
+}

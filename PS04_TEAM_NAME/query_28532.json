@@ -1,0 +1,10 @@
+{
+  "query": "What year was Bartow, Florida founded?",
+  "response": [
+    "doc_19367.txt",
+    "doc_19374.txt",
+    "doc_13605.txt",
+    "doc_13608.txt",
+    "doc_13604.txt"
+  ]
+}

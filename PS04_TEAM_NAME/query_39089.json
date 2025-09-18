@@ -1,0 +1,10 @@
+{
+  "query": "What specific EU directives, beyond the Audiovisual Media Services Directive, address the regulation of electronic communications networks and services?",
+  "response": [
+    "doc_14814.txt",
+    "doc_23887.txt",
+    "doc_3701.txt",
+    "doc_3702.txt",
+    "doc_5622.txt"
+  ]
+}

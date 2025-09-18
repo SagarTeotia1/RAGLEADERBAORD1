@@ -1,0 +1,10 @@
+{
+  "query": "Who was Pierce Butler related to?",
+  "response": [
+    "doc_754.txt",
+    "doc_762.txt",
+    "doc_756.txt",
+    "doc_749.txt",
+    "doc_750.txt"
+  ]
+}

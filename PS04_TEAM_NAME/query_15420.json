@@ -1,0 +1,10 @@
+{
+  "query": "What ingredients are mentioned as appearing in old Louisiana recipes besides meat?",
+  "response": [
+    "doc_7080.txt",
+    "doc_7081.txt",
+    "doc_4889.txt",
+    "doc_8913.txt",
+    "doc_8921.txt"
+  ]
+}

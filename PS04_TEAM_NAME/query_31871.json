@@ -1,0 +1,10 @@
+{
+  "query": "What is Lisa Miller’s primary area of research and what institution did she found?",
+  "response": [
+    "doc_8995.txt",
+    "doc_11697.txt",
+    "doc_4803.txt",
+    "doc_19201.txt",
+    "doc_19865.txt"
+  ]
+}

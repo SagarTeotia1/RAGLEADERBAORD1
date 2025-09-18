@@ -1,0 +1,10 @@
+{
+  "query": "According to Wikipedia, what type of fiction features a post-apocalyptic setting in *The Last of Us*?",
+  "response": [
+    "doc_3723.txt",
+    "doc_14265.txt",
+    "doc_14986.txt",
+    "doc_14266.txt",
+    "doc_3713.txt"
+  ]
+}

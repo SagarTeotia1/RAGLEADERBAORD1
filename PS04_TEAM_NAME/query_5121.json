@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of the donation the UW received from the Gates Foundation?",
+  "response": [
+    "doc_10735.txt",
+    "doc_13861.txt",
+    "doc_2992.txt",
+    "doc_5359.txt",
+    "doc_14767.txt"
+  ]
+}

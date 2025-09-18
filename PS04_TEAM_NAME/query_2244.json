@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of Wiley Post’s aircraft?",
+  "response": [
+    "doc_1326.txt",
+    "doc_1325.txt",
+    "doc_1327.txt",
+    "doc_1334.txt",
+    "doc_1338.txt"
+  ]
+}

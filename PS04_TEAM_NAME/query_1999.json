@@ -1,0 +1,10 @@
+{
+  "query": "According to legend, who was born in 563 B.C.?",
+  "response": [
+    "doc_1193.txt",
+    "doc_1192.txt",
+    "doc_1203.txt",
+    "doc_515.txt",
+    "doc_6048.txt"
+  ]
+}

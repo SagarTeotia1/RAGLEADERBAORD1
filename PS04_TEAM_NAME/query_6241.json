@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is the current rent paid by the Cricket Club to Sevenoaks Town Council?",
+  "response": [
+    "doc_22213.txt",
+    "doc_22207.txt",
+    "doc_22212.txt",
+    "doc_22199.txt",
+    "doc_22218.txt"
+  ]
+}

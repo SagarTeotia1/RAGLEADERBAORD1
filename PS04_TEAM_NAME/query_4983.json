@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what denominations of coins were circulated in Dahlonega, Georgia, between 1838 and 1861?",
+  "response": [
+    "doc_24219.txt",
+    "doc_2930.txt",
+    "doc_2906.txt",
+    "doc_2907.txt",
+    "doc_24217.txt"
+  ]
+}

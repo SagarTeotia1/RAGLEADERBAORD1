@@ -1,0 +1,10 @@
+{
+  "query": "What year was “Someone” released by RCA Records as a promotional single?",
+  "response": [
+    "doc_6390.txt",
+    "doc_6380.txt",
+    "doc_6382.txt",
+    "doc_18968.txt",
+    "doc_20559.txt"
+  ]
+}

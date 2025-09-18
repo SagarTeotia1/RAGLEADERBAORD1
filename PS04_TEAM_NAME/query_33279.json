@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what event led to the establishment of a new Army fort in Indianapolis?",
+  "response": [
+    "doc_19368.txt",
+    "doc_4015.txt",
+    "doc_206.txt",
+    "doc_4019.txt",
+    "doc_16060.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many studio albums did Sheena Easton release during her career, according to the provided sources?",
+  "response": [
+    "doc_6384.txt",
+    "doc_6380.txt",
+    "doc_6392.txt",
+    "doc_6381.txt",
+    "doc_6383.txt"
+  ]
+}

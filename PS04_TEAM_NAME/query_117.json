@@ -1,0 +1,10 @@
+{
+  "query": "What role did Alexander Hamilton play in Washington’s cabinet?",
+  "response": [
+    "doc_40.txt",
+    "doc_41.txt",
+    "doc_42.txt",
+    "doc_53.txt",
+    "doc_44.txt"
+  ]
+}

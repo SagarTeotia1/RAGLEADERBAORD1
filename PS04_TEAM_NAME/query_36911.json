@@ -1,0 +1,10 @@
+{
+  "query": "What is the largest New World monkey called?",
+  "response": [
+    "doc_21585.txt",
+    "doc_21581.txt",
+    "doc_21584.txt",
+    "doc_21586.txt",
+    "doc_21590.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Name three actors mentioned in the text who appeared in films alongside David Letterman.",
+  "response": [
+    "doc_21483.txt",
+    "doc_21488.txt",
+    "doc_15853.txt",
+    "doc_21484.txt",
+    "doc_19029.txt"
+  ]
+}

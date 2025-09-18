@@ -1,0 +1,10 @@
+{
+  "query": "What roles did Bea Arthur portray on the 1970s sitcoms *All in the Family* and *Maude*?",
+  "response": [
+    "doc_4643.txt",
+    "doc_4650.txt",
+    "doc_4641.txt",
+    "doc_4646.txt",
+    "doc_4642.txt"
+  ]
+}

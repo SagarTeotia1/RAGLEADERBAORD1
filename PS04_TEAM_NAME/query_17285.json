@@ -1,0 +1,10 @@
+{
+  "query": "What did Bill Murray’s character say in Caddyshack about beating someone?",
+  "response": [
+    "doc_10013.txt",
+    "doc_10014.txt",
+    "doc_10015.txt",
+    "doc_10018.txt",
+    "doc_10012.txt"
+  ]
+}

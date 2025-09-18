@@ -1,0 +1,10 @@
+{
+  "query": "What television series did Mr. Gowdy host from the 1960s?",
+  "response": [
+    "doc_4026.txt",
+    "doc_12270.txt",
+    "doc_4024.txt",
+    "doc_12271.txt",
+    "doc_10363.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the local music scene involved in by the band members of Bear Hands before forming the band?",
+  "response": [
+    "doc_16526.txt",
+    "doc_20898.txt",
+    "doc_15318.txt",
+    "doc_15321.txt",
+    "doc_20896.txt"
+  ]
+}

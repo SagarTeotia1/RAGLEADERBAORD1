@@ -1,0 +1,10 @@
+{
+  "query": "What musical composition is the film “Wild Man Blues” named after?",
+  "response": [
+    "doc_8713.txt",
+    "doc_8714.txt",
+    "doc_8709.txt",
+    "doc_8715.txt",
+    "doc_8712.txt"
+  ]
+}

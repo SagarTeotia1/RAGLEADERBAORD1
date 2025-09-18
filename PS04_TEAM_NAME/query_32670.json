@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many people are reportedly detained in Burma for protesting over the constitutional referendum?",
+  "response": [
+    "doc_19042.txt",
+    "doc_2372.txt",
+    "doc_15165.txt",
+    "doc_19041.txt",
+    "doc_3601.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the population of the Binghamton metropolitan area according to the 2010 census?",
+  "response": [
+    "doc_11306.txt",
+    "doc_11304.txt",
+    "doc_11303.txt",
+    "doc_22431.txt",
+    "doc_22424.txt"
+  ]
+}

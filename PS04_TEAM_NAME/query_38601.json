@@ -1,0 +1,10 @@
+{
+  "query": "How many Super Bowls did the “Purple People Eaters” lead the Vikings to win?",
+  "response": [
+    "doc_22634.txt",
+    "doc_22633.txt",
+    "doc_22642.txt",
+    "doc_22632.txt",
+    "doc_22641.txt"
+  ]
+}

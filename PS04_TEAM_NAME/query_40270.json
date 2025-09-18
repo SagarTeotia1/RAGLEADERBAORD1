@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Bruce Dern’s character’s mother in the film?",
+  "response": [
+    "doc_23570.txt",
+    "doc_23569.txt",
+    "doc_23559.txt",
+    "doc_23561.txt",
+    "doc_22753.txt"
+  ]
+}

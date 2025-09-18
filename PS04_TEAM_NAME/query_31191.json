@@ -1,0 +1,10 @@
+{
+  "query": "What event was broadcast from a passenger ship in the United States?",
+  "response": [
+    "doc_18157.txt",
+    "doc_4026.txt",
+    "doc_618.txt",
+    "doc_9970.txt",
+    "doc_4027.txt"
+  ]
+}

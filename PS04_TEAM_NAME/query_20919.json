@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the television series “Skyhigh” originally air?",
+  "response": [
+    "doc_12054.txt",
+    "doc_12053.txt",
+    "doc_21370.txt",
+    "doc_21371.txt",
+    "doc_21372.txt"
+  ]
+}

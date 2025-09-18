@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of Alexander Key’s last book?",
+  "response": [
+    "doc_3924.txt",
+    "doc_15829.txt",
+    "doc_15831.txt",
+    "doc_14270.txt",
+    "doc_15830.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What geographical feature defines Glacier National Park’s location?",
+  "response": [
+    "doc_18142.txt",
+    "doc_18133.txt",
+    "doc_18134.txt",
+    "doc_18131.txt",
+    "doc_18141.txt"
+  ]
+}

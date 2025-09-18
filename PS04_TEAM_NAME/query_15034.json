@@ -1,0 +1,10 @@
+{
+  "query": "Who typically stars in Woody Allen’s films?",
+  "response": [
+    "doc_8711.txt",
+    "doc_8712.txt",
+    "doc_8715.txt",
+    "doc_8713.txt",
+    "doc_8709.txt"
+  ]
+}

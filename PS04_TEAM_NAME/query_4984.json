@@ -1,0 +1,10 @@
+{
+  "query": "What changes were being considered for U.S. currency denominations, as suggested by the Treasury in 2016?",
+  "response": [
+    "doc_2905.txt",
+    "doc_2946.txt",
+    "doc_5914.txt",
+    "doc_5925.txt",
+    "doc_2931.txt"
+  ]
+}

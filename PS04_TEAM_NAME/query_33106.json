@@ -1,0 +1,10 @@
+{
+  "query": "What was the nickname of Elmer Pratt?",
+  "response": [
+    "doc_19260.txt",
+    "doc_19261.txt",
+    "doc_19265.txt",
+    "doc_19266.txt",
+    "doc_19262.txt"
+  ]
+}

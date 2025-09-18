@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was a key element in Saul’s selection as king?",
+  "response": [
+    "doc_1243.txt",
+    "doc_1246.txt",
+    "doc_1247.txt",
+    "doc_1253.txt",
+    "doc_1240.txt"
+  ]
+}

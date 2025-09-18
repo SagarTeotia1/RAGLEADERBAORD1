@@ -1,0 +1,10 @@
+{
+  "query": "What characteristic does the passage state is absent throughout the novel *The Painted Bird*?",
+  "response": [
+    "doc_6672.txt",
+    "doc_6673.txt",
+    "doc_6680.txt",
+    "doc_6674.txt",
+    "doc_6671.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the area surrounding the Stanford Artificial Intelligence Laboratory reserved for?",
+  "response": [
+    "doc_4805.txt",
+    "doc_16691.txt",
+    "doc_4807.txt",
+    "doc_16682.txt",
+    "doc_4806.txt"
+  ]
+}

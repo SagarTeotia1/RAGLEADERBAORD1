@@ -1,0 +1,10 @@
+{
+  "query": "When was Muammar Gaddafi’s coup against King Idris I?",
+  "response": [
+    "doc_5345.txt",
+    "doc_5346.txt",
+    "doc_5349.txt",
+    "doc_5348.txt",
+    "doc_5343.txt"
+  ]
+}

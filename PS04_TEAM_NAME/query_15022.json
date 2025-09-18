@@ -1,0 +1,10 @@
+{
+  "query": "Who accompanied Woody Allen on his European jaunt?",
+  "response": [
+    "doc_8711.txt",
+    "doc_8712.txt",
+    "doc_8713.txt",
+    "doc_8714.txt",
+    "doc_8715.txt"
+  ]
+}

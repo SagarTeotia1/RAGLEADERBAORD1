@@ -1,0 +1,10 @@
+{
+  "query": "In what region of the United States is thunderstorm activity most prevalent?",
+  "response": [
+    "doc_12701.txt",
+    "doc_12687.txt",
+    "doc_12702.txt",
+    "doc_12691.txt",
+    "doc_12693.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where did the speaker first hear Dizzy Gillespie and Charlie Parker?",
+  "response": [
+    "doc_9467.txt",
+    "doc_9465.txt",
+    "doc_9458.txt",
+    "doc_15240.txt",
+    "doc_7861.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many years ago did brothers like Franklin, Washington, and Revere contribute to the fraternity and the country?",
+  "response": [
+    "doc_19362.txt",
+    "doc_7150.txt",
+    "doc_19363.txt",
+    "doc_14453.txt",
+    "doc_19373.txt"
+  ]
+}

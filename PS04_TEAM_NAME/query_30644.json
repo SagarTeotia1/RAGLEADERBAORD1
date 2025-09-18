@@ -1,0 +1,10 @@
+{
+  "query": "What type of vehicle is used for the Alcatraz tour?",
+  "response": [
+    "doc_17807.txt",
+    "doc_17819.txt",
+    "doc_17813.txt",
+    "doc_17814.txt",
+    "doc_2121.txt"
+  ]
+}

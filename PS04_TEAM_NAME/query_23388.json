@@ -1,0 +1,10 @@
+{
+  "query": "What is the artist formerly known as Prince associated with, and what kind of work did a particular individual do related to that association?",
+  "response": [
+    "doc_13541.txt",
+    "doc_13542.txt",
+    "doc_13549.txt",
+    "doc_13550.txt",
+    "doc_19999.txt"
+  ]
+}

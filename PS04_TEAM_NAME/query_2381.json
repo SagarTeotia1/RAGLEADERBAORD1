@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of Gandhi’s 1930 Salt March?",
+  "response": [
+    "doc_1410.txt",
+    "doc_1414.txt",
+    "doc_1415.txt",
+    "doc_1402.txt",
+    "doc_1403.txt"
+  ]
+}

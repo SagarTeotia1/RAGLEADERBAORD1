@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of Bob Dylan’s website?",
+  "response": [
+    "doc_8300.txt",
+    "doc_8313.txt",
+    "doc_8311.txt",
+    "doc_8298.txt",
+    "doc_8304.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which film earned Maurice Pialat the Golden Palm award at the 1980 Cannes Film Festival?",
+  "response": [
+    "doc_20927.txt",
+    "doc_20924.txt",
+    "doc_20928.txt",
+    "doc_20925.txt",
+    "doc_20929.txt"
+  ]
+}

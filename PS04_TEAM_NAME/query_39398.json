@@ -1,0 +1,10 @@
+{
+  "query": "What is the Braves’ league payroll?",
+  "response": [
+    "doc_23050.txt",
+    "doc_23048.txt",
+    "doc_23047.txt",
+    "doc_23059.txt",
+    "doc_23062.txt"
+  ]
+}

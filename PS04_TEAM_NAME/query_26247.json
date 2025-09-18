@@ -1,0 +1,10 @@
+{
+  "query": "On what date did Lithuania commemorate \"Bloody Sunday\"?",
+  "response": [
+    "doc_15249.txt",
+    "doc_12614.txt",
+    "doc_6670.txt",
+    "doc_8402.txt",
+    "doc_3584.txt"
+  ]
+}

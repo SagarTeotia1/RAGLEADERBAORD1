@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary reason for Heinkel designing the HD 56 reconnaissance seaplane?",
+  "response": [
+    "doc_13902.txt",
+    "doc_12765.txt",
+    "doc_12767.txt",
+    "doc_13901.txt",
+    "doc_12766.txt"
+  ]
+}

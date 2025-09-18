@@ -1,0 +1,10 @@
+{
+  "query": "Which actor played “Dr. Alan Deaton” on *Teen Wolf*?",
+  "response": [
+    "doc_19286.txt",
+    "doc_19275.txt",
+    "doc_19276.txt",
+    "doc_19285.txt",
+    "doc_19287.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the reason for Watson's decoration efforts?",
+  "response": [
+    "doc_13049.txt",
+    "doc_13039.txt",
+    "doc_13038.txt",
+    "doc_13041.txt",
+    "doc_13048.txt"
+  ]
+}

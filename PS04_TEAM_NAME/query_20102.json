@@ -1,0 +1,10 @@
+{
+  "query": "Can you identify any Italian-language titles from the list?",
+  "response": [
+    "doc_17711.txt",
+    "doc_327.txt",
+    "doc_17713.txt",
+    "doc_9516.txt",
+    "doc_244.txt"
+  ]
+}

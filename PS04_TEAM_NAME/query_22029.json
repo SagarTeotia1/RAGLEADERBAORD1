@@ -1,0 +1,10 @@
+{
+  "query": "Who created the TV series “Moonlight Mask,” which was also created by the person who created “Seven Color Mask”?",
+  "response": [
+    "doc_12718.txt",
+    "doc_594.txt",
+    "doc_593.txt",
+    "doc_595.txt",
+    "doc_5280.txt"
+  ]
+}

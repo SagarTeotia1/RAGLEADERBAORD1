@@ -1,0 +1,10 @@
+{
+  "query": "Which Chief Justice served on the Board of Education cases while a law clerk to Robert Jackson?",
+  "response": [
+    "doc_12834.txt",
+    "doc_12833.txt",
+    "doc_12840.txt",
+    "doc_12843.txt",
+    "doc_12835.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the Mellon Institute of Industrial Research founded in?",
+  "response": [
+    "doc_17688.txt",
+    "doc_17680.txt",
+    "doc_17681.txt",
+    "doc_17696.txt",
+    "doc_17685.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What action did the AMDH take following recent arrests related to homosexuality?",
+  "response": [
+    "doc_21150.txt",
+    "doc_21151.txt",
+    "doc_9157.txt",
+    "doc_8402.txt",
+    "doc_19353.txt"
+  ]
+}

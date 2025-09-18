@@ -1,0 +1,10 @@
+{
+  "query": "What 1959 song by Bobby Darin did Grampa frequently hum?",
+  "response": [
+    "doc_17784.txt",
+    "doc_17789.txt",
+    "doc_17794.txt",
+    "doc_17796.txt",
+    "doc_17797.txt"
+  ]
+}

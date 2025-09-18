@@ -1,0 +1,10 @@
+{
+  "query": "According to Rotten Tomatoes, what was the film’s rating?",
+  "response": [
+    "doc_12878.txt",
+    "doc_23511.txt",
+    "doc_12871.txt",
+    "doc_16179.txt",
+    "doc_12875.txt"
+  ]
+}

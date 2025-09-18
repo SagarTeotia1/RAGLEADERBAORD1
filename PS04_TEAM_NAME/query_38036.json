@@ -1,0 +1,10 @@
+{
+  "query": "What are some of the fairy tales that “Into the Woods” intertwines?",
+  "response": [
+    "doc_22309.txt",
+    "doc_22323.txt",
+    "doc_22314.txt",
+    "doc_22310.txt",
+    "doc_22311.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate percentage increase in wheat prices following Russia’s export restrictions?",
+  "response": [
+    "doc_20028.txt",
+    "doc_12682.txt",
+    "doc_9286.txt",
+    "doc_9283.txt",
+    "doc_9279.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many presidential elections did Franklin D. Roosevelt win?",
+  "response": [
+    "doc_12519.txt",
+    "doc_19119.txt",
+    "doc_9948.txt",
+    "doc_3807.txt",
+    "doc_12518.txt"
+  ]
+}

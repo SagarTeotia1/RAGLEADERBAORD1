@@ -1,0 +1,10 @@
+{
+  "query": "What action did Commissioner Kroes take regarding the bank’s guarantee related to the office buildings?",
+  "response": [
+    "doc_22178.txt",
+    "doc_943.txt",
+    "doc_19857.txt",
+    "doc_15281.txt",
+    "doc_21380.txt"
+  ]
+}

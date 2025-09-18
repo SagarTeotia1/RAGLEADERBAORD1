@@ -1,0 +1,10 @@
+{
+  "query": "On what date did the United States of America become an independent nation?",
+  "response": [
+    "doc_19845.txt",
+    "doc_19854.txt",
+    "doc_19853.txt",
+    "doc_19852.txt",
+    "doc_19843.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the meaning of the name \"Daedalus\" as described in one of the passages?",
+  "response": [
+    "doc_18195.txt",
+    "doc_18207.txt",
+    "doc_18203.txt",
+    "doc_18204.txt",
+    "doc_18209.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what crime was Kenneth Eric Jackson charged with?",
+  "response": [
+    "doc_4720.txt",
+    "doc_4721.txt",
+    "doc_20256.txt",
+    "doc_4722.txt",
+    "doc_18917.txt"
+  ]
+}

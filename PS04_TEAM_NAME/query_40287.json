@@ -1,0 +1,10 @@
+{
+  "query": "What song is listed under Diamond Karaoke with the artist \"Air Supply\" and the title \"Young Love\"?",
+  "response": [
+    "doc_6392.txt",
+    "doc_7536.txt",
+    "doc_17106.txt",
+    "doc_6394.txt",
+    "doc_903.txt"
+  ]
+}

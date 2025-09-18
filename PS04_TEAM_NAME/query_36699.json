@@ -1,0 +1,10 @@
+{
+  "query": "What is the current income inequality situation in the U.S., based on data from the Pew Research Center?",
+  "response": [
+    "doc_21438.txt",
+    "doc_5220.txt",
+    "doc_14797.txt",
+    "doc_14800.txt",
+    "doc_14795.txt"
+  ]
+}

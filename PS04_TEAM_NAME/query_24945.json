@@ -1,0 +1,10 @@
+{
+  "query": "What type of monuments are found in Parque Central (Central Park)?",
+  "response": [
+    "doc_14511.txt",
+    "doc_14503.txt",
+    "doc_14508.txt",
+    "doc_14504.txt",
+    "doc_14499.txt"
+  ]
+}

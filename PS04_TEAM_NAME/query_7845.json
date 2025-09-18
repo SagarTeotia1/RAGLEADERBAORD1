@@ -1,0 +1,10 @@
+{
+  "query": "In what city is the Prado National Museum located?",
+  "response": [
+    "doc_4563.txt",
+    "doc_4560.txt",
+    "doc_4568.txt",
+    "doc_4564.txt",
+    "doc_4567.txt"
+  ]
+}

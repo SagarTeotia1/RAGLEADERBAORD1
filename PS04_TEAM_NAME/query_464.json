@@ -1,0 +1,10 @@
+{
+  "query": "What was a significant event in Goodyear’s history that led to a substantial increase in factory size?",
+  "response": [
+    "doc_274.txt",
+    "doc_6950.txt",
+    "doc_6951.txt",
+    "doc_7172.txt",
+    "doc_4508.txt"
+  ]
+}

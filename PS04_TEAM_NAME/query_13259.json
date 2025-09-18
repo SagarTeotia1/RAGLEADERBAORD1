@@ -1,0 +1,10 @@
+{
+  "query": "Besides *Citizen Kane* and *The Magnificent Ambersons*, which other film was considered “popular” by one source?",
+  "response": [
+    "doc_4920.txt",
+    "doc_4923.txt",
+    "doc_4912.txt",
+    "doc_4926.txt",
+    "doc_4919.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the Wikipedia article on “The Seventh Seal,” what event is referenced in Revelation 8:1?",
+  "response": [
+    "doc_7677.txt",
+    "doc_7678.txt",
+    "doc_7676.txt",
+    "doc_7690.txt",
+    "doc_7692.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to geologists, how long did it take for the Earth to form?",
+  "response": [
+    "doc_12280.txt",
+    "doc_12281.txt",
+    "doc_8610.txt",
+    "doc_12290.txt",
+    "doc_12277.txt"
+  ]
+}

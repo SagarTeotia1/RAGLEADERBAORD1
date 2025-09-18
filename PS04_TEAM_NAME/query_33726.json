@@ -1,0 +1,10 @@
+{
+  "query": "Besides the U.S. Amateur, how many times did he come in second place in the PGA Championship?",
+  "response": [
+    "doc_19633.txt",
+    "doc_3302.txt",
+    "doc_3294.txt",
+    "doc_19629.txt",
+    "doc_3290.txt"
+  ]
+}

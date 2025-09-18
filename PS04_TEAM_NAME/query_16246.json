@@ -1,0 +1,10 @@
+{
+  "query": "What does “TNT” stand for, according to the IMDb entry?",
+  "response": [
+    "doc_9410.txt",
+    "doc_9409.txt",
+    "doc_9418.txt",
+    "doc_9412.txt",
+    "doc_9417.txt"
+  ]
+}

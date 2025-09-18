@@ -1,0 +1,10 @@
+{
+  "query": "According to Wikipedia, what is the current height of One World Trade Center in relation to the United States and the Western Hemisphere?",
+  "response": [
+    "doc_14167.txt",
+    "doc_14169.txt",
+    "doc_14168.txt",
+    "doc_14164.txt",
+    "doc_14166.txt"
+  ]
+}

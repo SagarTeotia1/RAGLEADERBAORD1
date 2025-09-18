@@ -1,0 +1,10 @@
+{
+  "query": "What type of procedure did the Commission use to refer the case?",
+  "response": [
+    "doc_11948.txt",
+    "doc_10501.txt",
+    "doc_9668.txt",
+    "doc_16441.txt",
+    "doc_14303.txt"
+  ]
+}

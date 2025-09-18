@@ -1,0 +1,10 @@
+{
+  "query": "What type of leaves does the American elm tree have?",
+  "response": [
+    "doc_4224.txt",
+    "doc_7908.txt",
+    "doc_19931.txt",
+    "doc_6637.txt",
+    "doc_6635.txt"
+  ]
+}

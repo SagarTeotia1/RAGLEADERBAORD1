@@ -1,0 +1,10 @@
+{
+  "query": "What was Elizabeth and her sisters doing during the described events?",
+  "response": [
+    "doc_11297.txt",
+    "doc_11295.txt",
+    "doc_24100.txt",
+    "doc_11694.txt",
+    "doc_2333.txt"
+  ]
+}

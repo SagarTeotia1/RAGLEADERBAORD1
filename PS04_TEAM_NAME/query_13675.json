@@ -1,0 +1,10 @@
+{
+  "query": "What committee produced the report regarding Diana Wallis?",
+  "response": [
+    "doc_3544.txt",
+    "doc_6927.txt",
+    "doc_4772.txt",
+    "doc_4773.txt",
+    "doc_3549.txt"
+  ]
+}

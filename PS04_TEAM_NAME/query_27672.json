@@ -1,0 +1,10 @@
+{
+  "query": "What was the initial budget of the first *Mad Max* film?",
+  "response": [
+    "doc_16102.txt",
+    "doc_16096.txt",
+    "doc_16095.txt",
+    "doc_16101.txt",
+    "doc_16094.txt"
+  ]
+}

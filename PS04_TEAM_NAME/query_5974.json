@@ -1,0 +1,10 @@
+{
+  "query": "What river is the Mersey located in, and which city is it associated with?",
+  "response": [
+    "doc_3489.txt",
+    "doc_3492.txt",
+    "doc_3494.txt",
+    "doc_3481.txt",
+    "doc_3486.txt"
+  ]
+}

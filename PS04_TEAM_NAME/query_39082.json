@@ -1,0 +1,10 @@
+{
+  "query": "What publication contains the EU directive prohibiting age discrimination?",
+  "response": [
+    "doc_357.txt",
+    "doc_22865.txt",
+    "doc_14131.txt",
+    "doc_5097.txt",
+    "doc_12004.txt"
+  ]
+}

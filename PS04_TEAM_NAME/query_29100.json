@@ -1,0 +1,10 @@
+{
+  "query": "What movie did Sylvester Stallone star in alongside Rambo?",
+  "response": [
+    "doc_16966.txt",
+    "doc_16951.txt",
+    "doc_16949.txt",
+    "doc_16957.txt",
+    "doc_16965.txt"
+  ]
+}

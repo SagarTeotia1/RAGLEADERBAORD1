@@ -1,0 +1,10 @@
+{
+  "query": "Who mentored Jonas Salk during the development of the polio vaccine, according to one of the linked articles?",
+  "response": [
+    "doc_13865.txt",
+    "doc_13856.txt",
+    "doc_13863.txt",
+    "doc_13864.txt",
+    "doc_13857.txt"
+  ]
+}

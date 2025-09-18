@@ -1,0 +1,10 @@
+{
+  "query": "Which ancient Greek dialect became particularly influential due to Athens’ cultural impact?",
+  "response": [
+    "doc_15374.txt",
+    "doc_15379.txt",
+    "doc_15373.txt",
+    "doc_15378.txt",
+    "doc_15382.txt"
+  ]
+}

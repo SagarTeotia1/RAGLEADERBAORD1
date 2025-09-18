@@ -1,0 +1,10 @@
+{
+  "query": "What two additional documents were referenced in the European Parliament’s motion for a resolution, besides the Commission communication?",
+  "response": [
+    "doc_9874.txt",
+    "doc_14226.txt",
+    "doc_21624.txt",
+    "doc_19662.txt",
+    "doc_14624.txt"
+  ]
+}

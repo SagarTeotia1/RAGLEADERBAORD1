@@ -1,0 +1,10 @@
+{
+  "query": "What was the odds of Radiohead performing the title song to Spectre, according to the passage?",
+  "response": [
+    "doc_17076.txt",
+    "doc_17069.txt",
+    "doc_19019.txt",
+    "doc_17072.txt",
+    "doc_17070.txt"
+  ]
+}

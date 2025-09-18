@@ -1,0 +1,10 @@
+{
+  "query": "Since what year have BAFTA Awards included foreign-language films?",
+  "response": [
+    "doc_21160.txt",
+    "doc_20927.txt",
+    "doc_20924.txt",
+    "doc_20925.txt",
+    "doc_22716.txt"
+  ]
+}

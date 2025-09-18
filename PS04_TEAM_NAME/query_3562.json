@@ -1,0 +1,10 @@
+{
+  "query": "How does the passage connect the events of the Salem Witch Trials to more recent historical periods?",
+  "response": [
+    "doc_7124.txt",
+    "doc_2103.txt",
+    "doc_18147.txt",
+    "doc_18150.txt",
+    "doc_2100.txt"
+  ]
+}

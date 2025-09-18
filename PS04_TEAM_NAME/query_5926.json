@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Lindsey Buckingham born?",
+  "response": [
+    "doc_3470.txt",
+    "doc_3473.txt",
+    "doc_3479.txt",
+    "doc_3471.txt",
+    "doc_3472.txt"
+  ]
+}

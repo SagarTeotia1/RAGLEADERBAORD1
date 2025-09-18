@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, in what year is London depicted – 2540 or 632 A.F.?",
+  "response": [
+    "doc_14267.txt",
+    "doc_14263.txt",
+    "doc_14270.txt",
+    "doc_14271.txt",
+    "doc_14264.txt"
+  ]
+}

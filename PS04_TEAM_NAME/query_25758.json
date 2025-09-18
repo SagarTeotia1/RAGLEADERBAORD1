@@ -1,0 +1,10 @@
+{
+  "query": "How much does the USA spend annually on research and development compared to European countries like Germany and France?",
+  "response": [
+    "doc_14292.txt",
+    "doc_14969.txt",
+    "doc_14294.txt",
+    "doc_14291.txt",
+    "doc_12940.txt"
+  ]
+}

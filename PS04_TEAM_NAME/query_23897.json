@@ -1,0 +1,10 @@
+{
+  "query": "What was Dr. Wilkinson’s role after 21 years of service?",
+  "response": [
+    "doc_13863.txt",
+    "doc_8991.txt",
+    "doc_6481.txt",
+    "doc_8981.txt",
+    "doc_21134.txt"
+  ]
+}

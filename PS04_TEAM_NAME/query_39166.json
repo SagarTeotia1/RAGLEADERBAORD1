@@ -1,0 +1,10 @@
+{
+  "query": "According to Commissioner Vassiliou, what action did the Commission plan to take to address the practice of pig-tail docking?",
+  "response": [
+    "doc_22932.txt",
+    "doc_16157.txt",
+    "doc_3240.txt",
+    "doc_3234.txt",
+    "doc_12683.txt"
+  ]
+}

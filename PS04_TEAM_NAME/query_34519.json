@@ -1,0 +1,10 @@
+{
+  "query": "What year was the film *Rudy* released?",
+  "response": [
+    "doc_20071.txt",
+    "doc_20073.txt",
+    "doc_3782.txt",
+    "doc_3777.txt",
+    "doc_20064.txt"
+  ]
+}

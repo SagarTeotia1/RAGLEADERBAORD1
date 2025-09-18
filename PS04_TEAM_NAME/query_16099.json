@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what did Saint Veronica use her veil to wipe?",
+  "response": [
+    "doc_9308.txt",
+    "doc_9310.txt",
+    "doc_9311.txt",
+    "doc_9303.txt",
+    "doc_9314.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the deadline for EC no 3051/95?",
+  "response": [
+    "doc_1916.txt",
+    "doc_3243.txt",
+    "doc_6116.txt",
+    "doc_14566.txt",
+    "doc_16744.txt"
+  ]
+}

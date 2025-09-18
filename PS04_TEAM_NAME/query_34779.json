@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the article about Gary Grubbs and the Madam’s Family?",
+  "response": [
+    "doc_18866.txt",
+    "doc_18857.txt",
+    "doc_9003.txt",
+    "doc_9013.txt",
+    "doc_9007.txt"
+  ]
+}

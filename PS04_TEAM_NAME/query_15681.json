@@ -1,0 +1,10 @@
+{
+  "query": "Can you identify any specific locations associated with the individuals or events described (e.g., North Carolina, Cornelius)?",
+  "response": [
+    "doc_4067.txt",
+    "doc_4260.txt",
+    "doc_4068.txt",
+    "doc_17294.txt",
+    "doc_9094.txt"
+  ]
+}

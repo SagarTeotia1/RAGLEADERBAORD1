@@ -1,0 +1,10 @@
+{
+  "query": "How many issues of “The Un-Men” monthly comic book series were published?",
+  "response": [
+    "doc_1979.txt",
+    "doc_6369.txt",
+    "doc_6368.txt",
+    "doc_16138.txt",
+    "doc_1980.txt"
+  ]
+}

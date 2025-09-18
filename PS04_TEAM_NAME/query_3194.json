@@ -1,0 +1,10 @@
+{
+  "query": "What was Dick Armey’s role before becoming House Majority Leader?",
+  "response": [
+    "doc_1937.txt",
+    "doc_1928.txt",
+    "doc_1930.txt",
+    "doc_1925.txt",
+    "doc_1923.txt"
+  ]
+}

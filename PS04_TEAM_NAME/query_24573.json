@@ -1,0 +1,10 @@
+{
+  "query": "What year is referenced as “632 A(fter) F(ord)” in the text?",
+  "response": [
+    "doc_14267.txt",
+    "doc_14264.txt",
+    "doc_14274.txt",
+    "doc_14270.txt",
+    "doc_14278.txt"
+  ]
+}

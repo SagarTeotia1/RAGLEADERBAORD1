@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary focus of the “Cities of Tomorrow” study referenced in one of the URLs?",
+  "response": [
+    "doc_16121.txt",
+    "doc_16108.txt",
+    "doc_16116.txt",
+    "doc_16113.txt",
+    "doc_16119.txt"
+  ]
+}

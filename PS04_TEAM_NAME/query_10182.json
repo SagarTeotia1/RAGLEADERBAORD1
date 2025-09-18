@@ -1,0 +1,10 @@
+{
+  "query": "In what region did Captain Tempest primarily sail, and what adversaries did he face?",
+  "response": [
+    "doc_15801.txt",
+    "doc_15793.txt",
+    "doc_15804.txt",
+    "doc_15792.txt",
+    "doc_15798.txt"
+  ]
+}

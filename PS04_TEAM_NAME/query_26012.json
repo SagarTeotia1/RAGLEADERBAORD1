@@ -1,0 +1,10 @@
+{
+  "query": "What specific EU directives and human rights articles does the constituent cite as potentially being breached by the UK’s cost-saving measures?",
+  "response": [
+    "doc_15125.txt",
+    "doc_17476.txt",
+    "doc_3092.txt",
+    "doc_5649.txt",
+    "doc_24111.txt"
+  ]
+}

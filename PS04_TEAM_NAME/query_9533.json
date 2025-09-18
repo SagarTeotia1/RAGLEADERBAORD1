@@ -1,0 +1,10 @@
+{
+  "query": "When was Dorchester Hospital closed, and what replaced it?",
+  "response": [
+    "doc_5496.txt",
+    "doc_22819.txt",
+    "doc_1609.txt",
+    "doc_6609.txt",
+    "doc_12229.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific publications does the Agency support regarding ships, according to Directive 2009/16/EC?",
+  "response": [
+    "doc_8146.txt",
+    "doc_23629.txt",
+    "doc_23631.txt",
+    "doc_23632.txt",
+    "doc_23614.txt"
+  ]
+}

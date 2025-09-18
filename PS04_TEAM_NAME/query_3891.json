@@ -1,0 +1,10 @@
+{
+  "query": "When will the 20th anniversary Sakharov Prize be awarded?",
+  "response": [
+    "doc_13827.txt",
+    "doc_16712.txt",
+    "doc_4298.txt",
+    "doc_16710.txt",
+    "doc_12312.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What subject area is the student planning to study at Harvard?",
+  "response": [
+    "doc_21972.txt",
+    "doc_21940.txt",
+    "doc_21938.txt",
+    "doc_21939.txt",
+    "doc_21979.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where are some specific artworks mentioned, including one from the Metropolitan Museum of Art?",
+  "response": [
+    "doc_14739.txt",
+    "doc_14742.txt",
+    "doc_14737.txt",
+    "doc_14741.txt",
+    "doc_20384.txt"
+  ]
+}

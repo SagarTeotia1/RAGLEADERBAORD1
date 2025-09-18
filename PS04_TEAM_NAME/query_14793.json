@@ -1,0 +1,10 @@
+{
+  "query": "Who is Warren Haynes, and what is his connection to a particular song mentioned in the passage?",
+  "response": [
+    "doc_9731.txt",
+    "doc_7855.txt",
+    "doc_9732.txt",
+    "doc_7853.txt",
+    "doc_20280.txt"
+  ]
+}

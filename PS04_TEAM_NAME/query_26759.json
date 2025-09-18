@@ -1,0 +1,10 @@
+{
+  "query": "Which players are specifically mentioned alongside Brendan Shanahan and Eric Lindros in the passage?",
+  "response": [
+    "doc_15542.txt",
+    "doc_15538.txt",
+    "doc_15537.txt",
+    "doc_15536.txt",
+    "doc_1995.txt"
+  ]
+}

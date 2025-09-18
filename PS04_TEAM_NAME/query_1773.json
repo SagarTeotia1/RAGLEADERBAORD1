@@ -1,0 +1,10 @@
+{
+  "query": "Which cities are listed as being located on the Mediterranean?",
+  "response": [
+    "doc_3267.txt",
+    "doc_3280.txt",
+    "doc_14205.txt",
+    "doc_14208.txt",
+    "doc_8352.txt"
+  ]
+}

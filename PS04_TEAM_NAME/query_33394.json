@@ -1,0 +1,10 @@
+{
+  "query": "How long did “Sports Illustrated for Women” run, and when was it published?",
+  "response": [
+    "doc_4026.txt",
+    "doc_19456.txt",
+    "doc_5493.txt",
+    "doc_19190.txt",
+    "doc_4027.txt"
+  ]
+}

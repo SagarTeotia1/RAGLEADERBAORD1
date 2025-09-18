@@ -1,0 +1,10 @@
+{
+  "query": "Which historical figure, mentioned in the passage, is associated with establishing a date of 4004 BC for the creation event?",
+  "response": [
+    "doc_18619.txt",
+    "doc_18617.txt",
+    "doc_18618.txt",
+    "doc_18613.txt",
+    "doc_18612.txt"
+  ]
+}

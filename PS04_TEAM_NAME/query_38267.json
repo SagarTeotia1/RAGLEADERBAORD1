@@ -1,0 +1,10 @@
+{
+  "query": "Who was the commander of the Army of the Potomac at Gettysburg?",
+  "response": [
+    "doc_7052.txt",
+    "doc_22454.txt",
+    "doc_22448.txt",
+    "doc_22445.txt",
+    "doc_22447.txt"
+  ]
+}

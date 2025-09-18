@@ -1,0 +1,10 @@
+{
+  "query": "Where was the analyst sitting when inspecting the Hudson River?",
+  "response": [
+    "doc_18344.txt",
+    "doc_18345.txt",
+    "doc_12981.txt",
+    "doc_18346.txt",
+    "doc_12982.txt"
+  ]
+}

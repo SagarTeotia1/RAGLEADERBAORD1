@@ -1,0 +1,10 @@
+{
+  "query": "What is the current ranking of UCF in the United States?",
+  "response": [
+    "doc_8038.txt",
+    "doc_19359.txt",
+    "doc_20074.txt",
+    "doc_10711.txt",
+    "doc_19360.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the WHO’s IARC, how is hexavalent chromium classified regarding its potential to cause harm?",
+  "response": [
+    "doc_12803.txt",
+    "doc_13932.txt",
+    "doc_13933.txt",
+    "doc_13931.txt",
+    "doc_19040.txt"
+  ]
+}

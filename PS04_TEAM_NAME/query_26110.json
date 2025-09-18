@@ -1,0 +1,10 @@
+{
+  "query": "Which president’s image was a San Francisco advertising executive, Riney, tasked with creating for campaign advertisements?",
+  "response": [
+    "doc_15176.txt",
+    "doc_3572.txt",
+    "doc_3571.txt",
+    "doc_3570.txt",
+    "doc_15175.txt"
+  ]
+}

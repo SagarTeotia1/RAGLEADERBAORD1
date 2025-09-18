@@ -1,0 +1,10 @@
+{
+  "query": "What specific action did someone take in “The Breakfast Club” script to avoid a potential danger?",
+  "response": [
+    "doc_9211.txt",
+    "doc_15253.txt",
+    "doc_15252.txt",
+    "doc_1887.txt",
+    "doc_2806.txt"
+  ]
+}

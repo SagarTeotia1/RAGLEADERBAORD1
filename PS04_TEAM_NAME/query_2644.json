@@ -1,0 +1,10 @@
+{
+  "query": "What principle is associated with the phrase “Keep It Simple, Stupid”?",
+  "response": [
+    "doc_1589.txt",
+    "doc_1599.txt",
+    "doc_1585.txt",
+    "doc_1594.txt",
+    "doc_1587.txt"
+  ]
+}

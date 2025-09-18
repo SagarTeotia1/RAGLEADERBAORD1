@@ -1,0 +1,10 @@
+{
+  "query": "What activities are taking place at Hackney’s Boxing Academy this week?",
+  "response": [
+    "doc_10578.txt",
+    "doc_10580.txt",
+    "doc_7232.txt",
+    "doc_7234.txt",
+    "doc_22048.txt"
+  ]
+}

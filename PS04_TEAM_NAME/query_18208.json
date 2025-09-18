@@ -1,0 +1,10 @@
+{
+  "query": "What was Martha Quinn’s character’s name on Rawhide?",
+  "response": [
+    "doc_10545.txt",
+    "doc_22681.txt",
+    "doc_22682.txt",
+    "doc_22679.txt",
+    "doc_10357.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the population range of residents in California during the 20th century, according to Lonely Planet?",
+  "response": [
+    "doc_20234.txt",
+    "doc_3147.txt",
+    "doc_3153.txt",
+    "doc_6902.txt",
+    "doc_6888.txt"
+  ]
+}

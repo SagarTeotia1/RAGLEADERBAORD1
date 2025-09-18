@@ -1,0 +1,10 @@
+{
+  "query": "In which conference does the 2016-17 Seton Hall Pirates men's basketball team compete?",
+  "response": [
+    "doc_11464.txt",
+    "doc_11462.txt",
+    "doc_11463.txt",
+    "doc_10511.txt",
+    "doc_8056.txt"
+  ]
+}

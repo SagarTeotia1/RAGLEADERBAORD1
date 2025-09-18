@@ -1,0 +1,10 @@
+{
+  "query": "What was Paul Wellstone’s profession before entering politics?",
+  "response": [
+    "doc_16610.txt",
+    "doc_16615.txt",
+    "doc_16626.txt",
+    "doc_16616.txt",
+    "doc_16619.txt"
+  ]
+}

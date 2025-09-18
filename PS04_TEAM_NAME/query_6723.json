@@ -1,0 +1,10 @@
+{
+  "query": "Where did the battle at which Orion Howe received the Medal of Honor take place?",
+  "response": [
+    "doc_207.txt",
+    "doc_194.txt",
+    "doc_196.txt",
+    "doc_206.txt",
+    "doc_197.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "At which hotel did Donald Trump’s parents celebrate their anniversary party?",
+  "response": [
+    "doc_566.txt",
+    "doc_576.txt",
+    "doc_567.txt",
+    "doc_565.txt",
+    "doc_574.txt"
+  ]
+}

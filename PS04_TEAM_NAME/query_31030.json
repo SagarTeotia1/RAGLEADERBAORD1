@@ -1,0 +1,10 @@
+{
+  "query": "What movie featured Walter Matthau alongside Jack Lemmon as “Grumpy Old Men”?",
+  "response": [
+    "doc_18100.txt",
+    "doc_18097.txt",
+    "doc_18098.txt",
+    "doc_18099.txt",
+    "doc_18101.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which country’s imperial armies and police were free to settle ancient scores after World War II?",
+  "response": [
+    "doc_15912.txt",
+    "doc_16201.txt",
+    "doc_786.txt",
+    "doc_1627.txt",
+    "doc_19003.txt"
+  ]
+}

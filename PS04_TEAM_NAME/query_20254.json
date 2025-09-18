@@ -1,0 +1,10 @@
+{
+  "query": "What type of athlete was Abdelwareth reclassified as in 2013?",
+  "response": [
+    "doc_20194.txt",
+    "doc_13774.txt",
+    "doc_15511.txt",
+    "doc_13770.txt",
+    "doc_4364.txt"
+  ]
+}

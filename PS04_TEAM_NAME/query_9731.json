@@ -1,0 +1,10 @@
+{
+  "query": "When did the regulation on ticket prices adopted by the European Parliament become fully applicable?",
+  "response": [
+    "doc_5616.txt",
+    "doc_5626.txt",
+    "doc_15606.txt",
+    "doc_5619.txt",
+    "doc_3022.txt"
+  ]
+}

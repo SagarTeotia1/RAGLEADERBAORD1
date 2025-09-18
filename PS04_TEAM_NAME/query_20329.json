@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was the father of the woman in Bensonhurst, Brooklyn, like?",
+  "response": [
+    "doc_6559.txt",
+    "doc_6567.txt",
+    "doc_23252.txt",
+    "doc_23251.txt",
+    "doc_23253.txt"
+  ]
+}

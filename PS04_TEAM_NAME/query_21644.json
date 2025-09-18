@@ -1,0 +1,10 @@
+{
+  "query": "What types of toxicological effects should the Authority assess when determining risks associated with pesticide residues?",
+  "response": [
+    "doc_12471.txt",
+    "doc_12491.txt",
+    "doc_12472.txt",
+    "doc_10305.txt",
+    "doc_12494.txt"
+  ]
+}

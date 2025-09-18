@@ -1,0 +1,10 @@
+{
+  "query": "What is Jim Black’s birthdate and place of birth?",
+  "response": [
+    "doc_1567.txt",
+    "doc_1566.txt",
+    "doc_16332.txt",
+    "doc_1568.txt",
+    "doc_5774.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is described as Rosemary’s “charismatic spiritual leader” in *Son of Rosemary*?",
+  "response": [
+    "doc_3866.txt",
+    "doc_3868.txt",
+    "doc_3863.txt",
+    "doc_3865.txt",
+    "doc_3864.txt"
+  ]
+}

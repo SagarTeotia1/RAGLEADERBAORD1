@@ -1,0 +1,10 @@
+{
+  "query": "Which actor received an Oscar for his performance in “Born Yesterday”?",
+  "response": [
+    "doc_16177.txt",
+    "doc_16171.txt",
+    "doc_16176.txt",
+    "doc_1488.txt",
+    "doc_4917.txt"
+  ]
+}

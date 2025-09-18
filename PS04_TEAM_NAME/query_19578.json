@@ -1,0 +1,10 @@
+{
+  "query": "What type of band is the Baranger Jazz Band?",
+  "response": [
+    "doc_8713.txt",
+    "doc_15907.txt",
+    "doc_15905.txt",
+    "doc_23304.txt",
+    "doc_9458.txt"
+  ]
+}

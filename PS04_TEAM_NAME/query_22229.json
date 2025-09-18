@@ -1,0 +1,10 @@
+{
+  "query": "What is the House in Chicago known for?",
+  "response": [
+    "doc_10088.txt",
+    "doc_7737.txt",
+    "doc_10089.txt",
+    "doc_7738.txt",
+    "doc_10094.txt"
+  ]
+}

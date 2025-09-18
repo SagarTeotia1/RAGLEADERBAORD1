@@ -1,0 +1,10 @@
+{
+  "query": "What was the Oscar awarded for, according to the passage?",
+  "response": [
+    "doc_4919.txt",
+    "doc_4918.txt",
+    "doc_16189.txt",
+    "doc_4912.txt",
+    "doc_4924.txt"
+  ]
+}

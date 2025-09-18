@@ -1,0 +1,10 @@
+{
+  "query": "Can you identify any songs with the word “Dance” in the title from the list of links?",
+  "response": [
+    "doc_15063.txt",
+    "doc_15062.txt",
+    "doc_15060.txt",
+    "doc_15064.txt",
+    "doc_15067.txt"
+  ]
+}

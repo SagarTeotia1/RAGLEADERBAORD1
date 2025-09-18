@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the Court of Appeal’s ruling regarding Carbolic?",
+  "response": [
+    "doc_9544.txt",
+    "doc_6370.txt",
+    "doc_13932.txt",
+    "doc_10606.txt",
+    "doc_9668.txt"
+  ]
+}

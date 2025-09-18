@@ -1,0 +1,10 @@
+{
+  "query": "What is the Russian Orthodox Church’s stance regarding the riots and their connection to ethnic communities?",
+  "response": [
+    "doc_13811.txt",
+    "doc_5893.txt",
+    "doc_17782.txt",
+    "doc_2538.txt",
+    "doc_2534.txt"
+  ]
+}

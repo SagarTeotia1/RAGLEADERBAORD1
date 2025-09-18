@@ -1,0 +1,10 @@
+{
+  "query": "Which films were directed by James Cameron, according to the provided text?",
+  "response": [
+    "doc_4987.txt",
+    "doc_4990.txt",
+    "doc_4996.txt",
+    "doc_4986.txt",
+    "doc_4984.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Candace’s age and what did Sheriff Barbara Pickens say about her death?",
+  "response": [
+    "doc_13885.txt",
+    "doc_13879.txt",
+    "doc_8578.txt",
+    "doc_17174.txt",
+    "doc_22678.txt"
+  ]
+}

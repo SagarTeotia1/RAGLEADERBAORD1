@@ -1,0 +1,10 @@
+{
+  "query": "What role did George VI play in Vincent Massey’s appointment?",
+  "response": [
+    "doc_21258.txt",
+    "doc_21257.txt",
+    "doc_21249.txt",
+    "doc_21263.txt",
+    "doc_21250.txt"
+  ]
+}

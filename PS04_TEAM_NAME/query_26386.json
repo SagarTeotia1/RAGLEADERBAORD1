@@ -1,0 +1,10 @@
+{
+  "query": "Which Native American tribe is the Narragansett tribe a part of, and what other related tribes are associated with them?",
+  "response": [
+    "doc_15366.txt",
+    "doc_15358.txt",
+    "doc_15365.txt",
+    "doc_15364.txt",
+    "doc_15354.txt"
+  ]
+}

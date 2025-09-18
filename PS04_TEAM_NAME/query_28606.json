@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the Helen Keller PDF?",
+  "response": [
+    "doc_16669.txt",
+    "doc_16668.txt",
+    "doc_16667.txt",
+    "doc_8211.txt",
+    "doc_8210.txt"
+  ]
+}

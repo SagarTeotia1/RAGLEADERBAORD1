@@ -1,0 +1,10 @@
+{
+  "query": "What type of experience can be found by taking a taxi ride along the River Mersey?",
+  "response": [
+    "doc_3492.txt",
+    "doc_3488.txt",
+    "doc_3486.txt",
+    "doc_3491.txt",
+    "doc_3489.txt"
+  ]
+}

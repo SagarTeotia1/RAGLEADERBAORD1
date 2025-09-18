@@ -1,0 +1,10 @@
+{
+  "query": "What was Mrs. Sharp’s profession?",
+  "response": [
+    "doc_748.txt",
+    "doc_6567.txt",
+    "doc_4589.txt",
+    "doc_2318.txt",
+    "doc_2319.txt"
+  ]
+}

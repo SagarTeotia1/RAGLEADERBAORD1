@@ -1,0 +1,10 @@
+{
+  "query": "What type of novel did Owen Wister author in 1902?",
+  "response": [
+    "doc_12787.txt",
+    "doc_12797.txt",
+    "doc_750.txt",
+    "doc_12786.txt",
+    "doc_12790.txt"
+  ]
+}

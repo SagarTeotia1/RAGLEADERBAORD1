@@ -1,0 +1,10 @@
+{
+  "query": "According to Sarah, what was the outcome of her education in TE?",
+  "response": [
+    "doc_4534.txt",
+    "doc_11414.txt",
+    "doc_11405.txt",
+    "doc_11403.txt",
+    "doc_18149.txt"
+  ]
+}

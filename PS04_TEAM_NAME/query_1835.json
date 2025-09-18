@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of Beijing’s popular beer?",
+  "response": [
+    "doc_1048.txt",
+    "doc_20916.txt",
+    "doc_21555.txt",
+    "doc_66.txt",
+    "doc_1053.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary reason for a riot in Greensboro, North Carolina, in 2013, as described in one of the passages?",
+  "response": [
+    "doc_18252.txt",
+    "doc_5939.txt",
+    "doc_18254.txt",
+    "doc_18259.txt",
+    "doc_18248.txt"
+  ]
+}

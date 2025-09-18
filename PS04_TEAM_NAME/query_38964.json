@@ -1,0 +1,10 @@
+{
+  "query": "What significant event occurred shortly after the Boston Tea Party, and what did the bell near the Liberty Tree ring to announce it?",
+  "response": [
+    "doc_22811.txt",
+    "doc_19849.txt",
+    "doc_11209.txt",
+    "doc_22815.txt",
+    "doc_19845.txt"
+  ]
+}

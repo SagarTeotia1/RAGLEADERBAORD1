@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the TX-based Duke Records release made?",
+  "response": [
+    "doc_23299.txt",
+    "doc_9464.txt",
+    "doc_20001.txt",
+    "doc_21409.txt",
+    "doc_17789.txt"
+  ]
+}

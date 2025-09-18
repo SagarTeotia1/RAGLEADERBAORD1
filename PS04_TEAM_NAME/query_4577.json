@@ -1,0 +1,10 @@
+{
+  "query": "What event prompted Alexander Graham Bell to invent the metal detector?",
+  "response": [
+    "doc_2649.txt",
+    "doc_6233.txt",
+    "doc_4249.txt",
+    "doc_15824.txt",
+    "doc_8598.txt"
+  ]
+}

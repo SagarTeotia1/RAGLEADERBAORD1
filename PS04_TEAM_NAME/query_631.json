@@ -1,0 +1,10 @@
+{
+  "query": "In what region of Scotland is Loch Ness located, and what is its approximate length?",
+  "response": [
+    "doc_370.txt",
+    "doc_373.txt",
+    "doc_377.txt",
+    "doc_374.txt",
+    "doc_376.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where did Oscar persuade his mother to send him to study?",
+  "response": [
+    "doc_22779.txt",
+    "doc_22778.txt",
+    "doc_22788.txt",
+    "doc_22780.txt",
+    "doc_22784.txt"
+  ]
+}

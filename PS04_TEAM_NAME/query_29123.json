@@ -1,0 +1,10 @@
+{
+  "query": "What is Rambo’s relationship to the character Baby Creed, as described in the passage?",
+  "response": [
+    "doc_16964.txt",
+    "doc_16951.txt",
+    "doc_16963.txt",
+    "doc_16954.txt",
+    "doc_16960.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where was the fifth season of *Jersey Shore* filmed?",
+  "response": [
+    "doc_18834.txt",
+    "doc_18832.txt",
+    "doc_18833.txt",
+    "doc_18831.txt",
+    "doc_23418.txt"
+  ]
+}

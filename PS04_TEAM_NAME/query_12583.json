@@ -1,0 +1,10 @@
+{
+  "query": "Who was crowned king of England in January 1066?",
+  "response": [
+    "doc_7327.txt",
+    "doc_7338.txt",
+    "doc_7324.txt",
+    "doc_7326.txt",
+    "doc_7323.txt"
+  ]
+}

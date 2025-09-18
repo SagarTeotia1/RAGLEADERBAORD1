@@ -1,0 +1,10 @@
+{
+  "query": "What type of film is “Rascel-Fifì,” and what film did it parody?",
+  "response": [
+    "doc_9708.txt",
+    "doc_9709.txt",
+    "doc_17701.txt",
+    "doc_1894.txt",
+    "doc_9711.txt"
+  ]
+}

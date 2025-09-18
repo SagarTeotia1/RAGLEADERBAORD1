@@ -1,0 +1,10 @@
+{
+  "query": "What shape was the tool used by mechanics at the Dakar race?",
+  "response": [
+    "doc_1707.txt",
+    "doc_1715.txt",
+    "doc_1705.txt",
+    "doc_1704.txt",
+    "doc_1708.txt"
+  ]
+}

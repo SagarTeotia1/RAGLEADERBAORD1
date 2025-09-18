@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Northwood University Distinguished Women Award established?",
+  "response": [
+    "doc_8981.txt",
+    "doc_12402.txt",
+    "doc_8982.txt",
+    "doc_20193.txt",
+    "doc_3301.txt"
+  ]
+}

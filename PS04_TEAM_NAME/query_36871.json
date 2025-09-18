@@ -1,0 +1,10 @@
+{
+  "query": "What actors star in the December 17th showing of *The Big Sleep*?",
+  "response": [
+    "doc_21536.txt",
+    "doc_21532.txt",
+    "doc_21530.txt",
+    "doc_21533.txt",
+    "doc_21529.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which military action involved multiple Medal of Honor recipients, including Henry Wilkens and Samuel D. Phillips?",
+  "response": [
+    "doc_196.txt",
+    "doc_197.txt",
+    "doc_10420.txt",
+    "doc_194.txt",
+    "doc_195.txt"
+  ]
+}

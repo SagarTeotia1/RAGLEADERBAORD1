@@ -1,0 +1,10 @@
+{
+  "query": "Who was the President-in-Office of the Council who answered the oral question?",
+  "response": [
+    "doc_8324.txt",
+    "doc_17964.txt",
+    "doc_10308.txt",
+    "doc_23467.txt",
+    "doc_3330.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Mary Coughlin’s nickname?",
+  "response": [
+    "doc_12236.txt",
+    "doc_12235.txt",
+    "doc_10538.txt",
+    "doc_10552.txt",
+    "doc_10545.txt"
+  ]
+}

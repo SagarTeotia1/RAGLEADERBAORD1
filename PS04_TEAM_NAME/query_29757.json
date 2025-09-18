@@ -1,0 +1,10 @@
+{
+  "query": "Who did Edmund Randolph succeed as attorney-general?",
+  "response": [
+    "doc_17285.txt",
+    "doc_17286.txt",
+    "doc_17284.txt",
+    "doc_17283.txt",
+    "doc_17282.txt"
+  ]
+}

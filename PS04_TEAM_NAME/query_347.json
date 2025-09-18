@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the creek near which the Battle of Antietam took place?",
+  "response": [
+    "doc_194.txt",
+    "doc_190.txt",
+    "doc_195.txt",
+    "doc_206.txt",
+    "doc_196.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what is the core message of the “Joy to the World” song?",
+  "response": [
+    "doc_2480.txt",
+    "doc_2482.txt",
+    "doc_2478.txt",
+    "doc_2481.txt",
+    "doc_2483.txt"
+  ]
+}

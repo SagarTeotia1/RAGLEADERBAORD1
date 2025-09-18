@@ -1,0 +1,10 @@
+{
+  "query": "What year did Joe Namath sign with the New York Jets?",
+  "response": [
+    "doc_2703.txt",
+    "doc_2701.txt",
+    "doc_6205.txt",
+    "doc_6206.txt",
+    "doc_6201.txt"
+  ]
+}

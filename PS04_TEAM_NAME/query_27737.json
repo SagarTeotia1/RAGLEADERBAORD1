@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of the research project at UC Davis related to the Sacramento/San Joaquin Literary Watershed?",
+  "response": [
+    "doc_3152.txt",
+    "doc_3153.txt",
+    "doc_3150.txt",
+    "doc_3147.txt",
+    "doc_3154.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which novel, published in 1950, is described as a family chronicle focusing on a Polish-Jewish family?",
+  "response": [
+    "doc_10390.txt",
+    "doc_10397.txt",
+    "doc_10387.txt",
+    "doc_10394.txt",
+    "doc_10395.txt"
+  ]
+}

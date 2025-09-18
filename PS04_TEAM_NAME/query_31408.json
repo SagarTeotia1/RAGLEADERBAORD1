@@ -1,0 +1,10 @@
+{
+  "query": "Which band did Johnny Lee Schell play with that included Ian McLagan?",
+  "response": [
+    "doc_18353.txt",
+    "doc_11132.txt",
+    "doc_2398.txt",
+    "doc_11136.txt",
+    "doc_3475.txt"
+  ]
+}

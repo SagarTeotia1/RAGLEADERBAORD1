@@ -1,0 +1,10 @@
+{
+  "query": "What two significant historical events did President Jerzy Buzek highlight at the beginning of the European Parliament session?",
+  "response": [
+    "doc_15249.txt",
+    "doc_1628.txt",
+    "doc_1627.txt",
+    "doc_1630.txt",
+    "doc_1629.txt"
+  ]
+}

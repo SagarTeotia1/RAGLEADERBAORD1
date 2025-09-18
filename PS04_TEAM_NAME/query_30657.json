@@ -1,0 +1,10 @@
+{
+  "query": "Who directed the film *Coma*, which was adapted from a Robin Cook novel?",
+  "response": [
+    "doc_17842.txt",
+    "doc_17846.txt",
+    "doc_17845.txt",
+    "doc_17850.txt",
+    "doc_17843.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of activities are available in Montserrat (e.g., hiking or beach activities)?",
+  "response": [
+    "doc_3666.txt",
+    "doc_3668.txt",
+    "doc_3669.txt",
+    "doc_3667.txt",
+    "doc_3670.txt"
+  ]
+}

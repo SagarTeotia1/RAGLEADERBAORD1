@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of George Plimpton’s feature in 2014?",
+  "response": [
+    "doc_7556.txt",
+    "doc_8799.txt",
+    "doc_8802.txt",
+    "doc_22061.txt",
+    "doc_8805.txt"
+  ]
+}

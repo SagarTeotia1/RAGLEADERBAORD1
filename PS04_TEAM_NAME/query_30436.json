@@ -1,0 +1,10 @@
+{
+  "query": "What was Massimo Troisi’s role in the film *Il Postino*?",
+  "response": [
+    "doc_17704.txt",
+    "doc_17705.txt",
+    "doc_17713.txt",
+    "doc_17708.txt",
+    "doc_17711.txt"
+  ]
+}

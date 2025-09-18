@@ -1,0 +1,10 @@
+{
+  "query": "What awards did Carter Edwards receive for his work on the \"Music Hall\" commercial?",
+  "response": [
+    "doc_19111.txt",
+    "doc_19576.txt",
+    "doc_19112.txt",
+    "doc_19115.txt",
+    "doc_19108.txt"
+  ]
+}

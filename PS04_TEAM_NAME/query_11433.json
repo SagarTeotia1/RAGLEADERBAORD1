@@ -1,0 +1,10 @@
+{
+  "query": "Which countries display the highest risk of income poverty among large families, according to the Commission’s report?",
+  "response": [
+    "doc_6646.txt",
+    "doc_3215.txt",
+    "doc_16896.txt",
+    "doc_16895.txt",
+    "doc_19621.txt"
+  ]
+}

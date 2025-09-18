@@ -1,0 +1,10 @@
+{
+  "query": "What legislative resolution is being considered by the European Parliament regarding cross-border police cooperation?",
+  "response": [
+    "doc_14254.txt",
+    "doc_17627.txt",
+    "doc_14253.txt",
+    "doc_7296.txt",
+    "doc_17372.txt"
+  ]
+}

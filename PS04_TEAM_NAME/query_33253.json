@@ -1,0 +1,10 @@
+{
+  "query": "Which three EU-level business organizations are collaborating with the Commission on this training scheme?",
+  "response": [
+    "doc_19356.txt",
+    "doc_8814.txt",
+    "doc_14639.txt",
+    "doc_14405.txt",
+    "doc_5643.txt"
+  ]
+}

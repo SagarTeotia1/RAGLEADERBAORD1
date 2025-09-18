@@ -1,0 +1,10 @@
+{
+  "query": "What is the typical duration of symptoms associated with MSG sensitivities?",
+  "response": [
+    "doc_5483.txt",
+    "doc_5480.txt",
+    "doc_5482.txt",
+    "doc_5481.txt",
+    "doc_5484.txt"
+  ]
+}

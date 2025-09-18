@@ -1,0 +1,10 @@
+{
+  "query": "What type of aircraft was Germany developing in 1943?",
+  "response": [
+    "doc_13902.txt",
+    "doc_12767.txt",
+    "doc_12768.txt",
+    "doc_19226.txt",
+    "doc_12762.txt"
+  ]
+}

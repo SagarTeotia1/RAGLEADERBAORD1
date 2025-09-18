@@ -1,0 +1,10 @@
+{
+  "query": "What specific action is the European Commission suggested to take regarding citizens’ initiatives?",
+  "response": [
+    "doc_3605.txt",
+    "doc_3606.txt",
+    "doc_14850.txt",
+    "doc_20038.txt",
+    "doc_23226.txt"
+  ]
+}

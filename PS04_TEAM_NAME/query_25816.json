@@ -1,0 +1,10 @@
+{
+  "query": "What roles did Kaitlin have in the television show *Empty Nest*?",
+  "response": [
+    "doc_15008.txt",
+    "doc_15007.txt",
+    "doc_7071.txt",
+    "doc_7076.txt",
+    "doc_12927.txt"
+  ]
+}

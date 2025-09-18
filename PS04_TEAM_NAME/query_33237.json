@@ -1,0 +1,10 @@
+{
+  "query": "What type of entity is being established in Syria?",
+  "response": [
+    "doc_15257.txt",
+    "doc_987.txt",
+    "doc_16837.txt",
+    "doc_15262.txt",
+    "doc_15264.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the actress’s role at Nottingham Playhouse?",
+  "response": [
+    "doc_14662.txt",
+    "doc_14666.txt",
+    "doc_20412.txt",
+    "doc_17096.txt",
+    "doc_17109.txt"
+  ]
+}

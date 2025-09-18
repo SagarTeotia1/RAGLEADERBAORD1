@@ -1,0 +1,10 @@
+{
+  "query": "According to the Show Score profile for Robert F, what types of people should *not* view his taste in media?",
+  "response": [
+    "doc_1551.txt",
+    "doc_1537.txt",
+    "doc_17870.txt",
+    "doc_3527.txt",
+    "doc_1550.txt"
+  ]
+}

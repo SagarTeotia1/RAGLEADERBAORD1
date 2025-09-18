@@ -1,0 +1,10 @@
+{
+  "query": "What geological feature, the Great Glen, is described as acting as a funnel for wind and surface wind in Scotland?",
+  "response": [
+    "doc_8431.txt",
+    "doc_376.txt",
+    "doc_375.txt",
+    "doc_378.txt",
+    "doc_8432.txt"
+  ]
+}

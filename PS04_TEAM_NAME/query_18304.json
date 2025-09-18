@@ -1,0 +1,10 @@
+{
+  "query": "What was Marjorie Lane known for in the movies?",
+  "response": [
+    "doc_3737.txt",
+    "doc_14391.txt",
+    "doc_21391.txt",
+    "doc_14392.txt",
+    "doc_20927.txt"
+  ]
+}

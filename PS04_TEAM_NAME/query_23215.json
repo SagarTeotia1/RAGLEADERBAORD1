@@ -1,0 +1,10 @@
+{
+  "query": "What is the phone number associated with the Nashville travel guide?",
+  "response": [
+    "doc_16587.txt",
+    "doc_16578.txt",
+    "doc_16584.txt",
+    "doc_16588.txt",
+    "doc_16589.txt"
+  ]
+}

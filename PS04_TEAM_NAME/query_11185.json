@@ -1,0 +1,10 @@
+{
+  "query": "What previous European Parliament resolutions did the resolution on Bahrain reference?",
+  "response": [
+    "doc_9927.txt",
+    "doc_6487.txt",
+    "doc_9920.txt",
+    "doc_2233.txt",
+    "doc_9926.txt"
+  ]
+}

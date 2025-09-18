@@ -1,0 +1,10 @@
+{
+  "query": "What musical features Alice at the Palace?",
+  "response": [
+    "doc_248.txt",
+    "doc_20310.txt",
+    "doc_10268.txt",
+    "doc_17094.txt",
+    "doc_17097.txt"
+  ]
+}

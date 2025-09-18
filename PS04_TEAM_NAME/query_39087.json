@@ -1,0 +1,10 @@
+{
+  "query": "What specific article of the Treaty on the European Union is being amended by the draft treaty?",
+  "response": [
+    "doc_22869.txt",
+    "doc_20787.txt",
+    "doc_20792.txt",
+    "doc_20764.txt",
+    "doc_20791.txt"
+  ]
+}

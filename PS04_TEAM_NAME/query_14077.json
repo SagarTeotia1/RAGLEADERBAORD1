@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which composer incorporated fragments of Debussy’s unfinished opera into their work?",
+  "response": [
+    "doc_8163.txt",
+    "doc_8166.txt",
+    "doc_21522.txt",
+    "doc_8172.txt",
+    "doc_8165.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What cultural phenomenon, originating in Paris, is described as an “embassy” in one of the linked articles?",
+  "response": [
+    "doc_5854.txt",
+    "doc_5851.txt",
+    "doc_20394.txt",
+    "doc_5864.txt",
+    "doc_5459.txt"
+  ]
+}

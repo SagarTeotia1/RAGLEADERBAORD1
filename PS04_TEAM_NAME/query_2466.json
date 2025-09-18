@@ -1,0 +1,10 @@
+{
+  "query": "Who wrote in response to a note from William Barclay Squire, referencing a visit to London in 1847?",
+  "response": [
+    "doc_1450.txt",
+    "doc_1445.txt",
+    "doc_1449.txt",
+    "doc_1454.txt",
+    "doc_1444.txt"
+  ]
+}

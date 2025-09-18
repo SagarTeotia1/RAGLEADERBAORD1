@@ -1,0 +1,10 @@
+{
+  "query": "According to one URL, what company’s logo was featured on the Yellow Pages?",
+  "response": [
+    "doc_5394.txt",
+    "doc_5396.txt",
+    "doc_5405.txt",
+    "doc_5407.txt",
+    "doc_5401.txt"
+  ]
+}

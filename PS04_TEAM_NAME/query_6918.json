@@ -1,0 +1,10 @@
+{
+  "query": "What does Ripper say to the speaker, indicated by the phrase “sport”?",
+  "response": [
+    "doc_2884.txt",
+    "doc_20555.txt",
+    "doc_2893.txt",
+    "doc_20531.txt",
+    "doc_2894.txt"
+  ]
+}

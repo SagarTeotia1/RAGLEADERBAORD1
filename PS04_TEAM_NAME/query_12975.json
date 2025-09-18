@@ -1,0 +1,10 @@
+{
+  "query": "What film featured Nicolas Cage and Hayden Christensen, and was directed by Andrew Lau?",
+  "response": [
+    "doc_7564.txt",
+    "doc_7546.txt",
+    "doc_17067.txt",
+    "doc_3060.txt",
+    "doc_17071.txt"
+  ]
+}

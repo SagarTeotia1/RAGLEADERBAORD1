@@ -1,0 +1,10 @@
+{
+  "query": "Which museum is specifically referenced as having a branch dedicated to the art and architecture of medieval Europe?",
+  "response": [
+    "doc_20382.txt",
+    "doc_14737.txt",
+    "doc_14742.txt",
+    "doc_20381.txt",
+    "doc_20383.txt"
+  ]
+}

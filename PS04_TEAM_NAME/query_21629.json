@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the statue of Liberty originally intended to do?",
+  "response": [
+    "doc_12464.txt",
+    "doc_12455.txt",
+    "doc_11213.txt",
+    "doc_10710.txt",
+    "doc_12456.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was George Foreman’s religious conversion after leaving boxing?",
+  "response": [
+    "doc_22046.txt",
+    "doc_22045.txt",
+    "doc_22047.txt",
+    "doc_22052.txt",
+    "doc_22049.txt"
+  ]
+}

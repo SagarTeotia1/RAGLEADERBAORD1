@@ -1,0 +1,10 @@
+{
+  "query": "Which actor played James Earl Jones in *I've Got a Secret*?",
+  "response": [
+    "doc_12271.txt",
+    "doc_12269.txt",
+    "doc_12270.txt",
+    "doc_12272.txt",
+    "doc_12268.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific action did someone procrastinate on related to a business deal, as described in the Marie Forleo article?",
+  "response": [
+    "doc_22483.txt",
+    "doc_4632.txt",
+    "doc_22478.txt",
+    "doc_22484.txt",
+    "doc_22486.txt"
+  ]
+}

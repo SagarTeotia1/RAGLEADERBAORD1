@@ -1,0 +1,10 @@
+{
+  "query": "What meetings are scheduled to conclude the Commission’s timetable?",
+  "response": [
+    "doc_13373.txt",
+    "doc_13374.txt",
+    "doc_13362.txt",
+    "doc_13354.txt",
+    "doc_13400.txt"
+  ]
+}

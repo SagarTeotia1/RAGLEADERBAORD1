@@ -1,0 +1,10 @@
+{
+  "query": "What television show featured shout-outs to Calgary, Quebec, and Toronto?",
+  "response": [
+    "doc_5207.txt",
+    "doc_5206.txt",
+    "doc_5212.txt",
+    "doc_12928.txt",
+    "doc_12931.txt"
+  ]
+}

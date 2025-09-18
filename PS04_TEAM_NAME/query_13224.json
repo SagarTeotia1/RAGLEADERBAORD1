@@ -1,0 +1,10 @@
+{
+  "query": "Who did Melissa McCarthy select to star in the film *Tammy*?",
+  "response": [
+    "doc_15853.txt",
+    "doc_15852.txt",
+    "doc_7749.txt",
+    "doc_15854.txt",
+    "doc_15856.txt"
+  ]
+}

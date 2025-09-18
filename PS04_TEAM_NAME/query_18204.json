@@ -1,0 +1,10 @@
+{
+  "query": "In what year was T.J. Merz born?",
+  "response": [
+    "doc_10543.txt",
+    "doc_6236.txt",
+    "doc_1491.txt",
+    "doc_1490.txt",
+    "doc_486.txt"
+  ]
+}

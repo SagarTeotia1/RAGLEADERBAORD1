@@ -1,0 +1,10 @@
+{
+  "query": "Before becoming Reich Minister of Armaments, what position did Albert Speer hold with Adolf Hitler?",
+  "response": [
+    "doc_13739.txt",
+    "doc_4347.txt",
+    "doc_12535.txt",
+    "doc_4345.txt",
+    "doc_4346.txt"
+  ]
+}

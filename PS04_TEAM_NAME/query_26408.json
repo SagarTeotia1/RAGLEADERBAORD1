@@ -1,0 +1,10 @@
+{
+  "query": "What words have passed into American speech from African languages?",
+  "response": [
+    "doc_15364.txt",
+    "doc_15363.txt",
+    "doc_18087.txt",
+    "doc_15356.txt",
+    "doc_16499.txt"
+  ]
+}

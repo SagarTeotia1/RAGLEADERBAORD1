@@ -1,0 +1,10 @@
+{
+  "query": "How many European countries are represented by the REDIAL association?",
+  "response": [
+    "doc_11332.txt",
+    "doc_3057.txt",
+    "doc_14624.txt",
+    "doc_14226.txt",
+    "doc_14720.txt"
+  ]
+}

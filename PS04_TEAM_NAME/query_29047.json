@@ -1,0 +1,10 @@
+{
+  "query": "When did REACH legislation come into effect across the EU, and what organization was established to publicize its implementation?",
+  "response": [
+    "doc_310.txt",
+    "doc_315.txt",
+    "doc_311.txt",
+    "doc_313.txt",
+    "doc_312.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what context does the text describe a feeling similar to being in a “James Bond movie”?",
+  "response": [
+    "doc_21344.txt",
+    "doc_21343.txt",
+    "doc_21348.txt",
+    "doc_21347.txt",
+    "doc_21345.txt"
+  ]
+}

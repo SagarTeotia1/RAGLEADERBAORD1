@@ -1,0 +1,10 @@
+{
+  "query": "What is a common game played by Inuit related to walrus skulls?",
+  "response": [
+    "doc_2746.txt",
+    "doc_2752.txt",
+    "doc_12424.txt",
+    "doc_1870.txt",
+    "doc_18682.txt"
+  ]
+}

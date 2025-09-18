@@ -1,0 +1,10 @@
+{
+  "query": "Who did Roger Federer lose to in the second round of the 2013 Wimbledon Championships?",
+  "response": [
+    "doc_3292.txt",
+    "doc_19632.txt",
+    "doc_21527.txt",
+    "doc_19167.txt",
+    "doc_21056.txt"
+  ]
+}

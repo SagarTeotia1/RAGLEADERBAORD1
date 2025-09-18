@@ -1,0 +1,10 @@
+{
+  "query": "During what century did the American Civil War occur?",
+  "response": [
+    "doc_206.txt",
+    "doc_198.txt",
+    "doc_200.txt",
+    "doc_11833.txt",
+    "doc_202.txt"
+  ]
+}

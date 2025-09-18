@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, when did the first \"O\" in the Hollywood Sign begin to deteriorate, and what happened to the third \"O\"?",
+  "response": [
+    "doc_11747.txt",
+    "doc_11751.txt",
+    "doc_11752.txt",
+    "doc_11746.txt",
+    "doc_11748.txt"
+  ]
+}

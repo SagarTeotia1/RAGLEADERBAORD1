@@ -1,0 +1,10 @@
+{
+  "query": "What was the typical timeframe for Sunday dinners hosted by Dan Smith and Steve McDonagh?",
+  "response": [
+    "doc_7823.txt",
+    "doc_7827.txt",
+    "doc_7821.txt",
+    "doc_7822.txt",
+    "doc_7818.txt"
+  ]
+}

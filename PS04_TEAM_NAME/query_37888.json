@@ -1,0 +1,10 @@
+{
+  "query": "What specific organizations does the European Parliament pay affiliation fees to, as listed in the passage?",
+  "response": [
+    "doc_22228.txt",
+    "doc_2657.txt",
+    "doc_22229.txt",
+    "doc_22223.txt",
+    "doc_22224.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which countries are often considered part of North Africa, as referenced in the AncestryDNA link?",
+  "response": [
+    "doc_8784.txt",
+    "doc_8789.txt",
+    "doc_8788.txt",
+    "doc_8786.txt",
+    "doc_8787.txt"
+  ]
+}

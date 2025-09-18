@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of Laertes’ sister?",
+  "response": [
+    "doc_7108.txt",
+    "doc_7107.txt",
+    "doc_7109.txt",
+    "doc_7105.txt",
+    "doc_7104.txt"
+  ]
+}

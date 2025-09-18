@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Initialized Capital founded, and where is it headquartered?",
+  "response": [
+    "doc_23583.txt",
+    "doc_23587.txt",
+    "doc_23590.txt",
+    "doc_23582.txt",
+    "doc_23588.txt"
+  ]
+}

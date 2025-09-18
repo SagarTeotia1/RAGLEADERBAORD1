@@ -1,0 +1,10 @@
+{
+  "query": "Who was Mark Harmon, star of TV’s NCIS, compared to in an article from Wilson Living Magazine?",
+  "response": [
+    "doc_4871.txt",
+    "doc_4878.txt",
+    "doc_16137.txt",
+    "doc_5060.txt",
+    "doc_10357.txt"
+  ]
+}

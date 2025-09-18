@@ -1,0 +1,10 @@
+{
+  "query": "What was the headline of a newspaper article published on July 4, 1957, regarding Grant’s triumph at Vicksburg?",
+  "response": [
+    "doc_3850.txt",
+    "doc_3849.txt",
+    "doc_3851.txt",
+    "doc_3853.txt",
+    "doc_3858.txt"
+  ]
+}

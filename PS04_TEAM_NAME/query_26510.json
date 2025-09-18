@@ -1,0 +1,10 @@
+{
+  "query": "What names are associated with individuals buried in the same vault as King Charles I?",
+  "response": [
+    "doc_458.txt",
+    "doc_15413.txt",
+    "doc_21071.txt",
+    "doc_460.txt",
+    "doc_463.txt"
+  ]
+}

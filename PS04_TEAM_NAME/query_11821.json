@@ -1,0 +1,10 @@
+{
+  "query": "What play was produced for PBS in 1973 featuring Jos Prez as God and Bill Bixby as Tandy?",
+  "response": [
+    "doc_6878.txt",
+    "doc_18854.txt",
+    "doc_18843.txt",
+    "doc_11625.txt",
+    "doc_18836.txt"
+  ]
+}

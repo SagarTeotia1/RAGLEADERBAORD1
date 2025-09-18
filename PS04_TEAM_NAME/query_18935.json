@@ -1,0 +1,10 @@
+{
+  "query": "When did the demonstrations at Tiananmen Square begin?",
+  "response": [
+    "doc_10988.txt",
+    "doc_10972.txt",
+    "doc_10979.txt",
+    "doc_10976.txt",
+    "doc_10975.txt"
+  ]
+}

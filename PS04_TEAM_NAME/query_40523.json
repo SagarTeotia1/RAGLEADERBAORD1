@@ -1,0 +1,10 @@
+{
+  "query": "How many times did Peter deny Jesus according to Jesus’ initial prediction?",
+  "response": [
+    "doc_23703.txt",
+    "doc_23697.txt",
+    "doc_23698.txt",
+    "doc_23702.txt",
+    "doc_23705.txt"
+  ]
+}

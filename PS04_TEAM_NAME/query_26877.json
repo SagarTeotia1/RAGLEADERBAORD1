@@ -1,0 +1,10 @@
+{
+  "query": "Which song by Rihanna samples Enya’s “One by One”?",
+  "response": [
+    "doc_15613.txt",
+    "doc_15612.txt",
+    "doc_18601.txt",
+    "doc_14726.txt",
+    "doc_7536.txt"
+  ]
+}

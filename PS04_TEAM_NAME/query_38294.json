@@ -1,0 +1,10 @@
+{
+  "query": "Who took his seat as a member of the U.S.?",
+  "response": [
+    "doc_12836.txt",
+    "doc_1926.txt",
+    "doc_18465.txt",
+    "doc_5982.txt",
+    "doc_1925.txt"
+  ]
+}

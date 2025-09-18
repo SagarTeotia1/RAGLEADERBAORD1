@@ -1,0 +1,10 @@
+{
+  "query": "What geographical area does the Division of Kingston cover in South Australia?",
+  "response": [
+    "doc_11016.txt",
+    "doc_21276.txt",
+    "doc_11012.txt",
+    "doc_21272.txt",
+    "doc_11015.txt"
+  ]
+}

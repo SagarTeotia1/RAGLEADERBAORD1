@@ -1,0 +1,10 @@
+{
+  "query": "In what decade was Victor Ehrenberg a historian?",
+  "response": [
+    "doc_23520.txt",
+    "doc_12814.txt",
+    "doc_12535.txt",
+    "doc_12819.txt",
+    "doc_12823.txt"
+  ]
+}

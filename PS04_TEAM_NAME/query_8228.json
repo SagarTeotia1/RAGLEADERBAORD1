@@ -1,0 +1,10 @@
+{
+  "query": "What type of organization is The Salvation Army described as?",
+  "response": [
+    "doc_4756.txt",
+    "doc_4762.txt",
+    "doc_4759.txt",
+    "doc_4760.txt",
+    "doc_4761.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Eric Weems' college football team?",
+  "response": [
+    "doc_6726.txt",
+    "doc_6725.txt",
+    "doc_20070.txt",
+    "doc_20067.txt",
+    "doc_24234.txt"
+  ]
+}

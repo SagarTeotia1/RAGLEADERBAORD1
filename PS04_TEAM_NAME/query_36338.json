@@ -1,0 +1,10 @@
+{
+  "query": "What types of awards were recognized in Mexico according to the provided text?",
+  "response": [
+    "doc_21179.txt",
+    "doc_21182.txt",
+    "doc_21180.txt",
+    "doc_21181.txt",
+    "doc_21172.txt"
+  ]
+}

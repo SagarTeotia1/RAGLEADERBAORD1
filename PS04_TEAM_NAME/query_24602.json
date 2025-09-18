@@ -1,0 +1,10 @@
+{
+  "query": "What three specific suggestions did the Committee on Legal Affairs propose to be incorporated into the motion for a resolution?",
+  "response": [
+    "doc_3092.txt",
+    "doc_7296.txt",
+    "doc_17371.txt",
+    "doc_12151.txt",
+    "doc_11817.txt"
+  ]
+}

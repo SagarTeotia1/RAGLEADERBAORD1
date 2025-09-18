@@ -1,0 +1,10 @@
+{
+  "query": "What is the relationship between the author and the bookstore proprietress featured in *The Big Sleep*?",
+  "response": [
+    "doc_21538.txt",
+    "doc_21539.txt",
+    "doc_21531.txt",
+    "doc_21534.txt",
+    "doc_21532.txt"
+  ]
+}

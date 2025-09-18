@@ -1,0 +1,10 @@
+{
+  "query": "What word is listed alongside “Goethe”?",
+  "response": [
+    "doc_19935.txt",
+    "doc_21326.txt",
+    "doc_8262.txt",
+    "doc_10751.txt",
+    "doc_8260.txt"
+  ]
+}

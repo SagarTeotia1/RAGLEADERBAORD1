@@ -1,0 +1,10 @@
+{
+  "query": "What was the House doing during the meeting involving Hollins?",
+  "response": [
+    "doc_5968.txt",
+    "doc_10674.txt",
+    "doc_1921.txt",
+    "doc_1925.txt",
+    "doc_10010.txt"
+  ]
+}

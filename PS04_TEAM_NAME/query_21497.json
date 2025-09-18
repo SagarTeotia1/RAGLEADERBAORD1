@@ -1,0 +1,10 @@
+{
+  "query": "What does the `fprintf()` function do, as described in the Open Group documentation?",
+  "response": [
+    "doc_12392.txt",
+    "doc_12391.txt",
+    "doc_21667.txt",
+    "doc_21676.txt",
+    "doc_21668.txt"
+  ]
+}

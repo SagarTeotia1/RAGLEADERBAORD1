@@ -1,0 +1,10 @@
+{
+  "query": "What was the age of John Rowlands when he became an inmate at the St. Asaph Union?",
+  "response": [
+    "doc_19469.txt",
+    "doc_16461.txt",
+    "doc_16458.txt",
+    "doc_16448.txt",
+    "doc_17298.txt"
+  ]
+}

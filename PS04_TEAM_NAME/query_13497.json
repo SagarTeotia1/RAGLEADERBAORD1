@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the masterpiece that Daphne du Maurier wrote, and what was it inspired by?",
+  "response": [
+    "doc_7882.txt",
+    "doc_7885.txt",
+    "doc_7884.txt",
+    "doc_7883.txt",
+    "doc_7886.txt"
+  ]
+}

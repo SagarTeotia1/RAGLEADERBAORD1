@@ -1,0 +1,10 @@
+{
+  "query": "What regional Convention is being referenced in the resolution?",
+  "response": [
+    "doc_9103.txt",
+    "doc_19063.txt",
+    "doc_17368.txt",
+    "doc_17344.txt",
+    "doc_19979.txt"
+  ]
+}

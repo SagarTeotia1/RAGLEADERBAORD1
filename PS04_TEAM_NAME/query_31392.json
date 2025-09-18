@@ -1,0 +1,10 @@
+{
+  "query": "What is the description of Manhattan Island according to the text?",
+  "response": [
+    "doc_18339.txt",
+    "doc_18343.txt",
+    "doc_18345.txt",
+    "doc_12981.txt",
+    "doc_18344.txt"
+  ]
+}

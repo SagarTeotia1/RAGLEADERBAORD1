@@ -1,0 +1,10 @@
+{
+  "query": "What is one topic discussed in the Reuters Washington Summit?",
+  "response": [
+    "doc_15389.txt",
+    "doc_22332.txt",
+    "doc_19902.txt",
+    "doc_8670.txt",
+    "doc_19903.txt"
+  ]
+}

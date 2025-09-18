@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the actor who played Stark in one of the featured films?",
+  "response": [
+    "doc_3060.txt",
+    "doc_18823.txt",
+    "doc_17132.txt",
+    "doc_18828.txt",
+    "doc_18822.txt"
+  ]
+}

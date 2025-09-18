@@ -1,0 +1,10 @@
+{
+  "query": "Which award did Lacy win for *Room to Swing*, and which organization presented it?",
+  "response": [
+    "doc_5774.txt",
+    "doc_1488.txt",
+    "doc_17029.txt",
+    "doc_2796.txt",
+    "doc_5760.txt"
+  ]
+}

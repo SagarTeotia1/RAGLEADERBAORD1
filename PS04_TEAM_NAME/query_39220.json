@@ -1,0 +1,10 @@
+{
+  "query": "According to a report from The Weekly Standard, how much did the stimulus cost per job?",
+  "response": [
+    "doc_22953.txt",
+    "doc_22954.txt",
+    "doc_22952.txt",
+    "doc_22955.txt",
+    "doc_22951.txt"
+  ]
+}

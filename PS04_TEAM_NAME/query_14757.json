@@ -1,0 +1,10 @@
+{
+  "query": "How long was the race in Waterloo?",
+  "response": [
+    "doc_8549.txt",
+    "doc_8546.txt",
+    "doc_8554.txt",
+    "doc_10052.txt",
+    "doc_8543.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the film *Anti-Clock* released, and where did it receive significant critical acclaim?",
+  "response": [
+    "doc_23513.txt",
+    "doc_15010.txt",
+    "doc_4591.txt",
+    "doc_4919.txt",
+    "doc_5327.txt"
+  ]
+}

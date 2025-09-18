@@ -1,0 +1,10 @@
+{
+  "query": "Which *Star Wars* characters appear in the *Star Wars* comic series published in 2015?",
+  "response": [
+    "doc_17129.txt",
+    "doc_17130.txt",
+    "doc_17131.txt",
+    "doc_21367.txt",
+    "doc_8404.txt"
+  ]
+}

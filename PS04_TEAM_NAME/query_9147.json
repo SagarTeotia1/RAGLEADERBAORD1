@@ -1,0 +1,10 @@
+{
+  "query": "What was a notable activity related to a Minnesota figure mentioned in the text?",
+  "response": [
+    "doc_8292.txt",
+    "doc_8293.txt",
+    "doc_8282.txt",
+    "doc_8279.txt",
+    "doc_8290.txt"
+  ]
+}

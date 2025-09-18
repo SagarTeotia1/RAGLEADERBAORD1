@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary concern cited in the passages regarding the potential expansion of the Korean War beyond its borders?",
+  "response": [
+    "doc_16200.txt",
+    "doc_18399.txt",
+    "doc_16206.txt",
+    "doc_18396.txt",
+    "doc_16203.txt"
+  ]
+}

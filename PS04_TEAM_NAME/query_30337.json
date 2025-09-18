@@ -1,0 +1,10 @@
+{
+  "query": "What is one way to reduce driving time to Portugal?",
+  "response": [
+    "doc_17640.txt",
+    "doc_17646.txt",
+    "doc_17641.txt",
+    "doc_17639.txt",
+    "doc_17647.txt"
+  ]
+}

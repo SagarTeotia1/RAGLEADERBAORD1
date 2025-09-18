@@ -1,0 +1,10 @@
+{
+  "query": "Besides One World Trade Center, what other building in New York City is mentioned as being among the tallest?",
+  "response": [
+    "doc_14168.txt",
+    "doc_14164.txt",
+    "doc_14171.txt",
+    "doc_14167.txt",
+    "doc_14178.txt"
+  ]
+}

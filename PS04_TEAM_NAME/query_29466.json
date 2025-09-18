@@ -1,0 +1,10 @@
+{
+  "query": "Which actor reprised their role as Robert Langdon in the 2016 film adaptation of *Inferno*?",
+  "response": [
+    "doc_17142.txt",
+    "doc_20160.txt",
+    "doc_19284.txt",
+    "doc_17141.txt",
+    "doc_781.txt"
+  ]
+}

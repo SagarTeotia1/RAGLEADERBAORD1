@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Kelsey Grammer host a tribute to Hope?",
+  "response": [
+    "doc_19011.txt",
+    "doc_19012.txt",
+    "doc_18863.txt",
+    "doc_18861.txt",
+    "doc_15013.txt"
+  ]
+}

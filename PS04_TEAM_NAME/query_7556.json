@@ -1,0 +1,10 @@
+{
+  "query": "What was the focus of the event that Greg Proops attended, as described in the “leader” article?",
+  "response": [
+    "doc_22294.txt",
+    "doc_4801.txt",
+    "doc_5272.txt",
+    "doc_5275.txt",
+    "doc_13543.txt"
+  ]
+}

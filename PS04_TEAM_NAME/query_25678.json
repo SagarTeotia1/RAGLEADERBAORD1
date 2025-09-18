@@ -1,0 +1,10 @@
+{
+  "query": "According to Frank Borman, what must be earned every day?",
+  "response": [
+    "doc_14883.txt",
+    "doc_14884.txt",
+    "doc_14879.txt",
+    "doc_14880.txt",
+    "doc_14881.txt"
+  ]
+}

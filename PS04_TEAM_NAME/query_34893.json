@@ -1,0 +1,10 @@
+{
+  "query": "What event did someone recall a party at, where her father introduced Miller?",
+  "response": [
+    "doc_3030.txt",
+    "doc_12270.txt",
+    "doc_2776.txt",
+    "doc_2765.txt",
+    "doc_2766.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the Federal Reserve planning to do regarding bond purchases?",
+  "response": [
+    "doc_22953.txt",
+    "doc_5008.txt",
+    "doc_10339.txt",
+    "doc_23010.txt",
+    "doc_9949.txt"
+  ]
+}

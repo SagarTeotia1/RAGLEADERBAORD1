@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was Walter Matthau’s father’s profession?",
+  "response": [
+    "doc_18098.txt",
+    "doc_18097.txt",
+    "doc_18103.txt",
+    "doc_18100.txt",
+    "doc_18099.txt"
+  ]
+}

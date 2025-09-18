@@ -1,0 +1,10 @@
+{
+  "query": "How far is Junípero Serra High School from downtown Los Angeles?",
+  "response": [
+    "doc_10511.txt",
+    "doc_8056.txt",
+    "doc_15616.txt",
+    "doc_15626.txt",
+    "doc_15619.txt"
+  ]
+}

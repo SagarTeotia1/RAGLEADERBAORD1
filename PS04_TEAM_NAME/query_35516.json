@@ -1,0 +1,10 @@
+{
+  "query": "What events led to the assassination of Egyptian President Sadat?",
+  "response": [
+    "doc_20672.txt",
+    "doc_5347.txt",
+    "doc_20676.txt",
+    "doc_20678.txt",
+    "doc_20685.txt"
+  ]
+}

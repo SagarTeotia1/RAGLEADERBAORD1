@@ -1,0 +1,10 @@
+{
+  "query": "What geographical feature separates Gibraltar and Spain in Europe from Morocco in Africa?",
+  "response": [
+    "doc_3267.txt",
+    "doc_8683.txt",
+    "doc_3280.txt",
+    "doc_3279.txt",
+    "doc_8685.txt"
+  ]
+}

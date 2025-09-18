@@ -1,0 +1,10 @@
+{
+  "query": "Whom did they meet in the US administration?",
+  "response": [
+    "doc_17886.txt",
+    "doc_20676.txt",
+    "doc_16238.txt",
+    "doc_16233.txt",
+    "doc_17115.txt"
+  ]
+}

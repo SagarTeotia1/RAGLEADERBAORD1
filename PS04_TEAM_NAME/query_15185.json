@@ -1,0 +1,10 @@
+{
+  "query": "What type of play did John Patrick write that received a Pulitzer Prize in 1954?",
+  "response": [
+    "doc_8804.txt",
+    "doc_8805.txt",
+    "doc_8802.txt",
+    "doc_8808.txt",
+    "doc_8807.txt"
+  ]
+}

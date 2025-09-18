@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the links, what was Victor Mature’s father’s favorite actor?",
+  "response": [
+    "doc_18105.txt",
+    "doc_18101.txt",
+    "doc_18098.txt",
+    "doc_18100.txt",
+    "doc_18829.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Besides Macy’s Herald Square, what other well-known stores are mentioned as being located on Fifth Avenue in New York City?",
+  "response": [
+    "doc_21996.txt",
+    "doc_21994.txt",
+    "doc_21997.txt",
+    "doc_21995.txt",
+    "doc_21992.txt"
+  ]
+}

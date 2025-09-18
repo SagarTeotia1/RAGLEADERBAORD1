@@ -1,0 +1,10 @@
+{
+  "query": "In what state did Askew coach at Van Buren High School?",
+  "response": [
+    "doc_4741.txt",
+    "doc_4740.txt",
+    "doc_24240.txt",
+    "doc_12992.txt",
+    "doc_12989.txt"
+  ]
+}

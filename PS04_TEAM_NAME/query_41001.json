@@ -1,0 +1,10 @@
+{
+  "query": "What role did Scott Spiegel play in *Within the Woods*?",
+  "response": [
+    "doc_23996.txt",
+    "doc_3202.txt",
+    "doc_3201.txt",
+    "doc_19278.txt",
+    "doc_19280.txt"
+  ]
+}

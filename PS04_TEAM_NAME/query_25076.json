@@ -1,0 +1,10 @@
+{
+  "query": "During which year did Beethoven meet the King of Prussia, Friedrich Wilhelm II?",
+  "response": [
+    "doc_14564.txt",
+    "doc_14558.txt",
+    "doc_14557.txt",
+    "doc_14554.txt",
+    "doc_14555.txt"
+  ]
+}

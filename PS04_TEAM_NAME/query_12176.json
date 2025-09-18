@@ -1,0 +1,10 @@
+{
+  "query": "Who married Hamlet’s uncle?",
+  "response": [
+    "doc_7109.txt",
+    "doc_7117.txt",
+    "doc_7107.txt",
+    "doc_7104.txt",
+    "doc_7111.txt"
+  ]
+}

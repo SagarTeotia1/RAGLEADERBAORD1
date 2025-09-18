@@ -1,0 +1,10 @@
+{
+  "query": "According to the Complex article, what is a key characteristic of the basketball movies listed as “greatest”?",
+  "response": [
+    "doc_20202.txt",
+    "doc_20201.txt",
+    "doc_20198.txt",
+    "doc_20203.txt",
+    "doc_5574.txt"
+  ]
+}

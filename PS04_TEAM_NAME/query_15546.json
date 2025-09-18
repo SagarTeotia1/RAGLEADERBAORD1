@@ -1,0 +1,10 @@
+{
+  "query": "When did Jim Morrison visit Charles Manson and the Manson Family?",
+  "response": [
+    "doc_9003.txt",
+    "doc_9004.txt",
+    "doc_9009.txt",
+    "doc_9008.txt",
+    "doc_9005.txt"
+  ]
+}

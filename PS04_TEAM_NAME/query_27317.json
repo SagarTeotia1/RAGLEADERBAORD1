@@ -1,0 +1,10 @@
+{
+  "query": "Which state is Milwaukee located in, and what is its ranking in terms of population size within the United States?",
+  "response": [
+    "doc_8283.txt",
+    "doc_8278.txt",
+    "doc_8284.txt",
+    "doc_8285.txt",
+    "doc_8279.txt"
+  ]
+}

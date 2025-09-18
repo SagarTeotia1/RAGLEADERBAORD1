@@ -1,0 +1,10 @@
+{
+  "query": "What features are observed on the Moon’s surface that indicate compression?",
+  "response": [
+    "doc_12277.txt",
+    "doc_12276.txt",
+    "doc_13982.txt",
+    "doc_13983.txt",
+    "doc_12280.txt"
+  ]
+}

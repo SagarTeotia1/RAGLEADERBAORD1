@@ -1,0 +1,10 @@
+{
+  "query": "What is the proposed power output of the photovoltaic plant in Cisterna?",
+  "response": [
+    "doc_16442.txt",
+    "doc_7964.txt",
+    "doc_12802.txt",
+    "doc_3212.txt",
+    "doc_16161.txt"
+  ]
+}

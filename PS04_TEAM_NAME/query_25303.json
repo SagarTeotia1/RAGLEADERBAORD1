@@ -1,0 +1,10 @@
+{
+  "query": "Which film stars Jeff Bridges, Charles Grodin, and Jessica Lange?",
+  "response": [
+    "doc_2266.txt",
+    "doc_10904.txt",
+    "doc_12760.txt",
+    "doc_15278.txt",
+    "doc_22121.txt"
+  ]
+}

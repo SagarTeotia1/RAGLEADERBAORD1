@@ -1,0 +1,10 @@
+{
+  "query": "When did Katy Perry release her debut studio album?",
+  "response": [
+    "doc_8122.txt",
+    "doc_8121.txt",
+    "doc_11677.txt",
+    "doc_2346.txt",
+    "doc_685.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of uniforms do people wear at the Royal Ballet?",
+  "response": [
+    "doc_3971.txt",
+    "doc_3973.txt",
+    "doc_3970.txt",
+    "doc_3972.txt",
+    "doc_18766.txt"
+  ]
+}

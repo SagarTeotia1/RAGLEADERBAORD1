@@ -1,0 +1,10 @@
+{
+  "query": "What legislative resolution is being considered by the European Parliament?",
+  "response": [
+    "doc_14226.txt",
+    "doc_9874.txt",
+    "doc_19662.txt",
+    "doc_5650.txt",
+    "doc_3090.txt"
+  ]
+}

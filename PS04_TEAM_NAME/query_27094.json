@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what event led to Saudi Arabia’s formation?",
+  "response": [
+    "doc_15056.txt",
+    "doc_9574.txt",
+    "doc_9583.txt",
+    "doc_5350.txt",
+    "doc_15728.txt"
+  ]
+}

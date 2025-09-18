@@ -1,0 +1,10 @@
+{
+  "query": "What was the Soviet space station called that two cosmonauts were orbiting?",
+  "response": [
+    "doc_619.txt",
+    "doc_618.txt",
+    "doc_616.txt",
+    "doc_617.txt",
+    "doc_607.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many zoos are currently operating in Bulgaria?",
+  "response": [
+    "doc_6030.txt",
+    "doc_18496.txt",
+    "doc_20388.txt",
+    "doc_19732.txt",
+    "doc_3938.txt"
+  ]
+}

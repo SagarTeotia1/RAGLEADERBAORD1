@@ -1,0 +1,10 @@
+{
+  "query": "Which opera featured a number sung at the beginning by the American company?",
+  "response": [
+    "doc_15242.txt",
+    "doc_323.txt",
+    "doc_322.txt",
+    "doc_10464.txt",
+    "doc_10463.txt"
+  ]
+}

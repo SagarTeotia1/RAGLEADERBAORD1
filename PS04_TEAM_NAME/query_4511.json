@@ -1,0 +1,10 @@
+{
+  "query": "What historical figure was Roxas Boulevard renamed in honor of?",
+  "response": [
+    "doc_2620.txt",
+    "doc_2619.txt",
+    "doc_2630.txt",
+    "doc_2621.txt",
+    "doc_2618.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What aspects of vocational training are included in the European Union’s policy?",
+  "response": [
+    "doc_1918.txt",
+    "doc_6293.txt",
+    "doc_4536.txt",
+    "doc_6292.txt",
+    "doc_14405.txt"
+  ]
+}

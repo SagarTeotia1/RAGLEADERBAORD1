@@ -1,0 +1,10 @@
+{
+  "query": "What activities did Al Capone engage in that generated significant income?",
+  "response": [
+    "doc_12233.txt",
+    "doc_7720.txt",
+    "doc_12242.txt",
+    "doc_7722.txt",
+    "doc_12239.txt"
+  ]
+}

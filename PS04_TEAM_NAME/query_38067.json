@@ -1,0 +1,10 @@
+{
+  "query": "What classic fairy tales are featured in the Oregon Shakespeare Festival’s production of *Into the Woods*?",
+  "response": [
+    "doc_22319.txt",
+    "doc_22309.txt",
+    "doc_22323.txt",
+    "doc_22311.txt",
+    "doc_22313.txt"
+  ]
+}

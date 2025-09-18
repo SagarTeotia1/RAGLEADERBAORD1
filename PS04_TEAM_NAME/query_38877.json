@@ -1,0 +1,10 @@
+{
+  "query": "What body operates both Highams Park and St. James Street railway stations?",
+  "response": [
+    "doc_8672.txt",
+    "doc_16860.txt",
+    "doc_9624.txt",
+    "doc_23444.txt",
+    "doc_14514.txt"
+  ]
+}

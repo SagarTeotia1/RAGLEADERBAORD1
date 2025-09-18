@@ -1,0 +1,10 @@
+{
+  "query": "When did Gorbachev sign a decree regarding Western democracies?",
+  "response": [
+    "doc_19731.txt",
+    "doc_23353.txt",
+    "doc_15933.txt",
+    "doc_23346.txt",
+    "doc_23347.txt"
+  ]
+}

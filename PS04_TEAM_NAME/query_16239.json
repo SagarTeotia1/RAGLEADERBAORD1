@@ -1,0 +1,10 @@
+{
+  "query": "What language is taught alongside English at universities, according to the provided text?",
+  "response": [
+    "doc_5377.txt",
+    "doc_23850.txt",
+    "doc_14437.txt",
+    "doc_3316.txt",
+    "doc_23856.txt"
+  ]
+}

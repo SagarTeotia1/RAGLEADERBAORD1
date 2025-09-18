@@ -1,0 +1,10 @@
+{
+  "query": "In what year did several U.S. physicians begin urging the use of lap belts in their own cars?",
+  "response": [
+    "doc_23477.txt",
+    "doc_23481.txt",
+    "doc_23475.txt",
+    "doc_23476.txt",
+    "doc_23479.txt"
+  ]
+}

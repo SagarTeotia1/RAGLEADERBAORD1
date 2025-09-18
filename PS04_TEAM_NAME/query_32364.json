@@ -1,0 +1,10 @@
+{
+  "query": "What film is recommended as musical accompaniment alongside \"Family\"?",
+  "response": [
+    "doc_6874.txt",
+    "doc_248.txt",
+    "doc_23513.txt",
+    "doc_8896.txt",
+    "doc_246.txt"
+  ]
+}

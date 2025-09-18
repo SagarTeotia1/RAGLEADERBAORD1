@@ -1,0 +1,10 @@
+{
+  "query": "How many films did John Wayne appear in during the sound era?",
+  "response": [
+    "doc_23283.txt",
+    "doc_23291.txt",
+    "doc_23288.txt",
+    "doc_23285.txt",
+    "doc_23281.txt"
+  ]
+}

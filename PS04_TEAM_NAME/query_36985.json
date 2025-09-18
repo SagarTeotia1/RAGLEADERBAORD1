@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Hawaii become the 50th state?",
+  "response": [
+    "doc_21635.txt",
+    "doc_21636.txt",
+    "doc_21653.txt",
+    "doc_21644.txt",
+    "doc_21634.txt"
+  ]
+}

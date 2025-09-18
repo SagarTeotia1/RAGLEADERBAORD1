@@ -1,0 +1,10 @@
+{
+  "query": "Which Slavic states were involved in a war referenced in one of the passages?",
+  "response": [
+    "doc_15910.txt",
+    "doc_15909.txt",
+    "doc_10772.txt",
+    "doc_15918.txt",
+    "doc_7217.txt"
+  ]
+}

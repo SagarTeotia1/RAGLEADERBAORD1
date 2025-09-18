@@ -1,0 +1,10 @@
+{
+  "query": "To what Directive does this text state it is without prejudice?",
+  "response": [
+    "doc_11799.txt",
+    "doc_2834.txt",
+    "doc_2827.txt",
+    "doc_3020.txt",
+    "doc_2831.txt"
+  ]
+}

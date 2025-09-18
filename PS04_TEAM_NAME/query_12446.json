@@ -1,0 +1,10 @@
+{
+  "query": "When did Jack Dempsey lose his heavyweight title?",
+  "response": [
+    "doc_7233.txt",
+    "doc_7237.txt",
+    "doc_7236.txt",
+    "doc_7229.txt",
+    "doc_7222.txt"
+  ]
+}

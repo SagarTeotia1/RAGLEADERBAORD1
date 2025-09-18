@@ -1,0 +1,10 @@
+{
+  "query": "What information must the Commission include in its biannual report on the Agreement’s application?",
+  "response": [
+    "doc_12493.txt",
+    "doc_20825.txt",
+    "doc_13373.txt",
+    "doc_20756.txt",
+    "doc_24110.txt"
+  ]
+}

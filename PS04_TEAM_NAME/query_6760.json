@@ -1,0 +1,10 @@
+{
+  "query": "In what location was the Parthenon and related sculptures found?",
+  "response": [
+    "doc_22657.txt",
+    "doc_3876.txt",
+    "doc_22656.txt",
+    "doc_9932.txt",
+    "doc_3873.txt"
+  ]
+}

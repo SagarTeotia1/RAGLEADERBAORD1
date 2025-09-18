@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what specific item does the Baker and his Wife need to bring to the witch in *Into the Woods*?",
+  "response": [
+    "doc_22311.txt",
+    "doc_22323.txt",
+    "doc_22307.txt",
+    "doc_22310.txt",
+    "doc_22319.txt"
+  ]
+}

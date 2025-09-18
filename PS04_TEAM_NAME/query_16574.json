@@ -1,0 +1,10 @@
+{
+  "query": "What directive was the European Commission studying the proper implementation of?",
+  "response": [
+    "doc_16441.txt",
+    "doc_23845.txt",
+    "doc_11821.txt",
+    "doc_14226.txt",
+    "doc_24096.txt"
+  ]
+}

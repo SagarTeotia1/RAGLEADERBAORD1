@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of Laertes’s father, as referenced in Homer’s *Odyssey*?",
+  "response": [
+    "doc_7107.txt",
+    "doc_7110.txt",
+    "doc_7115.txt",
+    "doc_7108.txt",
+    "doc_7104.txt"
+  ]
+}

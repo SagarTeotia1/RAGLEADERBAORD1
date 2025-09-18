@@ -1,0 +1,10 @@
+{
+  "query": "Who was Rocky Marciano’s opponent in his last six title defenses?",
+  "response": [
+    "doc_6794.txt",
+    "doc_7237.txt",
+    "doc_6795.txt",
+    "doc_7223.txt",
+    "doc_7230.txt"
+  ]
+}

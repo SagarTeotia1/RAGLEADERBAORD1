@@ -1,0 +1,10 @@
+{
+  "query": "What happened at Williams College regarding their soccer team’s victory?",
+  "response": [
+    "doc_5359.txt",
+    "doc_16797.txt",
+    "doc_20065.txt",
+    "doc_6211.txt",
+    "doc_20193.txt"
+  ]
+}

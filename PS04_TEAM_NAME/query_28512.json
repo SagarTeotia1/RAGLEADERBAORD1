@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Paul Wellstone teach at Carleton College?",
+  "response": [
+    "doc_16619.txt",
+    "doc_16626.txt",
+    "doc_16615.txt",
+    "doc_16610.txt",
+    "doc_16625.txt"
+  ]
+}

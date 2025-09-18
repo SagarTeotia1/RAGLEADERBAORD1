@@ -1,0 +1,10 @@
+{
+  "query": "What year did \"The 400 Blows\" triumph in Cannes?",
+  "response": [
+    "doc_21659.txt",
+    "doc_21655.txt",
+    "doc_21656.txt",
+    "doc_3227.txt",
+    "doc_21654.txt"
+  ]
+}

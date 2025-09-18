@@ -1,0 +1,10 @@
+{
+  "query": "According to the Smithsonian article, how did goulash originally begin – as a simple stew or a complex dish?",
+  "response": [
+    "doc_8754.txt",
+    "doc_14998.txt",
+    "doc_14999.txt",
+    "doc_15000.txt",
+    "doc_8752.txt"
+  ]
+}

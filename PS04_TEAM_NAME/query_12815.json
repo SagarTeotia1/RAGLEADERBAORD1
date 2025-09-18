@@ -1,0 +1,10 @@
+{
+  "query": "Which Major League Baseball teams did Ray Culp pitch for?",
+  "response": [
+    "doc_7451.txt",
+    "doc_22499.txt",
+    "doc_361.txt",
+    "doc_2363.txt",
+    "doc_362.txt"
+  ]
+}

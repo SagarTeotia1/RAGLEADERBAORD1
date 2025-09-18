@@ -1,0 +1,10 @@
+{
+  "query": "What is the distance between Easter Island and Chile?",
+  "response": [
+    "doc_2253.txt",
+    "doc_8839.txt",
+    "doc_2243.txt",
+    "doc_2238.txt",
+    "doc_2237.txt"
+  ]
+}

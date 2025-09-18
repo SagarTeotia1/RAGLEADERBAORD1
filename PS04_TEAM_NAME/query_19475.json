@@ -1,0 +1,10 @@
+{
+  "query": "Which college football team played home games at the Louisiana Superdome from 1975 to 2013?",
+  "response": [
+    "doc_11256.txt",
+    "doc_11265.txt",
+    "doc_11255.txt",
+    "doc_11269.txt",
+    "doc_11266.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the Lieutenant’s rank in the Navy?",
+  "response": [
+    "doc_6221.txt",
+    "doc_19093.txt",
+    "doc_9641.txt",
+    "doc_2682.txt",
+    "doc_15824.txt"
+  ]
+}

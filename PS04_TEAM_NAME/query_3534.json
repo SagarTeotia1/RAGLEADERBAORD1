@@ -1,0 +1,10 @@
+{
+  "query": "What event is referred to as the “Red Scare” in the provided texts?",
+  "response": [
+    "doc_2092.txt",
+    "doc_2095.txt",
+    "doc_2099.txt",
+    "doc_2098.txt",
+    "doc_2103.txt"
+  ]
+}

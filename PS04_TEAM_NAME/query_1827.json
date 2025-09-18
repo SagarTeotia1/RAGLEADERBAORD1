@@ -1,0 +1,10 @@
+{
+  "query": "Which groups were represented by speakers during the debate on the future of the sheep/lamb and goat sector in Europe?",
+  "response": [
+    "doc_1038.txt",
+    "doc_3920.txt",
+    "doc_22726.txt",
+    "doc_17064.txt",
+    "doc_6401.txt"
+  ]
+}

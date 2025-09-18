@@ -1,0 +1,10 @@
+{
+  "query": "What geographic areas does Wethersfield Junior-Senior High School serve?",
+  "response": [
+    "doc_11199.txt",
+    "doc_10504.txt",
+    "doc_11201.txt",
+    "doc_11200.txt",
+    "doc_11197.txt"
+  ]
+}

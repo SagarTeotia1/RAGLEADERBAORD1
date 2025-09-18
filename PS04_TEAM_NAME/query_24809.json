@@ -1,0 +1,10 @@
+{
+  "query": "What number is associated with the word \"ENGAGED\"?",
+  "response": [
+    "doc_14585.txt",
+    "doc_14591.txt",
+    "doc_14598.txt",
+    "doc_14590.txt",
+    "doc_14584.txt"
+  ]
+}

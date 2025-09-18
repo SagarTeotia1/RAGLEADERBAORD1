@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what was the primary motivation of the Zodiac killer?",
+  "response": [
+    "doc_9011.txt",
+    "doc_1479.txt",
+    "doc_14016.txt",
+    "doc_9006.txt",
+    "doc_9010.txt"
+  ]
+}

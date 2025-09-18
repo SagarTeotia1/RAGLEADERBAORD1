@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, who played a British real estate agent in the beginning scene of the film *The Outsiders*?",
+  "response": [
+    "doc_3522.txt",
+    "doc_3520.txt",
+    "doc_3518.txt",
+    "doc_3521.txt",
+    "doc_3519.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What year was Olivia d’Abo born?",
+  "response": [
+    "doc_17053.txt",
+    "doc_17052.txt",
+    "doc_17055.txt",
+    "doc_17054.txt",
+    "doc_22630.txt"
+  ]
+}

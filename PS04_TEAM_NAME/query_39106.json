@@ -1,0 +1,10 @@
+{
+  "query": "What international documents does the European Parliament have regard to when considering this resolution?",
+  "response": [
+    "doc_23108.txt",
+    "doc_4663.txt",
+    "doc_4666.txt",
+    "doc_4697.txt",
+    "doc_22877.txt"
+  ]
+}

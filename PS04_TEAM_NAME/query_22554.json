@@ -1,0 +1,10 @@
+{
+  "query": "How many Super Bowl championships did Joe Greene win during his playing career?",
+  "response": [
+    "doc_12993.txt",
+    "doc_12994.txt",
+    "doc_12988.txt",
+    "doc_12987.txt",
+    "doc_12995.txt"
+  ]
+}

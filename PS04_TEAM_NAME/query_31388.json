@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Calabro announce the Portland Trail Blazers’ television play-by-play?",
+  "response": [
+    "doc_18338.txt",
+    "doc_18337.txt",
+    "doc_18335.txt",
+    "doc_5573.txt",
+    "doc_5579.txt"
+  ]
+}

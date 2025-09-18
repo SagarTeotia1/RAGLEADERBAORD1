@@ -1,0 +1,10 @@
+{
+  "query": "What did Hayes’ mother say he did before driving off?",
+  "response": [
+    "doc_13889.txt",
+    "doc_13888.txt",
+    "doc_4720.txt",
+    "doc_13880.txt",
+    "doc_6564.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What musical instruments does Terry Woods specialize in playing?",
+  "response": [
+    "doc_2792.txt",
+    "doc_20903.txt",
+    "doc_2796.txt",
+    "doc_5256.txt",
+    "doc_20895.txt"
+  ]
+}

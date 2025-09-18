@@ -1,0 +1,10 @@
+{
+  "query": "According to the GSA document, what percentage of parking is reserved for alternative fuels and car sharing vehicles?",
+  "response": [
+    "doc_16118.txt",
+    "doc_16119.txt",
+    "doc_16111.txt",
+    "doc_16120.txt",
+    "doc_5614.txt"
+  ]
+}

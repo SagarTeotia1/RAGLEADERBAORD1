@@ -1,0 +1,10 @@
+{
+  "query": "Which television series used the program to create the “Make Love, Not Warcraft” episode?",
+  "response": [
+    "doc_18110.txt",
+    "doc_18111.txt",
+    "doc_22330.txt",
+    "doc_4444.txt",
+    "doc_22331.txt"
+  ]
+}

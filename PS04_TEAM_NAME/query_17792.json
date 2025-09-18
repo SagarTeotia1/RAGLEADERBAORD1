@@ -1,0 +1,10 @@
+{
+  "query": "What is happening to the ice around the edge of Antarctica?",
+  "response": [
+    "doc_10330.txt",
+    "doc_10324.txt",
+    "doc_10332.txt",
+    "doc_10318.txt",
+    "doc_10320.txt"
+  ]
+}

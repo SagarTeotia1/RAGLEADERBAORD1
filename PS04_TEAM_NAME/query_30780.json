@@ -1,0 +1,10 @@
+{
+  "query": "Which musical holds the record as Broadway’s longest-running hit?",
+  "response": [
+    "doc_9821.txt",
+    "doc_9820.txt",
+    "doc_17927.txt",
+    "doc_17921.txt",
+    "doc_9828.txt"
+  ]
+}

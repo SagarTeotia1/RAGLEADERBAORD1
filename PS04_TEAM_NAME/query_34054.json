@@ -1,0 +1,10 @@
+{
+  "query": "What did the European Council endorse in October 1999 regarding judicial cooperation?",
+  "response": [
+    "doc_19823.txt",
+    "doc_19830.txt",
+    "doc_3424.txt",
+    "doc_21012.txt",
+    "doc_22233.txt"
+  ]
+}

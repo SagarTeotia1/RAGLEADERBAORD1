@@ -1,0 +1,10 @@
+{
+  "query": "What kind of celebration is planned for Paula’s life?",
+  "response": [
+    "doc_12183.txt",
+    "doc_12185.txt",
+    "doc_12177.txt",
+    "doc_12186.txt",
+    "doc_776.txt"
+  ]
+}

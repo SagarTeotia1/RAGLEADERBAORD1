@@ -1,0 +1,10 @@
+{
+  "query": "What is the ranking of Portuguese among European (EU) languages in terms of the number of speakers?",
+  "response": [
+    "doc_10371.txt",
+    "doc_10369.txt",
+    "doc_17652.txt",
+    "doc_17644.txt",
+    "doc_10367.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Bruce Willis’s reported fee for his role in *Expendables 3*?",
+  "response": [
+    "doc_16960.txt",
+    "doc_16959.txt",
+    "doc_16951.txt",
+    "doc_16966.txt",
+    "doc_16968.txt"
+  ]
+}

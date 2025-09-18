@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is Barbara Pierre’s specialty in track and field?",
+  "response": [
+    "doc_13768.txt",
+    "doc_10681.txt",
+    "doc_13777.txt",
+    "doc_13775.txt",
+    "doc_13766.txt"
+  ]
+}

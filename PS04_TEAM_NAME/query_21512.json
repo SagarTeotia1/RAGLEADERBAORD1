@@ -1,0 +1,10 @@
+{
+  "query": "What year did the Indiana University Alumni Association hold an annual concert and festivities?",
+  "response": [
+    "doc_12403.txt",
+    "doc_12404.txt",
+    "doc_12399.txt",
+    "doc_12401.txt",
+    "doc_20200.txt"
+  ]
+}

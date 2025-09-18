@@ -1,0 +1,10 @@
+{
+  "query": "What academic positions has Paul Collomp held?",
+  "response": [
+    "doc_7252.txt",
+    "doc_7251.txt",
+    "doc_15192.txt",
+    "doc_18078.txt",
+    "doc_12824.txt"
+  ]
+}

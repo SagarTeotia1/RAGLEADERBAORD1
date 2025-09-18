@@ -1,0 +1,10 @@
+{
+  "query": "According to Samuel Goldwyn, what should messages be delivered by?",
+  "response": [
+    "doc_20914.txt",
+    "doc_5399.txt",
+    "doc_7684.txt",
+    "doc_9441.txt",
+    "doc_9790.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the Guinness World Record held by the Tama's Rokuto Science Museum in Japan?",
+  "response": [
+    "doc_12723.txt",
+    "doc_12729.txt",
+    "doc_12724.txt",
+    "doc_12728.txt",
+    "doc_12727.txt"
+  ]
+}

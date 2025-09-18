@@ -1,0 +1,10 @@
+{
+  "query": "What are some of the major watercourses mentioned in the Czech Republic’s water management report?",
+  "response": [
+    "doc_82.txt",
+    "doc_77.txt",
+    "doc_81.txt",
+    "doc_80.txt",
+    "doc_79.txt"
+  ]
+}

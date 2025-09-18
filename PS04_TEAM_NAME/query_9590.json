@@ -1,0 +1,10 @@
+{
+  "query": "What are some medications listed in the passage (e.g., Plavix, Seroquel)?",
+  "response": [
+    "doc_5538.txt",
+    "doc_6124.txt",
+    "doc_21882.txt",
+    "doc_19486.txt",
+    "doc_21875.txt"
+  ]
+}

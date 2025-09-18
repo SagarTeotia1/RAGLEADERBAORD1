@@ -1,0 +1,10 @@
+{
+  "query": "What actions has the European Commission taken to address high cereal prices within the EU market?",
+  "response": [
+    "doc_20028.txt",
+    "doc_19700.txt",
+    "doc_14095.txt",
+    "doc_12682.txt",
+    "doc_10802.txt"
+  ]
+}

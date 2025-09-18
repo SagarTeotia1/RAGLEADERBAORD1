@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Gandhi organize a 240-mile march to the sea?",
+  "response": [
+    "doc_1414.txt",
+    "doc_1410.txt",
+    "doc_1411.txt",
+    "doc_1403.txt",
+    "doc_1402.txt"
+  ]
+}

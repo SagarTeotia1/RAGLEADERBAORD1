@@ -1,0 +1,10 @@
+{
+  "query": "What movie features Bill Murray?",
+  "response": [
+    "doc_10018.txt",
+    "doc_10015.txt",
+    "doc_10029.txt",
+    "doc_10027.txt",
+    "doc_10013.txt"
+  ]
+}

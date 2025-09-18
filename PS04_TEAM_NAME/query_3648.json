@@ -1,0 +1,10 @@
+{
+  "query": "Where is Mr. Kurtz located?",
+  "response": [
+    "doc_24009.txt",
+    "doc_8986.txt",
+    "doc_4261.txt",
+    "doc_8993.txt",
+    "doc_22900.txt"
+  ]
+}

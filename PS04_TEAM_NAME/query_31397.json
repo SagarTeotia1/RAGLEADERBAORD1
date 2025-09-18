@@ -1,0 +1,10 @@
+{
+  "query": "What river is mentioned in connection with Columbia University’s expansion?",
+  "response": [
+    "doc_18343.txt",
+    "doc_18345.txt",
+    "doc_22543.txt",
+    "doc_12981.txt",
+    "doc_18346.txt"
+  ]
+}

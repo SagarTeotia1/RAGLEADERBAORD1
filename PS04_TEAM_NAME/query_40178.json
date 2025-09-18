@@ -1,0 +1,10 @@
+{
+  "query": "What was the Battle of Leipzig known as?",
+  "response": [
+    "doc_23516.txt",
+    "doc_23517.txt",
+    "doc_23521.txt",
+    "doc_23523.txt",
+    "doc_23518.txt"
+  ]
+}

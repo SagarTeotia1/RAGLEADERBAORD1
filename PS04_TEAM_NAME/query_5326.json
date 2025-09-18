@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of the Commission communication discussed in the report by Mario Mantovani?",
+  "response": [
+    "doc_24096.txt",
+    "doc_23845.txt",
+    "doc_2635.txt",
+    "doc_9874.txt",
+    "doc_14226.txt"
+  ]
+}

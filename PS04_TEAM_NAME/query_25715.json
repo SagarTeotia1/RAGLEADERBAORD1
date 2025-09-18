@@ -1,0 +1,10 @@
+{
+  "query": "Where was Mugabe’s last posting located?",
+  "response": [
+    "doc_14198.txt",
+    "doc_6526.txt",
+    "doc_10166.txt",
+    "doc_21715.txt",
+    "doc_21280.txt"
+  ]
+}

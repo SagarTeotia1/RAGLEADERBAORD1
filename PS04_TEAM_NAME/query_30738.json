@@ -1,0 +1,10 @@
+{
+  "query": "In what year did George Martin agree to sign the Beatles?",
+  "response": [
+    "doc_9463.txt",
+    "doc_5568.txt",
+    "doc_19992.txt",
+    "doc_2795.txt",
+    "doc_17889.txt"
+  ]
+}

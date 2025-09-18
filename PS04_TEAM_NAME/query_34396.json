@@ -1,0 +1,10 @@
+{
+  "query": "What is the Spanish Main described as?",
+  "response": [
+    "doc_15792.txt",
+    "doc_23533.txt",
+    "doc_15789.txt",
+    "doc_15798.txt",
+    "doc_15801.txt"
+  ]
+}

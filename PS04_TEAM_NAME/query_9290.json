@@ -1,0 +1,10 @@
+{
+  "query": "Which publishing company released *Snowman* in the United States?",
+  "response": [
+    "doc_11939.txt",
+    "doc_698.txt",
+    "doc_11942.txt",
+    "doc_19196.txt",
+    "doc_702.txt"
+  ]
+}

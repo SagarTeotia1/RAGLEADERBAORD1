@@ -1,0 +1,10 @@
+{
+  "query": "What action is the European Parliament being called upon to take regarding the Guantánamo Bay detention centre?",
+  "response": [
+    "doc_1762.txt",
+    "doc_1763.txt",
+    "doc_2799.txt",
+    "doc_19901.txt",
+    "doc_22392.txt"
+  ]
+}

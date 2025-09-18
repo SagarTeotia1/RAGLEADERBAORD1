@@ -1,0 +1,10 @@
+{
+  "query": "What league is mentioned in the passage that produced players who win Super Bowls and are inducted into the Hall of Fame?",
+  "response": [
+    "doc_3576.txt",
+    "doc_12994.txt",
+    "doc_6197.txt",
+    "doc_6206.txt",
+    "doc_1902.txt"
+  ]
+}

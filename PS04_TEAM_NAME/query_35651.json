@@ -1,0 +1,10 @@
+{
+  "query": "According to Amendment 106, what specific articles of Regulation (EC) No 153/2002 are being amended?",
+  "response": [
+    "doc_20791.txt",
+    "doc_14226.txt",
+    "doc_20779.txt",
+    "doc_20795.txt",
+    "doc_9874.txt"
+  ]
+}

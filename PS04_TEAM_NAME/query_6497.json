@@ -1,0 +1,10 @@
+{
+  "query": "How many seasons did the sitcom “The Practice” air?",
+  "response": [
+    "doc_3738.txt",
+    "doc_3741.txt",
+    "doc_3745.txt",
+    "doc_3737.txt",
+    "doc_3739.txt"
+  ]
+}

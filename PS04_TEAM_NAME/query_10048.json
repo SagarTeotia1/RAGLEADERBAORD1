@@ -1,0 +1,10 @@
+{
+  "query": "What precedent did the Council cite, relating to Taiwan’s accession to the WTO, to support the question posed?",
+  "response": [
+    "doc_5825.txt",
+    "doc_9022.txt",
+    "doc_8324.txt",
+    "doc_18122.txt",
+    "doc_18908.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which magazine named Palawan Island the 'Best Island in the World' in 2016?",
+  "response": [
+    "doc_12063.txt",
+    "doc_12062.txt",
+    "doc_12061.txt",
+    "doc_12056.txt",
+    "doc_12057.txt"
+  ]
+}

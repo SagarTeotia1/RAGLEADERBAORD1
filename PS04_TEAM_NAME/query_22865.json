@@ -1,0 +1,10 @@
+{
+  "query": "What type of delegations are discussed in Rule 198?",
+  "response": [
+    "doc_13285.txt",
+    "doc_13282.txt",
+    "doc_13284.txt",
+    "doc_13283.txt",
+    "doc_13280.txt"
+  ]
+}

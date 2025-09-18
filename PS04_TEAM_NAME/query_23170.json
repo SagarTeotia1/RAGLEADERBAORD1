@@ -1,0 +1,10 @@
+{
+  "query": "What is the relationship between the European Central Bank and officers of Parliament?",
+  "response": [
+    "doc_13241.txt",
+    "doc_13239.txt",
+    "doc_7950.txt",
+    "doc_22800.txt",
+    "doc_5708.txt"
+  ]
+}

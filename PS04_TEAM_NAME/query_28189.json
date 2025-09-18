@@ -1,0 +1,10 @@
+{
+  "query": "What type of food is associated with Knott’s Berry Farm?",
+  "response": [
+    "doc_16374.txt",
+    "doc_16375.txt",
+    "doc_16380.txt",
+    "doc_16377.txt",
+    "doc_16378.txt"
+  ]
+}

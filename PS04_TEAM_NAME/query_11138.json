@@ -1,0 +1,10 @@
+{
+  "query": "Approximately what percentage of the population in Egypt has used the internet at least once?",
+  "response": [
+    "doc_6437.txt",
+    "doc_22688.txt",
+    "doc_22691.txt",
+    "doc_22690.txt",
+    "doc_3270.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is the setting of Edgar Allan Poe’s story referenced in the text?",
+  "response": [
+    "doc_4148.txt",
+    "doc_8178.txt",
+    "doc_4150.txt",
+    "doc_4147.txt",
+    "doc_8165.txt"
+  ]
+}

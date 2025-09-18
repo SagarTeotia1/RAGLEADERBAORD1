@@ -1,0 +1,10 @@
+{
+  "query": "Where does the text suggest Jack Frost originate from in terms of cultural customs?",
+  "response": [
+    "doc_700.txt",
+    "doc_699.txt",
+    "doc_698.txt",
+    "doc_702.txt",
+    "doc_703.txt"
+  ]
+}

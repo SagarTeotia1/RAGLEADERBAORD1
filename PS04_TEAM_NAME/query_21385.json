@@ -1,0 +1,10 @@
+{
+  "query": "What year did “I’m a Believer” reach the number one spot on the U.S. Billboard Hot 100 chart?",
+  "response": [
+    "doc_12338.txt",
+    "doc_908.txt",
+    "doc_7545.txt",
+    "doc_7542.txt",
+    "doc_903.txt"
+  ]
+}

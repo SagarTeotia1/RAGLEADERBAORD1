@@ -1,0 +1,10 @@
+{
+  "query": "What is one potential negative quality of Coco Mademoiselle, as described?",
+  "response": [
+    "doc_16862.txt",
+    "doc_16865.txt",
+    "doc_16867.txt",
+    "doc_16864.txt",
+    "doc_16861.txt"
+  ]
+}

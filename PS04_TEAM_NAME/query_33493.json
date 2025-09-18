@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of Paulo Casaca’s parliamentary question to the Commission?",
+  "response": [
+    "doc_2635.txt",
+    "doc_24096.txt",
+    "doc_9874.txt",
+    "doc_14226.txt",
+    "doc_14624.txt"
+  ]
+}

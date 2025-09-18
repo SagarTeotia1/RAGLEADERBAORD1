@@ -1,0 +1,10 @@
+{
+  "query": "What is the current status of Qaddafi forces in Libya?",
+  "response": [
+    "doc_5346.txt",
+    "doc_5345.txt",
+    "doc_5344.txt",
+    "doc_5349.txt",
+    "doc_5350.txt"
+  ]
+}

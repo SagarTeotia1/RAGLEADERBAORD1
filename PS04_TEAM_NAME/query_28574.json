@@ -1,0 +1,10 @@
+{
+  "query": "What documentary influenced William Friedkin’s work on “The French Connection”?",
+  "response": [
+    "doc_1888.txt",
+    "doc_7549.txt",
+    "doc_5324.txt",
+    "doc_21655.txt",
+    "doc_5325.txt"
+  ]
+}

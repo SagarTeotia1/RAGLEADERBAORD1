@@ -1,0 +1,10 @@
+{
+  "query": "What geographical feature is Beowawe situated near, giving it its name?",
+  "response": [
+    "doc_8437.txt",
+    "doc_8431.txt",
+    "doc_8428.txt",
+    "doc_373.txt",
+    "doc_8439.txt"
+  ]
+}

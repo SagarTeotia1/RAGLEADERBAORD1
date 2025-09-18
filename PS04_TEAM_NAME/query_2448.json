@@ -1,0 +1,10 @@
+{
+  "query": "What is the total amount of EU funding allocated to the solar energy support programme in Portugal?",
+  "response": [
+    "doc_1442.txt",
+    "doc_20295.txt",
+    "doc_16442.txt",
+    "doc_22065.txt",
+    "doc_5133.txt"
+  ]
+}

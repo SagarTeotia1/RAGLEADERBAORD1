@@ -1,0 +1,10 @@
+{
+  "query": "What was Wyatt Earp doing when he stood at the curbline with his shotgun?",
+  "response": [
+    "doc_20370.txt",
+    "doc_19687.txt",
+    "doc_2164.txt",
+    "doc_2163.txt",
+    "doc_2165.txt"
+  ]
+}

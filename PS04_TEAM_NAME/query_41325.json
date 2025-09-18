@@ -1,0 +1,10 @@
+{
+  "query": "What metal was initially used in U.S. coins before nickel was added?",
+  "response": [
+    "doc_24211.txt",
+    "doc_24223.txt",
+    "doc_24208.txt",
+    "doc_24210.txt",
+    "doc_24214.txt"
+  ]
+}

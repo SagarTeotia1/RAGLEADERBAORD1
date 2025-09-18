@@ -1,0 +1,10 @@
+{
+  "query": "Which region in Thailand experienced a jellyfish invasion, leading to swimming bans?",
+  "response": [
+    "doc_12062.txt",
+    "doc_12058.txt",
+    "doc_12061.txt",
+    "doc_12063.txt",
+    "doc_15954.txt"
+  ]
+}

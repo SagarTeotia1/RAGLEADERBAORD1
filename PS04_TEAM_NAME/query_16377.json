@@ -1,0 +1,10 @@
+{
+  "query": "What is the chemical name of Vitamin C?",
+  "response": [
+    "doc_9502.txt",
+    "doc_9513.txt",
+    "doc_9512.txt",
+    "doc_9501.txt",
+    "doc_9510.txt"
+  ]
+}

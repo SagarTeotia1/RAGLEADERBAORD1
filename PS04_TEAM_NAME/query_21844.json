@@ -1,0 +1,10 @@
+{
+  "query": "What words are listed in the “Baldwin.words” file snippet?",
+  "response": [
+    "doc_18324.txt",
+    "doc_3644.txt",
+    "doc_16497.txt",
+    "doc_20943.txt",
+    "doc_16498.txt"
+  ]
+}

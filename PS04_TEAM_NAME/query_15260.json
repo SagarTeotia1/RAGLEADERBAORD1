@@ -1,0 +1,10 @@
+{
+  "query": "In what region of Chile did the speaker grow up?",
+  "response": [
+    "doc_8848.txt",
+    "doc_8847.txt",
+    "doc_8846.txt",
+    "doc_8839.txt",
+    "doc_8845.txt"
+  ]
+}

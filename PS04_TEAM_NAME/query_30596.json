@@ -1,0 +1,10 @@
+{
+  "query": "Which actor portrayed Bobby Darin in a film nominated for an Oscar?",
+  "response": [
+    "doc_12359.txt",
+    "doc_17784.txt",
+    "doc_17789.txt",
+    "doc_18952.txt",
+    "doc_18863.txt"
+  ]
+}

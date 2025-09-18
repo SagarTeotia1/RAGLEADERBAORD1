@@ -1,0 +1,10 @@
+{
+  "query": "What type of person is Michael described as being in the provided text?",
+  "response": [
+    "doc_17042.txt",
+    "doc_17037.txt",
+    "doc_17050.txt",
+    "doc_1471.txt",
+    "doc_17046.txt"
+  ]
+}

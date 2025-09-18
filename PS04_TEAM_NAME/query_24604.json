@@ -1,0 +1,10 @@
+{
+  "query": "Which committees were asked for opinions on the “Nanosciences and nanotechnologies: An action plan for Europe 2005-2009” procedure?",
+  "response": [
+    "doc_14296.txt",
+    "doc_1917.txt",
+    "doc_14298.txt",
+    "doc_14297.txt",
+    "doc_14295.txt"
+  ]
+}

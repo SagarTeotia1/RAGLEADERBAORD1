@@ -1,0 +1,10 @@
+{
+  "query": "What is the Palme d'Or made of?",
+  "response": [
+    "doc_3222.txt",
+    "doc_3221.txt",
+    "doc_3224.txt",
+    "doc_8478.txt",
+    "doc_3225.txt"
+  ]
+}

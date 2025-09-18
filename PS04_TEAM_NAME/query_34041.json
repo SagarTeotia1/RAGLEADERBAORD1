@@ -1,0 +1,10 @@
+{
+  "query": "Are European road accidents increased in number and severity because some countries drive on the right and others on the left?",
+  "response": [
+    "doc_19816.txt",
+    "doc_21797.txt",
+    "doc_6486.txt",
+    "doc_21791.txt",
+    "doc_18313.txt"
+  ]
+}

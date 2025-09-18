@@ -1,0 +1,10 @@
+{
+  "query": "What is Joe Wilcox risking by his involvement in the events described?",
+  "response": [
+    "doc_10008.txt",
+    "doc_10007.txt",
+    "doc_295.txt",
+    "doc_4721.txt",
+    "doc_4720.txt"
+  ]
+}

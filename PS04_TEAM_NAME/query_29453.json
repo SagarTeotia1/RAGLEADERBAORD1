@@ -1,0 +1,10 @@
+{
+  "query": "What is the setting of the upcoming untitled Han Solo film?",
+  "response": [
+    "doc_22285.txt",
+    "doc_8403.txt",
+    "doc_8415.txt",
+    "doc_21360.txt",
+    "doc_12870.txt"
+  ]
+}

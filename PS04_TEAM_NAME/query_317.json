@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the oil consumed in Europe in 2004 was used by the transport sector?",
+  "response": [
+    "doc_175.txt",
+    "doc_19176.txt",
+    "doc_1174.txt",
+    "doc_19177.txt",
+    "doc_19180.txt"
+  ]
+}

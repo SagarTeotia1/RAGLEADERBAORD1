@@ -1,0 +1,10 @@
+{
+  "query": "What Spanish song is mentioned as a strong rhythmic example, reminiscent of the “Toreador’s Song”?",
+  "response": [
+    "doc_21966.txt",
+    "doc_21962.txt",
+    "doc_21961.txt",
+    "doc_5855.txt",
+    "doc_21964.txt"
+  ]
+}

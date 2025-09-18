@@ -1,0 +1,10 @@
+{
+  "query": "What awards has Leslye Walton received?",
+  "response": [
+    "doc_5764.txt",
+    "doc_1488.txt",
+    "doc_5769.txt",
+    "doc_5763.txt",
+    "doc_5774.txt"
+  ]
+}

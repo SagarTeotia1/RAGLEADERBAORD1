@@ -1,0 +1,10 @@
+{
+  "query": "According to the European Academies' Science Advisory Council, what was the estimated annual cost of tuberculosis treatment in the EU?",
+  "response": [
+    "doc_23024.txt",
+    "doc_5748.txt",
+    "doc_5750.txt",
+    "doc_5749.txt",
+    "doc_8673.txt"
+  ]
+}

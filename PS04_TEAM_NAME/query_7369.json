@@ -1,0 +1,10 @@
+{
+  "query": "What types of criminal activities were associated with the Cohen crime family?",
+  "response": [
+    "doc_4275.txt",
+    "doc_4273.txt",
+    "doc_12248.txt",
+    "doc_12236.txt",
+    "doc_12245.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, how many terms has Kevin McCarthy served as Speaker of the House?",
+  "response": [
+    "doc_5966.txt",
+    "doc_5967.txt",
+    "doc_5965.txt",
+    "doc_5968.txt",
+    "doc_5982.txt"
+  ]
+}

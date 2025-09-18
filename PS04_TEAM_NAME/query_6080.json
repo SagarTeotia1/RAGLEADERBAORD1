@@ -1,0 +1,10 @@
+{
+  "query": "Who initially put Emma on his \"list of favourites\"?",
+  "response": [
+    "doc_7976.txt",
+    "doc_3544.txt",
+    "doc_7975.txt",
+    "doc_2329.txt",
+    "doc_7984.txt"
+  ]
+}

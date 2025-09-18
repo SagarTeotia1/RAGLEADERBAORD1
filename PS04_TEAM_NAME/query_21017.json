@@ -1,0 +1,10 @@
+{
+  "query": "What geographical description is given for the area near the Cambridge Road?",
+  "response": [
+    "doc_5308.txt",
+    "doc_7349.txt",
+    "doc_5311.txt",
+    "doc_5312.txt",
+    "doc_18345.txt"
+  ]
+}

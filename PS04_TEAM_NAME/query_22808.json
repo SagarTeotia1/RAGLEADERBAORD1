@@ -1,0 +1,10 @@
+{
+  "query": "When were the United States troops scheduled to withdraw from Iraqi towns and cities, according to the Status of Forces Agreement?",
+  "response": [
+    "doc_23346.txt",
+    "doc_13132.txt",
+    "doc_13133.txt",
+    "doc_23347.txt",
+    "doc_24082.txt"
+  ]
+}

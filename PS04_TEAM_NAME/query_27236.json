@@ -1,0 +1,10 @@
+{
+  "query": "When was the Third World Jamboree in Arrow Park, Birkenhead, England, held?",
+  "response": [
+    "doc_12014.txt",
+    "doc_12021.txt",
+    "doc_12020.txt",
+    "doc_12019.txt",
+    "doc_12024.txt"
+  ]
+}

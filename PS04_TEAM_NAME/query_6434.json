@@ -1,0 +1,10 @@
+{
+  "query": "What fictional town is the story “The Fog” set in?",
+  "response": [
+    "doc_3723.txt",
+    "doc_3719.txt",
+    "doc_3711.txt",
+    "doc_3713.txt",
+    "doc_3725.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What committee received a request for Sergio Gutiérrez Prieto to replace Miguel Angel Martínez Martínez?",
+  "response": [
+    "doc_14299.txt",
+    "doc_18053.txt",
+    "doc_17635.txt",
+    "doc_3255.txt",
+    "doc_19135.txt"
+  ]
+}

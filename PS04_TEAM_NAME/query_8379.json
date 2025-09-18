@@ -1,0 +1,10 @@
+{
+  "query": "Who was hired to review the allegations against Koko?",
+  "response": [
+    "doc_7604.txt",
+    "doc_16654.txt",
+    "doc_4720.txt",
+    "doc_4715.txt",
+    "doc_18845.txt"
+  ]
+}

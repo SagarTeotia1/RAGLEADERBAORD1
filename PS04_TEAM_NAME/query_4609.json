@@ -1,0 +1,10 @@
+{
+  "query": "What does EC law state regarding mobile telephones on commercial aircraft?",
+  "response": [
+    "doc_2669.txt",
+    "doc_5625.txt",
+    "doc_172.txt",
+    "doc_867.txt",
+    "doc_584.txt"
+  ]
+}

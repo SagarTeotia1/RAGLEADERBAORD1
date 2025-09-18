@@ -1,0 +1,10 @@
+{
+  "query": "What river valley is Medford, Oregon, situated within?",
+  "response": [
+    "doc_890.txt",
+    "doc_891.txt",
+    "doc_893.txt",
+    "doc_898.txt",
+    "doc_894.txt"
+  ]
+}

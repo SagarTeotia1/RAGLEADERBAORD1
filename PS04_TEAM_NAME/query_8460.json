@@ -1,0 +1,10 @@
+{
+  "query": "Who was the first woman to win the Academy Award for Best Original Screenplay?",
+  "response": [
+    "doc_3227.txt",
+    "doc_3219.txt",
+    "doc_3224.txt",
+    "doc_3220.txt",
+    "doc_4909.txt"
+  ]
+}

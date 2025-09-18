@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided articles, what measures were taken in Moscow to prepare for a potential nuclear attack?",
+  "response": [
+    "doc_5746.txt",
+    "doc_5728.txt",
+    "doc_11851.txt",
+    "doc_5730.txt",
+    "doc_23350.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what country were the Jewish ghettos of eastern Europe described in the story “Great Colossus”?",
+  "response": [
+    "doc_10397.txt",
+    "doc_10401.txt",
+    "doc_10396.txt",
+    "doc_10395.txt",
+    "doc_10390.txt"
+  ]
+}

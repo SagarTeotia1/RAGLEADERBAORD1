@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the original “Angels in the Outfield” film released?",
+  "response": [
+    "doc_10968.txt",
+    "doc_10969.txt",
+    "doc_10967.txt",
+    "doc_3782.txt",
+    "doc_3783.txt"
+  ]
+}

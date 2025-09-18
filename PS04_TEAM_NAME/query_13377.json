@@ -1,0 +1,10 @@
+{
+  "query": "What specific dishes does Hanna’s Gourmet currently serve?",
+  "response": [
+    "doc_10431.txt",
+    "doc_10438.txt",
+    "doc_10435.txt",
+    "doc_10433.txt",
+    "doc_10437.txt"
+  ]
+}

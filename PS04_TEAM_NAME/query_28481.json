@@ -1,0 +1,10 @@
+{
+  "query": "Which titles include the words \"Blues\" or \"Bride\"?",
+  "response": [
+    "doc_3260.txt",
+    "doc_7858.txt",
+    "doc_3261.txt",
+    "doc_18214.txt",
+    "doc_7857.txt"
+  ]
+}

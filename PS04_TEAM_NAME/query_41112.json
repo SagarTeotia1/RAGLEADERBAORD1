@@ -1,0 +1,10 @@
+{
+  "query": "What states does US 522 pass through?",
+  "response": [
+    "doc_24076.txt",
+    "doc_18142.txt",
+    "doc_24077.txt",
+    "doc_20376.txt",
+    "doc_9335.txt"
+  ]
+}

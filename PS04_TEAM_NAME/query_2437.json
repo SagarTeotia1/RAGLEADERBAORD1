@@ -1,0 +1,10 @@
+{
+  "query": "What is Amnesty International’s stated mission according to its website?",
+  "response": [
+    "doc_1439.txt",
+    "doc_1438.txt",
+    "doc_1431.txt",
+    "doc_1430.txt",
+    "doc_1433.txt"
+  ]
+}

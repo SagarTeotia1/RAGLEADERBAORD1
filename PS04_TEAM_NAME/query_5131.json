@@ -1,0 +1,10 @@
+{
+  "query": "In what U.S. court did the Northwest Airlines Corporation case take place?",
+  "response": [
+    "doc_2986.txt",
+    "doc_2984.txt",
+    "doc_2985.txt",
+    "doc_2989.txt",
+    "doc_2990.txt"
+  ]
+}

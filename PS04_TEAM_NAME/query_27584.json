@@ -1,0 +1,10 @@
+{
+  "query": "What was a key disagreement between the United States and the People's Republic of China regarding the Hainan Island incident?",
+  "response": [
+    "doc_16036.txt",
+    "doc_16043.txt",
+    "doc_16038.txt",
+    "doc_16037.txt",
+    "doc_16044.txt"
+  ]
+}

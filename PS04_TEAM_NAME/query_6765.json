@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of Daniel Lioneye’s debut album?",
+  "response": [
+    "doc_20047.txt",
+    "doc_8589.txt",
+    "doc_2404.txt",
+    "doc_12403.txt",
+    "doc_13100.txt"
+  ]
+}

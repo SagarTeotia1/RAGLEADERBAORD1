@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Gravano agree to testify against the Gambino crime family?",
+  "response": [
+    "doc_4274.txt",
+    "doc_12247.txt",
+    "doc_12243.txt",
+    "doc_12248.txt",
+    "doc_12245.txt"
+  ]
+}

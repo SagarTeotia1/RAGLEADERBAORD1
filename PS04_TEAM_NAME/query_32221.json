@@ -1,0 +1,10 @@
+{
+  "query": "In 1977, what was considered inconceivable – the idea of terrorists attacking America on a holiday?",
+  "response": [
+    "doc_18775.txt",
+    "doc_18776.txt",
+    "doc_18780.txt",
+    "doc_18774.txt",
+    "doc_18781.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Lucius Apuleius’ profession, as mentioned in the passage?",
+  "response": [
+    "doc_12562.txt",
+    "doc_12564.txt",
+    "doc_12565.txt",
+    "doc_12563.txt",
+    "doc_20498.txt"
+  ]
+}

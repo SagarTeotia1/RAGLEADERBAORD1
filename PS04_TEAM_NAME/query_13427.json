@@ -1,0 +1,10 @@
+{
+  "query": "In what publication was Coleman Hawkins pictured in 1953?",
+  "response": [
+    "doc_7856.txt",
+    "doc_7858.txt",
+    "doc_15244.txt",
+    "doc_7861.txt",
+    "doc_9464.txt"
+  ]
+}

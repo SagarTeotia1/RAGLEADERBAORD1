@@ -1,0 +1,10 @@
+{
+  "query": "How many Emmys did the mini-series “The Mists of Avalon” receive?",
+  "response": [
+    "doc_15557.txt",
+    "doc_20927.txt",
+    "doc_4436.txt",
+    "doc_20928.txt",
+    "doc_20925.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the Super Bowl referred to as in one of the provided texts?",
+  "response": [
+    "doc_6196.txt",
+    "doc_6211.txt",
+    "doc_6197.txt",
+    "doc_6210.txt",
+    "doc_6195.txt"
+  ]
+}

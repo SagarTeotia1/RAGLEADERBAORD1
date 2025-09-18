@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of Tracy Flick’s production company?",
+  "response": [
+    "doc_7743.txt",
+    "doc_17846.txt",
+    "doc_7757.txt",
+    "doc_7740.txt",
+    "doc_7745.txt"
+  ]
+}

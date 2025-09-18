@@ -1,0 +1,10 @@
+{
+  "query": "When was the move of the Discovery facility described in one of the linked documents?",
+  "response": [
+    "doc_23948.txt",
+    "doc_2121.txt",
+    "doc_4183.txt",
+    "doc_23951.txt",
+    "doc_17218.txt"
+  ]
+}

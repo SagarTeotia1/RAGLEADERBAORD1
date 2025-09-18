@@ -1,0 +1,10 @@
+{
+  "query": "Which television show did Bob Eubanks host originally?",
+  "response": [
+    "doc_18240.txt",
+    "doc_18239.txt",
+    "doc_12271.txt",
+    "doc_10539.txt",
+    "doc_12272.txt"
+  ]
+}

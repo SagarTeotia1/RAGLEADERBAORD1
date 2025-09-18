@@ -1,0 +1,10 @@
+{
+  "query": "What was the total amount of funding provided by the Commission to support the EHU between 2005 and 2007?",
+  "response": [
+    "doc_20111.txt",
+    "doc_17541.txt",
+    "doc_17539.txt",
+    "doc_17486.txt",
+    "doc_17563.txt"
+  ]
+}

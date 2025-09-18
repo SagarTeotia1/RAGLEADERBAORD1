@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate distance that Gulf fish migrate?",
+  "response": [
+    "doc_16493.txt",
+    "doc_22942.txt",
+    "doc_9618.txt",
+    "doc_22941.txt",
+    "doc_14197.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What nickname did Edith Bouvier Beale give Jerry Torre?",
+  "response": [
+    "doc_12270.txt",
+    "doc_18861.txt",
+    "doc_18860.txt",
+    "doc_17186.txt",
+    "doc_10545.txt"
+  ]
+}

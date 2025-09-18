@@ -1,0 +1,10 @@
+{
+  "query": "Which institutions, specifically located in Kansas, are mentioned as having invested money with Productions Plus?",
+  "response": [
+    "doc_17060.txt",
+    "doc_17059.txt",
+    "doc_4618.txt",
+    "doc_11697.txt",
+    "doc_8418.txt"
+  ]
+}

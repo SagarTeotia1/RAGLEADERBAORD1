@@ -1,0 +1,10 @@
+{
+  "query": "Does the Commission agree that extended buses pose a risk to pedestrians and cyclists?",
+  "response": [
+    "doc_14949.txt",
+    "doc_15608.txt",
+    "doc_15598.txt",
+    "doc_15604.txt",
+    "doc_15582.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which actress received a Golden Globe for her performance in “Pennies From Heaven”?",
+  "response": [
+    "doc_20925.txt",
+    "doc_20926.txt",
+    "doc_20927.txt",
+    "doc_20929.txt",
+    "doc_20924.txt"
+  ]
+}

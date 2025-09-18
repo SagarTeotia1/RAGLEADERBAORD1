@@ -1,0 +1,10 @@
+{
+  "query": "Which group submitted the motion for a resolution regarding the European Monitoring Centre on Industrial Change?",
+  "response": [
+    "doc_18429.txt",
+    "doc_3917.txt",
+    "doc_5827.txt",
+    "doc_16258.txt",
+    "doc_1026.txt"
+  ]
+}

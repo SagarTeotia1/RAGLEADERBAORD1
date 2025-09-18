@@ -1,0 +1,10 @@
+{
+  "query": "Who has narrated numerous audiobooks of John Grisham’s novels?",
+  "response": [
+    "doc_19889.txt",
+    "doc_19886.txt",
+    "doc_19888.txt",
+    "doc_19884.txt",
+    "doc_19891.txt"
+  ]
+}

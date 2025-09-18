@@ -1,0 +1,10 @@
+{
+  "query": "What was Joe Short’s role within the union?",
+  "response": [
+    "doc_15338.txt",
+    "doc_7059.txt",
+    "doc_15342.txt",
+    "doc_15329.txt",
+    "doc_4508.txt"
+  ]
+}

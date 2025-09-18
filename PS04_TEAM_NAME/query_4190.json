@@ -1,0 +1,10 @@
+{
+  "query": "How many times had Tiger Woods won at a specific location prior to the 2013 season?",
+  "response": [
+    "doc_19640.txt",
+    "doc_19641.txt",
+    "doc_3304.txt",
+    "doc_3291.txt",
+    "doc_19624.txt"
+  ]
+}

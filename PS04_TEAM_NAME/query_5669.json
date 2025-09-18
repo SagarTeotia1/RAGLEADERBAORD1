@@ -1,0 +1,10 @@
+{
+  "query": "How many tournament victories did “Slammin’ Sam” have on the American tour?",
+  "response": [
+    "doc_3294.txt",
+    "doc_3296.txt",
+    "doc_3303.txt",
+    "doc_19633.txt",
+    "doc_19629.txt"
+  ]
+}

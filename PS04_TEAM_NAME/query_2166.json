@@ -1,0 +1,10 @@
+{
+  "query": "How long has Jupiter’s Great Red Spot been observed?",
+  "response": [
+    "doc_1292.txt",
+    "doc_1282.txt",
+    "doc_1287.txt",
+    "doc_1286.txt",
+    "doc_1289.txt"
+  ]
+}

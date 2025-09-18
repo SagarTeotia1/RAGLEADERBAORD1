@@ -1,0 +1,10 @@
+{
+  "query": "Who is the current manager of Darmstadt 98?",
+  "response": [
+    "doc_7714.txt",
+    "doc_21731.txt",
+    "doc_21738.txt",
+    "doc_21745.txt",
+    "doc_21736.txt"
+  ]
+}

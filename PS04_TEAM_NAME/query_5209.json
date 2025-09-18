@@ -1,0 +1,10 @@
+{
+  "query": "Who assisted Truman Capote in the research for *In Cold Blood*?",
+  "response": [
+    "doc_3023.txt",
+    "doc_3024.txt",
+    "doc_3026.txt",
+    "doc_3036.txt",
+    "doc_3034.txt"
+  ]
+}

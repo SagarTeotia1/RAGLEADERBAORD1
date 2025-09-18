@@ -1,0 +1,10 @@
+{
+  "query": "For which award did Jennifer Phang’s film “Advantageous” receive recognition at the 2015 Sundance Film Festival?",
+  "response": [
+    "doc_22714.txt",
+    "doc_22713.txt",
+    "doc_22716.txt",
+    "doc_3218.txt",
+    "doc_3227.txt"
+  ]
+}

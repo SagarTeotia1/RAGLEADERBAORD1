@@ -1,0 +1,10 @@
+{
+  "query": "What cuisines are mentioned as being available in Kuala Lumpur?",
+  "response": [
+    "doc_5806.txt",
+    "doc_5800.txt",
+    "doc_15003.txt",
+    "doc_20657.txt",
+    "doc_5804.txt"
+  ]
+}

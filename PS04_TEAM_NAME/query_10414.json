@@ -1,0 +1,10 @@
+{
+  "query": "What animals are featured in a simulated volcano eruption at the Mirage hotel/casino?",
+  "response": [
+    "doc_6032.txt",
+    "doc_6029.txt",
+    "doc_6030.txt",
+    "doc_6028.txt",
+    "doc_6040.txt"
+  ]
+}

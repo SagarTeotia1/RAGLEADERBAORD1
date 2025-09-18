@@ -1,0 +1,10 @@
+{
+  "query": "What type of financial assistance did the Portuguese Government ultimately choose?",
+  "response": [
+    "doc_5845.txt",
+    "doc_20295.txt",
+    "doc_6316.txt",
+    "doc_22063.txt",
+    "doc_1442.txt"
+  ]
+}

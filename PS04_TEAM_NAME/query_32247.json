@@ -1,0 +1,10 @@
+{
+  "query": "What was the Pentagon’s reaction to information about the Black Knight satellite, as indicated by one of the linked articles?",
+  "response": [
+    "doc_3414.txt",
+    "doc_3412.txt",
+    "doc_3406.txt",
+    "doc_3419.txt",
+    "doc_3415.txt"
+  ]
+}

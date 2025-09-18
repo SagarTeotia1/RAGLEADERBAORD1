@@ -1,0 +1,10 @@
+{
+  "query": "Who has been charged with fraudulent handling of Community funds in the ‘flax case’?",
+  "response": [
+    "doc_22697.txt",
+    "doc_19697.txt",
+    "doc_16654.txt",
+    "doc_16658.txt",
+    "doc_23357.txt"
+  ]
+}

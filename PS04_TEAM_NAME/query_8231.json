@@ -1,0 +1,10 @@
+{
+  "query": "What was the reported distance the Russian aircraft allegedly violated Turkish airspace?",
+  "response": [
+    "doc_23271.txt",
+    "doc_5453.txt",
+    "doc_3417.txt",
+    "doc_3413.txt",
+    "doc_17465.txt"
+  ]
+}

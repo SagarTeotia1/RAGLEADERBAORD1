@@ -1,0 +1,10 @@
+{
+  "query": "Who accuses Jackie Lynn of ruining her life?",
+  "response": [
+    "doc_10724.txt",
+    "doc_8313.txt",
+    "doc_17030.txt",
+    "doc_10725.txt",
+    "doc_17021.txt"
+  ]
+}

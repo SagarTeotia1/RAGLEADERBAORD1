@@ -1,0 +1,10 @@
+{
+  "query": "At which university is Gabriel Marques an Adjunct Professor?",
+  "response": [
+    "doc_18386.txt",
+    "doc_8987.txt",
+    "doc_8986.txt",
+    "doc_8989.txt",
+    "doc_19362.txt"
+  ]
+}

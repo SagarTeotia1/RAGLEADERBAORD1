@@ -1,0 +1,10 @@
+{
+  "query": "Which musical won four Tony Awards, including best musical, according to the provided text?",
+  "response": [
+    "doc_9835.txt",
+    "doc_9828.txt",
+    "doc_17920.txt",
+    "doc_13456.txt",
+    "doc_14575.txt"
+  ]
+}

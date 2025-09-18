@@ -1,0 +1,10 @@
+{
+  "query": "Which Frank Buck film serial did Harry L. Fraser direct?",
+  "response": [
+    "doc_14749.txt",
+    "doc_14748.txt",
+    "doc_21388.txt",
+    "doc_21387.txt",
+    "doc_1893.txt"
+  ]
+}

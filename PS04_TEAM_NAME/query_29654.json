@@ -1,0 +1,10 @@
+{
+  "query": "Which EU Member States currently have a design protection regime for spare parts?",
+  "response": [
+    "doc_17236.txt",
+    "doc_7374.txt",
+    "doc_19746.txt",
+    "doc_23712.txt",
+    "doc_23793.txt"
+  ]
+}

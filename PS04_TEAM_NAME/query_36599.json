@@ -1,0 +1,10 @@
+{
+  "query": "Which early television show featured a young actor who later played Superman?",
+  "response": [
+    "doc_21372.txt",
+    "doc_15399.txt",
+    "doc_15400.txt",
+    "doc_21362.txt",
+    "doc_21358.txt"
+  ]
+}

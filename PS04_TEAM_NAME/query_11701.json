@@ -1,0 +1,10 @@
+{
+  "query": "Which satellite radio channel features talk shows and news reports from Fox News Channel personalities?",
+  "response": [
+    "doc_6807.txt",
+    "doc_14337.txt",
+    "doc_6806.txt",
+    "doc_6805.txt",
+    "doc_14336.txt"
+  ]
+}

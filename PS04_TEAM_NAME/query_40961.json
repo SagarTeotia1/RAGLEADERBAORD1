@@ -1,0 +1,10 @@
+{
+  "query": "What did Richard Byrd accomplish in 1926?",
+  "response": [
+    "doc_15821.txt",
+    "doc_15819.txt",
+    "doc_15822.txt",
+    "doc_15827.txt",
+    "doc_23967.txt"
+  ]
+}

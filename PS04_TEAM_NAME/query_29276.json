@@ -1,0 +1,10 @@
+{
+  "query": "Where was Miley Cyrus participating in a golf championship?",
+  "response": [
+    "doc_17051.txt",
+    "doc_3302.txt",
+    "doc_3296.txt",
+    "doc_19640.txt",
+    "doc_3299.txt"
+  ]
+}

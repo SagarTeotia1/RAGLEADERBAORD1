@@ -1,0 +1,10 @@
+{
+  "query": "How many names in the passage start with the letter ‘S’?",
+  "response": [
+    "doc_6559.txt",
+    "doc_2641.txt",
+    "doc_20135.txt",
+    "doc_2650.txt",
+    "doc_2638.txt"
+  ]
+}

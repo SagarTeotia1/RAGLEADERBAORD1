@@ -1,0 +1,10 @@
+{
+  "query": "When should the formal consultation between the European Parliament and the Council begin, according to the resolution?",
+  "response": [
+    "doc_13400.txt",
+    "doc_14255.txt",
+    "doc_18908.txt",
+    "doc_22885.txt",
+    "doc_20849.txt"
+  ]
+}

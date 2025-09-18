@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked articles, what was Karl Marx’s view of Abraham Lincoln and the US Constitution?",
+  "response": [
+    "doc_111.txt",
+    "doc_7058.txt",
+    "doc_116.txt",
+    "doc_110.txt",
+    "doc_115.txt"
+  ]
+}

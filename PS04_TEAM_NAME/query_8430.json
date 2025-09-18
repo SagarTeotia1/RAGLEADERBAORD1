@@ -1,0 +1,10 @@
+{
+  "query": "What is paired with the Raleigh bicycle system and sidewalks?",
+  "response": [
+    "doc_4177.txt",
+    "doc_4181.txt",
+    "doc_14233.txt",
+    "doc_14243.txt",
+    "doc_8246.txt"
+  ]
+}

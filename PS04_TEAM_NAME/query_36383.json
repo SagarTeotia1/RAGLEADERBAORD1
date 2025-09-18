@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the movie referenced in the quote, \"Welcome to Sherwood, my lady!\"?",
+  "response": [
+    "doc_21245.txt",
+    "doc_21248.txt",
+    "doc_21247.txt",
+    "doc_21246.txt",
+    "doc_8454.txt"
+  ]
+}

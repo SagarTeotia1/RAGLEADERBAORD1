@@ -1,0 +1,10 @@
+{
+  "query": "What is Catalonia’s long-standing stance regarding the bullfight, as mentioned in one of the linked articles?",
+  "response": [
+    "doc_10047.txt",
+    "doc_1007.txt",
+    "doc_1006.txt",
+    "doc_1005.txt",
+    "doc_1003.txt"
+  ]
+}

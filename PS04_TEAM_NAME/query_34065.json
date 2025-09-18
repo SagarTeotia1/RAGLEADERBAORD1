@@ -1,0 +1,10 @@
+{
+  "query": "What principle, as expressed in the Tampere European Council conclusions, is intended to be the cornerstone of judicial cooperation within the EU?",
+  "response": [
+    "doc_19823.txt",
+    "doc_19830.txt",
+    "doc_19824.txt",
+    "doc_19831.txt",
+    "doc_17372.txt"
+  ]
+}

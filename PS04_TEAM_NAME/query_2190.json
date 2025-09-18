@@ -1,0 +1,10 @@
+{
+  "query": "According to the texts, what type of texts were found in private tombs during the New Kingdom?",
+  "response": [
+    "doc_1294.txt",
+    "doc_1295.txt",
+    "doc_1299.txt",
+    "doc_1301.txt",
+    "doc_5425.txt"
+  ]
+}

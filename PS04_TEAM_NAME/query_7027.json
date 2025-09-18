@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Washington and his command at Fort Necessity force the French to retreat?",
+  "response": [
+    "doc_4015.txt",
+    "doc_4021.txt",
+    "doc_4020.txt",
+    "doc_4014.txt",
+    "doc_4016.txt"
+  ]
+}

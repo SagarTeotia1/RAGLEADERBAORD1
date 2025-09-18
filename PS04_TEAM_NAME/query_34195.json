@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of John Grisham’s 1991 best-selling novel featuring the firm Bendidi, Lambert & Locke?",
+  "response": [
+    "doc_19888.txt",
+    "doc_19881.txt",
+    "doc_19885.txt",
+    "doc_19884.txt",
+    "doc_19883.txt"
+  ]
+}

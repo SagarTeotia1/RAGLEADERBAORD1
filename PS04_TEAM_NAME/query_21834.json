@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the Jeff Beck live album scheduled for release in August 2016?",
+  "response": [
+    "doc_12575.txt",
+    "doc_12577.txt",
+    "doc_12576.txt",
+    "doc_12574.txt",
+    "doc_12572.txt"
+  ]
+}

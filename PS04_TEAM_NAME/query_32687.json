@@ -1,0 +1,10 @@
+{
+  "query": "What type of events did the Bryans host at Villa Serena?",
+  "response": [
+    "doc_18211.txt",
+    "doc_742.txt",
+    "doc_23834.txt",
+    "doc_18212.txt",
+    "doc_23840.txt"
+  ]
+}

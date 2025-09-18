@@ -1,0 +1,10 @@
+{
+  "query": "What happens on the \"Dog Day of Summer\"?",
+  "response": [
+    "doc_6349.txt",
+    "doc_23775.txt",
+    "doc_23773.txt",
+    "doc_23776.txt",
+    "doc_23767.txt"
+  ]
+}

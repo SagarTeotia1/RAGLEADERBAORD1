@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the 2007 New York Giants’ Super Bowl appearance?",
+  "response": [
+    "doc_3575.txt",
+    "doc_3576.txt",
+    "doc_6195.txt",
+    "doc_18787.txt",
+    "doc_6197.txt"
+  ]
+}

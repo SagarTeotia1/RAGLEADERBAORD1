@@ -1,0 +1,10 @@
+{
+  "query": "What unifying characteristic do Bacillus species share according to the provided text?",
+  "response": [
+    "doc_9356.txt",
+    "doc_9355.txt",
+    "doc_9349.txt",
+    "doc_9344.txt",
+    "doc_9346.txt"
+  ]
+}

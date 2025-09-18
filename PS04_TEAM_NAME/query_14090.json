@@ -1,0 +1,10 @@
+{
+  "query": "According to the WSJ article, what inspired the number of high-voiced songstresses in the opera world?",
+  "response": [
+    "doc_325.txt",
+    "doc_21961.txt",
+    "doc_327.txt",
+    "doc_21962.txt",
+    "doc_21959.txt"
+  ]
+}

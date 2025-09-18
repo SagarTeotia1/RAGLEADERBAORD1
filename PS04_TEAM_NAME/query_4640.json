@@ -1,0 +1,10 @@
+{
+  "query": "What was Mays' batting average?",
+  "response": [
+    "doc_2356.txt",
+    "doc_23050.txt",
+    "doc_12440.txt",
+    "doc_23062.txt",
+    "doc_23046.txt"
+  ]
+}

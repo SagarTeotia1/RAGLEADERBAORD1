@@ -1,0 +1,10 @@
+{
+  "query": "In what city did Goldberg’s son, Geoffrey Goldberg, know Dr. Beatrice Tucker?",
+  "response": [
+    "doc_18464.txt",
+    "doc_20591.txt",
+    "doc_18471.txt",
+    "doc_18468.txt",
+    "doc_4651.txt"
+  ]
+}

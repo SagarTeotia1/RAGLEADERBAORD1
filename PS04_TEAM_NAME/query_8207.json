@@ -1,0 +1,10 @@
+{
+  "query": "What specific issue does the passage express regret over the European Council’s failure to address?",
+  "response": [
+    "doc_13164.txt",
+    "doc_8324.txt",
+    "doc_4750.txt",
+    "doc_6425.txt",
+    "doc_17342.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who played drums for The Rats before Rod Rat’s departure?",
+  "response": [
+    "doc_16276.txt",
+    "doc_2404.txt",
+    "doc_720.txt",
+    "doc_2401.txt",
+    "doc_16700.txt"
+  ]
+}

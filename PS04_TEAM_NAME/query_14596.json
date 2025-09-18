@@ -1,0 +1,10 @@
+{
+  "query": "What geographical feature is associated with the lakes in England and Scotland?",
+  "response": [
+    "doc_8429.txt",
+    "doc_8428.txt",
+    "doc_8433.txt",
+    "doc_8431.txt",
+    "doc_8427.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What year did Peter Apfelbaum graduate from Berkeley High School?",
+  "response": [
+    "doc_1489.txt",
+    "doc_19993.txt",
+    "doc_2121.txt",
+    "doc_8987.txt",
+    "doc_3399.txt"
+  ]
+}

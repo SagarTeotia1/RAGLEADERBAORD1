@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, who sought advice from the Emperor Trajan regarding the Christians?",
+  "response": [
+    "doc_11652.txt",
+    "doc_18503.txt",
+    "doc_11648.txt",
+    "doc_11650.txt",
+    "doc_11647.txt"
+  ]
+}

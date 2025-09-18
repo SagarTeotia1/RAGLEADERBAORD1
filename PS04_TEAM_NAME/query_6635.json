@@ -1,0 +1,10 @@
+{
+  "query": "According to the 2012 article, what was the percentage of the American population that were Catholics by 1906?",
+  "response": [
+    "doc_3813.txt",
+    "doc_18082.txt",
+    "doc_18081.txt",
+    "doc_18087.txt",
+    "doc_2777.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, which firm partnered with KKR in the acquisition of RJR Nabisco?",
+  "response": [
+    "doc_21496.txt",
+    "doc_21493.txt",
+    "doc_21494.txt",
+    "doc_21497.txt",
+    "doc_21495.txt"
+  ]
+}

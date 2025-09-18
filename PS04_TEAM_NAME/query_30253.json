@@ -1,0 +1,10 @@
+{
+  "query": "Which committee was responsible for the draft general budget of the European Union for the financial year 2006, and what was the procedure number?",
+  "response": [
+    "doc_17469.txt",
+    "doc_17617.txt",
+    "doc_17578.txt",
+    "doc_17470.txt",
+    "doc_17582.txt"
+  ]
+}

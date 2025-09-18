@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the conference that led to the Helsinki Final Act?",
+  "response": [
+    "doc_15932.txt",
+    "doc_15944.txt",
+    "doc_15936.txt",
+    "doc_15940.txt",
+    "doc_15931.txt"
+  ]
+}

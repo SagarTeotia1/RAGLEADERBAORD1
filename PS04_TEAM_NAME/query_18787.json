@@ -1,0 +1,10 @@
+{
+  "query": "What proposal has Spain rejected regarding the Community of Euskadi?",
+  "response": [
+    "doc_10907.txt",
+    "doc_16825.txt",
+    "doc_22064.txt",
+    "doc_12201.txt",
+    "doc_22185.txt"
+  ]
+}

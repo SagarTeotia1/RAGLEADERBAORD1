@@ -1,0 +1,10 @@
+{
+  "query": "What tribe was Kish from?",
+  "response": [
+    "doc_1249.txt",
+    "doc_1241.txt",
+    "doc_1252.txt",
+    "doc_1248.txt",
+    "doc_1239.txt"
+  ]
+}

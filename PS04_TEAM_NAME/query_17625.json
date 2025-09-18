@@ -1,0 +1,10 @@
+{
+  "query": "What biblical story does the Beastie Boys song “Shadrach” reference?",
+  "response": [
+    "doc_10203.txt",
+    "doc_10206.txt",
+    "doc_10204.txt",
+    "doc_10205.txt",
+    "doc_10207.txt"
+  ]
+}

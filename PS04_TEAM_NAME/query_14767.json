@@ -1,0 +1,10 @@
+{
+  "query": "Where is Surtsey located, according to the passage?",
+  "response": [
+    "doc_8560.txt",
+    "doc_7340.txt",
+    "doc_9615.txt",
+    "doc_7354.txt",
+    "doc_8439.txt"
+  ]
+}

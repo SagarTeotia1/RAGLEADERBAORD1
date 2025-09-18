@@ -1,0 +1,10 @@
+{
+  "query": "What is Montserrat’s relationship to Barcelona?",
+  "response": [
+    "doc_3667.txt",
+    "doc_3668.txt",
+    "doc_1006.txt",
+    "doc_1005.txt",
+    "doc_3666.txt"
+  ]
+}

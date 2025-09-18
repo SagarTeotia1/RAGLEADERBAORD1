@@ -1,0 +1,10 @@
+{
+  "query": "What dates are explicitly mentioned in the provided text regarding UMS concert programs?",
+  "response": [
+    "doc_18622.txt",
+    "doc_13805.txt",
+    "doc_12399.txt",
+    "doc_16774.txt",
+    "doc_21912.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the LaGuardia Community College catalog, what types of assistance might students receive?",
+  "response": [
+    "doc_13066.txt",
+    "doc_12540.txt",
+    "doc_18932.txt",
+    "doc_10309.txt",
+    "doc_12543.txt"
+  ]
+}

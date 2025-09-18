@@ -1,0 +1,10 @@
+{
+  "query": "What comments does the Commission have on the statements by the German Chancellor and the article by the Finance Minister Wolfgang Schäuble?",
+  "response": [
+    "doc_19120.txt",
+    "doc_14226.txt",
+    "doc_21624.txt",
+    "doc_24096.txt",
+    "doc_23870.txt"
+  ]
+}

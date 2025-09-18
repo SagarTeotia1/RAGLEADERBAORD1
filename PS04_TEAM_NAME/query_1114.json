@@ -1,0 +1,10 @@
+{
+  "query": "Which novel is the source of the phrase “Reader, I married him”?",
+  "response": [
+    "doc_643.txt",
+    "doc_633.txt",
+    "doc_640.txt",
+    "doc_631.txt",
+    "doc_647.txt"
+  ]
+}

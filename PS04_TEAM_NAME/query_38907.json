@@ -1,0 +1,10 @@
+{
+  "query": "Where was Oscar de la Renta trained initially?",
+  "response": [
+    "doc_22779.txt",
+    "doc_22778.txt",
+    "doc_22777.txt",
+    "doc_22781.txt",
+    "doc_22788.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the European Parliament endorse plans to reduce pedestrian and cyclist injuries on European roads?",
+  "response": [
+    "doc_6486.txt",
+    "doc_318.txt",
+    "doc_5617.txt",
+    "doc_22240.txt",
+    "doc_21802.txt"
+  ]
+}

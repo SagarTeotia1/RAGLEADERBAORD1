@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which fairy tales are featured in the adaptation of *Into the Woods*?",
+  "response": [
+    "doc_22323.txt",
+    "doc_22310.txt",
+    "doc_22309.txt",
+    "doc_22314.txt",
+    "doc_22311.txt"
+  ]
+}

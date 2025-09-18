@@ -1,0 +1,10 @@
+{
+  "query": "What is the Cook Political Report’s main area of analysis?",
+  "response": [
+    "doc_3833.txt",
+    "doc_5980.txt",
+    "doc_5971.txt",
+    "doc_5981.txt",
+    "doc_20233.txt"
+  ]
+}

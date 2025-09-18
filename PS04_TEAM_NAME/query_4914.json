@@ -1,0 +1,10 @@
+{
+  "query": "What types of faculties were affiliated with Serampore College?",
+  "response": [
+    "doc_22174.txt",
+    "doc_20387.txt",
+    "doc_5307.txt",
+    "doc_5315.txt",
+    "doc_22172.txt"
+  ]
+}

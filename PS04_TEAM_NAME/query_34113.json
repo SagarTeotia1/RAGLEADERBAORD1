@@ -1,0 +1,10 @@
+{
+  "query": "Is the Commission aware of these measures in the US?",
+  "response": [
+    "doc_19856.txt",
+    "doc_11821.txt",
+    "doc_19904.txt",
+    "doc_23845.txt",
+    "doc_14226.txt"
+  ]
+}

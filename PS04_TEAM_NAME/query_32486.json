@@ -1,0 +1,10 @@
+{
+  "query": "Which film featured Greta Garbo and told the story of a Polish Countess who became Napoleon’s mistress?",
+  "response": [
+    "doc_20927.txt",
+    "doc_9475.txt",
+    "doc_9479.txt",
+    "doc_4595.txt",
+    "doc_20924.txt"
+  ]
+}

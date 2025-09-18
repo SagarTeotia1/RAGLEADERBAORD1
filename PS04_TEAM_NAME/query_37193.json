@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the group of sculptures Brncui created involving “bird” shapes?",
+  "response": [
+    "doc_21752.txt",
+    "doc_21751.txt",
+    "doc_21748.txt",
+    "doc_21749.txt",
+    "doc_21747.txt"
+  ]
+}

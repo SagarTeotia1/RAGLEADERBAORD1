@@ -1,0 +1,10 @@
+{
+  "query": "What was the result of the collision between the U.S. submarine Greenville and a Japanese fishing boat?",
+  "response": [
+    "doc_16038.txt",
+    "doc_16043.txt",
+    "doc_16045.txt",
+    "doc_16044.txt",
+    "doc_16040.txt"
+  ]
+}

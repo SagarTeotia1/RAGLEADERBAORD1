@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Carole King first recorded as a demo?",
+  "response": [
+    "doc_11425.txt",
+    "doc_11426.txt",
+    "doc_11428.txt",
+    "doc_11418.txt",
+    "doc_11421.txt"
+  ]
+}

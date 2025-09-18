@@ -1,0 +1,10 @@
+{
+  "query": "What is the Parliament’s stance regarding the amounts allocated to the EU Information Policy, and what action are they proposing?",
+  "response": [
+    "doc_22228.txt",
+    "doc_22227.txt",
+    "doc_13318.txt",
+    "doc_13368.txt",
+    "doc_22222.txt"
+  ]
+}

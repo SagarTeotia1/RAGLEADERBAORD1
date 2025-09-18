@@ -1,0 +1,10 @@
+{
+  "query": "Where do most Russians live?",
+  "response": [
+    "doc_7311.txt",
+    "doc_2538.txt",
+    "doc_2545.txt",
+    "doc_1002.txt",
+    "doc_544.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is \"Kentucky windage\"?",
+  "response": [
+    "doc_19089.txt",
+    "doc_7518.txt",
+    "doc_7520.txt",
+    "doc_4068.txt",
+    "doc_15792.txt"
+  ]
+}

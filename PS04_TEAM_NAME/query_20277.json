@@ -1,0 +1,10 @@
+{
+  "query": "According to John Maynard Keynes, what role was the next president of ... ordained to have?",
+  "response": [
+    "doc_9954.txt",
+    "doc_9950.txt",
+    "doc_22761.txt",
+    "doc_48.txt",
+    "doc_42.txt"
+  ]
+}

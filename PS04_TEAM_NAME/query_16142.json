@@ -1,0 +1,10 @@
+{
+  "query": "Where is the Petrified Forest National Park located, and how far is it from Phoenix?",
+  "response": [
+    "doc_9325.txt",
+    "doc_9331.txt",
+    "doc_9329.txt",
+    "doc_9333.txt",
+    "doc_9335.txt"
+  ]
+}

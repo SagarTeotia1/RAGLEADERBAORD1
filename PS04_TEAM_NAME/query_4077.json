@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was a characteristic of Nancy Reagan’s “Just Say No” campaign?",
+  "response": [
+    "doc_443.txt",
+    "doc_2384.txt",
+    "doc_2386.txt",
+    "doc_442.txt",
+    "doc_445.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, who are some musicians mentioned alongside Michael Jackson (e.g., Paul Simon, Michael Jackson)?",
+  "response": [
+    "doc_7619.txt",
+    "doc_7609.txt",
+    "doc_7610.txt",
+    "doc_5567.txt",
+    "doc_7615.txt"
+  ]
+}

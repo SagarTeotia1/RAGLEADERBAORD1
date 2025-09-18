@@ -1,0 +1,10 @@
+{
+  "query": "Which musical composer won an Academy Award for composing the score of “The Sting”?",
+  "response": [
+    "doc_12358.txt",
+    "doc_12363.txt",
+    "doc_12359.txt",
+    "doc_12360.txt",
+    "doc_12362.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the Czech Presidency’s priority?",
+  "response": [
+    "doc_11524.txt",
+    "doc_8666.txt",
+    "doc_3581.txt",
+    "doc_12378.txt",
+    "doc_13374.txt"
+  ]
+}

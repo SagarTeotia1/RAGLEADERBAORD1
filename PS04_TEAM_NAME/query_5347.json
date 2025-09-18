@@ -1,0 +1,10 @@
+{
+  "query": "Who is Platon Leonidovich Lebedev?",
+  "response": [
+    "doc_3112.txt",
+    "doc_19809.txt",
+    "doc_19158.txt",
+    "doc_19808.txt",
+    "doc_7167.txt"
+  ]
+}

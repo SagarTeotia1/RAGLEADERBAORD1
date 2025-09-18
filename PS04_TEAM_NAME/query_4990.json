@@ -1,0 +1,10 @@
+{
+  "query": "What sentiments were prevalent among “all orders and denominations of men” in America, as Hamilton observed?",
+  "response": [
+    "doc_2910.txt",
+    "doc_7518.txt",
+    "doc_50.txt",
+    "doc_51.txt",
+    "doc_53.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of model did Grant Wood use for Paul Revere’s horse?",
+  "response": [
+    "doc_11581.txt",
+    "doc_11578.txt",
+    "doc_4127.txt",
+    "doc_2282.txt",
+    "doc_5589.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Besides Shakespeare, which author’s novel popularized the phrase “Now is the winter of our discontent”?",
+  "response": [
+    "doc_19421.txt",
+    "doc_19428.txt",
+    "doc_19419.txt",
+    "doc_19422.txt",
+    "doc_19420.txt"
+  ]
+}

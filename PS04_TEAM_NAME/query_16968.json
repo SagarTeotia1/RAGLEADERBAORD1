@@ -1,0 +1,10 @@
+{
+  "query": "How many Tony Awards did Michael Bennett’s production of *A Chorus Line* win?",
+  "response": [
+    "doc_9820.txt",
+    "doc_9819.txt",
+    "doc_9823.txt",
+    "doc_9833.txt",
+    "doc_9821.txt"
+  ]
+}

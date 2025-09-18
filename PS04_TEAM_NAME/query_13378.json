@@ -1,0 +1,10 @@
+{
+  "query": "What was Jeff Smith’s role in the KING-TV Open House for Mental Health?",
+  "response": [
+    "doc_7818.txt",
+    "doc_7817.txt",
+    "doc_7827.txt",
+    "doc_7828.txt",
+    "doc_7830.txt"
+  ]
+}

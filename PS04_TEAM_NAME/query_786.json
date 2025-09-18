@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the agency open a new office in Las Vegas, Nevada?",
+  "response": [
+    "doc_11168.txt",
+    "doc_14331.txt",
+    "doc_16833.txt",
+    "doc_14329.txt",
+    "doc_12537.txt"
+  ]
+}

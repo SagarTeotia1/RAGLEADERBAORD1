@@ -1,0 +1,10 @@
+{
+  "query": "What was happening in Mexico City that caused people to be rushed from the city?",
+  "response": [
+    "doc_20373.txt",
+    "doc_21184.txt",
+    "doc_21189.txt",
+    "doc_20369.txt",
+    "doc_21185.txt"
+  ]
+}

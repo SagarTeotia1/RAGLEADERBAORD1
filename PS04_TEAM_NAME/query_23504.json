@@ -1,0 +1,10 @@
+{
+  "query": "What degree was Christopher Townsend awarded in 2015?",
+  "response": [
+    "doc_8990.txt",
+    "doc_213.txt",
+    "doc_1764.txt",
+    "doc_1781.txt",
+    "doc_8981.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what sector does the Escorts Group operate, as described in the passage?",
+  "response": [
+    "doc_1718.txt",
+    "doc_1717.txt",
+    "doc_11102.txt",
+    "doc_275.txt",
+    "doc_23146.txt"
+  ]
+}

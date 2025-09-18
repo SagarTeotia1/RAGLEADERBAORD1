@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the U.S. Mint begin making Eisenhower dollars?",
+  "response": [
+    "doc_5911.txt",
+    "doc_5913.txt",
+    "doc_5912.txt",
+    "doc_5914.txt",
+    "doc_5910.txt"
+  ]
+}

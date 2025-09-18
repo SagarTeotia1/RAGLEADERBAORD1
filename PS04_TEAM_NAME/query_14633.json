@@ -1,0 +1,10 @@
+{
+  "query": "What year did Fox release a \"super-slate\"?",
+  "response": [
+    "doc_8460.txt",
+    "doc_6206.txt",
+    "doc_21620.txt",
+    "doc_12270.txt",
+    "doc_8389.txt"
+  ]
+}

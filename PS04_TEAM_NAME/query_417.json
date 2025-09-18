@@ -1,0 +1,10 @@
+{
+  "query": "What specific mishap occurred with a soprano’s wig during the performance of Tosca?",
+  "response": [
+    "doc_227.txt",
+    "doc_228.txt",
+    "doc_7941.txt",
+    "doc_7940.txt",
+    "doc_7943.txt"
+  ]
+}

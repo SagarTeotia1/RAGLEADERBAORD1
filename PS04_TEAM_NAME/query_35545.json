@@ -1,0 +1,10 @@
+{
+  "query": "What regiment was Lieutenant-General Richard recalled to command?",
+  "response": [
+    "doc_20718.txt",
+    "doc_4022.txt",
+    "doc_10420.txt",
+    "doc_4308.txt",
+    "doc_20723.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what led to Willy Brandt’s resignation as chancellor?",
+  "response": [
+    "doc_21733.txt",
+    "doc_21739.txt",
+    "doc_21738.txt",
+    "doc_21741.txt",
+    "doc_21729.txt"
+  ]
+}

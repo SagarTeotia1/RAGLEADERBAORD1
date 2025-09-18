@@ -1,0 +1,10 @@
+{
+  "query": "What technology is described as using “scanning tunneling microscopy (STM)”?",
+  "response": [
+    "doc_22602.txt",
+    "doc_22605.txt",
+    "doc_22604.txt",
+    "doc_22603.txt",
+    "doc_22612.txt"
+  ]
+}

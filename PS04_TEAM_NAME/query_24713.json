@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of Markos Kyprianou’s speech on 20 January 2005?",
+  "response": [
+    "doc_6425.txt",
+    "doc_11948.txt",
+    "doc_11104.txt",
+    "doc_2635.txt",
+    "doc_23845.txt"
+  ]
+}

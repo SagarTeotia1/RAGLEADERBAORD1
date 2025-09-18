@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what was the fate of the 1764 Act and the 1798 Acts?",
+  "response": [
+    "doc_8939.txt",
+    "doc_8945.txt",
+    "doc_8941.txt",
+    "doc_8943.txt",
+    "doc_8938.txt"
+  ]
+}

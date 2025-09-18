@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, what qualities did Saul possess?",
+  "response": [
+    "doc_1235.txt",
+    "doc_1246.txt",
+    "doc_1243.txt",
+    "doc_1253.txt",
+    "doc_1241.txt"
+  ]
+}

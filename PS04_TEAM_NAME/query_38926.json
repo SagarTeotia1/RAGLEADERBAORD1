@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the oldest Viceregal palace located in the Dominican Republic?",
+  "response": [
+    "doc_22783.txt",
+    "doc_22787.txt",
+    "doc_22786.txt",
+    "doc_8375.txt",
+    "doc_22785.txt"
+  ]
+}

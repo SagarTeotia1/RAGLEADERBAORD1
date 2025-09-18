@@ -1,0 +1,10 @@
+{
+  "query": "What is the Veil of Veronica described as being used for?",
+  "response": [
+    "doc_9308.txt",
+    "doc_9310.txt",
+    "doc_9307.txt",
+    "doc_9312.txt",
+    "doc_9313.txt"
+  ]
+}

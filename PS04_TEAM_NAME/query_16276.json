@@ -1,0 +1,10 @@
+{
+  "query": "What did Thomas say, as referenced in the “Ecclesia in Africa” text?",
+  "response": [
+    "doc_18494.txt",
+    "doc_18488.txt",
+    "doc_8351.txt",
+    "doc_18489.txt",
+    "doc_18503.txt"
+  ]
+}

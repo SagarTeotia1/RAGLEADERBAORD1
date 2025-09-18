@@ -1,0 +1,10 @@
+{
+  "query": "Who was Buddy Rich’s first band with, according to the provided text?",
+  "response": [
+    "doc_9456.txt",
+    "doc_9468.txt",
+    "doc_9464.txt",
+    "doc_9455.txt",
+    "doc_9459.txt"
+  ]
+}

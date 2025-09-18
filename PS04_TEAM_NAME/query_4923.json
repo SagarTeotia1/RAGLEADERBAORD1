@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what is the Divine Mother described as?",
+  "response": [
+    "doc_12560.txt",
+    "doc_12556.txt",
+    "doc_12551.txt",
+    "doc_11518.txt",
+    "doc_18296.txt"
+  ]
+}

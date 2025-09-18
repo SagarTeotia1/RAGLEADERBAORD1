@@ -1,0 +1,10 @@
+{
+  "query": "What does the Japanese word “hancho” mean?",
+  "response": [
+    "doc_2966.txt",
+    "doc_2965.txt",
+    "doc_2978.txt",
+    "doc_2980.txt",
+    "doc_2975.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the population of Florida in 2004 was of Hispanic or Latino origin?",
+  "response": [
+    "doc_1353.txt",
+    "doc_1352.txt",
+    "doc_20232.txt",
+    "doc_10710.txt",
+    "doc_10701.txt"
+  ]
+}

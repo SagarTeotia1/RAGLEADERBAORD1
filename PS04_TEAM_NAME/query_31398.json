@@ -1,0 +1,10 @@
+{
+  "query": "What river is mentioned in relation to Manhattan?",
+  "response": [
+    "doc_18345.txt",
+    "doc_18344.txt",
+    "doc_18346.txt",
+    "doc_18343.txt",
+    "doc_18339.txt"
+  ]
+}

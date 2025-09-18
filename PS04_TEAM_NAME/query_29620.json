@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s primary concern regarding the recent crisis in Gaza?",
+  "response": [
+    "doc_17208.txt",
+    "doc_17974.txt",
+    "doc_16748.txt",
+    "doc_2903.txt",
+    "doc_5822.txt"
+  ]
+}

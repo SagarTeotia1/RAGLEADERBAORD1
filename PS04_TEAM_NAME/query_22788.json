@@ -1,0 +1,10 @@
+{
+  "query": "What specific element from “The Illusionist” film is described as a folio explaining a magic trick?",
+  "response": [
+    "doc_13110.txt",
+    "doc_13125.txt",
+    "doc_10784.txt",
+    "doc_10780.txt",
+    "doc_13124.txt"
+  ]
+}

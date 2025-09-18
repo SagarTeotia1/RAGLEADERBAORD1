@@ -1,0 +1,10 @@
+{
+  "query": "What event led to the cancellation of the contract awarded to Lockheed Aircraft Company?",
+  "response": [
+    "doc_19230.txt",
+    "doc_19226.txt",
+    "doc_19228.txt",
+    "doc_1337.txt",
+    "doc_19224.txt"
+  ]
+}

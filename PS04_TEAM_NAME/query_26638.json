@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what does Griffith call Abraham Lincoln?",
+  "response": [
+    "doc_15482.txt",
+    "doc_15485.txt",
+    "doc_15486.txt",
+    "doc_15481.txt",
+    "doc_15483.txt"
+  ]
+}

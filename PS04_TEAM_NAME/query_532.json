@@ -1,0 +1,10 @@
+{
+  "query": "What type of opera is the Schenectady Symphony presenting?",
+  "response": [
+    "doc_322.txt",
+    "doc_321.txt",
+    "doc_323.txt",
+    "doc_333.txt",
+    "doc_326.txt"
+  ]
+}

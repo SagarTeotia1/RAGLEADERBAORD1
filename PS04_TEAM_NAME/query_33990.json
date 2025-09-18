@@ -1,0 +1,10 @@
+{
+  "query": "What year was the song “Living Better Now” released?",
+  "response": [
+    "doc_19777.txt",
+    "doc_19778.txt",
+    "doc_19994.txt",
+    "doc_19993.txt",
+    "doc_20047.txt"
+  ]
+}

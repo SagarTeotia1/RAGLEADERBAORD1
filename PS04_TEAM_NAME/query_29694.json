@@ -1,0 +1,10 @@
+{
+  "query": "How much humanitarian aid was allocated to the Horn of Africa from the 2002 budget?",
+  "response": [
+    "doc_17258.txt",
+    "doc_17257.txt",
+    "doc_5135.txt",
+    "doc_10124.txt",
+    "doc_1271.txt"
+  ]
+}

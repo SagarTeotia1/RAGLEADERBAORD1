@@ -1,0 +1,10 @@
+{
+  "query": "What types of leaders are featured in the Aspen Ideas Festival?",
+  "response": [
+    "doc_22707.txt",
+    "doc_22705.txt",
+    "doc_7061.txt",
+    "doc_17416.txt",
+    "doc_4086.txt"
+  ]
+}

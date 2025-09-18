@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of the recommendation proposed by Hazan Adeline?",
+  "response": [
+    "doc_17373.txt",
+    "doc_17370.txt",
+    "doc_5291.txt",
+    "doc_19644.txt",
+    "doc_17632.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the Flobots album that “Handlebars” was released from?",
+  "response": [
+    "doc_11673.txt",
+    "doc_17717.txt",
+    "doc_17727.txt",
+    "doc_17730.txt",
+    "doc_17726.txt"
+  ]
+}

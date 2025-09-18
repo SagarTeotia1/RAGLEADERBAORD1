@@ -1,0 +1,10 @@
+{
+  "query": "Which organization released the Norwegian hostage who had been kidnapped by the Moro National Liberation Front?",
+  "response": [
+    "doc_23442.txt",
+    "doc_23443.txt",
+    "doc_23441.txt",
+    "doc_23438.txt",
+    "doc_23440.txt"
+  ]
+}

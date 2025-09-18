@@ -1,0 +1,10 @@
+{
+  "query": "What versions of *Sense and Sensibility* are mentioned in the provided links?",
+  "response": [
+    "doc_2327.txt",
+    "doc_2322.txt",
+    "doc_2328.txt",
+    "doc_2330.txt",
+    "doc_2329.txt"
+  ]
+}

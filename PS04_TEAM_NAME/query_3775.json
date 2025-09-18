@@ -1,0 +1,10 @@
+{
+  "query": "Which actor portrayed John Creasy in the 2004 film “Man on Fire”?",
+  "response": [
+    "doc_23809.txt",
+    "doc_23798.txt",
+    "doc_23799.txt",
+    "doc_23800.txt",
+    "doc_23806.txt"
+  ]
+}

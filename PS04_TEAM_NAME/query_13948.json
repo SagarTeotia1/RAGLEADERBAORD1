@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was a common courtesy in Bible times regarding offering water to strangers?",
+  "response": [
+    "doc_8096.txt",
+    "doc_8103.txt",
+    "doc_8107.txt",
+    "doc_8101.txt",
+    "doc_8102.txt"
+  ]
+}

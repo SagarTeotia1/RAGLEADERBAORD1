@@ -1,0 +1,10 @@
+{
+  "query": "From what language does the term \"Hindustan\" originate?",
+  "response": [
+    "doc_23855.txt",
+    "doc_23847.txt",
+    "doc_23854.txt",
+    "doc_23850.txt",
+    "doc_23856.txt"
+  ]
+}

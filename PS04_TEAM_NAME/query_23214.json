@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the Chichester Festival Theatre production featuring the trio?",
+  "response": [
+    "doc_1970.txt",
+    "doc_19019.txt",
+    "doc_7876.txt",
+    "doc_781.txt",
+    "doc_19017.txt"
+  ]
+}

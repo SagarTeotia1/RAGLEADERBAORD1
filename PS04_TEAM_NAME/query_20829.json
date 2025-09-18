@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary purpose of Live Aid?",
+  "response": [
+    "doc_12023.txt",
+    "doc_12024.txt",
+    "doc_12013.txt",
+    "doc_12010.txt",
+    "doc_12014.txt"
+  ]
+}

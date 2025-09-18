@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how did a person die near the McDonald's restaurant?",
+  "response": [
+    "doc_22281.txt",
+    "doc_15815.txt",
+    "doc_1800.txt",
+    "doc_4381.txt",
+    "doc_15099.txt"
+  ]
+}

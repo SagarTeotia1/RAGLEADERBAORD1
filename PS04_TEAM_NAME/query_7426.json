@@ -1,0 +1,10 @@
+{
+  "query": "What role did Ethan Allen and the Green Mountain Boys play in the capture of Fort Ticonderoga?",
+  "response": [
+    "doc_4302.txt",
+    "doc_4310.txt",
+    "doc_4300.txt",
+    "doc_4311.txt",
+    "doc_4301.txt"
+  ]
+}

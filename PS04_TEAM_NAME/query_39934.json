@@ -1,0 +1,10 @@
+{
+  "query": "What breed of cattle was more prevalent in the United States compared to other breeds?",
+  "response": [
+    "doc_23385.txt",
+    "doc_23386.txt",
+    "doc_23383.txt",
+    "doc_23395.txt",
+    "doc_23384.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did *The Voice* begin providing opportunities for upcoming artists?",
+  "response": [
+    "doc_15008.txt",
+    "doc_18969.txt",
+    "doc_8027.txt",
+    "doc_18972.txt",
+    "doc_15243.txt"
+  ]
+}

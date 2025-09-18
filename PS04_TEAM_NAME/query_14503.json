@@ -1,0 +1,10 @@
+{
+  "query": "Who played Lorraine McFly, Marty’s mother, in *Back to the Future Part II*?",
+  "response": [
+    "doc_8389.txt",
+    "doc_8388.txt",
+    "doc_8394.txt",
+    "doc_8393.txt",
+    "doc_8392.txt"
+  ]
+}

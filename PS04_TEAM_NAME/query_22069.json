@@ -1,0 +1,10 @@
+{
+  "query": "What was the value of the Roman currency “uncia”?",
+  "response": [
+    "doc_12746.txt",
+    "doc_12739.txt",
+    "doc_12747.txt",
+    "doc_12742.txt",
+    "doc_12753.txt"
+  ]
+}

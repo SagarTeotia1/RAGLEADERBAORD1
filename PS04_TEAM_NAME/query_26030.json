@@ -1,0 +1,10 @@
+{
+  "query": "Which legal instrument is experiencing delays in implementation by five Member States, and what action is being requested of the Commission regarding it?",
+  "response": [
+    "doc_16441.txt",
+    "doc_10858.txt",
+    "doc_21822.txt",
+    "doc_20823.txt",
+    "doc_11194.txt"
+  ]
+}

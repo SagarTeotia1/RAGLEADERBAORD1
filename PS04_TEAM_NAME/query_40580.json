@@ -1,0 +1,10 @@
+{
+  "query": "What phrase is used to describe the premise of “Jurassic Park” in several of the linked resources?",
+  "response": [
+    "doc_23741.txt",
+    "doc_23740.txt",
+    "doc_23742.txt",
+    "doc_12876.txt",
+    "doc_12869.txt"
+  ]
+}

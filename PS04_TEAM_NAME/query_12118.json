@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is a popular cocktail currently being enjoyed in the South?",
+  "response": [
+    "doc_4946.txt",
+    "doc_3193.txt",
+    "doc_21561.txt",
+    "doc_3194.txt",
+    "doc_21550.txt"
+  ]
+}

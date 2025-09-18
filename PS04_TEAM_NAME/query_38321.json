@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s primary goal regarding driver behavior?",
+  "response": [
+    "doc_22475.txt",
+    "doc_18312.txt",
+    "doc_21798.txt",
+    "doc_21799.txt",
+    "doc_18313.txt"
+  ]
+}

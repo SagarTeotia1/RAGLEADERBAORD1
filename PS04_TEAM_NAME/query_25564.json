@@ -1,0 +1,10 @@
+{
+  "query": "What are the top three largest legal immigrant populations in Italy, according to Samia Nkrumah’s article?",
+  "response": [
+    "doc_14822.txt",
+    "doc_14823.txt",
+    "doc_3279.txt",
+    "doc_3275.txt",
+    "doc_3282.txt"
+  ]
+}

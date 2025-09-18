@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of Jack Kerouac’s 1957 novel?",
+  "response": [
+    "doc_9241.txt",
+    "doc_9229.txt",
+    "doc_9233.txt",
+    "doc_9235.txt",
+    "doc_9244.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the only country on the Iberian Peninsula that borders the Mediterranean Sea?",
+  "response": [
+    "doc_3280.txt",
+    "doc_10367.txt",
+    "doc_10371.txt",
+    "doc_3267.txt",
+    "doc_10374.txt"
+  ]
+}

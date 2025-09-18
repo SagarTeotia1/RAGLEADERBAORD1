@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what does the Devil do when music is played?",
+  "response": [
+    "doc_7662.txt",
+    "doc_20631.txt",
+    "doc_7667.txt",
+    "doc_20647.txt",
+    "doc_7665.txt"
+  ]
+}

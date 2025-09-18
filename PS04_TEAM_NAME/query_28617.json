@@ -1,0 +1,10 @@
+{
+  "query": "For how many years has Mr. Kendall worked as a seismologist and geodetic surveyor for the U.S. Coast and Geodetic Survey?",
+  "response": [
+    "doc_16674.txt",
+    "doc_16675.txt",
+    "doc_16678.txt",
+    "doc_16677.txt",
+    "doc_16679.txt"
+  ]
+}

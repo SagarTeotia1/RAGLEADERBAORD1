@@ -1,0 +1,10 @@
+{
+  "query": "What political party was elected to power in Rhodesia in 1962?",
+  "response": [
+    "doc_4779.txt",
+    "doc_4776.txt",
+    "doc_4775.txt",
+    "doc_4782.txt",
+    "doc_21276.txt"
+  ]
+}

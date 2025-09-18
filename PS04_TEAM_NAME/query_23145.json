@@ -1,0 +1,10 @@
+{
+  "query": "What are the three Institutions prioritizing regarding communication on EU issues?",
+  "response": [
+    "doc_13395.txt",
+    "doc_17384.txt",
+    "doc_17387.txt",
+    "doc_17388.txt",
+    "doc_17385.txt"
+  ]
+}

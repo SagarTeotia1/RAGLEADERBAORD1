@@ -1,0 +1,10 @@
+{
+  "query": "In 2000, what was the approximate number of families with children under 18 in Omaha?",
+  "response": [
+    "doc_17060.txt",
+    "doc_24251.txt",
+    "doc_17061.txt",
+    "doc_24235.txt",
+    "doc_17062.txt"
+  ]
+}

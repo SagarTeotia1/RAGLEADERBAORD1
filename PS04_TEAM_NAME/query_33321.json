@@ -1,0 +1,10 @@
+{
+  "query": "What fruit helps Jell-O from jelling?",
+  "response": [
+    "doc_19398.txt",
+    "doc_19400.txt",
+    "doc_19401.txt",
+    "doc_19407.txt",
+    "doc_19416.txt"
+  ]
+}

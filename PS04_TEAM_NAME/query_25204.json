@@ -1,0 +1,10 @@
+{
+  "query": "Which film was Maurice Pialat’s final work?",
+  "response": [
+    "doc_18753.txt",
+    "doc_248.txt",
+    "doc_18099.txt",
+    "doc_18097.txt",
+    "doc_18103.txt"
+  ]
+}

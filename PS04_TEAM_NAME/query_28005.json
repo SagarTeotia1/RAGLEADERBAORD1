@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided articles, which president was the first to use the Antiquities Act?",
+  "response": [
+    "doc_16272.txt",
+    "doc_16262.txt",
+    "doc_16267.txt",
+    "doc_16266.txt",
+    "doc_16268.txt"
+  ]
+}

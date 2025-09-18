@@ -1,0 +1,10 @@
+{
+  "query": "What specific detail about the text of the Bible was created by Adam Greene for the Bibliotheca project, ensuring consistent reading experience?",
+  "response": [
+    "doc_21767.txt",
+    "doc_18803.txt",
+    "doc_21766.txt",
+    "doc_20271.txt",
+    "doc_14711.txt"
+  ]
+}

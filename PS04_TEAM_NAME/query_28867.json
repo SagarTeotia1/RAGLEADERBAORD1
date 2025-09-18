@@ -1,0 +1,10 @@
+{
+  "query": "What stock exchange is Wynn Resorts traded on, and what is its ticker symbol?",
+  "response": [
+    "doc_16828.txt",
+    "doc_16831.txt",
+    "doc_16833.txt",
+    "doc_16834.txt",
+    "doc_16836.txt"
+  ]
+}

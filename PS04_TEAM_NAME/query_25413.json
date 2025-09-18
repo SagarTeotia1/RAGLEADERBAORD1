@@ -1,0 +1,10 @@
+{
+  "query": "What specific attraction in New York City is located in front of the Metropolitan Museum of Art?",
+  "response": [
+    "doc_14729.txt",
+    "doc_22586.txt",
+    "doc_14728.txt",
+    "doc_14747.txt",
+    "doc_20379.txt"
+  ]
+}

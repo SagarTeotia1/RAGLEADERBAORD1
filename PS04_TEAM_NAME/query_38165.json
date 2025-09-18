@@ -1,0 +1,10 @@
+{
+  "query": "Regarding which ASEAN countries does the Commission specifically address human rights protection?",
+  "response": [
+    "doc_22390.txt",
+    "doc_2372.txt",
+    "doc_17302.txt",
+    "doc_16992.txt",
+    "doc_14794.txt"
+  ]
+}

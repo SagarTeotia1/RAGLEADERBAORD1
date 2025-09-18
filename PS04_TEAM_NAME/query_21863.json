@@ -1,0 +1,10 @@
+{
+  "query": "What is the current age of the Gokhteik bridge?",
+  "response": [
+    "doc_19737.txt",
+    "doc_19733.txt",
+    "doc_19738.txt",
+    "doc_19734.txt",
+    "doc_22942.txt"
+  ]
+}

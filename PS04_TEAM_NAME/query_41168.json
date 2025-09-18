@@ -1,0 +1,10 @@
+{
+  "query": "Who created a portrait of Penelope Rich, Countess of Hereford?",
+  "response": [
+    "doc_21513.txt",
+    "doc_21512.txt",
+    "doc_21505.txt",
+    "doc_20410.txt",
+    "doc_21517.txt"
+  ]
+}

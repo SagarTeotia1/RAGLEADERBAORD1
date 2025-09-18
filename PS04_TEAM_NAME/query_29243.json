@@ -1,0 +1,10 @@
+{
+  "query": "What genre is described as “bubbly, coarse comedy” regarding “The People vs. Larry Flynt”?",
+  "response": [
+    "doc_17030.txt",
+    "doc_17024.txt",
+    "doc_17026.txt",
+    "doc_17025.txt",
+    "doc_17027.txt"
+  ]
+}

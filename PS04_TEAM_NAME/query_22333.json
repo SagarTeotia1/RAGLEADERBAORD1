@@ -1,0 +1,10 @@
+{
+  "query": "Besides Jeff Goldblum and Julianne Moore, who is another actor featured in the movie “The Lost World: Jurassic Park”?",
+  "response": [
+    "doc_12875.txt",
+    "doc_12876.txt",
+    "doc_12870.txt",
+    "doc_12868.txt",
+    "doc_12873.txt"
+  ]
+}

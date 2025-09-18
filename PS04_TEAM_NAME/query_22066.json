@@ -1,0 +1,10 @@
+{
+  "query": "What awards did the documentary “King Gimp” receive?",
+  "response": [
+    "doc_22716.txt",
+    "doc_16175.txt",
+    "doc_9969.txt",
+    "doc_1488.txt",
+    "doc_20197.txt"
+  ]
+}

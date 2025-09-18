@@ -1,0 +1,10 @@
+{
+  "query": "According to the third URL (The book-lovers' anthology), what does Milton allow characters to do?",
+  "response": [
+    "doc_8728.txt",
+    "doc_8729.txt",
+    "doc_19430.txt",
+    "doc_19432.txt",
+    "doc_18245.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What musical styles are associated with the band Theory of a Deadman?",
+  "response": [
+    "doc_1899.txt",
+    "doc_1900.txt",
+    "doc_12714.txt",
+    "doc_19462.txt",
+    "doc_10076.txt"
+  ]
+}

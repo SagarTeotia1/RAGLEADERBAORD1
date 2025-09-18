@@ -1,0 +1,10 @@
+{
+  "query": "What actions has the Syrian government taken regarding political activists and human rights defenders?",
+  "response": [
+    "doc_15262.txt",
+    "doc_987.txt",
+    "doc_15258.txt",
+    "doc_15257.txt",
+    "doc_15259.txt"
+  ]
+}

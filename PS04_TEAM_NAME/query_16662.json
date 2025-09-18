@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, how many Sundays are typically included in the Advent period?",
+  "response": [
+    "doc_9658.txt",
+    "doc_9650.txt",
+    "doc_9659.txt",
+    "doc_9664.txt",
+    "doc_9665.txt"
+  ]
+}

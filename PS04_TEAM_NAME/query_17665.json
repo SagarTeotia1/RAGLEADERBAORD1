@@ -1,0 +1,10 @@
+{
+  "query": "Which beer is specifically mentioned as being associated with Mexican cuisine and culture?",
+  "response": [
+    "doc_10215.txt",
+    "doc_10211.txt",
+    "doc_10214.txt",
+    "doc_10219.txt",
+    "doc_10213.txt"
+  ]
+}

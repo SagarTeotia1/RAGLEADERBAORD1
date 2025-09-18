@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the fort built in 1834 by Nathaniel?",
+  "response": [
+    "doc_4015.txt",
+    "doc_4021.txt",
+    "doc_4302.txt",
+    "doc_10057.txt",
+    "doc_4019.txt"
+  ]
+}

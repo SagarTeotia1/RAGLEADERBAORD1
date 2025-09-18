@@ -1,0 +1,10 @@
+{
+  "query": "What legal action led to the setting aside of the decree approving the coal conversion project at Porto Tolle?",
+  "response": [
+    "doc_8893.txt",
+    "doc_4870.txt",
+    "doc_21498.txt",
+    "doc_27.txt",
+    "doc_4869.txt"
+  ]
+}

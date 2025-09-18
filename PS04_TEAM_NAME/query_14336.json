@@ -1,0 +1,10 @@
+{
+  "query": "What is Bob Dylan associated with, according to the provided links?",
+  "response": [
+    "doc_8311.txt",
+    "doc_8300.txt",
+    "doc_8310.txt",
+    "doc_8304.txt",
+    "doc_8313.txt"
+  ]
+}

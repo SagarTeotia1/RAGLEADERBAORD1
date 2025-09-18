@@ -1,0 +1,10 @@
+{
+  "query": "What kind of novel was initially popular with Ozark audiences?",
+  "response": [
+    "doc_16147.txt",
+    "doc_3042.txt",
+    "doc_3040.txt",
+    "doc_3725.txt",
+    "doc_12797.txt"
+  ]
+}

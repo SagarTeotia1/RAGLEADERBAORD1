@@ -1,0 +1,10 @@
+{
+  "query": "What phrase does the Independent.co.uk article mention as a frequently shared favorite lyric from David Bowie’s songs on social media?",
+  "response": [
+    "doc_15060.txt",
+    "doc_15064.txt",
+    "doc_15061.txt",
+    "doc_15068.txt",
+    "doc_15062.txt"
+  ]
+}

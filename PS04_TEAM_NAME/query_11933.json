@@ -1,0 +1,10 @@
+{
+  "query": "What is the value of the Truman Capote Award for Literary Criticism?",
+  "response": [
+    "doc_5774.txt",
+    "doc_3040.txt",
+    "doc_5760.txt",
+    "doc_3028.txt",
+    "doc_3036.txt"
+  ]
+}

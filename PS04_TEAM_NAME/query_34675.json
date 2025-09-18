@@ -1,0 +1,10 @@
+{
+  "query": "What award did Michael Jordan receive while at North Carolina?",
+  "response": [
+    "doc_20189.txt",
+    "doc_20188.txt",
+    "doc_20200.txt",
+    "doc_20190.txt",
+    "doc_20201.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What did John Facenda say about the 1976 New York Jets season?",
+  "response": [
+    "doc_2703.txt",
+    "doc_2701.txt",
+    "doc_13004.txt",
+    "doc_6195.txt",
+    "doc_6206.txt"
+  ]
+}

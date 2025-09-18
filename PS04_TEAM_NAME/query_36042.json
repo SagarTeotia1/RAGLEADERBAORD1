@@ -1,0 +1,10 @@
+{
+  "query": "What powers does the Lisbon Treaty grant to the European Commission in relation to this evaluation?",
+  "response": [
+    "doc_23643.txt",
+    "doc_21026.txt",
+    "doc_11438.txt",
+    "doc_9271.txt",
+    "doc_22871.txt"
+  ]
+}

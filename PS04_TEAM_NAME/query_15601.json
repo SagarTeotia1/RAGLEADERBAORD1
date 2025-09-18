@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the twentieth book in the Jack Aubrey series?",
+  "response": [
+    "doc_9031.txt",
+    "doc_9032.txt",
+    "doc_9030.txt",
+    "doc_9034.txt",
+    "doc_9035.txt"
+  ]
+}

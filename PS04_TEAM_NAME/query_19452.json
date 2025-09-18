@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the stadium where Tulane University’s football team played before the Superdome opened?",
+  "response": [
+    "doc_11262.txt",
+    "doc_11267.txt",
+    "doc_11266.txt",
+    "doc_11260.txt",
+    "doc_11263.txt"
+  ]
+}

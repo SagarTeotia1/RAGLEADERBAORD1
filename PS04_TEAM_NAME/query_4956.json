@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how many would one billion be in England compared to the USA?",
+  "response": [
+    "doc_23007.txt",
+    "doc_14712.txt",
+    "doc_23023.txt",
+    "doc_23008.txt",
+    "doc_23009.txt"
+  ]
+}

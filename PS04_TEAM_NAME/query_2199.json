@@ -1,0 +1,10 @@
+{
+  "query": "What archaeological finds are mentioned in relation to Egypt and the Near East?",
+  "response": [
+    "doc_8506.txt",
+    "doc_22412.txt",
+    "doc_18503.txt",
+    "doc_1297.txt",
+    "doc_5428.txt"
+  ]
+}

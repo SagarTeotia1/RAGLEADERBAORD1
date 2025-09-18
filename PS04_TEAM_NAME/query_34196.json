@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what event led to Richard Nixon’s resignation?",
+  "response": [
+    "doc_22759.txt",
+    "doc_3808.txt",
+    "doc_22755.txt",
+    "doc_21737.txt",
+    "doc_16473.txt"
+  ]
+}

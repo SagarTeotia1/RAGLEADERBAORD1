@@ -1,0 +1,10 @@
+{
+  "query": "With which band did “Wall of Sound” producer Phil Spector work?",
+  "response": [
+    "doc_2782.txt",
+    "doc_2793.txt",
+    "doc_2796.txt",
+    "doc_2783.txt",
+    "doc_2788.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where was Golden born?",
+  "response": [
+    "doc_21134.txt",
+    "doc_8598.txt",
+    "doc_10785.txt",
+    "doc_20927.txt",
+    "doc_4651.txt"
+  ]
+}

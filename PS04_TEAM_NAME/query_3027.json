@@ -1,0 +1,10 @@
+{
+  "query": "What was Sir Lancelot’s role in a tournament described in the text?",
+  "response": [
+    "doc_1850.txt",
+    "doc_1835.txt",
+    "doc_1849.txt",
+    "doc_1841.txt",
+    "doc_1836.txt"
+  ]
+}

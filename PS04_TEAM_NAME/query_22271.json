@@ -1,0 +1,10 @@
+{
+  "query": "Which Chief Justice led the Supreme Court from 1930 to 1941?",
+  "response": [
+    "doc_18469.txt",
+    "doc_12838.txt",
+    "doc_12835.txt",
+    "doc_12832.txt",
+    "doc_12842.txt"
+  ]
+}

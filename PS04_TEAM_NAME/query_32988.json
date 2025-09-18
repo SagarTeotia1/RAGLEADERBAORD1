@@ -1,0 +1,10 @@
+{
+  "query": "How is the coyote typically portrayed in Native American tales, according to the text?",
+  "response": [
+    "doc_19214.txt",
+    "doc_19211.txt",
+    "doc_19216.txt",
+    "doc_19217.txt",
+    "doc_19213.txt"
+  ]
+}

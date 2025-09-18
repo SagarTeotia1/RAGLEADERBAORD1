@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Lincoln’s primary point in his second Inaugural Address?",
+  "response": [
+    "doc_7057.txt",
+    "doc_7053.txt",
+    "doc_20260.txt",
+    "doc_19116.txt",
+    "doc_22446.txt"
+  ]
+}

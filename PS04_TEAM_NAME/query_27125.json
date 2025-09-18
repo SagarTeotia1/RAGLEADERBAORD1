@@ -1,0 +1,10 @@
+{
+  "query": "Where was the Scottish rock band Big Country formed?",
+  "response": [
+    "doc_8430.txt",
+    "doc_8429.txt",
+    "doc_8432.txt",
+    "doc_8439.txt",
+    "doc_8441.txt"
+  ]
+}

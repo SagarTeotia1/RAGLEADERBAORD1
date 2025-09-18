@@ -1,0 +1,10 @@
+{
+  "query": "Which actor played the role of Sambha in the film “Sholay”?",
+  "response": [
+    "doc_12933.txt",
+    "doc_12934.txt",
+    "doc_12935.txt",
+    "doc_5434.txt",
+    "doc_2516.txt"
+  ]
+}

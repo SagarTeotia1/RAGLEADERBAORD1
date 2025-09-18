@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what Guinness World Record did Celia Cruz hold?",
+  "response": [
+    "doc_11425.txt",
+    "doc_7538.txt",
+    "doc_7537.txt",
+    "doc_22624.txt",
+    "doc_901.txt"
+  ]
+}

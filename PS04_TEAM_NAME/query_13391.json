@@ -1,0 +1,10 @@
+{
+  "query": "On what date did Jeff Smith become known for something other than his frugality?",
+  "response": [
+    "doc_7825.txt",
+    "doc_7818.txt",
+    "doc_7822.txt",
+    "doc_7826.txt",
+    "doc_7817.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What team won at Providence in 18...?",
+  "response": [
+    "doc_11342.txt",
+    "doc_11269.txt",
+    "doc_11268.txt",
+    "doc_20068.txt",
+    "doc_24252.txt"
+  ]
+}

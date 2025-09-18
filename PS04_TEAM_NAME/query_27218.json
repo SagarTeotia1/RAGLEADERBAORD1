@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate year the Nuremberg Trials began?",
+  "response": [
+    "doc_10778.txt",
+    "doc_10777.txt",
+    "doc_10771.txt",
+    "doc_10770.txt",
+    "doc_10769.txt"
+  ]
+}

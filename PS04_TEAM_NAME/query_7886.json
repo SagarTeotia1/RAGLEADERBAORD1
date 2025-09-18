@@ -1,0 +1,10 @@
+{
+  "query": "What role did Tom Sharky play in the movie *Sharky’s Machine* (1981)?",
+  "response": [
+    "doc_4578.txt",
+    "doc_4577.txt",
+    "doc_4581.txt",
+    "doc_4582.txt",
+    "doc_4583.txt"
+  ]
+}

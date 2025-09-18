@@ -1,0 +1,10 @@
+{
+  "query": "What is Martan Mann’s profession and where does he currently live?",
+  "response": [
+    "doc_12819.txt",
+    "doc_6563.txt",
+    "doc_8306.txt",
+    "doc_20590.txt",
+    "doc_20603.txt"
+  ]
+}

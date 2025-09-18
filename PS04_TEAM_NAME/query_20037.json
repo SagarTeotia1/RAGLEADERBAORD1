@@ -1,0 +1,10 @@
+{
+  "query": "Which company went bankrupt during the height of the Cabbage Patch Kids’ popularity?",
+  "response": [
+    "doc_11547.txt",
+    "doc_11554.txt",
+    "doc_11551.txt",
+    "doc_11560.txt",
+    "doc_11546.txt"
+  ]
+}

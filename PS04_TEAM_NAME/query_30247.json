@@ -1,0 +1,10 @@
+{
+  "query": "What was the total amount of commitments and payments proposed in the Provisional Draft Budget (PDB) for 2006?",
+  "response": [
+    "doc_17620.txt",
+    "doc_17470.txt",
+    "doc_17604.txt",
+    "doc_17598.txt",
+    "doc_17580.txt"
+  ]
+}

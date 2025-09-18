@@ -1,0 +1,10 @@
+{
+  "query": "Besides “Guru Nanak,” what other title was he given?",
+  "response": [
+    "doc_12961.txt",
+    "doc_12977.txt",
+    "doc_12959.txt",
+    "doc_12960.txt",
+    "doc_12971.txt"
+  ]
+}

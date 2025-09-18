@@ -1,0 +1,10 @@
+{
+  "query": "From what perspective does the film *Waltz with Bashir* initially begin?",
+  "response": [
+    "doc_18749.txt",
+    "doc_12519.txt",
+    "doc_19003.txt",
+    "doc_18763.txt",
+    "doc_18753.txt"
+  ]
+}

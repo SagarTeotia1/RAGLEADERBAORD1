@@ -1,0 +1,10 @@
+{
+  "query": "In the South Park episode from 1997, what topics were explored, including zombies and Tina Yothers?",
+  "response": [
+    "doc_5217.txt",
+    "doc_5216.txt",
+    "doc_15013.txt",
+    "doc_5212.txt",
+    "doc_5218.txt"
+  ]
+}

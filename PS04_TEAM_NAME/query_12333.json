@@ -1,0 +1,10 @@
+{
+  "query": "What is the core premise of the original Gilmore Girls series?",
+  "response": [
+    "doc_7189.txt",
+    "doc_7188.txt",
+    "doc_7186.txt",
+    "doc_7190.txt",
+    "doc_7179.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which agreements are referenced as being between the European Communities and their Member States, and Tunisia, Israel, Morocco, Jordan, Egypt, Lebanon, and Algeria?",
+  "response": [
+    "doc_1211.txt",
+    "doc_2484.txt",
+    "doc_24072.txt",
+    "doc_2485.txt",
+    "doc_1210.txt"
+  ]
+}

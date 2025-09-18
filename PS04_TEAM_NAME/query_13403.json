@@ -1,0 +1,10 @@
+{
+  "query": "What is Tiny Tim’s relationship to Bob Cratchit?",
+  "response": [
+    "doc_7838.txt",
+    "doc_7839.txt",
+    "doc_22311.txt",
+    "doc_22313.txt",
+    "doc_22314.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Little India known for, besides being a shopping spot?",
+  "response": [
+    "doc_18987.txt",
+    "doc_20657.txt",
+    "doc_18997.txt",
+    "doc_17088.txt",
+    "doc_18986.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What award did *Moonstruck* receive at the Cannes Film Festival?",
+  "response": [
+    "doc_23508.txt",
+    "doc_23507.txt",
+    "doc_23511.txt",
+    "doc_23512.txt",
+    "doc_23509.txt"
+  ]
+}

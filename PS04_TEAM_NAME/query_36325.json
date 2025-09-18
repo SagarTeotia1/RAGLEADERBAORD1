@@ -1,0 +1,10 @@
+{
+  "query": "Which Mexican newspapers are referenced in the text?",
+  "response": [
+    "doc_21180.txt",
+    "doc_21189.txt",
+    "doc_21181.txt",
+    "doc_21191.txt",
+    "doc_21179.txt"
+  ]
+}

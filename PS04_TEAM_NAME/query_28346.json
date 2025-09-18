@@ -1,0 +1,10 @@
+{
+  "query": "Is economic policy within the EU primarily focused on enhancing supply?",
+  "response": [
+    "doc_16484.txt",
+    "doc_19526.txt",
+    "doc_15184.txt",
+    "doc_8255.txt",
+    "doc_2929.txt"
+  ]
+}

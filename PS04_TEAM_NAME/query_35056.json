@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the new game-themed series Nickelodeon is adding?",
+  "response": [
+    "doc_20443.txt",
+    "doc_20436.txt",
+    "doc_20440.txt",
+    "doc_20441.txt",
+    "doc_20437.txt"
+  ]
+}

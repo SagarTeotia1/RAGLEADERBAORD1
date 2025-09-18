@@ -1,0 +1,10 @@
+{
+  "query": "In what city was Jane Campion born?",
+  "response": [
+    "doc_3231.txt",
+    "doc_3230.txt",
+    "doc_3232.txt",
+    "doc_3220.txt",
+    "doc_3226.txt"
+  ]
+}

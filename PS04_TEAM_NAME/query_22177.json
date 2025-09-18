@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what type of western is “The Ox-Bow Incident”?",
+  "response": [
+    "doc_12797.txt",
+    "doc_12787.txt",
+    "doc_12794.txt",
+    "doc_12800.txt",
+    "doc_12795.txt"
+  ]
+}

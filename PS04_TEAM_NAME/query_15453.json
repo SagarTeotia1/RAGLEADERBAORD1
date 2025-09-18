@@ -1,0 +1,10 @@
+{
+  "query": "What specific organism was identified in imported Turkish potatoes, and what disease does it cause?",
+  "response": [
+    "doc_8949.txt",
+    "doc_8188.txt",
+    "doc_22675.txt",
+    "doc_8189.txt",
+    "doc_19876.txt"
+  ]
+}

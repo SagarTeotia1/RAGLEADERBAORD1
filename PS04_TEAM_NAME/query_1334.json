@@ -1,0 +1,10 @@
+{
+  "query": "Who was Wister’s friend, and what profession did he have?",
+  "response": [
+    "doc_756.txt",
+    "doc_750.txt",
+    "doc_762.txt",
+    "doc_751.txt",
+    "doc_757.txt"
+  ]
+}

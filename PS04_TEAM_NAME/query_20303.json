@@ -1,0 +1,10 @@
+{
+  "query": "What types of events are mentioned as places where Mother Love and her family connect with people (e.g., fairs, expos)?",
+  "response": [
+    "doc_3501.txt",
+    "doc_1521.txt",
+    "doc_11707.txt",
+    "doc_5334.txt",
+    "doc_3512.txt"
+  ]
+}

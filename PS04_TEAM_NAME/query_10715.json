@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Charlton Heston assume the presidency of the National Association?",
+  "response": [
+    "doc_16984.txt",
+    "doc_15015.txt",
+    "doc_6207.txt",
+    "doc_15486.txt",
+    "doc_15481.txt"
+  ]
+}

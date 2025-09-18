@@ -1,0 +1,10 @@
+{
+  "query": "How far north does the Coromandel Peninsula extend from the Bay of Plenty?",
+  "response": [
+    "doc_22342.txt",
+    "doc_11013.txt",
+    "doc_11011.txt",
+    "doc_11012.txt",
+    "doc_11015.txt"
+  ]
+}

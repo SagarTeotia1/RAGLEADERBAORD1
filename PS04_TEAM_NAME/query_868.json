@@ -1,0 +1,10 @@
+{
+  "query": "What was the initial focus of the *Smallville* storyline, according to the provided sources?",
+  "response": [
+    "doc_494.txt",
+    "doc_493.txt",
+    "doc_500.txt",
+    "doc_498.txt",
+    "doc_499.txt"
+  ]
+}

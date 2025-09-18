@@ -1,0 +1,10 @@
+{
+  "query": "What are the EU’s recommendations regarding Member States’ energy plans, specifically concerning supply, demand, and greenhouse gas emissions?",
+  "response": [
+    "doc_177.txt",
+    "doc_176.txt",
+    "doc_6656.txt",
+    "doc_24182.txt",
+    "doc_179.txt"
+  ]
+}

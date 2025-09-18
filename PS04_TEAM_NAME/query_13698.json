@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, who did Sir Walter Scott collaborate with on a particular project?",
+  "response": [
+    "doc_22258.txt",
+    "doc_7980.txt",
+    "doc_3820.txt",
+    "doc_7976.txt",
+    "doc_1459.txt"
+  ]
+}

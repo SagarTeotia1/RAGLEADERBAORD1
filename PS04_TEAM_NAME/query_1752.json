@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate cost of a 12-month subscription to \"Military Medical Business\" in 1939?",
+  "response": [
+    "doc_13502.txt",
+    "doc_12532.txt",
+    "doc_12535.txt",
+    "doc_8203.txt",
+    "doc_13501.txt"
+  ]
+}

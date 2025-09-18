@@ -1,0 +1,10 @@
+{
+  "query": "What is Jim Hawkins’ role on the Hispaniola?",
+  "response": [
+    "doc_20010.txt",
+    "doc_20007.txt",
+    "doc_20019.txt",
+    "doc_20006.txt",
+    "doc_20012.txt"
+  ]
+}

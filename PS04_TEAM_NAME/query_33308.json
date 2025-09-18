@@ -1,0 +1,10 @@
+{
+  "query": "Where is the village of Arbanassi located?",
+  "response": [
+    "doc_14200.txt",
+    "doc_14202.txt",
+    "doc_14206.txt",
+    "doc_14191.txt",
+    "doc_14209.txt"
+  ]
+}

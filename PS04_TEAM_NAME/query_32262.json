@@ -1,0 +1,10 @@
+{
+  "query": "How long did *Silent Spring* remain on the *New York Times* best-seller list?",
+  "response": [
+    "doc_18817.txt",
+    "doc_18818.txt",
+    "doc_18814.txt",
+    "doc_18815.txt",
+    "doc_18812.txt"
+  ]
+}

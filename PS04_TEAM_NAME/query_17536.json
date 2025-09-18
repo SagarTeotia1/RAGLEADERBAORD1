@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, which dynasty ruled France during the Second Republic (1848-1852)?",
+  "response": [
+    "doc_10151.txt",
+    "doc_10148.txt",
+    "doc_10143.txt",
+    "doc_10142.txt",
+    "doc_10152.txt"
+  ]
+}

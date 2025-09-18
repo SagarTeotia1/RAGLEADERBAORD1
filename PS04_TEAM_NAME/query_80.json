@@ -1,0 +1,10 @@
+{
+  "query": "According to Thomas Jefferson, what was his preferred focus compared to the past?",
+  "response": [
+    "doc_41.txt",
+    "doc_46.txt",
+    "doc_7518.txt",
+    "doc_53.txt",
+    "doc_18666.txt"
+  ]
+}

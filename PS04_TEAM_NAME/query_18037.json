@@ -1,0 +1,10 @@
+{
+  "query": "What types of food were commonly eaten by soldiers during World War II?",
+  "response": [
+    "doc_935.txt",
+    "doc_931.txt",
+    "doc_923.txt",
+    "doc_924.txt",
+    "doc_929.txt"
+  ]
+}

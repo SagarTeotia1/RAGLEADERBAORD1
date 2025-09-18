@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what kind of person might choose to play the part of Elizabeth Montgomery’s character?",
+  "response": [
+    "doc_7074.txt",
+    "doc_7076.txt",
+    "doc_7073.txt",
+    "doc_7072.txt",
+    "doc_15084.txt"
+  ]
+}

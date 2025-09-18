@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the START I treaty signed?",
+  "response": [
+    "doc_23352.txt",
+    "doc_23346.txt",
+    "doc_23353.txt",
+    "doc_23345.txt",
+    "doc_23347.txt"
+  ]
+}

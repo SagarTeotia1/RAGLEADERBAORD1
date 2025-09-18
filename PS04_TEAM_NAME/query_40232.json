@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject matter of the painting “The Quarrel of Oberon and Titania,” and when was it created?",
+  "response": [
+    "doc_23543.txt",
+    "doc_21512.txt",
+    "doc_21513.txt",
+    "doc_21506.txt",
+    "doc_20418.txt"
+  ]
+}

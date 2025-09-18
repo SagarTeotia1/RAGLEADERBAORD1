@@ -1,0 +1,10 @@
+{
+  "query": "What does the “S” in Ulysses S. Grant’s name stand for?",
+  "response": [
+    "doc_11822.txt",
+    "doc_11833.txt",
+    "doc_11831.txt",
+    "doc_11829.txt",
+    "doc_11832.txt"
+  ]
+}

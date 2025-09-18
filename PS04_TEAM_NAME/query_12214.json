@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate timeframe of the earliest Japanese classics mentioned in the texts?",
+  "response": [
+    "doc_7130.txt",
+    "doc_7134.txt",
+    "doc_7137.txt",
+    "doc_7139.txt",
+    "doc_7144.txt"
+  ]
+}

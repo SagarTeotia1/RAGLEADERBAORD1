@@ -1,0 +1,10 @@
+{
+  "query": "What specific action is the European Parliament urging Member States to take regarding the European Charter for SMEs?",
+  "response": [
+    "doc_14323.txt",
+    "doc_19531.txt",
+    "doc_16046.txt",
+    "doc_19528.txt",
+    "doc_23227.txt"
+  ]
+}

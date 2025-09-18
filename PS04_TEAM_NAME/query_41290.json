@@ -1,0 +1,10 @@
+{
+  "query": "What series does the character Percy Jackson appear in, spanning multiple books and storylines?",
+  "response": [
+    "doc_9555.txt",
+    "doc_9559.txt",
+    "doc_23999.txt",
+    "doc_9561.txt",
+    "doc_23998.txt"
+  ]
+}

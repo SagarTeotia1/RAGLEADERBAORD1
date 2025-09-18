@@ -1,0 +1,10 @@
+{
+  "query": "For how many years has Sutter Medical Center been recognized as one of the Top 100 Hospitals in the nation?",
+  "response": [
+    "doc_3153.txt",
+    "doc_16682.txt",
+    "doc_16686.txt",
+    "doc_17812.txt",
+    "doc_6888.txt"
+  ]
+}

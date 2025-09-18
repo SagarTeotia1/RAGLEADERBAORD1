@@ -1,0 +1,10 @@
+{
+  "query": "What specific security relationship is recommended between NATO and the EU, particularly concerning Kosovo?",
+  "response": [
+    "doc_19901.txt",
+    "doc_947.txt",
+    "doc_22721.txt",
+    "doc_19902.txt",
+    "doc_6800.txt"
+  ]
+}

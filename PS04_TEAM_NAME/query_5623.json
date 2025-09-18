@@ -1,0 +1,10 @@
+{
+  "query": "Which countries border the Mediterranean Sea and are most affected by migration?",
+  "response": [
+    "doc_3275.txt",
+    "doc_3279.txt",
+    "doc_3276.txt",
+    "doc_3281.txt",
+    "doc_3278.txt"
+  ]
+}

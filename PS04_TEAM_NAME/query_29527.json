@@ -1,0 +1,10 @@
+{
+  "query": "When did Tony Curtis pass away?",
+  "response": [
+    "doc_10357.txt",
+    "doc_9470.txt",
+    "doc_10351.txt",
+    "doc_3737.txt",
+    "doc_1968.txt"
+  ]
+}

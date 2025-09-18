@@ -1,0 +1,10 @@
+{
+  "query": "What is the origin of the term \"Gypsy\"?",
+  "response": [
+    "doc_1198.txt",
+    "doc_7204.txt",
+    "doc_8356.txt",
+    "doc_7205.txt",
+    "doc_20492.txt"
+  ]
+}

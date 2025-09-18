@@ -1,0 +1,10 @@
+{
+  "query": "In what city was Janis Joplin initially contacted by Helms?",
+  "response": [
+    "doc_8012.txt",
+    "doc_8013.txt",
+    "doc_8017.txt",
+    "doc_8010.txt",
+    "doc_8014.txt"
+  ]
+}

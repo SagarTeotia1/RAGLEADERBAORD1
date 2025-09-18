@@ -1,0 +1,10 @@
+{
+  "query": "Does the aforementioned article reflect the real intention of the Commission about ‘dissolving’ ENISA, with view to establishing a new Agency?",
+  "response": [
+    "doc_1505.txt",
+    "doc_21340.txt",
+    "doc_5236.txt",
+    "doc_21026.txt",
+    "doc_19782.txt"
+  ]
+}

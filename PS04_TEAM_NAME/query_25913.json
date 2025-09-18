@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s stance on the equal treatment of people with disabilities in employment?",
+  "response": [
+    "doc_15070.txt",
+    "doc_5097.txt",
+    "doc_19051.txt",
+    "doc_19459.txt",
+    "doc_5583.txt"
+  ]
+}

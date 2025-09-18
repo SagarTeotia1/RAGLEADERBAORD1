@@ -1,0 +1,10 @@
+{
+  "query": "What was President Clinton’s response to affirmative action, according to the provided text?",
+  "response": [
+    "doc_18472.txt",
+    "doc_15747.txt",
+    "doc_9959.txt",
+    "doc_15748.txt",
+    "doc_15750.txt"
+  ]
+}

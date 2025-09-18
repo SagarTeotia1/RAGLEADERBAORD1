@@ -1,0 +1,10 @@
+{
+  "query": "What is the British Isles, and what are some of the islands that make up this group?",
+  "response": [
+    "doc_8431.txt",
+    "doc_8429.txt",
+    "doc_8430.txt",
+    "doc_8434.txt",
+    "doc_8433.txt"
+  ]
+}

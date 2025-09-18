@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Jewish voters support Jimmy Carter in the election?",
+  "response": [
+    "doc_3811.txt",
+    "doc_3814.txt",
+    "doc_3810.txt",
+    "doc_22762.txt",
+    "doc_20678.txt"
+  ]
+}

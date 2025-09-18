@@ -1,0 +1,10 @@
+{
+  "query": "What other project was Ellsworth Phelps involved in, as mentioned in the passage?",
+  "response": [
+    "doc_22492.txt",
+    "doc_672.txt",
+    "doc_10088.txt",
+    "doc_17298.txt",
+    "doc_5176.txt"
+  ]
+}

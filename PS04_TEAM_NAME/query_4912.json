@@ -1,0 +1,10 @@
+{
+  "query": "According to the 2015 Global Go To Think Tank Index Report, what was the James A. Baker III Institute for Public Policy’s ranking among top think tanks in the United States?",
+  "response": [
+    "doc_11168.txt",
+    "doc_21726.txt",
+    "doc_8038.txt",
+    "doc_4807.txt",
+    "doc_11161.txt"
+  ]
+}

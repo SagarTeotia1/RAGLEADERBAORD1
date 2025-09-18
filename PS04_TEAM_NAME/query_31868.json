@@ -1,0 +1,10 @@
+{
+  "query": "What was the setting of *Rambo: First Blood Part II*?",
+  "response": [
+    "doc_18581.txt",
+    "doc_16949.txt",
+    "doc_16956.txt",
+    "doc_16962.txt",
+    "doc_16966.txt"
+  ]
+}

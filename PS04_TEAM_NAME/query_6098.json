@@ -1,0 +1,10 @@
+{
+  "query": "What was the occupation of H.R.F. ‘Harry’ Keating, as indicated in the CrimeFest article?",
+  "response": [
+    "doc_19515.txt",
+    "doc_19516.txt",
+    "doc_19511.txt",
+    "doc_19512.txt",
+    "doc_19509.txt"
+  ]
+}

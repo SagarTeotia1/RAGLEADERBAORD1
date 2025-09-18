@@ -1,0 +1,10 @@
+{
+  "query": "What anniversary is Rosenborg celebrating, and on what date?",
+  "response": [
+    "doc_3972.txt",
+    "doc_3975.txt",
+    "doc_18412.txt",
+    "doc_18406.txt",
+    "doc_18416.txt"
+  ]
+}

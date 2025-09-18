@@ -1,0 +1,10 @@
+{
+  "query": "What previous European Parliament resolutions were referenced regarding Burma?",
+  "response": [
+    "doc_14794.txt",
+    "doc_14789.txt",
+    "doc_3601.txt",
+    "doc_19042.txt",
+    "doc_14790.txt"
+  ]
+}

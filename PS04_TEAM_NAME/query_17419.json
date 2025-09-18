@@ -1,0 +1,10 @@
+{
+  "query": "In what city was the alternative rock band Catherine based?",
+  "response": [
+    "doc_10075.txt",
+    "doc_15625.txt",
+    "doc_24011.txt",
+    "doc_3723.txt",
+    "doc_5897.txt"
+  ]
+}

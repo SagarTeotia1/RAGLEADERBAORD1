@@ -1,0 +1,10 @@
+{
+  "query": "According to the IPCC report, how do ocean currents modify coastal environments?",
+  "response": [
+    "doc_15799.txt",
+    "doc_16282.txt",
+    "doc_15796.txt",
+    "doc_10322.txt",
+    "doc_15929.txt"
+  ]
+}

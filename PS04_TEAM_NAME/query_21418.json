@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of Emerson’s first collection of essays, published in 1841?",
+  "response": [
+    "doc_12353.txt",
+    "doc_12354.txt",
+    "doc_12350.txt",
+    "doc_12351.txt",
+    "doc_12352.txt"
+  ]
+}

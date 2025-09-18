@@ -1,0 +1,10 @@
+{
+  "query": "What is Samuel L. Jackson warning about?",
+  "response": [
+    "doc_3893.txt",
+    "doc_7622.txt",
+    "doc_3892.txt",
+    "doc_16961.txt",
+    "doc_16957.txt"
+  ]
+}

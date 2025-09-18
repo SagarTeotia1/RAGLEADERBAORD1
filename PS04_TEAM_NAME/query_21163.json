@@ -1,0 +1,10 @@
+{
+  "query": "What type of specialized care does Central Valley General Hospital offer?",
+  "response": [
+    "doc_12228.txt",
+    "doc_17451.txt",
+    "doc_892.txt",
+    "doc_17455.txt",
+    "doc_894.txt"
+  ]
+}

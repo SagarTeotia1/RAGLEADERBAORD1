@@ -1,0 +1,10 @@
+{
+  "query": "What was John Edward Robinson accused of attempting to do in relation to a business deal, according to the Murderpedia entry?",
+  "response": [
+    "doc_22483.txt",
+    "doc_4716.txt",
+    "doc_22482.txt",
+    "doc_20671.txt",
+    "doc_18780.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the \"University of Cambridge\" document, what is a potential consequence of issues related to the ovary?",
+  "response": [
+    "doc_14781.txt",
+    "doc_14782.txt",
+    "doc_14783.txt",
+    "doc_14787.txt",
+    "doc_14784.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What astronomical theory is mentioned regarding the Earth’s second pass by a celestial body?",
+  "response": [
+    "doc_21846.txt",
+    "doc_21845.txt",
+    "doc_21838.txt",
+    "doc_21839.txt",
+    "doc_21840.txt"
+  ]
+}

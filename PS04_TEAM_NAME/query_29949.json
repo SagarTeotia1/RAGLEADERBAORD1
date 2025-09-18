@@ -1,0 +1,10 @@
+{
+  "query": "What is the EU’s long-term plan regarding funding its budget?",
+  "response": [
+    "doc_17257.txt",
+    "doc_944.txt",
+    "doc_4574.txt",
+    "doc_19503.txt",
+    "doc_5643.txt"
+  ]
+}

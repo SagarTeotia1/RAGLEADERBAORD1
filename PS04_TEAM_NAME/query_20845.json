@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary purpose of the Live Aid concert in 1985?",
+  "response": [
+    "doc_12024.txt",
+    "doc_12013.txt",
+    "doc_12014.txt",
+    "doc_12026.txt",
+    "doc_12023.txt"
+  ]
+}

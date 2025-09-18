@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was Jeff Smith’s role in the development of a new cooking genre on television?",
+  "response": [
+    "doc_7825.txt",
+    "doc_7827.txt",
+    "doc_7821.txt",
+    "doc_7818.txt",
+    "doc_7830.txt"
+  ]
+}

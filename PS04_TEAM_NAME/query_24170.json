@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the state capital located near Lake Oahe?",
+  "response": [
+    "doc_14034.txt",
+    "doc_14039.txt",
+    "doc_14053.txt",
+    "doc_14038.txt",
+    "doc_14041.txt"
+  ]
+}

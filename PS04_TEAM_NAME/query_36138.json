@@ -1,0 +1,10 @@
+{
+  "query": "What was Newton's father's occupation?",
+  "response": [
+    "doc_21071.txt",
+    "doc_21072.txt",
+    "doc_21075.txt",
+    "doc_21073.txt",
+    "doc_21062.txt"
+  ]
+}

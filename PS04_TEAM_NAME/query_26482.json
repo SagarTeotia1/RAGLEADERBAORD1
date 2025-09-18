@@ -1,0 +1,10 @@
+{
+  "query": "What was Michael Gray’s award in 1974 and 1975?",
+  "response": [
+    "doc_15399.txt",
+    "doc_14339.txt",
+    "doc_15398.txt",
+    "doc_20200.txt",
+    "doc_20190.txt"
+  ]
+}

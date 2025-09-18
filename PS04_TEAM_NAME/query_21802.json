@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the Moon referred to as?",
+  "response": [
+    "doc_21846.txt",
+    "doc_15889.txt",
+    "doc_15884.txt",
+    "doc_15888.txt",
+    "doc_15886.txt"
+  ]
+}

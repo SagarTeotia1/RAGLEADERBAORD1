@@ -1,0 +1,10 @@
+{
+  "query": "What historical figure is compared to Aristarchus, the Greek Copernicus?",
+  "response": [
+    "doc_513.txt",
+    "doc_16516.txt",
+    "doc_16513.txt",
+    "doc_16520.txt",
+    "doc_16523.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What accusation is referenced in relation to Tennyson’s “The Charge of the Light Brigade”?",
+  "response": [
+    "doc_557.txt",
+    "doc_555.txt",
+    "doc_554.txt",
+    "doc_556.txt",
+    "doc_559.txt"
+  ]
+}

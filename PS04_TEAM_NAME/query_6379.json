@@ -1,0 +1,10 @@
+{
+  "query": "What is the “Saveur 100” feature?",
+  "response": [
+    "doc_4892.txt",
+    "doc_4946.txt",
+    "doc_12208.txt",
+    "doc_7092.txt",
+    "doc_8765.txt"
+  ]
+}

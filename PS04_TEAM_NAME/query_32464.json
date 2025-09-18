@@ -1,0 +1,10 @@
+{
+  "query": "Which actor played Alexander in the film *Alexander*?",
+  "response": [
+    "doc_22110.txt",
+    "doc_24189.txt",
+    "doc_24188.txt",
+    "doc_18823.txt",
+    "doc_580.txt"
+  ]
+}

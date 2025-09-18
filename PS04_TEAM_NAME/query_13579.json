@@ -1,0 +1,10 @@
+{
+  "query": "Who was invited to join Lincoln at Ford’s Theatre, but declined the invitation?",
+  "response": [
+    "doc_7923.txt",
+    "doc_7924.txt",
+    "doc_7922.txt",
+    "doc_7937.txt",
+    "doc_7926.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the original dedication of Beethoven’s Third Symphony before it was dedicated to the King of Prussia?",
+  "response": [
+    "doc_14564.txt",
+    "doc_14557.txt",
+    "doc_14554.txt",
+    "doc_14556.txt",
+    "doc_14555.txt"
+  ]
+}

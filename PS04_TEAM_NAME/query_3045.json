@@ -1,0 +1,10 @@
+{
+  "query": "What is the estimated number of Zimbabweans suffering from malnutrition, as stated in the passage?",
+  "response": [
+    "doc_932.txt",
+    "doc_12008.txt",
+    "doc_925.txt",
+    "doc_12017.txt",
+    "doc_12025.txt"
+  ]
+}

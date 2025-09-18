@@ -1,0 +1,10 @@
+{
+  "query": "How did Grandma Moses’s character on *The Beverly Hillbillies* get her name?",
+  "response": [
+    "doc_17181.txt",
+    "doc_17179.txt",
+    "doc_17180.txt",
+    "doc_17178.txt",
+    "doc_17176.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate distance of Byron’s swim?",
+  "response": [
+    "doc_8554.txt",
+    "doc_13691.txt",
+    "doc_8542.txt",
+    "doc_14050.txt",
+    "doc_383.txt"
+  ]
+}

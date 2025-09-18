@@ -1,0 +1,10 @@
+{
+  "query": "When was “Greatest Hits” by Mariah Carey released in the United States?",
+  "response": [
+    "doc_4606.txt",
+    "doc_4605.txt",
+    "doc_7545.txt",
+    "doc_7538.txt",
+    "doc_4604.txt"
+  ]
+}

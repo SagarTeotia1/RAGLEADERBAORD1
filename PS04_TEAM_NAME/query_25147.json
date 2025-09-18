@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is a key difference between the Roman number system and our current system?",
+  "response": [
+    "doc_14582.txt",
+    "doc_14589.txt",
+    "doc_14587.txt",
+    "doc_14584.txt",
+    "doc_14583.txt"
+  ]
+}

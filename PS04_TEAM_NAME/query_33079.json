@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the purpose of FEMA’s emergency response manager?",
+  "response": [
+    "doc_14326.txt",
+    "doc_4851.txt",
+    "doc_4852.txt",
+    "doc_14331.txt",
+    "doc_5742.txt"
+  ]
+}

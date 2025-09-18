@@ -1,0 +1,10 @@
+{
+  "query": "What specific action does the questioner request the Commission to consider regarding the imbalance between rich and poor nations?",
+  "response": [
+    "doc_2267.txt",
+    "doc_3918.txt",
+    "doc_6646.txt",
+    "doc_15161.txt",
+    "doc_24204.txt"
+  ]
+}

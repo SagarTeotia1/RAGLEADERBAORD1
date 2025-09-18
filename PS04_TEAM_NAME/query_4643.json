@@ -1,0 +1,10 @@
+{
+  "query": "What did Carl instruct Mr. George to do?",
+  "response": [
+    "doc_2690.txt",
+    "doc_8308.txt",
+    "doc_530.txt",
+    "doc_19607.txt",
+    "doc_15623.txt"
+  ]
+}

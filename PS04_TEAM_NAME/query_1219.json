@@ -1,0 +1,10 @@
+{
+  "query": "What did Guns N' Roses have an \"appetite for\"?",
+  "response": [
+    "doc_688.txt",
+    "doc_679.txt",
+    "doc_684.txt",
+    "doc_682.txt",
+    "doc_681.txt"
+  ]
+}

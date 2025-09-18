@@ -1,0 +1,10 @@
+{
+  "query": "Who is Jacques Derrida mentioned in the provided texts?",
+  "response": [
+    "doc_15530.txt",
+    "doc_15529.txt",
+    "doc_15528.txt",
+    "doc_15527.txt",
+    "doc_15526.txt"
+  ]
+}

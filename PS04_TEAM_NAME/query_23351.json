@@ -1,0 +1,10 @@
+{
+  "query": "What kingdom did the Visigoths establish, and what was its role?",
+  "response": [
+    "doc_10370.txt",
+    "doc_7216.txt",
+    "doc_10374.txt",
+    "doc_7210.txt",
+    "doc_7207.txt"
+  ]
+}

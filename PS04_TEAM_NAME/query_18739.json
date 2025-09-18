@@ -1,0 +1,10 @@
+{
+  "query": "What was the number of redundancies that Greece requested assistance for, and in what sector did these redundancies occur?",
+  "response": [
+    "doc_10888.txt",
+    "doc_10889.txt",
+    "doc_13897.txt",
+    "doc_20312.txt",
+    "doc_10890.txt"
+  ]
+}

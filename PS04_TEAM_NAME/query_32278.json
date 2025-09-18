@@ -1,0 +1,10 @@
+{
+  "query": "What was Grace Kelly’s birthdate?",
+  "response": [
+    "doc_18826.txt",
+    "doc_18827.txt",
+    "doc_4587.txt",
+    "doc_18829.txt",
+    "doc_4595.txt"
+  ]
+}

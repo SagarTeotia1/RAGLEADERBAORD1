@@ -1,0 +1,10 @@
+{
+  "query": "What was the Arden Shakespeare series known for?",
+  "response": [
+    "doc_19427.txt",
+    "doc_19425.txt",
+    "doc_19420.txt",
+    "doc_19421.txt",
+    "doc_14830.txt"
+  ]
+}

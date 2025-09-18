@@ -1,0 +1,10 @@
+{
+  "query": "What kind of group does Harry Potter discover at Hogwarts?",
+  "response": [
+    "doc_7124.txt",
+    "doc_222.txt",
+    "doc_20128.txt",
+    "doc_7151.txt",
+    "doc_217.txt"
+  ]
+}

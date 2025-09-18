@@ -1,0 +1,10 @@
+{
+  "query": "What is Cleveland Tower and what is it dedicated to?",
+  "response": [
+    "doc_4621.txt",
+    "doc_4615.txt",
+    "doc_4609.txt",
+    "doc_4613.txt",
+    "doc_4622.txt"
+  ]
+}

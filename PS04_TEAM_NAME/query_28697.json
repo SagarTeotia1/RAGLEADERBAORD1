@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is one of the messages supporters hope the Sakharov Prize would send to authorities?",
+  "response": [
+    "doc_16712.txt",
+    "doc_13827.txt",
+    "doc_4298.txt",
+    "doc_12312.txt",
+    "doc_17240.txt"
+  ]
+}

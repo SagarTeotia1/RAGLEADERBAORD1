@@ -1,0 +1,10 @@
+{
+  "query": "How does the Bay Delta form, according to the passage?",
+  "response": [
+    "doc_3145.txt",
+    "doc_3149.txt",
+    "doc_3147.txt",
+    "doc_3155.txt",
+    "doc_3146.txt"
+  ]
+}

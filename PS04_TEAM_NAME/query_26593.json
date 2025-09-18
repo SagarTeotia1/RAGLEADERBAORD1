@@ -1,0 +1,10 @@
+{
+  "query": "Can you identify any specific instruments that originated in countries other than England, U.K.?",
+  "response": [
+    "doc_15463.txt",
+    "doc_5242.txt",
+    "doc_5244.txt",
+    "doc_5256.txt",
+    "doc_15464.txt"
+  ]
+}

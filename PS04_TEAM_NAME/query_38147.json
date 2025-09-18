@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a book mentioned in the passage that includes the phrase \"Firth of Forth\"?",
+  "response": [
+    "doc_22366.txt",
+    "doc_22365.txt",
+    "doc_22380.txt",
+    "doc_22382.txt",
+    "doc_22367.txt"
+  ]
+}

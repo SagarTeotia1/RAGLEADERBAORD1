@@ -1,0 +1,10 @@
+{
+  "query": "What does the passage state Holbein’s name literally means?",
+  "response": [
+    "doc_4693.txt",
+    "doc_21505.txt",
+    "doc_4694.txt",
+    "doc_21504.txt",
+    "doc_4692.txt"
+  ]
+}

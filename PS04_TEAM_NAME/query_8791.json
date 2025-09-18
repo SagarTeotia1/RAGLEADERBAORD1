@@ -1,0 +1,10 @@
+{
+  "query": "What is the Silverado’s performance schedule?",
+  "response": [
+    "doc_17158.txt",
+    "doc_5070.txt",
+    "doc_17163.txt",
+    "doc_17155.txt",
+    "doc_17150.txt"
+  ]
+}

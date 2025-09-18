@@ -1,0 +1,10 @@
+{
+  "query": "What historical event is referenced as having “Guns of the Battle of Lake Erie” heard in connection to Lorain, Ohio?",
+  "response": [
+    "doc_10054.txt",
+    "doc_206.txt",
+    "doc_10052.txt",
+    "doc_15207.txt",
+    "doc_10050.txt"
+  ]
+}

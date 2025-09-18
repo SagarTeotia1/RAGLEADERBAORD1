@@ -1,0 +1,10 @@
+{
+  "query": "What type of artwork is mentioned as being created by Leonardo da Vinci in Milan?",
+  "response": [
+    "doc_20237.txt",
+    "doc_20246.txt",
+    "doc_20245.txt",
+    "doc_20253.txt",
+    "doc_20235.txt"
+  ]
+}

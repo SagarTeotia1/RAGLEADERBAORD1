@@ -1,0 +1,10 @@
+{
+  "query": "Which European Commission recommendations address out-of-court settlements of consumer disputes?",
+  "response": [
+    "doc_3424.txt",
+    "doc_3007.txt",
+    "doc_2839.txt",
+    "doc_18307.txt",
+    "doc_3021.txt"
+  ]
+}

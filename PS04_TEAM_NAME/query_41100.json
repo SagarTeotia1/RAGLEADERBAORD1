@@ -1,0 +1,10 @@
+{
+  "query": "To whom is the President of the DRC instructed to forward the resolution?",
+  "response": [
+    "doc_24070.txt",
+    "doc_14581.txt",
+    "doc_8119.txt",
+    "doc_8116.txt",
+    "doc_12631.txt"
+  ]
+}

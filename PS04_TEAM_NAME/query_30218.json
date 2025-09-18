@@ -1,0 +1,10 @@
+{
+  "query": "What did an independent evaluation of the EC’s TRA conclude?",
+  "response": [
+    "doc_17574.txt",
+    "doc_17573.txt",
+    "doc_16657.txt",
+    "doc_23643.txt",
+    "doc_10838.txt"
+  ]
+}

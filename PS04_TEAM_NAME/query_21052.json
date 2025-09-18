@@ -1,0 +1,10 @@
+{
+  "query": "Which regulations need to be amended to facilitate the implementation of the European health insurance card?",
+  "response": [
+    "doc_12150.txt",
+    "doc_12149.txt",
+    "doc_21478.txt",
+    "doc_23974.txt",
+    "doc_21822.txt"
+  ]
+}

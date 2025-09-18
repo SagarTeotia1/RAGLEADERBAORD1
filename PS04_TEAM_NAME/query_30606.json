@@ -1,0 +1,10 @@
+{
+  "query": "What was the connection between Granny, Grandpa, and a parcel?",
+  "response": [
+    "doc_17173.txt",
+    "doc_1077.txt",
+    "doc_17181.txt",
+    "doc_17800.txt",
+    "doc_17180.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the production timeframe for the Chevrolet Corvette (C6)?",
+  "response": [
+    "doc_9878.txt",
+    "doc_17161.txt",
+    "doc_17165.txt",
+    "doc_17151.txt",
+    "doc_17164.txt"
+  ]
+}

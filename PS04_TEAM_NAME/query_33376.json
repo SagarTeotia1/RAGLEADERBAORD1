@@ -1,0 +1,10 @@
+{
+  "query": "What types of food are traditionally associated with Christmas celebrations in Europe?",
+  "response": [
+    "doc_19436.txt",
+    "doc_19449.txt",
+    "doc_9658.txt",
+    "doc_9656.txt",
+    "doc_9659.txt"
+  ]
+}

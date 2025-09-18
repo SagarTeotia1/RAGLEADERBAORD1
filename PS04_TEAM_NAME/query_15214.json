@@ -1,0 +1,10 @@
+{
+  "query": "What elements should be included in a future EU Constitution, according to the passage?",
+  "response": [
+    "doc_17350.txt",
+    "doc_17344.txt",
+    "doc_17372.txt",
+    "doc_17369.txt",
+    "doc_17371.txt"
+  ]
+}

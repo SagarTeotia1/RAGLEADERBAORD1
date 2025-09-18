@@ -1,0 +1,10 @@
+{
+  "query": "What year did Lyndon B. Johnson die?",
+  "response": [
+    "doc_18467.txt",
+    "doc_22756.txt",
+    "doc_22759.txt",
+    "doc_18464.txt",
+    "doc_6483.txt"
+  ]
+}

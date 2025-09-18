@@ -1,0 +1,10 @@
+{
+  "query": "According to classmates, what was Donald Trump described as regarding his behavior?",
+  "response": [
+    "doc_11078.txt",
+    "doc_11077.txt",
+    "doc_23179.txt",
+    "doc_23182.txt",
+    "doc_3900.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the Heinz family’s business before Teresa Heinz took control?",
+  "response": [
+    "doc_2033.txt",
+    "doc_2038.txt",
+    "doc_2045.txt",
+    "doc_2041.txt",
+    "doc_2037.txt"
+  ]
+}

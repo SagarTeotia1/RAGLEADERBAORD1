@@ -1,0 +1,10 @@
+{
+  "query": "According to the World Health Organisation, what is the definition of health?",
+  "response": [
+    "doc_5000.txt",
+    "doc_4999.txt",
+    "doc_5003.txt",
+    "doc_4328.txt",
+    "doc_929.txt"
+  ]
+}

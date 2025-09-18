@@ -1,0 +1,10 @@
+{
+  "query": "What types of events do the Japanese celebrate?",
+  "response": [
+    "doc_7134.txt",
+    "doc_7144.txt",
+    "doc_7130.txt",
+    "doc_7145.txt",
+    "doc_7132.txt"
+  ]
+}

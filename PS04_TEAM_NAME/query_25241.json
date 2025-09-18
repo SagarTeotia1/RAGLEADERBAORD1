@@ -1,0 +1,10 @@
+{
+  "query": "What was the Rogers Centre originally named?",
+  "response": [
+    "doc_1995.txt",
+    "doc_17687.txt",
+    "doc_14646.txt",
+    "doc_15536.txt",
+    "doc_23063.txt"
+  ]
+}

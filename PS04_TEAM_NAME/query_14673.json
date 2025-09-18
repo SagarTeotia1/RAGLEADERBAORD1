@@ -1,0 +1,10 @@
+{
+  "query": "What items did the character in the passage have with her when she was on the Titanic?",
+  "response": [
+    "doc_21102.txt",
+    "doc_21106.txt",
+    "doc_8481.txt",
+    "doc_21103.txt",
+    "doc_8487.txt"
+  ]
+}

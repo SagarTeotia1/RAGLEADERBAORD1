@@ -1,0 +1,10 @@
+{
+  "query": "What kind of friendship does Emily have?",
+  "response": [
+    "doc_5513.txt",
+    "doc_5514.txt",
+    "doc_3037.txt",
+    "doc_5511.txt",
+    "doc_5512.txt"
+  ]
+}

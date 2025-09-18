@@ -1,0 +1,10 @@
+{
+  "query": "How long is California’s long coast?",
+  "response": [
+    "doc_3147.txt",
+    "doc_3145.txt",
+    "doc_3148.txt",
+    "doc_3153.txt",
+    "doc_3149.txt"
+  ]
+}

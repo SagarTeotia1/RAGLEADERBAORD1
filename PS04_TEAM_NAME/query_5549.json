@@ -1,0 +1,10 @@
+{
+  "query": "In 1993, which female director from New Zealand won the Cannes Film Festival’s Palm d’Or?",
+  "response": [
+    "doc_3230.txt",
+    "doc_3233.txt",
+    "doc_3224.txt",
+    "doc_3227.txt",
+    "doc_3231.txt"
+  ]
+}

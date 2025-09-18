@@ -1,0 +1,10 @@
+{
+  "query": "What type of establishment is Smuggler’s Cove likened to?",
+  "response": [
+    "doc_4945.txt",
+    "doc_9222.txt",
+    "doc_2215.txt",
+    "doc_16572.txt",
+    "doc_23838.txt"
+  ]
+}

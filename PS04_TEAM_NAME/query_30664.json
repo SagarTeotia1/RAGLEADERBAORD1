@@ -1,0 +1,10 @@
+{
+  "query": "Who directed the film *American Horror Story: Freak Show*?",
+  "response": [
+    "doc_21379.txt",
+    "doc_21378.txt",
+    "doc_90.txt",
+    "doc_7749.txt",
+    "doc_23795.txt"
+  ]
+}

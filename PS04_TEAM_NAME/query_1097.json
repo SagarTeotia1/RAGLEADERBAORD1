@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Nelson Mandela?",
+  "response": [
+    "doc_605.txt",
+    "doc_17085.txt",
+    "doc_14636.txt",
+    "doc_19266.txt",
+    "doc_20256.txt"
+  ]
+}

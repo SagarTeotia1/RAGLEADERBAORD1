@@ -1,0 +1,10 @@
+{
+  "query": "What was a common architectural feature found in European monasteries during the 16th century?",
+  "response": [
+    "doc_20382.txt",
+    "doc_20397.txt",
+    "doc_14745.txt",
+    "doc_3686.txt",
+    "doc_20389.txt"
+  ]
+}

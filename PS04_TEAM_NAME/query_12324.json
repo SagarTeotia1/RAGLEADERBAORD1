@@ -1,0 +1,10 @@
+{
+  "query": "What is Lorelai Gilmore’s profession at the beginning of the series?",
+  "response": [
+    "doc_7183.txt",
+    "doc_7193.txt",
+    "doc_7190.txt",
+    "doc_7188.txt",
+    "doc_7194.txt"
+  ]
+}

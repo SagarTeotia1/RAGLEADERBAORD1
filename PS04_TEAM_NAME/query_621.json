@@ -1,0 +1,10 @@
+{
+  "query": "What is Kerry’s primary sporting interest?",
+  "response": [
+    "doc_3487.txt",
+    "doc_16344.txt",
+    "doc_13770.txt",
+    "doc_17310.txt",
+    "doc_16333.txt"
+  ]
+}

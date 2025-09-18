@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Gene Austin born?",
+  "response": [
+    "doc_7230.txt",
+    "doc_7232.txt",
+    "doc_9706.txt",
+    "doc_18938.txt",
+    "doc_18935.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what happened during Labor Day weekend in Pemkowet?",
+  "response": [
+    "doc_15354.txt",
+    "doc_15352.txt",
+    "doc_15367.txt",
+    "doc_15363.txt",
+    "doc_15364.txt"
+  ]
+}

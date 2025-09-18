@@ -1,0 +1,10 @@
+{
+  "query": "Which artist performed the song \"He Wasn't\"?",
+  "response": [
+    "doc_17802.txt",
+    "doc_18972.txt",
+    "doc_18968.txt",
+    "doc_18971.txt",
+    "doc_18967.txt"
+  ]
+}

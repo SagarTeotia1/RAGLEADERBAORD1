@@ -1,0 +1,10 @@
+{
+  "query": "What television series featured the line “Look, up in the sky! It’s a bird! It’s a plane! It’s Superman!”?",
+  "response": [
+    "doc_21358.txt",
+    "doc_21368.txt",
+    "doc_21372.txt",
+    "doc_21359.txt",
+    "doc_21362.txt"
+  ]
+}

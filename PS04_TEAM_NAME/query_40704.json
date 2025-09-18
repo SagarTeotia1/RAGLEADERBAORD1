@@ -1,0 +1,10 @@
+{
+  "query": "What films did Pierce Brosnan star in that were released between 1999 and 2002?",
+  "response": [
+    "doc_23802.txt",
+    "doc_23799.txt",
+    "doc_23809.txt",
+    "doc_23800.txt",
+    "doc_23806.txt"
+  ]
+}

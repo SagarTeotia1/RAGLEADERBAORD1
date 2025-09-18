@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what colors were used in the first flag of Romania?",
+  "response": [
+    "doc_18704.txt",
+    "doc_4660.txt",
+    "doc_4657.txt",
+    "doc_21646.txt",
+    "doc_18710.txt"
+  ]
+}

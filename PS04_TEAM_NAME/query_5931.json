@@ -1,0 +1,10 @@
+{
+  "query": "What was Lindsey Buckingham's highest-charting solo single?",
+  "response": [
+    "doc_3473.txt",
+    "doc_3471.txt",
+    "doc_3472.txt",
+    "doc_3470.txt",
+    "doc_3474.txt"
+  ]
+}

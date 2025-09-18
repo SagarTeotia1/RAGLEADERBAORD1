@@ -1,0 +1,10 @@
+{
+  "query": "What was Theodore Roosevelt’s home located in Oyster Bay?",
+  "response": [
+    "doc_12674.txt",
+    "doc_12676.txt",
+    "doc_12672.txt",
+    "doc_12673.txt",
+    "doc_19549.txt"
+  ]
+}

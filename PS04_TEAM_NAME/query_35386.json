@@ -1,0 +1,10 @@
+{
+  "query": "What significant event leads to Pinocchio’s reunion with Geppetto, Figaro, and Cleo?",
+  "response": [
+    "doc_20622.txt",
+    "doc_20613.txt",
+    "doc_20618.txt",
+    "doc_20619.txt",
+    "doc_20620.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the Kohler advertisement, what is a key element of their \"Bold Moments\" commercials?",
+  "response": [
+    "doc_5398.txt",
+    "doc_19108.txt",
+    "doc_22135.txt",
+    "doc_5690.txt",
+    "doc_11069.txt"
+  ]
+}

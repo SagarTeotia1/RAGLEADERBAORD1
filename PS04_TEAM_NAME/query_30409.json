@@ -1,0 +1,10 @@
+{
+  "query": "What type of community initiatives are discussed in relation to Pittsburgh?",
+  "response": [
+    "doc_17683.txt",
+    "doc_17693.txt",
+    "doc_17680.txt",
+    "doc_17694.txt",
+    "doc_17679.txt"
+  ]
+}

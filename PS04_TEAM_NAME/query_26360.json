@@ -1,0 +1,10 @@
+{
+  "query": "In 1936, who knocked out Joe Louis in a significant upset?",
+  "response": [
+    "doc_15329.txt",
+    "doc_15330.txt",
+    "doc_15332.txt",
+    "doc_7230.txt",
+    "doc_7237.txt"
+  ]
+}

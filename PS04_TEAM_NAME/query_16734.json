@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Garth Brooks named Entertainer of the Year at the CMA Awards?",
+  "response": [
+    "doc_9697.txt",
+    "doc_9701.txt",
+    "doc_9698.txt",
+    "doc_9704.txt",
+    "doc_9700.txt"
+  ]
+}

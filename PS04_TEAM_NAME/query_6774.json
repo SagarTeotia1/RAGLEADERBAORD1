@@ -1,0 +1,10 @@
+{
+  "query": "What year was “Paper Hearts,” an episode of “The X-Files,” originally broadcast?",
+  "response": [
+    "doc_8980.txt",
+    "doc_12270.txt",
+    "doc_18240.txt",
+    "doc_8994.txt",
+    "doc_8389.txt"
+  ]
+}

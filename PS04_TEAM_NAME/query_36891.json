@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of a cocktail mentioned in the TripAdvisor review?",
+  "response": [
+    "doc_21565.txt",
+    "doc_21551.txt",
+    "doc_21561.txt",
+    "doc_4947.txt",
+    "doc_4946.txt"
+  ]
+}

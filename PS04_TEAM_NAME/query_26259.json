@@ -1,0 +1,10 @@
+{
+  "query": "Which actor played the role of Ferris Bueller in the movie?",
+  "response": [
+    "doc_15251.txt",
+    "doc_15254.txt",
+    "doc_15252.txt",
+    "doc_15255.txt",
+    "doc_15253.txt"
+  ]
+}

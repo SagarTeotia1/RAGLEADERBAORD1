@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what group of people is identified as the focus of *The Communist Manifesto*?",
+  "response": [
+    "doc_112.txt",
+    "doc_115.txt",
+    "doc_116.txt",
+    "doc_111.txt",
+    "doc_109.txt"
+  ]
+}

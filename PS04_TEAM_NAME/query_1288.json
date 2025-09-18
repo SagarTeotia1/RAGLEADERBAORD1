@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Barbara Rush appear in “The Young Philadelphians”?",
+  "response": [
+    "doc_738.txt",
+    "doc_737.txt",
+    "doc_740.txt",
+    "doc_6878.txt",
+    "doc_23562.txt"
+  ]
+}

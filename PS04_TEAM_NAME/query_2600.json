@@ -1,0 +1,10 @@
+{
+  "query": "How many seats are now in the Legislative Council due to changes in 2010?",
+  "response": [
+    "doc_19062.txt",
+    "doc_4599.txt",
+    "doc_14303.txt",
+    "doc_17964.txt",
+    "doc_19063.txt"
+  ]
+}

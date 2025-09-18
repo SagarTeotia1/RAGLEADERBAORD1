@@ -1,0 +1,10 @@
+{
+  "query": "What was a common characteristic of the Jewish merchants who traveled west?",
+  "response": [
+    "doc_10400.txt",
+    "doc_2312.txt",
+    "doc_22408.txt",
+    "doc_10396.txt",
+    "doc_22413.txt"
+  ]
+}

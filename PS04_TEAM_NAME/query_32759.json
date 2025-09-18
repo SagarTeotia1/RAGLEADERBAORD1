@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the approximate width of Sherman’s destructive path?",
+  "response": [
+    "doc_19088.txt",
+    "doc_19093.txt",
+    "doc_19076.txt",
+    "doc_19087.txt",
+    "doc_19086.txt"
+  ]
+}

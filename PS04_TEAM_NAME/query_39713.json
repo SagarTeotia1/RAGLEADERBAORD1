@@ -1,0 +1,10 @@
+{
+  "query": "What was Alice Walker’s first published collection of poems?",
+  "response": [
+    "doc_23256.txt",
+    "doc_23253.txt",
+    "doc_23251.txt",
+    "doc_23257.txt",
+    "doc_23254.txt"
+  ]
+}

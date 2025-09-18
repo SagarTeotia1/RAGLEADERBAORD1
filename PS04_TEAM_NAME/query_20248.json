@@ -1,0 +1,10 @@
+{
+  "query": "What was Ed Harcourt’s highest charting album, and which single from that album reached #39 on the UK Albums Chart?",
+  "response": [
+    "doc_22560.txt",
+    "doc_15741.txt",
+    "doc_15743.txt",
+    "doc_15744.txt",
+    "doc_3477.txt"
+  ]
+}

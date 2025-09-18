@@ -1,0 +1,10 @@
+{
+  "query": "What political reason led Pablo Neruda to be exiled to a small island in Italy?",
+  "response": [
+    "doc_17704.txt",
+    "doc_17699.txt",
+    "doc_17707.txt",
+    "doc_17711.txt",
+    "doc_17701.txt"
+  ]
+}

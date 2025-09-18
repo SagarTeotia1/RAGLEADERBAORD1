@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Joplin perform at the House of Blues in Anaheim, California?",
+  "response": [
+    "doc_8026.txt",
+    "doc_8019.txt",
+    "doc_8010.txt",
+    "doc_8013.txt",
+    "doc_8020.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the sources, what is the key mechanic of \"Hungry Hungry Hippos\"?",
+  "response": [
+    "doc_20663.txt",
+    "doc_20661.txt",
+    "doc_20665.txt",
+    "doc_20660.txt",
+    "doc_20662.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What relationship does Nicolas Cage have to Sofia Coppola?",
+  "response": [
+    "doc_7546.txt",
+    "doc_10923.txt",
+    "doc_7549.txt",
+    "doc_10924.txt",
+    "doc_10925.txt"
+  ]
+}

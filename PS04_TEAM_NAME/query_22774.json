@@ -1,0 +1,10 @@
+{
+  "query": "What fruit is mentioned alongside “Tutti Frutti”?",
+  "response": [
+    "doc_13103.txt",
+    "doc_13104.txt",
+    "doc_13105.txt",
+    "doc_4105.txt",
+    "doc_13091.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Ann Romney described as in one of the linked articles?",
+  "response": [
+    "doc_14926.txt",
+    "doc_4097.txt",
+    "doc_14925.txt",
+    "doc_10915.txt",
+    "doc_17416.txt"
+  ]
+}

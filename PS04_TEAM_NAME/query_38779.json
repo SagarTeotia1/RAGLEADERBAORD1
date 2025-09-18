@@ -1,0 +1,10 @@
+{
+  "query": "Which film festival did Sarah Price’s film “American Movie” win a Grand Jury Prize for Documentary at?",
+  "response": [
+    "doc_22713.txt",
+    "doc_22716.txt",
+    "doc_3220.txt",
+    "doc_22714.txt",
+    "doc_3233.txt"
+  ]
+}

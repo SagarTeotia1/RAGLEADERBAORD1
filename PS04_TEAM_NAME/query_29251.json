@@ -1,0 +1,10 @@
+{
+  "query": "Which composer created the score for “The People Vs. Larry Flynt”?",
+  "response": [
+    "doc_17032.txt",
+    "doc_17030.txt",
+    "doc_17031.txt",
+    "doc_17024.txt",
+    "doc_17028.txt"
+  ]
+}

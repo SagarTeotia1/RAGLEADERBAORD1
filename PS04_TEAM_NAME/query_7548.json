@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the Police Foundation publication referenced in the passage?",
+  "response": [
+    "doc_4391.txt",
+    "doc_18930.txt",
+    "doc_18929.txt",
+    "doc_5169.txt",
+    "doc_8577.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what directive currently governs the requirements for mirrors and vision devices on vehicles sold in the EU market?",
+  "response": [
+    "doc_10290.txt",
+    "doc_15753.txt",
+    "doc_5052.txt",
+    "doc_318.txt",
+    "doc_8445.txt"
+  ]
+}

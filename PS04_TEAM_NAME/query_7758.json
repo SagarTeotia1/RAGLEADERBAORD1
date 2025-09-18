@@ -1,0 +1,10 @@
+{
+  "query": "In 1916, what change occurred within the Union Pacific company?",
+  "response": [
+    "doc_4521.txt",
+    "doc_16299.txt",
+    "doc_5164.txt",
+    "doc_4508.txt",
+    "doc_16300.txt"
+  ]
+}

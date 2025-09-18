@@ -1,0 +1,10 @@
+{
+  "query": "What international document, adopted in 2007, is the European Parliament taking into consideration when discussing these agreements?",
+  "response": [
+    "doc_4868.txt",
+    "doc_14255.txt",
+    "doc_8716.txt",
+    "doc_10858.txt",
+    "doc_8324.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of book is *Troy* described as – young adult or adult?",
+  "response": [
+    "doc_23997.txt",
+    "doc_23999.txt",
+    "doc_24000.txt",
+    "doc_23998.txt",
+    "doc_24001.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the French name for the mushroom commonly known as a button mushroom?",
+  "response": [
+    "doc_21922.txt",
+    "doc_21920.txt",
+    "doc_21926.txt",
+    "doc_21928.txt",
+    "doc_21919.txt"
+  ]
+}

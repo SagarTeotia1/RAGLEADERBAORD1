@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the single “Mr. Moonlight” released by Morning Musume?",
+  "response": [
+    "doc_5278.txt",
+    "doc_5280.txt",
+    "doc_595.txt",
+    "doc_5279.txt",
+    "doc_594.txt"
+  ]
+}

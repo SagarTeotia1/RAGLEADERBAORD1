@@ -1,0 +1,10 @@
+{
+  "query": "What is the focus of the Getty Museum’s holdings since the death of Grauman?",
+  "response": [
+    "doc_16988.txt",
+    "doc_22835.txt",
+    "doc_22836.txt",
+    "doc_9369.txt",
+    "doc_22832.txt"
+  ]
+}

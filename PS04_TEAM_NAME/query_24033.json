@@ -1,0 +1,10 @@
+{
+  "query": "Who is Sonny Corleone’s father?",
+  "response": [
+    "doc_10926.txt",
+    "doc_10929.txt",
+    "doc_10924.txt",
+    "doc_10923.txt",
+    "doc_10925.txt"
+  ]
+}

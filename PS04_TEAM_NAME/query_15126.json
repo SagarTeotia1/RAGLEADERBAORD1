@@ -1,0 +1,10 @@
+{
+  "query": "What year did New Mexico achieve statehood?",
+  "response": [
+    "doc_21712.txt",
+    "doc_20371.txt",
+    "doc_20369.txt",
+    "doc_20226.txt",
+    "doc_8777.txt"
+  ]
+}

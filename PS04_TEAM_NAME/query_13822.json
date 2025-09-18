@@ -1,0 +1,10 @@
+{
+  "query": "According to multiple sources, what car was named the “Best Overall Car” by Consumer Reports in 2015 and 2014?",
+  "response": [
+    "doc_8043.txt",
+    "doc_8037.txt",
+    "doc_8038.txt",
+    "doc_17154.txt",
+    "doc_17155.txt"
+  ]
+}

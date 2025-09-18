@@ -1,0 +1,10 @@
+{
+  "query": "What football team won the 2016 CAF Champions League?",
+  "response": [
+    "doc_6439.txt",
+    "doc_7425.txt",
+    "doc_22691.txt",
+    "doc_7418.txt",
+    "doc_22129.txt"
+  ]
+}

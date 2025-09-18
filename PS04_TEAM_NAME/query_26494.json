@@ -1,0 +1,10 @@
+{
+  "query": "How many times did Billy Batson flip houses, according to one person mentioned in the article?",
+  "response": [
+    "doc_15403.txt",
+    "doc_15400.txt",
+    "doc_15402.txt",
+    "doc_15401.txt",
+    "doc_15399.txt"
+  ]
+}

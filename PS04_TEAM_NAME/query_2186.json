@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary purpose of the Book of the Dead according to the provided texts?",
+  "response": [
+    "doc_1294.txt",
+    "doc_1295.txt",
+    "doc_1302.txt",
+    "doc_1299.txt",
+    "doc_1301.txt"
+  ]
+}

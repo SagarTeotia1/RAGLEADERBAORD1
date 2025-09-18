@@ -1,0 +1,10 @@
+{
+  "query": "What kind of natural features are described near Loch Lomond?",
+  "response": [
+    "doc_8432.txt",
+    "doc_376.txt",
+    "doc_374.txt",
+    "doc_8426.txt",
+    "doc_5333.txt"
+  ]
+}

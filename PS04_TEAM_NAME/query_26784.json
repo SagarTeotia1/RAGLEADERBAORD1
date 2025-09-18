@@ -1,0 +1,10 @@
+{
+  "query": "How many volumes was *The Lord of the Rings* initially released as?",
+  "response": [
+    "doc_15555.txt",
+    "doc_15546.txt",
+    "doc_15548.txt",
+    "doc_15551.txt",
+    "doc_15556.txt"
+  ]
+}

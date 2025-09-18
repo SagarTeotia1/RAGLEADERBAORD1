@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Bill Clinton successfully employ the “It’s the economy, stupid” slogan?",
+  "response": [
+    "doc_15750.txt",
+    "doc_15747.txt",
+    "doc_15746.txt",
+    "doc_15751.txt",
+    "doc_15752.txt"
+  ]
+}

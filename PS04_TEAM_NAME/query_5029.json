@@ -1,0 +1,10 @@
+{
+  "query": "According to the documents, what is a key goal of the U.S. Mint’s work related to coin production?",
+  "response": [
+    "doc_2931.txt",
+    "doc_2934.txt",
+    "doc_2930.txt",
+    "doc_24209.txt",
+    "doc_2946.txt"
+  ]
+}

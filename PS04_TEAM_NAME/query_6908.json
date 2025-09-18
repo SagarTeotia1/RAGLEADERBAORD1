@@ -1,0 +1,10 @@
+{
+  "query": "What action did the Treasury Department take regarding beers?",
+  "response": [
+    "doc_7175.txt",
+    "doc_7172.txt",
+    "doc_7174.txt",
+    "doc_7173.txt",
+    "doc_10219.txt"
+  ]
+}

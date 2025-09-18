@@ -1,0 +1,10 @@
+{
+  "query": "Which region does BBC Look North serve?",
+  "response": [
+    "doc_2025.txt",
+    "doc_2023.txt",
+    "doc_8429.txt",
+    "doc_8428.txt",
+    "doc_8430.txt"
+  ]
+}

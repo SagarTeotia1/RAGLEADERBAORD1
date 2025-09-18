@@ -1,0 +1,10 @@
+{
+  "query": "What is the current stance of the UK regarding the legislation on biometric passports?",
+  "response": [
+    "doc_7909.txt",
+    "doc_21725.txt",
+    "doc_5636.txt",
+    "doc_5637.txt",
+    "doc_14850.txt"
+  ]
+}

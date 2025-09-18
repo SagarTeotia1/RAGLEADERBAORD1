@@ -1,0 +1,10 @@
+{
+  "query": "According to the Zuckerman Museum exhibit, what animals are people often sympathetic with, and why?",
+  "response": [
+    "doc_6034.txt",
+    "doc_2342.txt",
+    "doc_1373.txt",
+    "doc_6635.txt",
+    "doc_6030.txt"
+  ]
+}

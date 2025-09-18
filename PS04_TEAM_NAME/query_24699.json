@@ -1,0 +1,10 @@
+{
+  "query": "What type of food safety concern is highlighted in a newsletter from Denver Seafood Delivery?",
+  "response": [
+    "doc_1804.txt",
+    "doc_14355.txt",
+    "doc_14360.txt",
+    "doc_12206.txt",
+    "doc_23990.txt"
+  ]
+}

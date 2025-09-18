@@ -1,0 +1,10 @@
+{
+  "query": "Which Council Directive was last amended by Regulation (EC) No 807/2003?",
+  "response": [
+    "doc_10308.txt",
+    "doc_1174.txt",
+    "doc_3021.txt",
+    "doc_8324.txt",
+    "doc_14226.txt"
+  ]
+}

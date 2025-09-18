@@ -1,0 +1,10 @@
+{
+  "query": "What architectural style is showcased in the Tumblr post alongside Art Deco buildings?",
+  "response": [
+    "doc_10091.txt",
+    "doc_4177.txt",
+    "doc_10090.txt",
+    "doc_10093.txt",
+    "doc_10089.txt"
+  ]
+}

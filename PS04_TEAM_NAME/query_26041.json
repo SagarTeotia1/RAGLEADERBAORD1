@@ -1,0 +1,10 @@
+{
+  "query": "When did Israeli forces kill Hamas leader Sheikh Ahmed Yassin and seven other Palestinians?",
+  "response": [
+    "doc_5822.txt",
+    "doc_8681.txt",
+    "doc_5821.txt",
+    "doc_8680.txt",
+    "doc_15138.txt"
+  ]
+}

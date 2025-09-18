@@ -1,0 +1,10 @@
+{
+  "query": "Which tree species are mentioned as being killed by fire in Ontario, as referenced in the “Deterioration of Fire-Killed Timber” study?",
+  "response": [
+    "doc_4233.txt",
+    "doc_4231.txt",
+    "doc_4232.txt",
+    "doc_4224.txt",
+    "doc_4228.txt"
+  ]
+}

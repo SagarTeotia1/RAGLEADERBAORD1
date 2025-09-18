@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is the expected operational date of Amy’s new operation at the Heinz facility?",
+  "response": [
+    "doc_18720.txt",
+    "doc_18721.txt",
+    "doc_18723.txt",
+    "doc_18718.txt",
+    "doc_18722.txt"
+  ]
+}

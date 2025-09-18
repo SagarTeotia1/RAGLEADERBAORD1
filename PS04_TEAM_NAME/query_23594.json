@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the origin of the word \"travel\" in English?",
+  "response": [
+    "doc_14030.txt",
+    "doc_14027.txt",
+    "doc_16499.txt",
+    "doc_15296.txt",
+    "doc_15289.txt"
+  ]
+}

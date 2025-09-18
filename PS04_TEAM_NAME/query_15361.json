@@ -1,0 +1,10 @@
+{
+  "query": "What is the rapporteur’s view on how European programming should be organized?",
+  "response": [
+    "doc_23002.txt",
+    "doc_16859.txt",
+    "doc_22873.txt",
+    "doc_17622.txt",
+    "doc_17621.txt"
+  ]
+}

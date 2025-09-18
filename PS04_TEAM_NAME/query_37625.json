@@ -1,0 +1,10 @@
+{
+  "query": "In what year was John Hope Franklin honored with the Spingarn Medal?",
+  "response": [
+    "doc_22053.txt",
+    "doc_19893.txt",
+    "doc_22052.txt",
+    "doc_13863.txt",
+    "doc_12825.txt"
+  ]
+}

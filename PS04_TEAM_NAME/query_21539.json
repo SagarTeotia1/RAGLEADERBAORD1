@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is GiftCards.com’s current ownership?",
+  "response": [
+    "doc_12420.txt",
+    "doc_697.txt",
+    "doc_12421.txt",
+    "doc_3630.txt",
+    "doc_689.txt"
+  ]
+}

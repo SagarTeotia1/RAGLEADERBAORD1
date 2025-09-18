@@ -1,0 +1,10 @@
+{
+  "query": "What band was the speaker a member of, featuring Joan Jett?",
+  "response": [
+    "doc_22555.txt",
+    "doc_22556.txt",
+    "doc_22547.txt",
+    "doc_22549.txt",
+    "doc_22554.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What time did the person make the \"Gypsy Kings sound\"?",
+  "response": [
+    "doc_20286.txt",
+    "doc_10468.txt",
+    "doc_23312.txt",
+    "doc_9801.txt",
+    "doc_7668.txt"
+  ]
+}

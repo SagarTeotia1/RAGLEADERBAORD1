@@ -1,0 +1,10 @@
+{
+  "query": "What was the GDP growth rate observed in Central America in 2014?",
+  "response": [
+    "doc_536.txt",
+    "doc_545.txt",
+    "doc_537.txt",
+    "doc_543.txt",
+    "doc_538.txt"
+  ]
+}

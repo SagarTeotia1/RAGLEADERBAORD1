@@ -1,0 +1,10 @@
+{
+  "query": "In what countries were the different productions of “The New Adventures of Black Beauty” created?",
+  "response": [
+    "doc_3974.txt",
+    "doc_8454.txt",
+    "doc_17109.txt",
+    "doc_18940.txt",
+    "doc_248.txt"
+  ]
+}

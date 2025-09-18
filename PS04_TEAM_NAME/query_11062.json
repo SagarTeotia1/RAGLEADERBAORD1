@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many Jews fled Nazi Germany to Poland between 1933 and 1938?",
+  "response": [
+    "doc_6399.txt",
+    "doc_10771.txt",
+    "doc_10773.txt",
+    "doc_10778.txt",
+    "doc_10774.txt"
+  ]
+}

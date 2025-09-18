@@ -1,0 +1,10 @@
+{
+  "query": "Where is the nonprofit Watch located?",
+  "response": [
+    "doc_10036.txt",
+    "doc_11172.txt",
+    "doc_10041.txt",
+    "doc_10037.txt",
+    "doc_4612.txt"
+  ]
+}

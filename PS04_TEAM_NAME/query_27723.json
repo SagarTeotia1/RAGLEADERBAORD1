@@ -1,0 +1,10 @@
+{
+  "query": "What was Upton Sinclair’s family background?",
+  "response": [
+    "doc_16129.txt",
+    "doc_16131.txt",
+    "doc_16130.txt",
+    "doc_16132.txt",
+    "doc_15829.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was the first edition of “Quotations from Chairman Mao Tse-Tung” published?",
+  "response": [
+    "doc_20983.txt",
+    "doc_20982.txt",
+    "doc_20981.txt",
+    "doc_20986.txt",
+    "doc_20988.txt"
+  ]
+}

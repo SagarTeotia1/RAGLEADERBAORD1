@@ -1,0 +1,10 @@
+{
+  "query": "What was the release date of “Greatest Hits” by Westlife?",
+  "response": [
+    "doc_4603.txt",
+    "doc_8006.txt",
+    "doc_4606.txt",
+    "doc_6392.txt",
+    "doc_6772.txt"
+  ]
+}

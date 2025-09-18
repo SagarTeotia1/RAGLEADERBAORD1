@@ -1,0 +1,10 @@
+{
+  "query": "When did Janis Joplin make her debut with Big Brother at the Avalon Ballroom?",
+  "response": [
+    "doc_8019.txt",
+    "doc_8010.txt",
+    "doc_8013.txt",
+    "doc_8026.txt",
+    "doc_8020.txt"
+  ]
+}

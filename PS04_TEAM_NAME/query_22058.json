@@ -1,0 +1,10 @@
+{
+  "query": "In “Bart Gets Famous,” what causes Bart to unexpectedly become a star?",
+  "response": [
+    "doc_19705.txt",
+    "doc_17776.txt",
+    "doc_6684.txt",
+    "doc_12733.txt",
+    "doc_12734.txt"
+  ]
+}

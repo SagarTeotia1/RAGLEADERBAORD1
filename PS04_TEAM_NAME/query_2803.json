@@ -1,0 +1,10 @@
+{
+  "query": "What was Penny Pritzker observing during her visit to Silicon Valley?",
+  "response": [
+    "doc_1675.txt",
+    "doc_4807.txt",
+    "doc_8406.txt",
+    "doc_4806.txt",
+    "doc_2121.txt"
+  ]
+}

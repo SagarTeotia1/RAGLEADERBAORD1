@@ -1,0 +1,10 @@
+{
+  "query": "Which artist is associated with Madokoro Akutagawa Saori, alongside Tatsuo Ikeda and Shigeo Ishii?",
+  "response": [
+    "doc_594.txt",
+    "doc_595.txt",
+    "doc_12347.txt",
+    "doc_599.txt",
+    "doc_12346.txt"
+  ]
+}

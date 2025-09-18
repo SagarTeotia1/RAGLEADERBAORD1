@@ -1,0 +1,10 @@
+{
+  "query": "In what television series does Adrian Monk attempt to conquer his fear?",
+  "response": [
+    "doc_4384.txt",
+    "doc_2109.txt",
+    "doc_4392.txt",
+    "doc_4383.txt",
+    "doc_4382.txt"
+  ]
+}

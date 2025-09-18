@@ -1,0 +1,10 @@
+{
+  "query": "Who was freed after a trip by former President Bill Clinton?",
+  "response": [
+    "doc_1672.txt",
+    "doc_19262.txt",
+    "doc_10676.txt",
+    "doc_15498.txt",
+    "doc_20676.txt"
+  ]
+}

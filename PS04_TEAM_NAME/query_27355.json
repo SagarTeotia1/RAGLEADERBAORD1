@@ -1,0 +1,10 @@
+{
+  "query": "How many number-one hits did Kay Kyser’s band achieve?",
+  "response": [
+    "doc_15907.txt",
+    "doc_15904.txt",
+    "doc_15906.txt",
+    "doc_15902.txt",
+    "doc_15905.txt"
+  ]
+}

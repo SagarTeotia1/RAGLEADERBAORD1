@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what types of media were associated with the film *The Big Fisherman*?",
+  "response": [
+    "doc_6932.txt",
+    "doc_4025.txt",
+    "doc_7554.txt",
+    "doc_21533.txt",
+    "doc_6933.txt"
+  ]
+}

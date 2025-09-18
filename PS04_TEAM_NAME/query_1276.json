@@ -1,0 +1,10 @@
+{
+  "query": "When did Frank Sinatra marry Ava Gardner?",
+  "response": [
+    "doc_728.txt",
+    "doc_731.txt",
+    "doc_735.txt",
+    "doc_729.txt",
+    "doc_734.txt"
+  ]
+}

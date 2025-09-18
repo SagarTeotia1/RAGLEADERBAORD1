@@ -1,0 +1,10 @@
+{
+  "query": "What year was Del Monte Center originally opened?",
+  "response": [
+    "doc_2619.txt",
+    "doc_17692.txt",
+    "doc_2630.txt",
+    "doc_17687.txt",
+    "doc_2626.txt"
+  ]
+}

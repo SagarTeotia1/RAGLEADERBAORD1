@@ -1,0 +1,10 @@
+{
+  "query": "Which cruise line ultimately purchased the “Royal Majesty” ship and renamed it “Norwegian Majesty”?",
+  "response": [
+    "doc_21082.txt",
+    "doc_21081.txt",
+    "doc_2984.txt",
+    "doc_21080.txt",
+    "doc_21079.txt"
+  ]
+}

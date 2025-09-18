@@ -1,0 +1,10 @@
+{
+  "query": "What type of food did Sumerian women work with?",
+  "response": [
+    "doc_15004.txt",
+    "doc_5799.txt",
+    "doc_14998.txt",
+    "doc_11047.txt",
+    "doc_15000.txt"
+  ]
+}

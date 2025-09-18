@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what roles do Atlas and Athena have in the procession’s way?",
+  "response": [
+    "doc_3878.txt",
+    "doc_3877.txt",
+    "doc_18208.txt",
+    "doc_18205.txt",
+    "doc_18197.txt"
+  ]
+}

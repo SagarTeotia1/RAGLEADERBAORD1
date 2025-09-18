@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Hallmark Cards become the first in the greeting card industry to advertise nationally?",
+  "response": [
+    "doc_689.txt",
+    "doc_697.txt",
+    "doc_690.txt",
+    "doc_691.txt",
+    "doc_693.txt"
+  ]
+}

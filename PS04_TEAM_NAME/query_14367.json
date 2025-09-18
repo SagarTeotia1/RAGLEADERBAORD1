@@ -1,0 +1,10 @@
+{
+  "query": "What numbers are repeatedly associated with the state of Arizona?",
+  "response": [
+    "doc_9338.txt",
+    "doc_9331.txt",
+    "doc_9335.txt",
+    "doc_23889.txt",
+    "doc_9339.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What baseball team is Danny Sheaffer currently managing?",
+  "response": [
+    "doc_2363.txt",
+    "doc_2360.txt",
+    "doc_2361.txt",
+    "doc_2357.txt",
+    "doc_23054.txt"
+  ]
+}

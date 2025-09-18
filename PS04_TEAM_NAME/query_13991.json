@@ -1,0 +1,10 @@
+{
+  "query": "What type of music did Katy Perry initially pursue as a teenager?",
+  "response": [
+    "doc_8122.txt",
+    "doc_8121.txt",
+    "doc_11677.txt",
+    "doc_22549.txt",
+    "doc_17718.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of radiation is used in a CT scan?",
+  "response": [
+    "doc_17453.txt",
+    "doc_17459.txt",
+    "doc_17452.txt",
+    "doc_17455.txt",
+    "doc_17461.txt"
+  ]
+}

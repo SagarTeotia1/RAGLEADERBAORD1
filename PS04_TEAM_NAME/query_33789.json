@@ -1,0 +1,10 @@
+{
+  "query": "Who gave the Golden Gate Strait its name?",
+  "response": [
+    "doc_19671.txt",
+    "doc_19672.txt",
+    "doc_19673.txt",
+    "doc_19675.txt",
+    "doc_19674.txt"
+  ]
+}

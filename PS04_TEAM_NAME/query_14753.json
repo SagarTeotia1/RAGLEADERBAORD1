@@ -1,0 +1,10 @@
+{
+  "query": "How many miles did Tony Constanzo run during the Seabrook Lucky Trail Marathon?",
+  "response": [
+    "doc_8547.txt",
+    "doc_8544.txt",
+    "doc_8551.txt",
+    "doc_8546.txt",
+    "doc_8549.txt"
+  ]
+}

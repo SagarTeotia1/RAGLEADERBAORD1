@@ -1,0 +1,10 @@
+{
+  "query": "When did Lee and the Kaiser first meet?",
+  "response": [
+    "doc_16649.txt",
+    "doc_7929.txt",
+    "doc_16648.txt",
+    "doc_23521.txt",
+    "doc_23522.txt"
+  ]
+}

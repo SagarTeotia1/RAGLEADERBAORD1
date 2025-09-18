@@ -1,0 +1,10 @@
+{
+  "query": "According to the 2017 Guinness World Records, who holds the record for most tricks performed by a dog in one minute?",
+  "response": [
+    "doc_17019.txt",
+    "doc_10123.txt",
+    "doc_6348.txt",
+    "doc_12724.txt",
+    "doc_17018.txt"
+  ]
+}

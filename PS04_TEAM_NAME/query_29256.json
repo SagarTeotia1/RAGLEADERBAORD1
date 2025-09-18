@@ -1,0 +1,10 @@
+{
+  "query": "What is the profession of Sydney Bristow in the television series \"Alias\"?",
+  "response": [
+    "doc_17034.txt",
+    "doc_19256.txt",
+    "doc_23809.txt",
+    "doc_8994.txt",
+    "doc_11697.txt"
+  ]
+}

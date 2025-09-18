@@ -1,0 +1,10 @@
+{
+  "query": "Which three Muses are mentioned in the passage?",
+  "response": [
+    "doc_11998.txt",
+    "doc_15662.txt",
+    "doc_15655.txt",
+    "doc_15651.txt",
+    "doc_15661.txt"
+  ]
+}

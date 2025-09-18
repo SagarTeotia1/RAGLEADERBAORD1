@@ -1,0 +1,10 @@
+{
+  "query": "What services or resources were available to individuals in Calgary, as described in the passage?",
+  "response": [
+    "doc_8954.txt",
+    "doc_15429.txt",
+    "doc_12542.txt",
+    "doc_5167.txt",
+    "doc_19388.txt"
+  ]
+}

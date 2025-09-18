@@ -1,0 +1,10 @@
+{
+  "query": "Which album artwork did John Cowsill contribute to in 2011 and 2013?",
+  "response": [
+    "doc_2398.txt",
+    "doc_3076.txt",
+    "doc_8014.txt",
+    "doc_19993.txt",
+    "doc_8025.txt"
+  ]
+}

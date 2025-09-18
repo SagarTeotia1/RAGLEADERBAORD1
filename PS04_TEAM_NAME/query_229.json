@@ -1,0 +1,10 @@
+{
+  "query": "What events are being described as occurring in Marseille involving police and oil workers?",
+  "response": [
+    "doc_4282.txt",
+    "doc_4390.txt",
+    "doc_3127.txt",
+    "doc_4039.txt",
+    "doc_397.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What historical setting does Colleen McCullough’s novel *The Ladies of Missalonghi* take place in?",
+  "response": [
+    "doc_23748.txt",
+    "doc_23761.txt",
+    "doc_23746.txt",
+    "doc_23757.txt",
+    "doc_23754.txt"
+  ]
+}

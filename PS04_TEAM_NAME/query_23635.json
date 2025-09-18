@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of Americans seldom or never engage with those who hold different beliefs about religion?",
+  "response": [
+    "doc_5221.txt",
+    "doc_16475.txt",
+    "doc_16474.txt",
+    "doc_18082.txt",
+    "doc_18437.txt"
+  ]
+}

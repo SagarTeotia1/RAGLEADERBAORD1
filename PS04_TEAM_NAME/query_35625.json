@@ -1,0 +1,10 @@
+{
+  "query": "Which procedure is used for implementing acts related to Article 7(b) and (c)?",
+  "response": [
+    "doc_20781.txt",
+    "doc_13217.txt",
+    "doc_20780.txt",
+    "doc_20776.txt",
+    "doc_992.txt"
+  ]
+}

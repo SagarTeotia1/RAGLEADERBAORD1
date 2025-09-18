@@ -1,0 +1,10 @@
+{
+  "query": "When does the Rotary spaghetti dinner take place?",
+  "response": [
+    "doc_5267.txt",
+    "doc_5268.txt",
+    "doc_5272.txt",
+    "doc_5275.txt",
+    "doc_5263.txt"
+  ]
+}

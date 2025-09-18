@@ -1,0 +1,10 @@
+{
+  "query": "What films are listed as being available: “Dial M For Murder”, “Rear Window”, “The Country Girl” and “High Society”?",
+  "response": [
+    "doc_5324.txt",
+    "doc_18828.txt",
+    "doc_18823.txt",
+    "doc_18829.txt",
+    "doc_21536.txt"
+  ]
+}

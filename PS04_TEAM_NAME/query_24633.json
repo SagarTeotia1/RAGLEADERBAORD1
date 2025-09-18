@@ -1,0 +1,10 @@
+{
+  "query": "What are the totalitarian powers doing in Mexico on June 30th?",
+  "response": [
+    "doc_21185.txt",
+    "doc_21179.txt",
+    "doc_21175.txt",
+    "doc_21189.txt",
+    "doc_21174.txt"
+  ]
+}

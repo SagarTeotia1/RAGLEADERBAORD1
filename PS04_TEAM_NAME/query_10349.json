@@ -1,0 +1,10 @@
+{
+  "query": "What geological formations contain more limestone beds in Ontario?",
+  "response": [
+    "doc_8440.txt",
+    "doc_8617.txt",
+    "doc_8618.txt",
+    "doc_8621.txt",
+    "doc_18421.txt"
+  ]
+}

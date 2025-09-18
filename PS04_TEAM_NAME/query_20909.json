@@ -1,0 +1,10 @@
+{
+  "query": "What aspect of EU Member State reporting is the resolution seeking to improve?",
+  "response": [
+    "doc_12049.txt",
+    "doc_14945.txt",
+    "doc_22885.txt",
+    "doc_12493.txt",
+    "doc_13244.txt"
+  ]
+}

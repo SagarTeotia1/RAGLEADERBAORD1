@@ -1,0 +1,10 @@
+{
+  "query": "Who delivered the line, \"You know what you are, Willie? You're a 73-year-old schmo\"?",
+  "response": [
+    "doc_12647.txt",
+    "doc_10013.txt",
+    "doc_18854.txt",
+    "doc_17010.txt",
+    "doc_15118.txt"
+  ]
+}

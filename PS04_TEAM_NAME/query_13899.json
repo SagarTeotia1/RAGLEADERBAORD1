@@ -1,0 +1,10 @@
+{
+  "query": "Where was the temporary and permanent seat of the United States government established?",
+  "response": [
+    "doc_2705.txt",
+    "doc_2706.txt",
+    "doc_2709.txt",
+    "doc_2715.txt",
+    "doc_2711.txt"
+  ]
+}

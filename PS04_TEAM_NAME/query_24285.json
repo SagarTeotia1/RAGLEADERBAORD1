@@ -1,0 +1,10 @@
+{
+  "query": "What was the author's focus in studying American literature?",
+  "response": [
+    "doc_14082.txt",
+    "doc_5772.txt",
+    "doc_14083.txt",
+    "doc_14088.txt",
+    "doc_4171.txt"
+  ]
+}

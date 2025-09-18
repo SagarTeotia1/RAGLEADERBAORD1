@@ -1,0 +1,10 @@
+{
+  "query": "When was Dhaka declared the capital of Bangladesh?",
+  "response": [
+    "doc_22173.txt",
+    "doc_22172.txt",
+    "doc_15953.txt",
+    "doc_22174.txt",
+    "doc_22177.txt"
+  ]
+}

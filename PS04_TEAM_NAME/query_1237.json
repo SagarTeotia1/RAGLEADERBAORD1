@@ -1,0 +1,10 @@
+{
+  "query": "What is Jerry doing that causes steam to come from his nose?",
+  "response": [
+    "doc_705.txt",
+    "doc_708.txt",
+    "doc_22894.txt",
+    "doc_700.txt",
+    "doc_481.txt"
+  ]
+}

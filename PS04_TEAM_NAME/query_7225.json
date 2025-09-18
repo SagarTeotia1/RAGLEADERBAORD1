@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “Drum Taps” initially published as a separate volume?",
+  "response": [
+    "doc_4171.txt",
+    "doc_4169.txt",
+    "doc_4165.txt",
+    "doc_4166.txt",
+    "doc_4172.txt"
+  ]
+}

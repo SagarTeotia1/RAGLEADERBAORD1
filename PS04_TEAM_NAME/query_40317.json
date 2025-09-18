@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what region of Italy is the municipality of Pistoia located in?",
+  "response": [
+    "doc_20240.txt",
+    "doc_20238.txt",
+    "doc_20250.txt",
+    "doc_20245.txt",
+    "doc_20237.txt"
+  ]
+}

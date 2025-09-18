@@ -1,0 +1,10 @@
+{
+  "query": "Which song by Super Furry Animals did Gruff Rhys describe as being about “rings of communication around the world”?",
+  "response": [
+    "doc_1983.txt",
+    "doc_1984.txt",
+    "doc_1985.txt",
+    "doc_22380.txt",
+    "doc_17729.txt"
+  ]
+}

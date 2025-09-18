@@ -1,0 +1,10 @@
+{
+  "query": "What type of assessments is the Commission aiming to implement for its proposals?",
+  "response": [
+    "doc_19507.txt",
+    "doc_4677.txt",
+    "doc_4676.txt",
+    "doc_13361.txt",
+    "doc_20830.txt"
+  ]
+}

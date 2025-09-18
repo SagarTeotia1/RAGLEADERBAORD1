@@ -1,0 +1,10 @@
+{
+  "query": "In what films did Willem Dafoe portray the characters Thomas Beckett and Max Schreck?",
+  "response": [
+    "doc_20160.txt",
+    "doc_16652.txt",
+    "doc_16653.txt",
+    "doc_781.txt",
+    "doc_4924.txt"
+  ]
+}

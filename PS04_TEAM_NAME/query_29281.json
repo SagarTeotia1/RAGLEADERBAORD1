@@ -1,0 +1,10 @@
+{
+  "query": "For what TV show was Olivia d’Abo best known, and what was her character’s relationship to another prominent figure?",
+  "response": [
+    "doc_17053.txt",
+    "doc_17052.txt",
+    "doc_17055.txt",
+    "doc_17054.txt",
+    "doc_17179.txt"
+  ]
+}

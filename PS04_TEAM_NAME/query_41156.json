@@ -1,0 +1,10 @@
+{
+  "query": "Who played the character Michael Bluth in “Arrested Development”?",
+  "response": [
+    "doc_24098.txt",
+    "doc_24097.txt",
+    "doc_4468.txt",
+    "doc_4460.txt",
+    "doc_4464.txt"
+  ]
+}

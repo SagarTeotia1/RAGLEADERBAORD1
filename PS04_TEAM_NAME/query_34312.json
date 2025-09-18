@@ -1,0 +1,10 @@
+{
+  "query": "What was the context of the person’s first trip outside Italy?",
+  "response": [
+    "doc_21040.txt",
+    "doc_2312.txt",
+    "doc_2306.txt",
+    "doc_2301.txt",
+    "doc_2308.txt"
+  ]
+}

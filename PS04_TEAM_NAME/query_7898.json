@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Evelyn have her debut role in a film?",
+  "response": [
+    "doc_4587.txt",
+    "doc_4588.txt",
+    "doc_4595.txt",
+    "doc_23562.txt",
+    "doc_22835.txt"
+  ]
+}

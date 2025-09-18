@@ -1,0 +1,10 @@
+{
+  "query": "When was the Council’s political agreement reached regarding the directive proposal?",
+  "response": [
+    "doc_10308.txt",
+    "doc_8324.txt",
+    "doc_18908.txt",
+    "doc_15460.txt",
+    "doc_3243.txt"
+  ]
+}

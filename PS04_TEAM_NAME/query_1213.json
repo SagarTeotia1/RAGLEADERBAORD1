@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what was a key factor in Guns N' Roses' early success?",
+  "response": [
+    "doc_684.txt",
+    "doc_679.txt",
+    "doc_685.txt",
+    "doc_683.txt",
+    "doc_678.txt"
+  ]
+}

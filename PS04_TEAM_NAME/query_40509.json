@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate date of John the Baptist’s execution?",
+  "response": [
+    "doc_9128.txt",
+    "doc_9129.txt",
+    "doc_23693.txt",
+    "doc_9131.txt",
+    "doc_9132.txt"
+  ]
+}

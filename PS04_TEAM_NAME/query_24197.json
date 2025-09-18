@@ -1,0 +1,10 @@
+{
+  "query": "Which United States region does the Missouri River cross?",
+  "response": [
+    "doc_14048.txt",
+    "doc_16256.txt",
+    "doc_18142.txt",
+    "doc_18133.txt",
+    "doc_18132.txt"
+  ]
+}

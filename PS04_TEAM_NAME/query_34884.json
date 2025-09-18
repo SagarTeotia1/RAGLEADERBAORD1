@@ -1,0 +1,10 @@
+{
+  "query": "What year was the quote “Power can be held in the smallest of things” first observed in the context of *The Lord of the Rings: The Fellowship of the Rings*?",
+  "response": [
+    "doc_20322.txt",
+    "doc_20324.txt",
+    "doc_15560.txt",
+    "doc_20323.txt",
+    "doc_15551.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the Daily Mail article, what type of machine was developed by British scientists?",
+  "response": [
+    "doc_2728.txt",
+    "doc_8705.txt",
+    "doc_16382.txt",
+    "doc_6233.txt",
+    "doc_22605.txt"
+  ]
+}

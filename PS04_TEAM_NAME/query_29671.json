@@ -1,0 +1,10 @@
+{
+  "query": "What is the current policy regarding visa requirements for Hong Kong citizens entering the EU for stays of no more than three months?",
+  "response": [
+    "doc_451.txt",
+    "doc_17249.txt",
+    "doc_1276.txt",
+    "doc_9022.txt",
+    "doc_2924.txt"
+  ]
+}

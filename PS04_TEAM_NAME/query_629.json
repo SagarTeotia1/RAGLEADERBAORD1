@@ -1,0 +1,10 @@
+{
+  "query": "What geological feature is linked to reports of sightings of the Loch Ness Monster?",
+  "response": [
+    "doc_373.txt",
+    "doc_370.txt",
+    "doc_376.txt",
+    "doc_375.txt",
+    "doc_377.txt"
+  ]
+}

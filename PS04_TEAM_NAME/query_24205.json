@@ -1,0 +1,10 @@
+{
+  "query": "How much earth fill was used to construct the Oahe Dam?",
+  "response": [
+    "doc_14051.txt",
+    "doc_14039.txt",
+    "doc_14049.txt",
+    "doc_14046.txt",
+    "doc_14035.txt"
+  ]
+}

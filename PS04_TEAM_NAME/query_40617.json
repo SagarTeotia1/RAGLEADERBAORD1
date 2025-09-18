@@ -1,0 +1,10 @@
+{
+  "query": "What was Marie Antoinette’s relationship to the French monarchy?",
+  "response": [
+    "doc_23760.txt",
+    "doc_10151.txt",
+    "doc_10148.txt",
+    "doc_10140.txt",
+    "doc_10153.txt"
+  ]
+}

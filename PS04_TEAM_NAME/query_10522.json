@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Balder ceremonially?",
+  "response": [
+    "doc_6080.txt",
+    "doc_6089.txt",
+    "doc_6083.txt",
+    "doc_6077.txt",
+    "doc_6082.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is the Domesday Book useful for?",
+  "response": [
+    "doc_14698.txt",
+    "doc_14699.txt",
+    "doc_14700.txt",
+    "doc_14706.txt",
+    "doc_14707.txt"
+  ]
+}

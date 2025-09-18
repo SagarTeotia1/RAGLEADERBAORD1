@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was William Tell’s action that led to a conflicting portrayal of him as either a hero or a criminal?",
+  "response": [
+    "doc_7322.txt",
+    "doc_7518.txt",
+    "doc_1839.txt",
+    "doc_1838.txt",
+    "doc_7330.txt"
+  ]
+}

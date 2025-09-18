@@ -1,0 +1,10 @@
+{
+  "query": "In what country was the Opera and Ballet Theatre in Chiinu built?",
+  "response": [
+    "doc_3943.txt",
+    "doc_3942.txt",
+    "doc_3937.txt",
+    "doc_3976.txt",
+    "doc_3938.txt"
+  ]
+}

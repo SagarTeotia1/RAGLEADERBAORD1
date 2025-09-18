@@ -1,0 +1,10 @@
+{
+  "query": "What is one aspect of New Orleans’ history highlighted by its motto?",
+  "response": [
+    "doc_10710.txt",
+    "doc_3500.txt",
+    "doc_3513.txt",
+    "doc_3512.txt",
+    "doc_3510.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In 1985, what action did House Democrats take regarding P. O’Neill Jr.’s role as Speaker?",
+  "response": [
+    "doc_5982.txt",
+    "doc_1926.txt",
+    "doc_5965.txt",
+    "doc_5970.txt",
+    "doc_1925.txt"
+  ]
+}

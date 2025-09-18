@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what did the people of Israel desire when seeking a king?",
+  "response": [
+    "doc_1251.txt",
+    "doc_1820.txt",
+    "doc_1240.txt",
+    "doc_1247.txt",
+    "doc_1243.txt"
+  ]
+}

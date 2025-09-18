@@ -1,0 +1,10 @@
+{
+  "query": "What word was used to describe the “target” that Ahab was focused on?",
+  "response": [
+    "doc_1267.txt",
+    "doc_1262.txt",
+    "doc_1268.txt",
+    "doc_1261.txt",
+    "doc_1263.txt"
+  ]
+}

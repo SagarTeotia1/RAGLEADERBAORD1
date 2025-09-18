@@ -1,0 +1,10 @@
+{
+  "query": "What is the connection between David Letterman and the astrological sign Leo?",
+  "response": [
+    "doc_3110.txt",
+    "doc_12267.txt",
+    "doc_12266.txt",
+    "doc_4092.txt",
+    "doc_19029.txt"
+  ]
+}

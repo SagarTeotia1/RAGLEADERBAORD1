@@ -1,0 +1,10 @@
+{
+  "query": "During what historical event did William H. Rehnquist serve as a weather observer?",
+  "response": [
+    "doc_12845.txt",
+    "doc_12838.txt",
+    "doc_12839.txt",
+    "doc_12832.txt",
+    "doc_12834.txt"
+  ]
+}

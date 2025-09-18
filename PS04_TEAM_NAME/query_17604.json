@@ -1,0 +1,10 @@
+{
+  "query": "When did Stephen Foster promise his parents not to pay attention to his music?",
+  "response": [
+    "doc_10200.txt",
+    "doc_10194.txt",
+    "doc_10202.txt",
+    "doc_10198.txt",
+    "doc_10201.txt"
+  ]
+}

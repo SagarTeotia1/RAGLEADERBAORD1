@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred just before the battle between the Lydians and Medes?",
+  "response": [
+    "doc_513.txt",
+    "doc_515.txt",
+    "doc_505.txt",
+    "doc_508.txt",
+    "doc_506.txt"
+  ]
+}

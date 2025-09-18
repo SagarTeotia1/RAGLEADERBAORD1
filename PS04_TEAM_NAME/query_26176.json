@@ -1,0 +1,10 @@
+{
+  "query": "How many workers were affected by the stoppage at Pouchen Company in Dong Nai?",
+  "response": [
+    "doc_15217.txt",
+    "doc_15218.txt",
+    "doc_15221.txt",
+    "doc_15220.txt",
+    "doc_10975.txt"
+  ]
+}

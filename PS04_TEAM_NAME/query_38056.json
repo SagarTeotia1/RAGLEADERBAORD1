@@ -1,0 +1,10 @@
+{
+  "query": "What are some of the fairy tale characters included in *Into the Woods Jr.*?",
+  "response": [
+    "doc_22313.txt",
+    "doc_22311.txt",
+    "doc_22323.txt",
+    "doc_22314.txt",
+    "doc_22317.txt"
+  ]
+}

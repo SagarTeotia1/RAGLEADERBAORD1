@@ -1,0 +1,10 @@
+{
+  "query": "According to Sylvester Stallone, what did he name his cat?",
+  "response": [
+    "doc_16955.txt",
+    "doc_16954.txt",
+    "doc_16951.txt",
+    "doc_16949.txt",
+    "doc_16965.txt"
+  ]
+}

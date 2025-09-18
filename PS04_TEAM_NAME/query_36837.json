@@ -1,0 +1,10 @@
+{
+  "query": "When did King Henry VIII come to the throne?",
+  "response": [
+    "doc_23555.txt",
+    "doc_23548.txt",
+    "doc_23552.txt",
+    "doc_23550.txt",
+    "doc_23549.txt"
+  ]
+}

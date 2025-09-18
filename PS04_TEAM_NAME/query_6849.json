@@ -1,0 +1,10 @@
+{
+  "query": "In 1969, what was Alan Parker studying at the University of Maine?",
+  "response": [
+    "doc_3929.txt",
+    "doc_3924.txt",
+    "doc_3923.txt",
+    "doc_14764.txt",
+    "doc_15406.txt"
+  ]
+}

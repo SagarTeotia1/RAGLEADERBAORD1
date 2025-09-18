@@ -1,0 +1,10 @@
+{
+  "query": "What did Hans-Gert Pöttering praise Egypt for during his visit?",
+  "response": [
+    "doc_16160.txt",
+    "doc_3495.txt",
+    "doc_20870.txt",
+    "doc_19695.txt",
+    "doc_15469.txt"
+  ]
+}

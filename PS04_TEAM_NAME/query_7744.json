@@ -1,0 +1,10 @@
+{
+  "query": "Which committee produced a report on “Legal bases and compliance with Community law”?",
+  "response": [
+    "doc_13814.txt",
+    "doc_13391.txt",
+    "doc_13311.txt",
+    "doc_13310.txt",
+    "doc_13322.txt"
+  ]
+}

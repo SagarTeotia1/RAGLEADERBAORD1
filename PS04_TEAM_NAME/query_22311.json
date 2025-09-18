@@ -1,0 +1,10 @@
+{
+  "query": "What reported incident is occurring in Anderson, Central Valley?",
+  "response": [
+    "doc_12865.txt",
+    "doc_22286.txt",
+    "doc_8956.txt",
+    "doc_894.txt",
+    "doc_3153.txt"
+  ]
+}

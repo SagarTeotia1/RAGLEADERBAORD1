@@ -1,0 +1,10 @@
+{
+  "query": "What was Irene Ryan’s official character name on *The Beverly Hillbillies*?",
+  "response": [
+    "doc_17185.txt",
+    "doc_17172.txt",
+    "doc_17173.txt",
+    "doc_17176.txt",
+    "doc_17186.txt"
+  ]
+}

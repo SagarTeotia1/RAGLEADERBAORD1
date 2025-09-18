@@ -1,0 +1,10 @@
+{
+  "query": "What year was Toad the Wet Sprocket formed?",
+  "response": [
+    "doc_10937.txt",
+    "doc_6754.txt",
+    "doc_10938.txt",
+    "doc_2796.txt",
+    "doc_12713.txt"
+  ]
+}

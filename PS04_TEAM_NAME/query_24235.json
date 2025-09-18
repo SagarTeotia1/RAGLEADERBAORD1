@@ -1,0 +1,10 @@
+{
+  "query": "When did Cornelius Matelief arrive at Mauritius?",
+  "response": [
+    "doc_14063.txt",
+    "doc_8375.txt",
+    "doc_8373.txt",
+    "doc_19473.txt",
+    "doc_21275.txt"
+  ]
+}

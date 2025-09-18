@@ -1,0 +1,10 @@
+{
+  "query": "In which film franchise did a new James Bond gambling with a license to kill first appear?",
+  "response": [
+    "doc_21341.txt",
+    "doc_17075.txt",
+    "doc_17067.txt",
+    "doc_17068.txt",
+    "doc_9788.txt"
+  ]
+}

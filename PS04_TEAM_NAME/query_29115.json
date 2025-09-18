@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided articles, what is Sylvester Stallone currently producing regarding the “Rambo” movies?",
+  "response": [
+    "doc_16966.txt",
+    "doc_16961.txt",
+    "doc_16951.txt",
+    "doc_16957.txt",
+    "doc_16965.txt"
+  ]
+}

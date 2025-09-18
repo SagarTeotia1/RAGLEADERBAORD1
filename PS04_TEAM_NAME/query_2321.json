@@ -1,0 +1,10 @@
+{
+  "query": "What type of music is described as creating a sense of unpredictability, similar to certain West African music?",
+  "response": [
+    "doc_23297.txt",
+    "doc_5860.txt",
+    "doc_5862.txt",
+    "doc_7668.txt",
+    "doc_7667.txt"
+  ]
+}

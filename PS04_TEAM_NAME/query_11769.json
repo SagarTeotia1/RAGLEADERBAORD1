@@ -1,0 +1,10 @@
+{
+  "query": "What type of event is described in the passage that takes place in New Orleans on New Year's Eve and features a brass band?",
+  "response": [
+    "doc_3510.txt",
+    "doc_3500.txt",
+    "doc_3509.txt",
+    "doc_3501.txt",
+    "doc_3502.txt"
+  ]
+}

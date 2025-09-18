@@ -1,0 +1,10 @@
+{
+  "query": "What genre of music did Aretha Franklin initially perform before transitioning to a secular career?",
+  "response": [
+    "doc_4604.txt",
+    "doc_7542.txt",
+    "doc_7545.txt",
+    "doc_7544.txt",
+    "doc_7537.txt"
+  ]
+}

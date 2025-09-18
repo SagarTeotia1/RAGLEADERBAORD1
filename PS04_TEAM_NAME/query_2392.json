@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Defence of India Act imposed?",
+  "response": [
+    "doc_1418.txt",
+    "doc_18990.txt",
+    "doc_18986.txt",
+    "doc_18988.txt",
+    "doc_18989.txt"
+  ]
+}

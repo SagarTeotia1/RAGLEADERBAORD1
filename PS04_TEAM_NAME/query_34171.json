@@ -1,0 +1,10 @@
+{
+  "query": "Could the Netherlands’ initiative disrupt the internal market and cause distortions?",
+  "response": [
+    "doc_19876.txt",
+    "doc_6686.txt",
+    "doc_16155.txt",
+    "doc_20821.txt",
+    "doc_475.txt"
+  ]
+}

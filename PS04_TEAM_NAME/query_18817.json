@@ -1,0 +1,10 @@
+{
+  "query": "What is Francis Ford Coppola’s relationship to Talia Shire?",
+  "response": [
+    "doc_10922.txt",
+    "doc_10924.txt",
+    "doc_10925.txt",
+    "doc_10923.txt",
+    "doc_10931.txt"
+  ]
+}

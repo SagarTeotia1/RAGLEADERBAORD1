@@ -1,0 +1,10 @@
+{
+  "query": "From which location can you enjoy Mediterranean vistas from a mountain walking trail?",
+  "response": [
+    "doc_23526.txt",
+    "doc_23527.txt",
+    "doc_23525.txt",
+    "doc_23537.txt",
+    "doc_14205.txt"
+  ]
+}

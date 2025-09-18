@@ -1,0 +1,10 @@
+{
+  "query": "What instrument was prominently featured in the Marienkirche where Dietrich Buxtehude performed?",
+  "response": [
+    "doc_22032.txt",
+    "doc_22033.txt",
+    "doc_22034.txt",
+    "doc_18406.txt",
+    "doc_18405.txt"
+  ]
+}

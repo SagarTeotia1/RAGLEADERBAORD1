@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary objective of the NAFO (Northwest Atlantic Fisheries Organization)?",
+  "response": [
+    "doc_19980.txt",
+    "doc_19979.txt",
+    "doc_23211.txt",
+    "doc_12907.txt",
+    "doc_17406.txt"
+  ]
+}

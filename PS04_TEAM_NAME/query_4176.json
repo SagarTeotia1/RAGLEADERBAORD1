@@ -1,0 +1,10 @@
+{
+  "query": "What was the original title of the film “Aliens in the Attic”?",
+  "response": [
+    "doc_2434.txt",
+    "doc_2433.txt",
+    "doc_1230.txt",
+    "doc_1231.txt",
+    "doc_15854.txt"
+  ]
+}

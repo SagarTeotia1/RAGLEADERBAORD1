@@ -1,0 +1,10 @@
+{
+  "query": "What Billboard chart positions did the woman in the bar achieve with her song “She Believes in Me”?",
+  "response": [
+    "doc_6379.txt",
+    "doc_18972.txt",
+    "doc_18971.txt",
+    "doc_6378.txt",
+    "doc_18967.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was Maestro Curry?",
+  "response": [
+    "doc_8598.txt",
+    "doc_15245.txt",
+    "doc_15243.txt",
+    "doc_3844.txt",
+    "doc_7556.txt"
+  ]
+}

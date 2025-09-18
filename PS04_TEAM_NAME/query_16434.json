@@ -1,0 +1,10 @@
+{
+  "query": "According to the texts, what actions did Circe take with Odysseus’s men?",
+  "response": [
+    "doc_9553.txt",
+    "doc_9548.txt",
+    "doc_9547.txt",
+    "doc_9555.txt",
+    "doc_23040.txt"
+  ]
+}

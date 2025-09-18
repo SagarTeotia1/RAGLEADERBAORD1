@@ -1,0 +1,10 @@
+{
+  "query": "For which film did Rod Steiger receive an Academy Award for Best Actor, and what character did he portray in that film?",
+  "response": [
+    "doc_4924.txt",
+    "doc_16172.txt",
+    "doc_16189.txt",
+    "doc_18828.txt",
+    "doc_16171.txt"
+  ]
+}

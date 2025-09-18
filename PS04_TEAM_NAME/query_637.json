@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate depth of Loch Ness?",
+  "response": [
+    "doc_370.txt",
+    "doc_383.txt",
+    "doc_373.txt",
+    "doc_377.txt",
+    "doc_374.txt"
+  ]
+}

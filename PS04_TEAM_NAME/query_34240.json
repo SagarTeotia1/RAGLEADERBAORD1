@@ -1,0 +1,10 @@
+{
+  "query": "What does the resolution aim to improve regarding the European Parliament and the US?",
+  "response": [
+    "doc_19907.txt",
+    "doc_5983.txt",
+    "doc_22333.txt",
+    "doc_5984.txt",
+    "doc_22974.txt"
+  ]
+}

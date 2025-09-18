@@ -1,0 +1,10 @@
+{
+  "query": "What was Tiger Woods's academic background before turning professional?",
+  "response": [
+    "doc_19623.txt",
+    "doc_19640.txt",
+    "doc_19624.txt",
+    "doc_19625.txt",
+    "doc_19635.txt"
+  ]
+}

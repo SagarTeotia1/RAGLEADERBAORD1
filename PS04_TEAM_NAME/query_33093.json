@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Elmer “Geronimo” Pratt convicted of a crime?",
+  "response": [
+    "doc_19260.txt",
+    "doc_19261.txt",
+    "doc_19262.txt",
+    "doc_19266.txt",
+    "doc_19263.txt"
+  ]
+}

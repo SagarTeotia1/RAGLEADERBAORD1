@@ -1,0 +1,10 @@
+{
+  "query": "What geographical characteristic is noted regarding travel in South Africa?",
+  "response": [
+    "doc_8842.txt",
+    "doc_3270.txt",
+    "doc_8843.txt",
+    "doc_8847.txt",
+    "doc_21277.txt"
+  ]
+}

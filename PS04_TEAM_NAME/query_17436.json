@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what event created a “tremendous opportunity” for the city of Chicago?",
+  "response": [
+    "doc_2116.txt",
+    "doc_10089.txt",
+    "doc_2427.txt",
+    "doc_17683.txt",
+    "doc_10088.txt"
+  ]
+}

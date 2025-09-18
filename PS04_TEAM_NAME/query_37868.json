@@ -1,0 +1,10 @@
+{
+  "query": "What is the estimated amount of assigned revenue in accordance with Article 18(1)(e) to (j) of the Financial Regulation?",
+  "response": [
+    "doc_22201.txt",
+    "doc_22200.txt",
+    "doc_22214.txt",
+    "doc_22207.txt",
+    "doc_22215.txt"
+  ]
+}

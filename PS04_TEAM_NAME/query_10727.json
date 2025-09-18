@@ -1,0 +1,10 @@
+{
+  "query": "What award did Richard win at the bookstore event?",
+  "response": [
+    "doc_5774.txt",
+    "doc_21134.txt",
+    "doc_5062.txt",
+    "doc_5760.txt",
+    "doc_22570.txt"
+  ]
+}

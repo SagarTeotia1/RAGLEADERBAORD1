@@ -1,0 +1,10 @@
+{
+  "query": "What was the size of the submarine commanded by Sean Connery, as described in one of the linked articles?",
+  "response": [
+    "doc_9788.txt",
+    "doc_14196.txt",
+    "doc_14203.txt",
+    "doc_23412.txt",
+    "doc_14195.txt"
+  ]
+}

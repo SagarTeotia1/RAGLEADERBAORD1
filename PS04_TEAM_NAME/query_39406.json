@@ -1,0 +1,10 @@
+{
+  "query": "Who became the highest-paid player in MLB history in 1927?",
+  "response": [
+    "doc_23048.txt",
+    "doc_23050.txt",
+    "doc_23051.txt",
+    "doc_23047.txt",
+    "doc_23049.txt"
+  ]
+}

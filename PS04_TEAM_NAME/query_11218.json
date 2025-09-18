@@ -1,0 +1,10 @@
+{
+  "query": "How many men sailed on the expedition to Vinland, as mentioned in Diego Mendez’s will?",
+  "response": [
+    "doc_6504.txt",
+    "doc_6502.txt",
+    "doc_6499.txt",
+    "doc_5456.txt",
+    "doc_6498.txt"
+  ]
+}

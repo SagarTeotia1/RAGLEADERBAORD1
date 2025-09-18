@@ -1,0 +1,10 @@
+{
+  "query": "When was the new Porsche car's competitive debut?",
+  "response": [
+    "doc_9406.txt",
+    "doc_9405.txt",
+    "doc_12601.txt",
+    "doc_6758.txt",
+    "doc_6756.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who sat in for Gregg at the 2007 reunion show at The 02 in London?",
+  "response": [
+    "doc_2406.txt",
+    "doc_2394.txt",
+    "doc_2391.txt",
+    "doc_2396.txt",
+    "doc_2403.txt"
+  ]
+}

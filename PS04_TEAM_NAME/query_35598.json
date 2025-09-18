@@ -1,0 +1,10 @@
+{
+  "query": "According to Article 7a, what information does the Commission present in its biannual report regarding trade with the Kingdom of Norway?",
+  "response": [
+    "doc_20755.txt",
+    "doc_20802.txt",
+    "doc_20753.txt",
+    "doc_24110.txt",
+    "doc_20781.txt"
+  ]
+}

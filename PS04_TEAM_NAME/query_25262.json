@@ -1,0 +1,10 @@
+{
+  "query": "What did the author’s being born and bred in Glasgow lead to?",
+  "response": [
+    "doc_5341.txt",
+    "doc_4246.txt",
+    "doc_386.txt",
+    "doc_5333.txt",
+    "doc_4245.txt"
+  ]
+}

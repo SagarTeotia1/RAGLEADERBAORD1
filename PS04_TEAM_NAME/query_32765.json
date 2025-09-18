@@ -1,0 +1,10 @@
+{
+  "query": "Which individuals transferred property in Dalton Place Condos according to a real estate transfer record?",
+  "response": [
+    "doc_19098.txt",
+    "doc_19103.txt",
+    "doc_19100.txt",
+    "doc_19104.txt",
+    "doc_19095.txt"
+  ]
+}

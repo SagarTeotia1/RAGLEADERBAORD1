@@ -1,0 +1,10 @@
+{
+  "query": "For what event was *Amahl and the Night Visitors* specifically written in 1951?",
+  "response": [
+    "doc_10469.txt",
+    "doc_10455.txt",
+    "doc_10466.txt",
+    "doc_10465.txt",
+    "doc_10467.txt"
+  ]
+}

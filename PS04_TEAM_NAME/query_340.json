@@ -1,0 +1,10 @@
+{
+  "query": "Is the proposed plan to close down Olympic Airways consistent with Community law?",
+  "response": [
+    "doc_188.txt",
+    "doc_22420.txt",
+    "doc_21083.txt",
+    "doc_1269.txt",
+    "doc_2227.txt"
+  ]
+}

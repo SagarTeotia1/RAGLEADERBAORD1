@@ -1,0 +1,10 @@
+{
+  "query": "Which NBA team selected Jordan Adams in the first round of the 2014 draft?",
+  "response": [
+    "doc_1973.txt",
+    "doc_24142.txt",
+    "doc_21629.txt",
+    "doc_6713.txt",
+    "doc_5576.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What are some of the largest lakes located within the United Kingdom?",
+  "response": [
+    "doc_8428.txt",
+    "doc_8429.txt",
+    "doc_8427.txt",
+    "doc_8434.txt",
+    "doc_8433.txt"
+  ]
+}

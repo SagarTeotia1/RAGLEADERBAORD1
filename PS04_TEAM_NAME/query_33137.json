@@ -1,0 +1,10 @@
+{
+  "query": "What actor portrayed Thomas Wolfe in the movie?",
+  "response": [
+    "doc_19283.txt",
+    "doc_19284.txt",
+    "doc_4924.txt",
+    "doc_1486.txt",
+    "doc_3523.txt"
+  ]
+}

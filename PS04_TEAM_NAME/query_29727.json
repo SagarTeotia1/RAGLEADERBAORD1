@@ -1,0 +1,10 @@
+{
+  "query": "Which film was based on the play by Ramón del Valle-Inclán?",
+  "response": [
+    "doc_17701.txt",
+    "doc_244.txt",
+    "doc_17704.txt",
+    "doc_22630.txt",
+    "doc_17707.txt"
+  ]
+}

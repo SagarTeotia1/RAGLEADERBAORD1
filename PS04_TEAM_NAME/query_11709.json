@@ -1,0 +1,10 @@
+{
+  "query": "What type of flower is mentioned in relation to Dumas?",
+  "response": [
+    "doc_6809.txt",
+    "doc_6808.txt",
+    "doc_6816.txt",
+    "doc_6812.txt",
+    "doc_6811.txt"
+  ]
+}

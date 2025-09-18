@@ -1,0 +1,10 @@
+{
+  "query": "What was the individual’s job before moving to China?",
+  "response": [
+    "doc_1050.txt",
+    "doc_2302.txt",
+    "doc_9857.txt",
+    "doc_1053.txt",
+    "doc_1049.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the value of the ‘British rebate’ negotiated by Margaret Thatcher in 1982?",
+  "response": [
+    "doc_11483.txt",
+    "doc_20675.txt",
+    "doc_17258.txt",
+    "doc_1270.txt",
+    "doc_1271.txt"
+  ]
+}

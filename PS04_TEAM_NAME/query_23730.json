@@ -1,0 +1,10 @@
+{
+  "query": "What sport did David excel in at UBC?",
+  "response": [
+    "doc_13776.txt",
+    "doc_15511.txt",
+    "doc_15522.txt",
+    "doc_1996.txt",
+    "doc_15514.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which football teams have a solid shot at making an NFL roster?",
+  "response": [
+    "doc_20074.txt",
+    "doc_20079.txt",
+    "doc_20067.txt",
+    "doc_11291.txt",
+    "doc_1221.txt"
+  ]
+}

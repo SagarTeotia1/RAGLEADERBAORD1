@@ -1,0 +1,10 @@
+{
+  "query": "What event is described as the “beginning of World War II” in several of the linked articles?",
+  "response": [
+    "doc_10770.txt",
+    "doc_10771.txt",
+    "doc_10769.txt",
+    "doc_10777.txt",
+    "doc_10772.txt"
+  ]
+}

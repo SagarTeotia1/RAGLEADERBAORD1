@@ -1,0 +1,10 @@
+{
+  "query": "According to the documents, what specific regulations are in place to reduce sulfur dioxide emissions in New York?",
+  "response": [
+    "doc_19162.txt",
+    "doc_6175.txt",
+    "doc_20110.txt",
+    "doc_2294.txt",
+    "doc_19905.txt"
+  ]
+}

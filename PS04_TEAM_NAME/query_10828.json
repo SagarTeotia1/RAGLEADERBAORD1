@@ -1,0 +1,10 @@
+{
+  "query": "What was the Frenchmen’s final evening before leaving Bucharest?",
+  "response": [
+    "doc_6253.txt",
+    "doc_6252.txt",
+    "doc_6263.txt",
+    "doc_6251.txt",
+    "doc_6258.txt"
+  ]
+}

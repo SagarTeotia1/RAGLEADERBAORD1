@@ -1,0 +1,10 @@
+{
+  "query": "How many civilians were killed and abducted in the Democratic Republic of Congo between December 2007 and March 2010?",
+  "response": [
+    "doc_20154.txt",
+    "doc_12630.txt",
+    "doc_14580.txt",
+    "doc_12631.txt",
+    "doc_8113.txt"
+  ]
+}

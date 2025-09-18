@@ -1,0 +1,10 @@
+{
+  "query": "What was Mary Halstead doing when she joined the wagon train?",
+  "response": [
+    "doc_13893.txt",
+    "doc_1752.txt",
+    "doc_15199.txt",
+    "doc_15210.txt",
+    "doc_15200.txt"
+  ]
+}

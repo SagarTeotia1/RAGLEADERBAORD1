@@ -1,0 +1,10 @@
+{
+  "query": "What waterway connects Lake Superior and Lake Huron, and where is this connection controlled?",
+  "response": [
+    "doc_1646.txt",
+    "doc_1636.txt",
+    "doc_1647.txt",
+    "doc_1645.txt",
+    "doc_1637.txt"
+  ]
+}

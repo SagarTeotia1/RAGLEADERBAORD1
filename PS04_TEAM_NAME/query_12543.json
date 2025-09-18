@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the city where Robert Ripley owned a mansion?",
+  "response": [
+    "doc_7306.txt",
+    "doc_2197.txt",
+    "doc_2193.txt",
+    "doc_2198.txt",
+    "doc_4253.txt"
+  ]
+}

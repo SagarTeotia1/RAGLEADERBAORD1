@@ -1,0 +1,10 @@
+{
+  "query": "Which article of Regulation (EC) No 3286/94 does Amendment 53 reference?",
+  "response": [
+    "doc_20831.txt",
+    "doc_20791.txt",
+    "doc_14226.txt",
+    "doc_14624.txt",
+    "doc_20756.txt"
+  ]
+}

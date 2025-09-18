@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the author whose “Andromeda Strain” was reviewed as “Compelling and reasonably executed”?",
+  "response": [
+    "doc_17844.txt",
+    "doc_8772.txt",
+    "doc_5760.txt",
+    "doc_3717.txt",
+    "doc_5765.txt"
+  ]
+}

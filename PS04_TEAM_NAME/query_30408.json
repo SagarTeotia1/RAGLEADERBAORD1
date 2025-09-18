@@ -1,0 +1,10 @@
+{
+  "query": "Where were the Pittsburgh Penguins’ colors cited as being worn by a now-defunct NHL team?",
+  "response": [
+    "doc_17687.txt",
+    "doc_1994.txt",
+    "doc_1993.txt",
+    "doc_17689.txt",
+    "doc_2003.txt"
+  ]
+}

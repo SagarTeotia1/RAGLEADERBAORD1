@@ -1,0 +1,10 @@
+{
+  "query": "Who directed “High School Musical: The Music in You,” and what was the subject of the documentary?",
+  "response": [
+    "doc_9872.txt",
+    "doc_4739.txt",
+    "doc_4822.txt",
+    "doc_4823.txt",
+    "doc_22673.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred on October 23, 2016, in Decatur, IL?",
+  "response": [
+    "doc_12166.txt",
+    "doc_4820.txt",
+    "doc_12164.txt",
+    "doc_4818.txt",
+    "doc_12165.txt"
+  ]
+}

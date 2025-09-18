@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the shaggy pony that Tory befriends?",
+  "response": [
+    "doc_19593.txt",
+    "doc_19212.txt",
+    "doc_19594.txt",
+    "doc_6562.txt",
+    "doc_6558.txt"
+  ]
+}

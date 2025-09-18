@@ -1,0 +1,10 @@
+{
+  "query": "What musical is referenced as having a \"signature work, \\\"A Chorus Line,\\\" which the orchestra performed beautifully\"?",
+  "response": [
+    "doc_9820.txt",
+    "doc_9821.txt",
+    "doc_9825.txt",
+    "doc_9827.txt",
+    "doc_9826.txt"
+  ]
+}

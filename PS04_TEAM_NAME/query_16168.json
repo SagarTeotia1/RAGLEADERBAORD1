@@ -1,0 +1,10 @@
+{
+  "query": "What specific complaints were received regarding Spanish legislation concerning the denomination of yoghurt?",
+  "response": [
+    "doc_9361.txt",
+    "doc_723.txt",
+    "doc_7973.txt",
+    "doc_20298.txt",
+    "doc_16439.txt"
+  ]
+}

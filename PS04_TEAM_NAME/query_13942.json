@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what was the servant’s primary task in seeking a wife for Isaac?",
+  "response": [
+    "doc_8099.txt",
+    "doc_8095.txt",
+    "doc_8104.txt",
+    "doc_8101.txt",
+    "doc_8105.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Besides the Tennessee Valley Railroad Museum, what other attraction is mentioned in the Chattanooga area?",
+  "response": [
+    "doc_16586.txt",
+    "doc_16585.txt",
+    "doc_16587.txt",
+    "doc_16584.txt",
+    "doc_16583.txt"
+  ]
+}

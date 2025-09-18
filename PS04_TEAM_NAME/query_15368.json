@@ -1,0 +1,10 @@
+{
+  "query": "What Shakespearean tragedy does *West Side Story* loosely adapt?",
+  "response": [
+    "doc_8894.txt",
+    "doc_8899.txt",
+    "doc_8897.txt",
+    "doc_8898.txt",
+    "doc_8896.txt"
+  ]
+}

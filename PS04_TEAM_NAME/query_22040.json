@@ -1,0 +1,10 @@
+{
+  "query": "What record does the Pentaceratops skull at the Sam Noble Oklahoma Museum of Natural History hold?",
+  "response": [
+    "doc_16915.txt",
+    "doc_16913.txt",
+    "doc_16918.txt",
+    "doc_16917.txt",
+    "doc_12724.txt"
+  ]
+}

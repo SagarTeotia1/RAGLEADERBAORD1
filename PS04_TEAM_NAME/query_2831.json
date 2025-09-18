@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, which organization voted Roy amongst the ‘50 Most influential People in Mobile Entertainment’ globally?",
+  "response": [
+    "doc_8414.txt",
+    "doc_8420.txt",
+    "doc_8407.txt",
+    "doc_8702.txt",
+    "doc_8412.txt"
+  ]
+}

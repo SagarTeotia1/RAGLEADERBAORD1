@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Amelia Earhart and Putnam publish a book together?",
+  "response": [
+    "doc_5785.txt",
+    "doc_5789.txt",
+    "doc_5782.txt",
+    "doc_5790.txt",
+    "doc_5776.txt"
+  ]
+}

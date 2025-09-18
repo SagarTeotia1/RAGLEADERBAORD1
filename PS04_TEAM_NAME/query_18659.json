@@ -1,0 +1,10 @@
+{
+  "query": "What altitude does ADS-B transponder provide coverage for?",
+  "response": [
+    "doc_10842.txt",
+    "doc_10841.txt",
+    "doc_10847.txt",
+    "doc_10852.txt",
+    "doc_10843.txt"
+  ]
+}

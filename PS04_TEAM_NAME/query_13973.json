@@ -1,0 +1,10 @@
+{
+  "query": "How many MONUC soldiers are currently deployed in North Kivu?",
+  "response": [
+    "doc_8113.txt",
+    "doc_8112.txt",
+    "doc_8118.txt",
+    "doc_8114.txt",
+    "doc_12631.txt"
+  ]
+}

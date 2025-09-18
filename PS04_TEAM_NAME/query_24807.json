@@ -1,0 +1,10 @@
+{
+  "query": "Which individuals are linked to the terms “Detroit,” “France,” and “Chechnya”?",
+  "response": [
+    "doc_17969.txt",
+    "doc_20851.txt",
+    "doc_7311.txt",
+    "doc_4045.txt",
+    "doc_4048.txt"
+  ]
+}

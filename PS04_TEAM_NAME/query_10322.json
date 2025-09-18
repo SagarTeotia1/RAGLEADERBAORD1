@@ -1,0 +1,10 @@
+{
+  "query": "What resolutions did the European Parliament pass in 1999 related to international trade?",
+  "response": [
+    "doc_13163.txt",
+    "doc_18429.txt",
+    "doc_16258.txt",
+    "doc_19532.txt",
+    "doc_8727.txt"
+  ]
+}

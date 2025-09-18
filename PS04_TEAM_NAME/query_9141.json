@@ -1,0 +1,10 @@
+{
+  "query": "What was Mickey’s profession, and where did he teach?",
+  "response": [
+    "doc_18866.txt",
+    "doc_10538.txt",
+    "doc_18869.txt",
+    "doc_12812.txt",
+    "doc_8986.txt"
+  ]
+}

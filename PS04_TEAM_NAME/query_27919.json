@@ -1,0 +1,10 @@
+{
+  "query": "Which active volcano is located on Unimak?",
+  "response": [
+    "doc_16230.txt",
+    "doc_16231.txt",
+    "doc_9619.txt",
+    "doc_9614.txt",
+    "doc_9621.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In which countries is a Rum and Coke cocktail commonly known?",
+  "response": [
+    "doc_15191.txt",
+    "doc_15190.txt",
+    "doc_4949.txt",
+    "doc_4946.txt",
+    "doc_4942.txt"
+  ]
+}

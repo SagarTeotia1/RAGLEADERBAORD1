@@ -1,0 +1,10 @@
+{
+  "query": "What architectural style was used in Carnegie’s native Scotland?",
+  "response": [
+    "doc_4247.txt",
+    "doc_4246.txt",
+    "doc_4248.txt",
+    "doc_4243.txt",
+    "doc_4245.txt"
+  ]
+}

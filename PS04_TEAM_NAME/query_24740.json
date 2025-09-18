@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what was Mae West’s first film role?",
+  "response": [
+    "doc_14392.txt",
+    "doc_14388.txt",
+    "doc_14391.txt",
+    "doc_14385.txt",
+    "doc_14394.txt"
+  ]
+}

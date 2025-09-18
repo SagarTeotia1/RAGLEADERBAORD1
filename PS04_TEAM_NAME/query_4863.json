@@ -1,0 +1,10 @@
+{
+  "query": "What was Mrs. Ryan doing while her daughter dreamed?",
+  "response": [
+    "doc_22747.txt",
+    "doc_3352.txt",
+    "doc_16051.txt",
+    "doc_3351.txt",
+    "doc_3718.txt"
+  ]
+}

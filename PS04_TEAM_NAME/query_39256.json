@@ -1,0 +1,10 @@
+{
+  "query": "In what year was El-Masri abducted to Afghanistan?",
+  "response": [
+    "doc_22973.txt",
+    "doc_22972.txt",
+    "doc_17092.txt",
+    "doc_3085.txt",
+    "doc_20653.txt"
+  ]
+}

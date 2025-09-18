@@ -1,0 +1,10 @@
+{
+  "query": "What was James Oglethorpe’s role in England before founding the colony?",
+  "response": [
+    "doc_969.txt",
+    "doc_968.txt",
+    "doc_973.txt",
+    "doc_970.txt",
+    "doc_972.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the hotel located outside Redhills Hotel, Durham?",
+  "response": [
+    "doc_3615.txt",
+    "doc_4265.txt",
+    "doc_4261.txt",
+    "doc_3622.txt",
+    "doc_4253.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what website did Amnesty International use instead of “www.com”?",
+  "response": [
+    "doc_1430.txt",
+    "doc_1440.txt",
+    "doc_1439.txt",
+    "doc_1438.txt",
+    "doc_1431.txt"
+  ]
+}

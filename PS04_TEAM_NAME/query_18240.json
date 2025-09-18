@@ -1,0 +1,10 @@
+{
+  "query": "Which character does Junko Takeuchi voice in “Naruto”?",
+  "response": [
+    "doc_10567.txt",
+    "doc_595.txt",
+    "doc_8184.txt",
+    "doc_594.txt",
+    "doc_12054.txt"
+  ]
+}

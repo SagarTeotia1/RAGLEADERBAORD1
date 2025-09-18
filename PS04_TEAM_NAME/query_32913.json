@@ -1,0 +1,10 @@
+{
+  "query": "Which team won the 2009–10 Stanbic Bank 20 Series?",
+  "response": [
+    "doc_19174.txt",
+    "doc_19175.txt",
+    "doc_19173.txt",
+    "doc_2363.txt",
+    "doc_11116.txt"
+  ]
+}

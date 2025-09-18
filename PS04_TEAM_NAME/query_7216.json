@@ -1,0 +1,10 @@
+{
+  "query": "Approximately when did the American Civil War take place, as referenced in the context of Whitman’s work?",
+  "response": [
+    "doc_4168.txt",
+    "doc_4170.txt",
+    "doc_4165.txt",
+    "doc_4164.txt",
+    "doc_4171.txt"
+  ]
+}

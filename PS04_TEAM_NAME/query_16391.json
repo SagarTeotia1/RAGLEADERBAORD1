@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what was Theodore Roosevelt’s initial opinion of the wolf?",
+  "response": [
+    "doc_16262.txt",
+    "doc_16263.txt",
+    "doc_9519.txt",
+    "doc_9520.txt",
+    "doc_16271.txt"
+  ]
+}

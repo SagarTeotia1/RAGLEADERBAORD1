@@ -1,0 +1,10 @@
+{
+  "query": "What happened in France in 1999 regarding Kosovar Albanians?",
+  "response": [
+    "doc_22722.txt",
+    "doc_3541.txt",
+    "doc_14974.txt",
+    "doc_6798.txt",
+    "doc_947.txt"
+  ]
+}

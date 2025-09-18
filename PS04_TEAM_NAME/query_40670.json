@@ -1,0 +1,10 @@
+{
+  "query": "Which horror film, released in 2012, was loosely inspired by the Philip experiment conducted in 1972?",
+  "response": [
+    "doc_23795.txt",
+    "doc_8179.txt",
+    "doc_5328.txt",
+    "doc_17844.txt",
+    "doc_8169.txt"
+  ]
+}

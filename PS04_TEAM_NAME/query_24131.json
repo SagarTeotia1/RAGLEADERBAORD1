@@ -1,0 +1,10 @@
+{
+  "query": "How did early cryptographic methods, as exemplified by “The Gold Bug,” utilize symbols to convey information?",
+  "response": [
+    "doc_14019.txt",
+    "doc_14015.txt",
+    "doc_14005.txt",
+    "doc_14018.txt",
+    "doc_14020.txt"
+  ]
+}

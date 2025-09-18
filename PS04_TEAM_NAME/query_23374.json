@@ -1,0 +1,10 @@
+{
+  "query": "What is Peter Hannan’s profession, as described in the passage?",
+  "response": [
+    "doc_14666.txt",
+    "doc_17036.txt",
+    "doc_7803.txt",
+    "doc_50.txt",
+    "doc_11700.txt"
+  ]
+}

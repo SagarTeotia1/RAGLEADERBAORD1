@@ -1,0 +1,10 @@
+{
+  "query": "What was Steven Bochco’s role in the television series “Hill Street Blues”?",
+  "response": [
+    "doc_5604.txt",
+    "doc_5597.txt",
+    "doc_5596.txt",
+    "doc_5595.txt",
+    "doc_5603.txt"
+  ]
+}

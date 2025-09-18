@@ -1,0 +1,10 @@
+{
+  "query": "Why did US negotiators oppose specific targets during the international climate negotiations?",
+  "response": [
+    "doc_15879.txt",
+    "doc_19905.txt",
+    "doc_5985.txt",
+    "doc_5986.txt",
+    "doc_23430.txt"
+  ]
+}

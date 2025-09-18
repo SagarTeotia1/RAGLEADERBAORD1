@@ -1,0 +1,10 @@
+{
+  "query": "In the Times of Israel article, what was the Israeli Prime Minister Benjamin Netanyahu discussing during a special Knesset debate?",
+  "response": [
+    "doc_3389.txt",
+    "doc_5822.txt",
+    "doc_22333.txt",
+    "doc_3594.txt",
+    "doc_4825.txt"
+  ]
+}

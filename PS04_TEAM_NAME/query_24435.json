@@ -1,0 +1,10 @@
+{
+  "query": "What rumor did Basilio advise Bartolo to spread about his rival?",
+  "response": [
+    "doc_7941.txt",
+    "doc_7942.txt",
+    "doc_7943.txt",
+    "doc_7944.txt",
+    "doc_14184.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what promise did the Lord make to Abraham?",
+  "response": [
+    "doc_8103.txt",
+    "doc_8096.txt",
+    "doc_8099.txt",
+    "doc_8108.txt",
+    "doc_8109.txt"
+  ]
+}

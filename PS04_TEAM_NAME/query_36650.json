@@ -1,0 +1,10 @@
+{
+  "query": "Which city is Summit Avenue described as the “best preserved example of the Victorian monumental residential boulevard”?",
+  "response": [
+    "doc_21402.txt",
+    "doc_6888.txt",
+    "doc_10088.txt",
+    "doc_21401.txt",
+    "doc_22827.txt"
+  ]
+}

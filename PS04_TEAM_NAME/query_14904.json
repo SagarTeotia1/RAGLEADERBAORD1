@@ -1,0 +1,10 @@
+{
+  "query": "What is Vienna known as, besides being a city trip destination?",
+  "response": [
+    "doc_8638.txt",
+    "doc_8651.txt",
+    "doc_8645.txt",
+    "doc_8646.txt",
+    "doc_8650.txt"
+  ]
+}

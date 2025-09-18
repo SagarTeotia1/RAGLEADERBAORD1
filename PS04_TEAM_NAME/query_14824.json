@@ -1,0 +1,10 @@
+{
+  "query": "What is the Latin word for chalk, and what period is named after it?",
+  "response": [
+    "doc_8606.txt",
+    "doc_8611.txt",
+    "doc_8609.txt",
+    "doc_8608.txt",
+    "doc_8607.txt"
+  ]
+}

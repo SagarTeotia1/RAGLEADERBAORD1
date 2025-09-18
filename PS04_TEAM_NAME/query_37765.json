@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did the Nazis make Jewish people wear?",
+  "response": [
+    "doc_21616.txt",
+    "doc_1082.txt",
+    "doc_1085.txt",
+    "doc_1072.txt",
+    "doc_1073.txt"
+  ]
+}

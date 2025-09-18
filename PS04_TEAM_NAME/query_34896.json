@@ -1,0 +1,10 @@
+{
+  "query": "Were many judges in Slovenia appointed under the Communist era?",
+  "response": [
+    "doc_20343.txt",
+    "doc_187.txt",
+    "doc_16104.txt",
+    "doc_18290.txt",
+    "doc_3585.txt"
+  ]
+}

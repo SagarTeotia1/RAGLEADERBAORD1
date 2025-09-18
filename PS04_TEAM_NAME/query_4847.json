@@ -1,0 +1,10 @@
+{
+  "query": "What is the EU’s stance regarding anti-terrorist measures?",
+  "response": [
+    "doc_15132.txt",
+    "doc_22582.txt",
+    "doc_15133.txt",
+    "doc_22581.txt",
+    "doc_5636.txt"
+  ]
+}

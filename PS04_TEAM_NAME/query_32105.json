@@ -1,0 +1,10 @@
+{
+  "query": "Which Japanese anime series served as the basis for the Seibu Lions’ logo and mascot between 1978 and 2008?",
+  "response": [
+    "doc_18715.txt",
+    "doc_18714.txt",
+    "doc_11777.txt",
+    "doc_12054.txt",
+    "doc_2926.txt"
+  ]
+}

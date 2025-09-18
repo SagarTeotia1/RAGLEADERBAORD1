@@ -1,0 +1,10 @@
+{
+  "query": "What denominations of coins were used in France?",
+  "response": [
+    "doc_23004.txt",
+    "doc_2917.txt",
+    "doc_10146.txt",
+    "doc_10151.txt",
+    "doc_10145.txt"
+  ]
+}

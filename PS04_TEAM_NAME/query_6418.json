@@ -1,0 +1,10 @@
+{
+  "query": "According to the encyclopedia entry, in what city does someone who enjoys Stephen King’s work live?",
+  "response": [
+    "doc_3716.txt",
+    "doc_3719.txt",
+    "doc_3711.txt",
+    "doc_3710.txt",
+    "doc_3925.txt"
+  ]
+}

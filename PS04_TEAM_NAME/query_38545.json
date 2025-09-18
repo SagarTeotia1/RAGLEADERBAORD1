@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, where does Prince Adam reside?",
+  "response": [
+    "doc_22598.txt",
+    "doc_22597.txt",
+    "doc_22596.txt",
+    "doc_22594.txt",
+    "doc_22595.txt"
+  ]
+}

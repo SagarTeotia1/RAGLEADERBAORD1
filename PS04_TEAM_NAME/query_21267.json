@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, what is the approximate temperature of the iron in Earth’s inner core?",
+  "response": [
+    "doc_12283.txt",
+    "doc_12274.txt",
+    "doc_12282.txt",
+    "doc_12280.txt",
+    "doc_12273.txt"
+  ]
+}

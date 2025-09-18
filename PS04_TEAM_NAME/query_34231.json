@@ -1,0 +1,10 @@
+{
+  "query": "What specific concern does the passage express regarding Congress’s intention to authorize parallel imports of medicines?",
+  "response": [
+    "doc_23044.txt",
+    "doc_12941.txt",
+    "doc_15033.txt",
+    "doc_22671.txt",
+    "doc_19745.txt"
+  ]
+}

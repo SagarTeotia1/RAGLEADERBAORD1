@@ -1,0 +1,10 @@
+{
+  "query": "Which countries, alongside Egypt, were jointly involved in a statement regarding developments in Libya in August 2014?",
+  "response": [
+    "doc_5454.txt",
+    "doc_22688.txt",
+    "doc_22695.txt",
+    "doc_22691.txt",
+    "doc_22689.txt"
+  ]
+}

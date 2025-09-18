@@ -1,0 +1,10 @@
+{
+  "query": "What angered fans about Madonna’s concert?",
+  "response": [
+    "doc_8415.txt",
+    "doc_12025.txt",
+    "doc_21306.txt",
+    "doc_12024.txt",
+    "doc_21307.txt"
+  ]
+}

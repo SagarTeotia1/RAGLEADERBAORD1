@@ -1,0 +1,10 @@
+{
+  "query": "Where and when was the Caesar salad originally invented?",
+  "response": [
+    "doc_9720.txt",
+    "doc_9712.txt",
+    "doc_9713.txt",
+    "doc_9717.txt",
+    "doc_9714.txt"
+  ]
+}

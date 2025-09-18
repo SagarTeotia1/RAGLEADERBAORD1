@@ -1,0 +1,10 @@
+{
+  "query": "What type of infringements does the regulation aim to address within the EU?",
+  "response": [
+    "doc_16441.txt",
+    "doc_3005.txt",
+    "doc_2829.txt",
+    "doc_3009.txt",
+    "doc_3012.txt"
+  ]
+}

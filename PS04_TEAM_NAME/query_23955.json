@@ -1,0 +1,10 @@
+{
+  "query": "Which sectors experienced redundancies in Austria, and how many employees were affected?",
+  "response": [
+    "doc_6293.txt",
+    "doc_13897.txt",
+    "doc_9963.txt",
+    "doc_2718.txt",
+    "doc_390.txt"
+  ]
+}

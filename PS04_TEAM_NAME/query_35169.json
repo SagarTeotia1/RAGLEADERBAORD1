@@ -1,0 +1,10 @@
+{
+  "query": "Name three abbreviations used for political groups within the European Parliament.",
+  "response": [
+    "doc_20513.txt",
+    "doc_17270.txt",
+    "doc_23708.txt",
+    "doc_1026.txt",
+    "doc_11962.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was elected as president of the Second Republic in 1848?",
+  "response": [
+    "doc_10148.txt",
+    "doc_10143.txt",
+    "doc_10151.txt",
+    "doc_10141.txt",
+    "doc_10142.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Michael Richards appear with his “Seinfeld” castmates on a new series?",
+  "response": [
+    "doc_4460.txt",
+    "doc_4469.txt",
+    "doc_4468.txt",
+    "doc_4459.txt",
+    "doc_4470.txt"
+  ]
+}

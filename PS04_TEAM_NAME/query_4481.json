@@ -1,0 +1,10 @@
+{
+  "query": "Can you name an element that was discovered by Pierre and Marie Curie?",
+  "response": [
+    "doc_2608.txt",
+    "doc_2612.txt",
+    "doc_2613.txt",
+    "doc_2611.txt",
+    "doc_2607.txt"
+  ]
+}

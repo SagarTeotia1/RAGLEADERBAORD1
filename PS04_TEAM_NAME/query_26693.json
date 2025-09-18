@@ -1,0 +1,10 @@
+{
+  "query": "What country’s ice hockey team won the gold medal at the 1994 Winter Olympics, and what was the significance of that victory?",
+  "response": [
+    "doc_15514.txt",
+    "doc_15513.txt",
+    "doc_11351.txt",
+    "doc_15516.txt",
+    "doc_15515.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, what is a key characteristic attributed to Ma Joad?",
+  "response": [
+    "doc_20572.txt",
+    "doc_20577.txt",
+    "doc_20573.txt",
+    "doc_20579.txt",
+    "doc_20571.txt"
+  ]
+}

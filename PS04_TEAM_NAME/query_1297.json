@@ -1,0 +1,10 @@
+{
+  "query": "Which movie featured Terry Moore in a leading role?",
+  "response": [
+    "doc_13940.txt",
+    "doc_15854.txt",
+    "doc_23562.txt",
+    "doc_9708.txt",
+    "doc_3777.txt"
+  ]
+}

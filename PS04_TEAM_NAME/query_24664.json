@@ -1,0 +1,10 @@
+{
+  "query": "According to Mr. Oettinger, what is the EU’s role in relation to nuclear energy’s role in different countries’ energy mixes?",
+  "response": [
+    "doc_14332.txt",
+    "doc_16104.txt",
+    "doc_15006.txt",
+    "doc_24178.txt",
+    "doc_24179.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is Timothy the object of?",
+  "response": [
+    "doc_157.txt",
+    "doc_7702.txt",
+    "doc_7533.txt",
+    "doc_7532.txt",
+    "doc_156.txt"
+  ]
+}

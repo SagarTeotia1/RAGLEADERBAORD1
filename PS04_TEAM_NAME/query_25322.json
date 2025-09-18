@@ -1,0 +1,10 @@
+{
+  "query": "What action is the resolution confident Ukrainian authorities will take?",
+  "response": [
+    "doc_3599.txt",
+    "doc_14691.txt",
+    "doc_3600.txt",
+    "doc_16794.txt",
+    "doc_14690.txt"
+  ]
+}

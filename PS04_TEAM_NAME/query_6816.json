@@ -1,0 +1,10 @@
+{
+  "query": "Where was JazzXpress’s album *Dexternity* featured on television?",
+  "response": [
+    "doc_3738.txt",
+    "doc_12928.txt",
+    "doc_5204.txt",
+    "doc_5206.txt",
+    "doc_15907.txt"
+  ]
+}

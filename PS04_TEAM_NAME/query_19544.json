@@ -1,0 +1,10 @@
+{
+  "query": "What is Lydia Bennet devoted to in her life, as described in the text?",
+  "response": [
+    "doc_11300.txt",
+    "doc_11301.txt",
+    "doc_11296.txt",
+    "doc_11295.txt",
+    "doc_11297.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which band’s singer watched a busker perform for an hour in Montreal?",
+  "response": [
+    "doc_24150.txt",
+    "doc_16526.txt",
+    "doc_24149.txt",
+    "doc_5126.txt",
+    "doc_24153.txt"
+  ]
+}

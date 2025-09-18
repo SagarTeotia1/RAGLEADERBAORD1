@@ -1,0 +1,10 @@
+{
+  "query": "Which institution is responsible for determining the allocation of seats in the Chamber?",
+  "response": [
+    "doc_13190.txt",
+    "doc_13193.txt",
+    "doc_13239.txt",
+    "doc_13310.txt",
+    "doc_13188.txt"
+  ]
+}

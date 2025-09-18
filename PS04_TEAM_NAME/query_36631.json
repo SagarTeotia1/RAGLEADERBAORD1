@@ -1,0 +1,10 @@
+{
+  "query": "Which film, directed by Frank Capra, was a follow-up to the success of *It Happened One Night*?",
+  "response": [
+    "doc_21386.txt",
+    "doc_21394.txt",
+    "doc_21387.txt",
+    "doc_21385.txt",
+    "doc_21388.txt"
+  ]
+}

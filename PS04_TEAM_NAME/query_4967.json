@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is one shared goal between some British Muslims and those associated with terrorism?",
+  "response": [
+    "doc_2900.txt",
+    "doc_11987.txt",
+    "doc_19606.txt",
+    "doc_9774.txt",
+    "doc_5934.txt"
+  ]
+}

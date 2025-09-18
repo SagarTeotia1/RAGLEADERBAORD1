@@ -1,0 +1,10 @@
+{
+  "query": "What biblical passage is referenced alongside the picture Turner exhibited in 1832?",
+  "response": [
+    "doc_16318.txt",
+    "doc_20645.txt",
+    "doc_21768.txt",
+    "doc_10206.txt",
+    "doc_21761.txt"
+  ]
+}

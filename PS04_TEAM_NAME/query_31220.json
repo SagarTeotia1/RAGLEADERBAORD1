@@ -1,0 +1,10 @@
+{
+  "query": "What was Icarus’s father’s profession?",
+  "response": [
+    "doc_18200.txt",
+    "doc_18204.txt",
+    "doc_18209.txt",
+    "doc_18195.txt",
+    "doc_18205.txt"
+  ]
+}

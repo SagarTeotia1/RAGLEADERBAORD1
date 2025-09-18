@@ -1,0 +1,10 @@
+{
+  "query": "According to Article 37 of the Euratom Treaty, what can the Commission examine regarding radioactive waste disposal agreements?",
+  "response": [
+    "doc_13386.txt",
+    "doc_14513.txt",
+    "doc_19288.txt",
+    "doc_11885.txt",
+    "doc_9668.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the Smithsonian article, who was initially considered the discoverer of the North Pole?",
+  "response": [
+    "doc_23971.txt",
+    "doc_23970.txt",
+    "doc_6500.txt",
+    "doc_6501.txt",
+    "doc_6504.txt"
+  ]
+}

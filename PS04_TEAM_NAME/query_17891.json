@@ -1,0 +1,10 @@
+{
+  "query": "When did Gordon die?",
+  "response": [
+    "doc_10352.txt",
+    "doc_10351.txt",
+    "doc_10349.txt",
+    "doc_10363.txt",
+    "doc_10350.txt"
+  ]
+}

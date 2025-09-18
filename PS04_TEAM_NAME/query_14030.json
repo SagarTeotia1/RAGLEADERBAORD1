@@ -1,0 +1,10 @@
+{
+  "query": "What specific regulations are being amended by Amendment 38?",
+  "response": [
+    "doc_20758.txt",
+    "doc_20831.txt",
+    "doc_20830.txt",
+    "doc_20791.txt",
+    "doc_12495.txt"
+  ]
+}

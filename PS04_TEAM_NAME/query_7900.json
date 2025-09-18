@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of Stephanie Smith’s MFA?",
+  "response": [
+    "doc_4589.txt",
+    "doc_5773.txt",
+    "doc_19911.txt",
+    "doc_19909.txt",
+    "doc_19913.txt"
+  ]
+}

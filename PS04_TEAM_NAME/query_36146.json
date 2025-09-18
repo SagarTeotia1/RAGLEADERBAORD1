@@ -1,0 +1,10 @@
+{
+  "query": "When and where did “The Golden Mickeys” first debut?",
+  "response": [
+    "doc_17197.txt",
+    "doc_17196.txt",
+    "doc_17199.txt",
+    "doc_17202.txt",
+    "doc_17203.txt"
+  ]
+}

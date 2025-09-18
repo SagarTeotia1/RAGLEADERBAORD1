@@ -1,0 +1,10 @@
+{
+  "query": "What award did Studs Terkel receive in 1985, and for what work was it awarded?",
+  "response": [
+    "doc_12821.txt",
+    "doc_12814.txt",
+    "doc_12823.txt",
+    "doc_5774.txt",
+    "doc_5765.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the initial purpose of the “Fight Quest” television show?",
+  "response": [
+    "doc_15403.txt",
+    "doc_4027.txt",
+    "doc_10539.txt",
+    "doc_18646.txt",
+    "doc_12028.txt"
+  ]
+}

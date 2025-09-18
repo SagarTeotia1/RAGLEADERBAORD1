@@ -1,0 +1,10 @@
+{
+  "query": "What role did Logan Lerman play in the fantasy-adventure film “Percy Jackson”?",
+  "response": [
+    "doc_24189.txt",
+    "doc_24188.txt",
+    "doc_5239.txt",
+    "doc_5238.txt",
+    "doc_24187.txt"
+  ]
+}

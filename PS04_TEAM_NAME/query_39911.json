@@ -1,0 +1,10 @@
+{
+  "query": "What led to the filling in of most of the canals in Venice?",
+  "response": [
+    "doc_20236.txt",
+    "doc_20240.txt",
+    "doc_20243.txt",
+    "doc_23365.txt",
+    "doc_20235.txt"
+  ]
+}

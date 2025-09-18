@@ -1,0 +1,10 @@
+{
+  "query": "How many Member States insisted on using an identification number, and which country among them was the United Kingdom?",
+  "response": [
+    "doc_14850.txt",
+    "doc_3317.txt",
+    "doc_21969.txt",
+    "doc_7909.txt",
+    "doc_21725.txt"
+  ]
+}

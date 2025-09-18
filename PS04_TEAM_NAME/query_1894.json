@@ -1,0 +1,10 @@
+{
+  "query": "What was the cause of Janis Joplin’s death?",
+  "response": [
+    "doc_8019.txt",
+    "doc_8012.txt",
+    "doc_1128.txt",
+    "doc_8022.txt",
+    "doc_8011.txt"
+  ]
+}

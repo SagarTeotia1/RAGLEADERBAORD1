@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate distance between Philadelphia, Pennsylvania and Syracuse, New York?",
+  "response": [
+    "doc_2714.txt",
+    "doc_22431.txt",
+    "doc_2711.txt",
+    "doc_2710.txt",
+    "doc_2708.txt"
+  ]
+}

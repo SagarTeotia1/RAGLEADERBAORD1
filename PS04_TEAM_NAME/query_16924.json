@@ -1,0 +1,10 @@
+{
+  "query": "What musical elements were present in the work of the Velvet Underground?",
+  "response": [
+    "doc_2792.txt",
+    "doc_2785.txt",
+    "doc_10107.txt",
+    "doc_21659.txt",
+    "doc_10098.txt"
+  ]
+}

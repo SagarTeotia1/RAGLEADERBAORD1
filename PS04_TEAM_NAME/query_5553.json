@@ -1,0 +1,10 @@
+{
+  "query": "By what date is the Commission required to submit a new report regarding pig welfare improvements?",
+  "response": [
+    "doc_16157.txt",
+    "doc_3235.txt",
+    "doc_8717.txt",
+    "doc_3242.txt",
+    "doc_3241.txt"
+  ]
+}

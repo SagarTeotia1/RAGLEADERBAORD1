@@ -1,0 +1,10 @@
+{
+  "query": "What company was Richard Scrushy associated with?",
+  "response": [
+    "doc_18.txt",
+    "doc_1932.txt",
+    "doc_17.txt",
+    "doc_21496.txt",
+    "doc_8985.txt"
+  ]
+}

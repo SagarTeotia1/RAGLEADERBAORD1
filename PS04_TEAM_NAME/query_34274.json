@@ -1,0 +1,10 @@
+{
+  "query": "What is the typical rainfall range for the Neem tree, as described in one of the linked articles?",
+  "response": [
+    "doc_19929.txt",
+    "doc_19930.txt",
+    "doc_18705.txt",
+    "doc_23337.txt",
+    "doc_13574.txt"
+  ]
+}

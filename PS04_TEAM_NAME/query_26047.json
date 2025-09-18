@@ -1,0 +1,10 @@
+{
+  "query": "What specific action did President Kharzai take regarding elections in Afghanistan?",
+  "response": [
+    "doc_3082.txt",
+    "doc_3083.txt",
+    "doc_3081.txt",
+    "doc_21155.txt",
+    "doc_18533.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what kennel clubs have recognized the English Fox and Coonhound?",
+  "response": [
+    "doc_21153.txt",
+    "doc_21851.txt",
+    "doc_21850.txt",
+    "doc_17015.txt",
+    "doc_17016.txt"
+  ]
+}

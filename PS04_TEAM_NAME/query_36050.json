@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s current stance on financing of ports?",
+  "response": [
+    "doc_21030.txt",
+    "doc_12881.txt",
+    "doc_19656.txt",
+    "doc_5621.txt",
+    "doc_14769.txt"
+  ]
+}

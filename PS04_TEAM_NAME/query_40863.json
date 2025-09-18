@@ -1,0 +1,10 @@
+{
+  "query": "What does the passage state is the purpose of governments, as outlined in the Declaration of Independence?",
+  "response": [
+    "doc_23879.txt",
+    "doc_23880.txt",
+    "doc_23873.txt",
+    "doc_23883.txt",
+    "doc_23881.txt"
+  ]
+}

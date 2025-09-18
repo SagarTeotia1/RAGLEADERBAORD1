@@ -1,0 +1,10 @@
+{
+  "query": "When did Pete Rose publish his autobiography, “My Prison Without Bars”?",
+  "response": [
+    "doc_10955.txt",
+    "doc_10954.txt",
+    "doc_10956.txt",
+    "doc_10965.txt",
+    "doc_10960.txt"
+  ]
+}

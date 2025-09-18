@@ -1,0 +1,10 @@
+{
+  "query": "What political parties was John Quincy Adams a member of?",
+  "response": [
+    "doc_4523.txt",
+    "doc_53.txt",
+    "doc_2777.txt",
+    "doc_2769.txt",
+    "doc_2764.txt"
+  ]
+}

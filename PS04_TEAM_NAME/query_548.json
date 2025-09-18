@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the opera by Pietro Mascagni mentioned in the passage?",
+  "response": [
+    "doc_322.txt",
+    "doc_330.txt",
+    "doc_326.txt",
+    "doc_331.txt",
+    "doc_327.txt"
+  ]
+}

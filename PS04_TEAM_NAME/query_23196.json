@@ -1,0 +1,10 @@
+{
+  "query": "What is the history of the Vietnamese Marine Corps?",
+  "response": [
+    "doc_13505.txt",
+    "doc_6483.txt",
+    "doc_13430.txt",
+    "doc_13491.txt",
+    "doc_13494.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of musical collection was Robert Grimes known to have?",
+  "response": [
+    "doc_16866.txt",
+    "doc_7553.txt",
+    "doc_8592.txt",
+    "doc_3847.txt",
+    "doc_21963.txt"
+  ]
+}

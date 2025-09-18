@@ -1,0 +1,10 @@
+{
+  "query": "From what language is Hindi ultimately derived, according to one of the linked sources?",
+  "response": [
+    "doc_23848.txt",
+    "doc_23859.txt",
+    "doc_23854.txt",
+    "doc_23850.txt",
+    "doc_23856.txt"
+  ]
+}

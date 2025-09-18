@@ -1,0 +1,10 @@
+{
+  "query": "What is the role of the Conference of Presidents when the President intends to deviate from a committee’s recommendation?",
+  "response": [
+    "doc_13266.txt",
+    "doc_13387.txt",
+    "doc_13189.txt",
+    "doc_13281.txt",
+    "doc_13202.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Betty Edwards’ book, *Drawing on the Right Side of the Brain*, published?",
+  "response": [
+    "doc_7044.txt",
+    "doc_7045.txt",
+    "doc_7048.txt",
+    "doc_7042.txt",
+    "doc_7049.txt"
+  ]
+}

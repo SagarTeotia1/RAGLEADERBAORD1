@@ -1,0 +1,10 @@
+{
+  "query": "What action did Alliance members take to address their political concerns?",
+  "response": [
+    "doc_20034.txt",
+    "doc_14844.txt",
+    "doc_17346.txt",
+    "doc_5933.txt",
+    "doc_947.txt"
+  ]
+}

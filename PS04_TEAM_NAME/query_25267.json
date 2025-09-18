@@ -1,0 +1,10 @@
+{
+  "query": "What organizations are mentioned in the provided text, such as the “European Museum of the Year Award” or the “Open Society of Authors”?",
+  "response": [
+    "doc_20386.txt",
+    "doc_20392.txt",
+    "doc_20395.txt",
+    "doc_20387.txt",
+    "doc_20381.txt"
+  ]
+}

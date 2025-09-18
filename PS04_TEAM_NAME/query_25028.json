@@ -1,0 +1,10 @@
+{
+  "query": "What was the basis for the screenplay of the film “Carol”?",
+  "response": [
+    "doc_14549.txt",
+    "doc_14548.txt",
+    "doc_14547.txt",
+    "doc_14546.txt",
+    "doc_11433.txt"
+  ]
+}

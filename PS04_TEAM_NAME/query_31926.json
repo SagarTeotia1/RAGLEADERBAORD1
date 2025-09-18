@@ -1,0 +1,10 @@
+{
+  "query": "What record label did Dr. Dre sign Eminem to after producing “Slim Shady EP”?",
+  "response": [
+    "doc_18603.txt",
+    "doc_18602.txt",
+    "doc_21407.txt",
+    "doc_21404.txt",
+    "doc_18601.txt"
+  ]
+}

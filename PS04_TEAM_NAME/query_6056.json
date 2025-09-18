@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the book “Muhammad Ali: His Life and Times” published?",
+  "response": [
+    "doc_22047.txt",
+    "doc_22046.txt",
+    "doc_22052.txt",
+    "doc_22045.txt",
+    "doc_7234.txt"
+  ]
+}

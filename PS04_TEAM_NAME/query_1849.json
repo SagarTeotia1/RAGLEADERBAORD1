@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how many times more coverage did the Nets give to the “Bridgegate” story compared to the IRS scandal in a single day?",
+  "response": [
+    "doc_18554.txt",
+    "doc_10002.txt",
+    "doc_23495.txt",
+    "doc_20202.txt",
+    "doc_23501.txt"
+  ]
+}

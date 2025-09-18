@@ -1,0 +1,10 @@
+{
+  "query": "What is the Chill Grill raising money for?",
+  "response": [
+    "doc_3361.txt",
+    "doc_3359.txt",
+    "doc_12185.txt",
+    "doc_3342.txt",
+    "doc_3350.txt"
+  ]
+}

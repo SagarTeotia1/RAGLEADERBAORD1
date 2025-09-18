@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided records, in what year did Nebraska play Florida in the Fiesta Bowl?",
+  "response": [
+    "doc_24242.txt",
+    "doc_24232.txt",
+    "doc_15564.txt",
+    "doc_24240.txt",
+    "doc_24250.txt"
+  ]
+}

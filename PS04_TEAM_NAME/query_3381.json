@@ -1,0 +1,10 @@
+{
+  "query": "In what conference did all of these Oklahoma State Cowboys football teams compete?",
+  "response": [
+    "doc_11116.txt",
+    "doc_2011.txt",
+    "doc_19125.txt",
+    "doc_24240.txt",
+    "doc_2010.txt"
+  ]
+}

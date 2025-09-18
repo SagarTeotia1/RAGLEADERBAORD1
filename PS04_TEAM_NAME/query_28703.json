@@ -1,0 +1,10 @@
+{
+  "query": "Where is SeaWorld Orlando located, and what is its role as part of a larger entertainment complex?",
+  "response": [
+    "doc_16726.txt",
+    "doc_16724.txt",
+    "doc_23217.txt",
+    "doc_16725.txt",
+    "doc_17218.txt"
+  ]
+}

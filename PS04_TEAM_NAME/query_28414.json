@@ -1,0 +1,10 @@
+{
+  "query": "What kind of music is playing at Oakland Cemetery?",
+  "response": [
+    "doc_16539.txt",
+    "doc_7853.txt",
+    "doc_16527.txt",
+    "doc_10197.txt",
+    "doc_13805.txt"
+  ]
+}

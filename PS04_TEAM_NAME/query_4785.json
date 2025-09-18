@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the first election featuring the Republican party?",
+  "response": [
+    "doc_2776.txt",
+    "doc_2777.txt",
+    "doc_16812.txt",
+    "doc_16809.txt",
+    "doc_2762.txt"
+  ]
+}

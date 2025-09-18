@@ -1,0 +1,10 @@
+{
+  "query": "Which band did Shaun Morgan previously play rhythm guitar for, before joining Seether?",
+  "response": [
+    "doc_5819.txt",
+    "doc_5820.txt",
+    "doc_5818.txt",
+    "doc_12716.txt",
+    "doc_11139.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which American luxury fragrance brand is associated with the “Norell” design team?",
+  "response": [
+    "doc_23937.txt",
+    "doc_23939.txt",
+    "doc_6731.txt",
+    "doc_23940.txt",
+    "doc_21854.txt"
+  ]
+}

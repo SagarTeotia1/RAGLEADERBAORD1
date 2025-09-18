@@ -1,0 +1,10 @@
+{
+  "query": "Which television show did Graham Norton and Mel Giedroyc present, and for how many years did they work on it?",
+  "response": [
+    "doc_19012.txt",
+    "doc_12267.txt",
+    "doc_10362.txt",
+    "doc_11325.txt",
+    "doc_3738.txt"
+  ]
+}

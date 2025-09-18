@@ -1,0 +1,10 @@
+{
+  "query": "According to Article 20 TFEU, what two types of elections grant European citizens the right to vote and stand as a candidate?",
+  "response": [
+    "doc_356.txt",
+    "doc_22884.txt",
+    "doc_18264.txt",
+    "doc_2029.txt",
+    "doc_3746.txt"
+  ]
+}

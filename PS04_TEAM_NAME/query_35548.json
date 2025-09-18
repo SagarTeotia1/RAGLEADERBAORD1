@@ -1,0 +1,10 @@
+{
+  "query": "During which period did offices move from downtown Richmond to Chesterfield, Virginia?",
+  "response": [
+    "doc_20719.txt",
+    "doc_20722.txt",
+    "doc_20728.txt",
+    "doc_20729.txt",
+    "doc_20721.txt"
+  ]
+}

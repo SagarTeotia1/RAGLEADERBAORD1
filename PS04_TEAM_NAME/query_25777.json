@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what characteristic does Ged possess in *A Wizard of Earthsea*?",
+  "response": [
+    "doc_14976.txt",
+    "doc_14977.txt",
+    "doc_14978.txt",
+    "doc_14980.txt",
+    "doc_14989.txt"
+  ]
+}

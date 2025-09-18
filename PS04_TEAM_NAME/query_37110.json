@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary occupation of the Boers, as described in the text?",
+  "response": [
+    "doc_21713.txt",
+    "doc_21719.txt",
+    "doc_21718.txt",
+    "doc_21715.txt",
+    "doc_21720.txt"
+  ]
+}

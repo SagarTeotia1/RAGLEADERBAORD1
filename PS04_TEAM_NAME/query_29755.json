@@ -1,0 +1,10 @@
+{
+  "query": "When did Monroe become Governor of Virginia?",
+  "response": [
+    "doc_17284.txt",
+    "doc_45.txt",
+    "doc_17283.txt",
+    "doc_10064.txt",
+    "doc_10067.txt"
+  ]
+}

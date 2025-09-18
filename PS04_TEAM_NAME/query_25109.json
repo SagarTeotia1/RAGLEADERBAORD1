@@ -1,0 +1,10 @@
+{
+  "query": "Which actor starred as “Painless Potter” in “The Paleface”?",
+  "response": [
+    "doc_18823.txt",
+    "doc_18825.txt",
+    "doc_10352.txt",
+    "doc_18829.txt",
+    "doc_18824.txt"
+  ]
+}

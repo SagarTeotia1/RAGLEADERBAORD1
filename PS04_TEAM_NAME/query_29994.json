@@ -1,0 +1,10 @@
+{
+  "query": "What types of food are mentioned in the Flickr photos (e.g., nuts, scones)?",
+  "response": [
+    "doc_17430.txt",
+    "doc_23461.txt",
+    "doc_23462.txt",
+    "doc_23446.txt",
+    "doc_23445.txt"
+  ]
+}

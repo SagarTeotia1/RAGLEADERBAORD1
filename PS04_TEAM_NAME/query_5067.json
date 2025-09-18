@@ -1,0 +1,10 @@
+{
+  "query": "How much income did Mohamed Saad earn from the movie?",
+  "response": [
+    "doc_8410.txt",
+    "doc_8415.txt",
+    "doc_8418.txt",
+    "doc_8414.txt",
+    "doc_8419.txt"
+  ]
+}

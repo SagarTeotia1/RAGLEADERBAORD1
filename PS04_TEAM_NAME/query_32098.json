@@ -1,0 +1,10 @@
+{
+  "query": "What is the price difference between the Tarifa-Tanger ferry crossing and the Ostend-Dover ferry crossing?",
+  "response": [
+    "doc_18712.txt",
+    "doc_5725.txt",
+    "doc_7963.txt",
+    "doc_5541.txt",
+    "doc_14096.txt"
+  ]
+}

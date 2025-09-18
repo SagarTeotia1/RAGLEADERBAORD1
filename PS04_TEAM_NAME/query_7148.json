@@ -1,0 +1,10 @@
+{
+  "query": "What type of fruit is described as being “wrestle” flavored, originating from Washington?",
+  "response": [
+    "doc_4105.txt",
+    "doc_4123.txt",
+    "doc_18186.txt",
+    "doc_18187.txt",
+    "doc_4107.txt"
+  ]
+}

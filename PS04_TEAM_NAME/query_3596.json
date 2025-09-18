@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the name of the project featured in the History Channel’s “Modern Marvels”?",
+  "response": [
+    "doc_2116.txt",
+    "doc_2124.txt",
+    "doc_2115.txt",
+    "doc_2117.txt",
+    "doc_2121.txt"
+  ]
+}

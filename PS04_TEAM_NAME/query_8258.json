@@ -1,0 +1,10 @@
+{
+  "query": "In 2015, what political outcomes were linked to Labour’s relationship with the Westminster Parliament, according to one of the URLs?",
+  "response": [
+    "doc_4784.txt",
+    "doc_4775.txt",
+    "doc_4772.txt",
+    "doc_4774.txt",
+    "doc_4768.txt"
+  ]
+}

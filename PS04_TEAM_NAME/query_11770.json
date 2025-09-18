@@ -1,0 +1,10 @@
+{
+  "query": "What is the size of the bathrooms at Marigny Manor House?",
+  "response": [
+    "doc_6849.txt",
+    "doc_8247.txt",
+    "doc_6853.txt",
+    "doc_574.txt",
+    "doc_5464.txt"
+  ]
+}

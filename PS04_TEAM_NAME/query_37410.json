@@ -1,0 +1,10 @@
+{
+  "query": "When did Bronson’s New Marine Band perform at the Academy of Music?",
+  "response": [
+    "doc_21909.txt",
+    "doc_21908.txt",
+    "doc_21906.txt",
+    "doc_21913.txt",
+    "doc_21912.txt"
+  ]
+}

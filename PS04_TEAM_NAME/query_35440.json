@@ -1,0 +1,10 @@
+{
+  "query": "What was the cost of unloading the hazardous chemical waste in Abidjan compared to Amsterdam?",
+  "response": [
+    "doc_20648.txt",
+    "doc_19591.txt",
+    "doc_6595.txt",
+    "doc_12225.txt",
+    "doc_16821.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the population in Bozeman is Hispanic?",
+  "response": [
+    "doc_20227.txt",
+    "doc_18142.txt",
+    "doc_8777.txt",
+    "doc_18133.txt",
+    "doc_21183.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did John Philip Sousa’s last performance with the Marine Band occur?",
+  "response": [
+    "doc_21906.txt",
+    "doc_21907.txt",
+    "doc_21912.txt",
+    "doc_21908.txt",
+    "doc_21910.txt"
+  ]
+}

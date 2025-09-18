@@ -1,0 +1,10 @@
+{
+  "query": "When was Ahmed Ezz arrested, and what were the initial allegations against him?",
+  "response": [
+    "doc_22239.txt",
+    "doc_15469.txt",
+    "doc_4720.txt",
+    "doc_11988.txt",
+    "doc_4717.txt"
+  ]
+}

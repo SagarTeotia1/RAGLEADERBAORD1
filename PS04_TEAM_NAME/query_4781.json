@@ -1,0 +1,10 @@
+{
+  "query": "Which political party experienced a decline in following after the 1860 presidential election, particularly in Philadelphia and Lancaster?",
+  "response": [
+    "doc_2774.txt",
+    "doc_2762.txt",
+    "doc_2778.txt",
+    "doc_2777.txt",
+    "doc_16809.txt"
+  ]
+}

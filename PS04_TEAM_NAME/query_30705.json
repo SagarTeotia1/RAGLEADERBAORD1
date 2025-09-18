@@ -1,0 +1,10 @@
+{
+  "query": "What is considered the “iconic” feature of the Holmenkollen ski jump?",
+  "response": [
+    "doc_17852.txt",
+    "doc_17855.txt",
+    "doc_17854.txt",
+    "doc_17856.txt",
+    "doc_17858.txt"
+  ]
+}

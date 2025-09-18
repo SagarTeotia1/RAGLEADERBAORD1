@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of silver must be present in an article marked “sterling” in America?",
+  "response": [
+    "doc_24225.txt",
+    "doc_15866.txt",
+    "doc_24223.txt",
+    "doc_24210.txt",
+    "doc_24218.txt"
+  ]
+}

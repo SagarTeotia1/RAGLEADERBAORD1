@@ -1,0 +1,10 @@
+{
+  "query": "What type of book was “Jurassic Park” re-published as in 1997?",
+  "response": [
+    "doc_12870.txt",
+    "doc_12876.txt",
+    "doc_12878.txt",
+    "doc_12871.txt",
+    "doc_23740.txt"
+  ]
+}

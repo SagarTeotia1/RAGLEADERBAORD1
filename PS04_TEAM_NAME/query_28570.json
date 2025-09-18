@@ -1,0 +1,10 @@
+{
+  "query": "What was the first elected legislative body established in Virginia in 1619?",
+  "response": [
+    "doc_4214.txt",
+    "doc_17300.txt",
+    "doc_10067.txt",
+    "doc_17282.txt",
+    "doc_19852.txt"
+  ]
+}

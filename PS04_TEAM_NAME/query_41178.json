@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission required to do regarding a report on the Agreement’s application, as outlined in Amendment 3?",
+  "response": [
+    "doc_24110.txt",
+    "doc_20756.txt",
+    "doc_20780.txt",
+    "doc_20825.txt",
+    "doc_20765.txt"
+  ]
+}

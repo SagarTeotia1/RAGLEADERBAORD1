@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Allan Campbell in Hawaii, according to one of the linked documents?",
+  "response": [
+    "doc_6218.txt",
+    "doc_16040.txt",
+    "doc_6217.txt",
+    "doc_15693.txt",
+    "doc_23165.txt"
+  ]
+}

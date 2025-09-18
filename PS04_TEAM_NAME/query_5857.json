@@ -1,0 +1,10 @@
+{
+  "query": "What was Almaden Air Force Station initially designed to do?",
+  "response": [
+    "doc_3410.txt",
+    "doc_3409.txt",
+    "doc_3418.txt",
+    "doc_16691.txt",
+    "doc_16690.txt"
+  ]
+}

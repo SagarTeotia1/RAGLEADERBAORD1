@@ -1,0 +1,10 @@
+{
+  "query": "What is Robert Wagner’s marital status according to the passage?",
+  "response": [
+    "doc_20588.txt",
+    "doc_20587.txt",
+    "doc_20599.txt",
+    "doc_20591.txt",
+    "doc_20593.txt"
+  ]
+}

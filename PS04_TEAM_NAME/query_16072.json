@@ -1,0 +1,10 @@
+{
+  "query": "According to the texts, what was used to wipe Jesus’ face during his crucifixion?",
+  "response": [
+    "doc_9320.txt",
+    "doc_9314.txt",
+    "doc_9310.txt",
+    "doc_9305.txt",
+    "doc_9312.txt"
+  ]
+}

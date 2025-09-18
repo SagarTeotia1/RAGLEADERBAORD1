@@ -1,0 +1,10 @@
+{
+  "query": "What is the Prayer Tower’s design influenced by?",
+  "response": [
+    "doc_4615.txt",
+    "doc_4621.txt",
+    "doc_4609.txt",
+    "doc_23695.txt",
+    "doc_2539.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did Martin Luther write “A Mighty Fortress Is Our God”?",
+  "response": [
+    "doc_18408.txt",
+    "doc_18405.txt",
+    "doc_18414.txt",
+    "doc_18406.txt",
+    "doc_18403.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the original French film, *Pardon Mon Affaire*, released in North America?",
+  "response": [
+    "doc_9709.txt",
+    "doc_9708.txt",
+    "doc_9705.txt",
+    "doc_9711.txt",
+    "doc_9707.txt"
+  ]
+}

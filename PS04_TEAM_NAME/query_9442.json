@@ -1,0 +1,10 @@
+{
+  "query": "Which committee produced Report: Paolo Costa (A5-0070/2004)?",
+  "response": [
+    "doc_2635.txt",
+    "doc_319.txt",
+    "doc_16744.txt",
+    "doc_5281.txt",
+    "doc_5449.txt"
+  ]
+}

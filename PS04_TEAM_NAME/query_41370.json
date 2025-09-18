@@ -1,0 +1,10 @@
+{
+  "query": "How much did Nebraska spend in 1996 on its Soil and Water Conservation Program?",
+  "response": [
+    "doc_24250.txt",
+    "doc_24237.txt",
+    "doc_24238.txt",
+    "doc_14331.txt",
+    "doc_9288.txt"
+  ]
+}

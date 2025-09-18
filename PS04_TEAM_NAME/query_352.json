@@ -1,0 +1,10 @@
+{
+  "query": "Which general sent two corps across Antietam Creek near Sharpsburg?",
+  "response": [
+    "doc_197.txt",
+    "doc_206.txt",
+    "doc_190.txt",
+    "doc_195.txt",
+    "doc_192.txt"
+  ]
+}

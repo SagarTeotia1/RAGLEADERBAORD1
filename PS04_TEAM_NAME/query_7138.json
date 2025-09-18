@@ -1,0 +1,10 @@
+{
+  "query": "How did Oprah Winfrey view Kitty Kelley’s biography?",
+  "response": [
+    "doc_4099.txt",
+    "doc_22749.txt",
+    "doc_3042.txt",
+    "doc_17022.txt",
+    "doc_22745.txt"
+  ]
+}

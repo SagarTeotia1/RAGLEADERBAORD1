@@ -1,0 +1,10 @@
+{
+  "query": "Who played Punxsatawny Phil?",
+  "response": [
+    "doc_10362.txt",
+    "doc_5205.txt",
+    "doc_10357.txt",
+    "doc_5212.txt",
+    "doc_5208.txt"
+  ]
+}

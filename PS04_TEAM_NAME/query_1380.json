@@ -1,0 +1,10 @@
+{
+  "query": "What is the copyright year for Phyllis’ Giant Burgers?",
+  "response": [
+    "doc_778.txt",
+    "doc_777.txt",
+    "doc_3663.txt",
+    "doc_3664.txt",
+    "doc_3665.txt"
+  ]
+}

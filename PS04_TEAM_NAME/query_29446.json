@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the comic series featuring the parents of Poe Dameron, and when was it published?",
+  "response": [
+    "doc_17130.txt",
+    "doc_17129.txt",
+    "doc_21364.txt",
+    "doc_8458.txt",
+    "doc_21363.txt"
+  ]
+}

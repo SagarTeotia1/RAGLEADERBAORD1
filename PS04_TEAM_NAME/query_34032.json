@@ -1,0 +1,10 @@
+{
+  "query": "Which American Museum of Natural History figure is mentioned in the provided links?",
+  "response": [
+    "doc_13063.txt",
+    "doc_9941.txt",
+    "doc_6853.txt",
+    "doc_16915.txt",
+    "doc_16920.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject matter of Jean-François Millet’s painting “Les Glaneuses”?",
+  "response": [
+    "doc_4276.txt",
+    "doc_4281.txt",
+    "doc_4278.txt",
+    "doc_4284.txt",
+    "doc_4277.txt"
+  ]
+}

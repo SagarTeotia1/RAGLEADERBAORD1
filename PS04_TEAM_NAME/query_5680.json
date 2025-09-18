@@ -1,0 +1,10 @@
+{
+  "query": "How many consecutive NCAA Tournaments did South Carolina make from 1995 to 2011?",
+  "response": [
+    "doc_24252.txt",
+    "doc_20193.txt",
+    "doc_24248.txt",
+    "doc_20192.txt",
+    "doc_20200.txt"
+  ]
+}

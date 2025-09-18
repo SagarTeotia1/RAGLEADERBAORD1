@@ -1,0 +1,10 @@
+{
+  "query": "What was Melania Trump’s speech about?",
+  "response": [
+    "doc_22488.txt",
+    "doc_16475.txt",
+    "doc_16471.txt",
+    "doc_10702.txt",
+    "doc_16472.txt"
+  ]
+}

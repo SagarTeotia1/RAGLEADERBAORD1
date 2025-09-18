@@ -1,0 +1,10 @@
+{
+  "query": "What musical styles is Frank Macchia known for composing?",
+  "response": [
+    "doc_322.txt",
+    "doc_244.txt",
+    "doc_247.txt",
+    "doc_333.txt",
+    "doc_321.txt"
+  ]
+}

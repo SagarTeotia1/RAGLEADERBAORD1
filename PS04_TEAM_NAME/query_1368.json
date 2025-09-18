@@ -1,0 +1,10 @@
+{
+  "query": "Which city in Florida is frequently used as a filming location for television shows?",
+  "response": [
+    "doc_23217.txt",
+    "doc_23216.txt",
+    "doc_4454.txt",
+    "doc_5204.txt",
+    "doc_3361.txt"
+  ]
+}

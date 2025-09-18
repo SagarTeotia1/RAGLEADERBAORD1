@@ -1,0 +1,10 @@
+{
+  "query": "Who did Jay Leno mention missed a gate on his way home from Torino?",
+  "response": [
+    "doc_14679.txt",
+    "doc_20253.txt",
+    "doc_12267.txt",
+    "doc_5277.txt",
+    "doc_9098.txt"
+  ]
+}

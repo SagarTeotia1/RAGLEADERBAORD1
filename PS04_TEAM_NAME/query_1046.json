@@ -1,0 +1,10 @@
+{
+  "query": "How does the application of these rules differ between the European Union and third countries?",
+  "response": [
+    "doc_3015.txt",
+    "doc_13379.txt",
+    "doc_11799.txt",
+    "doc_2829.txt",
+    "doc_20783.txt"
+  ]
+}

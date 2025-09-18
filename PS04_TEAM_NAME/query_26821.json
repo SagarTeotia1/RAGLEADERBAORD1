@@ -1,0 +1,10 @@
+{
+  "query": "What was the 1995 Nebraska Cornhuskers' average margin of victory?",
+  "response": [
+    "doc_24239.txt",
+    "doc_24234.txt",
+    "doc_24250.txt",
+    "doc_24251.txt",
+    "doc_24240.txt"
+  ]
+}

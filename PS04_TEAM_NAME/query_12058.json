@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Washington referred to as?",
+  "response": [
+    "doc_40.txt",
+    "doc_2706.txt",
+    "doc_7053.txt",
+    "doc_4016.txt",
+    "doc_4017.txt"
+  ]
+}

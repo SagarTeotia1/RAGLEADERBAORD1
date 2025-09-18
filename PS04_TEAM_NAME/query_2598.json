@@ -1,0 +1,10 @@
+{
+  "query": "Why were the actors’ lines in Cantonese dubbed over in the Mandarin version of the film?",
+  "response": [
+    "doc_1051.txt",
+    "doc_5330.txt",
+    "doc_8813.txt",
+    "doc_8812.txt",
+    "doc_1050.txt"
+  ]
+}

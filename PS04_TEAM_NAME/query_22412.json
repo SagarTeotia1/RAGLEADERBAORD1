@@ -1,0 +1,10 @@
+{
+  "query": "What record did San Luis Obispo set on June 19 and 20?",
+  "response": [
+    "doc_3156.txt",
+    "doc_3153.txt",
+    "doc_3147.txt",
+    "doc_3159.txt",
+    "doc_3160.txt"
+  ]
+}

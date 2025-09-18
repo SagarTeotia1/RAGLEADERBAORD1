@@ -1,0 +1,10 @@
+{
+  "query": "What was Oliver Wendell Douglas’s profession before becoming a farmer in *Green Acres*?",
+  "response": [
+    "doc_17174.txt",
+    "doc_18934.txt",
+    "doc_17172.txt",
+    "doc_17179.txt",
+    "doc_17183.txt"
+  ]
+}

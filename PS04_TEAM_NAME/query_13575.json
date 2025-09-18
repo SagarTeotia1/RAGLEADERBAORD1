@@ -1,0 +1,10 @@
+{
+  "query": "What group of people was *not* allowed to leave Egypt when Moses first requested the Israelites’ release?",
+  "response": [
+    "doc_7919.txt",
+    "doc_7920.txt",
+    "doc_7914.txt",
+    "doc_7913.txt",
+    "doc_7912.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Icarus as a result of flying too high?",
+  "response": [
+    "doc_18200.txt",
+    "doc_18209.txt",
+    "doc_18197.txt",
+    "doc_18205.txt",
+    "doc_18207.txt"
+  ]
+}

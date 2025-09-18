@@ -1,0 +1,10 @@
+{
+  "query": "Where did someone post a tweet referencing the phrase “I’m going to steal the Declaration of Independence”?",
+  "response": [
+    "doc_7159.txt",
+    "doc_7160.txt",
+    "doc_7157.txt",
+    "doc_7161.txt",
+    "doc_7158.txt"
+  ]
+}

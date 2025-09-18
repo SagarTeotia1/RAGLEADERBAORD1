@@ -1,0 +1,10 @@
+{
+  "query": "What role did Tia Carrere play on *General Hospital* between 1985 and 1987?",
+  "response": [
+    "doc_7777.txt",
+    "doc_7779.txt",
+    "doc_1623.txt",
+    "doc_1624.txt",
+    "doc_1622.txt"
+  ]
+}

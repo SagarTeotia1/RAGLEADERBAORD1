@@ -1,0 +1,10 @@
+{
+  "query": "What role did Little Richard play in Bruce Willis and Demi Moore’s wedding?",
+  "response": [
+    "doc_3258.txt",
+    "doc_3263.txt",
+    "doc_3260.txt",
+    "doc_3261.txt",
+    "doc_3264.txt"
+  ]
+}

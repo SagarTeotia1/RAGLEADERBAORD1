@@ -1,0 +1,10 @@
+{
+  "query": "How much money had John MacLean stolen by the age of 33?",
+  "response": [
+    "doc_4249.txt",
+    "doc_3543.txt",
+    "doc_13787.txt",
+    "doc_19511.txt",
+    "doc_19515.txt"
+  ]
+}

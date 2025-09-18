@@ -1,0 +1,10 @@
+{
+  "query": "When did the single by deadmau5 debut on BBC Radio 1?",
+  "response": [
+    "doc_17724.txt",
+    "doc_17732.txt",
+    "doc_17719.txt",
+    "doc_17725.txt",
+    "doc_17726.txt"
+  ]
+}

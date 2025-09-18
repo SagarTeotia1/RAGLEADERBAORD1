@@ -1,0 +1,10 @@
+{
+  "query": "Which city in Minnesota is associated with a motor hotel and a theology conference, as indicated in multiple links?",
+  "response": [
+    "doc_18075.txt",
+    "doc_18077.txt",
+    "doc_8287.txt",
+    "doc_8278.txt",
+    "doc_18086.txt"
+  ]
+}

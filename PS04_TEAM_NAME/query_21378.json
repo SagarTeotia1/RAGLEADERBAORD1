@@ -1,0 +1,10 @@
+{
+  "query": "What historical periods or styles are highlighted as key features of travel to these cities (e.g., Habsburg Empire, Imperial capital)?",
+  "response": [
+    "doc_8650.txt",
+    "doc_8645.txt",
+    "doc_8646.txt",
+    "doc_8635.txt",
+    "doc_8643.txt"
+  ]
+}

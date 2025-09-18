@@ -1,0 +1,10 @@
+{
+  "query": "Which Greek firm was awarded the construction contract for the first phase of the Plovdiv-Svilengrad railway modernisation project?",
+  "response": [
+    "doc_16524.txt",
+    "doc_21115.txt",
+    "doc_8946.txt",
+    "doc_10073.txt",
+    "doc_14033.txt"
+  ]
+}

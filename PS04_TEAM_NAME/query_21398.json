@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is Korea bordered by?",
+  "response": [
+    "doc_16206.txt",
+    "doc_16200.txt",
+    "doc_16205.txt",
+    "doc_16201.txt",
+    "doc_16207.txt"
+  ]
+}

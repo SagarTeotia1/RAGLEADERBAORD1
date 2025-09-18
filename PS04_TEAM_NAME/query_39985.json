@@ -1,0 +1,10 @@
+{
+  "query": "During which season did the ship, Discovery, spend time in Port...?",
+  "response": [
+    "doc_21168.txt",
+    "doc_5028.txt",
+    "doc_23416.txt",
+    "doc_5457.txt",
+    "doc_15793.txt"
+  ]
+}

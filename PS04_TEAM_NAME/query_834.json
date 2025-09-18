@@ -1,0 +1,10 @@
+{
+  "query": "In the pilot episode, what was the name Jerry used to refer to his neighbor before settling on “Kramer”?",
+  "response": [
+    "doc_478.txt",
+    "doc_479.txt",
+    "doc_480.txt",
+    "doc_487.txt",
+    "doc_481.txt"
+  ]
+}

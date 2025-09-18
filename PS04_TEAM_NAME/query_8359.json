@@ -1,0 +1,10 @@
+{
+  "query": "What EU measures are the Commission referring to in relation to the Israeli-Palestinian conflict?",
+  "response": [
+    "doc_4825.txt",
+    "doc_16748.txt",
+    "doc_17208.txt",
+    "doc_5817.txt",
+    "doc_9029.txt"
+  ]
+}

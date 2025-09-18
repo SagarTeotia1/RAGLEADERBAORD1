@@ -1,0 +1,10 @@
+{
+  "query": "What recommendation does the Temporary Committee on Foot-and-Mouth Disease draft resolution make regarding controlling the disease?",
+  "response": [
+    "doc_17242.txt",
+    "doc_17241.txt",
+    "doc_5749.txt",
+    "doc_8727.txt",
+    "doc_5751.txt"
+  ]
+}

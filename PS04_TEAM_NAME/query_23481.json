@@ -1,0 +1,10 @@
+{
+  "query": "How old was Tuesday Weld during the production of the film mentioned in the passage?",
+  "response": [
+    "doc_13622.txt",
+    "doc_13628.txt",
+    "doc_13629.txt",
+    "doc_13630.txt",
+    "doc_13612.txt"
+  ]
+}

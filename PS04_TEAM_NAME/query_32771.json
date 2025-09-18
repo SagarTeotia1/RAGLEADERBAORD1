@@ -1,0 +1,10 @@
+{
+  "query": "Which actors appear in the Netflix titles listed in the provided URLs?",
+  "response": [
+    "doc_18874.txt",
+    "doc_23570.txt",
+    "doc_20160.txt",
+    "doc_17034.txt",
+    "doc_4822.txt"
+  ]
+}

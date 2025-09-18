@@ -1,0 +1,10 @@
+{
+  "query": "According to Artie, what potential danger does the artifact possess?",
+  "response": [
+    "doc_11506.txt",
+    "doc_11514.txt",
+    "doc_9412.txt",
+    "doc_516.txt",
+    "doc_9419.txt"
+  ]
+}

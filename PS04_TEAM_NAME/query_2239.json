@@ -1,0 +1,10 @@
+{
+  "query": "Which film production company, established by Wicks Walker, produced “Spring Breakers” starring James Franco?",
+  "response": [
+    "doc_7739.txt",
+    "doc_2679.txt",
+    "doc_22854.txt",
+    "doc_3202.txt",
+    "doc_19280.txt"
+  ]
+}

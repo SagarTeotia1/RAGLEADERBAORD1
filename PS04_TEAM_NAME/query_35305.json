@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what is Molly Yuan’s role in the Germantown Community Theatre’s production of *The Grapes of Wrath*?",
+  "response": [
+    "doc_20577.txt",
+    "doc_20579.txt",
+    "doc_20581.txt",
+    "doc_20584.txt",
+    "doc_20578.txt"
+  ]
+}

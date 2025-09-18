@@ -1,0 +1,10 @@
+{
+  "query": "What two significant court rulings have been made based on the ‘Biotechnology Directive’?",
+  "response": [
+    "doc_5469.txt",
+    "doc_5470.txt",
+    "doc_12804.txt",
+    "doc_6555.txt",
+    "doc_6556.txt"
+  ]
+}

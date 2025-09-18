@@ -1,0 +1,10 @@
+{
+  "query": "What two schools merged to form St. Stephen’s & St. Agnes School?",
+  "response": [
+    "doc_6613.txt",
+    "doc_6609.txt",
+    "doc_6607.txt",
+    "doc_6612.txt",
+    "doc_6608.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What are three types of rules mentioned in the “Ten things I hate about Shadowrun” article that the author dislikes?",
+  "response": [
+    "doc_13126.txt",
+    "doc_14988.txt",
+    "doc_1587.txt",
+    "doc_5411.txt",
+    "doc_13119.txt"
+  ]
+}

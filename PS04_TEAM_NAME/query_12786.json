@@ -1,0 +1,10 @@
+{
+  "query": "Which organizations have expressed concern regarding the situation in Italy?",
+  "response": [
+    "doc_9169.txt",
+    "doc_3091.txt",
+    "doc_7432.txt",
+    "doc_5352.txt",
+    "doc_13928.txt"
+  ]
+}

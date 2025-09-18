@@ -1,0 +1,10 @@
+{
+  "query": "When was Walter Van Tilburg Clark’s novel, “The Ox-Bow Incident,” published?",
+  "response": [
+    "doc_12783.txt",
+    "doc_12791.txt",
+    "doc_12794.txt",
+    "doc_12798.txt",
+    "doc_12785.txt"
+  ]
+}

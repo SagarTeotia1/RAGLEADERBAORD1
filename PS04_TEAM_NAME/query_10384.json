@@ -1,0 +1,10 @@
+{
+  "query": "How many tutus were worn by the Seasons in the ballet?",
+  "response": [
+    "doc_6016.txt",
+    "doc_6014.txt",
+    "doc_6015.txt",
+    "doc_6018.txt",
+    "doc_15659.txt"
+  ]
+}

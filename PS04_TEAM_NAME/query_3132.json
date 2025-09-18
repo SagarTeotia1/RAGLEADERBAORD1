@@ -1,0 +1,10 @@
+{
+  "query": "According to W.C. Handy’s autobiography, what other occupation did he have besides being a musician?",
+  "response": [
+    "doc_1908.txt",
+    "doc_1907.txt",
+    "doc_1911.txt",
+    "doc_1910.txt",
+    "doc_1906.txt"
+  ]
+}

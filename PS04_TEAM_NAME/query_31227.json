@@ -1,0 +1,10 @@
+{
+  "query": "Which mythological figures are specifically mentioned in the text (e.g., Daedalus, Icarus, Minotaur)?",
+  "response": [
+    "doc_18204.txt",
+    "doc_18209.txt",
+    "doc_18200.txt",
+    "doc_18205.txt",
+    "doc_18194.txt"
+  ]
+}

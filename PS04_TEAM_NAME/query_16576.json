@@ -1,0 +1,10 @@
+{
+  "query": "When were the three complaints related to the directive ultimately withdrawn and closed by the Commission?",
+  "response": [
+    "doc_16441.txt",
+    "doc_9622.txt",
+    "doc_20842.txt",
+    "doc_14221.txt",
+    "doc_10501.txt"
+  ]
+}

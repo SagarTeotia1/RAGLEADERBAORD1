@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what specific actions has the French military undertaken?",
+  "response": [
+    "doc_19181.txt",
+    "doc_17122.txt",
+    "doc_19183.txt",
+    "doc_8114.txt",
+    "doc_8115.txt"
+  ]
+}

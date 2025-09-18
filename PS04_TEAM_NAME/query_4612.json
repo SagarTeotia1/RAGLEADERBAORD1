@@ -1,0 +1,10 @@
+{
+  "query": "What is Brian Kerr currently employed as?",
+  "response": [
+    "doc_19201.txt",
+    "doc_19191.txt",
+    "doc_17043.txt",
+    "doc_14760.txt",
+    "doc_24249.txt"
+  ]
+}

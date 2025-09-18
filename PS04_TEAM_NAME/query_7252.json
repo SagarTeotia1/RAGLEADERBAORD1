@@ -1,0 +1,10 @@
+{
+  "query": "What food items are mentioned alongside the Chianti?",
+  "response": [
+    "doc_4192.txt",
+    "doc_4198.txt",
+    "doc_4193.txt",
+    "doc_4196.txt",
+    "doc_21929.txt"
+  ]
+}

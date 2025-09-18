@@ -1,0 +1,10 @@
+{
+  "query": "Who operates the White Rose oil fields?",
+  "response": [
+    "doc_18380.txt",
+    "doc_2030.txt",
+    "doc_21441.txt",
+    "doc_20649.txt",
+    "doc_22946.txt"
+  ]
+}

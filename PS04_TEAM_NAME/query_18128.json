@@ -1,0 +1,10 @@
+{
+  "query": "Which counties are listed as being within the jurisdiction of the Charlotte District Office of the EEOC?",
+  "response": [
+    "doc_10504.txt",
+    "doc_10503.txt",
+    "doc_10502.txt",
+    "doc_10505.txt",
+    "doc_4068.txt"
+  ]
+}

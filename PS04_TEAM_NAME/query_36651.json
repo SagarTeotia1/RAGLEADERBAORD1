@@ -1,0 +1,10 @@
+{
+  "query": "Where is Union City High School located, and what organization accredits it?",
+  "response": [
+    "doc_2122.txt",
+    "doc_2123.txt",
+    "doc_8871.txt",
+    "doc_8870.txt",
+    "doc_4518.txt"
+  ]
+}

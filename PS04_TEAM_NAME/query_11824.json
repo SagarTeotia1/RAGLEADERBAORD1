@@ -1,0 +1,10 @@
+{
+  "query": "Which actor played a Smoking Nazi on *Laugh In*?",
+  "response": [
+    "doc_482.txt",
+    "doc_5212.txt",
+    "doc_6879.txt",
+    "doc_10357.txt",
+    "doc_10351.txt"
+  ]
+}

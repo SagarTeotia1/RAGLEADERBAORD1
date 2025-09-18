@@ -1,0 +1,10 @@
+{
+  "query": "What types of musical works are mentioned in the Newberry Library’s collection, including specific titles?",
+  "response": [
+    "doc_3556.txt",
+    "doc_21524.txt",
+    "doc_20427.txt",
+    "doc_21521.txt",
+    "doc_21966.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what was General Scarlett’s immediate reaction to the events of the charge?",
+  "response": [
+    "doc_555.txt",
+    "doc_554.txt",
+    "doc_22459.txt",
+    "doc_556.txt",
+    "doc_22454.txt"
+  ]
+}

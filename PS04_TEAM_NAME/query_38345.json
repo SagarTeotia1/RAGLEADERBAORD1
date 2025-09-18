@@ -1,0 +1,10 @@
+{
+  "query": "Where did Nokomis live, as described in the text?",
+  "response": [
+    "doc_22496.txt",
+    "doc_22497.txt",
+    "doc_22493.txt",
+    "doc_22494.txt",
+    "doc_22492.txt"
+  ]
+}

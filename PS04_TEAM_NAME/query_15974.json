@@ -1,0 +1,10 @@
+{
+  "query": "Which British Crown holds the legal system franchise by license?",
+  "response": [
+    "doc_9252.txt",
+    "doc_4419.txt",
+    "doc_13471.txt",
+    "doc_4413.txt",
+    "doc_13480.txt"
+  ]
+}

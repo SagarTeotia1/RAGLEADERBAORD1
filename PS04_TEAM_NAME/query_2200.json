@@ -1,0 +1,10 @@
+{
+  "query": "What is a common naming convention for Egyptian kings, according to the text?",
+  "response": [
+    "doc_12657.txt",
+    "doc_1298.txt",
+    "doc_18487.txt",
+    "doc_1295.txt",
+    "doc_12653.txt"
+  ]
+}

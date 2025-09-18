@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the play based on the film *Ur-Hamlet*?",
+  "response": [
+    "doc_7118.txt",
+    "doc_7111.txt",
+    "doc_7114.txt",
+    "doc_7117.txt",
+    "doc_7116.txt"
+  ]
+}

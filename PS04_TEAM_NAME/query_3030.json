@@ -1,0 +1,10 @@
+{
+  "query": "Who was Arthur’s son?",
+  "response": [
+    "doc_1843.txt",
+    "doc_22245.txt",
+    "doc_1837.txt",
+    "doc_1846.txt",
+    "doc_22251.txt"
+  ]
+}

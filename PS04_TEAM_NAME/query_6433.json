@@ -1,0 +1,10 @@
+{
+  "query": "Where is Stephen King’s novel *Needful Things* set, and what is a notable geographical feature associated with that location?",
+  "response": [
+    "doc_3711.txt",
+    "doc_3718.txt",
+    "doc_3713.txt",
+    "doc_3725.txt",
+    "doc_3712.txt"
+  ]
+}

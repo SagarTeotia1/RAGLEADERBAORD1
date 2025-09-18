@@ -1,0 +1,10 @@
+{
+  "query": "Approximately what percentage of children and young adults in Europe have insulin-dependent (type I) diabetes mellitus (IDDM)?",
+  "response": [
+    "doc_19051.txt",
+    "doc_12955.txt",
+    "doc_9587.txt",
+    "doc_17489.txt",
+    "doc_8675.txt"
+  ]
+}

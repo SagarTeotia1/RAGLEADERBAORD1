@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what was Katy Perry’s role during the Super Bowl XLIX Halftime Show?",
+  "response": [
+    "doc_18783.txt",
+    "doc_18789.txt",
+    "doc_8122.txt",
+    "doc_18787.txt",
+    "doc_6211.txt"
+  ]
+}

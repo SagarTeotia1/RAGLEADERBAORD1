@@ -1,0 +1,10 @@
+{
+  "query": "What is Mrs. Claus’s profession, according to the provided text?",
+  "response": [
+    "doc_11446.txt",
+    "doc_20589.txt",
+    "doc_11455.txt",
+    "doc_11450.txt",
+    "doc_11461.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the album “Everybody Dance” by Chic released?",
+  "response": [
+    "doc_12410.txt",
+    "doc_12409.txt",
+    "doc_23294.txt",
+    "doc_901.txt",
+    "doc_908.txt"
+  ]
+}

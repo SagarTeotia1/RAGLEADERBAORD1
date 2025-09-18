@@ -1,0 +1,10 @@
+{
+  "query": "What role is John Astin known for, besides acting?",
+  "response": [
+    "doc_1391.txt",
+    "doc_1394.txt",
+    "doc_3728.txt",
+    "doc_10357.txt",
+    "doc_18945.txt"
+  ]
+}

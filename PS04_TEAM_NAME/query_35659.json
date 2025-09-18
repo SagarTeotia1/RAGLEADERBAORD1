@@ -1,0 +1,10 @@
+{
+  "query": "What specific information must be included in a request to initiate an investigation under Regulation (EC) No 427/2003?",
+  "response": [
+    "doc_20784.txt",
+    "doc_20842.txt",
+    "doc_3011.txt",
+    "doc_16441.txt",
+    "doc_20826.txt"
+  ]
+}

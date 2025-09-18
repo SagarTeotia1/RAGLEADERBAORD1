@@ -1,0 +1,10 @@
+{
+  "query": "What instrument did the author mix CDs for Ishawna, Harry Toddler, and Nature?",
+  "response": [
+    "doc_19199.txt",
+    "doc_2792.txt",
+    "doc_12402.txt",
+    "doc_23606.txt",
+    "doc_2798.txt"
+  ]
+}

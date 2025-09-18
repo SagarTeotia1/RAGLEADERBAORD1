@@ -1,0 +1,10 @@
+{
+  "query": "When was Minnesota admitted as a state?",
+  "response": [
+    "doc_8280.txt",
+    "doc_8286.txt",
+    "doc_8279.txt",
+    "doc_8285.txt",
+    "doc_8278.txt"
+  ]
+}

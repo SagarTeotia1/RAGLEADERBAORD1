@@ -1,0 +1,10 @@
+{
+  "query": "What family does the African buffalo belong to, according to the provided text?",
+  "response": [
+    "doc_23394.txt",
+    "doc_23393.txt",
+    "doc_23385.txt",
+    "doc_23392.txt",
+    "doc_23379.txt"
+  ]
+}

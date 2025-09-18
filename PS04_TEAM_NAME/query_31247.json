@@ -1,0 +1,10 @@
+{
+  "query": "According to the ACT materials, what type of creative work did a theater artist create while at A.C.T.?",
+  "response": [
+    "doc_7988.txt",
+    "doc_7994.txt",
+    "doc_7985.txt",
+    "doc_7987.txt",
+    "doc_7991.txt"
+  ]
+}

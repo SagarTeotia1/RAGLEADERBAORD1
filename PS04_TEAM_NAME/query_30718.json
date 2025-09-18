@@ -1,0 +1,10 @@
+{
+  "query": "What was a common joke made about Hillary Clinton, as described in one of the linked comments?",
+  "response": [
+    "doc_16024.txt",
+    "doc_16023.txt",
+    "doc_15752.txt",
+    "doc_15749.txt",
+    "doc_17869.txt"
+  ]
+}

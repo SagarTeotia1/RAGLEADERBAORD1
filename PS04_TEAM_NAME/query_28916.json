@@ -1,0 +1,10 @@
+{
+  "query": "What will the meeting of the EP delegation and NATO-PA discuss?",
+  "response": [
+    "doc_16858.txt",
+    "doc_8032.txt",
+    "doc_11018.txt",
+    "doc_10307.txt",
+    "doc_8028.txt"
+  ]
+}

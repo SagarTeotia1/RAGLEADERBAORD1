@@ -1,0 +1,10 @@
+{
+  "query": "What specific health threats does the passage identify as requiring coordinated EU risk management?",
+  "response": [
+    "doc_14347.txt",
+    "doc_17587.txt",
+    "doc_5630.txt",
+    "doc_17589.txt",
+    "doc_5629.txt"
+  ]
+}

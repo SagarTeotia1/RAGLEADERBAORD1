@@ -1,0 +1,10 @@
+{
+  "query": "In what year and location was the 2007 Forest Hills Tennis Classic held?",
+  "response": [
+    "doc_3292.txt",
+    "doc_3299.txt",
+    "doc_19636.txt",
+    "doc_15445.txt",
+    "doc_575.txt"
+  ]
+}

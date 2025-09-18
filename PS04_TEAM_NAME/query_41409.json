@@ -1,0 +1,10 @@
+{
+  "query": "What film was based on Joe Gores’ novel “Hammett”?",
+  "response": [
+    "doc_24256.txt",
+    "doc_19881.txt",
+    "doc_19883.txt",
+    "doc_18481.txt",
+    "doc_4873.txt"
+  ]
+}

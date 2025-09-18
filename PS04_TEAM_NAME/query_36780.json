@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what was the initial reaction of Wall Street to the RJR Nabisco buyout?",
+  "response": [
+    "doc_21494.txt",
+    "doc_21496.txt",
+    "doc_21493.txt",
+    "doc_21497.txt",
+    "doc_21495.txt"
+  ]
+}

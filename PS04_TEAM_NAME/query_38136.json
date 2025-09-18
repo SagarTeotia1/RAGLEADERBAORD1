@@ -1,0 +1,10 @@
+{
+  "query": "What is the Albemarle Sound described as in terms of its function and location?",
+  "response": [
+    "doc_22369.txt",
+    "doc_9610.txt",
+    "doc_9614.txt",
+    "doc_9609.txt",
+    "doc_9615.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the origin of the letter grade \"F\"?",
+  "response": [
+    "doc_8261.txt",
+    "doc_14907.txt",
+    "doc_12388.txt",
+    "doc_6613.txt",
+    "doc_22366.txt"
+  ]
+}

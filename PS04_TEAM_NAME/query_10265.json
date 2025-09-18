@@ -1,0 +1,10 @@
+{
+  "query": "What was Roger-Morrison’s profession before 1978?",
+  "response": [
+    "doc_12813.txt",
+    "doc_19020.txt",
+    "doc_14662.txt",
+    "doc_19019.txt",
+    "doc_7078.txt"
+  ]
+}

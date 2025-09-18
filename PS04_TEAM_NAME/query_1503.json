@@ -1,0 +1,10 @@
+{
+  "query": "Why is border control particularly relevant to countries within the Schengen area?",
+  "response": [
+    "doc_7909.txt",
+    "doc_14947.txt",
+    "doc_7289.txt",
+    "doc_7294.txt",
+    "doc_10820.txt"
+  ]
+}

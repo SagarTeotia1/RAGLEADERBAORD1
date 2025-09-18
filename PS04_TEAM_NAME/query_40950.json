@@ -1,0 +1,10 @@
+{
+  "query": "In which regions of Colombia are coffee beans identified by market names like Popoyan?",
+  "response": [
+    "doc_23961.txt",
+    "doc_23956.txt",
+    "doc_23958.txt",
+    "doc_23963.txt",
+    "doc_23957.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of injuries were most common among those involved in the Survivor series?",
+  "response": [
+    "doc_19172.txt",
+    "doc_19171.txt",
+    "doc_5706.txt",
+    "doc_3114.txt",
+    "doc_5705.txt"
+  ]
+}

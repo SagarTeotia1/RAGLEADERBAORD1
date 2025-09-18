@@ -1,0 +1,10 @@
+{
+  "query": "What television channel aired the final graduation episodes of *The Paper Chase*?",
+  "response": [
+    "doc_8980.txt",
+    "doc_8990.txt",
+    "doc_8993.txt",
+    "doc_12270.txt",
+    "doc_3738.txt"
+  ]
+}

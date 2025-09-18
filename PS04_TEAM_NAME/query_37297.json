@@ -1,0 +1,10 @@
+{
+  "query": "What is the Council’s proposed approach to address the legal gap created by the annulment?",
+  "response": [
+    "doc_21826.txt",
+    "doc_8324.txt",
+    "doc_18908.txt",
+    "doc_13400.txt",
+    "doc_14848.txt"
+  ]
+}

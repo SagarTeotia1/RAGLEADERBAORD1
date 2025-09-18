@@ -1,0 +1,10 @@
+{
+  "query": "According to the impact assessment, what percentage of electronic equipment (EEE) is currently separately collected?",
+  "response": [
+    "doc_18003.txt",
+    "doc_18002.txt",
+    "doc_18043.txt",
+    "doc_18009.txt",
+    "doc_18046.txt"
+  ]
+}

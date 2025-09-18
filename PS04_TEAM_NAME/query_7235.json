@@ -1,0 +1,10 @@
+{
+  "query": "What type of building is mentioned as being better than the Meydan shopping square in Istanbul?",
+  "response": [
+    "doc_4179.txt",
+    "doc_4178.txt",
+    "doc_14172.txt",
+    "doc_14175.txt",
+    "doc_23087.txt"
+  ]
+}

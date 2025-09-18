@@ -1,0 +1,10 @@
+{
+  "query": "What types of materials are included in the collection at Emory University (as described in one of the linked documents)?",
+  "response": [
+    "doc_14118.txt",
+    "doc_14119.txt",
+    "doc_21974.txt",
+    "doc_20267.txt",
+    "doc_20651.txt"
+  ]
+}

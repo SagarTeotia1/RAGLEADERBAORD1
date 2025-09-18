@@ -1,0 +1,10 @@
+{
+  "query": "What procedures did the European Parliament follow regarding this protocol?",
+  "response": [
+    "doc_21467.txt",
+    "doc_4599.txt",
+    "doc_13231.txt",
+    "doc_21466.txt",
+    "doc_1677.txt"
+  ]
+}

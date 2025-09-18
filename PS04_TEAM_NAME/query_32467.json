@@ -1,0 +1,10 @@
+{
+  "query": "Who freed Tommy Oliver from the stasis lock?",
+  "response": [
+    "doc_15400.txt",
+    "doc_18942.txt",
+    "doc_15401.txt",
+    "doc_15394.txt",
+    "doc_15403.txt"
+  ]
+}

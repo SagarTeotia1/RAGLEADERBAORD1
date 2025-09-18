@@ -1,0 +1,10 @@
+{
+  "query": "Which artist is featured in \"A Tribute to John Williams\"?",
+  "response": [
+    "doc_9825.txt",
+    "doc_9969.txt",
+    "doc_19012.txt",
+    "doc_9834.txt",
+    "doc_9824.txt"
+  ]
+}

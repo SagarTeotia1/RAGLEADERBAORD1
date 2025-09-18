@@ -1,0 +1,10 @@
+{
+  "query": "Where is the “Bye Bye Birdie” cast from?",
+  "response": [
+    "doc_23841.txt",
+    "doc_17925.txt",
+    "doc_17920.txt",
+    "doc_17922.txt",
+    "doc_17923.txt"
+  ]
+}

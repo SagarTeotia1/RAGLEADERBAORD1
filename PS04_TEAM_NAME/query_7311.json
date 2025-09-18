@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the storm that devastated the East Coast in March 1993?",
+  "response": [
+    "doc_4237.txt",
+    "doc_4236.txt",
+    "doc_4238.txt",
+    "doc_4240.txt",
+    "doc_4239.txt"
+  ]
+}

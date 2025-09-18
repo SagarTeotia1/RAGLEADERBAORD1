@@ -1,0 +1,10 @@
+{
+  "query": "When did the band relocate to California?",
+  "response": [
+    "doc_8020.txt",
+    "doc_8021.txt",
+    "doc_8025.txt",
+    "doc_8999.txt",
+    "doc_19993.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of objects are included in the exhibition from the Powerhouse Museum?",
+  "response": [
+    "doc_17217.txt",
+    "doc_17219.txt",
+    "doc_17225.txt",
+    "doc_17218.txt",
+    "doc_17232.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the highest point on the island of Martinique, and what is its elevation?",
+  "response": [
+    "doc_8369.txt",
+    "doc_8375.txt",
+    "doc_8374.txt",
+    "doc_8373.txt",
+    "doc_8370.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What traditional effects is Jack Frost associated with, such as leaving patterns on surfaces or impacting extremities?",
+  "response": [
+    "doc_699.txt",
+    "doc_698.txt",
+    "doc_700.txt",
+    "doc_702.txt",
+    "doc_703.txt"
+  ]
+}

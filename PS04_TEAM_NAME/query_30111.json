@@ -1,0 +1,10 @@
+{
+  "query": "What specific cuts are the Council proposing to the appropriations for this action, and what are the amounts?",
+  "response": [
+    "doc_17549.txt",
+    "doc_17620.txt",
+    "doc_17548.txt",
+    "doc_17550.txt",
+    "doc_17575.txt"
+  ]
+}

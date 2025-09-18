@@ -1,0 +1,10 @@
+{
+  "query": "In what year did oil strikes begin in Venice, leading to a change in the city’s development?",
+  "response": [
+    "doc_23370.txt",
+    "doc_20240.txt",
+    "doc_23369.txt",
+    "doc_20236.txt",
+    "doc_23364.txt"
+  ]
+}

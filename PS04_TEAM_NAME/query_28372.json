@@ -1,0 +1,10 @@
+{
+  "query": "What did Hugh say about nature?",
+  "response": [
+    "doc_212.txt",
+    "doc_2876.txt",
+    "doc_210.txt",
+    "doc_211.txt",
+    "doc_21315.txt"
+  ]
+}

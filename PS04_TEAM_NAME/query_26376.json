@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Louis B. a studio head?",
+  "response": [
+    "doc_22832.txt",
+    "doc_22838.txt",
+    "doc_7551.txt",
+    "doc_22833.txt",
+    "doc_18940.txt"
+  ]
+}

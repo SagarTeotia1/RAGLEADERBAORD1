@@ -1,0 +1,10 @@
+{
+  "query": "What style did Mondale adopt after becoming Wellstone’s replacement?",
+  "response": [
+    "doc_16610.txt",
+    "doc_16612.txt",
+    "doc_16626.txt",
+    "doc_16613.txt",
+    "doc_16623.txt"
+  ]
+}

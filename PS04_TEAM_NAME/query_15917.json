@@ -1,0 +1,10 @@
+{
+  "query": "Who does Jack Kerouac fictionalize as Dean Moriarty in *On the Road*?",
+  "response": [
+    "doc_9235.txt",
+    "doc_9229.txt",
+    "doc_9245.txt",
+    "doc_9239.txt",
+    "doc_9231.txt"
+  ]
+}

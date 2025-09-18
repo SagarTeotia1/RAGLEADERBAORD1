@@ -1,0 +1,10 @@
+{
+  "query": "According to the document titled \"Russia's Soft Underbelly,\" what route did pipelines take through the North Caucasus in the late 19th century?",
+  "response": [
+    "doc_19739.txt",
+    "doc_23270.txt",
+    "doc_23267.txt",
+    "doc_19734.txt",
+    "doc_23266.txt"
+  ]
+}

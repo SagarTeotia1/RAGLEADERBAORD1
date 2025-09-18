@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which composer adapted Edgar Allan Poe’s story for an opera?",
+  "response": [
+    "doc_8171.txt",
+    "doc_8166.txt",
+    "doc_8165.txt",
+    "doc_8163.txt",
+    "doc_8164.txt"
+  ]
+}

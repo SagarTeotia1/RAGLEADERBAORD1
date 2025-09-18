@@ -1,0 +1,10 @@
+{
+  "query": "According to some sources, what items were considered forbidden alongside musical instruments in Islamic tradition?",
+  "response": [
+    "doc_5250.txt",
+    "doc_5251.txt",
+    "doc_15463.txt",
+    "doc_5244.txt",
+    "doc_5254.txt"
+  ]
+}

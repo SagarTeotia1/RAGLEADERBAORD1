@@ -1,0 +1,10 @@
+{
+  "query": "What architectural features are associated with the Wolfe Property, as described in the City of London Inventory of Heritage Resources?",
+  "response": [
+    "doc_5998.txt",
+    "doc_3616.txt",
+    "doc_3614.txt",
+    "doc_3618.txt",
+    "doc_3613.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the song that Los Angeles local opened each show with in 1960?",
+  "response": [
+    "doc_20000.txt",
+    "doc_9471.txt",
+    "doc_734.txt",
+    "doc_19999.txt",
+    "doc_12272.txt"
+  ]
+}

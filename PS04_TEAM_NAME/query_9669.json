@@ -1,0 +1,10 @@
+{
+  "query": "Who are some of the American painters highlighted in the passage?",
+  "response": [
+    "doc_5590.txt",
+    "doc_12456.txt",
+    "doc_9064.txt",
+    "doc_9068.txt",
+    "doc_9061.txt"
+  ]
+}

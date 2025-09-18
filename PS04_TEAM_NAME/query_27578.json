@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the song from *Alfie* that won the 2005 Golden Globe Award?",
+  "response": [
+    "doc_16034.txt",
+    "doc_12359.txt",
+    "doc_8596.txt",
+    "doc_17914.txt",
+    "doc_9835.txt"
+  ]
+}

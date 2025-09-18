@@ -1,0 +1,10 @@
+{
+  "query": "Which music video featured Cedric Carreon and Angel Jacob?",
+  "response": [
+    "doc_24095.txt",
+    "doc_7536.txt",
+    "doc_4269.txt",
+    "doc_2230.txt",
+    "doc_14725.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the 2015 Annual Report, what type of service does a particular graduate provide?",
+  "response": [
+    "doc_8990.txt",
+    "doc_12539.txt",
+    "doc_8986.txt",
+    "doc_12544.txt",
+    "doc_8985.txt"
+  ]
+}

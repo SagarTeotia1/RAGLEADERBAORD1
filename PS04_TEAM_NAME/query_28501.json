@@ -1,0 +1,10 @@
+{
+  "query": "What did Minnesota voters ultimately elect?",
+  "response": [
+    "doc_16615.txt",
+    "doc_8287.txt",
+    "doc_8288.txt",
+    "doc_8286.txt",
+    "doc_16620.txt"
+  ]
+}

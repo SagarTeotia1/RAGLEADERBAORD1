@@ -1,0 +1,10 @@
+{
+  "query": "What role did P. T. Barnum play in Jenny Lind’s career?",
+  "response": [
+    "doc_22080.txt",
+    "doc_22083.txt",
+    "doc_22082.txt",
+    "doc_22078.txt",
+    "doc_22079.txt"
+  ]
+}

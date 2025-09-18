@@ -1,0 +1,10 @@
+{
+  "query": "How many games did Evgeni Malkin play in during the 2011-12 season, and what was his goal total?",
+  "response": [
+    "doc_2003.txt",
+    "doc_1993.txt",
+    "doc_2002.txt",
+    "doc_2616.txt",
+    "doc_1994.txt"
+  ]
+}

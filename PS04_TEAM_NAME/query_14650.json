@@ -1,0 +1,10 @@
+{
+  "query": "Where was \"Hammer and Tongs\" recorded, and when did this recording take place?",
+  "response": [
+    "doc_8025.txt",
+    "doc_2785.txt",
+    "doc_9464.txt",
+    "doc_2792.txt",
+    "doc_2794.txt"
+  ]
+}

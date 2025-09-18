@@ -1,0 +1,10 @@
+{
+  "query": "Since what time period has the Elbe River been navigable by commercial vessels?",
+  "response": [
+    "doc_77.txt",
+    "doc_79.txt",
+    "doc_85.txt",
+    "doc_78.txt",
+    "doc_80.txt"
+  ]
+}

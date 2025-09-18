@@ -1,0 +1,10 @@
+{
+  "query": "What is unique about the “Applesoft” version of the software compared to the first version?",
+  "response": [
+    "doc_21473.txt",
+    "doc_4728.txt",
+    "doc_4729.txt",
+    "doc_21469.txt",
+    "doc_21477.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Ajax’s name considered ill-omened by?",
+  "response": [
+    "doc_8263.txt",
+    "doc_18209.txt",
+    "doc_18204.txt",
+    "doc_5195.txt",
+    "doc_6047.txt"
+  ]
+}

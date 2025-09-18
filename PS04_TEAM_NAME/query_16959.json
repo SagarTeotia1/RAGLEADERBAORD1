@@ -1,0 +1,10 @@
+{
+  "query": "Which composer is featured in the performance *One Singular Sensation: Celebrating Marvin Hamlisch*?",
+  "response": [
+    "doc_9824.txt",
+    "doc_9830.txt",
+    "doc_9829.txt",
+    "doc_9822.txt",
+    "doc_9823.txt"
+  ]
+}

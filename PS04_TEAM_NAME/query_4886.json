@@ -1,0 +1,10 @@
+{
+  "query": "What sectors are explicitly mentioned as not being harmonized by this Directive?",
+  "response": [
+    "doc_14226.txt",
+    "doc_9874.txt",
+    "doc_18010.txt",
+    "doc_18012.txt",
+    "doc_14624.txt"
+  ]
+}

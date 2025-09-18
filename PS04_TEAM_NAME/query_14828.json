@@ -1,0 +1,10 @@
+{
+  "query": "What type of rock is specifically mentioned as being found at the northern end of Lympstone, Devon?",
+  "response": [
+    "doc_8610.txt",
+    "doc_8621.txt",
+    "doc_8605.txt",
+    "doc_8609.txt",
+    "doc_8620.txt"
+  ]
+}

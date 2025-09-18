@@ -1,0 +1,10 @@
+{
+  "query": "What award did Nichols win for a particular film?",
+  "response": [
+    "doc_22748.txt",
+    "doc_1487.txt",
+    "doc_4909.txt",
+    "doc_1486.txt",
+    "doc_22747.txt"
+  ]
+}

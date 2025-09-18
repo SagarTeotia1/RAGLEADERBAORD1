@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the first Republican Party convention take place, and who was the initial Vice Presidential nominee at that convention?",
+  "response": [
+    "doc_16812.txt",
+    "doc_16811.txt",
+    "doc_16810.txt",
+    "doc_16809.txt",
+    "doc_16807.txt"
+  ]
+}

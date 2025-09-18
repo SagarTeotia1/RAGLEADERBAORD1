@@ -1,0 +1,10 @@
+{
+  "query": "What challenges did the FBI’s China program face, according to the OIG report?",
+  "response": [
+    "doc_1661.txt",
+    "doc_1662.txt",
+    "doc_1657.txt",
+    "doc_11841.txt",
+    "doc_11844.txt"
+  ]
+}

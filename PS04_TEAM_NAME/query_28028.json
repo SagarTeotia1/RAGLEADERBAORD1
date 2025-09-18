@@ -1,0 +1,10 @@
+{
+  "query": "What genres does Babymetal combine in their music?",
+  "response": [
+    "doc_16276.txt",
+    "doc_16279.txt",
+    "doc_19461.txt",
+    "doc_19462.txt",
+    "doc_20218.txt"
+  ]
+}

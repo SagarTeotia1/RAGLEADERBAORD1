@@ -1,0 +1,10 @@
+{
+  "query": "During which century did England and Holland engage in three wars?",
+  "response": [
+    "doc_23519.txt",
+    "doc_9108.txt",
+    "doc_15837.txt",
+    "doc_23518.txt",
+    "doc_13832.txt"
+  ]
+}

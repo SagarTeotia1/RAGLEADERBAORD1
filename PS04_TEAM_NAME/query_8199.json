@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Parliament alarmed about regarding the EU’s economic situation?",
+  "response": [
+    "doc_8671.txt",
+    "doc_454.txt",
+    "doc_19503.txt",
+    "doc_4749.txt",
+    "doc_21335.txt"
+  ]
+}

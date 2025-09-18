@@ -1,0 +1,10 @@
+{
+  "query": "What specific sound effects are mentioned as examples in the analysis of sound in science fiction films like *Star Wars*?",
+  "response": [
+    "doc_15303.txt",
+    "doc_6664.txt",
+    "doc_15304.txt",
+    "doc_8403.txt",
+    "doc_6663.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What song is associated with the James Bond film *Goldfinger*?",
+  "response": [
+    "doc_9786.txt",
+    "doc_9791.txt",
+    "doc_9788.txt",
+    "doc_9792.txt",
+    "doc_9787.txt"
+  ]
+}

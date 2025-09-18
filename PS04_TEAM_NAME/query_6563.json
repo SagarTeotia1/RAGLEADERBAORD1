@@ -1,0 +1,10 @@
+{
+  "query": "Who starred as the coach in “The Bad News Bears”?",
+  "response": [
+    "doc_3777.txt",
+    "doc_3783.txt",
+    "doc_3782.txt",
+    "doc_3778.txt",
+    "doc_3784.txt"
+  ]
+}

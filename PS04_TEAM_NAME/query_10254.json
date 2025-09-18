@@ -1,0 +1,10 @@
+{
+  "query": "According to the David Herman Memorial Library--Compilations document, what Tennessee authors are listed?",
+  "response": [
+    "doc_5951.txt",
+    "doc_14083.txt",
+    "doc_5957.txt",
+    "doc_5952.txt",
+    "doc_5958.txt"
+  ]
+}

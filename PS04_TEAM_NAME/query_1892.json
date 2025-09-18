@@ -1,0 +1,10 @@
+{
+  "query": "What year did the individual retire from their position at GE’s nuclear fuel center?",
+  "response": [
+    "doc_12813.txt",
+    "doc_3374.txt",
+    "doc_12824.txt",
+    "doc_12825.txt",
+    "doc_3379.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What action did MEPs propose regarding data sharing between the EU and the USA concerning passenger data?",
+  "response": [
+    "doc_19900.txt",
+    "doc_22333.txt",
+    "doc_23429.txt",
+    "doc_16860.txt",
+    "doc_5638.txt"
+  ]
+}

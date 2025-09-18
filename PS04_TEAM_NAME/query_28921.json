@@ -1,0 +1,10 @@
+{
+  "query": "What musical features Katharine Hepburn as Coco Chanel?",
+  "response": [
+    "doc_16861.txt",
+    "doc_16862.txt",
+    "doc_21996.txt",
+    "doc_248.txt",
+    "doc_17919.txt"
+  ]
+}

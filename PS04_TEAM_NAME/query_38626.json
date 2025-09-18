@@ -1,0 +1,10 @@
+{
+  "query": "How many seasons did the player play with the Chiefs?",
+  "response": [
+    "doc_22645.txt",
+    "doc_6201.txt",
+    "doc_12993.txt",
+    "doc_5391.txt",
+    "doc_12987.txt"
+  ]
+}

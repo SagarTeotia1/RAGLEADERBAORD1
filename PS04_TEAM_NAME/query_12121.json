@@ -1,0 +1,10 @@
+{
+  "query": "What dessert is offered at Tupelo Honey Cafe, and what region does it originate from?",
+  "response": [
+    "doc_7086.txt",
+    "doc_7085.txt",
+    "doc_10438.txt",
+    "doc_7081.txt",
+    "doc_7095.txt"
+  ]
+}

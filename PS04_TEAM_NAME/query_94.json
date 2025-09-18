@@ -1,0 +1,10 @@
+{
+  "query": "How long did Alexander Hamilton serve as Secretary of the Treasury under George Washington?",
+  "response": [
+    "doc_40.txt",
+    "doc_44.txt",
+    "doc_41.txt",
+    "doc_43.txt",
+    "doc_42.txt"
+  ]
+}

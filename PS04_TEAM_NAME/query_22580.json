@@ -1,0 +1,10 @@
+{
+  "query": "What was the Arizona Cardinals’ record in Super Bowl XLIII?",
+  "response": [
+    "doc_13005.txt",
+    "doc_12989.txt",
+    "doc_6194.txt",
+    "doc_6195.txt",
+    "doc_12992.txt"
+  ]
+}

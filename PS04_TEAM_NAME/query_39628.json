@@ -1,0 +1,10 @@
+{
+  "query": "Who is Maurice Costello the great-grandfather of?",
+  "response": [
+    "doc_23199.txt",
+    "doc_23195.txt",
+    "doc_12247.txt",
+    "doc_23208.txt",
+    "doc_9639.txt"
+  ]
+}

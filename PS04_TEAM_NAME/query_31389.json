@@ -1,0 +1,10 @@
+{
+  "query": "What area of Manhattan stretches from Eighth Avenue to the Hudson River?",
+  "response": [
+    "doc_18339.txt",
+    "doc_18345.txt",
+    "doc_18344.txt",
+    "doc_18346.txt",
+    "doc_18341.txt"
+  ]
+}

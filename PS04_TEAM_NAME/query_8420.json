@@ -1,0 +1,10 @@
+{
+  "query": "Which actors are featured in the movie “Mrs. Miller,” starring Warren Beatty and Julie Christie?",
+  "response": [
+    "doc_4871.txt",
+    "doc_4875.txt",
+    "doc_4876.txt",
+    "doc_4872.txt",
+    "doc_20927.txt"
+  ]
+}

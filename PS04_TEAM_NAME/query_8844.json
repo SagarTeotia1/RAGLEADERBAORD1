@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of a book by Aldous Huxley that originated from Milton’s work?",
+  "response": [
+    "doc_8728.txt",
+    "doc_14265.txt",
+    "doc_8729.txt",
+    "doc_14274.txt",
+    "doc_14273.txt"
+  ]
+}

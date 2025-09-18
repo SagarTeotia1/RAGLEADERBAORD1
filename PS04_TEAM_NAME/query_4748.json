@@ -1,0 +1,10 @@
+{
+  "query": "What ingredients are included in a vegan meal shared by a Bahamian vegan?",
+  "response": [
+    "doc_5795.txt",
+    "doc_14356.txt",
+    "doc_8917.txt",
+    "doc_7093.txt",
+    "doc_15000.txt"
+  ]
+}

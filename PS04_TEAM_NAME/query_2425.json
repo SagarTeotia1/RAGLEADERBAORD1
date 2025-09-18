@@ -1,0 +1,10 @@
+{
+  "query": "According to Amnesty International, what should be done instead of quickly punishing individuals involved in alleged abuses?",
+  "response": [
+    "doc_1439.txt",
+    "doc_1436.txt",
+    "doc_1431.txt",
+    "doc_1438.txt",
+    "doc_1433.txt"
+  ]
+}

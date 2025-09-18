@@ -1,0 +1,10 @@
+{
+  "query": "Who was the first white man born in Kentucky, according to the passage?",
+  "response": [
+    "doc_1750.txt",
+    "doc_1740.txt",
+    "doc_1758.txt",
+    "doc_1745.txt",
+    "doc_1757.txt"
+  ]
+}

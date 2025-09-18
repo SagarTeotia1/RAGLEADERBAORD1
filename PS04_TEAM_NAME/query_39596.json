@@ -1,0 +1,10 @@
+{
+  "query": "What is the current price of U.S. crude?",
+  "response": [
+    "doc_23192.txt",
+    "doc_12924.txt",
+    "doc_19497.txt",
+    "doc_6532.txt",
+    "doc_24207.txt"
+  ]
+}

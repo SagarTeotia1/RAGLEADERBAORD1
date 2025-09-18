@@ -1,0 +1,10 @@
+{
+  "query": "In 2013, how did the number of returned $1 coins compare to the number paid out by the Federal Reserve?",
+  "response": [
+    "doc_2931.txt",
+    "doc_5925.txt",
+    "doc_5924.txt",
+    "doc_23934.txt",
+    "doc_5920.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the undergraduate tuition at Harvard in the 1930s and 1940s?",
+  "response": [
+    "doc_21972.txt",
+    "doc_21974.txt",
+    "doc_21979.txt",
+    "doc_21980.txt",
+    "doc_21975.txt"
+  ]
+}

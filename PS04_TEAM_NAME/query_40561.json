@@ -1,0 +1,10 @@
+{
+  "query": "What action did a group of MEPs take during President Ciampi’s address?",
+  "response": [
+    "doc_23714.txt",
+    "doc_9169.txt",
+    "doc_20515.txt",
+    "doc_7432.txt",
+    "doc_3580.txt"
+  ]
+}

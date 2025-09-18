@@ -1,0 +1,10 @@
+{
+  "query": "What happened in Paris on October 1, 1997 regarding motorists?",
+  "response": [
+    "doc_12926.txt",
+    "doc_12917.txt",
+    "doc_12922.txt",
+    "doc_12908.txt",
+    "doc_14617.txt"
+  ]
+}

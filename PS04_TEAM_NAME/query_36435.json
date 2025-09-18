@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred on May 31, 1961, in South Africa?",
+  "response": [
+    "doc_21280.txt",
+    "doc_21269.txt",
+    "doc_21271.txt",
+    "doc_21275.txt",
+    "doc_21276.txt"
+  ]
+}

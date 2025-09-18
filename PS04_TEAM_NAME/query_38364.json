@@ -1,0 +1,10 @@
+{
+  "query": "Which European country is represented by the Belairbus consortium, and what role does it play in Airbus manufacturing?",
+  "response": [
+    "doc_11969.txt",
+    "doc_19815.txt",
+    "doc_8089.txt",
+    "doc_15281.txt",
+    "doc_7776.txt"
+  ]
+}

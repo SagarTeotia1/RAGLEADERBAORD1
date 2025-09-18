@@ -1,0 +1,10 @@
+{
+  "query": "What color is the Coast Guard’s new icebreaker?",
+  "response": [
+    "doc_23412.txt",
+    "doc_23413.txt",
+    "doc_23408.txt",
+    "doc_6533.txt",
+    "doc_23410.txt"
+  ]
+}

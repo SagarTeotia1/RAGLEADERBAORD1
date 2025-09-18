@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the beach city west of Los Angeles mentioned in the document?",
+  "response": [
+    "doc_15625.txt",
+    "doc_9002.txt",
+    "doc_15621.txt",
+    "doc_23370.txt",
+    "doc_9016.txt"
+  ]
+}

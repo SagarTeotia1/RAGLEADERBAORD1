@@ -1,0 +1,10 @@
+{
+  "query": "What change was made to the song \"Grandpa Can Boogie Too\"?",
+  "response": [
+    "doc_17787.txt",
+    "doc_17796.txt",
+    "doc_17794.txt",
+    "doc_11427.txt",
+    "doc_17802.txt"
+  ]
+}

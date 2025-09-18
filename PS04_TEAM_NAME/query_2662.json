@@ -1,0 +1,10 @@
+{
+  "query": "What are some hotels listed as being near the Hilton Boston Downtown/Faneuil Hall?",
+  "response": [
+    "doc_1606.txt",
+    "doc_1611.txt",
+    "doc_1610.txt",
+    "doc_1607.txt",
+    "doc_1608.txt"
+  ]
+}

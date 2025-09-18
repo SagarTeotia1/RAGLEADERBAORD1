@@ -1,0 +1,10 @@
+{
+  "query": "What type of person was Francois Truffaut described as in the passage?",
+  "response": [
+    "doc_21655.txt",
+    "doc_21654.txt",
+    "doc_21659.txt",
+    "doc_8204.txt",
+    "doc_18762.txt"
+  ]
+}

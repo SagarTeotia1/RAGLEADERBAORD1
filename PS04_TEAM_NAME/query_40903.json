@@ -1,0 +1,10 @@
+{
+  "query": "What song was written by Elaine Griffin about Lyme Disease?",
+  "response": [
+    "doc_23914.txt",
+    "doc_23769.txt",
+    "doc_23913.txt",
+    "doc_17104.txt",
+    "doc_15306.txt"
+  ]
+}

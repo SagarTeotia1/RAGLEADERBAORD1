@@ -1,0 +1,10 @@
+{
+  "query": "What color is Mr. Bannock’s outfit during the ceremony?",
+  "response": [
+    "doc_1466.txt",
+    "doc_8825.txt",
+    "doc_8819.txt",
+    "doc_665.txt",
+    "doc_1080.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what was Donald Trump’s hair doing at night?",
+  "response": [
+    "doc_3900.txt",
+    "doc_11078.txt",
+    "doc_11077.txt",
+    "doc_16024.txt",
+    "doc_9530.txt"
+  ]
+}

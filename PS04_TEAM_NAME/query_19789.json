@@ -1,0 +1,10 @@
+{
+  "query": "Which song, written by Carole King and Gerry Goffin, helped The Shirelles reach number one in 1960?",
+  "response": [
+    "doc_11426.txt",
+    "doc_11430.txt",
+    "doc_11418.txt",
+    "doc_11425.txt",
+    "doc_11419.txt"
+  ]
+}

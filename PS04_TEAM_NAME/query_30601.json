@@ -1,0 +1,10 @@
+{
+  "query": "What was Bobby doing in 1959, according to the passage?",
+  "response": [
+    "doc_17784.txt",
+    "doc_17788.txt",
+    "doc_17789.txt",
+    "doc_17797.txt",
+    "doc_12272.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the article, what is one of the essential myths of French culture?",
+  "response": [
+    "doc_4282.txt",
+    "doc_4281.txt",
+    "doc_23172.txt",
+    "doc_10370.txt",
+    "doc_20394.txt"
+  ]
+}

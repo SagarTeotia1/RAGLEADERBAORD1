@@ -1,0 +1,10 @@
+{
+  "query": "What are some of the tags associated with Hilary Duff’s music as listed in the “LIST OF TAGS” URL?",
+  "response": [
+    "doc_19840.txt",
+    "doc_10561.txt",
+    "doc_3338.txt",
+    "doc_14682.txt",
+    "doc_12251.txt"
+  ]
+}

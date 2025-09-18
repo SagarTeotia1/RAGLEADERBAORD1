@@ -1,0 +1,10 @@
+{
+  "query": "What kind of response will the Commission offer regarding the milk crisis in the outermost regions?",
+  "response": [
+    "doc_13634.txt",
+    "doc_4698.txt",
+    "doc_4699.txt",
+    "doc_2551.txt",
+    "doc_7870.txt"
+  ]
+}

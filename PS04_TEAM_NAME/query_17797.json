@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate rate of acceleration observed in the Pine Island Glacier since 1975?",
+  "response": [
+    "doc_10328.txt",
+    "doc_10329.txt",
+    "doc_10324.txt",
+    "doc_10333.txt",
+    "doc_10330.txt"
+  ]
+}

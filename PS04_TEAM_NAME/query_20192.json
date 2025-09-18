@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what did Emperor Augustus do regarding social and political programs?",
+  "response": [
+    "doc_11652.txt",
+    "doc_11650.txt",
+    "doc_11651.txt",
+    "doc_11647.txt",
+    "doc_11649.txt"
+  ]
+}

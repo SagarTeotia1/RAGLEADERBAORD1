@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s view of the legal status of the declaration?",
+  "response": [
+    "doc_10858.txt",
+    "doc_5583.txt",
+    "doc_5368.txt",
+    "doc_23845.txt",
+    "doc_8324.txt"
+  ]
+}

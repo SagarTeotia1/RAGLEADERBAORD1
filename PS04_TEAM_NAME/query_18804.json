@@ -1,0 +1,10 @@
+{
+  "query": "What did contestants of ‘The Bachelor’ in Australia do after meeting on the show?",
+  "response": [
+    "doc_6267.txt",
+    "doc_10913.txt",
+    "doc_10914.txt",
+    "doc_6268.txt",
+    "doc_6256.txt"
+  ]
+}

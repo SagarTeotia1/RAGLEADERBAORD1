@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the James Bond movie that won an Oscar for Best Sound Effects?",
+  "response": [
+    "doc_9788.txt",
+    "doc_9792.txt",
+    "doc_9786.txt",
+    "doc_9793.txt",
+    "doc_9794.txt"
+  ]
+}

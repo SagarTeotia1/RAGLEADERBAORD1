@@ -1,0 +1,10 @@
+{
+  "query": "When did the *Wars* series debut in Japan?",
+  "response": [
+    "doc_2925.txt",
+    "doc_2928.txt",
+    "doc_2927.txt",
+    "doc_11773.txt",
+    "doc_11777.txt"
+  ]
+}

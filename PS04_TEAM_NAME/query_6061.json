@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is a potential obstacle for women on the University of Illinois campus?",
+  "response": [
+    "doc_11695.txt",
+    "doc_3532.txt",
+    "doc_5931.txt",
+    "doc_12820.txt",
+    "doc_11694.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What agreements did former Senator Paul arrange?",
+  "response": [
+    "doc_3082.txt",
+    "doc_12829.txt",
+    "doc_5272.txt",
+    "doc_4868.txt",
+    "doc_19905.txt"
+  ]
+}

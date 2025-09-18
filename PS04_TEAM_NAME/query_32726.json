@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Sergey Lazarev represent Russia in the Eurovision Song Contest, and what was the title of the song he performed?",
+  "response": [
+    "doc_19067.txt",
+    "doc_9899.txt",
+    "doc_616.txt",
+    "doc_3603.txt",
+    "doc_19813.txt"
+  ]
+}

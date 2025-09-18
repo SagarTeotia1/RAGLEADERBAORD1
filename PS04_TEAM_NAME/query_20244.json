@@ -1,0 +1,10 @@
+{
+  "query": "For which war was Theodore Roosevelt awarded the 1906 Nobel Peace Prize?",
+  "response": [
+    "doc_11665.txt",
+    "doc_11664.txt",
+    "doc_11668.txt",
+    "doc_11669.txt",
+    "doc_11662.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Besides “Drum Taps,” what other work by Whitman was included in the 1865 volume?",
+  "response": [
+    "doc_4169.txt",
+    "doc_4165.txt",
+    "doc_4171.txt",
+    "doc_4168.txt",
+    "doc_4166.txt"
+  ]
+}

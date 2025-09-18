@@ -1,0 +1,10 @@
+{
+  "query": "Who was awarded the commission for the bust of John in the United States Senate Catalogue of Fine Art?",
+  "response": [
+    "doc_12453.txt",
+    "doc_12456.txt",
+    "doc_17292.txt",
+    "doc_10763.txt",
+    "doc_17285.txt"
+  ]
+}

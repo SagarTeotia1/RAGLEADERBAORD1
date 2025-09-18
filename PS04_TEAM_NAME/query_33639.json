@@ -1,0 +1,10 @@
+{
+  "query": "What was Celeste’s condition when she awoke?",
+  "response": [
+    "doc_9707.txt",
+    "doc_2504.txt",
+    "doc_23910.txt",
+    "doc_23512.txt",
+    "doc_23507.txt"
+  ]
+}

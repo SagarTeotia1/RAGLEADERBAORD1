@@ -1,0 +1,10 @@
+{
+  "query": "What specific action does a Street Fighter character perform when a player presses the punch button?",
+  "response": [
+    "doc_18639.txt",
+    "doc_18645.txt",
+    "doc_18643.txt",
+    "doc_18642.txt",
+    "doc_18644.txt"
+  ]
+}

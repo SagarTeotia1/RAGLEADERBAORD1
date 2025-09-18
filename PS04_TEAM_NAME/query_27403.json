@@ -1,0 +1,10 @@
+{
+  "query": "Are phytosanitary products from the neonicotinoid family banned in certain EU countries?",
+  "response": [
+    "doc_15926.txt",
+    "doc_18382.txt",
+    "doc_8948.txt",
+    "doc_12488.txt",
+    "doc_10305.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the “Not in Hall of Fame” link, what song did Joan Jett cover on an album, described as “intriguing”?",
+  "response": [
+    "doc_22562.txt",
+    "doc_22552.txt",
+    "doc_22556.txt",
+    "doc_22551.txt",
+    "doc_22559.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was carried out by General Grant?",
+  "response": [
+    "doc_7928.txt",
+    "doc_7929.txt",
+    "doc_7936.txt",
+    "doc_7926.txt",
+    "doc_3850.txt"
+  ]
+}

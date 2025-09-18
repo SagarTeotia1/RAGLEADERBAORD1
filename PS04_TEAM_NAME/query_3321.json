@@ -1,0 +1,10 @@
+{
+  "query": "What musical style was prevalent in 2001 that Rhys contrasted with “Juxtapozed with U”?",
+  "response": [
+    "doc_17718.txt",
+    "doc_17732.txt",
+    "doc_17721.txt",
+    "doc_17722.txt",
+    "doc_17720.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which tribes are specifically mentioned as being located in the Narragansett section of the exhibit?",
+  "response": [
+    "doc_15358.txt",
+    "doc_15354.txt",
+    "doc_15366.txt",
+    "doc_15364.txt",
+    "doc_15356.txt"
+  ]
+}

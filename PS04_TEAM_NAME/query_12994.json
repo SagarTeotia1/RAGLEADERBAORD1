@@ -1,0 +1,10 @@
+{
+  "query": "What types of dance are mentioned as part of the K to 12 Physical Education curriculum?",
+  "response": [
+    "doc_7596.txt",
+    "doc_5857.txt",
+    "doc_5862.txt",
+    "doc_7585.txt",
+    "doc_7597.txt"
+  ]
+}

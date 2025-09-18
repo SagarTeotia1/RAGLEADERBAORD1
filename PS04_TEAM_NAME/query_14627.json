@@ -1,0 +1,10 @@
+{
+  "query": "Who is inspired to create a new identity by the window of Bruce Wayne’s study?",
+  "response": [
+    "doc_8456.txt",
+    "doc_8452.txt",
+    "doc_8458.txt",
+    "doc_8459.txt",
+    "doc_8455.txt"
+  ]
+}

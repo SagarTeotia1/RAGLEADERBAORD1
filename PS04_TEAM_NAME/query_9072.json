@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of Americans are declining slightly as a percentage of the U.S. public?",
+  "response": [
+    "doc_5221.txt",
+    "doc_5224.txt",
+    "doc_20228.txt",
+    "doc_20231.txt",
+    "doc_20233.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which Microsoft Office applications, besides Excel and PowerPoint, can utilize Smart View for Oracle Essbase analysis?",
+  "response": [
+    "doc_21473.txt",
+    "doc_21469.txt",
+    "doc_21476.txt",
+    "doc_21471.txt",
+    "doc_21474.txt"
+  ]
+}

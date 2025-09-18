@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the third album by World Party, and when was it released?",
+  "response": [
+    "doc_13099.txt",
+    "doc_24152.txt",
+    "doc_17727.txt",
+    "doc_1425.txt",
+    "doc_19993.txt"
+  ]
+}

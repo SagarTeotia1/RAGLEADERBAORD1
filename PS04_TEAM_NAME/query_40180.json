@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Napoleon Bonaparte in October 1813?",
+  "response": [
+    "doc_10146.txt",
+    "doc_10154.txt",
+    "doc_10141.txt",
+    "doc_23516.txt",
+    "doc_10142.txt"
+  ]
+}

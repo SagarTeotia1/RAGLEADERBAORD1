@@ -1,0 +1,10 @@
+{
+  "query": "What was Marco Polo’s relationship to the individuals who accompanied him on his trading mission?",
+  "response": [
+    "doc_2309.txt",
+    "doc_2300.txt",
+    "doc_2308.txt",
+    "doc_2298.txt",
+    "doc_2299.txt"
+  ]
+}

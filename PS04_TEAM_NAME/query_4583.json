@@ -1,0 +1,10 @@
+{
+  "query": "Where did John A. Lott receive his preliminary education?",
+  "response": [
+    "doc_14767.txt",
+    "doc_12824.txt",
+    "doc_12845.txt",
+    "doc_19365.txt",
+    "doc_12832.txt"
+  ]
+}

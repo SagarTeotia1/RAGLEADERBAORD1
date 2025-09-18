@@ -1,0 +1,10 @@
+{
+  "query": "Who played Moriarty in an early sound Sherlock?",
+  "response": [
+    "doc_18954.txt",
+    "doc_18823.txt",
+    "doc_18829.txt",
+    "doc_10362.txt",
+    "doc_18866.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What young man is featured prominently in the film *Hell Ride*?",
+  "response": [
+    "doc_3521.txt",
+    "doc_3520.txt",
+    "doc_3518.txt",
+    "doc_23163.txt",
+    "doc_23164.txt"
+  ]
+}

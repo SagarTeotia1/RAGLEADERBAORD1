@@ -1,0 +1,10 @@
+{
+  "query": "What ingredients are used to create a “Salt-rimmed Collins glass” cocktail?",
+  "response": [
+    "doc_3192.txt",
+    "doc_3193.txt",
+    "doc_3191.txt",
+    "doc_3194.txt",
+    "doc_3196.txt"
+  ]
+}

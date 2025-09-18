@@ -1,0 +1,10 @@
+{
+  "query": "What event led to John Borneman’s resignation as Chancellor?",
+  "response": [
+    "doc_21740.txt",
+    "doc_21739.txt",
+    "doc_21733.txt",
+    "doc_11473.txt",
+    "doc_12822.txt"
+  ]
+}

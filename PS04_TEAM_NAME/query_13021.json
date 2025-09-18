@@ -1,0 +1,10 @@
+{
+  "query": "In the Jody Watley letter, what does the author state about Michael Jackson being booed?",
+  "response": [
+    "doc_7604.txt",
+    "doc_7617.txt",
+    "doc_7614.txt",
+    "doc_7608.txt",
+    "doc_7616.txt"
+  ]
+}

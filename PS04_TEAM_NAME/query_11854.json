@@ -1,0 +1,10 @@
+{
+  "query": "What was the grade of the initial cable car line in San Francisco?",
+  "response": [
+    "doc_6888.txt",
+    "doc_6899.txt",
+    "doc_6886.txt",
+    "doc_6890.txt",
+    "doc_6891.txt"
+  ]
+}

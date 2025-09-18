@@ -1,0 +1,10 @@
+{
+  "query": "Who paid Delilah to betray Samson?",
+  "response": [
+    "doc_14524.txt",
+    "doc_14525.txt",
+    "doc_14539.txt",
+    "doc_14533.txt",
+    "doc_14523.txt"
+  ]
+}

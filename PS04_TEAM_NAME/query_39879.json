@@ -1,0 +1,10 @@
+{
+  "query": "What treaty was signed in Tashkent in May 1993?",
+  "response": [
+    "doc_19744.txt",
+    "doc_19737.txt",
+    "doc_19728.txt",
+    "doc_19727.txt",
+    "doc_19739.txt"
+  ]
+}

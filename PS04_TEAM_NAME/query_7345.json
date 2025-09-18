@@ -1,0 +1,10 @@
+{
+  "query": "When did James Christie conduct his first sale at Christie’s auction house?",
+  "response": [
+    "doc_4250.txt",
+    "doc_4259.txt",
+    "doc_4261.txt",
+    "doc_4253.txt",
+    "doc_4252.txt"
+  ]
+}

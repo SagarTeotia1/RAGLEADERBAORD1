@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the potential risk associated with lax nationality laws regarding EU citizenship?",
+  "response": [
+    "doc_12806.txt",
+    "doc_12006.txt",
+    "doc_5636.txt",
+    "doc_17866.txt",
+    "doc_24203.txt"
+  ]
+}

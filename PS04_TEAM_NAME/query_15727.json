@@ -1,0 +1,10 @@
+{
+  "query": "What is the highest number of years a woman has served in the cabinet of the UK Parliament?",
+  "response": [
+    "doc_9121.txt",
+    "doc_9119.txt",
+    "doc_9124.txt",
+    "doc_9117.txt",
+    "doc_9116.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the annual precipitation level along Antarctica?",
+  "response": [
+    "doc_10316.txt",
+    "doc_10326.txt",
+    "doc_10329.txt",
+    "doc_10322.txt",
+    "doc_10330.txt"
+  ]
+}

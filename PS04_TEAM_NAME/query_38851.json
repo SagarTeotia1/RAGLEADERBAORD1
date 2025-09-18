@@ -1,0 +1,10 @@
+{
+  "query": "Who was chosen as Henry Cabot Lodge’s running mate during the 1960 presidential campaign?",
+  "response": [
+    "doc_22757.txt",
+    "doc_22763.txt",
+    "doc_22756.txt",
+    "doc_22755.txt",
+    "doc_22761.txt"
+  ]
+}

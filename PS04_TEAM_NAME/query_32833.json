@@ -1,0 +1,10 @@
+{
+  "query": "How many staff members, including contract staff, does the Foundation employ?",
+  "response": [
+    "doc_12837.txt",
+    "doc_3935.txt",
+    "doc_9120.txt",
+    "doc_10041.txt",
+    "doc_12836.txt"
+  ]
+}

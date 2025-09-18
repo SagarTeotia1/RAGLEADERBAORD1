@@ -1,0 +1,10 @@
+{
+  "query": "Which university was the American Association for the Advancement of Science founded at?",
+  "response": [
+    "doc_21072.txt",
+    "doc_19362.txt",
+    "doc_4808.txt",
+    "doc_13863.txt",
+    "doc_21062.txt"
+  ]
+}

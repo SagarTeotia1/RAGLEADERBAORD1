@@ -1,0 +1,10 @@
+{
+  "query": "What is the current status of the investigation regarding the tax regime applied to the Spanish tax lease system?",
+  "response": [
+    "doc_14769.txt",
+    "doc_948.txt",
+    "doc_22385.txt",
+    "doc_15776.txt",
+    "doc_5489.txt"
+  ]
+}

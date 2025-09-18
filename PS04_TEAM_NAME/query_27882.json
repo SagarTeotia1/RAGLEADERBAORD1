@@ -1,0 +1,10 @@
+{
+  "query": "Who is mentioned as a famous Czech composer and what church did he play at?",
+  "response": [
+    "doc_16211.txt",
+    "doc_16215.txt",
+    "doc_16209.txt",
+    "doc_16214.txt",
+    "doc_16208.txt"
+  ]
+}

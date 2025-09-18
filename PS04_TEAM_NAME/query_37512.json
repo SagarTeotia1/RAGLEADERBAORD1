@@ -1,0 +1,10 @@
+{
+  "query": "In what region of the United States did Billie Jo Kelby live during the Dust Bowl?",
+  "response": [
+    "doc_21985.txt",
+    "doc_21984.txt",
+    "doc_21982.txt",
+    "doc_21981.txt",
+    "doc_21983.txt"
+  ]
+}

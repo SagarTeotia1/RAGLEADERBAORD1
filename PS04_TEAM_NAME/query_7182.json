@@ -1,0 +1,10 @@
+{
+  "query": "What kind of writing did Edgar Allan Poe produce, according to the text?",
+  "response": [
+    "doc_14007.txt",
+    "doc_4147.txt",
+    "doc_4148.txt",
+    "doc_4150.txt",
+    "doc_14006.txt"
+  ]
+}

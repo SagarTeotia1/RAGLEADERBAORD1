@@ -1,0 +1,10 @@
+{
+  "query": "What was William Le Baron Jenney’s role in the construction of the Home Insurance Building?",
+  "response": [
+    "doc_10085.txt",
+    "doc_10087.txt",
+    "doc_10086.txt",
+    "doc_10088.txt",
+    "doc_10089.txt"
+  ]
+}

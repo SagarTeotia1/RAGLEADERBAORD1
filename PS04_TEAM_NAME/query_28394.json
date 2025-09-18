@@ -1,0 +1,10 @@
+{
+  "query": "Based on the provided texts, what historical period saw the writing of the earliest Old Testament books?",
+  "response": [
+    "doc_7132.txt",
+    "doc_22399.txt",
+    "doc_22398.txt",
+    "doc_22403.txt",
+    "doc_7131.txt"
+  ]
+}

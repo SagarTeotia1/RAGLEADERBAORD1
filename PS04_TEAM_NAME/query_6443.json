@@ -1,0 +1,10 @@
+{
+  "query": "What is a recurring element in Stephen King’s stories that is present in the film?",
+  "response": [
+    "doc_3728.txt",
+    "doc_3713.txt",
+    "doc_3717.txt",
+    "doc_3711.txt",
+    "doc_3725.txt"
+  ]
+}

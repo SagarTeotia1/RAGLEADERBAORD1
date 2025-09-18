@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred around the release dates of *Little Big League* and *Angels in the Outfield*?",
+  "response": [
+    "doc_3782.txt",
+    "doc_3785.txt",
+    "doc_3776.txt",
+    "doc_3783.txt",
+    "doc_3777.txt"
+  ]
+}

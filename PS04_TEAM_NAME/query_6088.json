@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what were the victims of the Boston event hailed as?",
+  "response": [
+    "doc_3547.txt",
+    "doc_12370.txt",
+    "doc_12369.txt",
+    "doc_12376.txt",
+    "doc_12368.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which actors starred in the 2010 film *The A-Team*?",
+  "response": [
+    "doc_7655.txt",
+    "doc_20160.txt",
+    "doc_7654.txt",
+    "doc_17034.txt",
+    "doc_3059.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of meats are mentioned in the Char-Broil recipes (e.g., beef, pork, seafood, poultry)?",
+  "response": [
+    "doc_9978.txt",
+    "doc_7089.txt",
+    "doc_9980.txt",
+    "doc_14353.txt",
+    "doc_9983.txt"
+  ]
+}

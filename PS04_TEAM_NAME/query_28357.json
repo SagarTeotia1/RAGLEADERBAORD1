@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked documents, what is the total acreage of a coastal area in Virginia?",
+  "response": [
+    "doc_16492.txt",
+    "doc_2749.txt",
+    "doc_10505.txt",
+    "doc_10504.txt",
+    "doc_10503.txt"
+  ]
+}

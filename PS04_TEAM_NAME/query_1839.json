@@ -1,0 +1,10 @@
+{
+  "query": "What Hebrew term does Dr. Alan Huston use to describe the events of 1989 in Beijing’s Tiananmen Square?",
+  "response": [
+    "doc_1050.txt",
+    "doc_1049.txt",
+    "doc_1046.txt",
+    "doc_1053.txt",
+    "doc_1042.txt"
+  ]
+}

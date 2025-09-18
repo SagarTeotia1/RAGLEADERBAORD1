@@ -1,0 +1,10 @@
+{
+  "query": "What events occurred in China surrounding June 1989?",
+  "response": [
+    "doc_10972.txt",
+    "doc_10982.txt",
+    "doc_10976.txt",
+    "doc_10977.txt",
+    "doc_10981.txt"
+  ]
+}

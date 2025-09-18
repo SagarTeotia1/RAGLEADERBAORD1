@@ -1,0 +1,10 @@
+{
+  "query": "What happened in Czechoslovakia in November 1989?",
+  "response": [
+    "doc_10982.txt",
+    "doc_6653.txt",
+    "doc_15938.txt",
+    "doc_10986.txt",
+    "doc_10981.txt"
+  ]
+}

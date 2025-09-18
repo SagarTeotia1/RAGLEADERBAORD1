@@ -1,0 +1,10 @@
+{
+  "query": "What is the announcer’s famous line referencing Superman?",
+  "response": [
+    "doc_21372.txt",
+    "doc_21368.txt",
+    "doc_21362.txt",
+    "doc_21363.txt",
+    "doc_21364.txt"
+  ]
+}

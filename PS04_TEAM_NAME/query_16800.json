@@ -1,0 +1,10 @@
+{
+  "query": "What event was organized by Cliff Steele in Richmond Park in November 2005?",
+  "response": [
+    "doc_211.txt",
+    "doc_18624.txt",
+    "doc_220.txt",
+    "doc_12017.txt",
+    "doc_4266.txt"
+  ]
+}

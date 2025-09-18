@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Galileo attempting to “free himself from”?",
+  "response": [
+    "doc_16519.txt",
+    "doc_16515.txt",
+    "doc_16516.txt",
+    "doc_16506.txt",
+    "doc_16513.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What musical inspiration did Americans draw from?",
+  "response": [
+    "doc_5860.txt",
+    "doc_15242.txt",
+    "doc_3843.txt",
+    "doc_21908.txt",
+    "doc_21964.txt"
+  ]
+}

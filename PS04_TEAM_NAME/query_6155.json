@@ -1,0 +1,10 @@
+{
+  "query": "What did President Cox state about the attack on Spain’s democracy?",
+  "response": [
+    "doc_3579.txt",
+    "doc_15131.txt",
+    "doc_13569.txt",
+    "doc_22697.txt",
+    "doc_3578.txt"
+  ]
+}

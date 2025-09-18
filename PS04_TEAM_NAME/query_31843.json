@@ -1,0 +1,10 @@
+{
+  "query": "According to the 2015-16 San Jos State Women’s Basketball Roster, what is the player Kuhns’ height?",
+  "response": [
+    "doc_18570.txt",
+    "doc_18568.txt",
+    "doc_18567.txt",
+    "doc_18565.txt",
+    "doc_18566.txt"
+  ]
+}

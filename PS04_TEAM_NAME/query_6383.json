@@ -1,0 +1,10 @@
+{
+  "query": "Who directed “Gideon Rises”?",
+  "response": [
+    "doc_19885.txt",
+    "doc_19881.txt",
+    "doc_19893.txt",
+    "doc_19884.txt",
+    "doc_185.txt"
+  ]
+}

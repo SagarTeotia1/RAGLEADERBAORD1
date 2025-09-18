@@ -1,0 +1,10 @@
+{
+  "query": "What was Madison Bumgarner’s performance in the 2014 postseason?",
+  "response": [
+    "doc_2358.txt",
+    "doc_2350.txt",
+    "doc_2349.txt",
+    "doc_2365.txt",
+    "doc_2361.txt"
+  ]
+}

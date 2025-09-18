@@ -1,0 +1,10 @@
+{
+  "query": "When did “The Superman/Aquaman Hour of Adventure” premiere?",
+  "response": [
+    "doc_21372.txt",
+    "doc_21358.txt",
+    "doc_21362.txt",
+    "doc_21363.txt",
+    "doc_21374.txt"
+  ]
+}

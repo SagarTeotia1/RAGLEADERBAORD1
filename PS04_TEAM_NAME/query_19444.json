@@ -1,0 +1,10 @@
+{
+  "query": "What event was held at Tulane Stadium in 1970, 1972, and 1975?",
+  "response": [
+    "doc_11265.txt",
+    "doc_11269.txt",
+    "doc_11261.txt",
+    "doc_11266.txt",
+    "doc_11255.txt"
+  ]
+}

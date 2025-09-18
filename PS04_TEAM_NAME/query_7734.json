@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the book “United Tweets”?",
+  "response": [
+    "doc_1725.txt",
+    "doc_126.txt",
+    "doc_116.txt",
+    "doc_10954.txt",
+    "doc_10952.txt"
+  ]
+}

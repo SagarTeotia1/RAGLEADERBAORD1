@@ -1,0 +1,10 @@
+{
+  "query": "The passage mentions a specific expense related to vision correction. What is the cost of Mrs. FW’s Lasik eyes?",
+  "response": [
+    "doc_7472.txt",
+    "doc_7471.txt",
+    "doc_8542.txt",
+    "doc_7463.txt",
+    "doc_7473.txt"
+  ]
+}

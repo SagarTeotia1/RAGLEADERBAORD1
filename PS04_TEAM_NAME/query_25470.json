@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the university that Woodrow Wilson attended, despite not graduating?",
+  "response": [
+    "doc_1013.txt",
+    "doc_1012.txt",
+    "doc_1017.txt",
+    "doc_14767.txt",
+    "doc_14762.txt"
+  ]
+}

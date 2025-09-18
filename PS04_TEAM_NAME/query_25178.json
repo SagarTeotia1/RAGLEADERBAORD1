@@ -1,0 +1,10 @@
+{
+  "query": "What significant event took place in Brussels in 1958?",
+  "response": [
+    "doc_2058.txt",
+    "doc_15946.txt",
+    "doc_1628.txt",
+    "doc_14617.txt",
+    "doc_1627.txt"
+  ]
+}

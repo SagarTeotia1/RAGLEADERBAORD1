@@ -1,0 +1,10 @@
+{
+  "query": "What is mentioned about leaving out adjectives in a specific passage from *The Age* newspaper?",
+  "response": [
+    "doc_18322.txt",
+    "doc_3642.txt",
+    "doc_9052.txt",
+    "doc_18318.txt",
+    "doc_3638.txt"
+  ]
+}

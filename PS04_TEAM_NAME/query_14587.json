@@ -1,0 +1,10 @@
+{
+  "query": "What geographical feature is described as forming the largest sheets of fresh water in the Highlands?",
+  "response": [
+    "doc_8431.txt",
+    "doc_8430.txt",
+    "doc_8432.txt",
+    "doc_8428.txt",
+    "doc_370.txt"
+  ]
+}

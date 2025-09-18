@@ -1,0 +1,10 @@
+{
+  "query": "What was the original ratio of metals to silicates on Mercury?",
+  "response": [
+    "doc_12276.txt",
+    "doc_12275.txt",
+    "doc_12280.txt",
+    "doc_12285.txt",
+    "doc_12290.txt"
+  ]
+}

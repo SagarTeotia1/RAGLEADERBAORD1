@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is Twitter’s greatest challenge?",
+  "response": [
+    "doc_5397.txt",
+    "doc_22140.txt",
+    "doc_16109.txt",
+    "doc_23495.txt",
+    "doc_17226.txt"
+  ]
+}

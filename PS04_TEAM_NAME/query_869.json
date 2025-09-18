@@ -1,0 +1,10 @@
+{
+  "query": "What role does Kristin Kreuk portray in the television series *Smallville*?",
+  "response": [
+    "doc_495.txt",
+    "doc_500.txt",
+    "doc_498.txt",
+    "doc_494.txt",
+    "doc_497.txt"
+  ]
+}

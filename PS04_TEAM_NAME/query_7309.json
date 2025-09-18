@@ -1,0 +1,10 @@
+{
+  "query": "Which screen legend did Judy Davis portray in February 2001, according to the provided text?",
+  "response": [
+    "doc_20928.txt",
+    "doc_4236.txt",
+    "doc_20927.txt",
+    "doc_23564.txt",
+    "doc_21391.txt"
+  ]
+}

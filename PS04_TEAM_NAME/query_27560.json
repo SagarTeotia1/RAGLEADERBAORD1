@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked articles, what did Charles Schulz’s father experience that left him partially blind?",
+  "response": [
+    "doc_12270.txt",
+    "doc_16026.txt",
+    "doc_12269.txt",
+    "doc_17196.txt",
+    "doc_19540.txt"
+  ]
+}

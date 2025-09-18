@@ -1,0 +1,10 @@
+{
+  "query": "The passage references a book titled \"This Is What Happy Looks Like.\" What genre does the passage describe this book as being?",
+  "response": [
+    "doc_14986.txt",
+    "doc_14985.txt",
+    "doc_20184.txt",
+    "doc_7037.txt",
+    "doc_6154.txt"
+  ]
+}

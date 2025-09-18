@@ -1,0 +1,10 @@
+{
+  "query": "What historical event is depicted in \"The Birth of a Nation,\" specifically concerning Abraham Lincoln?",
+  "response": [
+    "doc_15481.txt",
+    "doc_15488.txt",
+    "doc_15480.txt",
+    "doc_15487.txt",
+    "doc_15485.txt"
+  ]
+}

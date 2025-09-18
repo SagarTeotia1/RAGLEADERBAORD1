@@ -1,0 +1,10 @@
+{
+  "query": "What was Theresa May’s role before becoming Prime Minister, according to the passage?",
+  "response": [
+    "doc_9121.txt",
+    "doc_21254.txt",
+    "doc_4774.txt",
+    "doc_4772.txt",
+    "doc_15072.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the first broadcast of *The Tonight Show Starring Johnny Carson*?",
+  "response": [
+    "doc_12271.txt",
+    "doc_12267.txt",
+    "doc_12270.txt",
+    "doc_12268.txt",
+    "doc_7738.txt"
+  ]
+}

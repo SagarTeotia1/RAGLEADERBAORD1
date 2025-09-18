@@ -1,0 +1,10 @@
+{
+  "query": "What event did Janis Joplin perform at in June 1967?",
+  "response": [
+    "doc_8019.txt",
+    "doc_8013.txt",
+    "doc_8026.txt",
+    "doc_8020.txt",
+    "doc_8014.txt"
+  ]
+}

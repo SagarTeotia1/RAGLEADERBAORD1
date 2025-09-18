@@ -1,0 +1,10 @@
+{
+  "query": "What profession does Boaz Yakin have, as indicated by the provided text?",
+  "response": [
+    "doc_4723.txt",
+    "doc_4724.txt",
+    "doc_4722.txt",
+    "doc_4726.txt",
+    "doc_4716.txt"
+  ]
+}

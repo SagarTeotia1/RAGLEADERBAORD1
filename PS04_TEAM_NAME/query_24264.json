@@ -1,0 +1,10 @@
+{
+  "query": "Which American poet and essayist is referenced in the passage, and what was a common variation of his name?",
+  "response": [
+    "doc_14083.txt",
+    "doc_14088.txt",
+    "doc_14090.txt",
+    "doc_14072.txt",
+    "doc_14087.txt"
+  ]
+}

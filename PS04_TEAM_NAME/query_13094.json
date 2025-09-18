@@ -1,0 +1,10 @@
+{
+  "query": "What is “The Curse of the Cat People” considered to be?",
+  "response": [
+    "doc_7652.txt",
+    "doc_7651.txt",
+    "doc_21379.txt",
+    "doc_23773.txt",
+    "doc_7559.txt"
+  ]
+}

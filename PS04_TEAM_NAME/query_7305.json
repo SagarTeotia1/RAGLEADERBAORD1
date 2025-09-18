@@ -1,0 +1,10 @@
+{
+  "query": "What charges are the seven Sahrawi human rights defenders facing trial for?",
+  "response": [
+    "doc_4235.txt",
+    "doc_19590.txt",
+    "doc_3127.txt",
+    "doc_3139.txt",
+    "doc_1180.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the subtotal for Article 13 03 02?",
+  "response": [
+    "doc_22197.txt",
+    "doc_6116.txt",
+    "doc_17609.txt",
+    "doc_17611.txt",
+    "doc_17493.txt"
+  ]
+}

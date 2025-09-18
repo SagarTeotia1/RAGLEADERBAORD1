@@ -1,0 +1,10 @@
+{
+  "query": "What type of artwork is Carl Milles known for creating?",
+  "response": [
+    "doc_656.txt",
+    "doc_4816.txt",
+    "doc_21893.txt",
+    "doc_4276.txt",
+    "doc_4814.txt"
+  ]
+}

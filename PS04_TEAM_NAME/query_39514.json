@@ -1,0 +1,10 @@
+{
+  "query": "What species of animals are included in the collection held by Las Vegas blackjack dealer Lisa Weiss?",
+  "response": [
+    "doc_6030.txt",
+    "doc_23392.txt",
+    "doc_6028.txt",
+    "doc_6032.txt",
+    "doc_6040.txt"
+  ]
+}

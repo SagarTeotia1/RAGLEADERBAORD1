@@ -1,0 +1,10 @@
+{
+  "query": "Besides Brescia, in which region of Italy was Marco Ricchiedeo born and active?",
+  "response": [
+    "doc_322.txt",
+    "doc_331.txt",
+    "doc_20426.txt",
+    "doc_327.txt",
+    "doc_323.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What state is Springfield located in, according to the Simpsons Wiki?",
+  "response": [
+    "doc_10705.txt",
+    "doc_12167.txt",
+    "doc_4821.txt",
+    "doc_4211.txt",
+    "doc_8286.txt"
+  ]
+}

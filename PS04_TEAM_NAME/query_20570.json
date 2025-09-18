@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what book inspired by Nassim Taleb’s work is being referenced?",
+  "response": [
+    "doc_11862.txt",
+    "doc_11860.txt",
+    "doc_14870.txt",
+    "doc_11859.txt",
+    "doc_2861.txt"
+  ]
+}

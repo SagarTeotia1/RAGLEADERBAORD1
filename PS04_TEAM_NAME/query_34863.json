@@ -1,0 +1,10 @@
+{
+  "query": "Who composed the original theme song for “Alice in Wonderland”?",
+  "response": [
+    "doc_20310.txt",
+    "doc_20309.txt",
+    "doc_20311.txt",
+    "doc_8181.txt",
+    "doc_17206.txt"
+  ]
+}

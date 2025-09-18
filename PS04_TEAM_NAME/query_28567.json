@@ -1,0 +1,10 @@
+{
+  "query": "What was Lee’s position at the time of his meeting with the Kaiser?",
+  "response": [
+    "doc_16649.txt",
+    "doc_16648.txt",
+    "doc_18395.txt",
+    "doc_7052.txt",
+    "doc_23522.txt"
+  ]
+}

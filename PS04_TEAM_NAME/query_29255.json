@@ -1,0 +1,10 @@
+{
+  "query": "In \"The Castle\" film, what is the location of the Kerrigan family’s home?",
+  "response": [
+    "doc_3725.txt",
+    "doc_3711.txt",
+    "doc_3728.txt",
+    "doc_3719.txt",
+    "doc_3723.txt"
+  ]
+}

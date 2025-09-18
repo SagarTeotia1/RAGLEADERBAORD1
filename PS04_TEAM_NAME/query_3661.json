@@ -1,0 +1,10 @@
+{
+  "query": "What decision did the Spanish Government take regarding the Cubamed project?",
+  "response": [
+    "doc_2146.txt",
+    "doc_2145.txt",
+    "doc_13826.txt",
+    "doc_9170.txt",
+    "doc_4296.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Sadie’s profession, as described in the biography provided?",
+  "response": [
+    "doc_10836.txt",
+    "doc_10834.txt",
+    "doc_10833.txt",
+    "doc_10829.txt",
+    "doc_10835.txt"
+  ]
+}

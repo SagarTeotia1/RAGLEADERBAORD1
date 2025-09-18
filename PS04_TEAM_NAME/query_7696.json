@@ -1,0 +1,10 @@
+{
+  "query": "According to the article, what Emmy Award did Michael Richards win?",
+  "response": [
+    "doc_4469.txt",
+    "doc_4460.txt",
+    "doc_4463.txt",
+    "doc_4474.txt",
+    "doc_4462.txt"
+  ]
+}

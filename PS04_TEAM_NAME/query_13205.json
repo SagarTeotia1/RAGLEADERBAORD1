@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of Reese Witherspoon’s production company?",
+  "response": [
+    "doc_7739.txt",
+    "doc_7740.txt",
+    "doc_7745.txt",
+    "doc_7741.txt",
+    "doc_7746.txt"
+  ]
+}

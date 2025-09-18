@@ -1,0 +1,10 @@
+{
+  "query": "Which artist produced the song “X You”?",
+  "response": [
+    "doc_5371.txt",
+    "doc_11678.txt",
+    "doc_6766.txt",
+    "doc_1424.txt",
+    "doc_1425.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Nobel Prize awarded to John Nash?",
+  "response": [
+    "doc_12825.txt",
+    "doc_12812.txt",
+    "doc_11159.txt",
+    "doc_12814.txt",
+    "doc_12813.txt"
+  ]
+}

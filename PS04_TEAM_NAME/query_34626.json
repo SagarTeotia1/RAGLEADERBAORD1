@@ -1,0 +1,10 @@
+{
+  "query": "What specific lyric from Beck’s song “Loser” describes a person as being “a monkey”?",
+  "response": [
+    "doc_20145.txt",
+    "doc_20146.txt",
+    "doc_20144.txt",
+    "doc_20147.txt",
+    "doc_20150.txt"
+  ]
+}

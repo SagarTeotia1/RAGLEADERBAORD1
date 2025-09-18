@@ -1,0 +1,10 @@
+{
+  "query": "Which government entity formally designated Al-Aqsa as a terrorist entity?",
+  "response": [
+    "doc_1314.txt",
+    "doc_8161.txt",
+    "doc_9942.txt",
+    "doc_5822.txt",
+    "doc_3098.txt"
+  ]
+}

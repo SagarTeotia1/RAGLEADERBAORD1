@@ -1,0 +1,10 @@
+{
+  "query": "How many former players have been inducted into the College Football Hall of Fame for the Wisconsin Badgers?",
+  "response": [
+    "doc_1880.txt",
+    "doc_24240.txt",
+    "doc_6201.txt",
+    "doc_1879.txt",
+    "doc_24239.txt"
+  ]
+}

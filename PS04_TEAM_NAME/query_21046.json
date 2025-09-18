@@ -1,0 +1,10 @@
+{
+  "query": "Which areas of European spending are the Court of Auditors unable to provide assurance on regarding payments?",
+  "response": [
+    "doc_15925.txt",
+    "doc_9147.txt",
+    "doc_9150.txt",
+    "doc_19519.txt",
+    "doc_9151.txt"
+  ]
+}

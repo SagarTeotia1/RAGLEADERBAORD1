@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was a key characteristic of ancient Greek democracy?",
+  "response": [
+    "doc_20299.txt",
+    "doc_20304.txt",
+    "doc_20300.txt",
+    "doc_20303.txt",
+    "doc_20302.txt"
+  ]
+}

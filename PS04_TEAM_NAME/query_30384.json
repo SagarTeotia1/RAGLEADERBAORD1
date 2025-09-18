@@ -1,0 +1,10 @@
+{
+  "query": "What is the Urban Redevelopment Authority’s conviction regarding the Civic Arena?",
+  "response": [
+    "doc_17692.txt",
+    "doc_17684.txt",
+    "doc_17679.txt",
+    "doc_17687.txt",
+    "doc_17677.txt"
+  ]
+}

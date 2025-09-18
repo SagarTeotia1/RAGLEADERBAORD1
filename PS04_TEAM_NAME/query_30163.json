@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary disagreement between the Council and Parliament regarding Heading 5 of the budget?",
+  "response": [
+    "doc_17545.txt",
+    "doc_17542.txt",
+    "doc_8324.txt",
+    "doc_17550.txt",
+    "doc_17549.txt"
+  ]
+}

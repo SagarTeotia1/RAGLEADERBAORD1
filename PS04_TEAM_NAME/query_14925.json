@@ -1,0 +1,10 @@
+{
+  "query": "Which EU legislative priorities were identified by the Danish Presidency?",
+  "response": [
+    "doc_8665.txt",
+    "doc_8666.txt",
+    "doc_8667.txt",
+    "doc_8668.txt",
+    "doc_13374.txt"
+  ]
+}

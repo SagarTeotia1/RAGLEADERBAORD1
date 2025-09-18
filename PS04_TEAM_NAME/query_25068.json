@@ -1,0 +1,10 @@
+{
+  "query": "What instrument did King Frederick William of Prussia play?",
+  "response": [
+    "doc_14558.txt",
+    "doc_14564.txt",
+    "doc_14560.txt",
+    "doc_14553.txt",
+    "doc_14565.txt"
+  ]
+}

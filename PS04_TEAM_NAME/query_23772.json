@@ -1,0 +1,10 @@
+{
+  "query": "What body of water is frequently mentioned in relation to events and locations described in the provided links (e.g., Lake Lucerne, Lake Katrine)?",
+  "response": [
+    "doc_13796.txt",
+    "doc_7348.txt",
+    "doc_13800.txt",
+    "doc_13794.txt",
+    "doc_7342.txt"
+  ]
+}

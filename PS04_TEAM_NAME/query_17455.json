@@ -1,0 +1,10 @@
+{
+  "query": "What is a common element found in Chinese brush paintings, particularly those from the Song dynasty?",
+  "response": [
+    "doc_15838.txt",
+    "doc_15836.txt",
+    "doc_15837.txt",
+    "doc_15834.txt",
+    "doc_15833.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the Ringsister mentioned in the passage?",
+  "response": [
+    "doc_15558.txt",
+    "doc_15557.txt",
+    "doc_4434.txt",
+    "doc_15551.txt",
+    "doc_4432.txt"
+  ]
+}

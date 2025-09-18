@@ -1,0 +1,10 @@
+{
+  "query": "Have Turkish hunter-bombers bombarded the Kurdish village of Sidakan?",
+  "response": [
+    "doc_11436.txt",
+    "doc_12030.txt",
+    "doc_3098.txt",
+    "doc_17466.txt",
+    "doc_1940.txt"
+  ]
+}

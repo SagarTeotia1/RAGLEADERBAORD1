@@ -1,0 +1,10 @@
+{
+  "query": "What were Mao’s three proclaimed tasks regarding China’s development?",
+  "response": [
+    "doc_20986.txt",
+    "doc_10984.txt",
+    "doc_10976.txt",
+    "doc_20983.txt",
+    "doc_20982.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Cellini saltcellar finished?",
+  "response": [
+    "doc_3688.txt",
+    "doc_3686.txt",
+    "doc_3684.txt",
+    "doc_3693.txt",
+    "doc_3685.txt"
+  ]
+}

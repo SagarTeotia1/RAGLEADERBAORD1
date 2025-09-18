@@ -1,0 +1,10 @@
+{
+  "query": "What was the actor known for before adopting a son, Liam?",
+  "response": [
+    "doc_1623.txt",
+    "doc_21483.txt",
+    "doc_4871.txt",
+    "doc_13616.txt",
+    "doc_10357.txt"
+  ]
+}

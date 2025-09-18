@@ -1,0 +1,10 @@
+{
+  "query": "In 1935, what did Salvador Dal describe himself as?",
+  "response": [
+    "doc_11783.txt",
+    "doc_11782.txt",
+    "doc_11784.txt",
+    "doc_11788.txt",
+    "doc_11781.txt"
+  ]
+}

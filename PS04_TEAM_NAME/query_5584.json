@@ -1,0 +1,10 @@
+{
+  "query": "What was Little Richard’s stage name?",
+  "response": [
+    "doc_3260.txt",
+    "doc_3262.txt",
+    "doc_13091.txt",
+    "doc_3263.txt",
+    "doc_3256.txt"
+  ]
+}

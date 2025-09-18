@@ -1,0 +1,10 @@
+{
+  "query": "Who influenced Gian Carlo Menotti’s work more than any other, according to the text?",
+  "response": [
+    "doc_10459.txt",
+    "doc_10457.txt",
+    "doc_10463.txt",
+    "doc_10470.txt",
+    "doc_10464.txt"
+  ]
+}

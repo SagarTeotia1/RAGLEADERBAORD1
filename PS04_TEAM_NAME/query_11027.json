@@ -1,0 +1,10 @@
+{
+  "query": "What Billboard chart did Sheena Easton achieve a number 1 single on?",
+  "response": [
+    "doc_6380.txt",
+    "doc_6384.txt",
+    "doc_6381.txt",
+    "doc_6382.txt",
+    "doc_6383.txt"
+  ]
+}

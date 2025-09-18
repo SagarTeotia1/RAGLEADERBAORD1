@@ -1,0 +1,10 @@
+{
+  "query": "In the provided articles, what was William Castle’s initial reaction to Orson Welles’s potential co-starring role in a film?",
+  "response": [
+    "doc_4912.txt",
+    "doc_4926.txt",
+    "doc_4922.txt",
+    "doc_4910.txt",
+    "doc_7769.txt"
+  ]
+}

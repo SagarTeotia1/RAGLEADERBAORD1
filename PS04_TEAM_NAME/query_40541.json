@@ -1,0 +1,10 @@
+{
+  "query": "Which biblical account explicitly states that Jesus predicted Peter would deny him three times before the cock crowed twice?",
+  "response": [
+    "doc_23702.txt",
+    "doc_23703.txt",
+    "doc_23697.txt",
+    "doc_23705.txt",
+    "doc_23698.txt"
+  ]
+}

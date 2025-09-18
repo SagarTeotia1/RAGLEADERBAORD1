@@ -1,0 +1,10 @@
+{
+  "query": "What financial year is the subject of the draft general budget of the European Union?",
+  "response": [
+    "doc_17614.txt",
+    "doc_17257.txt",
+    "doc_12033.txt",
+    "doc_17620.txt",
+    "doc_17578.txt"
+  ]
+}

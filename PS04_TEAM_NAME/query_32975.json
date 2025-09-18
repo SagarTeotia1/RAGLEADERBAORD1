@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what does the term “Wile E.” signify?",
+  "response": [
+    "doc_19209.txt",
+    "doc_19208.txt",
+    "doc_17005.txt",
+    "doc_1338.txt",
+    "doc_17001.txt"
+  ]
+}

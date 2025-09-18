@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, when was Carthage founded?",
+  "response": [
+    "doc_8346.txt",
+    "doc_8351.txt",
+    "doc_8356.txt",
+    "doc_8352.txt",
+    "doc_8347.txt"
+  ]
+}

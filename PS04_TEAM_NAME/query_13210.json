@@ -1,0 +1,10 @@
+{
+  "query": "What role did Reese Witherspoon play in *Legally Blonde the Musical*?",
+  "response": [
+    "doc_7739.txt",
+    "doc_7741.txt",
+    "doc_7740.txt",
+    "doc_7746.txt",
+    "doc_7745.txt"
+  ]
+}

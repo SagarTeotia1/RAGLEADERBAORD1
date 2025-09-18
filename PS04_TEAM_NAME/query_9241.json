@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what specific element of the film “Rope” was considered controversial?",
+  "response": [
+    "doc_5327.txt",
+    "doc_5325.txt",
+    "doc_5324.txt",
+    "doc_5326.txt",
+    "doc_5323.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what UNESCO World Heritage site is located in central Italy?",
+  "response": [
+    "doc_20240.txt",
+    "doc_20238.txt",
+    "doc_20237.txt",
+    "doc_20244.txt",
+    "doc_20245.txt"
+  ]
+}

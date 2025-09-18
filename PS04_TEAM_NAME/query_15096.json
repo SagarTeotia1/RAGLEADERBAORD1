@@ -1,0 +1,10 @@
+{
+  "query": "Besides hot pots, what other popular trend in Chinese cuisine involves spicy food?",
+  "response": [
+    "doc_8755.txt",
+    "doc_66.txt",
+    "doc_8757.txt",
+    "doc_65.txt",
+    "doc_14360.txt"
+  ]
+}

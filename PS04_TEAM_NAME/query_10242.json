@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is happening in Connecticut related to social issues?",
+  "response": [
+    "doc_4202.txt",
+    "doc_14450.txt",
+    "doc_11202.txt",
+    "doc_4200.txt",
+    "doc_11199.txt"
+  ]
+}

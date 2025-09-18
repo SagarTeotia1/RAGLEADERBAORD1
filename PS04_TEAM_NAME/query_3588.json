@@ -1,0 +1,10 @@
+{
+  "query": "What type of bridge is the Mackinac Bridge described as being similar to in its design?",
+  "response": [
+    "doc_2108.txt",
+    "doc_1646.txt",
+    "doc_5189.txt",
+    "doc_1643.txt",
+    "doc_1641.txt"
+  ]
+}

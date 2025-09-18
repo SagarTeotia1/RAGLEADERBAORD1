@@ -1,0 +1,10 @@
+{
+  "query": "When did Hofstra University hold its first four-year commencement?",
+  "response": [
+    "doc_8981.txt",
+    "doc_8984.txt",
+    "doc_8990.txt",
+    "doc_14767.txt",
+    "doc_7990.txt"
+  ]
+}

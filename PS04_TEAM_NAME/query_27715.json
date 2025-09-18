@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the first Baron Keith created, and what was the basis for the remainder of the title?",
+  "response": [
+    "doc_22254.txt",
+    "doc_1842.txt",
+    "doc_22248.txt",
+    "doc_1835.txt",
+    "doc_22256.txt"
+  ]
+}

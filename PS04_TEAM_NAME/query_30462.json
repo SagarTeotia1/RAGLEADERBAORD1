@@ -1,0 +1,10 @@
+{
+  "query": "What is the relationship between Pablo Neruda and the postman in the film?",
+  "response": [
+    "doc_17707.txt",
+    "doc_17704.txt",
+    "doc_17709.txt",
+    "doc_17699.txt",
+    "doc_17702.txt"
+  ]
+}

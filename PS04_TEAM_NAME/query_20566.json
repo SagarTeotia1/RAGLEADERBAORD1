@@ -1,0 +1,10 @@
+{
+  "query": "How does the Commission intend to solve this kind of problem?",
+  "response": [
+    "doc_16441.txt",
+    "doc_23845.txt",
+    "doc_10501.txt",
+    "doc_14226.txt",
+    "doc_9874.txt"
+  ]
+}

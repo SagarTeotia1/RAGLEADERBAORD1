@@ -1,0 +1,10 @@
+{
+  "query": "What was Saint Nicholas born in?",
+  "response": [
+    "doc_11446.txt",
+    "doc_7398.txt",
+    "doc_11442.txt",
+    "doc_11452.txt",
+    "doc_11450.txt"
+  ]
+}

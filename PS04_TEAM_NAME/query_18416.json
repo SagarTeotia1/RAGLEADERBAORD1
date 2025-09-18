@@ -1,0 +1,10 @@
+{
+  "query": "What was the concern raised regarding President Obama’s refugee resettlement policy, as mentioned in one of the articles?",
+  "response": [
+    "doc_15261.txt",
+    "doc_16245.txt",
+    "doc_19701.txt",
+    "doc_16240.txt",
+    "doc_16241.txt"
+  ]
+}

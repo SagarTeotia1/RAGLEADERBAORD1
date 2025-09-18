@@ -1,0 +1,10 @@
+{
+  "query": "In 1996 and 1997, what was the score of the game between Oklahoma and Nebraska?",
+  "response": [
+    "doc_24239.txt",
+    "doc_24246.txt",
+    "doc_24250.txt",
+    "doc_24251.txt",
+    "doc_24234.txt"
+  ]
+}

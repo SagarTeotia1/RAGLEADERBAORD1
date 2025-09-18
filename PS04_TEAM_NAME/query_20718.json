@@ -1,0 +1,10 @@
+{
+  "query": "Which group did Marianne Thyssen represent during the debate?",
+  "response": [
+    "doc_6407.txt",
+    "doc_3917.txt",
+    "doc_20519.txt",
+    "doc_20525.txt",
+    "doc_6408.txt"
+  ]
+}

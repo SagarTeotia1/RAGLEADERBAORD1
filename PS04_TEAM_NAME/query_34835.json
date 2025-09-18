@@ -1,0 +1,10 @@
+{
+  "query": "What song is Steve Madewell referencing when he mentions “Jeff’s song Like A Stone”?",
+  "response": [
+    "doc_20043.txt",
+    "doc_20041.txt",
+    "doc_20052.txt",
+    "doc_20042.txt",
+    "doc_12578.txt"
+  ]
+}

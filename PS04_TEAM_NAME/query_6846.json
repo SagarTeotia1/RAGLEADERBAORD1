@@ -1,0 +1,10 @@
+{
+  "query": "What e-book did Stephen King publish that was cracked?",
+  "response": [
+    "doc_3924.txt",
+    "doc_3927.txt",
+    "doc_3728.txt",
+    "doc_3715.txt",
+    "doc_3926.txt"
+  ]
+}

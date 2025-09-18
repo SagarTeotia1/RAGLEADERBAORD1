@@ -1,0 +1,10 @@
+{
+  "query": "Who was Frank Sinatra married to in 1946?",
+  "response": [
+    "doc_735.txt",
+    "doc_743.txt",
+    "doc_734.txt",
+    "doc_731.txt",
+    "doc_728.txt"
+  ]
+}

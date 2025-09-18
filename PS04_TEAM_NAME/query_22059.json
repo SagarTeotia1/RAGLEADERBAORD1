@@ -1,0 +1,10 @@
+{
+  "query": "What was the first season of “The Simpsons” episode “Krusty Gets Busted” originally broadcast on?",
+  "response": [
+    "doc_12734.txt",
+    "doc_12270.txt",
+    "doc_12732.txt",
+    "doc_12733.txt",
+    "doc_17776.txt"
+  ]
+}

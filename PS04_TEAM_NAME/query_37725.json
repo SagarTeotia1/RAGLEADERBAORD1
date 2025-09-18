@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Craig Belden play the role in *Train from Gun Hill*?",
+  "response": [
+    "doc_22117.txt",
+    "doc_1969.txt",
+    "doc_23572.txt",
+    "doc_4876.txt",
+    "doc_16171.txt"
+  ]
+}

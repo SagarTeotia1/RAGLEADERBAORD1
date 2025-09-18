@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided articles, who won the Best Director Oscar in 2007?",
+  "response": [
+    "doc_4917.txt",
+    "doc_4921.txt",
+    "doc_4924.txt",
+    "doc_4918.txt",
+    "doc_3227.txt"
+  ]
+}

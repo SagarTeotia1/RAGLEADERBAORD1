@@ -1,0 +1,10 @@
+{
+  "query": "What was the maximum amount of Senate experience held by Senators between 1949 and 2011?",
+  "response": [
+    "doc_19315.txt",
+    "doc_9117.txt",
+    "doc_19319.txt",
+    "doc_19325.txt",
+    "doc_5967.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Besides “Boy Erased,” what are the names of the other two films produced by Mr. Mudd Productions that feature struggling teenagers?",
+  "response": [
+    "doc_5240.txt",
+    "doc_5239.txt",
+    "doc_11735.txt",
+    "doc_3520.txt",
+    "doc_11734.txt"
+  ]
+}

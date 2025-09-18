@@ -1,0 +1,10 @@
+{
+  "query": "What was the initial cost of the volcano at Knott's Berry Farm?",
+  "response": [
+    "doc_6894.txt",
+    "doc_16375.txt",
+    "doc_16380.txt",
+    "doc_16374.txt",
+    "doc_2501.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the length of the Estoril railway (Lisbon-Cascais)?",
+  "response": [
+    "doc_17641.txt",
+    "doc_17647.txt",
+    "doc_17644.txt",
+    "doc_17639.txt",
+    "doc_17645.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What factors, according to the Commission’s report, primarily drive migration flows from the EU-8 countries?",
+  "response": [
+    "doc_11813.txt",
+    "doc_19354.txt",
+    "doc_22578.txt",
+    "doc_2740.txt",
+    "doc_5634.txt"
+  ]
+}

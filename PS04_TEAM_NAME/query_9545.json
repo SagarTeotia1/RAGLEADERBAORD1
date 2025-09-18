@@ -1,0 +1,10 @@
+{
+  "query": "What are the travel times for the Belgrade to Kosovo Polje train route, and how do they compare to services in the former Yugoslavia?",
+  "response": [
+    "doc_5501.txt",
+    "doc_5502.txt",
+    "doc_2718.txt",
+    "doc_23721.txt",
+    "doc_12900.txt"
+  ]
+}

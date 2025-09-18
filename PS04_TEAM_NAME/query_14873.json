@@ -1,0 +1,10 @@
+{
+  "query": "Which imperial palace in Vienna is now a congress center?",
+  "response": [
+    "doc_8645.txt",
+    "doc_8635.txt",
+    "doc_8638.txt",
+    "doc_8642.txt",
+    "doc_8644.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate amount of annual public and private investment in nanotechnologies R&D in the US?",
+  "response": [
+    "doc_22605.txt",
+    "doc_22618.txt",
+    "doc_22609.txt",
+    "doc_22606.txt",
+    "doc_22612.txt"
+  ]
+}

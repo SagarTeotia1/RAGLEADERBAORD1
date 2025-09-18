@@ -1,0 +1,10 @@
+{
+  "query": "What is the connection between the plays *Cat on a Hot Tin Roof* and *Suddenly Last Summer* as described in one of the linked articles?",
+  "response": [
+    "doc_2508.txt",
+    "doc_2504.txt",
+    "doc_2506.txt",
+    "doc_2502.txt",
+    "doc_2512.txt"
+  ]
+}

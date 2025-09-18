@@ -1,0 +1,10 @@
+{
+  "query": "What is Geraldo Rivera’s birth name, according to the provided text?",
+  "response": [
+    "doc_16329.txt",
+    "doc_16348.txt",
+    "doc_16331.txt",
+    "doc_16335.txt",
+    "doc_16337.txt"
+  ]
+}

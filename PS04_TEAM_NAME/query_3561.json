@@ -1,0 +1,10 @@
+{
+  "query": "What impact did the actions of a Wisconsin Senator have, according to the text?",
+  "response": [
+    "doc_2107.txt",
+    "doc_5980.txt",
+    "doc_2097.txt",
+    "doc_2098.txt",
+    "doc_2089.txt"
+  ]
+}

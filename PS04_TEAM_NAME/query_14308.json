@@ -1,0 +1,10 @@
+{
+  "query": "According to the SCENIHR’s opinion, what are the primary challenges in accurately quantifying the attractiveness of tobacco products in humans?",
+  "response": [
+    "doc_13585.txt",
+    "doc_19392.txt",
+    "doc_13584.txt",
+    "doc_13945.txt",
+    "doc_21877.txt"
+  ]
+}

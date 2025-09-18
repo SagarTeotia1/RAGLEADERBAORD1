@@ -1,0 +1,10 @@
+{
+  "query": "What is George’s difficulty regarding remembering birthdays and anniversaries?",
+  "response": [
+    "doc_22051.txt",
+    "doc_22058.txt",
+    "doc_1486.txt",
+    "doc_22062.txt",
+    "doc_1487.txt"
+  ]
+}

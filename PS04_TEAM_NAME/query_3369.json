@@ -1,0 +1,10 @@
+{
+  "query": "Which team did Denis Savard go to when he was traded to the Chicago Blackhawks?",
+  "response": [
+    "doc_2005.txt",
+    "doc_1993.txt",
+    "doc_1994.txt",
+    "doc_2003.txt",
+    "doc_2006.txt"
+  ]
+}

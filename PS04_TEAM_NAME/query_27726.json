@@ -1,0 +1,10 @@
+{
+  "query": "What was the initial assessment of “Home in a Box” regarding the 1918 Spanish Influenza outbreak in Montana?",
+  "response": [
+    "doc_8954.txt",
+    "doc_4292.txt",
+    "doc_15344.txt",
+    "doc_670.txt",
+    "doc_18142.txt"
+  ]
+}

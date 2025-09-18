@@ -1,0 +1,10 @@
+{
+  "query": "When did the fight between Gene Tunney and Dempsey take place?",
+  "response": [
+    "doc_7232.txt",
+    "doc_7230.txt",
+    "doc_7222.txt",
+    "doc_7221.txt",
+    "doc_7236.txt"
+  ]
+}

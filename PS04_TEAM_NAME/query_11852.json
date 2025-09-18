@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the article about the Stanford Court Hotel?",
+  "response": [
+    "doc_565.txt",
+    "doc_6893.txt",
+    "doc_17817.txt",
+    "doc_6886.txt",
+    "doc_571.txt"
+  ]
+}

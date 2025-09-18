@@ -1,0 +1,10 @@
+{
+  "query": "Which film was released after *Piranha II: The Spawning* (1981)?",
+  "response": [
+    "doc_4984.txt",
+    "doc_4990.txt",
+    "doc_4993.txt",
+    "doc_4991.txt",
+    "doc_4994.txt"
+  ]
+}

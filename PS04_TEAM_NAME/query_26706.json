@@ -1,0 +1,10 @@
+{
+  "query": "Which country won the gold medal in the women’s slalom finals at the Sochi 2014 Winter Olympic Games?",
+  "response": [
+    "doc_15508.txt",
+    "doc_15513.txt",
+    "doc_15517.txt",
+    "doc_15511.txt",
+    "doc_15518.txt"
+  ]
+}

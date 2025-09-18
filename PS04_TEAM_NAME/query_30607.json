@@ -1,0 +1,10 @@
+{
+  "query": "Which artists are mentioned in the passage alongside Bobby Darin?",
+  "response": [
+    "doc_17789.txt",
+    "doc_17784.txt",
+    "doc_17797.txt",
+    "doc_9458.txt",
+    "doc_9460.txt"
+  ]
+}

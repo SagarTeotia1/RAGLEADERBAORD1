@@ -1,0 +1,10 @@
+{
+  "query": "What are the names of the two rivers that meet and flow into San Francisco Bay?",
+  "response": [
+    "doc_3149.txt",
+    "doc_3145.txt",
+    "doc_3147.txt",
+    "doc_3153.txt",
+    "doc_3146.txt"
+  ]
+}

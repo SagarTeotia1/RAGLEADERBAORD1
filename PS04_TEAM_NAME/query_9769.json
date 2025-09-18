@@ -1,0 +1,10 @@
+{
+  "query": "According to the Parliament’s report, how many flights operated by the CIA flew into European airspace between 2001 and 2005?",
+  "response": [
+    "doc_13538.txt",
+    "doc_5637.txt",
+    "doc_14344.txt",
+    "doc_4653.txt",
+    "doc_5638.txt"
+  ]
+}

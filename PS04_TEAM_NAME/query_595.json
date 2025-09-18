@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the book “Experiments in Ethics” published?",
+  "response": [
+    "doc_350.txt",
+    "doc_12814.txt",
+    "doc_14275.txt",
+    "doc_12821.txt",
+    "doc_14271.txt"
+  ]
+}

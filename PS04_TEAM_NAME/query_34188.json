@@ -1,0 +1,10 @@
+{
+  "query": "What legal forms did Richer create based on Parliamentary court cases?",
+  "response": [
+    "doc_16009.txt",
+    "doc_4860.txt",
+    "doc_16003.txt",
+    "doc_458.txt",
+    "doc_7521.txt"
+  ]
+}

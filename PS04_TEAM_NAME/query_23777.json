@@ -1,0 +1,10 @@
+{
+  "query": "Which lake is mentioned in connection with Richard Wagner’s early life and walking tour?",
+  "response": [
+    "doc_13794.txt",
+    "doc_13798.txt",
+    "doc_13796.txt",
+    "doc_13804.txt",
+    "doc_13807.txt"
+  ]
+}

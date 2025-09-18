@@ -1,0 +1,10 @@
+{
+  "query": "What potential consequence did the Commission believe would have resulted if REACH had utilized a different approach in this specific scenario?",
+  "response": [
+    "doc_312.txt",
+    "doc_311.txt",
+    "doc_310.txt",
+    "doc_315.txt",
+    "doc_313.txt"
+  ]
+}

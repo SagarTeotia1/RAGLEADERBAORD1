@@ -1,0 +1,10 @@
+{
+  "query": "Which Harvard professor coached William Alfred, and what was his role in *The Paper Chase*?",
+  "response": [
+    "doc_8980.txt",
+    "doc_8984.txt",
+    "doc_8992.txt",
+    "doc_8993.txt",
+    "doc_8990.txt"
+  ]
+}

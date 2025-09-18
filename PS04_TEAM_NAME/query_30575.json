@@ -1,0 +1,10 @@
+{
+  "query": "What specific legal issues prompted the Commission to initiate proceedings against Greece in 2009?",
+  "response": [
+    "doc_11948.txt",
+    "doc_17771.txt",
+    "doc_18877.txt",
+    "doc_14033.txt",
+    "doc_19241.txt"
+  ]
+}

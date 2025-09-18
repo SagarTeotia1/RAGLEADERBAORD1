@@ -1,0 +1,10 @@
+{
+  "query": "What is Istanbul’s unique geographical position?",
+  "response": [
+    "doc_15045.txt",
+    "doc_15042.txt",
+    "doc_15043.txt",
+    "doc_15044.txt",
+    "doc_15050.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Marilyn Monroe’s age when she starred in “Peyton Place”?",
+  "response": [
+    "doc_736.txt",
+    "doc_731.txt",
+    "doc_728.txt",
+    "doc_734.txt",
+    "doc_730.txt"
+  ]
+}

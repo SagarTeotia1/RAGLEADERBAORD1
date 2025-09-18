@@ -1,0 +1,10 @@
+{
+  "query": "What specific technological areas should Member States prioritize for improvement, according to the passage?",
+  "response": [
+    "doc_15135.txt",
+    "doc_18024.txt",
+    "doc_22989.txt",
+    "doc_21795.txt",
+    "doc_8383.txt"
+  ]
+}

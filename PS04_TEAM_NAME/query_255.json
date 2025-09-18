@@ -1,0 +1,10 @@
+{
+  "query": "What is the population of the Village of Potsdam, New York?",
+  "response": [
+    "doc_135.txt",
+    "doc_8081.txt",
+    "doc_8078.txt",
+    "doc_11306.txt",
+    "doc_8080.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What human remains were found near Abbeville in 1863?",
+  "response": [
+    "doc_1745.txt",
+    "doc_1746.txt",
+    "doc_1751.txt",
+    "doc_1758.txt",
+    "doc_206.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What theatre was the play “Les Fourberies de Scapin” produced at in New York City?",
+  "response": [
+    "doc_248.txt",
+    "doc_7985.txt",
+    "doc_7988.txt",
+    "doc_21996.txt",
+    "doc_17095.txt"
+  ]
+}

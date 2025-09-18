@@ -1,0 +1,10 @@
+{
+  "query": "Which film, directed by Jules Dassin, features a half-hour heist scene shot in near silence without dialogue or music?",
+  "response": [
+    "doc_1888.txt",
+    "doc_1894.txt",
+    "doc_1887.txt",
+    "doc_1886.txt",
+    "doc_1893.txt"
+  ]
+}

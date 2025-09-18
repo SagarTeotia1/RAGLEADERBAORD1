@@ -1,0 +1,10 @@
+{
+  "query": "Who played Kramer in Seinfeld?",
+  "response": [
+    "doc_4459.txt",
+    "doc_4471.txt",
+    "doc_478.txt",
+    "doc_479.txt",
+    "doc_4463.txt"
+  ]
+}

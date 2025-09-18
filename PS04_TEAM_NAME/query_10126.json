@@ -1,0 +1,10 @@
+{
+  "query": "Who is Salman Rushdie associated with in relation to the contest?",
+  "response": [
+    "doc_5876.txt",
+    "doc_22577.txt",
+    "doc_5774.txt",
+    "doc_22574.txt",
+    "doc_22573.txt"
+  ]
+}

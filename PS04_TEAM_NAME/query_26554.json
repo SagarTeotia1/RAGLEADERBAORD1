@@ -1,0 +1,10 @@
+{
+  "query": "What high school did Sarah Hughes attend?",
+  "response": [
+    "doc_15440.txt",
+    "doc_15445.txt",
+    "doc_8994.txt",
+    "doc_8993.txt",
+    "doc_10546.txt"
+  ]
+}

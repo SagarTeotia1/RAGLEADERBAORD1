@@ -1,0 +1,10 @@
+{
+  "query": "What specific measures does the passage call for the EU to implement to assist the Syrian people?",
+  "response": [
+    "doc_987.txt",
+    "doc_15264.txt",
+    "doc_15263.txt",
+    "doc_15257.txt",
+    "doc_15256.txt"
+  ]
+}

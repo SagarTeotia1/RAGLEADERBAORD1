@@ -1,0 +1,10 @@
+{
+  "query": "Which film festival did “L” have its international premiere in 2012?",
+  "response": [
+    "doc_22714.txt",
+    "doc_22713.txt",
+    "doc_3218.txt",
+    "doc_3227.txt",
+    "doc_3228.txt"
+  ]
+}

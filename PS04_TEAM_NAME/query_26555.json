@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is Sarah Hughes’ current occupation?",
+  "response": [
+    "doc_15440.txt",
+    "doc_15445.txt",
+    "doc_11697.txt",
+    "doc_8994.txt",
+    "doc_20407.txt"
+  ]
+}

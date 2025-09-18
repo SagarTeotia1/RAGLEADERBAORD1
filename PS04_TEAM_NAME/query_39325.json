@@ -1,0 +1,10 @@
+{
+  "query": "Has the Council shown any interest in this case?",
+  "response": [
+    "doc_16441.txt",
+    "doc_23026.txt",
+    "doc_11220.txt",
+    "doc_10501.txt",
+    "doc_9668.txt"
+  ]
+}

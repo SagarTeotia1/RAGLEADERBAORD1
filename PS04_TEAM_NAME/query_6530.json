@@ -1,0 +1,10 @@
+{
+  "query": "Who requested a declaration of war on Mexico?",
+  "response": [
+    "doc_3753.txt",
+    "doc_3764.txt",
+    "doc_3762.txt",
+    "doc_3760.txt",
+    "doc_3756.txt"
+  ]
+}

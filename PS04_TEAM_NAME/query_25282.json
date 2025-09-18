@@ -1,0 +1,10 @@
+{
+  "query": "What is Chevy Chase’s given name?",
+  "response": [
+    "doc_14672.txt",
+    "doc_14673.txt",
+    "doc_14675.txt",
+    "doc_14674.txt",
+    "doc_14676.txt"
+  ]
+}

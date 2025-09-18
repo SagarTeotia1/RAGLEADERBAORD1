@@ -1,0 +1,10 @@
+{
+  "query": "What issue was being addressed when an Act was established to determine the location of the national capital?",
+  "response": [
+    "doc_2706.txt",
+    "doc_2705.txt",
+    "doc_2709.txt",
+    "doc_2715.txt",
+    "doc_2707.txt"
+  ]
+}

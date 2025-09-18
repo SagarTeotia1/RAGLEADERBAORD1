@@ -1,0 +1,10 @@
+{
+  "query": "What words appear frequently in the text, such as \"Sir\" or \"Joseph\"?",
+  "response": [
+    "doc_18455.txt",
+    "doc_14411.txt",
+    "doc_14414.txt",
+    "doc_14418.txt",
+    "doc_18325.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Marvin Hamlisch’s yearly salary increase starting in 1974?",
+  "response": [
+    "doc_9819.txt",
+    "doc_9830.txt",
+    "doc_12361.txt",
+    "doc_12360.txt",
+    "doc_12363.txt"
+  ]
+}

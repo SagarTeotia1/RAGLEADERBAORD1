@@ -1,0 +1,10 @@
+{
+  "query": "According to the Pew Charitable Trusts, what is the difference in median wealth between white and Black families?",
+  "response": [
+    "doc_5224.txt",
+    "doc_5220.txt",
+    "doc_5228.txt",
+    "doc_14795.txt",
+    "doc_5225.txt"
+  ]
+}

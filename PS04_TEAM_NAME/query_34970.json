@@ -1,0 +1,10 @@
+{
+  "query": "What was Sarah Siddons primarily known for in the 18th century?",
+  "response": [
+    "doc_20415.txt",
+    "doc_20412.txt",
+    "doc_20405.txt",
+    "doc_20408.txt",
+    "doc_20417.txt"
+  ]
+}

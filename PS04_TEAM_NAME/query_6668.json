@@ -1,0 +1,10 @@
+{
+  "query": "When was Austin High School opened, and in whose honor was it named?",
+  "response": [
+    "doc_14766.txt",
+    "doc_13596.txt",
+    "doc_24008.txt",
+    "doc_15331.txt",
+    "doc_19676.txt"
+  ]
+}

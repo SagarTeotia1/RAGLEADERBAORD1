@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Alec Guinness appear in the film *Who’s Afraid of Virginia Woolf?*",
+  "response": [
+    "doc_1487.txt",
+    "doc_1486.txt",
+    "doc_1485.txt",
+    "doc_1488.txt",
+    "doc_1489.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the reference number associated with the proposal for a European Parliament and Council directive?",
+  "response": [
+    "doc_21823.txt",
+    "doc_21624.txt",
+    "doc_14226.txt",
+    "doc_9874.txt",
+    "doc_14624.txt"
+  ]
+}

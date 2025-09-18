@@ -1,0 +1,10 @@
+{
+  "query": "Which actors appeared in a 1997 episode of *Nash Bridges* alongside Philip Michael Thomas and Tommy Chong?",
+  "response": [
+    "doc_5205.txt",
+    "doc_5209.txt",
+    "doc_5202.txt",
+    "doc_5218.txt",
+    "doc_5204.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What special effect from “The Abyss” was similar to one in “Terminator 2”?",
+  "response": [
+    "doc_4984.txt",
+    "doc_4988.txt",
+    "doc_4990.txt",
+    "doc_4993.txt",
+    "doc_4991.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the individual marry Anne Schlabach?",
+  "response": [
+    "doc_14408.txt",
+    "doc_6744.txt",
+    "doc_21503.txt",
+    "doc_2564.txt",
+    "doc_14415.txt"
+  ]
+}

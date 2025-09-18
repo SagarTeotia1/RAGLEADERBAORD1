@@ -1,0 +1,10 @@
+{
+  "query": "What was Michael Lembeck’s role in the film “The Santa Clause 2”?",
+  "response": [
+    "doc_17638.txt",
+    "doc_486.txt",
+    "doc_15852.txt",
+    "doc_15854.txt",
+    "doc_9274.txt"
+  ]
+}

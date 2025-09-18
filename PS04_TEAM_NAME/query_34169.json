@@ -1,0 +1,10 @@
+{
+  "query": "For whom was Philip Hamilton (the second) named?",
+  "response": [
+    "doc_17295.txt",
+    "doc_19875.txt",
+    "doc_51.txt",
+    "doc_52.txt",
+    "doc_40.txt"
+  ]
+}

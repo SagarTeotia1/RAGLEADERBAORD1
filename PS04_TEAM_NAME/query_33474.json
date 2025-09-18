@@ -1,0 +1,10 @@
+{
+  "query": "In what decade did the savings and loan crisis primarily occur, and what happened to Lincoln Savings & Loan?",
+  "response": [
+    "doc_19511.txt",
+    "doc_19517.txt",
+    "doc_19512.txt",
+    "doc_19513.txt",
+    "doc_19515.txt"
+  ]
+}

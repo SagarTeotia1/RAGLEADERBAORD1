@@ -1,0 +1,10 @@
+{
+  "query": "What should the European Union do regarding intellectual property provisions within the EPA framework?",
+  "response": [
+    "doc_19746.txt",
+    "doc_5393.txt",
+    "doc_4035.txt",
+    "doc_4031.txt",
+    "doc_4033.txt"
+  ]
+}

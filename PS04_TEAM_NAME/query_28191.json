@@ -1,0 +1,10 @@
+{
+  "query": "What type of sports team are the L.A. Kiss and Portland Thunder associated with?",
+  "response": [
+    "doc_10507.txt",
+    "doc_8052.txt",
+    "doc_10517.txt",
+    "doc_8062.txt",
+    "doc_10513.txt"
+  ]
+}

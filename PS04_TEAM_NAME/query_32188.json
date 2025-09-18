@@ -1,0 +1,10 @@
+{
+  "query": "In what year was *Autumn* nominated for an Oscar?",
+  "response": [
+    "doc_20928.txt",
+    "doc_1488.txt",
+    "doc_20927.txt",
+    "doc_4919.txt",
+    "doc_20924.txt"
+  ]
+}

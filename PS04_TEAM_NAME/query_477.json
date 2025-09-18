@@ -1,0 +1,10 @@
+{
+  "query": "What roads connect Mesorrachi with Amfipoli?",
+  "response": [
+    "doc_14202.txt",
+    "doc_8354.txt",
+    "doc_14206.txt",
+    "doc_14205.txt",
+    "doc_8352.txt"
+  ]
+}

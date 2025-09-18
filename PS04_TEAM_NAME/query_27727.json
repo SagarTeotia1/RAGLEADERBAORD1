@@ -1,0 +1,10 @@
+{
+  "query": "What Disney film features Mowgli?",
+  "response": [
+    "doc_16136.txt",
+    "doc_22313.txt",
+    "doc_22318.txt",
+    "doc_22320.txt",
+    "doc_22310.txt"
+  ]
+}

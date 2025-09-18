@@ -1,0 +1,10 @@
+{
+  "query": "What does the title “Cavalleria rusticana” mean in English?",
+  "response": [
+    "doc_323.txt",
+    "doc_320.txt",
+    "doc_333.txt",
+    "doc_321.txt",
+    "doc_322.txt"
+  ]
+}

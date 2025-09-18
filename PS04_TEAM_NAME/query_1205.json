@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the Guns N' Roses tribute band mentioned in one of the articles?",
+  "response": [
+    "doc_679.txt",
+    "doc_681.txt",
+    "doc_684.txt",
+    "doc_685.txt",
+    "doc_680.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Donald Trump’s proposed method for funding his immigration plan, as described in the Wonkette article?",
+  "response": [
+    "doc_19303.txt",
+    "doc_19302.txt",
+    "doc_18686.txt",
+    "doc_18692.txt",
+    "doc_18691.txt"
+  ]
+}

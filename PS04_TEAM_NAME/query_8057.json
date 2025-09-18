@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is a high priority for the EU’s common foreign and security policy?",
+  "response": [
+    "doc_22809.txt",
+    "doc_17353.txt",
+    "doc_5984.txt",
+    "doc_24175.txt",
+    "doc_22581.txt"
+  ]
+}

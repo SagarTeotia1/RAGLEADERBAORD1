@@ -1,0 +1,10 @@
+{
+  "query": "Where was the 1974 NBA All-Star Game held?",
+  "response": [
+    "doc_24004.txt",
+    "doc_20201.txt",
+    "doc_575.txt",
+    "doc_20202.txt",
+    "doc_10511.txt"
+  ]
+}

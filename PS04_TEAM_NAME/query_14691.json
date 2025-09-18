@@ -1,0 +1,10 @@
+{
+  "query": "What does Jack ask Rose to draw her like?",
+  "response": [
+    "doc_8488.txt",
+    "doc_8487.txt",
+    "doc_8473.txt",
+    "doc_8477.txt",
+    "doc_8483.txt"
+  ]
+}

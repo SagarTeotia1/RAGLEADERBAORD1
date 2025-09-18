@@ -1,0 +1,10 @@
+{
+  "query": "What was the year Jack Kerouac published *On the Road*?",
+  "response": [
+    "doc_9241.txt",
+    "doc_9244.txt",
+    "doc_9229.txt",
+    "doc_9237.txt",
+    "doc_9246.txt"
+  ]
+}

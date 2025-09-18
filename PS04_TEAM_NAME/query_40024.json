@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Swedish film “Dear John” released?",
+  "response": [
+    "doc_7686.txt",
+    "doc_23574.txt",
+    "doc_20588.txt",
+    "doc_19894.txt",
+    "doc_20927.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what was a notable aspect of Hunter S. Thompson’s personal possessions?",
+  "response": [
+    "doc_15691.txt",
+    "doc_15688.txt",
+    "doc_15686.txt",
+    "doc_15687.txt",
+    "doc_15689.txt"
+  ]
+}

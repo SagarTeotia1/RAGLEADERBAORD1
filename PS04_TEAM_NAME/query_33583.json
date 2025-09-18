@@ -1,0 +1,10 @@
+{
+  "query": "What was Ron Reagan’s role in pursuing missile defenses?",
+  "response": [
+    "doc_20675.txt",
+    "doc_20676.txt",
+    "doc_20671.txt",
+    "doc_20672.txt",
+    "doc_19558.txt"
+  ]
+}

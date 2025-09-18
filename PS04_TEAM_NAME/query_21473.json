@@ -1,0 +1,10 @@
+{
+  "query": "When did the City of Boston come under American control?",
+  "response": [
+    "doc_6608.txt",
+    "doc_6609.txt",
+    "doc_6610.txt",
+    "doc_6611.txt",
+    "doc_12368.txt"
+  ]
+}

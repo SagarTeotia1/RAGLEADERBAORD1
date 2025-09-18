@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, from what Latin word does the English word “ounce” derive?",
+  "response": [
+    "doc_12753.txt",
+    "doc_12739.txt",
+    "doc_12738.txt",
+    "doc_12742.txt",
+    "doc_12743.txt"
+  ]
+}

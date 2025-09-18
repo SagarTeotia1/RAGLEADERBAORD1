@@ -1,0 +1,10 @@
+{
+  "query": "What specific regions were the subject of a fact-finding mission conducted by the Committee on Petitions in 2007?",
+  "response": [
+    "doc_16884.txt",
+    "doc_16892.txt",
+    "doc_2635.txt",
+    "doc_23232.txt",
+    "doc_16889.txt"
+  ]
+}

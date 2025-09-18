@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Regulation (EC) No 261/2004 adopted?",
+  "response": [
+    "doc_24096.txt",
+    "doc_3021.txt",
+    "doc_14624.txt",
+    "doc_3022.txt",
+    "doc_2635.txt"
+  ]
+}

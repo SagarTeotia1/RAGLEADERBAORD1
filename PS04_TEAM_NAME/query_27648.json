@@ -1,0 +1,10 @@
+{
+  "query": "What specific requirement does the Commission have for major projects exceeding EUR 25 million in the environment or EUR 50 million in other fields?",
+  "response": [
+    "doc_16072.txt",
+    "doc_20295.txt",
+    "doc_14215.txt",
+    "doc_8875.txt",
+    "doc_14214.txt"
+  ]
+}

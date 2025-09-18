@@ -1,0 +1,10 @@
+{
+  "query": "Which actors starred in *Love and Death*?",
+  "response": [
+    "doc_23561.txt",
+    "doc_4871.txt",
+    "doc_23562.txt",
+    "doc_18863.txt",
+    "doc_11732.txt"
+  ]
+}

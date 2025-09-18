@@ -1,0 +1,10 @@
+{
+  "query": "How did the 1997-1998 forest fires impact air quality in Singapore and Kuala Lumpur, Malaysia?",
+  "response": [
+    "doc_16443.txt",
+    "doc_16444.txt",
+    "doc_19799.txt",
+    "doc_19797.txt",
+    "doc_19796.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was the manager of the Yankees at the time of the events described?",
+  "response": [
+    "doc_12439.txt",
+    "doc_12438.txt",
+    "doc_12437.txt",
+    "doc_12435.txt",
+    "doc_12434.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s primary argument against continuing the reduced VAT rate experiment?",
+  "response": [
+    "doc_18093.txt",
+    "doc_12148.txt",
+    "doc_18092.txt",
+    "doc_12147.txt",
+    "doc_3593.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific technical element was used in the creation of Stromboli’s cart, as mentioned in the text?",
+  "response": [
+    "doc_624.txt",
+    "doc_20252.txt",
+    "doc_8686.txt",
+    "doc_7575.txt",
+    "doc_1957.txt"
+  ]
+}

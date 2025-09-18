@@ -1,0 +1,10 @@
+{
+  "query": "What ingredients are used in a traditional Peruvian pisco sour?",
+  "response": [
+    "doc_15190.txt",
+    "doc_15191.txt",
+    "doc_4943.txt",
+    "doc_4948.txt",
+    "doc_4946.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which Swedish artist did John Dahlbäck collaborate with on the song “Life (Diamonds in the Dark)”?",
+  "response": [
+    "doc_22859.txt",
+    "doc_22808.txt",
+    "doc_16279.txt",
+    "doc_12407.txt",
+    "doc_16351.txt"
+  ]
+}

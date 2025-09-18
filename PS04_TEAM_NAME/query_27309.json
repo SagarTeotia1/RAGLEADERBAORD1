@@ -1,0 +1,10 @@
+{
+  "query": "What three groups of countries reached an agreement at the UN climate conference in Durban?",
+  "response": [
+    "doc_15879.txt",
+    "doc_15939.txt",
+    "doc_8465.txt",
+    "doc_10526.txt",
+    "doc_21633.txt"
+  ]
+}

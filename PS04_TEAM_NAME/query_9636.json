@@ -1,0 +1,10 @@
+{
+  "query": "What award did Paul McCartney’s 2002 tour receive according to Billboard Magazine?",
+  "response": [
+    "doc_5568.txt",
+    "doc_5567.txt",
+    "doc_5570.txt",
+    "doc_908.txt",
+    "doc_5569.txt"
+  ]
+}

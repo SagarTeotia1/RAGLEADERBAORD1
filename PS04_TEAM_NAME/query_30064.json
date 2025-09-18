@@ -1,0 +1,10 @@
+{
+  "query": "How much was allocated to Trans-European Networks (TENs) within the PDB, and what specific budget lines were associated with this funding?",
+  "response": [
+    "doc_17599.txt",
+    "doc_17480.txt",
+    "doc_17600.txt",
+    "doc_17607.txt",
+    "doc_17601.txt"
+  ]
+}

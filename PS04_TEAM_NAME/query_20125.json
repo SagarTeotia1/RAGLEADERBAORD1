@@ -1,0 +1,10 @@
+{
+  "query": "Famous for playing which androgynous “Saturday Night Live” character did Julia Sweeney star in “God Said ‘Ha!’”?",
+  "response": [
+    "doc_11623.txt",
+    "doc_11625.txt",
+    "doc_11628.txt",
+    "doc_11627.txt",
+    "doc_11624.txt"
+  ]
+}

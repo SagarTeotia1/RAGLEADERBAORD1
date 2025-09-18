@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the singer associated with the name “Reddy” according to the fourth URL?",
+  "response": [
+    "doc_16660.txt",
+    "doc_16668.txt",
+    "doc_16663.txt",
+    "doc_16662.txt",
+    "doc_16666.txt"
+  ]
+}

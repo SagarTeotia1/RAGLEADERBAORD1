@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what is King David compared to, and why?",
+  "response": [
+    "doc_15153.txt",
+    "doc_1251.txt",
+    "doc_15148.txt",
+    "doc_15149.txt",
+    "doc_15150.txt"
+  ]
+}

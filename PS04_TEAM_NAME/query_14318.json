@@ -1,0 +1,10 @@
+{
+  "query": "Which of the listed sources highlights Bob Dylan’s influence on songwriting, and what kind of songwriters are included in that list?",
+  "response": [
+    "doc_8310.txt",
+    "doc_8300.txt",
+    "doc_10107.txt",
+    "doc_8311.txt",
+    "doc_8304.txt"
+  ]
+}

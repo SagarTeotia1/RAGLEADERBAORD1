@@ -1,0 +1,10 @@
+{
+  "query": "What action is Parliament requesting the Commission to undertake regarding the use of EC funds?",
+  "response": [
+    "doc_14094.txt",
+    "doc_9150.txt",
+    "doc_9151.txt",
+    "doc_13305.txt",
+    "doc_23975.txt"
+  ]
+}

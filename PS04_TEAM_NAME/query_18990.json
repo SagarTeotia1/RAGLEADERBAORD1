@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what is the relationship between Article I, Section 15 and the Eighth Amendment?",
+  "response": [
+    "doc_10990.txt",
+    "doc_11005.txt",
+    "doc_10991.txt",
+    "doc_10996.txt",
+    "doc_10997.txt"
+  ]
+}

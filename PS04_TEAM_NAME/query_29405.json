@@ -1,0 +1,10 @@
+{
+  "query": "What is the U.S. representative’s official title at the United Nations?",
+  "response": [
+    "doc_17115.txt",
+    "doc_15234.txt",
+    "doc_15231.txt",
+    "doc_15233.txt",
+    "doc_15236.txt"
+  ]
+}

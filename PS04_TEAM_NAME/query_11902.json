@@ -1,0 +1,10 @@
+{
+  "query": "Which author wrote “The Robe,” a novel that includes a depiction of the crucifixion of Jesus?",
+  "response": [
+    "doc_6921.txt",
+    "doc_6923.txt",
+    "doc_6922.txt",
+    "doc_6932.txt",
+    "doc_6936.txt"
+  ]
+}

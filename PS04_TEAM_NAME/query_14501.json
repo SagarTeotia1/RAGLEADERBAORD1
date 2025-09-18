@@ -1,0 +1,10 @@
+{
+  "query": "When did Doc Brown take Marty and his girlfriend to 2015?",
+  "response": [
+    "doc_8391.txt",
+    "doc_8394.txt",
+    "doc_8388.txt",
+    "doc_8390.txt",
+    "doc_8392.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What role did the Russian secret police allegedly play in events like the Great War and the Russian Revolution, as suggested by the texts?",
+  "response": [
+    "doc_11982.txt",
+    "doc_11981.txt",
+    "doc_11991.txt",
+    "doc_11988.txt",
+    "doc_11984.txt"
+  ]
+}

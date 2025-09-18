@@ -1,0 +1,10 @@
+{
+  "query": "What types of research activities were conducted for Parliament’s governing bodies and Administration?",
+  "response": [
+    "doc_22222.txt",
+    "doc_22221.txt",
+    "doc_13188.txt",
+    "doc_13190.txt",
+    "doc_22223.txt"
+  ]
+}

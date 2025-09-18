@@ -1,0 +1,10 @@
+{
+  "query": "On what Billboard chart did “I Like It, I Love It” debut?",
+  "response": [
+    "doc_12251.txt",
+    "doc_12252.txt",
+    "doc_12253.txt",
+    "doc_20559.txt",
+    "doc_12254.txt"
+  ]
+}

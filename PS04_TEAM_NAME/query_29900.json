@@ -1,0 +1,10 @@
+{
+  "query": "What committee was initially asked for its opinion regarding Procedure 2005/2146(INI)?",
+  "response": [
+    "doc_2635.txt",
+    "doc_4530.txt",
+    "doc_8324.txt",
+    "doc_16744.txt",
+    "doc_13392.txt"
+  ]
+}

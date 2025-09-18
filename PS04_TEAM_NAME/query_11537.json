@@ -1,0 +1,10 @@
+{
+  "query": "What is the record that Blatt achieved as an NBA coach during the game?",
+  "response": [
+    "doc_6715.txt",
+    "doc_6721.txt",
+    "doc_5579.txt",
+    "doc_6719.txt",
+    "doc_6720.txt"
+  ]
+}

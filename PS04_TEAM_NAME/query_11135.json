@@ -1,0 +1,10 @@
+{
+  "query": "What vaccine is required for travelers arriving from yellow-fever-infected countries in Africa or the Americas?",
+  "response": [
+    "doc_838.txt",
+    "doc_836.txt",
+    "doc_835.txt",
+    "doc_848.txt",
+    "doc_4416.txt"
+  ]
+}

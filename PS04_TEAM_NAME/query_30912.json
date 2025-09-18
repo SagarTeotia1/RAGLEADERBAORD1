@@ -1,0 +1,10 @@
+{
+  "query": "What specific type of equipment is mentioned as an exception to the Directive’s application during the transitional period?",
+  "response": [
+    "doc_18012.txt",
+    "doc_18010.txt",
+    "doc_18011.txt",
+    "doc_18044.txt",
+    "doc_18043.txt"
+  ]
+}

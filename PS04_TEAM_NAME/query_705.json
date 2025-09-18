@@ -1,0 +1,10 @@
+{
+  "query": "When was Oscar Micheaux’s film, “Deceit,” released?",
+  "response": [
+    "doc_402.txt",
+    "doc_401.txt",
+    "doc_15481.txt",
+    "doc_400.txt",
+    "doc_15487.txt"
+  ]
+}

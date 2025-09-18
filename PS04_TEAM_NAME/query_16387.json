@@ -1,0 +1,10 @@
+{
+  "query": "When were the nine DVD compilations released in Japan, and what was the timeframe of those releases?",
+  "response": [
+    "doc_9516.txt",
+    "doc_11763.txt",
+    "doc_11777.txt",
+    "doc_22674.txt",
+    "doc_21619.txt"
+  ]
+}

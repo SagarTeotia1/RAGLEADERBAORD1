@@ -1,0 +1,10 @@
+{
+  "query": "What is the fifth largest manufacturing center in Virginia?",
+  "response": [
+    "doc_10504.txt",
+    "doc_2424.txt",
+    "doc_7406.txt",
+    "doc_20722.txt",
+    "doc_20719.txt"
+  ]
+}

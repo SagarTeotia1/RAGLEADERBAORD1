@@ -1,0 +1,10 @@
+{
+  "query": "What types of toppings are mentioned for Greco's famous pizzas?",
+  "response": [
+    "doc_15787.txt",
+    "doc_14361.txt",
+    "doc_15784.txt",
+    "doc_10244.txt",
+    "doc_15786.txt"
+  ]
+}

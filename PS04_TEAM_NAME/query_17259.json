@@ -1,0 +1,10 @@
+{
+  "query": "How many detailed written questions did the EU submit to China regarding the Trade Policy Review?",
+  "response": [
+    "doc_11681.txt",
+    "doc_9986.txt",
+    "doc_805.txt",
+    "doc_23720.txt",
+    "doc_18119.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the magnitude of the largest U.S. earthquake that struck Alaska in 1964?",
+  "response": [
+    "doc_16678.txt",
+    "doc_16231.txt",
+    "doc_16675.txt",
+    "doc_7581.txt",
+    "doc_16672.txt"
+  ]
+}

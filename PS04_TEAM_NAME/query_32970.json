@@ -1,0 +1,10 @@
+{
+  "query": "How many species were counted during the 26th annual Hawk Ridge bird observation event?",
+  "response": [
+    "doc_4490.txt",
+    "doc_4485.txt",
+    "doc_4487.txt",
+    "doc_4488.txt",
+    "doc_4489.txt"
+  ]
+}

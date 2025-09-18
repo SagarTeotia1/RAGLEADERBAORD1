@@ -1,0 +1,10 @@
+{
+  "query": "What type of university is ORU classified as?",
+  "response": [
+    "doc_4623.txt",
+    "doc_4607.txt",
+    "doc_4608.txt",
+    "doc_4617.txt",
+    "doc_4609.txt"
+  ]
+}

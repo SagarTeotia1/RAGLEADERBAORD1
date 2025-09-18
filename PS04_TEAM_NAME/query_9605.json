@@ -1,0 +1,10 @@
+{
+  "query": "Where does the passage specifically mention Woody Allen’s quote regarding bisexuality?",
+  "response": [
+    "doc_5550.txt",
+    "doc_5549.txt",
+    "doc_5548.txt",
+    "doc_5556.txt",
+    "doc_5543.txt"
+  ]
+}

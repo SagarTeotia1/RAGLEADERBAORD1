@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Kate Winslet’s character’s demeanor in the film?",
+  "response": [
+    "doc_8487.txt",
+    "doc_8481.txt",
+    "doc_8486.txt",
+    "doc_8482.txt",
+    "doc_8488.txt"
+  ]
+}

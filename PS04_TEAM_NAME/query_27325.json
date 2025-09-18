@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is a notable physical characteristic of Mark?",
+  "response": [
+    "doc_15766.txt",
+    "doc_9131.txt",
+    "doc_15758.txt",
+    "doc_1235.txt",
+    "doc_15765.txt"
+  ]
+}

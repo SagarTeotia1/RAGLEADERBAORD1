@@ -1,0 +1,10 @@
+{
+  "query": "What movie is described as “a filmed version of Harry Potter and the Sorcerer’s Stone, adapted from the wildly popular book by J.K.”?",
+  "response": [
+    "doc_16994.txt",
+    "doc_222.txt",
+    "doc_217.txt",
+    "doc_15553.txt",
+    "doc_218.txt"
+  ]
+}

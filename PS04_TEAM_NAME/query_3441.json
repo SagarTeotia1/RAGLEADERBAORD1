@@ -1,0 +1,10 @@
+{
+  "query": "When did Teresa Heinz marry John Heinz?",
+  "response": [
+    "doc_2041.txt",
+    "doc_2033.txt",
+    "doc_2035.txt",
+    "doc_2032.txt",
+    "doc_2038.txt"
+  ]
+}

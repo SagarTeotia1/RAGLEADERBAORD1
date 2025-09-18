@@ -1,0 +1,10 @@
+{
+  "query": "Where is TRIUMF located, and which university houses it?",
+  "response": [
+    "doc_16592.txt",
+    "doc_16591.txt",
+    "doc_2608.txt",
+    "doc_2609.txt",
+    "doc_8868.txt"
+  ]
+}

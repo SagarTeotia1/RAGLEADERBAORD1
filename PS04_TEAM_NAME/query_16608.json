@@ -1,0 +1,10 @@
+{
+  "query": "Which borders does the passage state are delineated by Novgorod?",
+  "response": [
+    "doc_23409.txt",
+    "doc_23411.txt",
+    "doc_23410.txt",
+    "doc_9619.txt",
+    "doc_19732.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In 1996, what limited edition toy was sold at Graceland Gifts in Memphis?",
+  "response": [
+    "doc_9071.txt",
+    "doc_9075.txt",
+    "doc_9072.txt",
+    "doc_6184.txt",
+    "doc_9079.txt"
+  ]
+}

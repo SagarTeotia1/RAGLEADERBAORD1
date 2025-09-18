@@ -1,0 +1,10 @@
+{
+  "query": "In 1586, what type of goods were being shipped from Liverpool?",
+  "response": [
+    "doc_19473.txt",
+    "doc_19470.txt",
+    "doc_20242.txt",
+    "doc_19474.txt",
+    "doc_15846.txt"
+  ]
+}

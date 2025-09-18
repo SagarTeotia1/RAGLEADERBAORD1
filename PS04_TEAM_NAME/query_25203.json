@@ -1,0 +1,10 @@
+{
+  "query": "What was Maurice Pialat’s cause of death?",
+  "response": [
+    "doc_11478.txt",
+    "doc_6133.txt",
+    "doc_6131.txt",
+    "doc_1992.txt",
+    "doc_6129.txt"
+  ]
+}

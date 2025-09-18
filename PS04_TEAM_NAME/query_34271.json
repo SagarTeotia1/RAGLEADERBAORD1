@@ -1,0 +1,10 @@
+{
+  "query": "How many copies of “Dedication 3” did Lil Wayne’s mixtape sell in the United States?",
+  "response": [
+    "doc_19923.txt",
+    "doc_19922.txt",
+    "doc_19921.txt",
+    "doc_19920.txt",
+    "doc_4735.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "On which CNN channels and times does the show “Erin Burnett OutFront” air?",
+  "response": [
+    "doc_20607.txt",
+    "doc_20608.txt",
+    "doc_20606.txt",
+    "doc_6807.txt",
+    "doc_14337.txt"
+  ]
+}

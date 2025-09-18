@@ -1,0 +1,10 @@
+{
+  "query": "Which movies were mentioned as having scenes influenced by Harold Lloyd, *What’s Up, Doc?*, and *4 Superman* movies?",
+  "response": [
+    "doc_1893.txt",
+    "doc_1892.txt",
+    "doc_21372.txt",
+    "doc_1886.txt",
+    "doc_21363.txt"
+  ]
+}

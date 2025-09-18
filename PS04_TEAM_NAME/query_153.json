@@ -1,0 +1,10 @@
+{
+  "query": "In what year did SMU finish their first winning season since the football program resumed operations?",
+  "response": [
+    "doc_14819.txt",
+    "doc_75.txt",
+    "doc_14818.txt",
+    "doc_24240.txt",
+    "doc_20067.txt"
+  ]
+}

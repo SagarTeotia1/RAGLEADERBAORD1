@@ -1,0 +1,10 @@
+{
+  "query": "In what year did *Maho Girls PreCure!* air on ABC in Japan?",
+  "response": [
+    "doc_593.txt",
+    "doc_10567.txt",
+    "doc_594.txt",
+    "doc_11763.txt",
+    "doc_11777.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which instrument prominently establishes the opening theme in Mahler’s Symphony No. 3?",
+  "response": [
+    "doc_19619.txt",
+    "doc_19613.txt",
+    "doc_19620.txt",
+    "doc_19612.txt",
+    "doc_19615.txt"
+  ]
+}

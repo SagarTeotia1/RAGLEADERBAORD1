@@ -1,0 +1,10 @@
+{
+  "query": "What was the author doing during the first day of their European tour?",
+  "response": [
+    "doc_20285.txt",
+    "doc_12335.txt",
+    "doc_20278.txt",
+    "doc_16214.txt",
+    "doc_16213.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where is Konstanz situated?",
+  "response": [
+    "doc_23830.txt",
+    "doc_23831.txt",
+    "doc_23824.txt",
+    "doc_23825.txt",
+    "doc_23523.txt"
+  ]
+}

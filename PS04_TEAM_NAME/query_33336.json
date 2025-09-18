@@ -1,0 +1,10 @@
+{
+  "query": "What is the famous opening line of Shakespeare’s play *Richard III*?",
+  "response": [
+    "doc_19420.txt",
+    "doc_19419.txt",
+    "doc_19421.txt",
+    "doc_19425.txt",
+    "doc_19424.txt"
+  ]
+}

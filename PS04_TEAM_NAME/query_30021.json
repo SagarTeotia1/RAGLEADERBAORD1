@@ -1,0 +1,10 @@
+{
+  "query": "What are some of the ways doctors might use X-rays or scans to diagnose conditions, as described in the documents?",
+  "response": [
+    "doc_17451.txt",
+    "doc_17455.txt",
+    "doc_17461.txt",
+    "doc_17460.txt",
+    "doc_17453.txt"
+  ]
+}

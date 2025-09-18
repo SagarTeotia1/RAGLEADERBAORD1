@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s expectation regarding the registration requirements for substances like inverted sugar, considering the known composition of its constituents?",
+  "response": [
+    "doc_18740.txt",
+    "doc_18741.txt",
+    "doc_3079.txt",
+    "doc_18738.txt",
+    "doc_9059.txt"
+  ]
+}

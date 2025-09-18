@@ -1,0 +1,10 @@
+{
+  "query": "What was the queen’s dressmaker’s connection to a German family?",
+  "response": [
+    "doc_1082.txt",
+    "doc_9482.txt",
+    "doc_9490.txt",
+    "doc_21514.txt",
+    "doc_9477.txt"
+  ]
+}

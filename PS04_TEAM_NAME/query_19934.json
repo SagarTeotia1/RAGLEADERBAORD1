@@ -1,0 +1,10 @@
+{
+  "query": "What TV series has Rubén appeared in?",
+  "response": [
+    "doc_9517.txt",
+    "doc_9516.txt",
+    "doc_17034.txt",
+    "doc_5206.txt",
+    "doc_11732.txt"
+  ]
+}

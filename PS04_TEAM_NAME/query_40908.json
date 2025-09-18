@@ -1,0 +1,10 @@
+{
+  "query": "Which musician performed a cover version of “Once Bitten, Twice Shy” that was listed as one of Ultimate Classic Rock’s “Terrible Classic Rock Covers”?",
+  "response": [
+    "doc_23917.txt",
+    "doc_23908.txt",
+    "doc_23907.txt",
+    "doc_22562.txt",
+    "doc_23914.txt"
+  ]
+}

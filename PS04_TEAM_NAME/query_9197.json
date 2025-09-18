@@ -1,0 +1,10 @@
+{
+  "query": "Which author was born near Natchez, Mississippi, and spent his early childhood there?",
+  "response": [
+    "doc_3041.txt",
+    "doc_14083.txt",
+    "doc_3033.txt",
+    "doc_3025.txt",
+    "doc_14084.txt"
+  ]
+}

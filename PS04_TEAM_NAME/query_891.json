@@ -1,0 +1,10 @@
+{
+  "query": "What does the Commission state is Frontex’s mandate regarding immigration?",
+  "response": [
+    "doc_502.txt",
+    "doc_10820.txt",
+    "doc_13662.txt",
+    "doc_19505.txt",
+    "doc_9568.txt"
+  ]
+}

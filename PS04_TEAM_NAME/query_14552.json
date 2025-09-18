@@ -1,0 +1,10 @@
+{
+  "query": "Who was chosen to revive the Transformers franchise after an eight-year period?",
+  "response": [
+    "doc_8411.txt",
+    "doc_8410.txt",
+    "doc_3061.txt",
+    "doc_3059.txt",
+    "doc_4996.txt"
+  ]
+}

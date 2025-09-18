@@ -1,0 +1,10 @@
+{
+  "query": "On what network did “Gotham” premiere in the United States?",
+  "response": [
+    "doc_19058.txt",
+    "doc_19057.txt",
+    "doc_8458.txt",
+    "doc_21617.txt",
+    "doc_8456.txt"
+  ]
+}

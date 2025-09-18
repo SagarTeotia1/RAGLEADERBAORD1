@@ -1,0 +1,10 @@
+{
+  "query": "What was the media’s initial reaction to the Mars event?",
+  "response": [
+    "doc_615.txt",
+    "doc_607.txt",
+    "doc_602.txt",
+    "doc_614.txt",
+    "doc_616.txt"
+  ]
+}

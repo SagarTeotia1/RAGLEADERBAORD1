@@ -1,0 +1,10 @@
+{
+  "query": "What is the final legislative act resulting from the agreement between the European Parliament and the Council, and what number does it have?",
+  "response": [
+    "doc_11020.txt",
+    "doc_13402.txt",
+    "doc_22546.txt",
+    "doc_13215.txt",
+    "doc_18908.txt"
+  ]
+}

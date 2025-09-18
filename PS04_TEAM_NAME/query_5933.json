@@ -1,0 +1,10 @@
+{
+  "query": "How many members did Fleetwood Mac need to hire after one member left the band?",
+  "response": [
+    "doc_3470.txt",
+    "doc_3476.txt",
+    "doc_3473.txt",
+    "doc_3479.txt",
+    "doc_3475.txt"
+  ]
+}

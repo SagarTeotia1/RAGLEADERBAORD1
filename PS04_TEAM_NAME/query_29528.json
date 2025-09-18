@@ -1,0 +1,10 @@
+{
+  "query": "What is Tony Curtis known for directing?",
+  "response": [
+    "doc_7556.txt",
+    "doc_1893.txt",
+    "doc_21392.txt",
+    "doc_3777.txt",
+    "doc_21394.txt"
+  ]
+}

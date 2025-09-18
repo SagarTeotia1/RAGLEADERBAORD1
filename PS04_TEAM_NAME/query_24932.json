@@ -1,0 +1,10 @@
+{
+  "query": "Which country is featured in a tour offered by Chimu Adventures alongside Honduras?",
+  "response": [
+    "doc_536.txt",
+    "doc_8848.txt",
+    "doc_539.txt",
+    "doc_8847.txt",
+    "doc_8851.txt"
+  ]
+}

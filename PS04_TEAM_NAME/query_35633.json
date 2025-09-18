@@ -1,0 +1,10 @@
+{
+  "query": "According to Article 3b, what information does the Commission include in its annual report?",
+  "response": [
+    "doc_12493.txt",
+    "doc_13391.txt",
+    "doc_24110.txt",
+    "doc_6173.txt",
+    "doc_13373.txt"
+  ]
+}

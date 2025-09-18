@@ -1,0 +1,10 @@
+{
+  "query": "What is the cultural establishment in France concerned about regarding European culture?",
+  "response": [
+    "doc_6863.txt",
+    "doc_19155.txt",
+    "doc_19148.txt",
+    "doc_22873.txt",
+    "doc_2171.txt"
+  ]
+}

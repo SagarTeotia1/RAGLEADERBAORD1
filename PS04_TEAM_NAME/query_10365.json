@@ -1,0 +1,10 @@
+{
+  "query": "What committee will Mr. López Garrido be addressing?",
+  "response": [
+    "doc_6009.txt",
+    "doc_1145.txt",
+    "doc_10905.txt",
+    "doc_20062.txt",
+    "doc_1146.txt"
+  ]
+}

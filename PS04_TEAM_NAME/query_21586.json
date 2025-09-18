@@ -1,0 +1,10 @@
+{
+  "query": "How many seasons did George Steinbrenner manage the Yankees?",
+  "response": [
+    "doc_12435.txt",
+    "doc_12432.txt",
+    "doc_12438.txt",
+    "doc_12434.txt",
+    "doc_12442.txt"
+  ]
+}

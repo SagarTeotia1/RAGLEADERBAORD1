@@ -1,0 +1,10 @@
+{
+  "query": "What era did Deacon Jones play in?",
+  "response": [
+    "doc_22637.txt",
+    "doc_22643.txt",
+    "doc_22645.txt",
+    "doc_22642.txt",
+    "doc_12993.txt"
+  ]
+}

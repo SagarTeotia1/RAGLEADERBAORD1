@@ -1,0 +1,10 @@
+{
+  "query": "Who directs and stars in the adaptation of James Thurber’s story?",
+  "response": [
+    "doc_9710.txt",
+    "doc_15854.txt",
+    "doc_9709.txt",
+    "doc_14389.txt",
+    "doc_22311.txt"
+  ]
+}

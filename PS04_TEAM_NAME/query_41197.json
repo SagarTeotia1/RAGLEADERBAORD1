@@ -1,0 +1,10 @@
+{
+  "query": "When was the Mitsubishi GTO built?",
+  "response": [
+    "doc_24117.txt",
+    "doc_24116.txt",
+    "doc_24118.txt",
+    "doc_9878.txt",
+    "doc_17150.txt"
+  ]
+}

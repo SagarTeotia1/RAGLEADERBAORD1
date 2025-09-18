@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the first Dempsey-Tunney fight, and where did it take place?",
+  "response": [
+    "doc_7222.txt",
+    "doc_7232.txt",
+    "doc_7221.txt",
+    "doc_7236.txt",
+    "doc_7230.txt"
+  ]
+}

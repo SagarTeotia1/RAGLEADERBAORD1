@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of the bronze statue honoring women who served, as mentioned in the Rolling Thunder event?",
+  "response": [
+    "doc_19318.txt",
+    "doc_19328.txt",
+    "doc_9375.txt",
+    "doc_12464.txt",
+    "doc_12454.txt"
+  ]
+}

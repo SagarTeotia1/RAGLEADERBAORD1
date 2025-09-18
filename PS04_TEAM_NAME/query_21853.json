@@ -1,0 +1,10 @@
+{
+  "query": "What reason led to the abandonment of the banking at the Monza circuit?",
+  "response": [
+    "doc_20243.txt",
+    "doc_20239.txt",
+    "doc_20245.txt",
+    "doc_12926.txt",
+    "doc_11182.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Richard Petty’s previous football experience?",
+  "response": [
+    "doc_9084.txt",
+    "doc_9093.txt",
+    "doc_9101.txt",
+    "doc_9096.txt",
+    "doc_9083.txt"
+  ]
+}

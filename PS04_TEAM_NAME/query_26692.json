@@ -1,0 +1,10 @@
+{
+  "query": "How many gold medals did Vitaly Scherbo win at a single Paralympic Winter Games?",
+  "response": [
+    "doc_15510.txt",
+    "doc_15514.txt",
+    "doc_15513.txt",
+    "doc_15509.txt",
+    "doc_15522.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "At what geographical line was the Korean peninsula divided following the end of World War II?",
+  "response": [
+    "doc_16201.txt",
+    "doc_16200.txt",
+    "doc_16206.txt",
+    "doc_16205.txt",
+    "doc_16199.txt"
+  ]
+}

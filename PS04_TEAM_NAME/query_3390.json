@@ -1,0 +1,10 @@
+{
+  "query": "What problem prevented Teri Pall from marketing her cordless phone invention?",
+  "response": [
+    "doc_2013.txt",
+    "doc_2014.txt",
+    "doc_2022.txt",
+    "doc_2018.txt",
+    "doc_2015.txt"
+  ]
+}

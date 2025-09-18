@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the New York State Department of Public Works merged with other departments?",
+  "response": [
+    "doc_8081.txt",
+    "doc_22427.txt",
+    "doc_22423.txt",
+    "doc_22426.txt",
+    "doc_22434.txt"
+  ]
+}

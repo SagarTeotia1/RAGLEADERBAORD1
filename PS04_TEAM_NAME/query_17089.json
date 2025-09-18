@@ -1,0 +1,10 @@
+{
+  "query": "What type of film was “Melody Time,” and what was its connection to “Fantasia”?",
+  "response": [
+    "doc_9892.txt",
+    "doc_13441.txt",
+    "doc_17202.txt",
+    "doc_20610.txt",
+    "doc_20620.txt"
+  ]
+}

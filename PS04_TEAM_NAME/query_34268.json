@@ -1,0 +1,10 @@
+{
+  "query": "Which two singles from DJ Drama's first album featured Akon, and where did one of them chart?",
+  "response": [
+    "doc_19920.txt",
+    "doc_19921.txt",
+    "doc_19922.txt",
+    "doc_1426.txt",
+    "doc_1425.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where was Chef Anthony Lamas’ favorite cheese made?",
+  "response": [
+    "doc_7084.txt",
+    "doc_11946.txt",
+    "doc_7091.txt",
+    "doc_11945.txt",
+    "doc_21928.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who wrote the memoir “Inside the Third Reich,” and what was their role within the Nazi regime?",
+  "response": [
+    "doc_13739.txt",
+    "doc_4352.txt",
+    "doc_4348.txt",
+    "doc_4345.txt",
+    "doc_4349.txt"
+  ]
+}

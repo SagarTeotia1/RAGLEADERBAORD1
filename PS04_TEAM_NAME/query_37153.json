@@ -1,0 +1,10 @@
+{
+  "query": "What was Helmut Schmidt’s political affiliation?",
+  "response": [
+    "doc_21734.txt",
+    "doc_21736.txt",
+    "doc_21733.txt",
+    "doc_21730.txt",
+    "doc_21735.txt"
+  ]
+}

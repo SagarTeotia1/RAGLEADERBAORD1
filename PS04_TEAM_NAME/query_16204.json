@@ -1,0 +1,10 @@
+{
+  "query": "Who did the chairman of Cooper’s company need to show this item to?",
+  "response": [
+    "doc_10950.txt",
+    "doc_10604.txt",
+    "doc_10949.txt",
+    "doc_10532.txt",
+    "doc_10606.txt"
+  ]
+}

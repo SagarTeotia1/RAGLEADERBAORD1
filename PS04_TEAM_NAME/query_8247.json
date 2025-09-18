@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was a key concern of voters in 1964, leading to Labour’s return to power?",
+  "response": [
+    "doc_4784.txt",
+    "doc_4768.txt",
+    "doc_4775.txt",
+    "doc_4773.txt",
+    "doc_4770.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was George Washington’s role during the French and Indian War?",
+  "response": [
+    "doc_4021.txt",
+    "doc_4015.txt",
+    "doc_4020.txt",
+    "doc_4022.txt",
+    "doc_4016.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the largest sealoch system in Scotland?",
+  "response": [
+    "doc_8432.txt",
+    "doc_8437.txt",
+    "doc_8430.txt",
+    "doc_8429.txt",
+    "doc_8431.txt"
+  ]
+}

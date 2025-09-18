@@ -1,0 +1,10 @@
+{
+  "query": "What is the connection between the Turkish Bath painting and Ingres?",
+  "response": [
+    "doc_6964.txt",
+    "doc_6977.txt",
+    "doc_6959.txt",
+    "doc_6962.txt",
+    "doc_6976.txt"
+  ]
+}

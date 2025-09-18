@@ -1,0 +1,10 @@
+{
+  "query": "The passage mentions the United States invaded which country twice?",
+  "response": [
+    "doc_3764.txt",
+    "doc_17960.txt",
+    "doc_17962.txt",
+    "doc_3763.txt",
+    "doc_17961.txt"
+  ]
+}

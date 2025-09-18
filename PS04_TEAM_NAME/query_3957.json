@@ -1,0 +1,10 @@
+{
+  "query": "What specific region in Nigeria is experiencing violence and destruction?",
+  "response": [
+    "doc_1824.txt",
+    "doc_1825.txt",
+    "doc_20649.txt",
+    "doc_2315.txt",
+    "doc_2316.txt"
+  ]
+}

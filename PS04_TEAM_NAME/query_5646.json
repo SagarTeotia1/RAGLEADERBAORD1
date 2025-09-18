@@ -1,0 +1,10 @@
+{
+  "query": "What specific action is the European Parliament suggesting the Council should consider regarding countries that don’t cooperate with border control?",
+  "response": [
+    "doc_3094.txt",
+    "doc_14947.txt",
+    "doc_5634.txt",
+    "doc_5635.txt",
+    "doc_3584.txt"
+  ]
+}

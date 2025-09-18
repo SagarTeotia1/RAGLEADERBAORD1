@@ -1,0 +1,10 @@
+{
+  "query": "Between which years did the average number of citizen complaints to the Commission increase significantly?",
+  "response": [
+    "doc_13815.txt",
+    "doc_23228.txt",
+    "doc_20842.txt",
+    "doc_23229.txt",
+    "doc_23355.txt"
+  ]
+}

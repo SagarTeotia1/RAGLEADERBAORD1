@@ -1,0 +1,10 @@
+{
+  "query": "What is Helen Keller’s abbreviated name?",
+  "response": [
+    "doc_16667.txt",
+    "doc_16668.txt",
+    "doc_8210.txt",
+    "doc_16669.txt",
+    "doc_8217.txt"
+  ]
+}

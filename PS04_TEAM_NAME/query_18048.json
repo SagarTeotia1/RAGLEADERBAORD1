@@ -1,0 +1,10 @@
+{
+  "query": "When was the film “Arjun Reddy” released?",
+  "response": [
+    "doc_10447.txt",
+    "doc_10446.txt",
+    "doc_10060.txt",
+    "doc_10966.txt",
+    "doc_5433.txt"
+  ]
+}

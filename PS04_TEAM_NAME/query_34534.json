@@ -1,0 +1,10 @@
+{
+  "query": "What is Dominic currently studying at Notre Dame?",
+  "response": [
+    "doc_20067.txt",
+    "doc_20066.txt",
+    "doc_20065.txt",
+    "doc_20076.txt",
+    "doc_20063.txt"
+  ]
+}

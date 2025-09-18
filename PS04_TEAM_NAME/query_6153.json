@@ -1,0 +1,10 @@
+{
+  "query": "Who was the President of the European Parliament at the opening of today's business?",
+  "response": [
+    "doc_2058.txt",
+    "doc_2051.txt",
+    "doc_20526.txt",
+    "doc_11018.txt",
+    "doc_1144.txt"
+  ]
+}

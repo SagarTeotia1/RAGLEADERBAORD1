@@ -1,0 +1,10 @@
+{
+  "query": "Which EU Member State government has not reported to the Commission regarding ozone-depleting substances?",
+  "response": [
+    "doc_19073.txt",
+    "doc_17820.txt",
+    "doc_1316.txt",
+    "doc_6175.txt",
+    "doc_4667.txt"
+  ]
+}

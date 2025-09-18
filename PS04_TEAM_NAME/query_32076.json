@@ -1,0 +1,10 @@
+{
+  "query": "According to Carl Sagan, what was a more practical application of resources than space exploration?",
+  "response": [
+    "doc_16116.txt",
+    "doc_9298.txt",
+    "doc_23955.txt",
+    "doc_2016.txt",
+    "doc_7947.txt"
+  ]
+}

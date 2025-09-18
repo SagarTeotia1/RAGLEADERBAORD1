@@ -1,0 +1,10 @@
+{
+  "query": "What was Mr. Redwood’s job before he lost it?",
+  "response": [
+    "doc_19603.txt",
+    "doc_19256.txt",
+    "doc_1480.txt",
+    "doc_6779.txt",
+    "doc_23778.txt"
+  ]
+}

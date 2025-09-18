@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate distance between Narlıdere center and the traditional center of İzmir?",
+  "response": [
+    "doc_15045.txt",
+    "doc_17647.txt",
+    "doc_15057.txt",
+    "doc_17466.txt",
+    "doc_17646.txt"
+  ]
+}

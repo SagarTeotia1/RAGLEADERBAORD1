@@ -1,0 +1,10 @@
+{
+  "query": "What is the “Wall of Sound” associated with?",
+  "response": [
+    "doc_2792.txt",
+    "doc_2785.txt",
+    "doc_2793.txt",
+    "doc_2797.txt",
+    "doc_2789.txt"
+  ]
+}

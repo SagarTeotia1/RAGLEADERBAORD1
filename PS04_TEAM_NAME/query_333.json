@@ -1,0 +1,10 @@
+{
+  "query": "What types of survivors does Sinclair’s team encounter?",
+  "response": [
+    "doc_8320.txt",
+    "doc_8318.txt",
+    "doc_299.txt",
+    "doc_1550.txt",
+    "doc_8317.txt"
+  ]
+}

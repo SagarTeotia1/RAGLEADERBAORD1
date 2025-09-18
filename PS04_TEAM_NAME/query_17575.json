@@ -1,0 +1,10 @@
+{
+  "query": "What was the “beer of the country” offered to guests by Sekeletu?",
+  "response": [
+    "doc_10211.txt",
+    "doc_10218.txt",
+    "doc_10219.txt",
+    "doc_10212.txt",
+    "doc_10174.txt"
+  ]
+}

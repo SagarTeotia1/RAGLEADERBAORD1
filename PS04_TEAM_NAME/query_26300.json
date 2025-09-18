@@ -1,0 +1,10 @@
+{
+  "query": "According to one scholar, what does the word “nasa” mean in Hebrew?",
+  "response": [
+    "doc_15892.txt",
+    "doc_4835.txt",
+    "doc_4828.txt",
+    "doc_15884.txt",
+    "doc_12654.txt"
+  ]
+}

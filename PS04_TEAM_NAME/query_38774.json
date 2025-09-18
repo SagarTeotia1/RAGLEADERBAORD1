@@ -1,0 +1,10 @@
+{
+  "query": "What was the population increase in the 15-34 age group between 2001 and 2011 in India?",
+  "response": [
+    "doc_15955.txt",
+    "doc_18995.txt",
+    "doc_22711.txt",
+    "doc_14807.txt",
+    "doc_14139.txt"
+  ]
+}

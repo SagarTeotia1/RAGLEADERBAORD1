@@ -1,0 +1,10 @@
+{
+  "query": "What is the demand for a generic Star Wars lightsaber?",
+  "response": [
+    "doc_8416.txt",
+    "doc_8403.txt",
+    "doc_8415.txt",
+    "doc_8404.txt",
+    "doc_8410.txt"
+  ]
+}

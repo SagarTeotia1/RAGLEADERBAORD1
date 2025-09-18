@@ -1,0 +1,10 @@
+{
+  "query": "What specific security issue is included in the dialogue between Russia and the United States?",
+  "response": [
+    "doc_18367.txt",
+    "doc_5984.txt",
+    "doc_16787.txt",
+    "doc_16789.txt",
+    "doc_18360.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What classes of animals are included within the class Amphibia?",
+  "response": [
+    "doc_3460.txt",
+    "doc_3454.txt",
+    "doc_3459.txt",
+    "doc_3467.txt",
+    "doc_3463.txt"
+  ]
+}

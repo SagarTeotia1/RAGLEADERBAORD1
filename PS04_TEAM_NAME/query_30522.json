@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what specific security measures were in place during the Battle of the Bulge?",
+  "response": [
+    "doc_13903.txt",
+    "doc_17739.txt",
+    "doc_13902.txt",
+    "doc_2688.txt",
+    "doc_13907.txt"
+  ]
+}

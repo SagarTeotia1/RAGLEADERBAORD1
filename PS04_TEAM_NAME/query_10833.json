@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a common practice in the South Seas?",
+  "response": [
+    "doc_2249.txt",
+    "doc_23106.txt",
+    "doc_23096.txt",
+    "doc_2250.txt",
+    "doc_15289.txt"
+  ]
+}

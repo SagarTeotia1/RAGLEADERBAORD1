@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided documents, what is the purpose of PowerPoint Automation Services?",
+  "response": [
+    "doc_21122.txt",
+    "doc_22190.txt",
+    "doc_22215.txt",
+    "doc_22191.txt",
+    "doc_22227.txt"
+  ]
+}

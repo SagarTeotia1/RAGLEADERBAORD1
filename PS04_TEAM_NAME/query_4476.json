@@ -1,0 +1,10 @@
+{
+  "query": "Which band released two albums on Paperhouse Records, alongside artists like Nirvana?",
+  "response": [
+    "doc_20047.txt",
+    "doc_12715.txt",
+    "doc_20315.txt",
+    "doc_20314.txt",
+    "doc_24149.txt"
+  ]
+}

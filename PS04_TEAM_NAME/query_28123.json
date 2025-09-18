@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did Jerry Garcia say about the Grateful Dead’s success?",
+  "response": [
+    "doc_9801.txt",
+    "doc_9818.txt",
+    "doc_16331.txt",
+    "doc_20048.txt",
+    "doc_9807.txt"
+  ]
+}

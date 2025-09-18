@@ -1,0 +1,10 @@
+{
+  "query": "What is the size of the framed reproduction of the Woodrow Wilson portrait?",
+  "response": [
+    "doc_1016.txt",
+    "doc_1012.txt",
+    "doc_1017.txt",
+    "doc_1013.txt",
+    "doc_1014.txt"
+  ]
+}

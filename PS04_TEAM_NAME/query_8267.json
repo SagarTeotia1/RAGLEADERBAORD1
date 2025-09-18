@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Labour win more votes than any other political party in an election?",
+  "response": [
+    "doc_4773.txt",
+    "doc_4785.txt",
+    "doc_4768.txt",
+    "doc_4780.txt",
+    "doc_4774.txt"
+  ]
+}

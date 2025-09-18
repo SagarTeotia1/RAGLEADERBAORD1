@@ -1,0 +1,10 @@
+{
+  "query": "Who wrote and produced the songs on the “Diana” album?",
+  "response": [
+    "doc_7544.txt",
+    "doc_7542.txt",
+    "doc_7541.txt",
+    "doc_7537.txt",
+    "doc_11431.txt"
+  ]
+}

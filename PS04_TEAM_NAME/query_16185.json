@@ -1,0 +1,10 @@
+{
+  "query": "What year did Grauman’s Chinese Theatre open?",
+  "response": [
+    "doc_16988.txt",
+    "doc_16984.txt",
+    "doc_16987.txt",
+    "doc_16989.txt",
+    "doc_22836.txt"
+  ]
+}

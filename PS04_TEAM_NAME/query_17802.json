@@ -1,0 +1,10 @@
+{
+  "query": "How much warmer are six large glaciers in the Amundsen Sea compared to other areas?",
+  "response": [
+    "doc_10324.txt",
+    "doc_10329.txt",
+    "doc_10327.txt",
+    "doc_10328.txt",
+    "doc_10323.txt"
+  ]
+}

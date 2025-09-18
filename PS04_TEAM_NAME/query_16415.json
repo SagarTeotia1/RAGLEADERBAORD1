@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the outcome of the Reichel trial?",
+  "response": [
+    "doc_9539.txt",
+    "doc_9542.txt",
+    "doc_9992.txt",
+    "doc_9543.txt",
+    "doc_9541.txt"
+  ]
+}

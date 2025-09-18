@@ -1,0 +1,10 @@
+{
+  "query": "What country is the Madrilenial Butterfly from?",
+  "response": [
+    "doc_19056.txt",
+    "doc_20242.txt",
+    "doc_10370.txt",
+    "doc_6642.txt",
+    "doc_21182.txt"
+  ]
+}

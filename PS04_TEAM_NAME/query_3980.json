@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was Jane Austen’s first novel published in 1811?",
+  "response": [
+    "doc_2332.txt",
+    "doc_2333.txt",
+    "doc_2327.txt",
+    "doc_2320.txt",
+    "doc_2323.txt"
+  ]
+}

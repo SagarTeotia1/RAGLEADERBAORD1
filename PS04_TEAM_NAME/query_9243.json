@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, how is music typically used in Alfred Hitchcock’s films?",
+  "response": [
+    "doc_5327.txt",
+    "doc_5324.txt",
+    "doc_5326.txt",
+    "doc_5323.txt",
+    "doc_5325.txt"
+  ]
+}

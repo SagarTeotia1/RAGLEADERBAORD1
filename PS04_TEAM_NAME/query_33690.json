@@ -1,0 +1,10 @@
+{
+  "query": "What significant achievement did Tiger Woods accomplish in 1996 regarding the U.S. Amateur?",
+  "response": [
+    "doc_19627.txt",
+    "doc_19623.txt",
+    "doc_19640.txt",
+    "doc_19628.txt",
+    "doc_19624.txt"
+  ]
+}

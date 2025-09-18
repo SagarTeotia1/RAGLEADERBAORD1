@@ -1,0 +1,10 @@
+{
+  "query": "Which artists are listed as being part of the Country Music Hall of Fame?",
+  "response": [
+    "doc_9697.txt",
+    "doc_17789.txt",
+    "doc_9182.txt",
+    "doc_6389.txt",
+    "doc_4604.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What role did Dabbs Greer play in the film *The Tin Star*?",
+  "response": [
+    "doc_18860.txt",
+    "doc_18826.txt",
+    "doc_18944.txt",
+    "doc_7547.txt",
+    "doc_21390.txt"
+  ]
+}

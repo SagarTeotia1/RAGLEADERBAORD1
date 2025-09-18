@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked articles, what characteristics are associated with a Scorpio?",
+  "response": [
+    "doc_18319.txt",
+    "doc_3639.txt",
+    "doc_3108.txt",
+    "doc_20461.txt",
+    "doc_3103.txt"
+  ]
+}

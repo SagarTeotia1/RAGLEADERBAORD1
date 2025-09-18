@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the film *A Wicked Woman* released?",
+  "response": [
+    "doc_9707.txt",
+    "doc_22839.txt",
+    "doc_22841.txt",
+    "doc_22855.txt",
+    "doc_20587.txt"
+  ]
+}

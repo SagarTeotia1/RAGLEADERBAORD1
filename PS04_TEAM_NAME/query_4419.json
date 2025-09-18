@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was the weather like in Lincoln, Nebraska on Christmas Eve/Christmas Day in 1941?",
+  "response": [
+    "doc_2567.txt",
+    "doc_2565.txt",
+    "doc_2566.txt",
+    "doc_2569.txt",
+    "doc_4239.txt"
+  ]
+}

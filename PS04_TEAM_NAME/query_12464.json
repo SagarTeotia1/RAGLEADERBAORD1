@@ -1,0 +1,10 @@
+{
+  "query": "What is Air France-KLM seen as?",
+  "response": [
+    "doc_2995.txt",
+    "doc_2987.txt",
+    "doc_16680.txt",
+    "doc_2990.txt",
+    "doc_23431.txt"
+  ]
+}

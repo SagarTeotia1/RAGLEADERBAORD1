@@ -1,0 +1,10 @@
+{
+  "query": "Who played the part of old-time film actress in the Munsters TV series?",
+  "response": [
+    "doc_17172.txt",
+    "doc_17174.txt",
+    "doc_17173.txt",
+    "doc_7078.txt",
+    "doc_17185.txt"
+  ]
+}

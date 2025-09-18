@@ -1,0 +1,10 @@
+{
+  "query": "According to ancient Greek and Roman scholars, what was the location of Tartessus?",
+  "response": [
+    "doc_8684.txt",
+    "doc_11059.txt",
+    "doc_8359.txt",
+    "doc_8356.txt",
+    "doc_8354.txt"
+  ]
+}

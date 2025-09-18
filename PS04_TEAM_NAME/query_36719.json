@@ -1,0 +1,10 @@
+{
+  "query": "According to the NASA data cited, has global warming occurred since 1979?",
+  "response": [
+    "doc_10328.txt",
+    "doc_2757.txt",
+    "doc_10318.txt",
+    "doc_10597.txt",
+    "doc_16282.txt"
+  ]
+}

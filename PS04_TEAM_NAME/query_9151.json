@@ -1,0 +1,10 @@
+{
+  "query": "What musical education did the individual who attended the University of Montana receive?",
+  "response": [
+    "doc_21912.txt",
+    "doc_15907.txt",
+    "doc_15243.txt",
+    "doc_19017.txt",
+    "doc_10470.txt"
+  ]
+}

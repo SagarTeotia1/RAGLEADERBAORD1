@@ -1,0 +1,10 @@
+{
+  "query": "What area in Tunisia was mentioned in relation to pipeline construction activity?",
+  "response": [
+    "doc_14197.txt",
+    "doc_10131.txt",
+    "doc_10132.txt",
+    "doc_22689.txt",
+    "doc_22692.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was happening outside at night with the Milky Way and Jupiter?",
+  "response": [
+    "doc_1289.txt",
+    "doc_1293.txt",
+    "doc_1286.txt",
+    "doc_1285.txt",
+    "doc_1287.txt"
+  ]
+}

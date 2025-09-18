@@ -1,0 +1,10 @@
+{
+  "query": "Which congregation is now administered by Rodef Shalom?",
+  "response": [
+    "doc_4513.txt",
+    "doc_3939.txt",
+    "doc_20592.txt",
+    "doc_21282.txt",
+    "doc_4514.txt"
+  ]
+}

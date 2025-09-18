@@ -1,0 +1,10 @@
+{
+  "query": "Who was the captain of the U.S. Olympic hockey team, and what position did he play?",
+  "response": [
+    "doc_11342.txt",
+    "doc_11351.txt",
+    "doc_11340.txt",
+    "doc_11353.txt",
+    "doc_11341.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Yokohama known for in terms of its location?",
+  "response": [
+    "doc_14206.txt",
+    "doc_6222.txt",
+    "doc_22022.txt",
+    "doc_22023.txt",
+    "doc_16045.txt"
+  ]
+}

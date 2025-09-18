@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the yacht Michael Jordan rented?",
+  "response": [
+    "doc_20198.txt",
+    "doc_20189.txt",
+    "doc_19601.txt",
+    "doc_20201.txt",
+    "doc_20200.txt"
+  ]
+}

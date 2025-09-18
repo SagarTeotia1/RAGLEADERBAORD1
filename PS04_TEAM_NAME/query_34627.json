@@ -1,0 +1,10 @@
+{
+  "query": "In the lyrics, what substance is mentioned as being present in the person’s veins (“Butane in my veins”)?",
+  "response": [
+    "doc_20151.txt",
+    "doc_20150.txt",
+    "doc_20152.txt",
+    "doc_20712.txt",
+    "doc_19498.txt"
+  ]
+}

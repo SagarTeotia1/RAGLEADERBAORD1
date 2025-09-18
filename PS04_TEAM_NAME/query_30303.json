@@ -1,0 +1,10 @@
+{
+  "query": "Which committee is responsible for PRINCE - Debate on the future of the European Union according to the PDB 2006?",
+  "response": [
+    "doc_17624.txt",
+    "doc_17581.txt",
+    "doc_17553.txt",
+    "doc_17619.txt",
+    "doc_13305.txt"
+  ]
+}

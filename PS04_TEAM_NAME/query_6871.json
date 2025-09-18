@@ -1,0 +1,10 @@
+{
+  "query": "What ethnic group made up less than 40% of the population in Transnistria in 1989?",
+  "response": [
+    "doc_3938.txt",
+    "doc_3942.txt",
+    "doc_3941.txt",
+    "doc_3937.txt",
+    "doc_3939.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What happened to President Clinton in March 1997 involving stairs and a spill?",
+  "response": [
+    "doc_22297.txt",
+    "doc_22278.txt",
+    "doc_16022.txt",
+    "doc_10671.txt",
+    "doc_10670.txt"
+  ]
+}

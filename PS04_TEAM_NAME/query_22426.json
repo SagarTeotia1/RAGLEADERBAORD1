@@ -1,0 +1,10 @@
+{
+  "query": "What is Drew Carey’s role in a television show?",
+  "response": [
+    "doc_12928.txt",
+    "doc_12931.txt",
+    "doc_12927.txt",
+    "doc_12929.txt",
+    "doc_21489.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What kind of aid was the US military open to providing to Iraq’s government?",
+  "response": [
+    "doc_17567.txt",
+    "doc_13134.txt",
+    "doc_24082.txt",
+    "doc_1760.txt",
+    "doc_23346.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the relationship between Eros and the Roman god Cupid?",
+  "response": [
+    "doc_10881.txt",
+    "doc_12551.txt",
+    "doc_11026.txt",
+    "doc_10869.txt",
+    "doc_10878.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which restaurant chain, founded by Americans in Connecticut, is the largest pizza chain in Scandinavia?",
+  "response": [
+    "doc_10669.txt",
+    "doc_10230.txt",
+    "doc_10229.txt",
+    "doc_10235.txt",
+    "doc_11892.txt"
+  ]
+}

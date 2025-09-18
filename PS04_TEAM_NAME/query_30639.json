@@ -1,0 +1,10 @@
+{
+  "query": "What are some hotels located on or near Fisherman’s Wharf in San Francisco?",
+  "response": [
+    "doc_17818.txt",
+    "doc_17813.txt",
+    "doc_17817.txt",
+    "doc_17810.txt",
+    "doc_17806.txt"
+  ]
+}

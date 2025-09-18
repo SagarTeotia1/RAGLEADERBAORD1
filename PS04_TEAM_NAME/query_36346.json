@@ -1,0 +1,10 @@
+{
+  "query": "What is the special ability of the Mexican Hydra?",
+  "response": [
+    "doc_21188.txt",
+    "doc_21187.txt",
+    "doc_12308.txt",
+    "doc_12309.txt",
+    "doc_12299.txt"
+  ]
+}

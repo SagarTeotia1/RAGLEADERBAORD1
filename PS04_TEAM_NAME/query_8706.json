@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Christopher Columbus name the island St. Christopher?",
+  "response": [
+    "doc_5025.txt",
+    "doc_5028.txt",
+    "doc_5029.txt",
+    "doc_13472.txt",
+    "doc_8375.txt"
+  ]
+}

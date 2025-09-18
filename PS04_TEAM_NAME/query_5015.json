@@ -1,0 +1,10 @@
+{
+  "query": "Which company developed and published the Fire Emblem video game franchise?",
+  "response": [
+    "doc_2927.txt",
+    "doc_2926.txt",
+    "doc_2928.txt",
+    "doc_11762.txt",
+    "doc_11767.txt"
+  ]
+}

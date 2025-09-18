@@ -1,0 +1,10 @@
+{
+  "query": "What does Disney’s motto state?",
+  "response": [
+    "doc_17206.txt",
+    "doc_10716.txt",
+    "doc_17204.txt",
+    "doc_17198.txt",
+    "doc_17194.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what is a characteristic of the movement originating in a Russian town near Poland?",
+  "response": [
+    "doc_20851.txt",
+    "doc_9906.txt",
+    "doc_5864.txt",
+    "doc_126.txt",
+    "doc_23266.txt"
+  ]
+}

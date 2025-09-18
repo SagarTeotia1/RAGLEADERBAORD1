@@ -1,0 +1,10 @@
+{
+  "query": "When did the LondonParis service (Aug. 25) inaugurate?",
+  "response": [
+    "doc_2995.txt",
+    "doc_6899.txt",
+    "doc_1332.txt",
+    "doc_2987.txt",
+    "doc_23951.txt"
+  ]
+}

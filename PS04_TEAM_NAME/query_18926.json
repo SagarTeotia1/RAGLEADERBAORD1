@@ -1,0 +1,10 @@
+{
+  "query": "What were the primary demands of the demonstrators who gathered in Beijing in 1989?",
+  "response": [
+    "doc_10977.txt",
+    "doc_10982.txt",
+    "doc_10976.txt",
+    "doc_10975.txt",
+    "doc_10974.txt"
+  ]
+}

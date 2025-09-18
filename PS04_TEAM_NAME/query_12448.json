@@ -1,0 +1,10 @@
+{
+  "query": "Who defeated Jack Dempsey in a 10-round decision to win the heavyweight title in Philadelphia?",
+  "response": [
+    "doc_7233.txt",
+    "doc_7232.txt",
+    "doc_7237.txt",
+    "doc_7222.txt",
+    "doc_7221.txt"
+  ]
+}

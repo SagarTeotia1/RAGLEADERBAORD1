@@ -1,0 +1,10 @@
+{
+  "query": "When does the Minnesota State Fair typically run?",
+  "response": [
+    "doc_8279.txt",
+    "doc_8285.txt",
+    "doc_8280.txt",
+    "doc_22539.txt",
+    "doc_8278.txt"
+  ]
+}

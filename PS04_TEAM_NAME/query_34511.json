@@ -1,0 +1,10 @@
+{
+  "query": "What was the 1993 NFL draft position of Malone’s dad?",
+  "response": [
+    "doc_20067.txt",
+    "doc_20066.txt",
+    "doc_20063.txt",
+    "doc_12995.txt",
+    "doc_20076.txt"
+  ]
+}

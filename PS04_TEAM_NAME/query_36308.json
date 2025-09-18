@@ -1,0 +1,10 @@
+{
+  "query": "Which Aviary is located in New Jersey?",
+  "response": [
+    "doc_4486.txt",
+    "doc_4491.txt",
+    "doc_4484.txt",
+    "doc_4490.txt",
+    "doc_4483.txt"
+  ]
+}

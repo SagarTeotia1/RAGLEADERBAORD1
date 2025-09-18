@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked articles, what is the Heart of the Ocean described as?",
+  "response": [
+    "doc_8479.txt",
+    "doc_8484.txt",
+    "doc_8478.txt",
+    "doc_8474.txt",
+    "doc_8485.txt"
+  ]
+}

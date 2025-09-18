@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what did Rebekah offer the servant when he requested water?",
+  "response": [
+    "doc_8107.txt",
+    "doc_8091.txt",
+    "doc_8093.txt",
+    "doc_8103.txt",
+    "doc_8096.txt"
+  ]
+}

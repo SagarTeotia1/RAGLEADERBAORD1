@@ -1,0 +1,10 @@
+{
+  "query": "In 2010, what event marked the inaugural race of the Intercontinental Le Mans Cup?",
+  "response": [
+    "doc_12600.txt",
+    "doc_12599.txt",
+    "doc_5660.txt",
+    "doc_6758.txt",
+    "doc_12601.txt"
+  ]
+}

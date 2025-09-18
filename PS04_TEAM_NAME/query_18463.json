@@ -1,0 +1,10 @@
+{
+  "query": "What is considered key to selling a product according to the Jacksonville News article?",
+  "response": [
+    "doc_5398.txt",
+    "doc_20124.txt",
+    "doc_10180.txt",
+    "doc_19108.txt",
+    "doc_21414.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How much money is proposed to be allocated to European political parties annually?",
+  "response": [
+    "doc_8795.txt",
+    "doc_22228.txt",
+    "doc_22229.txt",
+    "doc_20039.txt",
+    "doc_22226.txt"
+  ]
+}

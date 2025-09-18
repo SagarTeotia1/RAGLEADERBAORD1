@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is a “Bare Poles” sailing vessel?",
+  "response": [
+    "doc_15804.txt",
+    "doc_15802.txt",
+    "doc_22270.txt",
+    "doc_14026.txt",
+    "doc_15789.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Stephen King’s role in the television series *UNDER THE DOME*?",
+  "response": [
+    "doc_3723.txt",
+    "doc_3728.txt",
+    "doc_3720.txt",
+    "doc_3719.txt",
+    "doc_3925.txt"
+  ]
+}

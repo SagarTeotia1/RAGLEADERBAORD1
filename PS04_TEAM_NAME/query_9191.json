@@ -1,0 +1,10 @@
+{
+  "query": "What type of show did Orson Welles initially create in 1937?",
+  "response": [
+    "doc_4922.txt",
+    "doc_4912.txt",
+    "doc_4926.txt",
+    "doc_7767.txt",
+    "doc_7770.txt"
+  ]
+}

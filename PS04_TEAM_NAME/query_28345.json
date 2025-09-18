@@ -1,0 +1,10 @@
+{
+  "query": "Is economic growth in the EU weak compared to Asia and the USA?",
+  "response": [
+    "doc_16484.txt",
+    "doc_10081.txt",
+    "doc_22794.txt",
+    "doc_22796.txt",
+    "doc_19258.txt"
+  ]
+}

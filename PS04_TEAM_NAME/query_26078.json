@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how many years have passed since ten new Member States joined the EU, and how many since another two?",
+  "response": [
+    "doc_12029.txt",
+    "doc_5647.txt",
+    "doc_3580.txt",
+    "doc_4599.txt",
+    "doc_5648.txt"
+  ]
+}

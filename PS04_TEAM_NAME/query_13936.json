@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what was Rebekah’s status when the servant encountered her?",
+  "response": [
+    "doc_8091.txt",
+    "doc_8107.txt",
+    "doc_8099.txt",
+    "doc_8095.txt",
+    "doc_8093.txt"
+  ]
+}

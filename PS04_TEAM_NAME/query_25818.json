@@ -1,0 +1,10 @@
+{
+  "query": "When did the BET concert special featuring Snoop Dogg premiere?",
+  "response": [
+    "doc_15009.txt",
+    "doc_5211.txt",
+    "doc_5205.txt",
+    "doc_9394.txt",
+    "doc_12024.txt"
+  ]
+}

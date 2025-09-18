@@ -1,0 +1,10 @@
+{
+  "query": "What city is associated with Edgar Allan Poe's early life and marriage?",
+  "response": [
+    "doc_14007.txt",
+    "doc_8177.txt",
+    "doc_8165.txt",
+    "doc_14011.txt",
+    "doc_8178.txt"
+  ]
+}

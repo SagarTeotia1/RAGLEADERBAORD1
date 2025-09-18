@@ -1,0 +1,10 @@
+{
+  "query": "What specific environmental goals does EU environmental policy aim to achieve?",
+  "response": [
+    "doc_17588.txt",
+    "doc_6166.txt",
+    "doc_5613.txt",
+    "doc_8875.txt",
+    "doc_6165.txt"
+  ]
+}

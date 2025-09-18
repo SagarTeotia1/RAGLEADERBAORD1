@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary motivation for the gathering in Tiananmen Square on May 17, 1989?",
+  "response": [
+    "doc_10982.txt",
+    "doc_10975.txt",
+    "doc_10972.txt",
+    "doc_10978.txt",
+    "doc_10976.txt"
+  ]
+}

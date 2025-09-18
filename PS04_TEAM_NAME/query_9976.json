@@ -1,0 +1,10 @@
+{
+  "query": "Who was George Palmer Putnam, and what was his profession as described in the provided sources?",
+  "response": [
+    "doc_5775.txt",
+    "doc_5785.txt",
+    "doc_5791.txt",
+    "doc_5782.txt",
+    "doc_5776.txt"
+  ]
+}

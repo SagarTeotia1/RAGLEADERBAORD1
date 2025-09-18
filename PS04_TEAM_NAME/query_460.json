@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate ranking of Japan’s economy in the world?",
+  "response": [
+    "doc_273.txt",
+    "doc_22015.txt",
+    "doc_798.txt",
+    "doc_22010.txt",
+    "doc_22011.txt"
+  ]
+}

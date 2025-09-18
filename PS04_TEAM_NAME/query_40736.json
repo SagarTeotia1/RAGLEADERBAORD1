@@ -1,0 +1,10 @@
+{
+  "query": "Besides the Reichstag, what other museum is located near the Cathedral in Berlin?",
+  "response": [
+    "doc_23820.txt",
+    "doc_23818.txt",
+    "doc_23819.txt",
+    "doc_23824.txt",
+    "doc_23816.txt"
+  ]
+}

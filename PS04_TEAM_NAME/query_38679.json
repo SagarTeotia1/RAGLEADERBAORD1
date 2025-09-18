@@ -1,0 +1,10 @@
+{
+  "query": "Who was recently quoted saying they couldn't return to \"The Far Side\"?",
+  "response": [
+    "doc_484.txt",
+    "doc_1724.txt",
+    "doc_15022.txt",
+    "doc_6879.txt",
+    "doc_15853.txt"
+  ]
+}

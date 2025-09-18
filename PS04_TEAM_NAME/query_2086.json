@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the man from Benjamin whose son was chosen to be king?",
+  "response": [
+    "doc_1243.txt",
+    "doc_1253.txt",
+    "doc_1245.txt",
+    "doc_1242.txt",
+    "doc_1241.txt"
+  ]
+}

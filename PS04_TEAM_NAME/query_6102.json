@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the Samuel Barber orchestral work mentioned in the Conspirare article?",
+  "response": [
+    "doc_3841.txt",
+    "doc_15242.txt",
+    "doc_10463.txt",
+    "doc_14186.txt",
+    "doc_3558.txt"
+  ]
+}

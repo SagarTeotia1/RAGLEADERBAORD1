@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the city near which the Orange Belt Railway was established, and what state is it located in?",
+  "response": [
+    "doc_7301.txt",
+    "doc_891.txt",
+    "doc_16581.txt",
+    "doc_16586.txt",
+    "doc_16588.txt"
+  ]
+}

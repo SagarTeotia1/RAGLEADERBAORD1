@@ -1,0 +1,10 @@
+{
+  "query": "How many votes were in favour of Mr. Blokland’s opinion?",
+  "response": [
+    "doc_19135.txt",
+    "doc_23242.txt",
+    "doc_14162.txt",
+    "doc_13268.txt",
+    "doc_13264.txt"
+  ]
+}

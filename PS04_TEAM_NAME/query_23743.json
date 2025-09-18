@@ -1,0 +1,10 @@
+{
+  "query": "Which Catholic parish is Father Dowling associated with?",
+  "response": [
+    "doc_13783.txt",
+    "doc_13781.txt",
+    "doc_13782.txt",
+    "doc_13789.txt",
+    "doc_13787.txt"
+  ]
+}

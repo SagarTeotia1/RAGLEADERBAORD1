@@ -1,0 +1,10 @@
+{
+  "query": "According to the Wikipedia article, what type of beer is England particularly known for?",
+  "response": [
+    "doc_2212.txt",
+    "doc_20916.txt",
+    "doc_20915.txt",
+    "doc_20918.txt",
+    "doc_3950.txt"
+  ]
+}

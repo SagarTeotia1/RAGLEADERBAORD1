@@ -1,0 +1,10 @@
+{
+  "query": "What are Coleridge and his best poets not?",
+  "response": [
+    "doc_21326.txt",
+    "doc_21318.txt",
+    "doc_21331.txt",
+    "doc_21315.txt",
+    "doc_13668.txt"
+  ]
+}

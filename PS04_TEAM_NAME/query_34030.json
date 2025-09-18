@@ -1,0 +1,10 @@
+{
+  "query": "In what city was Michel Fokine born?",
+  "response": [
+    "doc_19810.txt",
+    "doc_20851.txt",
+    "doc_18766.txt",
+    "doc_15658.txt",
+    "doc_19811.txt"
+  ]
+}

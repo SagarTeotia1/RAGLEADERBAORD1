@@ -1,0 +1,10 @@
+{
+  "query": "What is Lana Lang’s name, and where was she before returning to Smallville?",
+  "response": [
+    "doc_499.txt",
+    "doc_494.txt",
+    "doc_498.txt",
+    "doc_500.txt",
+    "doc_493.txt"
+  ]
+}

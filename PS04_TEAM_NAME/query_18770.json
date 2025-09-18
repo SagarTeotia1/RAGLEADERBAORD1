@@ -1,0 +1,10 @@
+{
+  "query": "What is the reference number associated with the document \"REGI at vote © European Union, EP 20110610CAN21186 2011/2023 (INI)\"?",
+  "response": [
+    "doc_10900.txt",
+    "doc_14211.txt",
+    "doc_7771.txt",
+    "doc_21804.txt",
+    "doc_19135.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where was Apollonius born?",
+  "response": [
+    "doc_5197.txt",
+    "doc_5196.txt",
+    "doc_5198.txt",
+    "doc_5199.txt",
+    "doc_20470.txt"
+  ]
+}

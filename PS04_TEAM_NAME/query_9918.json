@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Michael Dirda receive the Edgar Allan Poe Award?",
+  "response": [
+    "doc_5759.txt",
+    "doc_5760.txt",
+    "doc_5758.txt",
+    "doc_5774.txt",
+    "doc_5766.txt"
+  ]
+}

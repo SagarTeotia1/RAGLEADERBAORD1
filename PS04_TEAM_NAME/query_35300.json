@@ -1,0 +1,10 @@
+{
+  "query": "What did the actress portraying Ma Joad in the Germantown Community Theatre production say about her character?",
+  "response": [
+    "doc_20577.txt",
+    "doc_20579.txt",
+    "doc_20584.txt",
+    "doc_20581.txt",
+    "doc_20578.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Jane Campion named the year's best new director?",
+  "response": [
+    "doc_3231.txt",
+    "doc_3224.txt",
+    "doc_3220.txt",
+    "doc_3230.txt",
+    "doc_3232.txt"
+  ]
+}

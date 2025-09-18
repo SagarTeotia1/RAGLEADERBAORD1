@@ -1,0 +1,10 @@
+{
+  "query": "In what garment was the diamond found after Jack recovered it?",
+  "response": [
+    "doc_8477.txt",
+    "doc_8479.txt",
+    "doc_8475.txt",
+    "doc_8474.txt",
+    "doc_8478.txt"
+  ]
+}

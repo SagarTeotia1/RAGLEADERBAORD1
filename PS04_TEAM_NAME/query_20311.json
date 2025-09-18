@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is a characteristic of Bavarian food that helps it absorb beer?",
+  "response": [
+    "doc_11715.txt",
+    "doc_11729.txt",
+    "doc_11727.txt",
+    "doc_11726.txt",
+    "doc_11717.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "On what date did the Government of India send a telegram of protest?",
+  "response": [
+    "doc_1418.txt",
+    "doc_18990.txt",
+    "doc_1402.txt",
+    "doc_1413.txt",
+    "doc_1410.txt"
+  ]
+}

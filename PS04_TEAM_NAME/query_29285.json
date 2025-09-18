@@ -1,0 +1,10 @@
+{
+  "query": "What Manfred Mann hit record was titled “The Mighty Quinn”?",
+  "response": [
+    "doc_17054.txt",
+    "doc_17796.txt",
+    "doc_20562.txt",
+    "doc_22560.txt",
+    "doc_11427.txt"
+  ]
+}

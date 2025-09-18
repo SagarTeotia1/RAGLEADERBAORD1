@@ -1,0 +1,10 @@
+{
+  "query": "What organization presents the BAFTA Award for Best Film?",
+  "response": [
+    "doc_21160.txt",
+    "doc_22716.txt",
+    "doc_21156.txt",
+    "doc_215.txt",
+    "doc_20925.txt"
+  ]
+}

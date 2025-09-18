@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the movie referenced in the passage that features Bill Murray?",
+  "response": [
+    "doc_10029.txt",
+    "doc_10018.txt",
+    "doc_10015.txt",
+    "doc_10016.txt",
+    "doc_10027.txt"
+  ]
+}

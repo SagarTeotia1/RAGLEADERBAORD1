@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate value of the “Heart of the Ocean” necklace featured in the movie *Titanic*?",
+  "response": [
+    "doc_8471.txt",
+    "doc_8476.txt",
+    "doc_8477.txt",
+    "doc_8474.txt",
+    "doc_8482.txt"
+  ]
+}

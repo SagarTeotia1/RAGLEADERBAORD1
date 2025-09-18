@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the U.N.’s budget does the United States pay?",
+  "response": [
+    "doc_17115.txt",
+    "doc_15234.txt",
+    "doc_21726.txt",
+    "doc_15233.txt",
+    "doc_15238.txt"
+  ]
+}

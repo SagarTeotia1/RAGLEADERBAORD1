@@ -1,0 +1,10 @@
+{
+  "query": "What Korean martial art utilizes punches, kicks, and joint locks?",
+  "response": [
+    "doc_18637.txt",
+    "doc_18646.txt",
+    "doc_18638.txt",
+    "doc_18642.txt",
+    "doc_18639.txt"
+  ]
+}

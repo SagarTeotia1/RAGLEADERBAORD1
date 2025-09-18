@@ -1,0 +1,10 @@
+{
+  "query": "When was Conrad Hilton born?",
+  "response": [
+    "doc_4250.txt",
+    "doc_4253.txt",
+    "doc_4261.txt",
+    "doc_4252.txt",
+    "doc_4262.txt"
+  ]
+}

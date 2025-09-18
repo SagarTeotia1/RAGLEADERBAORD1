@@ -1,0 +1,10 @@
+{
+  "query": "What actor starred as Teddy Pierce in the American remake of *Pardon Mon Affaire*?",
+  "response": [
+    "doc_9705.txt",
+    "doc_9708.txt",
+    "doc_9710.txt",
+    "doc_9711.txt",
+    "doc_9709.txt"
+  ]
+}

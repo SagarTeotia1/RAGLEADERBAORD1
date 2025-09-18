@@ -1,0 +1,10 @@
+{
+  "query": "What television show is referenced as an “A-Team”?",
+  "response": [
+    "doc_7696.txt",
+    "doc_7695.txt",
+    "doc_7655.txt",
+    "doc_22331.txt",
+    "doc_22330.txt"
+  ]
+}

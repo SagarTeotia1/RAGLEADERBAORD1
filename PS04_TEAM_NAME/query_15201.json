@@ -1,0 +1,10 @@
+{
+  "query": "Which play, written by John Patrick, premiered in NYC in 1953?",
+  "response": [
+    "doc_8804.txt",
+    "doc_8808.txt",
+    "doc_8807.txt",
+    "doc_8809.txt",
+    "doc_8801.txt"
+  ]
+}

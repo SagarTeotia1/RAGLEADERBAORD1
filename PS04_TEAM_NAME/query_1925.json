@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of Philadelphia Magazine's \\\"Best Salon\\\" in 2015?",
+  "response": [
+    "doc_2710.txt",
+    "doc_9828.txt",
+    "doc_19946.txt",
+    "doc_22587.txt",
+    "doc_2711.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who introduced H.R. 5005 on June 24, 2002?",
+  "response": [
+    "doc_1937.txt",
+    "doc_16627.txt",
+    "doc_12842.txt",
+    "doc_5965.txt",
+    "doc_16615.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What event led to a Broadway play and subsequent movie titled *Inherit the Wind*?",
+  "response": [
+    "doc_7935.txt",
+    "doc_7933.txt",
+    "doc_7931.txt",
+    "doc_7936.txt",
+    "doc_7938.txt"
+  ]
+}

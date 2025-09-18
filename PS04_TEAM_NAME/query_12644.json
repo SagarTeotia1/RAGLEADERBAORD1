@@ -1,0 +1,10 @@
+{
+  "query": "What historical site is located near the Salzkammergut?",
+  "response": [
+    "doc_8640.txt",
+    "doc_8634.txt",
+    "doc_8643.txt",
+    "doc_8645.txt",
+    "doc_8644.txt"
+  ]
+}

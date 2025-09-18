@@ -1,0 +1,10 @@
+{
+  "query": "What building is reminiscent of Lewis’ previous Florida home?",
+  "response": [
+    "doc_7316.txt",
+    "doc_19361.txt",
+    "doc_764.txt",
+    "doc_771.txt",
+    "doc_765.txt"
+  ]
+}

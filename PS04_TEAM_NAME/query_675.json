@@ -1,0 +1,10 @@
+{
+  "query": "Which legal drama featured Val Avery among its cast members?",
+  "response": [
+    "doc_388.txt",
+    "doc_3738.txt",
+    "doc_10722.txt",
+    "doc_10725.txt",
+    "doc_10727.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many students have participated in the Erasmus program so far?",
+  "response": [
+    "doc_17489.txt",
+    "doc_5643.txt",
+    "doc_17625.txt",
+    "doc_17622.txt",
+    "doc_5382.txt"
+  ]
+}

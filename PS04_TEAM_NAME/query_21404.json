@@ -1,0 +1,10 @@
+{
+  "query": "What was Kenji Mizoguchi’s last film?",
+  "response": [
+    "doc_12347.txt",
+    "doc_12346.txt",
+    "doc_5768.txt",
+    "doc_7137.txt",
+    "doc_791.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked texts, what was a common feature of dresses worn by Viennese women during the Hapsburg era?",
+  "response": [
+    "doc_1078.txt",
+    "doc_1072.txt",
+    "doc_1071.txt",
+    "doc_1073.txt",
+    "doc_1075.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what fictional state is the town of Derry located?",
+  "response": [
+    "doc_23796.txt",
+    "doc_3711.txt",
+    "doc_3723.txt",
+    "doc_3725.txt",
+    "doc_3729.txt"
+  ]
+}

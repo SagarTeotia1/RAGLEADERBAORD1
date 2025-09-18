@@ -1,0 +1,10 @@
+{
+  "query": "What outdoor performance is presented at Ivy Green?",
+  "response": [
+    "doc_5298.txt",
+    "doc_22311.txt",
+    "doc_5299.txt",
+    "doc_22324.txt",
+    "doc_22323.txt"
+  ]
+}

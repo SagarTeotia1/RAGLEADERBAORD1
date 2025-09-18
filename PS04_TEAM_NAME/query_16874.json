@@ -1,0 +1,10 @@
+{
+  "query": "What was the original size of the Everett Mall?",
+  "response": [
+    "doc_9778.txt",
+    "doc_4177.txt",
+    "doc_9777.txt",
+    "doc_4181.txt",
+    "doc_9776.txt"
+  ]
+}

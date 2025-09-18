@@ -1,0 +1,10 @@
+{
+  "query": "When were the presidential elections held in Mauritania?",
+  "response": [
+    "doc_10129.txt",
+    "doc_10131.txt",
+    "doc_8724.txt",
+    "doc_4601.txt",
+    "doc_9574.txt"
+  ]
+}

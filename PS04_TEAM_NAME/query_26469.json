@@ -1,0 +1,10 @@
+{
+  "query": "Which composer created the comic intermezzo “La serva padrona” from the opera “Il prigionier superbo”?",
+  "response": [
+    "doc_331.txt",
+    "doc_322.txt",
+    "doc_14188.txt",
+    "doc_328.txt",
+    "doc_323.txt"
+  ]
+}

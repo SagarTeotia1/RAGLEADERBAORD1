@@ -1,0 +1,10 @@
+{
+  "query": "Which companies were listed as co-managers in the bond issue for Mattel?",
+  "response": [
+    "doc_3682.txt",
+    "doc_3672.txt",
+    "doc_3673.txt",
+    "doc_3676.txt",
+    "doc_3681.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What kind of books are included in the ANU Lives series?",
+  "response": [
+    "doc_7634.txt",
+    "doc_7632.txt",
+    "doc_9033.txt",
+    "doc_17044.txt",
+    "doc_22571.txt"
+  ]
+}

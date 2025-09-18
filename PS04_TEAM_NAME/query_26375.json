@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the novel for which Emile Zola was famous?",
+  "response": [
+    "doc_20546.txt",
+    "doc_4037.txt",
+    "doc_5098.txt",
+    "doc_5106.txt",
+    "doc_5107.txt"
+  ]
+}

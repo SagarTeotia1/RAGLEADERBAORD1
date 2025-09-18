@@ -1,0 +1,10 @@
+{
+  "query": "What was the amount of debt owed by the Federation of Agricultural Cooperatives of Thessaloniki, and how much of it had been repaid by the Agricultural Bank of Greece?",
+  "response": [
+    "doc_20923.txt",
+    "doc_19697.txt",
+    "doc_19535.txt",
+    "doc_16658.txt",
+    "doc_10225.txt"
+  ]
+}

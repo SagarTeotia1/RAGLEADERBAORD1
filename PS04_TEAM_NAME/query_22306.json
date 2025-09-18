@@ -1,0 +1,10 @@
+{
+  "query": "What type of award was earned by a Wayne State Chemistry Professor?",
+  "response": [
+    "doc_12825.txt",
+    "doc_15826.txt",
+    "doc_12821.txt",
+    "doc_18815.txt",
+    "doc_12813.txt"
+  ]
+}

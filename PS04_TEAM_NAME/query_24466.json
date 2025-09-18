@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate location of Cape Bon, Tunisia, relative to the U-boat listed as “TANIS”?",
+  "response": [
+    "doc_14204.txt",
+    "doc_14192.txt",
+    "doc_14202.txt",
+    "doc_14203.txt",
+    "doc_14193.txt"
+  ]
+}

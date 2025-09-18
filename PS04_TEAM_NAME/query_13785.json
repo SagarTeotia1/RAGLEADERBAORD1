@@ -1,0 +1,10 @@
+{
+  "query": "Which bands were performing at Avalon in August 1966, alongside Bo Diddley?",
+  "response": [
+    "doc_8025.txt",
+    "doc_8017.txt",
+    "doc_8026.txt",
+    "doc_8020.txt",
+    "doc_8013.txt"
+  ]
+}

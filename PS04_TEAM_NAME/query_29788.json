@@ -1,0 +1,10 @@
+{
+  "query": "What specific types of seafood are explicitly permitted for import into the EU according to Commission Decision 2006/766/EC?",
+  "response": [
+    "doc_17301.txt",
+    "doc_8716.txt",
+    "doc_20138.txt",
+    "doc_12330.txt",
+    "doc_20793.txt"
+  ]
+}

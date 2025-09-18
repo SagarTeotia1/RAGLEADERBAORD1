@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Ennis win an NBL championship?",
+  "response": [
+    "doc_1975.txt",
+    "doc_1974.txt",
+    "doc_5573.txt",
+    "doc_24232.txt",
+    "doc_20190.txt"
+  ]
+}

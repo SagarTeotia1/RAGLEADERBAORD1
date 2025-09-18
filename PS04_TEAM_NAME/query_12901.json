@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what was God’s initial instruction to Joshua?",
+  "response": [
+    "doc_7532.txt",
+    "doc_7534.txt",
+    "doc_7528.txt",
+    "doc_7531.txt",
+    "doc_7526.txt"
+  ]
+}

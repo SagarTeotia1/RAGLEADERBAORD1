@@ -1,0 +1,10 @@
+{
+  "query": "How is healthcare primarily funded in Europe?",
+  "response": [
+    "doc_21478.txt",
+    "doc_14366.txt",
+    "doc_14347.txt",
+    "doc_15899.txt",
+    "doc_5629.txt"
+  ]
+}

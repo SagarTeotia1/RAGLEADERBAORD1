@@ -1,0 +1,10 @@
+{
+  "query": "Which company was responsible for producing *The Squaw Man*, and when did it become Famous Players-Lasky Corporation?",
+  "response": [
+    "doc_22833.txt",
+    "doc_22834.txt",
+    "doc_22831.txt",
+    "doc_22830.txt",
+    "doc_22832.txt"
+  ]
+}

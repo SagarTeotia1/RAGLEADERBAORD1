@@ -1,0 +1,10 @@
+{
+  "query": "What position did Paul Martin hold before becoming Prime Minister, as indicated in the passage?",
+  "response": [
+    "doc_11479.txt",
+    "doc_11478.txt",
+    "doc_11471.txt",
+    "doc_11470.txt",
+    "doc_11473.txt"
+  ]
+}

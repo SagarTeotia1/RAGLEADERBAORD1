@@ -1,0 +1,10 @@
+{
+  "query": "What activities did people engage in at the YMCA, according to the text?",
+  "response": [
+    "doc_15428.txt",
+    "doc_15429.txt",
+    "doc_15423.txt",
+    "doc_7597.txt",
+    "doc_15435.txt"
+  ]
+}

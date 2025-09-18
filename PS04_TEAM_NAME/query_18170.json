@@ -1,0 +1,10 @@
+{
+  "query": "What factors, according to the passage, have contributed to predicted food shortages in Lesotho?",
+  "response": [
+    "doc_10521.txt",
+    "doc_10522.txt",
+    "doc_12682.txt",
+    "doc_24204.txt",
+    "doc_1853.txt"
+  ]
+}

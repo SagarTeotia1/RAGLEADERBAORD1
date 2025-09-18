@@ -1,0 +1,10 @@
+{
+  "query": "In what neighborhoods are most of Boston’s skyscrapers and high-rises clustered?",
+  "response": [
+    "doc_1610.txt",
+    "doc_1609.txt",
+    "doc_1608.txt",
+    "doc_10092.txt",
+    "doc_1607.txt"
+  ]
+}

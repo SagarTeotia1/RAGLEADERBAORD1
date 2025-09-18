@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was a significant name for a character in Dickens’s work?",
+  "response": [
+    "doc_20129.txt",
+    "doc_20545.txt",
+    "doc_20540.txt",
+    "doc_20554.txt",
+    "doc_20552.txt"
+  ]
+}

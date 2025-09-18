@@ -1,0 +1,10 @@
+{
+  "query": "What film did Jamie Linden write in 2010?",
+  "response": [
+    "doc_21658.txt",
+    "doc_15013.txt",
+    "doc_15019.txt",
+    "doc_3928.txt",
+    "doc_4989.txt"
+  ]
+}

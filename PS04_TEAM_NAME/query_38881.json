@@ -1,0 +1,10 @@
+{
+  "query": "What competition did Ross Murdoch win the gold medal in the 200 metre breaststroke at?",
+  "response": [
+    "doc_22768.txt",
+    "doc_15517.txt",
+    "doc_15510.txt",
+    "doc_22767.txt",
+    "doc_15522.txt"
+  ]
+}

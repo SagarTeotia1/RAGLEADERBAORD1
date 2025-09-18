@@ -1,0 +1,10 @@
+{
+  "query": "What types of art are featured in exhibitions at the Saint Louis Art Museum?",
+  "response": [
+    "doc_20384.txt",
+    "doc_20391.txt",
+    "doc_14734.txt",
+    "doc_21162.txt",
+    "doc_21161.txt"
+  ]
+}

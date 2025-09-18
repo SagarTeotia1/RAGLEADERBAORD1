@@ -1,0 +1,10 @@
+{
+  "query": "Which city has Procter & Gamble been headquartered in since 1837?",
+  "response": [
+    "doc_271.txt",
+    "doc_10529.txt",
+    "doc_2711.txt",
+    "doc_272.txt",
+    "doc_2716.txt"
+  ]
+}

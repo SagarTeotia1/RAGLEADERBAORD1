@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s primary focus of its investigation regarding the standard-setting process?",
+  "response": [
+    "doc_16655.txt",
+    "doc_86.txt",
+    "doc_23845.txt",
+    "doc_2635.txt",
+    "doc_23293.txt"
+  ]
+}

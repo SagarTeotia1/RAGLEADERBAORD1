@@ -1,0 +1,10 @@
+{
+  "query": "When did General Motors (GM) have its initial stock sale?",
+  "response": [
+    "doc_17154.txt",
+    "doc_17153.txt",
+    "doc_17150.txt",
+    "doc_17158.txt",
+    "doc_17162.txt"
+  ]
+}

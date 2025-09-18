@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what was one of the first things Jeff Smith encouraged people to use in cooking?",
+  "response": [
+    "doc_7825.txt",
+    "doc_7831.txt",
+    "doc_7822.txt",
+    "doc_7821.txt",
+    "doc_7826.txt"
+  ]
+}

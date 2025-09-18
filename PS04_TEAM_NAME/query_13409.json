@@ -1,0 +1,10 @@
+{
+  "query": "Who, besides Louis Michel (Member of the Commission), spoke during the debate concerning political prisoners in Syria?",
+  "response": [
+    "doc_7846.txt",
+    "doc_987.txt",
+    "doc_17442.txt",
+    "doc_15257.txt",
+    "doc_15259.txt"
+  ]
+}

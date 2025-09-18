@@ -1,0 +1,10 @@
+{
+  "query": "What types of exhibits are primarily found at the International Speedway in Daytona Beach, Florida?",
+  "response": [
+    "doc_22791.txt",
+    "doc_22790.txt",
+    "doc_9086.txt",
+    "doc_9099.txt",
+    "doc_9098.txt"
+  ]
+}

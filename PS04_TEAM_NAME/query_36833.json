@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of the portrait created to show Henry VIII and his council regarding Anne of Cleves?",
+  "response": [
+    "doc_21505.txt",
+    "doc_21516.txt",
+    "doc_21503.txt",
+    "doc_21513.txt",
+    "doc_21514.txt"
+  ]
+}

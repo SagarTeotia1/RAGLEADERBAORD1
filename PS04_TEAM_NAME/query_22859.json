@@ -1,0 +1,10 @@
+{
+  "query": "Which countries are being invited to exert pressure regarding the Israel-Syria talks?",
+  "response": [
+    "doc_1988.txt",
+    "doc_15264.txt",
+    "doc_15263.txt",
+    "doc_2065.txt",
+    "doc_15257.txt"
+  ]
+}

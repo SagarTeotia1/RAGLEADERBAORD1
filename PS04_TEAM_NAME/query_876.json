@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, who was Clark Kent’s “star-crossed love” in *Smallville*?",
+  "response": [
+    "doc_494.txt",
+    "doc_493.txt",
+    "doc_498.txt",
+    "doc_495.txt",
+    "doc_500.txt"
+  ]
+}

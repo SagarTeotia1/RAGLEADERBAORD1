@@ -1,0 +1,10 @@
+{
+  "query": "What was Russia associated with, according to the passage?",
+  "response": [
+    "doc_5586.txt",
+    "doc_20861.txt",
+    "doc_20866.txt",
+    "doc_5591.txt",
+    "doc_20851.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the Empire State Plaza’s relationship to the state of New York?",
+  "response": [
+    "doc_22423.txt",
+    "doc_22435.txt",
+    "doc_22434.txt",
+    "doc_22424.txt",
+    "doc_22427.txt"
+  ]
+}

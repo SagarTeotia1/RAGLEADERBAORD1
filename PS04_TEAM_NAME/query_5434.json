@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided documents, what is the primary source of water for the Utility District?",
+  "response": [
+    "doc_3144.txt",
+    "doc_3150.txt",
+    "doc_3152.txt",
+    "doc_3159.txt",
+    "doc_3146.txt"
+  ]
+}

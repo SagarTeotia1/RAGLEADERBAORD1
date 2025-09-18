@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, which authors did Max Perkins work with?",
+  "response": [
+    "doc_16134.txt",
+    "doc_5763.txt",
+    "doc_12814.txt",
+    "doc_15829.txt",
+    "doc_11317.txt"
+  ]
+}

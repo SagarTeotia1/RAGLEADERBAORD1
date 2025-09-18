@@ -1,0 +1,10 @@
+{
+  "query": "What does the word “Aloha” mean, according to the text?",
+  "response": [
+    "doc_17438.txt",
+    "doc_16502.txt",
+    "doc_17439.txt",
+    "doc_21636.txt",
+    "doc_17429.txt"
+  ]
+}

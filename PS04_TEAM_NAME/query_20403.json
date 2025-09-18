@@ -1,0 +1,10 @@
+{
+  "query": "What types of items are being sold at the New York Comic Con?",
+  "response": [
+    "doc_11774.txt",
+    "doc_11772.txt",
+    "doc_11771.txt",
+    "doc_11768.txt",
+    "doc_9073.txt"
+  ]
+}

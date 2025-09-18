@@ -1,0 +1,10 @@
+{
+  "query": "What were the students in Tiananmen Square calling for?",
+  "response": [
+    "doc_10974.txt",
+    "doc_10978.txt",
+    "doc_10972.txt",
+    "doc_10977.txt",
+    "doc_10975.txt"
+  ]
+}

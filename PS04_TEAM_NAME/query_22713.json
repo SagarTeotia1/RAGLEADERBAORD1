@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the Arab slave mentioned in the passage?",
+  "response": [
+    "doc_4972.txt",
+    "doc_15054.txt",
+    "doc_4004.txt",
+    "doc_4980.txt",
+    "doc_4979.txt"
+  ]
+}

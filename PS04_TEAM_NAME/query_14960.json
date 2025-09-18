@@ -1,0 +1,10 @@
+{
+  "query": "Who founded the Palestine Red Crescent Society, and where are its headquarters located?",
+  "response": [
+    "doc_8681.txt",
+    "doc_1314.txt",
+    "doc_5896.txt",
+    "doc_5822.txt",
+    "doc_8161.txt"
+  ]
+}

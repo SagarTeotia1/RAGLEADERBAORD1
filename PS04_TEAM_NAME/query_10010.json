@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is a common usage of the word “friend” in Telugu?",
+  "response": [
+    "doc_6262.txt",
+    "doc_12582.txt",
+    "doc_5875.txt",
+    "doc_4403.txt",
+    "doc_18330.txt"
+  ]
+}

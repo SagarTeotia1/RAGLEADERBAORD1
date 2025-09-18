@@ -1,0 +1,10 @@
+{
+  "query": "What company did Mattel pay $3 for in 2014?",
+  "response": [
+    "doc_3682.txt",
+    "doc_3674.txt",
+    "doc_3676.txt",
+    "doc_8404.txt",
+    "doc_3681.txt"
+  ]
+}

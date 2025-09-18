@@ -1,0 +1,10 @@
+{
+  "query": "Which organization, founded by Peter Schweizer and Steve Bannon, published the book “Clinton Cash”?",
+  "response": [
+    "doc_5557.txt",
+    "doc_11173.txt",
+    "doc_5558.txt",
+    "doc_19202.txt",
+    "doc_23499.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What words are listed as indicators of a specific tense in English?",
+  "response": [
+    "doc_20891.txt",
+    "doc_20885.txt",
+    "doc_20882.txt",
+    "doc_9051.txt",
+    "doc_9045.txt"
+  ]
+}

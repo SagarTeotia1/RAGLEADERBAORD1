@@ -1,0 +1,10 @@
+{
+  "query": "What movie features Jim Lovell and Walter Cronkite?",
+  "response": [
+    "doc_1566.txt",
+    "doc_1576.txt",
+    "doc_1567.txt",
+    "doc_1570.txt",
+    "doc_1568.txt"
+  ]
+}

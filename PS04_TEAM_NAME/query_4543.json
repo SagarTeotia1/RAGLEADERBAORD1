@@ -1,0 +1,10 @@
+{
+  "query": "In what city is Manila located as the capital of the new Spanish colony?",
+  "response": [
+    "doc_2630.txt",
+    "doc_2626.txt",
+    "doc_2633.txt",
+    "doc_2627.txt",
+    "doc_2623.txt"
+  ]
+}

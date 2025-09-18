@@ -1,0 +1,10 @@
+{
+  "query": "On what date was the draft legislative resolution adopted by the Committee on Citizens' Freedoms and Rights, Justice and Home Affairs?",
+  "response": [
+    "doc_21001.txt",
+    "doc_19821.txt",
+    "doc_20849.txt",
+    "doc_3092.txt",
+    "doc_8402.txt"
+  ]
+}

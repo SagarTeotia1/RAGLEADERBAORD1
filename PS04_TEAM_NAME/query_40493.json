@@ -1,0 +1,10 @@
+{
+  "query": "According to Josephus, where did Moses go to receive the Ten Commandments?",
+  "response": [
+    "doc_23683.txt",
+    "doc_23680.txt",
+    "doc_23696.txt",
+    "doc_23693.txt",
+    "doc_23678.txt"
+  ]
+}

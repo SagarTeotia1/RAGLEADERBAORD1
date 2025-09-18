@@ -1,0 +1,10 @@
+{
+  "query": "Which city in Mexico is the second-most populous?",
+  "response": [
+    "doc_21181.txt",
+    "doc_6526.txt",
+    "doc_20369.txt",
+    "doc_16290.txt",
+    "doc_6515.txt"
+  ]
+}

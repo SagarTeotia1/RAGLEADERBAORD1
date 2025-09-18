@@ -1,0 +1,10 @@
+{
+  "query": "What climate-controlled facility is producing leafy greens in Chicago?",
+  "response": [
+    "doc_3135.txt",
+    "doc_4886.txt",
+    "doc_3136.txt",
+    "doc_9725.txt",
+    "doc_4884.txt"
+  ]
+}

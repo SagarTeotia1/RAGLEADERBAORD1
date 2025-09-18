@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what does the Latin term “cumulo-” mean?",
+  "response": [
+    "doc_12695.txt",
+    "doc_12684.txt",
+    "doc_12686.txt",
+    "doc_12685.txt",
+    "doc_12700.txt"
+  ]
+}

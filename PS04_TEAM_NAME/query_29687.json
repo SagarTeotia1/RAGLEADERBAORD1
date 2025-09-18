@@ -1,0 +1,10 @@
+{
+  "query": "What specific action did the committee recommend regarding Palestinian refugees in Lebanon?",
+  "response": [
+    "doc_17255.txt",
+    "doc_4809.txt",
+    "doc_5078.txt",
+    "doc_4629.txt",
+    "doc_4810.txt"
+  ]
+}

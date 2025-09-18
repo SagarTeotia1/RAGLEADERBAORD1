@@ -1,0 +1,10 @@
+{
+  "query": "To which Justice did the current Chief Justice serve as a law clerk?",
+  "response": [
+    "doc_12834.txt",
+    "doc_12840.txt",
+    "doc_12843.txt",
+    "doc_12831.txt",
+    "doc_12832.txt"
+  ]
+}

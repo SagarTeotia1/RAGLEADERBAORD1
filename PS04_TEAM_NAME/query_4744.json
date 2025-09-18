@@ -1,0 +1,10 @@
+{
+  "query": "What cyclical phenomenon is mentioned in relation to the Arctic ice?",
+  "response": [
+    "doc_10317.txt",
+    "doc_10330.txt",
+    "doc_10319.txt",
+    "doc_10322.txt",
+    "doc_10320.txt"
+  ]
+}

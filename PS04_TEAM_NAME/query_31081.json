@@ -1,0 +1,10 @@
+{
+  "query": "What does the passage call on the Commission to do regarding environmental protection in China?",
+  "response": [
+    "doc_18121.txt",
+    "doc_18122.txt",
+    "doc_10597.txt",
+    "doc_17588.txt",
+    "doc_9986.txt"
+  ]
+}

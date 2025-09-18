@@ -1,0 +1,10 @@
+{
+  "query": "Which actor plays Edward Lewis in *Pretty Woman*?",
+  "response": [
+    "doc_22841.txt",
+    "doc_22842.txt",
+    "doc_22849.txt",
+    "doc_22839.txt",
+    "doc_22840.txt"
+  ]
+}

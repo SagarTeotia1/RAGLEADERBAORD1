@@ -1,0 +1,10 @@
+{
+  "query": "What film is described as “Terrific Film Noir cop drama with Robert Ryan a standout”?",
+  "response": [
+    "doc_21530.txt",
+    "doc_21529.txt",
+    "doc_21533.txt",
+    "doc_16184.txt",
+    "doc_21536.txt"
+  ]
+}

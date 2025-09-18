@@ -1,0 +1,10 @@
+{
+  "query": "Which stock market index does Daimler currently belong to?",
+  "response": [
+    "doc_3969.txt",
+    "doc_3968.txt",
+    "doc_23502.txt",
+    "doc_11534.txt",
+    "doc_11526.txt"
+  ]
+}

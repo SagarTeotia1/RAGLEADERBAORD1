@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Frank Buck serial “Jungle Menace” released?",
+  "response": [
+    "doc_14749.txt",
+    "doc_16138.txt",
+    "doc_16130.txt",
+    "doc_14748.txt",
+    "doc_16133.txt"
+  ]
+}

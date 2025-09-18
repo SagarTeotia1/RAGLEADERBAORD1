@@ -1,0 +1,10 @@
+{
+  "query": "What film directed by Jan Łomnicki was awarded at the Polish Film Festival in 1976?",
+  "response": [
+    "doc_7690.txt",
+    "doc_6672.txt",
+    "doc_20927.txt",
+    "doc_23513.txt",
+    "doc_3224.txt"
+  ]
+}

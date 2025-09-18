@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s current assessment regarding the environmental impact assessment requirements for the other works mentioned in the letter?",
+  "response": [
+    "doc_1564.txt",
+    "doc_9770.txt",
+    "doc_10823.txt",
+    "doc_23127.txt",
+    "doc_14214.txt"
+  ]
+}

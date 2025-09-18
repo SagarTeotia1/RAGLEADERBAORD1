@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the drama directed by Thomas Jahn featured in the MIPCOM 2004 product guide?",
+  "response": [
+    "doc_17709.txt",
+    "doc_11149.txt",
+    "doc_3527.txt",
+    "doc_243.txt",
+    "doc_3523.txt"
+  ]
+}

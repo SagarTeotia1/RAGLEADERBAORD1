@@ -1,0 +1,10 @@
+{
+  "query": "What is the key of the song “A Fat LiL Feller Wid His Mammys Eyes”?",
+  "response": [
+    "doc_10201.txt",
+    "doc_10194.txt",
+    "doc_10195.txt",
+    "doc_17803.txt",
+    "doc_1908.txt"
+  ]
+}

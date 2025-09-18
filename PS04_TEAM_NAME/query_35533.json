@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a risk associated with using a pure O2 atmosphere?",
+  "response": [
+    "doc_20700.txt",
+    "doc_20708.txt",
+    "doc_20702.txt",
+    "doc_20699.txt",
+    "doc_20701.txt"
+  ]
+}

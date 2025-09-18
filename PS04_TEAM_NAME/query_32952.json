@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Beatles play at the magazine’s annual show, and which magazine was it?",
+  "response": [
+    "doc_5568.txt",
+    "doc_5567.txt",
+    "doc_19199.txt",
+    "doc_19200.txt",
+    "doc_19203.txt"
+  ]
+}

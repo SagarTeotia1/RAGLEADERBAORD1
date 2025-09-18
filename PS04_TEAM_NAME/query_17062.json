@@ -1,0 +1,10 @@
+{
+  "query": "What was Wayne Cherry’s role at General Motors, and when did he retire?",
+  "response": [
+    "doc_9876.txt",
+    "doc_9877.txt",
+    "doc_23485.txt",
+    "doc_15340.txt",
+    "doc_17165.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year and locations was the Stark family initially settled?",
+  "response": [
+    "doc_19370.txt",
+    "doc_7957.txt",
+    "doc_4245.txt",
+    "doc_7214.txt",
+    "doc_7213.txt"
+  ]
+}

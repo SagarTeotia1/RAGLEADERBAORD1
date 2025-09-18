@@ -1,0 +1,10 @@
+{
+  "query": "What years did General Douglas MacArthur live from?",
+  "response": [
+    "doc_18393.txt",
+    "doc_18398.txt",
+    "doc_18399.txt",
+    "doc_18400.txt",
+    "doc_18389.txt"
+  ]
+}

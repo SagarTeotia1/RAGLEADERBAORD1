@@ -1,0 +1,10 @@
+{
+  "query": "What was the total expenditure for the Court of Justice in 2005 (AB 1 and 2 included), and how did it change between the PDB 2006 and the DB 2006?",
+  "response": [
+    "doc_17542.txt",
+    "doc_17598.txt",
+    "doc_17545.txt",
+    "doc_17620.txt",
+    "doc_17578.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how many films of *Hamlet* have been made since 1900?",
+  "response": [
+    "doc_783.txt",
+    "doc_19425.txt",
+    "doc_7118.txt",
+    "doc_7119.txt",
+    "doc_782.txt"
+  ]
+}

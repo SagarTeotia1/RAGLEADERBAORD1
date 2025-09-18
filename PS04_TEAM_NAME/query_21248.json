@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the book written by a New York Times reporter about David Letterman and O’Brien?",
+  "response": [
+    "doc_12267.txt",
+    "doc_1725.txt",
+    "doc_1724.txt",
+    "doc_12261.txt",
+    "doc_1728.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What job did Sartre find for Beauvoir in 1943?",
+  "response": [
+    "doc_12535.txt",
+    "doc_12814.txt",
+    "doc_15528.txt",
+    "doc_9447.txt",
+    "doc_12536.txt"
+  ]
+}

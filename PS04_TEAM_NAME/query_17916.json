@@ -1,0 +1,10 @@
+{
+  "query": "Who comprised the Spanish monarchy after Franco’s death?",
+  "response": [
+    "doc_10370.txt",
+    "doc_10372.txt",
+    "doc_10373.txt",
+    "doc_10375.txt",
+    "doc_10374.txt"
+  ]
+}

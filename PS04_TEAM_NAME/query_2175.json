@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided articles, what is the temperature of the region above the Great Red Spot on Jupiter?",
+  "response": [
+    "doc_1289.txt",
+    "doc_1282.txt",
+    "doc_1281.txt",
+    "doc_1280.txt",
+    "doc_1287.txt"
+  ]
+}

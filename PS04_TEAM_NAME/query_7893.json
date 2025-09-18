@@ -1,0 +1,10 @@
+{
+  "query": "What nightclub was Sergeant Sergio Sanchez visiting when he was shot?",
+  "response": [
+    "doc_4586.txt",
+    "doc_23163.txt",
+    "doc_4585.txt",
+    "doc_23160.txt",
+    "doc_23166.txt"
+  ]
+}

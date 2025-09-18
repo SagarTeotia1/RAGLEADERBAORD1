@@ -1,0 +1,10 @@
+{
+  "query": "How much did the Pittsburgh South Side team pay Hough in 1908?",
+  "response": [
+    "doc_23050.txt",
+    "doc_23059.txt",
+    "doc_23051.txt",
+    "doc_23047.txt",
+    "doc_23053.txt"
+  ]
+}

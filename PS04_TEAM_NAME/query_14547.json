@@ -1,0 +1,10 @@
+{
+  "query": "According to the source, what was the purchase price of the Star Wars brand and Lucasfilms Studios?",
+  "response": [
+    "doc_8403.txt",
+    "doc_8408.txt",
+    "doc_8404.txt",
+    "doc_8410.txt",
+    "doc_8412.txt"
+  ]
+}

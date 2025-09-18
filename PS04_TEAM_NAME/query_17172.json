@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what was found on the island of Melos in 1820?",
+  "response": [
+    "doc_9929.txt",
+    "doc_9928.txt",
+    "doc_9930.txt",
+    "doc_3871.txt",
+    "doc_9935.txt"
+  ]
+}

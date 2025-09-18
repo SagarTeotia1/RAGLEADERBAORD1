@@ -1,0 +1,10 @@
+{
+  "query": "To which family does the genus *Samolus* belong, according to the APG III classification?",
+  "response": [
+    "doc_13069.txt",
+    "doc_3463.txt",
+    "doc_9352.txt",
+    "doc_3456.txt",
+    "doc_9353.txt"
+  ]
+}

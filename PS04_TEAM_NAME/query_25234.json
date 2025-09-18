@@ -1,0 +1,10 @@
+{
+  "query": "Where is the Katz Group of Companies based?",
+  "response": [
+    "doc_7407.txt",
+    "doc_23082.txt",
+    "doc_21496.txt",
+    "doc_22431.txt",
+    "doc_22434.txt"
+  ]
+}

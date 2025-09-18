@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the “return of Jesus” referred to as, and what is its purpose?",
+  "response": [
+    "doc_20637.txt",
+    "doc_20642.txt",
+    "doc_7532.txt",
+    "doc_20645.txt",
+    "doc_20630.txt"
+  ]
+}

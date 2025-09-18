@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is one example of a food item offered alongside pizza in London?",
+  "response": [
+    "doc_10244.txt",
+    "doc_21932.txt",
+    "doc_19449.txt",
+    "doc_21929.txt",
+    "doc_2213.txt"
+  ]
+}

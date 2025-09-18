@@ -1,0 +1,10 @@
+{
+  "query": "Which magazine recognized ELLE as one of the hottest titles in January-June 2011?",
+  "response": [
+    "doc_19190.txt",
+    "doc_19196.txt",
+    "doc_19200.txt",
+    "doc_19191.txt",
+    "doc_14605.txt"
+  ]
+}

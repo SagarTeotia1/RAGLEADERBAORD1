@@ -1,0 +1,10 @@
+{
+  "query": "Who is Alan Lomax?",
+  "response": [
+    "doc_23311.txt",
+    "doc_2404.txt",
+    "doc_9475.txt",
+    "doc_9461.txt",
+    "doc_15335.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of building is now known as Independence Hall?",
+  "response": [
+    "doc_2711.txt",
+    "doc_2706.txt",
+    "doc_2710.txt",
+    "doc_2705.txt",
+    "doc_2709.txt"
+  ]
+}

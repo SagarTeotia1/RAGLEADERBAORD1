@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the building that houses the Department of Defense headquarters?",
+  "response": [
+    "doc_14166.txt",
+    "doc_2706.txt",
+    "doc_2116.txt",
+    "doc_2709.txt",
+    "doc_22433.txt"
+  ]
+}

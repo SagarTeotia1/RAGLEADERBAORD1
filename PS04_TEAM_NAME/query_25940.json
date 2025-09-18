@@ -1,0 +1,10 @@
+{
+  "query": "Who presented the Court of Auditors' annual report for 2008?",
+  "response": [
+    "doc_11035.txt",
+    "doc_9139.txt",
+    "doc_12147.txt",
+    "doc_23212.txt",
+    "doc_9105.txt"
+  ]
+}

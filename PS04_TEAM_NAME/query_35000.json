@@ -1,0 +1,10 @@
+{
+  "query": "Which actress is described as “the greatest actress ever produced by Britain”?",
+  "response": [
+    "doc_20927.txt",
+    "doc_18828.txt",
+    "doc_20924.txt",
+    "doc_20925.txt",
+    "doc_215.txt"
+  ]
+}

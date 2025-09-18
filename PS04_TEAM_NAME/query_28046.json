@@ -1,0 +1,10 @@
+{
+  "query": "When was Brasilia founded?",
+  "response": [
+    "doc_16286.txt",
+    "doc_16288.txt",
+    "doc_16291.txt",
+    "doc_16284.txt",
+    "doc_16293.txt"
+  ]
+}

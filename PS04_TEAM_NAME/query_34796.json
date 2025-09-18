@@ -1,0 +1,10 @@
+{
+  "query": "How many years after Stephen Crane’s Civil War novel was published did he die?",
+  "response": [
+    "doc_20255.txt",
+    "doc_20262.txt",
+    "doc_20254.txt",
+    "doc_7934.txt",
+    "doc_20257.txt"
+  ]
+}

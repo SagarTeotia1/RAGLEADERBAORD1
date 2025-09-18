@@ -1,0 +1,10 @@
+{
+  "query": "What is the deadline for the Commission to review and report on the operation of this regulation?",
+  "response": [
+    "doc_20829.txt",
+    "doc_20849.txt",
+    "doc_20830.txt",
+    "doc_20842.txt",
+    "doc_20828.txt"
+  ]
+}

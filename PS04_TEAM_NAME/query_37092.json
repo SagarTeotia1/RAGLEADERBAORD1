@@ -1,0 +1,10 @@
+{
+  "query": "What is the railway distance between Kolkata and Rampurhat?",
+  "response": [
+    "doc_21707.txt",
+    "doc_21706.txt",
+    "doc_21704.txt",
+    "doc_36.txt",
+    "doc_14852.txt"
+  ]
+}

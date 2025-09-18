@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Ulysses S. Grant’s name legally changed?",
+  "response": [
+    "doc_11833.txt",
+    "doc_11822.txt",
+    "doc_11823.txt",
+    "doc_11829.txt",
+    "doc_11824.txt"
+  ]
+}

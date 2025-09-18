@@ -1,0 +1,10 @@
+{
+  "query": "What specific policy did the EU favor regarding Cuba, as opposed to the US embargo?",
+  "response": [
+    "doc_9170.txt",
+    "doc_14365.txt",
+    "doc_13826.txt",
+    "doc_9169.txt",
+    "doc_4296.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What role will the European Parliament play in evaluating the programme’s success?",
+  "response": [
+    "doc_21123.txt",
+    "doc_5643.txt",
+    "doc_21121.txt",
+    "doc_22873.txt",
+    "doc_9749.txt"
+  ]
+}

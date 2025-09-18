@@ -1,0 +1,10 @@
+{
+  "query": "What is visible from the Acropolis?",
+  "response": [
+    "doc_22656.txt",
+    "doc_22657.txt",
+    "doc_22659.txt",
+    "doc_22653.txt",
+    "doc_22654.txt"
+  ]
+}

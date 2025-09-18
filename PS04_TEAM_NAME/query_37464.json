@@ -1,0 +1,10 @@
+{
+  "query": "What junior hockey championships did Anthony Stewart win?",
+  "response": [
+    "doc_2009.txt",
+    "doc_21942.txt",
+    "doc_1998.txt",
+    "doc_1995.txt",
+    "doc_2002.txt"
+  ]
+}

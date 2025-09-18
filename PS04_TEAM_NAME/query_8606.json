@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what role did African-Americans play during the American Civil War?",
+  "response": [
+    "doc_4977.txt",
+    "doc_4972.txt",
+    "doc_4969.txt",
+    "doc_4967.txt",
+    "doc_4966.txt"
+  ]
+}

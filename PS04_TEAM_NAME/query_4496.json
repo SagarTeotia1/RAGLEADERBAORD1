@@ -1,0 +1,10 @@
+{
+  "query": "Which NHL team selected Erik Brännström 15th overall in the 2017 NHL Entry Draft?",
+  "response": [
+    "doc_2616.txt",
+    "doc_15539.txt",
+    "doc_15540.txt",
+    "doc_15538.txt",
+    "doc_15536.txt"
+  ]
+}

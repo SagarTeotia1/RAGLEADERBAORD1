@@ -1,0 +1,10 @@
+{
+  "query": "What genres does Jem’s musical style encompass?",
+  "response": [
+    "doc_7199.txt",
+    "doc_20046.txt",
+    "doc_20044.txt",
+    "doc_20042.txt",
+    "doc_20041.txt"
+  ]
+}

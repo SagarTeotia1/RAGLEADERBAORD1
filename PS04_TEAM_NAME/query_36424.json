@@ -1,0 +1,10 @@
+{
+  "query": "Who was the first native-born Canadian to be sworn in, according to the provided text?",
+  "response": [
+    "doc_21263.txt",
+    "doc_11471.txt",
+    "doc_21254.txt",
+    "doc_21250.txt",
+    "doc_21257.txt"
+  ]
+}

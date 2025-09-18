@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what drove Venus?",
+  "response": [
+    "doc_11026.txt",
+    "doc_11027.txt",
+    "doc_11033.txt",
+    "doc_11025.txt",
+    "doc_3873.txt"
+  ]
+}

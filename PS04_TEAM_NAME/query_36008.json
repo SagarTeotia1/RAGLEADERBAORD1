@@ -1,0 +1,10 @@
+{
+  "query": "What is the International Convention on the Elimination of All Forms of Racial Discrimination’s definition of racism?",
+  "response": [
+    "doc_21003.txt",
+    "doc_21005.txt",
+    "doc_21006.txt",
+    "doc_10526.txt",
+    "doc_21021.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what conference did the 1995 Wisconsin Badgers football team compete?",
+  "response": [
+    "doc_24239.txt",
+    "doc_1879.txt",
+    "doc_24246.txt",
+    "doc_24250.txt",
+    "doc_20072.txt"
+  ]
+}

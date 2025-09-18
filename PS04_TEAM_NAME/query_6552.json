@@ -1,0 +1,10 @@
+{
+  "query": "When did the war between the U.S. and Mexico end?",
+  "response": [
+    "doc_3764.txt",
+    "doc_3767.txt",
+    "doc_3753.txt",
+    "doc_3762.txt",
+    "doc_3760.txt"
+  ]
+}

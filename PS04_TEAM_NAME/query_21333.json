@@ -1,0 +1,10 @@
+{
+  "query": "What is the Gila monster described as in terms of size?",
+  "response": [
+    "doc_12294.txt",
+    "doc_12299.txt",
+    "doc_12295.txt",
+    "doc_12298.txt",
+    "doc_12296.txt"
+  ]
+}

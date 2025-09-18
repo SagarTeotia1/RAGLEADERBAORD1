@@ -1,0 +1,10 @@
+{
+  "query": "What is the significance of the St. Mary’s River at Sault Ste. Marie?",
+  "response": [
+    "doc_1650.txt",
+    "doc_1641.txt",
+    "doc_1637.txt",
+    "doc_1645.txt",
+    "doc_1647.txt"
+  ]
+}

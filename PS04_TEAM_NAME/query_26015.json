@@ -1,0 +1,10 @@
+{
+  "query": "What position did Bobby Noble play in the Football League?",
+  "response": [
+    "doc_22645.txt",
+    "doc_20064.txt",
+    "doc_20067.txt",
+    "doc_22641.txt",
+    "doc_12993.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the population of Medford, Oregon?",
+  "response": [
+    "doc_890.txt",
+    "doc_893.txt",
+    "doc_894.txt",
+    "doc_891.txt",
+    "doc_898.txt"
+  ]
+}

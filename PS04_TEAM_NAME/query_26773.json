@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, in what order were the books of *The Lord of the Rings* published?",
+  "response": [
+    "doc_15555.txt",
+    "doc_15548.txt",
+    "doc_15546.txt",
+    "doc_15556.txt",
+    "doc_15551.txt"
+  ]
+}

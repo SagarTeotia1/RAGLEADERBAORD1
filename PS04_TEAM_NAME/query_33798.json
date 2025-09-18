@@ -1,0 +1,10 @@
+{
+  "query": "What was John C. Fremont’s profession?",
+  "response": [
+    "doc_19676.txt",
+    "doc_19675.txt",
+    "doc_19674.txt",
+    "doc_19672.txt",
+    "doc_19671.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Alice Walker’s debut novel published?",
+  "response": [
+    "doc_23256.txt",
+    "doc_23254.txt",
+    "doc_23251.txt",
+    "doc_23257.txt",
+    "doc_23259.txt"
+  ]
+}

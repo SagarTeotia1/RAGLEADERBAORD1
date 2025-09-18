@@ -1,0 +1,10 @@
+{
+  "query": "How many copies did Luther Vandross’s song, released in June 2005, sell in its first month?",
+  "response": [
+    "doc_7537.txt",
+    "doc_7539.txt",
+    "doc_7538.txt",
+    "doc_7542.txt",
+    "doc_7541.txt"
+  ]
+}

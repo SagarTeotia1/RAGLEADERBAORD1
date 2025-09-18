@@ -1,0 +1,10 @@
+{
+  "query": "What was Lance Armstrong’s reaction after being dropped from his team in 1997?",
+  "response": [
+    "doc_19164.txt",
+    "doc_19163.txt",
+    "doc_19167.txt",
+    "doc_19169.txt",
+    "doc_19172.txt"
+  ]
+}

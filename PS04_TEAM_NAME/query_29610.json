@@ -1,0 +1,10 @@
+{
+  "query": "What was Walt Disney’s initial success before creating Mickey Mouse?",
+  "response": [
+    "doc_17191.txt",
+    "doc_17200.txt",
+    "doc_17206.txt",
+    "doc_17198.txt",
+    "doc_17197.txt"
+  ]
+}

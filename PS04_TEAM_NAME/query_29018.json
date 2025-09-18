@@ -1,0 +1,10 @@
+{
+  "query": "Where is the Renaissance Curacao Resort located?",
+  "response": [
+    "doc_16905.txt",
+    "doc_16909.txt",
+    "doc_16906.txt",
+    "doc_16910.txt",
+    "doc_16907.txt"
+  ]
+}

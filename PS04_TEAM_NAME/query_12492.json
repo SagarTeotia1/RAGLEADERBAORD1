@@ -1,0 +1,10 @@
+{
+  "query": "What is the leg span of the Japanese spider crab?",
+  "response": [
+    "doc_7268.txt",
+    "doc_7273.txt",
+    "doc_7267.txt",
+    "doc_7266.txt",
+    "doc_7270.txt"
+  ]
+}

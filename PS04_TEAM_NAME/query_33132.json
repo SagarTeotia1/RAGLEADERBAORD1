@@ -1,0 +1,10 @@
+{
+  "query": "Which actors are listed as having been nominated for the 2016 Golden Globes for Best Actress in a Motion Picture, Drama?",
+  "response": [
+    "doc_20928.txt",
+    "doc_20925.txt",
+    "doc_20924.txt",
+    "doc_20927.txt",
+    "doc_19277.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the Encyclopedia of Disasters, what was a notable event related to a Lisbon, Portugal earthquake and tsunami?",
+  "response": [
+    "doc_20208.txt",
+    "doc_7572.txt",
+    "doc_20207.txt",
+    "doc_7571.txt",
+    "doc_7568.txt"
+  ]
+}

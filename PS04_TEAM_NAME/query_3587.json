@@ -1,0 +1,10 @@
+{
+  "query": "Where was the “Modern Marvels” episode about the Golden Gate Bridge filmed?",
+  "response": [
+    "doc_2117.txt",
+    "doc_2114.txt",
+    "doc_2116.txt",
+    "doc_2108.txt",
+    "doc_2115.txt"
+  ]
+}

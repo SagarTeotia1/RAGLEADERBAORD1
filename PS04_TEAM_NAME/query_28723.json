@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what action did the Bush administration undertake following the declaration of a “War on Terror”?",
+  "response": [
+    "doc_23346.txt",
+    "doc_23347.txt",
+    "doc_23348.txt",
+    "doc_3763.txt",
+    "doc_23351.txt"
+  ]
+}

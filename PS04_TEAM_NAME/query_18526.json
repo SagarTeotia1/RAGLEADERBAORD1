@@ -1,0 +1,10 @@
+{
+  "query": "According to a famous novel, what year does Clinton’s term end?",
+  "response": [
+    "doc_10671.txt",
+    "doc_14264.txt",
+    "doc_14275.txt",
+    "doc_10676.txt",
+    "doc_14267.txt"
+  ]
+}

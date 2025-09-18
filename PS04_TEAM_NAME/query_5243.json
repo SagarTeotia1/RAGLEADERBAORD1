@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the film that refers to a French dish?",
+  "response": [
+    "doc_21926.txt",
+    "doc_21924.txt",
+    "doc_21928.txt",
+    "doc_1895.txt",
+    "doc_21925.txt"
+  ]
+}

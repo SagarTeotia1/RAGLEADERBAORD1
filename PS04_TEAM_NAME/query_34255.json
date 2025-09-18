@@ -1,0 +1,10 @@
+{
+  "query": "In which novel did Diane Johnson describe a car journey that began in August 1997?",
+  "response": [
+    "doc_19914.txt",
+    "doc_19909.txt",
+    "doc_19911.txt",
+    "doc_19913.txt",
+    "doc_19915.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary target of David Copeland’s 1999 bombing campaign?",
+  "response": [
+    "doc_4056.txt",
+    "doc_18784.txt",
+    "doc_657.txt",
+    "doc_15693.txt",
+    "doc_2426.txt"
+  ]
+}

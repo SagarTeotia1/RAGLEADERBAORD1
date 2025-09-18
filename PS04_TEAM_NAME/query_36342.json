@@ -1,0 +1,10 @@
+{
+  "query": "What issues were highlighted in reports concerning women’s safety in Ciudad Juarez, Mexico?",
+  "response": [
+    "doc_21178.txt",
+    "doc_21184.txt",
+    "doc_21177.txt",
+    "doc_21173.txt",
+    "doc_21175.txt"
+  ]
+}

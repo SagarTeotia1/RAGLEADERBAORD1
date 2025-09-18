@@ -1,0 +1,10 @@
+{
+  "query": "What types of bacteria were detected on mobile phones according to the UK study?",
+  "response": [
+    "doc_11393.txt",
+    "doc_11386.txt",
+    "doc_11391.txt",
+    "doc_17940.txt",
+    "doc_2018.txt"
+  ]
+}

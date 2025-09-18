@@ -1,0 +1,10 @@
+{
+  "query": "What was Dale Romans’ trainer status in 2016?",
+  "response": [
+    "doc_14112.txt",
+    "doc_13766.txt",
+    "doc_9095.txt",
+    "doc_5574.txt",
+    "doc_9097.txt"
+  ]
+}

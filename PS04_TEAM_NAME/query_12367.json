@@ -1,0 +1,10 @@
+{
+  "query": "When was Glass Pear’s first studio album, “Finally Woken,” released?",
+  "response": [
+    "doc_7200.txt",
+    "doc_7199.txt",
+    "doc_20047.txt",
+    "doc_10938.txt",
+    "doc_20043.txt"
+  ]
+}

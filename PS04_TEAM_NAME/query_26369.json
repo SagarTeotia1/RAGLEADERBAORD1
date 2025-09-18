@@ -1,0 +1,10 @@
+{
+  "query": "Who was named by the St Louis District Council (1918)?",
+  "response": [
+    "doc_15826.txt",
+    "doc_15823.txt",
+    "doc_15825.txt",
+    "doc_15822.txt",
+    "doc_15821.txt"
+  ]
+}

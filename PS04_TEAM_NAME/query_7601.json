@@ -1,0 +1,10 @@
+{
+  "query": "What form of insurance is obtainable in Antigua?",
+  "response": [
+    "doc_4425.txt",
+    "doc_4416.txt",
+    "doc_4421.txt",
+    "doc_4424.txt",
+    "doc_4415.txt"
+  ]
+}

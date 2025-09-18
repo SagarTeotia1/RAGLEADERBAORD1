@@ -1,0 +1,10 @@
+{
+  "query": "Who became the U.S. Amateur Champion in 1996?",
+  "response": [
+    "doc_19633.txt",
+    "doc_19641.txt",
+    "doc_19627.txt",
+    "doc_19640.txt",
+    "doc_19628.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, how long are India’s land borders with its neighbors?",
+  "response": [
+    "doc_18993.txt",
+    "doc_23422.txt",
+    "doc_23421.txt",
+    "doc_18986.txt",
+    "doc_15955.txt"
+  ]
+}

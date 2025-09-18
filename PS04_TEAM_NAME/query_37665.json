@@ -1,0 +1,10 @@
+{
+  "query": "At what age did Jenny Lind begin her training at Sweden’s Royal Opera Program?",
+  "response": [
+    "doc_22079.txt",
+    "doc_22083.txt",
+    "doc_22078.txt",
+    "doc_22080.txt",
+    "doc_22082.txt"
+  ]
+}

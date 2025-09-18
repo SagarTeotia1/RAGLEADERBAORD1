@@ -1,0 +1,10 @@
+{
+  "query": "What was reportedly said by Donald Trump as he bounded onto the stage during an interview with Yahoo News?",
+  "response": [
+    "doc_17415.txt",
+    "doc_22134.txt",
+    "doc_23182.txt",
+    "doc_22133.txt",
+    "doc_3900.txt"
+  ]
+}

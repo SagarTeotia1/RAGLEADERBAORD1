@@ -1,0 +1,10 @@
+{
+  "query": "Which groups submitted an oral question to the Commission regarding the EU potato starch sector?",
+  "response": [
+    "doc_6412.txt",
+    "doc_22675.txt",
+    "doc_6411.txt",
+    "doc_6401.txt",
+    "doc_8188.txt"
+  ]
+}

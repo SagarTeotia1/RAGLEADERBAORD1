@@ -1,0 +1,10 @@
+{
+  "query": "What band did Crispian Mills previously perform with?",
+  "response": [
+    "doc_2060.txt",
+    "doc_17720.txt",
+    "doc_17723.txt",
+    "doc_20899.txt",
+    "doc_17721.txt"
+  ]
+}

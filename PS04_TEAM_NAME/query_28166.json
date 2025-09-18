@@ -1,0 +1,10 @@
+{
+  "query": "Who is mentioned as a famous British naval hero alongside Gregory?",
+  "response": [
+    "doc_9641.txt",
+    "doc_9639.txt",
+    "doc_9629.txt",
+    "doc_9627.txt",
+    "doc_9640.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What happened to the Gypsies during World War II, according to one of the linked documents?",
+  "response": [
+    "doc_10773.txt",
+    "doc_10771.txt",
+    "doc_10772.txt",
+    "doc_10775.txt",
+    "doc_11996.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the Wikipedia article on Margaret Sanger, what was Sadie Sachs possibly?",
+  "response": [
+    "doc_10830.txt",
+    "doc_10832.txt",
+    "doc_10834.txt",
+    "doc_10833.txt",
+    "doc_10835.txt"
+  ]
+}

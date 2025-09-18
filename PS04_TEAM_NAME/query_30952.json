@@ -1,0 +1,10 @@
+{
+  "query": "According to the European Parliament’s resolution, how should authorities cooperate to ensure distance sellers comply with the Directive?",
+  "response": [
+    "doc_18039.txt",
+    "doc_3005.txt",
+    "doc_3017.txt",
+    "doc_3006.txt",
+    "doc_3007.txt"
+  ]
+}

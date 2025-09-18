@@ -1,0 +1,10 @@
+{
+  "query": "What type of statues populate Easter Island?",
+  "response": [
+    "doc_2244.txt",
+    "doc_2245.txt",
+    "doc_2253.txt",
+    "doc_2246.txt",
+    "doc_2250.txt"
+  ]
+}

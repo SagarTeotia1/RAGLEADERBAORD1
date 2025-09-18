@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, what is the connection between Ares (Mars) and the Amazons?",
+  "response": [
+    "doc_10877.txt",
+    "doc_10874.txt",
+    "doc_10879.txt",
+    "doc_10872.txt",
+    "doc_10871.txt"
+  ]
+}

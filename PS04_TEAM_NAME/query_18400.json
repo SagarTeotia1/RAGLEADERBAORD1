@@ -1,0 +1,10 @@
+{
+  "query": "When was Blackjack Pizza founded, and by whom?",
+  "response": [
+    "doc_10668.txt",
+    "doc_10246.txt",
+    "doc_10230.txt",
+    "doc_10229.txt",
+    "doc_10235.txt"
+  ]
+}

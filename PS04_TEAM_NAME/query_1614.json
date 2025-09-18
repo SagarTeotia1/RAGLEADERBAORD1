@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which artists had songs reach number one on the charts (specifically, in the U.K. and U.S.)?",
+  "response": [
+    "doc_908.txt",
+    "doc_20559.txt",
+    "doc_20561.txt",
+    "doc_20560.txt",
+    "doc_12046.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was John Thornton Kirkland’s role before becoming president of Harvard?",
+  "response": [
+    "doc_21936.txt",
+    "doc_21972.txt",
+    "doc_17287.txt",
+    "doc_15204.txt",
+    "doc_21941.txt"
+  ]
+}

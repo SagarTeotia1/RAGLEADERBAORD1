@@ -1,0 +1,10 @@
+{
+  "query": "What is the total amount allocated to the Emergency Aid reserve?",
+  "response": [
+    "doc_17563.txt",
+    "doc_17564.txt",
+    "doc_5185.txt",
+    "doc_22203.txt",
+    "doc_5135.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Charles Bronson known for, and where has he spent significant periods of his adult life?",
+  "response": [
+    "doc_23800.txt",
+    "doc_9003.txt",
+    "doc_23810.txt",
+    "doc_23799.txt",
+    "doc_23808.txt"
+  ]
+}

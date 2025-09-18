@@ -1,0 +1,10 @@
+{
+  "query": "What role do wolves traditionally fulfill in the Northeastern United States, as described in one of the linked documents?",
+  "response": [
+    "doc_5998.txt",
+    "doc_15356.txt",
+    "doc_5989.txt",
+    "doc_15362.txt",
+    "doc_19333.txt"
+  ]
+}

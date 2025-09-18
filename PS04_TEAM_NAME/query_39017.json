@@ -1,0 +1,10 @@
+{
+  "query": "When did Cecil B. DeMille’s *The Squaw Man* debut?",
+  "response": [
+    "doc_22834.txt",
+    "doc_22833.txt",
+    "doc_22838.txt",
+    "doc_22830.txt",
+    "doc_22836.txt"
+  ]
+}

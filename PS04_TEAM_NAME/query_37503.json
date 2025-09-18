@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Buckman Act become law in Kentucky?",
+  "response": [
+    "doc_21978.txt",
+    "doc_20199.txt",
+    "doc_8945.txt",
+    "doc_8944.txt",
+    "doc_14328.txt"
+  ]
+}

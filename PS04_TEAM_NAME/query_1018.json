@@ -1,0 +1,10 @@
+{
+  "query": "What was the original cost of the Hotel Astor and the St. Regis?",
+  "response": [
+    "doc_571.txt",
+    "doc_563.txt",
+    "doc_570.txt",
+    "doc_576.txt",
+    "doc_565.txt"
+  ]
+}

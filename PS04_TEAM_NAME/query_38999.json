@@ -1,0 +1,10 @@
+{
+  "query": "When was the first scene of *The Squaw Man* filmed?",
+  "response": [
+    "doc_22833.txt",
+    "doc_22834.txt",
+    "doc_22837.txt",
+    "doc_22831.txt",
+    "doc_22838.txt"
+  ]
+}

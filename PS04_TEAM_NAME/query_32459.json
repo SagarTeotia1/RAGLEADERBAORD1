@@ -1,0 +1,10 @@
+{
+  "query": "What was Roy Clark’s profession, as mentioned in the passage?",
+  "response": [
+    "doc_4878.txt",
+    "doc_17799.txt",
+    "doc_14078.txt",
+    "doc_16139.txt",
+    "doc_2282.txt"
+  ]
+}

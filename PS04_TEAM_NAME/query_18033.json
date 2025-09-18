@@ -1,0 +1,10 @@
+{
+  "query": "What kind of coffee is mentioned as being popular in the Southern portion of New Jersey?",
+  "response": [
+    "doc_10438.txt",
+    "doc_10427.txt",
+    "doc_23962.txt",
+    "doc_23960.txt",
+    "doc_23959.txt"
+  ]
+}

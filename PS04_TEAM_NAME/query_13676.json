@@ -1,0 +1,10 @@
+{
+  "query": "What type of agreement is covered in the document related to the European Community and Paraguay?",
+  "response": [
+    "doc_11588.txt",
+    "doc_4029.txt",
+    "doc_9397.txt",
+    "doc_4028.txt",
+    "doc_23109.txt"
+  ]
+}

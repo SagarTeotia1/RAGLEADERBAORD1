@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the film directed by Rodney Ascher?",
+  "response": [
+    "doc_11732.txt",
+    "doc_11738.txt",
+    "doc_11737.txt",
+    "doc_11736.txt",
+    "doc_9710.txt"
+  ]
+}

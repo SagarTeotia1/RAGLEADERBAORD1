@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Benjamin F. Butler’s role during the war?",
+  "response": [
+    "doc_16060.txt",
+    "doc_3857.txt",
+    "doc_4019.txt",
+    "doc_22455.txt",
+    "doc_3400.txt"
+  ]
+}

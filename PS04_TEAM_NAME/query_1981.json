@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, in what year was the Buddha born (BC)?",
+  "response": [
+    "doc_1193.txt",
+    "doc_1192.txt",
+    "doc_1195.txt",
+    "doc_1201.txt",
+    "doc_1191.txt"
+  ]
+}

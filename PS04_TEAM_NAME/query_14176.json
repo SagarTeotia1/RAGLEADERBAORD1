@@ -1,0 +1,10 @@
+{
+  "query": "Where is “The Miracle Worker” set?",
+  "response": [
+    "doc_8216.txt",
+    "doc_8217.txt",
+    "doc_8211.txt",
+    "doc_8212.txt",
+    "doc_8213.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was a neighbor and friend of Truman Capote in Monroeville?",
+  "response": [
+    "doc_3040.txt",
+    "doc_3036.txt",
+    "doc_3037.txt",
+    "doc_3026.txt",
+    "doc_3024.txt"
+  ]
+}

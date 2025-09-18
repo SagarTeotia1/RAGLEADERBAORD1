@@ -1,0 +1,10 @@
+{
+  "query": "According to several sources, including Amnesty International, what is the organization’s primary focus regarding international action and intervention?",
+  "response": [
+    "doc_1439.txt",
+    "doc_1438.txt",
+    "doc_1433.txt",
+    "doc_1431.txt",
+    "doc_1437.txt"
+  ]
+}

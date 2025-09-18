@@ -1,0 +1,10 @@
+{
+  "query": "What is one notable landmark located in Lower Manhattan, according to the passage?",
+  "response": [
+    "doc_13059.txt",
+    "doc_22586.txt",
+    "doc_13066.txt",
+    "doc_14168.txt",
+    "doc_14179.txt"
+  ]
+}

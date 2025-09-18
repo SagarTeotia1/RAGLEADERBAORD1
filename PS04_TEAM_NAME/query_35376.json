@@ -1,0 +1,10 @@
+{
+  "query": "Who voiced Stromboli in Pinocchio?",
+  "response": [
+    "doc_20618.txt",
+    "doc_20611.txt",
+    "doc_20621.txt",
+    "doc_20625.txt",
+    "doc_20619.txt"
+  ]
+}

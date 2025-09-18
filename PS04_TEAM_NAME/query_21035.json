@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the proposed new religious requirement after the “Fuhrer President” is in power?",
+  "response": [
+    "doc_12138.txt",
+    "doc_16245.txt",
+    "doc_16246.txt",
+    "doc_2866.txt",
+    "doc_16241.txt"
+  ]
+}

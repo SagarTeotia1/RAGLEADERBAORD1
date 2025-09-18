@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did Susan Gilbert do for Emily Dickinson?",
+  "response": [
+    "doc_5509.txt",
+    "doc_5511.txt",
+    "doc_5513.txt",
+    "doc_5506.txt",
+    "doc_5508.txt"
+  ]
+}

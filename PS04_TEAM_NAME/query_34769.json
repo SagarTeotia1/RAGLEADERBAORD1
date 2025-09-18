@@ -1,0 +1,10 @@
+{
+  "query": "What was Galeazzo Visconti’s order related to Milan’s connection with the sea?",
+  "response": [
+    "doc_20239.txt",
+    "doc_20236.txt",
+    "doc_20246.txt",
+    "doc_20240.txt",
+    "doc_20243.txt"
+  ]
+}

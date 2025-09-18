@@ -1,0 +1,10 @@
+{
+  "query": "What types of USGS maps are available in the education resources?",
+  "response": [
+    "doc_2743.txt",
+    "doc_18133.txt",
+    "doc_18128.txt",
+    "doc_8620.txt",
+    "doc_16230.txt"
+  ]
+}

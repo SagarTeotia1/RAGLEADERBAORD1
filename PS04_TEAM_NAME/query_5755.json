@@ -1,0 +1,10 @@
+{
+  "query": "When was “Songs of Innocence” by U2 released?",
+  "response": [
+    "doc_6059.txt",
+    "doc_12014.txt",
+    "doc_2782.txt",
+    "doc_12015.txt",
+    "doc_12024.txt"
+  ]
+}

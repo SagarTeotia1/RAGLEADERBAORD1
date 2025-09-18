@@ -1,0 +1,10 @@
+{
+  "query": "What role did Olof Palme’s office play in Craig Williamson’s activities?",
+  "response": [
+    "doc_15498.txt",
+    "doc_15494.txt",
+    "doc_15500.txt",
+    "doc_15501.txt",
+    "doc_15495.txt"
+  ]
+}

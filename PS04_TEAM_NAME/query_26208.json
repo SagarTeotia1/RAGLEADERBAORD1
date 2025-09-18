@@ -1,0 +1,10 @@
+{
+  "query": "What role did the UN Secretary-General hold during the period from 1997 to 2006?",
+  "response": [
+    "doc_15231.txt",
+    "doc_15224.txt",
+    "doc_15238.txt",
+    "doc_15236.txt",
+    "doc_15230.txt"
+  ]
+}

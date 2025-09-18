@@ -1,0 +1,10 @@
+{
+  "query": "What city did Montgomery’s founders model the town after?",
+  "response": [
+    "doc_13600.txt",
+    "doc_13601.txt",
+    "doc_13597.txt",
+    "doc_13605.txt",
+    "doc_13604.txt"
+  ]
+}

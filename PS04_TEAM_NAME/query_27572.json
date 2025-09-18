@@ -1,0 +1,10 @@
+{
+  "query": "What television series did Nathan Barr compose music for, earning him an Emmy nomination?",
+  "response": [
+    "doc_16032.txt",
+    "doc_3738.txt",
+    "doc_6751.txt",
+    "doc_19012.txt",
+    "doc_15111.txt"
+  ]
+}

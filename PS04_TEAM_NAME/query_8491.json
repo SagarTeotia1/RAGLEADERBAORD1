@@ -1,0 +1,10 @@
+{
+  "query": "What film received nine Oscar nominations, but only one for the screenplay?",
+  "response": [
+    "doc_4919.txt",
+    "doc_4920.txt",
+    "doc_4918.txt",
+    "doc_4924.txt",
+    "doc_4925.txt"
+  ]
+}

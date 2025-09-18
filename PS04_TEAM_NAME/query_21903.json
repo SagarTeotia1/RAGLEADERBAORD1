@@ -1,0 +1,10 @@
+{
+  "query": "What is MONUC’s role, according to the passage?",
+  "response": [
+    "doc_8113.txt",
+    "doc_8118.txt",
+    "doc_8112.txt",
+    "doc_12631.txt",
+    "doc_3541.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of television shows did Jeff Smith appear on, according to the provided links?",
+  "response": [
+    "doc_7825.txt",
+    "doc_7826.txt",
+    "doc_7818.txt",
+    "doc_7831.txt",
+    "doc_7830.txt"
+  ]
+}

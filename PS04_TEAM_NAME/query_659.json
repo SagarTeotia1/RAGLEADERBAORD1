@@ -1,0 +1,10 @@
+{
+  "query": "What geological feature does Loch Ness fill the bottom of?",
+  "response": [
+    "doc_373.txt",
+    "doc_370.txt",
+    "doc_375.txt",
+    "doc_377.txt",
+    "doc_376.txt"
+  ]
+}

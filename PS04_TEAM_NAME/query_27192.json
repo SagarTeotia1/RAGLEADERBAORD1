@@ -1,0 +1,10 @@
+{
+  "query": "What is the typical measurement scale used for wind speed, according to the University of Denver article?",
+  "response": [
+    "doc_15796.txt",
+    "doc_12689.txt",
+    "doc_12691.txt",
+    "doc_15795.txt",
+    "doc_12694.txt"
+  ]
+}

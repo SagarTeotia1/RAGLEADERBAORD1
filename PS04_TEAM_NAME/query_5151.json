@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of this Regulation regarding consumer interests?",
+  "response": [
+    "doc_3007.txt",
+    "doc_2832.txt",
+    "doc_2831.txt",
+    "doc_3005.txt",
+    "doc_2834.txt"
+  ]
+}

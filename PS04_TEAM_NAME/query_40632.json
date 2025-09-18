@@ -1,0 +1,10 @@
+{
+  "query": "In what time period is the story of *Old Yeller* set, and what was the significance of rabies during that era?",
+  "response": [
+    "doc_23765.txt",
+    "doc_23773.txt",
+    "doc_23767.txt",
+    "doc_23766.txt",
+    "doc_23775.txt"
+  ]
+}

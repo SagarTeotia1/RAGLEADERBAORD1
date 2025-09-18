@@ -1,0 +1,10 @@
+{
+  "query": "What is Captain Monk’s profession?",
+  "response": [
+    "doc_4384.txt",
+    "doc_4383.txt",
+    "doc_15114.txt",
+    "doc_15120.txt",
+    "doc_2109.txt"
+  ]
+}

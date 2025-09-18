@@ -1,0 +1,10 @@
+{
+  "query": "What was the meeting about that top Republican leaders held at the White House?",
+  "response": [
+    "doc_1926.txt",
+    "doc_1923.txt",
+    "doc_5981.txt",
+    "doc_5980.txt",
+    "doc_5977.txt"
+  ]
+}

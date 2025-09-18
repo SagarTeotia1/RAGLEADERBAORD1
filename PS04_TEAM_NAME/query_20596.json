@@ -1,0 +1,10 @@
+{
+  "query": "What was Sir Isaac Newton’s role in demonstrating physical principles?",
+  "response": [
+    "doc_11877.txt",
+    "doc_21072.txt",
+    "doc_21062.txt",
+    "doc_21067.txt",
+    "doc_21060.txt"
+  ]
+}

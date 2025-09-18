@@ -1,0 +1,10 @@
+{
+  "query": "What specific action is the passage suggesting the World Social Forum should adopt?",
+  "response": [
+    "doc_3917.txt",
+    "doc_5521.txt",
+    "doc_8384.txt",
+    "doc_8382.txt",
+    "doc_8381.txt"
+  ]
+}

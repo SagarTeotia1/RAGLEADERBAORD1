@@ -1,0 +1,10 @@
+{
+  "query": "What types of businesses are mentioned as operating in the Campania region?",
+  "response": [
+    "doc_8352.txt",
+    "doc_8354.txt",
+    "doc_8355.txt",
+    "doc_14209.txt",
+    "doc_20240.txt"
+  ]
+}

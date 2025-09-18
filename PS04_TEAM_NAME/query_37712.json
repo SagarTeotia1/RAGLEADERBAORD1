@@ -1,0 +1,10 @@
+{
+  "query": "What types of stories are the Palestinian actors and musicians inviting?",
+  "response": [
+    "doc_19027.txt",
+    "doc_10397.txt",
+    "doc_22718.txt",
+    "doc_17095.txt",
+    "doc_420.txt"
+  ]
+}

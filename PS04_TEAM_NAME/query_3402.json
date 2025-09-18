@@ -1,0 +1,10 @@
+{
+  "query": "What type of organization owns the Bernama News Channel?",
+  "response": [
+    "doc_2025.txt",
+    "doc_23438.txt",
+    "doc_23441.txt",
+    "doc_15728.txt",
+    "doc_2024.txt"
+  ]
+}

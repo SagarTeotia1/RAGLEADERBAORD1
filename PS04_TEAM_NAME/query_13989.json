@@ -1,0 +1,10 @@
+{
+  "query": "Which artist collaborated with David Guetta on the song “Delirious”?",
+  "response": [
+    "doc_8121.txt",
+    "doc_1425.txt",
+    "doc_1423.txt",
+    "doc_24095.txt",
+    "doc_11677.txt"
+  ]
+}

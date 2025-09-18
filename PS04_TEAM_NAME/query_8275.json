@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the United Nations primarily responsible for in the area?",
+  "response": [
+    "doc_8112.txt",
+    "doc_15236.txt",
+    "doc_15233.txt",
+    "doc_8114.txt",
+    "doc_19182.txt"
+  ]
+}

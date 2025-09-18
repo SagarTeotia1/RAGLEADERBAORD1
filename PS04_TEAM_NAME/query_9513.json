@@ -1,0 +1,10 @@
+{
+  "query": "What is MSG and how is it used in food preparation?",
+  "response": [
+    "doc_5480.txt",
+    "doc_5485.txt",
+    "doc_5481.txt",
+    "doc_5484.txt",
+    "doc_5483.txt"
+  ]
+}

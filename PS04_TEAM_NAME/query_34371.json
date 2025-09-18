@@ -1,0 +1,10 @@
+{
+  "query": "In 2013, what were The Beach Boys doing in celebration of a 50th anniversary?",
+  "response": [
+    "doc_19991.txt",
+    "doc_19993.txt",
+    "doc_19989.txt",
+    "doc_19997.txt",
+    "doc_19987.txt"
+  ]
+}

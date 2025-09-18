@@ -1,0 +1,10 @@
+{
+  "query": "What role did Wayne have in a film titled “The Lost City”?",
+  "response": [
+    "doc_18952.txt",
+    "doc_23291.txt",
+    "doc_23288.txt",
+    "doc_23279.txt",
+    "doc_7779.txt"
+  ]
+}

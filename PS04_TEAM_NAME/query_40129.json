@@ -1,0 +1,10 @@
+{
+  "query": "When was *The Wall Street Journal* founded, and by whom?",
+  "response": [
+    "doc_23494.txt",
+    "doc_23501.txt",
+    "doc_23503.txt",
+    "doc_23497.txt",
+    "doc_23498.txt"
+  ]
+}

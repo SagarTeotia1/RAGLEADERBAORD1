@@ -1,0 +1,10 @@
+{
+  "query": "Which islands are referred to as the Cyclades?",
+  "response": [
+    "doc_9932.txt",
+    "doc_9931.txt",
+    "doc_20470.txt",
+    "doc_20471.txt",
+    "doc_20476.txt"
+  ]
+}

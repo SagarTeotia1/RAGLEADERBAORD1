@@ -1,0 +1,10 @@
+{
+  "query": "Who recorded the drums on the album “Black Sails at Midnight”?",
+  "response": [
+    "doc_718.txt",
+    "doc_719.txt",
+    "doc_2396.txt",
+    "doc_720.txt",
+    "doc_2403.txt"
+  ]
+}

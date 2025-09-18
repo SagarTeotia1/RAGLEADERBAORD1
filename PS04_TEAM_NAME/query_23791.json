@@ -1,0 +1,10 @@
+{
+  "query": "Which composer is featured in the \"Wall | VK\" post, and was more popular than Mozart in the world of opera?",
+  "response": [
+    "doc_14187.txt",
+    "doc_14188.txt",
+    "doc_14189.txt",
+    "doc_14184.txt",
+    "doc_14186.txt"
+  ]
+}

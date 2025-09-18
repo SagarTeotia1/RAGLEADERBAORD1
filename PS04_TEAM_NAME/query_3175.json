@@ -1,0 +1,10 @@
+{
+  "query": "Who is the Representative Bill Paxon?",
+  "response": [
+    "doc_1927.txt",
+    "doc_1926.txt",
+    "doc_1925.txt",
+    "doc_1924.txt",
+    "doc_16811.txt"
+  ]
+}

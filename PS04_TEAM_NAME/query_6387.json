@@ -1,0 +1,10 @@
+{
+  "query": "What is the final outcome of the confrontation with Bill Cipher in this episode?",
+  "response": [
+    "doc_19611.txt",
+    "doc_5210.txt",
+    "doc_10022.txt",
+    "doc_15400.txt",
+    "doc_4392.txt"
+  ]
+}

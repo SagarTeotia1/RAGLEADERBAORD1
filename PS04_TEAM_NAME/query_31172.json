@@ -1,0 +1,10 @@
+{
+  "query": "What types of exhibits and films are featured at the Titanic: The Artifact Exhibition?",
+  "response": [
+    "doc_8485.txt",
+    "doc_21107.txt",
+    "doc_8482.txt",
+    "doc_8479.txt",
+    "doc_8480.txt"
+  ]
+}

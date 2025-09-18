@@ -1,0 +1,10 @@
+{
+  "query": "On what date did the Council consult Parliament regarding the proposal?",
+  "response": [
+    "doc_10308.txt",
+    "doc_18908.txt",
+    "doc_8324.txt",
+    "doc_3243.txt",
+    "doc_23027.txt"
+  ]
+}

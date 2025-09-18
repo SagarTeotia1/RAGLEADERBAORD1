@@ -1,0 +1,10 @@
+{
+  "query": "Since 1972, what historical event occurred in Massachusetts related to the legalization of slavery?",
+  "response": [
+    "doc_22819.txt",
+    "doc_19466.txt",
+    "doc_6611.txt",
+    "doc_22818.txt",
+    "doc_6609.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What strategy did Franklin D. Roosevelt implement during World War II?",
+  "response": [
+    "doc_12522.txt",
+    "doc_9951.txt",
+    "doc_12523.txt",
+    "doc_9949.txt",
+    "doc_9950.txt"
+  ]
+}

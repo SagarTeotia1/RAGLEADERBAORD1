@@ -1,0 +1,10 @@
+{
+  "query": "What is the first line spoken in the film “The Adventures of Robin Hood”?",
+  "response": [
+    "doc_21245.txt",
+    "doc_21247.txt",
+    "doc_21246.txt",
+    "doc_21248.txt",
+    "doc_8453.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the Coca-Cola Bottling Company of Cape Cod originally responsible for bottling?",
+  "response": [
+    "doc_10533.txt",
+    "doc_10527.txt",
+    "doc_10529.txt",
+    "doc_10528.txt",
+    "doc_20325.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What range of financial and environmental costs were observed for managing food and kitchen waste in the Netherlands, per household?",
+  "response": [
+    "doc_19591.txt",
+    "doc_6595.txt",
+    "doc_19973.txt",
+    "doc_18007.txt",
+    "doc_19876.txt"
+  ]
+}

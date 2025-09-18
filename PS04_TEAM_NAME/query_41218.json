@@ -1,0 +1,10 @@
+{
+  "query": "Which team forfeited their first-round pick in the 2004 NBA draft?",
+  "response": [
+    "doc_24143.txt",
+    "doc_21629.txt",
+    "doc_18335.txt",
+    "doc_10511.txt",
+    "doc_8056.txt"
+  ]
+}

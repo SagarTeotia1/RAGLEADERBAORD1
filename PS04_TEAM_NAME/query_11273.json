@@ -1,0 +1,10 @@
+{
+  "query": "Where was the 1932 German football championship final played?",
+  "response": [
+    "doc_23824.txt",
+    "doc_3337.txt",
+    "doc_23825.txt",
+    "doc_23828.txt",
+    "doc_15812.txt"
+  ]
+}

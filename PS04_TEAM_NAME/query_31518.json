@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a hymn written by Martin Luther that is considered “perhaps his most important”?",
+  "response": [
+    "doc_18414.txt",
+    "doc_18403.txt",
+    "doc_18405.txt",
+    "doc_18406.txt",
+    "doc_18408.txt"
+  ]
+}

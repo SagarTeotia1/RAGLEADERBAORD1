@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the public in Germany, according to a recent Eurobarometer survey, has ever heard of the European Social Fund (ESF)?",
+  "response": [
+    "doc_12942.txt",
+    "doc_12943.txt",
+    "doc_15899.txt",
+    "doc_19802.txt",
+    "doc_3791.txt"
+  ]
+}

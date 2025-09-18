@@ -1,0 +1,10 @@
+{
+  "query": "In what situation might the Commission adopt safeguard measures, as described in Amendment 290?",
+  "response": [
+    "doc_20780.txt",
+    "doc_20832.txt",
+    "doc_20837.txt",
+    "doc_20834.txt",
+    "doc_20821.txt"
+  ]
+}

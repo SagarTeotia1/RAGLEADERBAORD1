@@ -1,0 +1,10 @@
+{
+  "query": "What was the Battle of Antietam referred to by the South?",
+  "response": [
+    "doc_200.txt",
+    "doc_194.txt",
+    "doc_195.txt",
+    "doc_206.txt",
+    "doc_198.txt"
+  ]
+}

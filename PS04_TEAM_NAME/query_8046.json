@@ -1,0 +1,10 @@
+{
+  "query": "What is considered a top priority for the Commission concerning corruption, and what actions are recommended?",
+  "response": [
+    "doc_6071.txt",
+    "doc_16655.txt",
+    "doc_4659.txt",
+    "doc_13927.txt",
+    "doc_13374.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary focus of Robert Louis Stevenson’s *Treasure Island*?",
+  "response": [
+    "doc_20011.txt",
+    "doc_20015.txt",
+    "doc_20014.txt",
+    "doc_20018.txt",
+    "doc_20009.txt"
+  ]
+}

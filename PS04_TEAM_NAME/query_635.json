@@ -1,0 +1,10 @@
+{
+  "query": "How far back do reports of the Loch Ness monster date?",
+  "response": [
+    "doc_370.txt",
+    "doc_373.txt",
+    "doc_377.txt",
+    "doc_376.txt",
+    "doc_374.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the Japanese word for sulfur, and where is it found?",
+  "response": [
+    "doc_19797.txt",
+    "doc_19787.txt",
+    "doc_4332.txt",
+    "doc_19789.txt",
+    "doc_4331.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the Emporium mentioned in the passage?",
+  "response": [
+    "doc_22428.txt",
+    "doc_10173.txt",
+    "doc_2152.txt",
+    "doc_22434.txt",
+    "doc_22592.txt"
+  ]
+}

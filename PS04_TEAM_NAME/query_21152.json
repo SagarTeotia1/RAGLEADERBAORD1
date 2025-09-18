@@ -1,0 +1,10 @@
+{
+  "query": "What action might the Commission take if a deadline isn't met?",
+  "response": [
+    "doc_12224.txt",
+    "doc_13348.txt",
+    "doc_13349.txt",
+    "doc_13208.txt",
+    "doc_20829.txt"
+  ]
+}

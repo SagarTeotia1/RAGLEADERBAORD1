@@ -1,0 +1,10 @@
+{
+  "query": "For what achievement was Fahad Al-Muwallad awarded the King Cup of Champions MVP?",
+  "response": [
+    "doc_15973.txt",
+    "doc_9768.txt",
+    "doc_21058.txt",
+    "doc_6430.txt",
+    "doc_19174.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What TV series starred Helen Hayes and Mildred, and in what year was it broadcast?",
+  "response": [
+    "doc_4649.txt",
+    "doc_12270.txt",
+    "doc_4643.txt",
+    "doc_4642.txt",
+    "doc_17176.txt"
+  ]
+}

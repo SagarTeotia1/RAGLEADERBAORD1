@@ -1,0 +1,10 @@
+{
+  "query": "What type of visual aids are being referenced in the US Army Combined Arms Center document?",
+  "response": [
+    "doc_10661.txt",
+    "doc_24086.txt",
+    "doc_10663.txt",
+    "doc_24088.txt",
+    "doc_24085.txt"
+  ]
+}

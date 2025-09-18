@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary reason for the passage of the Major Crimes Act?",
+  "response": [
+    "doc_18917.txt",
+    "doc_9672.txt",
+    "doc_18931.txt",
+    "doc_18919.txt",
+    "doc_8944.txt"
+  ]
+}

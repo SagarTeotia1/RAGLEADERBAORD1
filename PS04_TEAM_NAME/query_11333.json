@@ -1,0 +1,10 @@
+{
+  "query": "How does the Officer of the Deck (OOD) signal to a boat at night, as described in one of the linked documents?",
+  "response": [
+    "doc_6579.txt",
+    "doc_5676.txt",
+    "doc_6578.txt",
+    "doc_5662.txt",
+    "doc_8973.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what percentage of the world’s astronomical infrastructure is located in Chile?",
+  "response": [
+    "doc_8839.txt",
+    "doc_8847.txt",
+    "doc_8846.txt",
+    "doc_5143.txt",
+    "doc_5154.txt"
+  ]
+}

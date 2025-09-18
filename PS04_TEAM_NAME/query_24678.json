@@ -1,0 +1,10 @@
+{
+  "query": "For what film did Billy Wilder win three Academy Awards for Best Costume Design?",
+  "response": [
+    "doc_21388.txt",
+    "doc_23562.txt",
+    "doc_4913.txt",
+    "doc_22854.txt",
+    "doc_14339.txt"
+  ]
+}

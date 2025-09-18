@@ -1,0 +1,10 @@
+{
+  "query": "Which Union general is described as “hapless” and suffered during the Civil War?",
+  "response": [
+    "doc_7051.txt",
+    "doc_22445.txt",
+    "doc_7052.txt",
+    "doc_22454.txt",
+    "doc_3850.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What treaty was agreed upon by the Brussels Intergovernmental Conference in June 2004 and signed in Rome in October 2004?",
+  "response": [
+    "doc_10858.txt",
+    "doc_8324.txt",
+    "doc_6425.txt",
+    "doc_9271.txt",
+    "doc_24096.txt"
+  ]
+}

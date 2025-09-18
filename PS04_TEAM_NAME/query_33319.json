@@ -1,0 +1,10 @@
+{
+  "query": "What types of foods were commonly served at “cocktail parties” in the United States during the early 20th century?",
+  "response": [
+    "doc_21551.txt",
+    "doc_21559.txt",
+    "doc_21549.txt",
+    "doc_3505.txt",
+    "doc_3192.txt"
+  ]
+}

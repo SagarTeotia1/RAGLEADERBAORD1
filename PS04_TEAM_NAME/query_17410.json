@@ -1,0 +1,10 @@
+{
+  "query": "When was Foreigner’s debut studio album released?",
+  "response": [
+    "doc_10071.txt",
+    "doc_10070.txt",
+    "doc_3477.txt",
+    "doc_3476.txt",
+    "doc_3478.txt"
+  ]
+}

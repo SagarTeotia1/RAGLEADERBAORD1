@@ -1,0 +1,10 @@
+{
+  "query": "What was the Commission’s awareness of the Italcarta company’s closure?",
+  "response": [
+    "doc_3265.txt",
+    "doc_2635.txt",
+    "doc_11121.txt",
+    "doc_24096.txt",
+    "doc_10501.txt"
+  ]
+}

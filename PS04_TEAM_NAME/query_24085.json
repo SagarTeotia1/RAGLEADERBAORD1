@@ -1,0 +1,10 @@
+{
+  "query": "According to the San Diego History Center article, what was Hugo de Vries’s initial interest?",
+  "response": [
+    "doc_8781.txt",
+    "doc_7800.txt",
+    "doc_19675.txt",
+    "doc_6889.txt",
+    "doc_16677.txt"
+  ]
+}

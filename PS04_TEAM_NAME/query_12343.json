@@ -1,0 +1,10 @@
+{
+  "query": "What show is Alexis Bledel currently starring in?",
+  "response": [
+    "doc_7193.txt",
+    "doc_7180.txt",
+    "doc_7188.txt",
+    "doc_7179.txt",
+    "doc_7195.txt"
+  ]
+}

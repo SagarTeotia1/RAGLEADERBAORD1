@@ -1,0 +1,10 @@
+{
+  "query": "How many professional fights did Tunney participate in?",
+  "response": [
+    "doc_7232.txt",
+    "doc_7230.txt",
+    "doc_7220.txt",
+    "doc_7224.txt",
+    "doc_7231.txt"
+  ]
+}

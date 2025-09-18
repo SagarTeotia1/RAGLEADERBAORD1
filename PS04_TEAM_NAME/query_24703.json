@@ -1,0 +1,10 @@
+{
+  "query": "What kind of food is featured in the “Food Network” and described as being difficult to eat with chopsticks?",
+  "response": [
+    "doc_14358.txt",
+    "doc_14363.txt",
+    "doc_14359.txt",
+    "doc_16766.txt",
+    "doc_14360.txt"
+  ]
+}

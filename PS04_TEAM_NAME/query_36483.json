@@ -1,0 +1,10 @@
+{
+  "query": "Besides being a Roman god, what other role does the name \"Mercury\" have, as indicated by the provided links?",
+  "response": [
+    "doc_21294.txt",
+    "doc_21288.txt",
+    "doc_21289.txt",
+    "doc_21290.txt",
+    "doc_21299.txt"
+  ]
+}

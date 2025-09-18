@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of the album “Red Hot + Blue”?",
+  "response": [
+    "doc_22556.txt",
+    "doc_22559.txt",
+    "doc_685.txt",
+    "doc_22557.txt",
+    "doc_22553.txt"
+  ]
+}

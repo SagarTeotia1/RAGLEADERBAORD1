@@ -1,0 +1,10 @@
+{
+  "query": "What is the current status of the Directive on minimum standards for refugee status, as mentioned in the passage?",
+  "response": [
+    "doc_9692.txt",
+    "doc_11798.txt",
+    "doc_11797.txt",
+    "doc_11793.txt",
+    "doc_11795.txt"
+  ]
+}

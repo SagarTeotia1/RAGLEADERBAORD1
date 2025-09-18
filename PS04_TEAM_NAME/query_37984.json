@@ -1,0 +1,10 @@
+{
+  "query": "What is described in the Easy Cover - Aero Industries passage as potentially causing a tarp to sail?",
+  "response": [
+    "doc_22271.txt",
+    "doc_22272.txt",
+    "doc_22265.txt",
+    "doc_22275.txt",
+    "doc_22273.txt"
+  ]
+}

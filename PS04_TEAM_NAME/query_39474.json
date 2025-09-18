@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided documents, what role does a Council of Traditional Leaders play in Vanuatu?",
+  "response": [
+    "doc_23103.txt",
+    "doc_23094.txt",
+    "doc_23093.txt",
+    "doc_23097.txt",
+    "doc_23090.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What are the primary colors featured in the Canadian coat of arms?",
+  "response": [
+    "doc_7890.txt",
+    "doc_7895.txt",
+    "doc_7894.txt",
+    "doc_7891.txt",
+    "doc_7889.txt"
+  ]
+}

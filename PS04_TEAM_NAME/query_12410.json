@@ -1,0 +1,10 @@
+{
+  "query": "What empire was anointed “Holy Roman Emperor” by the Pope in 800?",
+  "response": [
+    "doc_7206.txt",
+    "doc_7207.txt",
+    "doc_11650.txt",
+    "doc_11647.txt",
+    "doc_7218.txt"
+  ]
+}

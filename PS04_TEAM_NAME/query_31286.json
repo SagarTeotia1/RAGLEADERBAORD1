@@ -1,0 +1,10 @@
+{
+  "query": "According to FBI sources, when did top AB members engage in disruptive behavior?",
+  "response": [
+    "doc_18780.txt",
+    "doc_18782.txt",
+    "doc_7059.txt",
+    "doc_7063.txt",
+    "doc_10005.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the highest trail in Colorado?",
+  "response": [
+    "doc_18536.txt",
+    "doc_18543.txt",
+    "doc_18552.txt",
+    "doc_18535.txt",
+    "doc_18538.txt"
+  ]
+}

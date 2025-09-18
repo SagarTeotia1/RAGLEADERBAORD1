@@ -1,0 +1,10 @@
+{
+  "query": "What happened regarding Rob Kardashian's toothbrush, as described in the Rob & Chyna episode recap?",
+  "response": [
+    "doc_13635.txt",
+    "doc_13639.txt",
+    "doc_6267.txt",
+    "doc_3117.txt",
+    "doc_13645.txt"
+  ]
+}

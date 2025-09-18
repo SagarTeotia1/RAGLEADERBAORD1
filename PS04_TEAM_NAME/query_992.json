@@ -1,0 +1,10 @@
+{
+  "query": "According to the Wiktionary entry, what does the Latin phrase “in flagrante delicto” mean?",
+  "response": [
+    "doc_18921.txt",
+    "doc_18928.txt",
+    "doc_9537.txt",
+    "doc_18927.txt",
+    "doc_561.txt"
+  ]
+}

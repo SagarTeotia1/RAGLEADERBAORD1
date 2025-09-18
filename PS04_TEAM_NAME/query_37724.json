@@ -1,0 +1,10 @@
+{
+  "query": "What film is described as a modern-day adaptation of *The Bostonians*?",
+  "response": [
+    "doc_22109.txt",
+    "doc_22105.txt",
+    "doc_22120.txt",
+    "doc_22116.txt",
+    "doc_22106.txt"
+  ]
+}

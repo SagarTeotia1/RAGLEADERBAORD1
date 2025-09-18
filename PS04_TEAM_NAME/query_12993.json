@@ -1,0 +1,10 @@
+{
+  "query": "How are ropes used in the described activities (e.g., double Dutch)?",
+  "response": [
+    "doc_7585.txt",
+    "doc_7583.txt",
+    "doc_7589.txt",
+    "doc_7593.txt",
+    "doc_7584.txt"
+  ]
+}

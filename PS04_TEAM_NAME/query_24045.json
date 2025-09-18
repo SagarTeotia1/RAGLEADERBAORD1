@@ -1,0 +1,10 @@
+{
+  "query": "Which animated films feature voices from Don Fullilove and Pamela Adlon?",
+  "response": [
+    "doc_15853.txt",
+    "doc_14445.txt",
+    "doc_15854.txt",
+    "doc_7547.txt",
+    "doc_20622.txt"
+  ]
+}

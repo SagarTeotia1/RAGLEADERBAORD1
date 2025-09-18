@@ -1,0 +1,10 @@
+{
+  "query": "What kind of world does the first half of \"Into the Woods\" portray?",
+  "response": [
+    "doc_22311.txt",
+    "doc_22310.txt",
+    "doc_22323.txt",
+    "doc_22309.txt",
+    "doc_22307.txt"
+  ]
+}

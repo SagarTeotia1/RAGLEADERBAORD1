@@ -1,0 +1,10 @@
+{
+  "query": "What type of alumni are highlighted in the St. Anne’s-Belfield School alumni spotlight?",
+  "response": [
+    "doc_6744.txt",
+    "doc_8986.txt",
+    "doc_8982.txt",
+    "doc_12402.txt",
+    "doc_14760.txt"
+  ]
+}

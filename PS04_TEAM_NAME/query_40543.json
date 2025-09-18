@@ -1,0 +1,10 @@
+{
+  "query": "What regulations have the European Parliament and Council adopted to ensure equal access to air and rail transport for passengers with reduced mobility?",
+  "response": [
+    "doc_23706.txt",
+    "doc_5616.txt",
+    "doc_15595.txt",
+    "doc_21905.txt",
+    "doc_15596.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What city was founded by the Phoenicians in northern Africa, inheriting no colonial empire from Tyre?",
+  "response": [
+    "doc_8345.txt",
+    "doc_8351.txt",
+    "doc_8354.txt",
+    "doc_8356.txt",
+    "doc_8353.txt"
+  ]
+}

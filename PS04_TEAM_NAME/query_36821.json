@@ -1,0 +1,10 @@
+{
+  "query": "Who commissioned portraits of Henry VIII and his wives?",
+  "response": [
+    "doc_21512.txt",
+    "doc_21505.txt",
+    "doc_21513.txt",
+    "doc_21503.txt",
+    "doc_21516.txt"
+  ]
+}

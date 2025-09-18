@@ -1,0 +1,10 @@
+{
+  "query": "Who is Joanna Burden?",
+  "response": [
+    "doc_1138.txt",
+    "doc_8026.txt",
+    "doc_17096.txt",
+    "doc_1141.txt",
+    "doc_8021.txt"
+  ]
+}

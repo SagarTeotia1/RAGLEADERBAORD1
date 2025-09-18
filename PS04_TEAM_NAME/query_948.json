@@ -1,0 +1,10 @@
+{
+  "query": "What age was George Washington when he took over a 1,000-acre land?",
+  "response": [
+    "doc_4023.txt",
+    "doc_4015.txt",
+    "doc_4021.txt",
+    "doc_4020.txt",
+    "doc_4016.txt"
+  ]
+}

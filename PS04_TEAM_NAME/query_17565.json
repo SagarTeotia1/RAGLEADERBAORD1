@@ -1,0 +1,10 @@
+{
+  "query": "What is Scotland’s position regarding the European Union?",
+  "response": [
+    "doc_5321.txt",
+    "doc_16455.txt",
+    "doc_16462.txt",
+    "doc_22869.txt",
+    "doc_5649.txt"
+  ]
+}

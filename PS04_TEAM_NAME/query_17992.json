@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Colonel Ledyard’s men at Fort Griswold?",
+  "response": [
+    "doc_10409.txt",
+    "doc_10419.txt",
+    "doc_10416.txt",
+    "doc_10410.txt",
+    "doc_10411.txt"
+  ]
+}

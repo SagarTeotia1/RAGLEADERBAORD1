@@ -1,0 +1,10 @@
+{
+  "query": "In what part of China is the described practice found?",
+  "response": [
+    "doc_67.txt",
+    "doc_799.txt",
+    "doc_66.txt",
+    "doc_65.txt",
+    "doc_2578.txt"
+  ]
+}

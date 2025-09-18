@@ -1,0 +1,10 @@
+{
+  "query": "What type of contract did Blake sign?",
+  "response": [
+    "doc_23063.txt",
+    "doc_23064.txt",
+    "doc_23053.txt",
+    "doc_23049.txt",
+    "doc_23057.txt"
+  ]
+}

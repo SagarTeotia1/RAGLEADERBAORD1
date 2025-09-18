@@ -1,0 +1,10 @@
+{
+  "query": "Where does the person who knows the James Bond in question live?",
+  "response": [
+    "doc_21343.txt",
+    "doc_23811.txt",
+    "doc_23808.txt",
+    "doc_21350.txt",
+    "doc_23804.txt"
+  ]
+}

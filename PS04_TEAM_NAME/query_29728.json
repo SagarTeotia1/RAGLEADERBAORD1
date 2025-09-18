@@ -1,0 +1,10 @@
+{
+  "query": "In what country and year was Ramón del Valle-Inclán born?",
+  "response": [
+    "doc_17272.txt",
+    "doc_22786.txt",
+    "doc_22788.txt",
+    "doc_22780.txt",
+    "doc_22785.txt"
+  ]
+}

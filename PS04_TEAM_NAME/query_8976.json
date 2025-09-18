@@ -1,0 +1,10 @@
+{
+  "query": "What type of film was written and directed by Damien Chazelle?",
+  "response": [
+    "doc_4918.txt",
+    "doc_4921.txt",
+    "doc_23513.txt",
+    "doc_23564.txt",
+    "doc_4924.txt"
+  ]
+}

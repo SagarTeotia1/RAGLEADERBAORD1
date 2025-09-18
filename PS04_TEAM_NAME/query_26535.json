@@ -1,0 +1,10 @@
+{
+  "query": "What was a notable fundraising event organized by the Jett Foundation?",
+  "response": [
+    "doc_12017.txt",
+    "doc_15427.txt",
+    "doc_12018.txt",
+    "doc_12011.txt",
+    "doc_12008.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific job did Afzal need to do for Singh, as mentioned in the text?",
+  "response": [
+    "doc_3999.txt",
+    "doc_17088.txt",
+    "doc_3995.txt",
+    "doc_17089.txt",
+    "doc_3998.txt"
+  ]
+}

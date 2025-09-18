@@ -1,0 +1,10 @@
+{
+  "query": "What kind of trade center was located at Aksum?",
+  "response": [
+    "doc_10173.txt",
+    "doc_18485.txt",
+    "doc_18502.txt",
+    "doc_18486.txt",
+    "doc_18487.txt"
+  ]
+}

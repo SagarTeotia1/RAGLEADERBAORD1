@@ -1,0 +1,10 @@
+{
+  "query": "What was Ansel Elgort and Chloe Moretz starring in a movie adaptation based on?",
+  "response": [
+    "doc_5240.txt",
+    "doc_5239.txt",
+    "doc_23514.txt",
+    "doc_3518.txt",
+    "doc_3523.txt"
+  ]
+}

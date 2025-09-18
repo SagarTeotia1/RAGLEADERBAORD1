@@ -1,0 +1,10 @@
+{
+  "query": "What happened in 1976 regarding a U.S. presidential candidate?",
+  "response": [
+    "doc_3807.txt",
+    "doc_22762.txt",
+    "doc_22759.txt",
+    "doc_22763.txt",
+    "doc_22755.txt"
+  ]
+}

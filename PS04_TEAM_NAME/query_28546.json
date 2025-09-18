@@ -1,0 +1,10 @@
+{
+  "query": "What types of businesses are featured on the OpenTable website?",
+  "response": [
+    "doc_6855.txt",
+    "doc_22425.txt",
+    "doc_10243.txt",
+    "doc_10241.txt",
+    "doc_17806.txt"
+  ]
+}

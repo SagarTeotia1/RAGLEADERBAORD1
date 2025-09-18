@@ -1,0 +1,10 @@
+{
+  "query": "According to Eric Rignot, what is the temperature difference around the Totten glacier compared to other areas?",
+  "response": [
+    "doc_10324.txt",
+    "doc_10327.txt",
+    "doc_10328.txt",
+    "doc_10323.txt",
+    "doc_10317.txt"
+  ]
+}

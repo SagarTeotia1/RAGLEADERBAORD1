@@ -1,0 +1,10 @@
+{
+  "query": "Around what year was a pre-Christian temple discovered in Norway, as reported in the press?",
+  "response": [
+    "doc_7340.txt",
+    "doc_6084.txt",
+    "doc_6504.txt",
+    "doc_6083.txt",
+    "doc_6505.txt"
+  ]
+}

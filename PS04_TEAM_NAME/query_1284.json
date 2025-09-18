@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, was Mia Farrow considered beautiful?",
+  "response": [
+    "doc_727.txt",
+    "doc_736.txt",
+    "doc_728.txt",
+    "doc_729.txt",
+    "doc_733.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what event is the speaker referring to when discussing “Super Tuesday”?",
+  "response": [
+    "doc_5980.txt",
+    "doc_16475.txt",
+    "doc_17411.txt",
+    "doc_16472.txt",
+    "doc_3813.txt"
+  ]
+}

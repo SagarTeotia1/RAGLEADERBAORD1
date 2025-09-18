@@ -1,0 +1,10 @@
+{
+  "query": "What role did John Donovan play in the formation of the Central Intelligence Agency?",
+  "response": [
+    "doc_21683.txt",
+    "doc_22761.txt",
+    "doc_21682.txt",
+    "doc_19563.txt",
+    "doc_20674.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific line from Shakespeare’s *Othello* is cited as an example of confident language?",
+  "response": [
+    "doc_19427.txt",
+    "doc_5875.txt",
+    "doc_14829.txt",
+    "doc_14828.txt",
+    "doc_14827.txt"
+  ]
+}

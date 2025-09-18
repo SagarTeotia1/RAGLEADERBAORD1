@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, what was the approximate length of a Roman mile?",
+  "response": [
+    "doc_14712.txt",
+    "doc_12750.txt",
+    "doc_12747.txt",
+    "doc_12753.txt",
+    "doc_12742.txt"
+  ]
+}

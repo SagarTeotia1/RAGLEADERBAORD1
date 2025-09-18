@@ -1,0 +1,10 @@
+{
+  "query": "What role does Walter Matthau play in the movie *Hanging Up*?",
+  "response": [
+    "doc_18097.txt",
+    "doc_18098.txt",
+    "doc_18099.txt",
+    "doc_18101.txt",
+    "doc_18096.txt"
+  ]
+}

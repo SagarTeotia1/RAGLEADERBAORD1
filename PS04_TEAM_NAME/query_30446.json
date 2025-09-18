@@ -1,0 +1,10 @@
+{
+  "query": "What is Pablo Neruda’s nationality?",
+  "response": [
+    "doc_17704.txt",
+    "doc_14509.txt",
+    "doc_17707.txt",
+    "doc_17699.txt",
+    "doc_17702.txt"
+  ]
+}

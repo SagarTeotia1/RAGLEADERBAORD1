@@ -1,0 +1,10 @@
+{
+  "query": "What are the key components of a traditional Bavarian dress, as described in one of the linked articles?",
+  "response": [
+    "doc_1072.txt",
+    "doc_1071.txt",
+    "doc_1084.txt",
+    "doc_1073.txt",
+    "doc_1070.txt"
+  ]
+}

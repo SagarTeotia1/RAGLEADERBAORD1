@@ -1,0 +1,10 @@
+{
+  "query": "What was Andie MacDowell’s role in the films *Mighty Fine*, *Falcon Song*, and *Mother’s Day*?",
+  "response": [
+    "doc_8394.txt",
+    "doc_15853.txt",
+    "doc_1810.txt",
+    "doc_22753.txt",
+    "doc_208.txt"
+  ]
+}

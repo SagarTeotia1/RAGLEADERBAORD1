@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, in what year was Chapel Hill ranked one of 12 hot colleges?",
+  "response": [
+    "doc_20200.txt",
+    "doc_20192.txt",
+    "doc_9023.txt",
+    "doc_20193.txt",
+    "doc_20202.txt"
+  ]
+}

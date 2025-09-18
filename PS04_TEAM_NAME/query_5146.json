@@ -1,0 +1,10 @@
+{
+  "query": "When was the Council resolution regarding administrative cooperation published?",
+  "response": [
+    "doc_10308.txt",
+    "doc_8324.txt",
+    "doc_13358.txt",
+    "doc_14255.txt",
+    "doc_13402.txt"
+  ]
+}

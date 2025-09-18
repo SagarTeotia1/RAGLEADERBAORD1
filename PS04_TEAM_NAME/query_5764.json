@@ -1,0 +1,10 @@
+{
+  "query": "Where did Raven and Chelsea work to earn money for a ski trip?",
+  "response": [
+    "doc_3342.txt",
+    "doc_3343.txt",
+    "doc_3361.txt",
+    "doc_3349.txt",
+    "doc_3352.txt"
+  ]
+}

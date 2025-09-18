@@ -1,0 +1,10 @@
+{
+  "query": "According to multiple sources, what is a recurring theme in Emily Dickinson’s poetry, specifically referenced in lines like “Some keep the Sabbath going to church; I keep it staying at home”?",
+  "response": [
+    "doc_5514.txt",
+    "doc_5512.txt",
+    "doc_5513.txt",
+    "doc_5510.txt",
+    "doc_5508.txt"
+  ]
+}

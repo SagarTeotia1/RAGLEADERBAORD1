@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Benvenuto Cellini’s gold and ebony salt cellar created?",
+  "response": [
+    "doc_3686.txt",
+    "doc_3684.txt",
+    "doc_3685.txt",
+    "doc_3693.txt",
+    "doc_3688.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Martha’s role in the movie “Martha Marcy May Marlene”?",
+  "response": [
+    "doc_22745.txt",
+    "doc_10546.txt",
+    "doc_20577.txt",
+    "doc_22744.txt",
+    "doc_10537.txt"
+  ]
+}

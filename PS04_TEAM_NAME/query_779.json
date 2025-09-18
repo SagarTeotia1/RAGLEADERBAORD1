@@ -1,0 +1,10 @@
+{
+  "query": "Who helped Susan Ford Bales face her mother’s addiction?",
+  "response": [
+    "doc_450.txt",
+    "doc_449.txt",
+    "doc_437.txt",
+    "doc_435.txt",
+    "doc_436.txt"
+  ]
+}

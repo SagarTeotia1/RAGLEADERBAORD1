@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the novel written by Nathaniel Hawthorne that follows a New England family and their ancestral home?",
+  "response": [
+    "doc_7123.txt",
+    "doc_7121.txt",
+    "doc_7128.txt",
+    "doc_7127.txt",
+    "doc_7125.txt"
+  ]
+}

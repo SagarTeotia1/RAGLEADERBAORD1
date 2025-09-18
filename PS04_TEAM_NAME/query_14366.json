@@ -1,0 +1,10 @@
+{
+  "query": "What was Eduardo Rodriguez's pitching performance against the Houston Astros, according to the passage?",
+  "response": [
+    "doc_364.txt",
+    "doc_360.txt",
+    "doc_2366.txt",
+    "doc_361.txt",
+    "doc_8328.txt"
+  ]
+}

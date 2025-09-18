@@ -1,0 +1,10 @@
+{
+  "query": "What is the total level of EUR appropriations for the title of the budget in 2006?",
+  "response": [
+    "doc_17620.txt",
+    "doc_17541.txt",
+    "doc_17598.txt",
+    "doc_17617.txt",
+    "doc_17604.txt"
+  ]
+}

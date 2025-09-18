@@ -1,0 +1,10 @@
+{
+  "query": "Can you describe how a voltage converter transformer changes the voltage of an alternating current (AC)?",
+  "response": [
+    "doc_11599.txt",
+    "doc_11598.txt",
+    "doc_11593.txt",
+    "doc_11592.txt",
+    "doc_11602.txt"
+  ]
+}

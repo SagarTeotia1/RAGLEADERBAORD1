@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which actors appeared at an event related to *Smallville* in October 2013?",
+  "response": [
+    "doc_495.txt",
+    "doc_498.txt",
+    "doc_494.txt",
+    "doc_500.txt",
+    "doc_497.txt"
+  ]
+}

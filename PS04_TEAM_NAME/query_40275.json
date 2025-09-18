@@ -1,0 +1,10 @@
+{
+  "query": "What year was the movie *The Rose* starring Bette Midler released?",
+  "response": [
+    "doc_23562.txt",
+    "doc_20927.txt",
+    "doc_8488.txt",
+    "doc_8487.txt",
+    "doc_8481.txt"
+  ]
+}

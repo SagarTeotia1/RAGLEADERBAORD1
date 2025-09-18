@@ -1,0 +1,10 @@
+{
+  "query": "When did the “Storm of the Century” occur?",
+  "response": [
+    "doc_4240.txt",
+    "doc_4237.txt",
+    "doc_4236.txt",
+    "doc_4238.txt",
+    "doc_4239.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which author wrote the novel “Death to the French”?",
+  "response": [
+    "doc_19914.txt",
+    "doc_3555.txt",
+    "doc_17764.txt",
+    "doc_17757.txt",
+    "doc_19915.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which Filipino movie title, as listed on DefinitelyFilipino.com, translates to “Hard Bread in Hot Coffee”?",
+  "response": [
+    "doc_11148.txt",
+    "doc_11607.txt",
+    "doc_23959.txt",
+    "doc_243.txt",
+    "doc_10444.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who portrayed Genghis Khan in *The Teahouse of the August Moon*?",
+  "response": [
+    "doc_8813.txt",
+    "doc_8812.txt",
+    "doc_8799.txt",
+    "doc_16595.txt",
+    "doc_8798.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which type of inflatable raft is popular with the U.S. Department of Defense?",
+  "response": [
+    "doc_17662.txt",
+    "doc_17667.txt",
+    "doc_17660.txt",
+    "doc_17666.txt",
+    "doc_17673.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which two of Kilimanjaro’s three peaks are described as extinct?",
+  "response": [
+    "doc_2278.txt",
+    "doc_2276.txt",
+    "doc_2277.txt",
+    "doc_2273.txt",
+    "doc_2280.txt"
+  ]
+}

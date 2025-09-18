@@ -1,0 +1,10 @@
+{
+  "query": "What does the passage suggest is the purpose of a “Keep It Simple, Stupid” (KISS) acronym?",
+  "response": [
+    "doc_1594.txt",
+    "doc_1589.txt",
+    "doc_1585.txt",
+    "doc_1587.txt",
+    "doc_1599.txt"
+  ]
+}

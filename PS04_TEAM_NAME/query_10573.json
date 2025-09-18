@@ -1,0 +1,10 @@
+{
+  "query": "What is the population of Tilton on the Hill according to the 2011 census?",
+  "response": [
+    "doc_19100.txt",
+    "doc_3616.txt",
+    "doc_6115.txt",
+    "doc_3186.txt",
+    "doc_3617.txt"
+  ]
+}

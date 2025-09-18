@@ -1,0 +1,10 @@
+{
+  "query": "Which river does Dresden lie on?",
+  "response": [
+    "doc_79.txt",
+    "doc_78.txt",
+    "doc_85.txt",
+    "doc_77.txt",
+    "doc_81.txt"
+  ]
+}

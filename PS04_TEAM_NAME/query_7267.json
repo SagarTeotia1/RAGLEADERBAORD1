@@ -1,0 +1,10 @@
+{
+  "query": "What does the 11th Amendment to the Constitution state regarding state governments and treaties?",
+  "response": [
+    "doc_4203.txt",
+    "doc_4210.txt",
+    "doc_4204.txt",
+    "doc_4213.txt",
+    "doc_4201.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which university did Michigan football bring football to?",
+  "response": [
+    "doc_24240.txt",
+    "doc_24239.txt",
+    "doc_11268.txt",
+    "doc_20072.txt",
+    "doc_19360.txt"
+  ]
+}

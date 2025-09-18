@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the book referenced in the passage about Laura Prepon?",
+  "response": [
+    "doc_12266.txt",
+    "doc_7740.txt",
+    "doc_7749.txt",
+    "doc_4632.txt",
+    "doc_7741.txt"
+  ]
+}

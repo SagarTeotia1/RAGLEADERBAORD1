@@ -1,0 +1,10 @@
+{
+  "query": "What phrase is repeatedly used in the advertisements referencing Ronald Reagan?",
+  "response": [
+    "doc_15167.txt",
+    "doc_15168.txt",
+    "doc_15172.txt",
+    "doc_15175.txt",
+    "doc_15176.txt"
+  ]
+}

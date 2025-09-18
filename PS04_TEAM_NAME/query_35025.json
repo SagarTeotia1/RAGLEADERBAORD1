@@ -1,0 +1,10 @@
+{
+  "query": "Which composer is referenced as having an “answer to Mahler,” and in what century did this occur?",
+  "response": [
+    "doc_19613.txt",
+    "doc_19617.txt",
+    "doc_19619.txt",
+    "doc_14187.txt",
+    "doc_14554.txt"
+  ]
+}

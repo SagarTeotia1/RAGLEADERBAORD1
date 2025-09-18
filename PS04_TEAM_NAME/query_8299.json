@@ -1,0 +1,10 @@
+{
+  "query": "What educational background does Mehta possess, according to the passage?",
+  "response": [
+    "doc_17089.txt",
+    "doc_17088.txt",
+    "doc_12818.txt",
+    "doc_12844.txt",
+    "doc_12821.txt"
+  ]
+}

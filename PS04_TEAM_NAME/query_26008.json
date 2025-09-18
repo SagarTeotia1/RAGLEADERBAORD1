@@ -1,0 +1,10 @@
+{
+  "query": "In what Star Trek series did William Shatner play the role of Captain Kirk?",
+  "response": [
+    "doc_15110.txt",
+    "doc_15122.txt",
+    "doc_15121.txt",
+    "doc_15113.txt",
+    "doc_15112.txt"
+  ]
+}

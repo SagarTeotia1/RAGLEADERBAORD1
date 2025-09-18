@@ -1,0 +1,10 @@
+{
+  "query": "Which song by The Prodigy reached number 3 in the national charts?",
+  "response": [
+    "doc_17721.txt",
+    "doc_17724.txt",
+    "doc_17718.txt",
+    "doc_17722.txt",
+    "doc_17726.txt"
+  ]
+}

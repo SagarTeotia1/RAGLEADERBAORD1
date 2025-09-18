@@ -1,0 +1,10 @@
+{
+  "query": "What is one potential solution suggested in the passage to address a problem related to the Sun’s eventual death?",
+  "response": [
+    "doc_21841.txt",
+    "doc_20641.txt",
+    "doc_21842.txt",
+    "doc_21843.txt",
+    "doc_21846.txt"
+  ]
+}

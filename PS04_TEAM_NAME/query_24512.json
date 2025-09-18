@@ -1,0 +1,10 @@
+{
+  "query": "What type of building is mentioned as having a Greek theatre in its grounds?",
+  "response": [
+    "doc_3618.txt",
+    "doc_3615.txt",
+    "doc_3613.txt",
+    "doc_3616.txt",
+    "doc_18212.txt"
+  ]
+}

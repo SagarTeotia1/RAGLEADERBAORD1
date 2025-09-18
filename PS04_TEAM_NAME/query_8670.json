@@ -1,0 +1,10 @@
+{
+  "query": "What does the acronym FNMA stand for, according to Fannie Mae?",
+  "response": [
+    "doc_5016.txt",
+    "doc_5010.txt",
+    "doc_5017.txt",
+    "doc_5014.txt",
+    "doc_5022.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who currently represents Massachusetts’s 6th congressional district?",
+  "response": [
+    "doc_12369.txt",
+    "doc_5965.txt",
+    "doc_5966.txt",
+    "doc_12371.txt",
+    "doc_19325.txt"
+  ]
+}

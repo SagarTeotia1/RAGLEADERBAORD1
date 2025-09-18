@@ -1,0 +1,10 @@
+{
+  "query": "What city was George Black born in?",
+  "response": [
+    "doc_16332.txt",
+    "doc_22057.txt",
+    "doc_17046.txt",
+    "doc_529.txt",
+    "doc_15623.txt"
+  ]
+}

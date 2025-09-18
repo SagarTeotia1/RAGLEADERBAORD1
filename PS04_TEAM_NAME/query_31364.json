@@ -1,0 +1,10 @@
+{
+  "query": "What recommendation did the Danish Ministerial High Speed Broadband Committee propose in January 2010?",
+  "response": [
+    "doc_18314.txt",
+    "doc_22991.txt",
+    "doc_22994.txt",
+    "doc_23000.txt",
+    "doc_22983.txt"
+  ]
+}

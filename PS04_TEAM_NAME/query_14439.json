@@ -1,0 +1,10 @@
+{
+  "query": "Which television station is licensed to Salem, Oregon?",
+  "response": [
+    "doc_8364.txt",
+    "doc_897.txt",
+    "doc_898.txt",
+    "doc_8363.txt",
+    "doc_893.txt"
+  ]
+}

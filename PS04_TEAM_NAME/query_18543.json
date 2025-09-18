@@ -1,0 +1,10 @@
+{
+  "query": "In what year were the Futurists working to bring Italy into the...?",
+  "response": [
+    "doc_10764.txt",
+    "doc_20424.txt",
+    "doc_20239.txt",
+    "doc_20240.txt",
+    "doc_20236.txt"
+  ]
+}

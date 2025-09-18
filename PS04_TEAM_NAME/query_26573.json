@@ -1,0 +1,10 @@
+{
+  "query": "What is a common food item associated with Jewish traditions, specifically mentioned in several of the linked documents (e.g., “Noodle kugel”)?",
+  "response": [
+    "doc_15447.txt",
+    "doc_15449.txt",
+    "doc_15455.txt",
+    "doc_15450.txt",
+    "doc_15452.txt"
+  ]
+}

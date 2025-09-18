@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, which Greek playwright is considered one of the major poets of the 20th century?",
+  "response": [
+    "doc_8268.txt",
+    "doc_8262.txt",
+    "doc_8259.txt",
+    "doc_8271.txt",
+    "doc_8260.txt"
+  ]
+}

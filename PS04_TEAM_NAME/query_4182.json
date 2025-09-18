@@ -1,0 +1,10 @@
+{
+  "query": "How many times has the longest game in Major League baseball history occurred?",
+  "response": [
+    "doc_2439.txt",
+    "doc_2440.txt",
+    "doc_2442.txt",
+    "doc_2443.txt",
+    "doc_2436.txt"
+  ]
+}

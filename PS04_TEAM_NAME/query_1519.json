@@ -1,0 +1,10 @@
+{
+  "query": "What actions has the Commission taken in response to the reported allegations of blocking VoIP services?",
+  "response": [
+    "doc_866.txt",
+    "doc_867.txt",
+    "doc_14814.txt",
+    "doc_3701.txt",
+    "doc_3536.txt"
+  ]
+}

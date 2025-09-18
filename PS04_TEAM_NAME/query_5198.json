@@ -1,0 +1,10 @@
+{
+  "query": "Who did Harper Lee assist in researching *In Cold Blood*?",
+  "response": [
+    "doc_3023.txt",
+    "doc_3024.txt",
+    "doc_3026.txt",
+    "doc_3041.txt",
+    "doc_3036.txt"
+  ]
+}

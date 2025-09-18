@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is a common reason people in Vancouver complain about the weather?",
+  "response": [
+    "doc_15098.txt",
+    "doc_708.txt",
+    "doc_712.txt",
+    "doc_13994.txt",
+    "doc_714.txt"
+  ]
+}

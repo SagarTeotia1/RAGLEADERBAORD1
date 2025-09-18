@@ -1,0 +1,10 @@
+{
+  "query": "What does “critical GAP” refer to, as defined in the passage?",
+  "response": [
+    "doc_17738.txt",
+    "doc_454.txt",
+    "doc_22890.txt",
+    "doc_1116.txt",
+    "doc_16109.txt"
+  ]
+}

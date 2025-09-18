@@ -1,0 +1,10 @@
+{
+  "query": "Besides the Hofburg, what other significant imperial residence is mentioned in the passages?",
+  "response": [
+    "doc_8636.txt",
+    "doc_8640.txt",
+    "doc_8634.txt",
+    "doc_8635.txt",
+    "doc_8642.txt"
+  ]
+}

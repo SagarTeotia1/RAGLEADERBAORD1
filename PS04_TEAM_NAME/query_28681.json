@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, when was “Rocket to Russia” released?",
+  "response": [
+    "doc_16705.txt",
+    "doc_16700.txt",
+    "doc_16701.txt",
+    "doc_16704.txt",
+    "doc_618.txt"
+  ]
+}

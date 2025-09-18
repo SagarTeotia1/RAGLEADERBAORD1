@@ -1,0 +1,10 @@
+{
+  "query": "What is the speaker’s concern regarding the USA’s MDS proposals?",
+  "response": [
+    "doc_5984.txt",
+    "doc_22332.txt",
+    "doc_8381.txt",
+    "doc_19902.txt",
+    "doc_9113.txt"
+  ]
+}

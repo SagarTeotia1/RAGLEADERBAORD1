@@ -1,0 +1,10 @@
+{
+  "query": "Who played the character of James in the 1996 film “James and the Giant Peach”?",
+  "response": [
+    "doc_20569.txt",
+    "doc_20568.txt",
+    "doc_15318.txt",
+    "doc_2679.txt",
+    "doc_1581.txt"
+  ]
+}

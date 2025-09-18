@@ -1,0 +1,10 @@
+{
+  "query": "How much money did Virgin Unite grant to the Bhubezi Healthcare Clinic?",
+  "response": [
+    "doc_25.txt",
+    "doc_11091.txt",
+    "doc_11098.txt",
+    "doc_11099.txt",
+    "doc_11097.txt"
+  ]
+}

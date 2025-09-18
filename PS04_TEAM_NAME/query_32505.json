@@ -1,0 +1,10 @@
+{
+  "query": "Besides appearing in “Ally McBeal,” for which other artist did Vonda Shepard record almost 500 songs?",
+  "response": [
+    "doc_18969.txt",
+    "doc_18966.txt",
+    "doc_18972.txt",
+    "doc_18968.txt",
+    "doc_18967.txt"
+  ]
+}

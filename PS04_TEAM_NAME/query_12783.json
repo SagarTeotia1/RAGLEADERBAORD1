@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s primary goal concerning the enforcement of merger regulations?",
+  "response": [
+    "doc_7430.txt",
+    "doc_21035.txt",
+    "doc_21034.txt",
+    "doc_23275.txt",
+    "doc_3004.txt"
+  ]
+}

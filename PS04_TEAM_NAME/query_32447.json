@@ -1,0 +1,10 @@
+{
+  "query": "According to the Reynolds Community College Annual Security Report, what types of actions are considered unlawful on campus?",
+  "response": [
+    "doc_18930.txt",
+    "doc_18932.txt",
+    "doc_18926.txt",
+    "doc_18917.txt",
+    "doc_18921.txt"
+  ]
+}

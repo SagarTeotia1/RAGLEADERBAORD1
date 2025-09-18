@@ -1,0 +1,10 @@
+{
+  "query": "What is a French term meaning “blanc”?",
+  "response": [
+    "doc_11041.txt",
+    "doc_1109.txt",
+    "doc_11042.txt",
+    "doc_21924.txt",
+    "doc_23168.txt"
+  ]
+}

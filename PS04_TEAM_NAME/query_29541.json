@@ -1,0 +1,10 @@
+{
+  "query": "In what genre did *The Beverly Hillbillies* initially fit into on television?",
+  "response": [
+    "doc_17179.txt",
+    "doc_17172.txt",
+    "doc_17176.txt",
+    "doc_17178.txt",
+    "doc_17183.txt"
+  ]
+}

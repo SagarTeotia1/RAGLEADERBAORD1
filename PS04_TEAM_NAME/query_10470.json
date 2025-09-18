@@ -1,0 +1,10 @@
+{
+  "query": "How many fantasy novels did L. Frank Baum write besides “The Wonderful Wizard of Oz”?",
+  "response": [
+    "doc_6062.txt",
+    "doc_6064.txt",
+    "doc_6067.txt",
+    "doc_6065.txt",
+    "doc_6068.txt"
+  ]
+}

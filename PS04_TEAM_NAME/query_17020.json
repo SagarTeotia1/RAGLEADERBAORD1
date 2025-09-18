@@ -1,0 +1,10 @@
+{
+  "query": "What was the final record of the 2016 Indiana Hoosiers baseball team?",
+  "response": [
+    "doc_9861.txt",
+    "doc_2361.txt",
+    "doc_9860.txt",
+    "doc_10294.txt",
+    "doc_2360.txt"
+  ]
+}

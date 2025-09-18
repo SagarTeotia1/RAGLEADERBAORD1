@@ -1,0 +1,10 @@
+{
+  "query": "What country is Jane Campion originally from, and what historical event is mentioned in relation to that country’s progress regarding women’s suffrage?",
+  "response": [
+    "doc_3231.txt",
+    "doc_3220.txt",
+    "doc_3224.txt",
+    "doc_3232.txt",
+    "doc_3219.txt"
+  ]
+}

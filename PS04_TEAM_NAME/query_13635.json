@@ -1,0 +1,10 @@
+{
+  "query": "According to the Lisbon Treaty, what is one of the objectives related to tourism?",
+  "response": [
+    "doc_7949.txt",
+    "doc_15326.txt",
+    "doc_9271.txt",
+    "doc_5649.txt",
+    "doc_12615.txt"
+  ]
+}

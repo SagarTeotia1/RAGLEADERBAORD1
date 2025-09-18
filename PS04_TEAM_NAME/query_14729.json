@@ -1,0 +1,10 @@
+{
+  "query": "Which film directed by Kira Muratova won the Silver Bear - Special Jury Prize at the 40th Berlin International Film Festival?",
+  "response": [
+    "doc_8515.txt",
+    "doc_8514.txt",
+    "doc_9908.txt",
+    "doc_4632.txt",
+    "doc_9904.txt"
+  ]
+}

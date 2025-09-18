@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Soviet Union achieve a significant victory in the Battle of Stalingrad?",
+  "response": [
+    "doc_15911.txt",
+    "doc_15918.txt",
+    "doc_15910.txt",
+    "doc_15915.txt",
+    "doc_15908.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did the Grizzlies relocate to Memphis?",
+  "response": [
+    "doc_18335.txt",
+    "doc_10513.txt",
+    "doc_8058.txt",
+    "doc_1974.txt",
+    "doc_24004.txt"
+  ]
+}

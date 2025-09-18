@@ -1,0 +1,10 @@
+{
+  "query": "Between what years were most European countries involved in alliances against each other?",
+  "response": [
+    "doc_10774.txt",
+    "doc_23521.txt",
+    "doc_10773.txt",
+    "doc_10775.txt",
+    "doc_10769.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What position did Sir John Hall previously hold before succeeding in 1858?",
+  "response": [
+    "doc_14407.txt",
+    "doc_21072.txt",
+    "doc_12036.txt",
+    "doc_19682.txt",
+    "doc_7520.txt"
+  ]
+}

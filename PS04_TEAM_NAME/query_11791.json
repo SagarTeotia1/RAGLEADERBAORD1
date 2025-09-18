@@ -1,0 +1,10 @@
+{
+  "query": "Does the passage suggest any plans for the Commission to reassess substances other than microorganisms that are insufficiently characterised?",
+  "response": [
+    "doc_6865.txt",
+    "doc_312.txt",
+    "doc_12486.txt",
+    "doc_16402.txt",
+    "doc_310.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what country is the Ulnes Bridge located, and what is its primary function?",
+  "response": [
+    "doc_8434.txt",
+    "doc_5187.txt",
+    "doc_5186.txt",
+    "doc_8428.txt",
+    "doc_5188.txt"
+  ]
+}

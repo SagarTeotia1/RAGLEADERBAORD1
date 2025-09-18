@@ -1,0 +1,10 @@
+{
+  "query": "What event led William Shatner to believe a Star Trek movie might be possible?",
+  "response": [
+    "doc_15122.txt",
+    "doc_15121.txt",
+    "doc_15113.txt",
+    "doc_15112.txt",
+    "doc_15114.txt"
+  ]
+}

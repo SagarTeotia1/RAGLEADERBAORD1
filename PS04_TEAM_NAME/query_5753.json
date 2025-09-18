@@ -1,0 +1,10 @@
+{
+  "query": "When did John F. Kennedy make his first trip abroad?",
+  "response": [
+    "doc_3337.txt",
+    "doc_3336.txt",
+    "doc_3333.txt",
+    "doc_3332.txt",
+    "doc_3334.txt"
+  ]
+}

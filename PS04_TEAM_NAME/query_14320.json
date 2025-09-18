@@ -1,0 +1,10 @@
+{
+  "query": "How did Bob Dylan choose his name?",
+  "response": [
+    "doc_8304.txt",
+    "doc_8298.txt",
+    "doc_8297.txt",
+    "doc_8313.txt",
+    "doc_8301.txt"
+  ]
+}

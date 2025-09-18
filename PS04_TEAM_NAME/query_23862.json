@@ -1,0 +1,10 @@
+{
+  "query": "Which historical figureheads are featured in figurines associated with Portugal?",
+  "response": [
+    "doc_13830.txt",
+    "doc_13836.txt",
+    "doc_13832.txt",
+    "doc_19239.txt",
+    "doc_13831.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who are some of the \"top-drawer\" figures mentioned in relation to Marilyn Monroe and Grace Kelly?",
+  "response": [
+    "doc_18822.txt",
+    "doc_18829.txt",
+    "doc_18826.txt",
+    "doc_743.txt",
+    "doc_4587.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is one of the key criticisms raised in the report regarding the EU’s involvement in human rights issues?",
+  "response": [
+    "doc_3090.txt",
+    "doc_14902.txt",
+    "doc_16992.txt",
+    "doc_9171.txt",
+    "doc_9172.txt"
+  ]
+}

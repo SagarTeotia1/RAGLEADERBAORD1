@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what role does the Committee of the Regions play within the EU framework?",
+  "response": [
+    "doc_17393.txt",
+    "doc_9103.txt",
+    "doc_17400.txt",
+    "doc_17399.txt",
+    "doc_13309.txt"
+  ]
+}

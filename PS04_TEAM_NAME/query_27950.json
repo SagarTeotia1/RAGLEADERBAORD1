@@ -1,0 +1,10 @@
+{
+  "query": "What did John say about the White House?",
+  "response": [
+    "doc_3332.txt",
+    "doc_3333.txt",
+    "doc_16243.txt",
+    "doc_3336.txt",
+    "doc_16242.txt"
+  ]
+}

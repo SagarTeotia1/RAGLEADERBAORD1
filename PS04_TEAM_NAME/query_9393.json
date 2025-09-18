@@ -1,0 +1,10 @@
+{
+  "query": "What is a “tomb,” according to the Oxford Dictionary?",
+  "response": [
+    "doc_5425.txt",
+    "doc_5416.txt",
+    "doc_5413.txt",
+    "doc_5417.txt",
+    "doc_5414.txt"
+  ]
+}

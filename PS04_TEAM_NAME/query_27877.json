@@ -1,0 +1,10 @@
+{
+  "query": "Which composer is mentioned as sharing the “Czech heart with the world” through his music?",
+  "response": [
+    "doc_16209.txt",
+    "doc_16215.txt",
+    "doc_16211.txt",
+    "doc_16208.txt",
+    "doc_16213.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where is Loch Lomond located?",
+  "response": [
+    "doc_8429.txt",
+    "doc_8426.txt",
+    "doc_8434.txt",
+    "doc_8430.txt",
+    "doc_8442.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what decade did the Lincoln Savings and Loan Association fail, and what was the approximate timeframe of subsequent S&L failures?",
+  "response": [
+    "doc_19511.txt",
+    "doc_19517.txt",
+    "doc_19513.txt",
+    "doc_19512.txt",
+    "doc_19515.txt"
+  ]
+}

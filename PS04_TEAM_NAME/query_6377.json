@@ -1,0 +1,10 @@
+{
+  "query": "Which international publications has Sheila McKinnon worked for?",
+  "response": [
+    "doc_3695.txt",
+    "doc_19189.txt",
+    "doc_11700.txt",
+    "doc_19199.txt",
+    "doc_19191.txt"
+  ]
+}

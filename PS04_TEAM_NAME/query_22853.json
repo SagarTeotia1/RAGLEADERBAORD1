@@ -1,0 +1,10 @@
+{
+  "query": "What action does the speaker intend to take regarding the e-Europe Action Plan?",
+  "response": [
+    "doc_22991.txt",
+    "doc_22999.txt",
+    "doc_22975.txt",
+    "doc_22989.txt",
+    "doc_22990.txt"
+  ]
+}

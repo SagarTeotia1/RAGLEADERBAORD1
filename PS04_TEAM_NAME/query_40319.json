@@ -1,0 +1,10 @@
+{
+  "query": "Which literary movement is Henry James associated with?",
+  "response": [
+    "doc_951.txt",
+    "doc_966.txt",
+    "doc_1456.txt",
+    "doc_14083.txt",
+    "doc_967.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Describe the typical silhouette of a German peasant dress, including details about the bodice and skirt (e.g., “tight bodice and full, long skirt”).",
+  "response": [
+    "doc_1072.txt",
+    "doc_1073.txt",
+    "doc_1074.txt",
+    "doc_1071.txt",
+    "doc_1070.txt"
+  ]
+}

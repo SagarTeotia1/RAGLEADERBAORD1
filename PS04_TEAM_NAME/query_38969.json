@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate year that the Old North Church was built?",
+  "response": [
+    "doc_22817.txt",
+    "doc_22821.txt",
+    "doc_22811.txt",
+    "doc_22814.txt",
+    "doc_22818.txt"
+  ]
+}

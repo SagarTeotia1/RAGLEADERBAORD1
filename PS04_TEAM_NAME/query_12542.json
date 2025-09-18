@@ -1,0 +1,10 @@
+{
+  "query": "What event was Frank running in?",
+  "response": [
+    "doc_8538.txt",
+    "doc_8546.txt",
+    "doc_8547.txt",
+    "doc_8543.txt",
+    "doc_8549.txt"
+  ]
+}

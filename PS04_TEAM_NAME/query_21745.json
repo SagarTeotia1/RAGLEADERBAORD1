@@ -1,0 +1,10 @@
+{
+  "query": "What was Franklin Delano Roosevelt’s birthplace?",
+  "response": [
+    "doc_12531.txt",
+    "doc_19549.txt",
+    "doc_12522.txt",
+    "doc_3566.txt",
+    "doc_12519.txt"
+  ]
+}

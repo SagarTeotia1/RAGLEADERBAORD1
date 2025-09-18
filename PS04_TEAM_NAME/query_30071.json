@@ -1,0 +1,10 @@
+{
+  "query": "According to the table, which chapter experienced a decrease in budget compared to the PDB for 2005?",
+  "response": [
+    "doc_17529.txt",
+    "doc_17545.txt",
+    "doc_17550.txt",
+    "doc_17620.txt",
+    "doc_17598.txt"
+  ]
+}

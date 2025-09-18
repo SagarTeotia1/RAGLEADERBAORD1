@@ -1,0 +1,10 @@
+{
+  "query": "How many species of European interest are linked to agro-ecosystems, according to the provided text?",
+  "response": [
+    "doc_3067.txt",
+    "doc_17064.txt",
+    "doc_3068.txt",
+    "doc_17362.txt",
+    "doc_21037.txt"
+  ]
+}

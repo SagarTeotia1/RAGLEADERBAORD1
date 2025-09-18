@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the nightclub Johnny Depp co-starred in?",
+  "response": [
+    "doc_2191.txt",
+    "doc_2197.txt",
+    "doc_2195.txt",
+    "doc_2190.txt",
+    "doc_2193.txt"
+  ]
+}

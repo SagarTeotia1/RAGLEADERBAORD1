@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what role did backing vocals, provided by the Blossoms and other singers, play in recordings?",
+  "response": [
+    "doc_19994.txt",
+    "doc_19987.txt",
+    "doc_19993.txt",
+    "doc_19986.txt",
+    "doc_19988.txt"
+  ]
+}

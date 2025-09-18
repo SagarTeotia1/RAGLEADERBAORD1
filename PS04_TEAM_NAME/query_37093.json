@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Manish Jain born?",
+  "response": [
+    "doc_21706.txt",
+    "doc_21707.txt",
+    "doc_4792.txt",
+    "doc_22014.txt",
+    "doc_4791.txt"
+  ]
+}

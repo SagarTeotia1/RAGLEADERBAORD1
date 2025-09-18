@@ -1,0 +1,10 @@
+{
+  "query": "How many Tony Awards did *The Producers* win?",
+  "response": [
+    "doc_9828.txt",
+    "doc_9835.txt",
+    "doc_17094.txt",
+    "doc_17920.txt",
+    "doc_9829.txt"
+  ]
+}

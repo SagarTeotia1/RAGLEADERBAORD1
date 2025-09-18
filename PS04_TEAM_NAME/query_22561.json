@@ -1,0 +1,10 @@
+{
+  "query": "What did Bruce Arians experience in Pittsburgh before coaching the Cardinals?",
+  "response": [
+    "doc_12989.txt",
+    "doc_13002.txt",
+    "doc_13006.txt",
+    "doc_12992.txt",
+    "doc_13005.txt"
+  ]
+}

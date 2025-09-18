@@ -1,0 +1,10 @@
+{
+  "query": "In what year was WrestleMania X-Seven held, and where did it take place?",
+  "response": [
+    "doc_12265.txt",
+    "doc_15017.txt",
+    "doc_11264.txt",
+    "doc_11265.txt",
+    "doc_14644.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When will Amherst College have a new president?",
+  "response": [
+    "doc_21940.txt",
+    "doc_21938.txt",
+    "doc_21939.txt",
+    "doc_21937.txt",
+    "doc_21936.txt"
+  ]
+}

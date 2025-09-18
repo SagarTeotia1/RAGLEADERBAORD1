@@ -1,0 +1,10 @@
+{
+  "query": "What sport did Ekaterina Bushueva participate in, and what recognition did she receive within that sport?",
+  "response": [
+    "doc_19047.txt",
+    "doc_15511.txt",
+    "doc_12257.txt",
+    "doc_15510.txt",
+    "doc_15506.txt"
+  ]
+}

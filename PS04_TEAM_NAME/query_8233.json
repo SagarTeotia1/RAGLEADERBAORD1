@@ -1,0 +1,10 @@
+{
+  "query": "What musical style did Peter Skellern’s music often feature?",
+  "response": [
+    "doc_331.txt",
+    "doc_5862.txt",
+    "doc_21521.txt",
+    "doc_21520.txt",
+    "doc_907.txt"
+  ]
+}

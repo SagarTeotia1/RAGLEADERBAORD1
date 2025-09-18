@@ -1,0 +1,10 @@
+{
+  "query": "What album did Frank J. Holmes contribute artwork for in 2013?",
+  "response": [
+    "doc_3076.txt",
+    "doc_20047.txt",
+    "doc_20046.txt",
+    "doc_9464.txt",
+    "doc_9470.txt"
+  ]
+}

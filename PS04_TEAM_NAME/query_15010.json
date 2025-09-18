@@ -1,0 +1,10 @@
+{
+  "query": "What was the world’s smallest television set displayed at Earls Court, London in 1958?",
+  "response": [
+    "doc_8701.txt",
+    "doc_8700.txt",
+    "doc_8704.txt",
+    "doc_8699.txt",
+    "doc_8706.txt"
+  ]
+}

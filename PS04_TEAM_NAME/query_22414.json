@@ -1,0 +1,10 @@
+{
+  "query": "Where are the managers of the Yacht Research Unit and Wind located in relation to standard SUVs?",
+  "response": [
+    "doc_16116.txt",
+    "doc_15793.txt",
+    "doc_15798.txt",
+    "doc_17154.txt",
+    "doc_15789.txt"
+  ]
+}

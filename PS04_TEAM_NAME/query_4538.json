@@ -1,0 +1,10 @@
+{
+  "query": "What region is Manila considered the capital of?",
+  "response": [
+    "doc_12061.txt",
+    "doc_12059.txt",
+    "doc_2630.txt",
+    "doc_12064.txt",
+    "doc_2626.txt"
+  ]
+}

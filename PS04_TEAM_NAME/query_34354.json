@@ -1,0 +1,10 @@
+{
+  "query": "In what year were The Honeys formed, and who initiated their formation?",
+  "response": [
+    "doc_19987.txt",
+    "doc_19986.txt",
+    "doc_19990.txt",
+    "doc_19993.txt",
+    "doc_19988.txt"
+  ]
+}

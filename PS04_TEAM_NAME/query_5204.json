@@ -1,0 +1,10 @@
+{
+  "query": "What honor did Harper Lee receive for her novel *To Kill a Mockingbird*?",
+  "response": [
+    "doc_3033.txt",
+    "doc_3026.txt",
+    "doc_3025.txt",
+    "doc_3027.txt",
+    "doc_3032.txt"
+  ]
+}

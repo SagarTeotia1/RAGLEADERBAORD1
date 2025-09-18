@@ -1,0 +1,10 @@
+{
+  "query": "Which country previously held the position of U.N. Secretary-General from 1946-1953?",
+  "response": [
+    "doc_15224.txt",
+    "doc_15238.txt",
+    "doc_15231.txt",
+    "doc_15223.txt",
+    "doc_15236.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many MEPs voted in favour of Jules Maaten’s report on the euro’s popularity deficit?",
+  "response": [
+    "doc_23715.txt",
+    "doc_23716.txt",
+    "doc_23242.txt",
+    "doc_19135.txt",
+    "doc_18529.txt"
+  ]
+}

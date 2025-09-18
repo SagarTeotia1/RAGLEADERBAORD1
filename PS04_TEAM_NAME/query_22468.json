@@ -1,0 +1,10 @@
+{
+  "query": "According to the Daily Mail article, what is a notable trend regarding unmarried women in the UK?",
+  "response": [
+    "doc_1731.txt",
+    "doc_12952.txt",
+    "doc_12953.txt",
+    "doc_1735.txt",
+    "doc_1736.txt"
+  ]
+}

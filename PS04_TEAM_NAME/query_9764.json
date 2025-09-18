@@ -1,0 +1,10 @@
+{
+  "query": "What measures were adopted by the European Parliament to combat money laundering and financing of terrorism?",
+  "response": [
+    "doc_5636.txt",
+    "doc_14344.txt",
+    "doc_17212.txt",
+    "doc_9942.txt",
+    "doc_5622.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which family was connected with St Elizabeth Parish in Jamaica?",
+  "response": [
+    "doc_19480.txt",
+    "doc_19465.txt",
+    "doc_13471.txt",
+    "doc_984.txt",
+    "doc_13473.txt"
+  ]
+}

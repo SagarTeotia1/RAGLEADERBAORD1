@@ -1,0 +1,10 @@
+{
+  "query": "According to one URL, where was *Evita* performed in 1980 (specifically, what cities)?",
+  "response": [
+    "doc_22624.txt",
+    "doc_22622.txt",
+    "doc_22628.txt",
+    "doc_22630.txt",
+    "doc_22626.txt"
+  ]
+}

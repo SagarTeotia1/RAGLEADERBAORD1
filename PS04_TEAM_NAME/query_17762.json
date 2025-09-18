@@ -1,0 +1,10 @@
+{
+  "query": "At what rate is the beach regression occurring on Isla de Buda?",
+  "response": [
+    "doc_10304.txt",
+    "doc_10303.txt",
+    "doc_10321.txt",
+    "doc_10331.txt",
+    "doc_10322.txt"
+  ]
+}

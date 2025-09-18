@@ -1,0 +1,10 @@
+{
+  "query": "Which actor portrayed Frank James in *The Henry Fonda Film Collection*?",
+  "response": [
+    "doc_18822.txt",
+    "doc_22105.txt",
+    "doc_18823.txt",
+    "doc_18824.txt",
+    "doc_4876.txt"
+  ]
+}

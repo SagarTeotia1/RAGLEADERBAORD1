@@ -1,0 +1,10 @@
+{
+  "query": "In what month and year did a significant event involving Dorothy occur, potentially impacting a planned arrival?",
+  "response": [
+    "doc_6065.txt",
+    "doc_17183.txt",
+    "doc_17180.txt",
+    "doc_8390.txt",
+    "doc_17179.txt"
+  ]
+}

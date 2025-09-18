@@ -1,0 +1,10 @@
+{
+  "query": "For which album was “Superstition” initially written for Jeff Beck?",
+  "response": [
+    "doc_12577.txt",
+    "doc_12578.txt",
+    "doc_12575.txt",
+    "doc_12572.txt",
+    "doc_12573.txt"
+  ]
+}

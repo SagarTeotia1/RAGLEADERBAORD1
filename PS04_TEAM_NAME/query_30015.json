@@ -1,0 +1,10 @@
+{
+  "query": "What type of energy does an MRI use to create images?",
+  "response": [
+    "doc_17453.txt",
+    "doc_17461.txt",
+    "doc_17457.txt",
+    "doc_17460.txt",
+    "doc_17458.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which actor originated the role of Septimus Hodge in Tom Stoppard’s “Arcadia”?",
+  "response": [
+    "doc_781.txt",
+    "doc_18954.txt",
+    "doc_7878.txt",
+    "doc_222.txt",
+    "doc_214.txt"
+  ]
+}

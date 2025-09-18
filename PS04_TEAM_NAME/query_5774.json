@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked articles, where did Raven have a vision of Jake eating ribs?",
+  "response": [
+    "doc_3342.txt",
+    "doc_3350.txt",
+    "doc_3349.txt",
+    "doc_3346.txt",
+    "doc_3352.txt"
+  ]
+}

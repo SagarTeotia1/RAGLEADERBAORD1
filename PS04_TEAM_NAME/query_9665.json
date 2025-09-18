@@ -1,0 +1,10 @@
+{
+  "query": "What historical period is referenced in the passage regarding the acquisition of illuminated manuscripts and their connection to Western European and Byzantine art?",
+  "response": [
+    "doc_20394.txt",
+    "doc_20387.txt",
+    "doc_5585.txt",
+    "doc_5586.txt",
+    "doc_15841.txt"
+  ]
+}

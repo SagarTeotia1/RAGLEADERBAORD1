@@ -1,0 +1,10 @@
+{
+  "query": "When did Lord Cornwallis take over command of the troops?",
+  "response": [
+    "doc_19845.txt",
+    "doc_4303.txt",
+    "doc_19847.txt",
+    "doc_4307.txt",
+    "doc_4310.txt"
+  ]
+}

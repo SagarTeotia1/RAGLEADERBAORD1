@@ -1,0 +1,10 @@
+{
+  "query": "Between which two countries is the Strait of Hormuz located?",
+  "response": [
+    "doc_22945.txt",
+    "doc_22947.txt",
+    "doc_22938.txt",
+    "doc_22941.txt",
+    "doc_22940.txt"
+  ]
+}

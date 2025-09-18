@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was a notable advertising campaign featuring Star Wars artwork?",
+  "response": [
+    "doc_5409.txt",
+    "doc_8403.txt",
+    "doc_8404.txt",
+    "doc_8409.txt",
+    "doc_8412.txt"
+  ]
+}

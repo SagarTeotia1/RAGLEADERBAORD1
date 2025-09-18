@@ -1,0 +1,10 @@
+{
+  "query": "For which football club did Mark Kerr play in his second spell, beginning in 1998?",
+  "response": [
+    "doc_2671.txt",
+    "doc_2670.txt",
+    "doc_6196.txt",
+    "doc_15128.txt",
+    "doc_15127.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Bea Arthur’s role in the television show *All in the Family*?",
+  "response": [
+    "doc_4643.txt",
+    "doc_4650.txt",
+    "doc_4646.txt",
+    "doc_4648.txt",
+    "doc_4649.txt"
+  ]
+}

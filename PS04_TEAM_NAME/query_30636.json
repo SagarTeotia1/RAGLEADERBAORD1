@@ -1,0 +1,10 @@
+{
+  "query": "At what time should one not walk to Tower Tours if staying at a Wharf hotel?",
+  "response": [
+    "doc_17814.txt",
+    "doc_17813.txt",
+    "doc_17808.txt",
+    "doc_17806.txt",
+    "doc_1614.txt"
+  ]
+}

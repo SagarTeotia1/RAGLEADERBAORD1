@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is Billy Batson’s ability?",
+  "response": [
+    "doc_15400.txt",
+    "doc_15401.txt",
+    "doc_15399.txt",
+    "doc_15398.txt",
+    "doc_15402.txt"
+  ]
+}

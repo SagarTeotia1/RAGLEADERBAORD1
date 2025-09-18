@@ -1,0 +1,10 @@
+{
+  "query": "What event prompted Guillaume’s arrest in 1974, ultimately leading to Brandt’s resignation?",
+  "response": [
+    "doc_21733.txt",
+    "doc_21729.txt",
+    "doc_21730.txt",
+    "doc_21737.txt",
+    "doc_21741.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of artists are behind the Frida’s branding project?",
+  "response": [
+    "doc_10215.txt",
+    "doc_10214.txt",
+    "doc_13544.txt",
+    "doc_14614.txt",
+    "doc_10220.txt"
+  ]
+}

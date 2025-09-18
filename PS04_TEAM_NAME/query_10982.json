@@ -1,0 +1,10 @@
+{
+  "query": "Which television series featured Ava Moore, and who played the role?",
+  "response": [
+    "doc_6367.txt",
+    "doc_7078.txt",
+    "doc_7077.txt",
+    "doc_7079.txt",
+    "doc_19287.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What record label did James and Fred Wehba create?",
+  "response": [
+    "doc_9464.txt",
+    "doc_9471.txt",
+    "doc_9463.txt",
+    "doc_7497.txt",
+    "doc_9468.txt"
+  ]
+}

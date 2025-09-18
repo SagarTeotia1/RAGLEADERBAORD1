@@ -1,0 +1,10 @@
+{
+  "query": "Which actor played more characters on *Dark Shadows* than any other actor?",
+  "response": [
+    "doc_10352.txt",
+    "doc_10357.txt",
+    "doc_22682.txt",
+    "doc_18954.txt",
+    "doc_18863.txt"
+  ]
+}

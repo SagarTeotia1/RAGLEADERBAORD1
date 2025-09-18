@@ -1,0 +1,10 @@
+{
+  "query": "What is causing the extreme heat observed within Jupiter’s Great Red Spot?",
+  "response": [
+    "doc_1281.txt",
+    "doc_1284.txt",
+    "doc_1289.txt",
+    "doc_1283.txt",
+    "doc_1282.txt"
+  ]
+}

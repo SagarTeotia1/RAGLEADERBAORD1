@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary goal of Walter, Gary, and Mary in “The Muppets” movie?",
+  "response": [
+    "doc_13824.txt",
+    "doc_10029.txt",
+    "doc_20619.txt",
+    "doc_10027.txt",
+    "doc_10012.txt"
+  ]
+}

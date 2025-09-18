@@ -1,0 +1,10 @@
+{
+  "query": "What did the OB at the 28-week appointment say about the baby’s position?",
+  "response": [
+    "doc_9685.txt",
+    "doc_15265.txt",
+    "doc_15274.txt",
+    "doc_15273.txt",
+    "doc_15266.txt"
+  ]
+}

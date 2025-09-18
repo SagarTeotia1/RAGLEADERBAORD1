@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the painting “The Gleaners” completed by Jean-François Millet?",
+  "response": [
+    "doc_4276.txt",
+    "doc_4284.txt",
+    "doc_4277.txt",
+    "doc_4280.txt",
+    "doc_4279.txt"
+  ]
+}

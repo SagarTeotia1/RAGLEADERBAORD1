@@ -1,0 +1,10 @@
+{
+  "query": "Who played Barry Chen in the episode “The Counterfeiters”?",
+  "response": [
+    "doc_5208.txt",
+    "doc_5215.txt",
+    "doc_5202.txt",
+    "doc_5207.txt",
+    "doc_5206.txt"
+  ]
+}

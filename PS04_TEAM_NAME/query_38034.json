@@ -1,0 +1,10 @@
+{
+  "query": "What quantities of gold coins, blanks, and miscellaneous items were held by the U.S. Treasury as of 2008, as reported in the Forbes article?",
+  "response": [
+    "doc_22304.txt",
+    "doc_22305.txt",
+    "doc_2931.txt",
+    "doc_24215.txt",
+    "doc_15876.txt"
+  ]
+}

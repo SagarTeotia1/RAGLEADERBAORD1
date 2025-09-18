@@ -1,0 +1,10 @@
+{
+  "query": "What organization was the publication where Richter’s scale was formally published a part of?",
+  "response": [
+    "doc_16671.txt",
+    "doc_16672.txt",
+    "doc_16675.txt",
+    "doc_16678.txt",
+    "doc_16674.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is a “tenet,” according to the Merriam-Webster dictionary?",
+  "response": [
+    "doc_22886.txt",
+    "doc_22893.txt",
+    "doc_22888.txt",
+    "doc_22891.txt",
+    "doc_9434.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What action must the Bureau take when considering cases, based on the information provided in paragraphs 1 to 4?",
+  "response": [
+    "doc_3015.txt",
+    "doc_13332.txt",
+    "doc_20775.txt",
+    "doc_13337.txt",
+    "doc_20836.txt"
+  ]
+}

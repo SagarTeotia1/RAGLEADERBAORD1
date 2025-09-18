@@ -1,0 +1,10 @@
+{
+  "query": "How much cash did Carl end up with after taking the gun?",
+  "response": [
+    "doc_24200.txt",
+    "doc_19690.txt",
+    "doc_24197.txt",
+    "doc_15575.txt",
+    "doc_19687.txt"
+  ]
+}

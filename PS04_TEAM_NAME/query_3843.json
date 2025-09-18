@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how much EU funding was provided for the JUMPAHEAD coordinating action?",
+  "response": [
+    "doc_17489.txt",
+    "doc_17551.txt",
+    "doc_17491.txt",
+    "doc_2262.txt",
+    "doc_17484.txt"
+  ]
+}

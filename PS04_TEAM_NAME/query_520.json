@@ -1,0 +1,10 @@
+{
+  "query": "What is the suggested remedy for the action plan’s deficiency, as proposed by the MEPs?",
+  "response": [
+    "doc_316.txt",
+    "doc_317.txt",
+    "doc_3582.txt",
+    "doc_9175.txt",
+    "doc_7295.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What significant event impacted the character Covadonga’s life?",
+  "response": [
+    "doc_5101.txt",
+    "doc_5102.txt",
+    "doc_5106.txt",
+    "doc_22786.txt",
+    "doc_21046.txt"
+  ]
+}

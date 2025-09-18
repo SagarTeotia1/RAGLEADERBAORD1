@@ -1,0 +1,10 @@
+{
+  "query": "Which Mexican newspapers are cited as publishing documents related to the Mexican Revolution?",
+  "response": [
+    "doc_21180.txt",
+    "doc_21184.txt",
+    "doc_21181.txt",
+    "doc_21177.txt",
+    "doc_21179.txt"
+  ]
+}

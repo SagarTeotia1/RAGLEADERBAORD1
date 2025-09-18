@@ -1,0 +1,10 @@
+{
+  "query": "Which couples have had ceremonies at Las Vegas’s A Little White Wedding Chapel?",
+  "response": [
+    "doc_3262.txt",
+    "doc_3260.txt",
+    "doc_3261.txt",
+    "doc_3258.txt",
+    "doc_3259.txt"
+  ]
+}

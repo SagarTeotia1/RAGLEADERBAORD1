@@ -1,0 +1,10 @@
+{
+  "query": "How many films had Truffaut made at the time of making *Motor Psycho*?",
+  "response": [
+    "doc_21654.txt",
+    "doc_21655.txt",
+    "doc_21659.txt",
+    "doc_1888.txt",
+    "doc_12346.txt"
+  ]
+}

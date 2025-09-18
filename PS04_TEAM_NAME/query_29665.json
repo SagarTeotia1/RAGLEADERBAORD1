@@ -1,0 +1,10 @@
+{
+  "query": "What is the committee’s proposed solution for compensating losses resulting from FMD, and how should this compensation system be structured?",
+  "response": [
+    "doc_17242.txt",
+    "doc_23218.txt",
+    "doc_10803.txt",
+    "doc_17241.txt",
+    "doc_12316.txt"
+  ]
+}

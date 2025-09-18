@@ -1,0 +1,10 @@
+{
+  "query": "What role did John Wayne play in the movie *The Conqueror*?",
+  "response": [
+    "doc_16595.txt",
+    "doc_23291.txt",
+    "doc_23289.txt",
+    "doc_23288.txt",
+    "doc_23278.txt"
+  ]
+}

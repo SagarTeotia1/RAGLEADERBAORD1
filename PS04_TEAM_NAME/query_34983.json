@@ -1,0 +1,10 @@
+{
+  "query": "Who painted “Portrait of Sarah Siddons as the Tragic Muse”?",
+  "response": [
+    "doc_20415.txt",
+    "doc_20408.txt",
+    "doc_20405.txt",
+    "doc_20410.txt",
+    "doc_20407.txt"
+  ]
+}

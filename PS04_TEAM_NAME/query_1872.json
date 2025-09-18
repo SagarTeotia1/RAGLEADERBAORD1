@@ -1,0 +1,10 @@
+{
+  "query": "The passage mentions a person named George Wu; what was he known for doing related to clothing?",
+  "response": [
+    "doc_21601.txt",
+    "doc_21611.txt",
+    "doc_6953.txt",
+    "doc_21598.txt",
+    "doc_21615.txt"
+  ]
+}

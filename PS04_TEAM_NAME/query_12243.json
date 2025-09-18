@@ -1,0 +1,10 @@
+{
+  "query": "According to the texts, what is the meaning of “tenri” and “kyo” in relation to Mahikari?",
+  "response": [
+    "doc_7146.txt",
+    "doc_7145.txt",
+    "doc_7134.txt",
+    "doc_7144.txt",
+    "doc_7141.txt"
+  ]
+}

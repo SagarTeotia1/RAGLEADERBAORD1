@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, what was the U.S. Navy aircraft involved in the Hainan Island incident doing at the time of the collision?",
+  "response": [
+    "doc_16036.txt",
+    "doc_16038.txt",
+    "doc_16043.txt",
+    "doc_16044.txt",
+    "doc_16040.txt"
+  ]
+}

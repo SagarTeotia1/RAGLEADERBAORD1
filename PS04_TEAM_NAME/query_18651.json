@@ -1,0 +1,10 @@
+{
+  "query": "What was Sadie White’s testimony regarding marital issues?",
+  "response": [
+    "doc_10831.txt",
+    "doc_10832.txt",
+    "doc_10835.txt",
+    "doc_10836.txt",
+    "doc_10834.txt"
+  ]
+}

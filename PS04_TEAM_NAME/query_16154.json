@@ -1,0 +1,10 @@
+{
+  "query": "What two locations are encompassed by the National Park Service bill, besides the Grand Canyon?",
+  "response": [
+    "doc_9338.txt",
+    "doc_9337.txt",
+    "doc_9331.txt",
+    "doc_16272.txt",
+    "doc_9333.txt"
+  ]
+}

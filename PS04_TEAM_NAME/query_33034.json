@@ -1,0 +1,10 @@
+{
+  "query": "What role did Cheng Ho play in Chinese maritime activity?",
+  "response": [
+    "doc_19236.txt",
+    "doc_19235.txt",
+    "doc_19233.txt",
+    "doc_19238.txt",
+    "doc_19232.txt"
+  ]
+}

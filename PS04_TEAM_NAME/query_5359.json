@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the news article from the Everett Daily Herald?",
+  "response": [
+    "doc_10737.txt",
+    "doc_2996.txt",
+    "doc_10549.txt",
+    "doc_12185.txt",
+    "doc_5069.txt"
+  ]
+}

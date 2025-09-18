@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, how were dogs used during World War II?",
+  "response": [
+    "doc_13902.txt",
+    "doc_13907.txt",
+    "doc_12535.txt",
+    "doc_2695.txt",
+    "doc_12530.txt"
+  ]
+}

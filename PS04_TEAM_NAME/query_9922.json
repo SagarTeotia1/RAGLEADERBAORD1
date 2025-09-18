@@ -1,0 +1,10 @@
+{
+  "query": "What award did Robert B. Parker win in 1977?",
+  "response": [
+    "doc_5761.txt",
+    "doc_5774.txt",
+    "doc_5765.txt",
+    "doc_5760.txt",
+    "doc_5763.txt"
+  ]
+}

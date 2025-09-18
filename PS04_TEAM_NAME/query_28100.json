@@ -1,0 +1,10 @@
+{
+  "query": "What specific areas of Hungarian legislation are causing concern for the European Commission?",
+  "response": [
+    "doc_16315.txt",
+    "doc_2459.txt",
+    "doc_9782.txt",
+    "doc_397.txt",
+    "doc_16441.txt"
+  ]
+}

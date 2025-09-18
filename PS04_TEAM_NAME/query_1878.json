@@ -1,0 +1,10 @@
+{
+  "query": "What material are GUSER men’s cargo pants made of?",
+  "response": [
+    "doc_1097.txt",
+    "doc_1101.txt",
+    "doc_1106.txt",
+    "doc_1094.txt",
+    "doc_1099.txt"
+  ]
+}

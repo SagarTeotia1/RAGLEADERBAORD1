@@ -1,0 +1,10 @@
+{
+  "query": "Who founded the Dierks Lumber & Coal Company, and in what city was this company established?",
+  "response": [
+    "doc_13600.txt",
+    "doc_16262.txt",
+    "doc_15206.txt",
+    "doc_13608.txt",
+    "doc_13605.txt"
+  ]
+}

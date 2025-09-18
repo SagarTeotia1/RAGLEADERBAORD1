@@ -1,0 +1,10 @@
+{
+  "query": "What was Carlton Fisk known for in the 1975 World Series?",
+  "response": [
+    "doc_359.txt",
+    "doc_361.txt",
+    "doc_364.txt",
+    "doc_2356.txt",
+    "doc_2353.txt"
+  ]
+}

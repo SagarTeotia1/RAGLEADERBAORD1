@@ -1,0 +1,10 @@
+{
+  "query": "What phrase is translated as “Good Day” in Finnish, according to the provided text?",
+  "response": [
+    "doc_9259.txt",
+    "doc_9268.txt",
+    "doc_9260.txt",
+    "doc_9266.txt",
+    "doc_9265.txt"
+  ]
+}

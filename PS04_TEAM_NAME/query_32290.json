@@ -1,0 +1,10 @@
+{
+  "query": "In which film did Grace Kelly play Lisa Fremont?",
+  "response": [
+    "doc_18826.txt",
+    "doc_4587.txt",
+    "doc_4595.txt",
+    "doc_18827.txt",
+    "doc_18829.txt"
+  ]
+}

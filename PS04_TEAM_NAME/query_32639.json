@@ -1,0 +1,10 @@
+{
+  "query": "What musical instruments did the person who was born in Brighton in 1942 play?",
+  "response": [
+    "doc_20903.txt",
+    "doc_20898.txt",
+    "doc_20899.txt",
+    "doc_19025.txt",
+    "doc_19018.txt"
+  ]
+}

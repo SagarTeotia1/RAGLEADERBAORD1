@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did Sarah Palin’s daughter say?",
+  "response": [
+    "doc_2744.txt",
+    "doc_10916.txt",
+    "doc_21605.txt",
+    "doc_19551.txt",
+    "doc_19542.txt"
+  ]
+}

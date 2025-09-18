@@ -1,0 +1,10 @@
+{
+  "query": "Who played Jane Porter in the 2002 Disney animated sequel to *The Legend of Tarzan*?",
+  "response": [
+    "doc_17054.txt",
+    "doc_20928.txt",
+    "doc_17052.txt",
+    "doc_17055.txt",
+    "doc_14684.txt"
+  ]
+}

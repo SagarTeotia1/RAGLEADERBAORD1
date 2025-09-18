@@ -1,0 +1,10 @@
+{
+  "query": "What types of organizations does the EU provide finance to, according to the passage?",
+  "response": [
+    "doc_5468.txt",
+    "doc_15899.txt",
+    "doc_18902.txt",
+    "doc_6366.txt",
+    "doc_10364.txt"
+  ]
+}

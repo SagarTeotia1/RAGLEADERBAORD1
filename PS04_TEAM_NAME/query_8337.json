@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the Vice President associated with William McKinley?",
+  "response": [
+    "doc_16805.txt",
+    "doc_16806.txt",
+    "doc_16811.txt",
+    "doc_16810.txt",
+    "doc_4812.txt"
+  ]
+}

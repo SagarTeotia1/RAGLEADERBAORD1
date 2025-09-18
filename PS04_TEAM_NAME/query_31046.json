@@ -1,0 +1,10 @@
+{
+  "query": "What is the author’s attitude towards non-Christians regarding the Christmas festival?",
+  "response": [
+    "doc_5514.txt",
+    "doc_9656.txt",
+    "doc_11443.txt",
+    "doc_11459.txt",
+    "doc_9658.txt"
+  ]
+}

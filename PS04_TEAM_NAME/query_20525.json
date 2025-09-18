@@ -1,0 +1,10 @@
+{
+  "query": "What is a notable middle name associated with Garth Brooks?",
+  "response": [
+    "doc_9704.txt",
+    "doc_9697.txt",
+    "doc_9703.txt",
+    "doc_9701.txt",
+    "doc_11835.txt"
+  ]
+}

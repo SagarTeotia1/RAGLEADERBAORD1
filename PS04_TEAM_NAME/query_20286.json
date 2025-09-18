@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a document related to Vassar College’s history?",
+  "response": [
+    "doc_11694.txt",
+    "doc_11695.txt",
+    "doc_11693.txt",
+    "doc_11696.txt",
+    "doc_11697.txt"
+  ]
+}

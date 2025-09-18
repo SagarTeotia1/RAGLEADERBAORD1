@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Harold Stassen run for the Republican nomination for President of the United States?",
+  "response": [
+    "doc_3807.txt",
+    "doc_15077.txt",
+    "doc_22755.txt",
+    "doc_22763.txt",
+    "doc_3569.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which committee is Giuseppe Gargani representing, and what is his recommendation regarding the Commission’s proposal?",
+  "response": [
+    "doc_4530.txt",
+    "doc_14624.txt",
+    "doc_9874.txt",
+    "doc_14226.txt",
+    "doc_24096.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "For how much was the question about the Arizona city worth?",
+  "response": [
+    "doc_4059.txt",
+    "doc_9339.txt",
+    "doc_20378.txt",
+    "doc_23896.txt",
+    "doc_22964.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did ESPN celebrate its 10th anniversary?",
+  "response": [
+    "doc_15808.txt",
+    "doc_8982.txt",
+    "doc_6196.txt",
+    "doc_6204.txt",
+    "doc_6206.txt"
+  ]
+}

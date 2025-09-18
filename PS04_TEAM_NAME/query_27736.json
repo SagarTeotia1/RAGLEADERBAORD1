@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what book did Ray Bradbury write?",
+  "response": [
+    "doc_14279.txt",
+    "doc_6064.txt",
+    "doc_3714.txt",
+    "doc_6062.txt",
+    "doc_14261.txt"
+  ]
+}

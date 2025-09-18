@@ -1,0 +1,10 @@
+{
+  "query": "When was *BlazBlue: Chrono Phantasma* originally intended to be released as an arcade game?",
+  "response": [
+    "doc_22672.txt",
+    "doc_2928.txt",
+    "doc_10863.txt",
+    "doc_11767.txt",
+    "doc_11778.txt"
+  ]
+}

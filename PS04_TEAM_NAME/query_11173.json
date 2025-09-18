@@ -1,0 +1,10 @@
+{
+  "query": "When was General Westmoreland’s command as a three-star general in Vietnam?",
+  "response": [
+    "doc_6479.txt",
+    "doc_6481.txt",
+    "doc_6478.txt",
+    "doc_6485.txt",
+    "doc_6476.txt"
+  ]
+}

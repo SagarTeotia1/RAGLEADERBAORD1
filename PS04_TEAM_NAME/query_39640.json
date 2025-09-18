@@ -1,0 +1,10 @@
+{
+  "query": "What was the population of Cedar Valley, Oklahoma, according to the 2010 census?",
+  "response": [
+    "doc_4613.txt",
+    "doc_5996.txt",
+    "doc_4614.txt",
+    "doc_4615.txt",
+    "doc_17060.txt"
+  ]
+}

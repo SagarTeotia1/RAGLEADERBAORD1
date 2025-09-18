@@ -1,0 +1,10 @@
+{
+  "query": "Name at least three authors whose works are listed as being related to the Vietnam War.",
+  "response": [
+    "doc_4732.txt",
+    "doc_5131.txt",
+    "doc_9246.txt",
+    "doc_9229.txt",
+    "doc_6483.txt"
+  ]
+}

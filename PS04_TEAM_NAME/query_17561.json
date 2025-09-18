@@ -1,0 +1,10 @@
+{
+  "query": "Which African countries are specifically mentioned as being rich in oil?",
+  "response": [
+    "doc_3273.txt",
+    "doc_10385.txt",
+    "doc_10167.txt",
+    "doc_3272.txt",
+    "doc_3283.txt"
+  ]
+}

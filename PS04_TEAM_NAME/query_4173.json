@@ -1,0 +1,10 @@
+{
+  "query": "What band is Little Steven Van Zandt associated with?",
+  "response": [
+    "doc_3475.txt",
+    "doc_1978.txt",
+    "doc_15739.txt",
+    "doc_8020.txt",
+    "doc_22556.txt"
+  ]
+}

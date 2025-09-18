@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, who typically receives Japan’s top honors?",
+  "response": [
+    "doc_22011.txt",
+    "doc_22010.txt",
+    "doc_22014.txt",
+    "doc_22015.txt",
+    "doc_22021.txt"
+  ]
+}

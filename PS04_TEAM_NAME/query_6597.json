@@ -1,0 +1,10 @@
+{
+  "query": "What sport did the Little League team, the Bears, originally base their success on?",
+  "response": [
+    "doc_3783.txt",
+    "doc_3782.txt",
+    "doc_3785.txt",
+    "doc_3784.txt",
+    "doc_3777.txt"
+  ]
+}

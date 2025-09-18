@@ -1,0 +1,10 @@
+{
+  "query": "How much money has the European Commission allocated for emergency aid in Kyrgyzstan?",
+  "response": [
+    "doc_23675.txt",
+    "doc_23674.txt",
+    "doc_23673.txt",
+    "doc_23676.txt",
+    "doc_5185.txt"
+  ]
+}

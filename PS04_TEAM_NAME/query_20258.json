@@ -1,0 +1,10 @@
+{
+  "query": "What musical influences are described as being present in the song “This Is How We Do”?",
+  "response": [
+    "doc_11676.txt",
+    "doc_11677.txt",
+    "doc_20559.txt",
+    "doc_7663.txt",
+    "doc_23301.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of foods were frequently served at Christmas dinners in Europe?",
+  "response": [
+    "doc_19436.txt",
+    "doc_19449.txt",
+    "doc_19444.txt",
+    "doc_19441.txt",
+    "doc_9658.txt"
+  ]
+}

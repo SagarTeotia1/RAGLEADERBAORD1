@@ -1,0 +1,10 @@
+{
+  "query": "What was a film that is described as a “schlocky horror picture” that James Cameron directed?",
+  "response": [
+    "doc_4985.txt",
+    "doc_4991.txt",
+    "doc_4987.txt",
+    "doc_4990.txt",
+    "doc_4984.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What movement is Jackson Pollock primarily associated with?",
+  "response": [
+    "doc_9060.txt",
+    "doc_9068.txt",
+    "doc_9064.txt",
+    "doc_9063.txt",
+    "doc_9061.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Betty Ford and Leonard Firestone co-found the Betty Ford Center?",
+  "response": [
+    "doc_435.txt",
+    "doc_438.txt",
+    "doc_444.txt",
+    "doc_437.txt",
+    "doc_450.txt"
+  ]
+}

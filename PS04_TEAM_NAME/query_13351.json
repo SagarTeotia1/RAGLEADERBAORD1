@@ -1,0 +1,10 @@
+{
+  "query": "According to multiple sources, what controversy surrounded Jeff Smith’s career?",
+  "response": [
+    "doc_7817.txt",
+    "doc_7818.txt",
+    "doc_7822.txt",
+    "doc_7820.txt",
+    "doc_7816.txt"
+  ]
+}

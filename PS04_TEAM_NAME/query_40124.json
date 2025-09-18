@@ -1,0 +1,10 @@
+{
+  "query": "What was the “ALF” marketed by the Swedish firm LKB-Pharmacia?",
+  "response": [
+    "doc_23490.txt",
+    "doc_23489.txt",
+    "doc_15495.txt",
+    "doc_4292.txt",
+    "doc_23491.txt"
+  ]
+}

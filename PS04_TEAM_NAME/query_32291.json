@@ -1,0 +1,10 @@
+{
+  "query": "Which director cast Stewart Granger in “Green Fire”?",
+  "response": [
+    "doc_18824.txt",
+    "doc_18826.txt",
+    "doc_18828.txt",
+    "doc_18827.txt",
+    "doc_18823.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who were the “top actors” that “Seinfeld” was looking to work with?",
+  "response": [
+    "doc_4459.txt",
+    "doc_4471.txt",
+    "doc_4463.txt",
+    "doc_4464.txt",
+    "doc_4465.txt"
+  ]
+}

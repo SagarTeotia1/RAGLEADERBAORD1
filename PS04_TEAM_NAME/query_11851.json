@@ -1,0 +1,10 @@
+{
+  "query": "What is the history of Fort Worth linked to?",
+  "response": [
+    "doc_6891.txt",
+    "doc_3765.txt",
+    "doc_19677.txt",
+    "doc_3755.txt",
+    "doc_3756.txt"
+  ]
+}

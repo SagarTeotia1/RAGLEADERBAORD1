@@ -1,0 +1,10 @@
+{
+  "query": "What is the state income tax rate in Nevada?",
+  "response": [
+    "doc_11923.txt",
+    "doc_21434.txt",
+    "doc_21430.txt",
+    "doc_20227.txt",
+    "doc_20232.txt"
+  ]
+}

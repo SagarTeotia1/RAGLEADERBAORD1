@@ -1,0 +1,10 @@
+{
+  "query": "With which six other states does Nigeria share borders?",
+  "response": [
+    "doc_1824.txt",
+    "doc_3282.txt",
+    "doc_3268.txt",
+    "doc_3274.txt",
+    "doc_3280.txt"
+  ]
+}

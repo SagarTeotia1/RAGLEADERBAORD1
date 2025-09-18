@@ -1,0 +1,10 @@
+{
+  "query": "Who did Jack Dempsey fight in 1926 to become the world heavyweight boxing champion?",
+  "response": [
+    "doc_7233.txt",
+    "doc_7236.txt",
+    "doc_7221.txt",
+    "doc_7234.txt",
+    "doc_7232.txt"
+  ]
+}

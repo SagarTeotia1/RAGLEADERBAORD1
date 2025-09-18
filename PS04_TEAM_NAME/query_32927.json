@@ -1,0 +1,10 @@
+{
+  "query": "When was a political agreement signed in N’Djamena aimed at reinforcing the democratic process in Chad?",
+  "response": [
+    "doc_8725.txt",
+    "doc_19181.txt",
+    "doc_8724.txt",
+    "doc_19185.txt",
+    "doc_780.txt"
+  ]
+}

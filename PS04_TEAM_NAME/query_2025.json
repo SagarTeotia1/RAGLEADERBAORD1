@@ -1,0 +1,10 @@
+{
+  "query": "Which university did Bobby Blizzard play college football at, and in what year did he participate in the Music City Bowl?",
+  "response": [
+    "doc_22387.txt",
+    "doc_17789.txt",
+    "doc_17788.txt",
+    "doc_20074.txt",
+    "doc_11270.txt"
+  ]
+}

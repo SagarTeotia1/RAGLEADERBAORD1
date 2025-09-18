@@ -1,0 +1,10 @@
+{
+  "query": "What was the context surrounding Paul Wellstone’s entry into Minnesota’s Senate race in 2002?",
+  "response": [
+    "doc_16615.txt",
+    "doc_16612.txt",
+    "doc_16613.txt",
+    "doc_16616.txt",
+    "doc_16624.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year is the novel *Brave New World* set?",
+  "response": [
+    "doc_14265.txt",
+    "doc_14267.txt",
+    "doc_14262.txt",
+    "doc_14263.txt",
+    "doc_14261.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did Charles Dickens begin publishing *Master Humphrey’s Clock*?",
+  "response": [
+    "doc_11910.txt",
+    "doc_11915.txt",
+    "doc_11913.txt",
+    "doc_11914.txt",
+    "doc_11909.txt"
+  ]
+}

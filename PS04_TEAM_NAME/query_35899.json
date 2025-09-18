@@ -1,0 +1,10 @@
+{
+  "query": "Who won the Golden Globe for “Pennies From Heaven”?",
+  "response": [
+    "doc_20925.txt",
+    "doc_20926.txt",
+    "doc_20929.txt",
+    "doc_20927.txt",
+    "doc_20924.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who coached Italy to its first World Cup triumph in 1982?",
+  "response": [
+    "doc_11351.txt",
+    "doc_11347.txt",
+    "doc_11342.txt",
+    "doc_11349.txt",
+    "doc_21313.txt"
+  ]
+}

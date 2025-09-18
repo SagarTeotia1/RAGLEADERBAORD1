@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what number would Churchill use if he were to represent a Roman numeral?",
+  "response": [
+    "doc_14115.txt",
+    "doc_14101.txt",
+    "doc_14106.txt",
+    "doc_14098.txt",
+    "doc_14103.txt"
+  ]
+}

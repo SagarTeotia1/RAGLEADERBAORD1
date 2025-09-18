@@ -1,0 +1,10 @@
+{
+  "query": "When was the grant awarded to the International Crisis Group, and what was the amount?",
+  "response": [
+    "doc_18906.txt",
+    "doc_12631.txt",
+    "doc_5076.txt",
+    "doc_17524.txt",
+    "doc_17522.txt"
+  ]
+}

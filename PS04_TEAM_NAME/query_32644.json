@@ -1,0 +1,10 @@
+{
+  "query": "What role did John Wilson direct and choreograph?",
+  "response": [
+    "doc_9834.txt",
+    "doc_244.txt",
+    "doc_9833.txt",
+    "doc_22322.txt",
+    "doc_9825.txt"
+  ]
+}

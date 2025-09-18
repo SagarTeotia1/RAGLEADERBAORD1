@@ -1,0 +1,10 @@
+{
+  "query": "What is the schedule for the meeting mentioned in the Caroline Review article?",
+  "response": [
+    "doc_10674.txt",
+    "doc_12177.txt",
+    "doc_12372.txt",
+    "doc_2080.txt",
+    "doc_5069.txt"
+  ]
+}

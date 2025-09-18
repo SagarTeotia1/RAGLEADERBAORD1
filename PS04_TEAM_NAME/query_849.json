@@ -1,0 +1,10 @@
+{
+  "query": "What type of event was added to the festivities in Las Vegas in 2005?",
+  "response": [
+    "doc_16833.txt",
+    "doc_3512.txt",
+    "doc_5441.txt",
+    "doc_3511.txt",
+    "doc_16834.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many studio albums has Weezer recorded with the person mentioned in the passage?",
+  "response": [
+    "doc_16297.txt",
+    "doc_12045.txt",
+    "doc_3077.txt",
+    "doc_7198.txt",
+    "doc_24153.txt"
+  ]
+}

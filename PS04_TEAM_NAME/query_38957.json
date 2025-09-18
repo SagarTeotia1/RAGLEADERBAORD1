@@ -1,0 +1,10 @@
+{
+  "query": "Which film featured Stefan Walz portraying Sigmund Jähn?",
+  "response": [
+    "doc_21732.txt",
+    "doc_21247.txt",
+    "doc_21739.txt",
+    "doc_21736.txt",
+    "doc_21743.txt"
+  ]
+}

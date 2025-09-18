@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, who is Dick Armey, and what position does he hold?",
+  "response": [
+    "doc_1928.txt",
+    "doc_1930.txt",
+    "doc_1937.txt",
+    "doc_1933.txt",
+    "doc_1920.txt"
+  ]
+}

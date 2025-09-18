@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what honor was bestowed upon a scientist named Victor Ninov?",
+  "response": [
+    "doc_12813.txt",
+    "doc_7166.txt",
+    "doc_7170.txt",
+    "doc_2871.txt",
+    "doc_7164.txt"
+  ]
+}

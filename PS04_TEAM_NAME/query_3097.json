@@ -1,0 +1,10 @@
+{
+  "query": "What movie features Steve McQueen in a car chase scene at “Miami Airport”?",
+  "response": [
+    "doc_1888.txt",
+    "doc_1892.txt",
+    "doc_9788.txt",
+    "doc_1894.txt",
+    "doc_1889.txt"
+  ]
+}

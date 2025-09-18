@@ -1,0 +1,10 @@
+{
+  "query": "When might a port not be subject to this Directive even if it meets the freight traffic threshold?",
+  "response": [
+    "doc_19653.txt",
+    "doc_19661.txt",
+    "doc_19652.txt",
+    "doc_19651.txt",
+    "doc_19654.txt"
+  ]
+}

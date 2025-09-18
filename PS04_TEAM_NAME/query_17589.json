@@ -1,0 +1,10 @@
+{
+  "query": "What was Karl Childers hospitalized since?",
+  "response": [
+    "doc_10179.txt",
+    "doc_10183.txt",
+    "doc_10187.txt",
+    "doc_10180.txt",
+    "doc_10181.txt"
+  ]
+}

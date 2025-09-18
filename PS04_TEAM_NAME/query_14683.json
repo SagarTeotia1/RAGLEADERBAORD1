@@ -1,0 +1,10 @@
+{
+  "query": "How many reproductions of the “Heart of the Ocean” necklace did the J. Peterman Company create when the film *Titanic* was released?",
+  "response": [
+    "doc_8482.txt",
+    "doc_8475.txt",
+    "doc_8471.txt",
+    "doc_8479.txt",
+    "doc_8476.txt"
+  ]
+}

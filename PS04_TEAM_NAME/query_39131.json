@@ -1,0 +1,10 @@
+{
+  "query": "What is the first SNL host whose first and last names rhyme?",
+  "response": [
+    "doc_22896.txt",
+    "doc_18854.txt",
+    "doc_22895.txt",
+    "doc_11628.txt",
+    "doc_11624.txt"
+  ]
+}

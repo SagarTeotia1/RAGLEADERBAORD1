@@ -1,0 +1,10 @@
+{
+  "query": "How many home runs did Gary Sanchez hit during the season?",
+  "response": [
+    "doc_12437.txt",
+    "doc_2366.txt",
+    "doc_10294.txt",
+    "doc_2350.txt",
+    "doc_23047.txt"
+  ]
+}

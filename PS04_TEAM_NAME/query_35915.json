@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Bottega Veneta purchased by the Gucci Group?",
+  "response": [
+    "doc_20932.txt",
+    "doc_6729.txt",
+    "doc_20931.txt",
+    "doc_20239.txt",
+    "doc_6739.txt"
+  ]
+}

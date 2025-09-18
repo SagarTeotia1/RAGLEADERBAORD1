@@ -1,0 +1,10 @@
+{
+  "query": "What did people typically say they wanted when they came to see Mary?",
+  "response": [
+    "doc_23321.txt",
+    "doc_23322.txt",
+    "doc_23320.txt",
+    "doc_23324.txt",
+    "doc_23319.txt"
+  ]
+}

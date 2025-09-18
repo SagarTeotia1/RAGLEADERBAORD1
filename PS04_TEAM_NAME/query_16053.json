@@ -1,0 +1,10 @@
+{
+  "query": "What are the names of the valleys located south, west, and east of Carrauntoohil?",
+  "response": [
+    "doc_9295.txt",
+    "doc_9294.txt",
+    "doc_23532.txt",
+    "doc_23531.txt",
+    "doc_23533.txt"
+  ]
+}

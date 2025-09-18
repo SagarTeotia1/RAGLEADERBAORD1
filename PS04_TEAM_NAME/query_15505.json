@@ -1,0 +1,10 @@
+{
+  "query": "What genres of guitar classes are offered by the organization mentioned in the June 5, 2014 Daily Inter Lake article?",
+  "response": [
+    "doc_19017.txt",
+    "doc_20902.txt",
+    "doc_20895.txt",
+    "doc_15431.txt",
+    "doc_13549.txt"
+  ]
+}

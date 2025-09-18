@@ -1,0 +1,10 @@
+{
+  "query": "Which 19th-century opera is described as Verdi’s longest and darkest?",
+  "response": [
+    "doc_326.txt",
+    "doc_333.txt",
+    "doc_325.txt",
+    "doc_335.txt",
+    "doc_322.txt"
+  ]
+}

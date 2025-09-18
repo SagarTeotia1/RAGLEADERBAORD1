@@ -1,0 +1,10 @@
+{
+  "query": "What date was the article about MEPs backing a CO2 cap on cars published?",
+  "response": [
+    "doc_367.txt",
+    "doc_5614.txt",
+    "doc_366.txt",
+    "doc_5615.txt",
+    "doc_19350.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "The phrase “It’s morning again in America” is used both as a literal statement and a metaphor for...",
+  "response": [
+    "doc_15173.txt",
+    "doc_15177.txt",
+    "doc_15169.txt",
+    "doc_15171.txt",
+    "doc_15174.txt"
+  ]
+}

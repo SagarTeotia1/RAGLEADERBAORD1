@@ -1,0 +1,10 @@
+{
+  "query": "From which city did the colonists who founded Carthage originate?",
+  "response": [
+    "doc_8351.txt",
+    "doc_8348.txt",
+    "doc_8345.txt",
+    "doc_8349.txt",
+    "doc_8346.txt"
+  ]
+}

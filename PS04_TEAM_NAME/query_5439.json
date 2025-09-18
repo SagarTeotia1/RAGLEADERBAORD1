@@ -1,0 +1,10 @@
+{
+  "query": "Which river system is described as the “hub of California’s water supply system”?",
+  "response": [
+    "doc_3153.txt",
+    "doc_3147.txt",
+    "doc_3145.txt",
+    "doc_3144.txt",
+    "doc_3146.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What movie starred Cornel Wilde and is referenced as “Smokey & The Bandit”?",
+  "response": [
+    "doc_8454.txt",
+    "doc_18934.txt",
+    "doc_8459.txt",
+    "doc_18948.txt",
+    "doc_14391.txt"
+  ]
+}

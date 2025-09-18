@@ -1,0 +1,10 @@
+{
+  "query": "Besides Berlin, what other European region is mentioned as a budget travel destination?",
+  "response": [
+    "doc_12331.txt",
+    "doc_12334.txt",
+    "doc_12335.txt",
+    "doc_12332.txt",
+    "doc_23824.txt"
+  ]
+}

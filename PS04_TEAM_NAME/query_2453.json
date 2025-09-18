@@ -1,0 +1,10 @@
+{
+  "query": "In what year did a bitter feud erupt between Charles Dickens and William Makepeace Thackeray?",
+  "response": [
+    "doc_1443.txt",
+    "doc_1444.txt",
+    "doc_1445.txt",
+    "doc_1460.txt",
+    "doc_1451.txt"
+  ]
+}

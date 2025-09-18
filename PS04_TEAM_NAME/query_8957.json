@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many annual hours of sunshine do Albertans receive?",
+  "response": [
+    "doc_21845.txt",
+    "doc_9250.txt",
+    "doc_18132.txt",
+    "doc_21834.txt",
+    "doc_21830.txt"
+  ]
+}

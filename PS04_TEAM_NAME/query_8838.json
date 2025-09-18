@@ -1,0 +1,10 @@
+{
+  "query": "In which novel does Voltaire’s character Candide encounter an imaginary tribe of Indians called the…?",
+  "response": [
+    "doc_5098.txt",
+    "doc_5107.txt",
+    "doc_5099.txt",
+    "doc_5102.txt",
+    "doc_5101.txt"
+  ]
+}

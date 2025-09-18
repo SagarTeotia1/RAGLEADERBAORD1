@@ -1,0 +1,10 @@
+{
+  "query": "What is the average number of days it takes local authorities in Spain to pay their suppliers after receiving an invoice?",
+  "response": [
+    "doc_948.txt",
+    "doc_3318.txt",
+    "doc_19519.txt",
+    "doc_3319.txt",
+    "doc_12201.txt"
+  ]
+}

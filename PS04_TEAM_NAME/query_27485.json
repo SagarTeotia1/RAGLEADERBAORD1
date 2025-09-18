@@ -1,0 +1,10 @@
+{
+  "query": "Which organization sanctions the WPA World Nine-ball Championship?",
+  "response": [
+    "doc_15973.txt",
+    "doc_15971.txt",
+    "doc_15972.txt",
+    "doc_21708.txt",
+    "doc_23784.txt"
+  ]
+}

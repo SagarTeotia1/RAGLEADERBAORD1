@@ -1,0 +1,10 @@
+{
+  "query": "What is Respighi’s primary claim to popularity in twentieth-century Italian music?",
+  "response": [
+    "doc_20426.txt",
+    "doc_20425.txt",
+    "doc_20424.txt",
+    "doc_20427.txt",
+    "doc_20423.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "At what time did the President participate in a conference of the European Union Parliaments in Stockholm?",
+  "response": [
+    "doc_2057.txt",
+    "doc_2051.txt",
+    "doc_19294.txt",
+    "doc_11018.txt",
+    "doc_1148.txt"
+  ]
+}

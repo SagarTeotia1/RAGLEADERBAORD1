@@ -1,0 +1,10 @@
+{
+  "query": "Which HBO miniseries featured Matthew Settle portraying Captain Ronald Speirs?",
+  "response": [
+    "doc_8799.txt",
+    "doc_9637.txt",
+    "doc_8803.txt",
+    "doc_8809.txt",
+    "doc_5907.txt"
+  ]
+}

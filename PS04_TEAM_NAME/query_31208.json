@@ -1,0 +1,10 @@
+{
+  "query": "What warning did Daedalus give to his son, Icarus, regarding his flight?",
+  "response": [
+    "doc_18200.txt",
+    "doc_18204.txt",
+    "doc_18207.txt",
+    "doc_18195.txt",
+    "doc_18206.txt"
+  ]
+}

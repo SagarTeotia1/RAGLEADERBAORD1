@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided excerpts, when did Franklin D. Roosevelt deliver his fourth inaugural address?",
+  "response": [
+    "doc_19116.txt",
+    "doc_19119.txt",
+    "doc_19117.txt",
+    "doc_19118.txt",
+    "doc_12522.txt"
+  ]
+}

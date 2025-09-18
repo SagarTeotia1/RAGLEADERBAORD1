@@ -1,0 +1,10 @@
+{
+  "query": "What job is given to Ophelia’s father?",
+  "response": [
+    "doc_7104.txt",
+    "doc_7118.txt",
+    "doc_7111.txt",
+    "doc_7107.txt",
+    "doc_7117.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What city served as the capital of the United States from 1790 to 1800?",
+  "response": [
+    "doc_2709.txt",
+    "doc_2714.txt",
+    "doc_2705.txt",
+    "doc_2707.txt",
+    "doc_2706.txt"
+  ]
+}

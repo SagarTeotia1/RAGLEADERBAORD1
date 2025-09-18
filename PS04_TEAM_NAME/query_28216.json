@@ -1,0 +1,10 @@
+{
+  "query": "What action must the manufacturer take if the Commission requests an updated technical file related to a derogation application?",
+  "response": [
+    "doc_16402.txt",
+    "doc_16403.txt",
+    "doc_16401.txt",
+    "doc_20836.txt",
+    "doc_992.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific examples of EU funds being used to renovate bullrings are cited in the passage?",
+  "response": [
+    "doc_10047.txt",
+    "doc_14366.txt",
+    "doc_21852.txt",
+    "doc_3791.txt",
+    "doc_19835.txt"
+  ]
+}

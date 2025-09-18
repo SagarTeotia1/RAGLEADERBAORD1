@@ -1,0 +1,10 @@
+{
+  "query": "What distance did Teri Pall claim her invention had?",
+  "response": [
+    "doc_2013.txt",
+    "doc_2022.txt",
+    "doc_2014.txt",
+    "doc_19090.txt",
+    "doc_3421.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific action did the Transport Committee recommend regarding ship-source pollution?",
+  "response": [
+    "doc_12158.txt",
+    "doc_319.txt",
+    "doc_1274.txt",
+    "doc_23614.txt",
+    "doc_23619.txt"
+  ]
+}

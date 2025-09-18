@@ -1,0 +1,10 @@
+{
+  "query": "When was the first space shuttle mission, STS-1, launched?",
+  "response": [
+    "doc_23947.txt",
+    "doc_23949.txt",
+    "doc_23948.txt",
+    "doc_23951.txt",
+    "doc_23953.txt"
+  ]
+}

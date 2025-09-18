@@ -1,0 +1,10 @@
+{
+  "query": "What are some of the Commission communications addressed in the passage related to combating terrorism?",
+  "response": [
+    "doc_21026.txt",
+    "doc_15132.txt",
+    "doc_15134.txt",
+    "doc_22583.txt",
+    "doc_22582.txt"
+  ]
+}

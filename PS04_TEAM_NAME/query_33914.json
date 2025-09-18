@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what percentage of the population in Russia is comprised of Russians?",
+  "response": [
+    "doc_23267.txt",
+    "doc_23270.txt",
+    "doc_19742.txt",
+    "doc_7213.txt",
+    "doc_20061.txt"
+  ]
+}

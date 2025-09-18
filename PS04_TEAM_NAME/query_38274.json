@@ -1,0 +1,10 @@
+{
+  "query": "What action did Lincoln take regarding General McClellan?",
+  "response": [
+    "doc_22449.txt",
+    "doc_22445.txt",
+    "doc_7934.txt",
+    "doc_7924.txt",
+    "doc_22455.txt"
+  ]
+}

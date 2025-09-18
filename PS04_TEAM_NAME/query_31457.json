@@ -1,0 +1,10 @@
+{
+  "query": "Which driver won the 1950 Dutch Grand Prix?",
+  "response": [
+    "doc_18378.txt",
+    "doc_9099.txt",
+    "doc_12816.txt",
+    "doc_12815.txt",
+    "doc_11544.txt"
+  ]
+}

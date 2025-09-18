@@ -1,0 +1,10 @@
+{
+  "query": "Which companies were ranked as the top overall brand honors in the 1st Annual Pre-Owned Value Awards?",
+  "response": [
+    "doc_8038.txt",
+    "doc_8037.txt",
+    "doc_21859.txt",
+    "doc_21861.txt",
+    "doc_8043.txt"
+  ]
+}

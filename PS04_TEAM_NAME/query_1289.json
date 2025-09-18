@@ -1,0 +1,10 @@
+{
+  "query": "Besides Frank Sinatra, with whom did Barbara Rush collaborate in films like “Cat on a Hot Tin Roof”?",
+  "response": [
+    "doc_737.txt",
+    "doc_738.txt",
+    "doc_743.txt",
+    "doc_9469.txt",
+    "doc_9471.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Besides the Waldorf Astoria, which other luxury hotel brands are referenced in the provided links?",
+  "response": [
+    "doc_573.txt",
+    "doc_563.txt",
+    "doc_565.txt",
+    "doc_564.txt",
+    "doc_566.txt"
+  ]
+}

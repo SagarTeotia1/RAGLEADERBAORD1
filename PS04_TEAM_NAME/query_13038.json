@@ -1,0 +1,10 @@
+{
+  "query": "Which specific rights are protected by the Charter that this passage refers to?",
+  "response": [
+    "doc_7625.txt",
+    "doc_11888.txt",
+    "doc_8576.txt",
+    "doc_8577.txt",
+    "doc_5368.txt"
+  ]
+}

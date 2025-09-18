@@ -1,0 +1,10 @@
+{
+  "query": "What role did Anne Rutherford create in a Toronto production?",
+  "response": [
+    "doc_18213.txt",
+    "doc_17098.txt",
+    "doc_15084.txt",
+    "doc_21089.txt",
+    "doc_248.txt"
+  ]
+}

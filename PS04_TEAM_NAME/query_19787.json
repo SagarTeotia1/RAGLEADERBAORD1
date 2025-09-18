@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “Up On the Roof” by The Drifters released?",
+  "response": [
+    "doc_11430.txt",
+    "doc_11420.txt",
+    "doc_11417.txt",
+    "doc_11422.txt",
+    "doc_11423.txt"
+  ]
+}

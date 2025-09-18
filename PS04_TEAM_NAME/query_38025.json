@@ -1,0 +1,10 @@
+{
+  "query": "What is the Russian internal name for the aircraft described in the passage?",
+  "response": [
+    "doc_22300.txt",
+    "doc_22299.txt",
+    "doc_10848.txt",
+    "doc_12766.txt",
+    "doc_12765.txt"
+  ]
+}

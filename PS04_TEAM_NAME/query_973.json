@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what is the area of Belize?",
+  "response": [
+    "doc_540.txt",
+    "doc_534.txt",
+    "doc_536.txt",
+    "doc_545.txt",
+    "doc_539.txt"
+  ]
+}

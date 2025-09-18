@@ -1,0 +1,10 @@
+{
+  "query": "What was the reason for the recent change in deportation policy regarding US nationals?",
+  "response": [
+    "doc_5634.txt",
+    "doc_11807.txt",
+    "doc_14947.txt",
+    "doc_11804.txt",
+    "doc_11801.txt"
+  ]
+}

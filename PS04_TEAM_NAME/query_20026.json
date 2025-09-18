@@ -1,0 +1,10 @@
+{
+  "query": "When were Barbie and Blaine reunited?",
+  "response": [
+    "doc_7184.txt",
+    "doc_15007.txt",
+    "doc_15008.txt",
+    "doc_8390.txt",
+    "doc_8396.txt"
+  ]
+}

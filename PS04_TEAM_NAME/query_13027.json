@@ -1,0 +1,10 @@
+{
+  "query": "What is one of the topics Jay-Z addresses in a track mentioned in the passage?",
+  "response": [
+    "doc_6690.txt",
+    "doc_11030.txt",
+    "doc_7620.txt",
+    "doc_11080.txt",
+    "doc_17870.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In 1981, who married Prince Charles and Lady Diana Spencer?",
+  "response": [
+    "doc_20676.txt",
+    "doc_20688.txt",
+    "doc_20927.txt",
+    "doc_20926.txt",
+    "doc_20671.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What unusual material was used in Chris Ofili’s artwork?",
+  "response": [
+    "doc_10168.txt",
+    "doc_10167.txt",
+    "doc_10784.txt",
+    "doc_10786.txt",
+    "doc_10785.txt"
+  ]
+}

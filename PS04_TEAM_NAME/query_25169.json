@@ -1,0 +1,10 @@
+{
+  "query": "What is Kristen Brown’s career trajectory, according to the provided articles?",
+  "response": [
+    "doc_14609.txt",
+    "doc_496.txt",
+    "doc_500.txt",
+    "doc_501.txt",
+    "doc_497.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what song did Garth Brooks release in 1990 that was “very traditional”?",
+  "response": [
+    "doc_9697.txt",
+    "doc_9704.txt",
+    "doc_9698.txt",
+    "doc_9702.txt",
+    "doc_9700.txt"
+  ]
+}

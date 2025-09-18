@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what percentage of Deputies did women hold in Rwanda’s legislature?",
+  "response": [
+    "doc_9123.txt",
+    "doc_19862.txt",
+    "doc_19867.txt",
+    "doc_9118.txt",
+    "doc_19329.txt"
+  ]
+}

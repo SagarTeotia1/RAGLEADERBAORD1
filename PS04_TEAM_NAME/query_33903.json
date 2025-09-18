@@ -1,0 +1,10 @@
+{
+  "query": "What nation was founded on territory of the former Uzbek Soviet Socialist Republic in 1924?",
+  "response": [
+    "doc_19732.txt",
+    "doc_19737.txt",
+    "doc_19733.txt",
+    "doc_19730.txt",
+    "doc_19727.txt"
+  ]
+}

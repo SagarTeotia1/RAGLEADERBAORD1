@@ -1,0 +1,10 @@
+{
+  "query": "What was the original purpose of *The Horsemen's Voice* magazine?",
+  "response": [
+    "doc_14328.txt",
+    "doc_11709.txt",
+    "doc_2282.txt",
+    "doc_14330.txt",
+    "doc_14329.txt"
+  ]
+}

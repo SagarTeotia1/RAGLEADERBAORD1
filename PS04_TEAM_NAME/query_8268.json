@@ -1,0 +1,10 @@
+{
+  "query": "Who became Prime Minister after Harold Wilson?",
+  "response": [
+    "doc_4773.txt",
+    "doc_4772.txt",
+    "doc_4774.txt",
+    "doc_4785.txt",
+    "doc_4768.txt"
+  ]
+}

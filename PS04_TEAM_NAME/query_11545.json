@@ -1,0 +1,10 @@
+{
+  "query": "What year will the NBA see a first-time winner of the award?",
+  "response": [
+    "doc_6720.txt",
+    "doc_21629.txt",
+    "doc_20190.txt",
+    "doc_6719.txt",
+    "doc_6721.txt"
+  ]
+}

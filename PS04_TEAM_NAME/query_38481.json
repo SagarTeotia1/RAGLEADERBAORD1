@@ -1,0 +1,10 @@
+{
+  "query": "What author is featured in the book titled “Two Tales of the Sea - Herman Melville’s Moby Dick/the Rime of the Ancient Mariner”?",
+  "response": [
+    "doc_22567.txt",
+    "doc_1266.txt",
+    "doc_1259.txt",
+    "doc_1267.txt",
+    "doc_1262.txt"
+  ]
+}

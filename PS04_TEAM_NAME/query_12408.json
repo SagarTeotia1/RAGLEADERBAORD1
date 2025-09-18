@@ -1,0 +1,10 @@
+{
+  "query": "Which king was responsible for the conquest of Avars by Charlemagne?",
+  "response": [
+    "doc_7219.txt",
+    "doc_7201.txt",
+    "doc_7202.txt",
+    "doc_7216.txt",
+    "doc_7217.txt"
+  ]
+}

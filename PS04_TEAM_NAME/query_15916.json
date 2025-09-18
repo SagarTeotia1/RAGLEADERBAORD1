@@ -1,0 +1,10 @@
+{
+  "query": "What year was the novel *On the Road* first published?",
+  "response": [
+    "doc_9233.txt",
+    "doc_9241.txt",
+    "doc_9229.txt",
+    "doc_9244.txt",
+    "doc_9245.txt"
+  ]
+}

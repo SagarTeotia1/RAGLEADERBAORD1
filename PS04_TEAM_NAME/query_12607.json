@@ -1,0 +1,10 @@
+{
+  "query": "Which king succeeded Stephen on the throne?",
+  "response": [
+    "doc_7335.txt",
+    "doc_7336.txt",
+    "doc_7324.txt",
+    "doc_7329.txt",
+    "doc_7330.txt"
+  ]
+}

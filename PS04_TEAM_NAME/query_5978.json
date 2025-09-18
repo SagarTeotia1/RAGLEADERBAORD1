@@ -1,0 +1,10 @@
+{
+  "query": "Which city is directly across the River Mersey from Liverpool?",
+  "response": [
+    "doc_3494.txt",
+    "doc_3492.txt",
+    "doc_3489.txt",
+    "doc_3491.txt",
+    "doc_3486.txt"
+  ]
+}

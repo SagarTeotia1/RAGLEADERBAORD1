@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what negative qualities are attributed to Donald Trump?",
+  "response": [
+    "doc_23182.txt",
+    "doc_16023.txt",
+    "doc_23179.txt",
+    "doc_18437.txt",
+    "doc_3900.txt"
+  ]
+}

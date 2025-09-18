@@ -1,0 +1,10 @@
+{
+  "query": "Which region of France has an area of approximately 4,000 km² and a population of around one million?",
+  "response": [
+    "doc_1001.txt",
+    "doc_23526.txt",
+    "doc_23535.txt",
+    "doc_1002.txt",
+    "doc_1006.txt"
+  ]
+}

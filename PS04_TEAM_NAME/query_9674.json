@@ -1,0 +1,10 @@
+{
+  "query": "Who were the co-creators of *Hill Street Blues*?",
+  "response": [
+    "doc_5605.txt",
+    "doc_5596.txt",
+    "doc_5601.txt",
+    "doc_5598.txt",
+    "doc_5604.txt"
+  ]
+}

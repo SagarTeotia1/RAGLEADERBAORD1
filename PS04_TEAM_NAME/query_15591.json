@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what specific measures are included in the Recovery Plan to ensure sustainable exploitation of the tuna stock?",
+  "response": [
+    "doc_9026.txt",
+    "doc_22008.txt",
+    "doc_22009.txt",
+    "doc_20095.txt",
+    "doc_12160.txt"
+  ]
+}

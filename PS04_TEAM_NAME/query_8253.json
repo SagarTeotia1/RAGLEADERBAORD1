@@ -1,0 +1,10 @@
+{
+  "query": "What political party did Harold Wilson lead?",
+  "response": [
+    "doc_4773.txt",
+    "doc_4767.txt",
+    "doc_4770.txt",
+    "doc_4772.txt",
+    "doc_4780.txt"
+  ]
+}

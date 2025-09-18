@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary difference in tail usage between Old World and New World monkeys?",
+  "response": [
+    "doc_21577.txt",
+    "doc_21586.txt",
+    "doc_21582.txt",
+    "doc_21576.txt",
+    "doc_21585.txt"
+  ]
+}

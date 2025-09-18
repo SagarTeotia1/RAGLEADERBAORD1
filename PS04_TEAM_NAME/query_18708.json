@@ -1,0 +1,10 @@
+{
+  "query": "Who is Princess Diana, and what is her relationship to Queen Hippolyte?",
+  "response": [
+    "doc_10866.txt",
+    "doc_10881.txt",
+    "doc_10867.txt",
+    "doc_10879.txt",
+    "doc_10880.txt"
+  ]
+}

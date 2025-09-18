@@ -1,0 +1,10 @@
+{
+  "query": "What specific regulation does Article 185 of Regulation (EC, Euratom) No 1605/2002 relate to?",
+  "response": [
+    "doc_9874.txt",
+    "doc_14226.txt",
+    "doc_14624.txt",
+    "doc_24096.txt",
+    "doc_20922.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many Emmy Awards did *Seinfeld* receive?",
+  "response": [
+    "doc_4459.txt",
+    "doc_4474.txt",
+    "doc_4470.txt",
+    "doc_4458.txt",
+    "doc_4469.txt"
+  ]
+}

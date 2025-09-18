@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what role did Moses play in Joshua’s life?",
+  "response": [
+    "doc_7534.txt",
+    "doc_7532.txt",
+    "doc_7528.txt",
+    "doc_7533.txt",
+    "doc_7531.txt"
+  ]
+}

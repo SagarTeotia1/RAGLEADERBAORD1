@@ -1,0 +1,10 @@
+{
+  "query": "According to the Wikipedia article, what does “Overall equipment effectiveness” measure?",
+  "response": [
+    "doc_24086.txt",
+    "doc_13902.txt",
+    "doc_10848.txt",
+    "doc_24085.txt",
+    "doc_10847.txt"
+  ]
+}

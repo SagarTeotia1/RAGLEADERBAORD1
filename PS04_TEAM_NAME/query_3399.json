@@ -1,0 +1,10 @@
+{
+  "query": "Who produces BBC Look North for East Yorkshire and Lincolnshire?",
+  "response": [
+    "doc_14666.txt",
+    "doc_21027.txt",
+    "doc_14662.txt",
+    "doc_14655.txt",
+    "doc_13874.txt"
+  ]
+}

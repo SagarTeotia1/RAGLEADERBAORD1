@@ -1,0 +1,10 @@
+{
+  "query": "In what year did George Carmack find gold in Alaska?",
+  "response": [
+    "doc_8598.txt",
+    "doc_16231.txt",
+    "doc_23971.txt",
+    "doc_3328.txt",
+    "doc_10898.txt"
+  ]
+}

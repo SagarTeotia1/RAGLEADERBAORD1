@@ -1,0 +1,10 @@
+{
+  "query": "In what year did a legislative act open the University in Oxford, Ohio?",
+  "response": [
+    "doc_19366.txt",
+    "doc_19361.txt",
+    "doc_19359.txt",
+    "doc_19362.txt",
+    "doc_19365.txt"
+  ]
+}

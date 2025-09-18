@@ -1,0 +1,10 @@
+{
+  "query": "What was George Lucas’s initial estimate for the box office revenue of Star Wars in 1975?",
+  "response": [
+    "doc_8403.txt",
+    "doc_8410.txt",
+    "doc_8421.txt",
+    "doc_8404.txt",
+    "doc_8415.txt"
+  ]
+}

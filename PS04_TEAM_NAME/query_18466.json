@@ -1,0 +1,10 @@
+{
+  "query": "What national motto is referenced in the Democratic National Committee’s platform, and what does it signify?",
+  "response": [
+    "doc_10702.txt",
+    "doc_10704.txt",
+    "doc_10709.txt",
+    "doc_10708.txt",
+    "doc_5120.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did King Stephen defeat the Emperor, and which group did he defeat?",
+  "response": [
+    "doc_7335.txt",
+    "doc_7207.txt",
+    "doc_7329.txt",
+    "doc_7336.txt",
+    "doc_7206.txt"
+  ]
+}

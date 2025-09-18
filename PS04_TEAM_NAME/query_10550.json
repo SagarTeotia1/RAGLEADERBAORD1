@@ -1,0 +1,10 @@
+{
+  "query": "What locations are mentioned as having CNN offices?",
+  "response": [
+    "doc_20607.txt",
+    "doc_20608.txt",
+    "doc_272.txt",
+    "doc_20606.txt",
+    "doc_2114.txt"
+  ]
+}

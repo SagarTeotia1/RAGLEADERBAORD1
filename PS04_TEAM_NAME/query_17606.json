@@ -1,0 +1,10 @@
+{
+  "query": "What was a common theme found in Stephen Foster’s songs?",
+  "response": [
+    "doc_10200.txt",
+    "doc_10194.txt",
+    "doc_10201.txt",
+    "doc_10202.txt",
+    "doc_10197.txt"
+  ]
+}

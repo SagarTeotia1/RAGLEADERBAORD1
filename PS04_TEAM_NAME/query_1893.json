@@ -1,0 +1,10 @@
+{
+  "query": "In what month did the individual begin working at GE’s nuclear fuel center?",
+  "response": [
+    "doc_12824.txt",
+    "doc_3375.txt",
+    "doc_3373.txt",
+    "doc_3374.txt",
+    "doc_3379.txt"
+  ]
+}

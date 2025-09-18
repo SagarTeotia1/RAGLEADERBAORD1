@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the data held in the Schengen Information System (SIS) pertains to “unwanted” persons?",
+  "response": [
+    "doc_7291.txt",
+    "doc_7292.txt",
+    "doc_10989.txt",
+    "doc_7293.txt",
+    "doc_17248.txt"
+  ]
+}

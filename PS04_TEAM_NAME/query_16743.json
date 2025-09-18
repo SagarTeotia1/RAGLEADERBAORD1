@@ -1,0 +1,10 @@
+{
+  "query": "What was Garth Brooks's record label during the 1991 music year?",
+  "response": [
+    "doc_9697.txt",
+    "doc_9701.txt",
+    "doc_9698.txt",
+    "doc_9704.txt",
+    "doc_9700.txt"
+  ]
+}

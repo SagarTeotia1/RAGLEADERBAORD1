@@ -1,0 +1,10 @@
+{
+  "query": "What is the ERA of Detroit starters mentioned in the passage?",
+  "response": [
+    "doc_2365.txt",
+    "doc_2357.txt",
+    "doc_8325.txt",
+    "doc_2447.txt",
+    "doc_2356.txt"
+  ]
+}

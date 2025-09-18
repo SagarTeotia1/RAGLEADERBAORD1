@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many nautical miles is the distance from Sumatra to the Isles of Ternate and Tidore?",
+  "response": [
+    "doc_12059.txt",
+    "doc_12056.txt",
+    "doc_15960.txt",
+    "doc_12063.txt",
+    "doc_12061.txt"
+  ]
+}

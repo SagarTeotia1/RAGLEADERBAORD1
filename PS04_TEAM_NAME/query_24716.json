@@ -1,0 +1,10 @@
+{
+  "query": "What type of profession did Alexander Garden have?",
+  "response": [
+    "doc_14367.txt",
+    "doc_529.txt",
+    "doc_522.txt",
+    "doc_526.txt",
+    "doc_521.txt"
+  ]
+}

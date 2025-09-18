@@ -1,0 +1,10 @@
+{
+  "query": "Who was appointed to a position in Salzburg in 1763?",
+  "response": [
+    "doc_8638.txt",
+    "doc_8645.txt",
+    "doc_9483.txt",
+    "doc_8649.txt",
+    "doc_14189.txt"
+  ]
+}

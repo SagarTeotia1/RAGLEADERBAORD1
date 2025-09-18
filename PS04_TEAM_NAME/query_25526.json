@@ -1,0 +1,10 @@
+{
+  "query": "According to the Regulations.gov document, what is the earnings ratio for African American women compared to non-Hispanic white men?",
+  "response": [
+    "doc_14801.txt",
+    "doc_14797.txt",
+    "doc_14795.txt",
+    "doc_14796.txt",
+    "doc_14806.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What payment scheme was Belgium initially scheduled to adopt for debit card payments following the introduction of SEPA?",
+  "response": [
+    "doc_16745.txt",
+    "doc_15562.txt",
+    "doc_16483.txt",
+    "doc_18308.txt",
+    "doc_22520.txt"
+  ]
+}

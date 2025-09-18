@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the organization that Ambassador Winkler represents?",
+  "response": [
+    "doc_17115.txt",
+    "doc_17886.txt",
+    "doc_137.txt",
+    "doc_22129.txt",
+    "doc_15236.txt"
+  ]
+}

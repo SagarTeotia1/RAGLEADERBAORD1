@@ -1,0 +1,10 @@
+{
+  "query": "According to Britannica, how does aggression respond to stimuli?",
+  "response": [
+    "doc_24138.txt",
+    "doc_20500.txt",
+    "doc_20503.txt",
+    "doc_22951.txt",
+    "doc_24119.txt"
+  ]
+}

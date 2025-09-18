@@ -1,0 +1,10 @@
+{
+  "query": "What was Joe Louis’ profession?",
+  "response": [
+    "doc_15329.txt",
+    "doc_6794.txt",
+    "doc_15330.txt",
+    "doc_15332.txt",
+    "doc_15338.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the date of Canada Post’s first Braille stamp issuance?",
+  "response": [
+    "doc_21265.txt",
+    "doc_21264.txt",
+    "doc_7898.txt",
+    "doc_7896.txt",
+    "doc_7895.txt"
+  ]
+}

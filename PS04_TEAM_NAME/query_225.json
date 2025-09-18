@@ -1,0 +1,10 @@
+{
+  "query": "When did Marx and Engels move to England?",
+  "response": [
+    "doc_117.txt",
+    "doc_111.txt",
+    "doc_116.txt",
+    "doc_109.txt",
+    "doc_112.txt"
+  ]
+}

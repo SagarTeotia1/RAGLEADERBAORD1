@@ -1,0 +1,10 @@
+{
+  "query": "What was Joe Gores known for writing?",
+  "response": [
+    "doc_10353.txt",
+    "doc_10352.txt",
+    "doc_3723.txt",
+    "doc_3722.txt",
+    "doc_10351.txt"
+  ]
+}

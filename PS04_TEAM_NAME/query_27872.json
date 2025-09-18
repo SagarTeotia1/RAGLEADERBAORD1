@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Antonn Dvok associated with Prague?",
+  "response": [
+    "doc_16211.txt",
+    "doc_16209.txt",
+    "doc_16208.txt",
+    "doc_16215.txt",
+    "doc_16212.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was the first female Democratic Leader of the House?",
+  "response": [
+    "doc_19312.txt",
+    "doc_19328.txt",
+    "doc_19317.txt",
+    "doc_19325.txt",
+    "doc_19318.txt"
+  ]
+}

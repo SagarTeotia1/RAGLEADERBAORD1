@@ -1,0 +1,10 @@
+{
+  "query": "How many candles are lit on a Hanukiah, and what does this signify?",
+  "response": [
+    "doc_19769.txt",
+    "doc_19761.txt",
+    "doc_19774.txt",
+    "doc_19768.txt",
+    "doc_19766.txt"
+  ]
+}

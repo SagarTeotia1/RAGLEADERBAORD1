@@ -1,0 +1,10 @@
+{
+  "query": "Aaron Himelstein was born in October 1985.",
+  "response": [
+    "doc_15025.txt",
+    "doc_15024.txt",
+    "doc_1723.txt",
+    "doc_1724.txt",
+    "doc_19097.txt"
+  ]
+}

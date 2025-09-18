@@ -1,0 +1,10 @@
+{
+  "query": "Name three individuals who received Nobel Prizes, according to the text.",
+  "response": [
+    "doc_12815.txt",
+    "doc_12814.txt",
+    "doc_12813.txt",
+    "doc_21060.txt",
+    "doc_12817.txt"
+  ]
+}

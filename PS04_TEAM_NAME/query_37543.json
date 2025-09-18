@@ -1,0 +1,10 @@
+{
+  "query": "Where were rents on Fifth Avenue confirmed to be?",
+  "response": [
+    "doc_21992.txt",
+    "doc_21996.txt",
+    "doc_21997.txt",
+    "doc_21998.txt",
+    "doc_21995.txt"
+  ]
+}

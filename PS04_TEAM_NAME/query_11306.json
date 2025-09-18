@@ -1,0 +1,10 @@
+{
+  "query": "What organization granted the European patent referenced in the passage, and what is its relationship to the European Union?",
+  "response": [
+    "doc_6555.txt",
+    "doc_23793.txt",
+    "doc_23976.txt",
+    "doc_23709.txt",
+    "doc_23710.txt"
+  ]
+}

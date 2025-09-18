@@ -1,0 +1,10 @@
+{
+  "query": "What is the proposed solution for Townsville’s unemployment woes?",
+  "response": [
+    "doc_1767.txt",
+    "doc_1766.txt",
+    "doc_1774.txt",
+    "doc_1781.txt",
+    "doc_1771.txt"
+  ]
+}

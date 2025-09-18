@@ -1,0 +1,10 @@
+{
+  "query": "According to one document, what is a characteristic of Lemurian monastics?",
+  "response": [
+    "doc_14069.txt",
+    "doc_1197.txt",
+    "doc_1192.txt",
+    "doc_2251.txt",
+    "doc_2250.txt"
+  ]
+}

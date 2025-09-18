@@ -1,0 +1,10 @@
+{
+  "query": "Where is Highline High School located?",
+  "response": [
+    "doc_10743.txt",
+    "doc_21402.txt",
+    "doc_13848.txt",
+    "doc_18544.txt",
+    "doc_3328.txt"
+  ]
+}

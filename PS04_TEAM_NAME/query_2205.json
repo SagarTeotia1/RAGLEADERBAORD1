@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the significance of the name “Akhenaten”?",
+  "response": [
+    "doc_1302.txt",
+    "doc_1298.txt",
+    "doc_1303.txt",
+    "doc_18487.txt",
+    "doc_1300.txt"
+  ]
+}

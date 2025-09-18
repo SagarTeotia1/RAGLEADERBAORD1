@@ -1,0 +1,10 @@
+{
+  "query": "Which NFL team did Aeneas Williams play for during his career?",
+  "response": [
+    "doc_13006.txt",
+    "doc_12992.txt",
+    "doc_22642.txt",
+    "doc_6725.txt",
+    "doc_12993.txt"
+  ]
+}

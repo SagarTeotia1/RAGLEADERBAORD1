@@ -1,0 +1,10 @@
+{
+  "query": "Which African snakes are known to be neurotoxic, and what is a potential effect of their venom?",
+  "response": [
+    "doc_844.txt",
+    "doc_835.txt",
+    "doc_833.txt",
+    "doc_845.txt",
+    "doc_834.txt"
+  ]
+}

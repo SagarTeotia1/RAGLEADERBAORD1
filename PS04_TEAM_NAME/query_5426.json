@@ -1,0 +1,10 @@
+{
+  "query": "What role does the Delta play in the connection between San Francisco Bay and the Central Valley?",
+  "response": [
+    "doc_3149.txt",
+    "doc_3145.txt",
+    "doc_3147.txt",
+    "doc_3153.txt",
+    "doc_3146.txt"
+  ]
+}

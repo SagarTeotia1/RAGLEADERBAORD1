@@ -1,0 +1,10 @@
+{
+  "query": "Which Central European capital is located on the Vltava River and is known for its domes, cupolas, spires, and pinnacles?",
+  "response": [
+    "doc_16216.txt",
+    "doc_16208.txt",
+    "doc_16210.txt",
+    "doc_16215.txt",
+    "doc_16213.txt"
+  ]
+}

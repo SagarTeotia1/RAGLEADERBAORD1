@@ -1,0 +1,10 @@
+{
+  "query": "What year did S. J. Tucker begin their music career?",
+  "response": [
+    "doc_20001.txt",
+    "doc_9470.txt",
+    "doc_9464.txt",
+    "doc_6380.txt",
+    "doc_3479.txt"
+  ]
+}

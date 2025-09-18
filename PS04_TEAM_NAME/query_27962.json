@@ -1,0 +1,10 @@
+{
+  "query": "Where is the Pope scheduled to visit in Mexico during February?",
+  "response": [
+    "doc_16243.txt",
+    "doc_16233.txt",
+    "doc_16245.txt",
+    "doc_16237.txt",
+    "doc_16239.txt"
+  ]
+}

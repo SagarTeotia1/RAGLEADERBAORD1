@@ -1,0 +1,10 @@
+{
+  "query": "Where is Henry Moore’s “Reclining Mother and Child” located?",
+  "response": [
+    "doc_353.txt",
+    "doc_352.txt",
+    "doc_355.txt",
+    "doc_354.txt",
+    "doc_14739.txt"
+  ]
+}

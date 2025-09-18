@@ -1,0 +1,10 @@
+{
+  "query": "What is the significance of hitting the “bullseye” in archery, as described in the ABC News article?",
+  "response": [
+    "doc_1876.txt",
+    "doc_1867.txt",
+    "doc_3963.txt",
+    "doc_1862.txt",
+    "doc_1859.txt"
+  ]
+}

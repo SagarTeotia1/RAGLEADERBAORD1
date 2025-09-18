@@ -1,0 +1,10 @@
+{
+  "query": "What was the purchase price of Heinz when Berkshire Hathaway and 3G Capital bought it?",
+  "response": [
+    "doc_2038.txt",
+    "doc_2033.txt",
+    "doc_2045.txt",
+    "doc_2031.txt",
+    "doc_2032.txt"
+  ]
+}

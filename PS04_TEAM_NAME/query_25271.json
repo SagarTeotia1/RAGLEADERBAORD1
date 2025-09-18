@@ -1,0 +1,10 @@
+{
+  "query": "Which author wrote *Sons and Lovers*, *Women in Love*, and *Lady Chatterley’s Lover*?",
+  "response": [
+    "doc_14656.txt",
+    "doc_14657.txt",
+    "doc_14663.txt",
+    "doc_14660.txt",
+    "doc_14661.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How long was Mahatma Gandhi’s march to the sea, and what was its purpose?",
+  "response": [
+    "doc_1414.txt",
+    "doc_1411.txt",
+    "doc_1410.txt",
+    "doc_1402.txt",
+    "doc_1418.txt"
+  ]
+}

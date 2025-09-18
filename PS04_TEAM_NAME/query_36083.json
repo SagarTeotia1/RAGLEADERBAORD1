@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the film featuring Idi Amin?",
+  "response": [
+    "doc_16188.txt",
+    "doc_15481.txt",
+    "doc_15487.txt",
+    "doc_7556.txt",
+    "doc_7549.txt"
+  ]
+}

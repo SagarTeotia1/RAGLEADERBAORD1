@@ -1,0 +1,10 @@
+{
+  "query": "Who replaced Michael Holmes in the EDD group?",
+  "response": [
+    "doc_5054.txt",
+    "doc_17036.txt",
+    "doc_5215.txt",
+    "doc_10539.txt",
+    "doc_22296.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who are the protagonists of *On the Road*, and what are their names?",
+  "response": [
+    "doc_9245.txt",
+    "doc_9233.txt",
+    "doc_9244.txt",
+    "doc_9241.txt",
+    "doc_9229.txt"
+  ]
+}

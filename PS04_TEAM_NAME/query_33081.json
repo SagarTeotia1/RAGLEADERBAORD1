@@ -1,0 +1,10 @@
+{
+  "query": "What state does Fred (Dalton) Thompson represent in the U.S. Senate now?",
+  "response": [
+    "doc_19247.txt",
+    "doc_19249.txt",
+    "doc_16623.txt",
+    "doc_16627.txt",
+    "doc_16812.txt"
+  ]
+}

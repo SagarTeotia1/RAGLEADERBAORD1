@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, was Ibaka considered a core part of the Thunder’s team?",
+  "response": [
+    "doc_4363.txt",
+    "doc_6720.txt",
+    "doc_6721.txt",
+    "doc_4362.txt",
+    "doc_4371.txt"
+  ]
+}

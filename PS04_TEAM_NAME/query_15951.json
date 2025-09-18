@@ -1,0 +1,10 @@
+{
+  "query": "When was *On the Road* published, and what were some of the themes explored within the novel (e.g., travel, drugs, music)?",
+  "response": [
+    "doc_9233.txt",
+    "doc_9245.txt",
+    "doc_9244.txt",
+    "doc_9241.txt",
+    "doc_9229.txt"
+  ]
+}

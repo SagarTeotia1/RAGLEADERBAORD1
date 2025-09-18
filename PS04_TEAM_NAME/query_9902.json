@@ -1,0 +1,10 @@
+{
+  "query": "How many Grand Slam tournament men’s doubles titles did Roy Emerson win?",
+  "response": [
+    "doc_3287.txt",
+    "doc_19633.txt",
+    "doc_3303.txt",
+    "doc_3294.txt",
+    "doc_19629.txt"
+  ]
+}

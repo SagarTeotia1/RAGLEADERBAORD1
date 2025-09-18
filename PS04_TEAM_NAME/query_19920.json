@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Chiang Rai International Airport begin operating under its current management?",
+  "response": [
+    "doc_11490.txt",
+    "doc_2988.txt",
+    "doc_2984.txt",
+    "doc_2986.txt",
+    "doc_2989.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What honor was Sofu Teshigahara awarded by Japan?",
+  "response": [
+    "doc_22010.txt",
+    "doc_22019.txt",
+    "doc_22023.txt",
+    "doc_22014.txt",
+    "doc_22025.txt"
+  ]
+}

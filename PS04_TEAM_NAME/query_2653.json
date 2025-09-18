@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked articles, what is a common meaning associated with the acronym “KISS”?",
+  "response": [
+    "doc_1585.txt",
+    "doc_1594.txt",
+    "doc_1589.txt",
+    "doc_1590.txt",
+    "doc_1599.txt"
+  ]
+}

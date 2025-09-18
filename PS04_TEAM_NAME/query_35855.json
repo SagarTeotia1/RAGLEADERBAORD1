@@ -1,0 +1,10 @@
+{
+  "query": "What Hall of Fame was Carlos Santana initially a member of?",
+  "response": [
+    "doc_20899.txt",
+    "doc_22556.txt",
+    "doc_2798.txt",
+    "doc_20898.txt",
+    "doc_2796.txt"
+  ]
+}

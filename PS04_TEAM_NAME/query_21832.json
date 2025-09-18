@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Stevie Wonder’s “Superstition” released, and which artist’s album did Wonder originally write it for?",
+  "response": [
+    "doc_12571.txt",
+    "doc_12570.txt",
+    "doc_12572.txt",
+    "doc_12578.txt",
+    "doc_12579.txt"
+  ]
+}

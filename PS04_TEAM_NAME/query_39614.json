@@ -1,0 +1,10 @@
+{
+  "query": "What is John Barrymore’s relationship to Drew Barrymore?",
+  "response": [
+    "doc_23194.txt",
+    "doc_23198.txt",
+    "doc_23196.txt",
+    "doc_23195.txt",
+    "doc_23199.txt"
+  ]
+}

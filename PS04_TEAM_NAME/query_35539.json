@@ -1,0 +1,10 @@
+{
+  "query": "Where was General Ulysses S. Grant’s headquarters during the Siege of Petersburg?",
+  "response": [
+    "doc_20725.txt",
+    "doc_20717.txt",
+    "doc_20715.txt",
+    "doc_20716.txt",
+    "doc_20718.txt"
+  ]
+}

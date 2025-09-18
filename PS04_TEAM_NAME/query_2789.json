@@ -1,0 +1,10 @@
+{
+  "query": "What was Bill Clinton’s explanation regarding his alleged drug dealing to his wife?",
+  "response": [
+    "doc_447.txt",
+    "doc_9994.txt",
+    "doc_10006.txt",
+    "doc_16024.txt",
+    "doc_16022.txt"
+  ]
+}

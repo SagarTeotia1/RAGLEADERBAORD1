@@ -1,0 +1,10 @@
+{
+  "query": "What is the relationship between *Le Divorce* and *Le Mariage*?",
+  "response": [
+    "doc_19912.txt",
+    "doc_19909.txt",
+    "doc_19911.txt",
+    "doc_19910.txt",
+    "doc_9707.txt"
+  ]
+}

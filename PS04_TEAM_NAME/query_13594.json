@@ -1,0 +1,10 @@
+{
+  "query": "What was John Wilkes Booth’s approximate movement within Ford’s Theater on April 14, 1865?",
+  "response": [
+    "doc_7922.txt",
+    "doc_7931.txt",
+    "doc_6109.txt",
+    "doc_7929.txt",
+    "doc_7923.txt"
+  ]
+}

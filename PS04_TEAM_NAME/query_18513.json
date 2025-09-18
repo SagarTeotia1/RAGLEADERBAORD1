@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the Huffington Post article referenced in the passage?",
+  "response": [
+    "doc_147.txt",
+    "doc_7380.txt",
+    "doc_146.txt",
+    "doc_7697.txt",
+    "doc_22921.txt"
+  ]
+}

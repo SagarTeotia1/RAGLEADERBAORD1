@@ -1,0 +1,10 @@
+{
+  "query": "What type of cipher did Heriberto Seda send to the police, mirroring the original Zodiac killer?",
+  "response": [
+    "doc_14016.txt",
+    "doc_14015.txt",
+    "doc_18801.txt",
+    "doc_18794.txt",
+    "doc_18799.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "During what period did the U.S. Army Corps of Engineers contribute to the development of Washington, D.C.?",
+  "response": [
+    "doc_2713.txt",
+    "doc_2706.txt",
+    "doc_2715.txt",
+    "doc_2705.txt",
+    "doc_2710.txt"
+  ]
+}

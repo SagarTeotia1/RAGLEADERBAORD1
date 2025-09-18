@@ -1,0 +1,10 @@
+{
+  "query": "How long ago was the Commission’s proposed legislation submitted?",
+  "response": [
+    "doc_20849.txt",
+    "doc_20842.txt",
+    "doc_20829.txt",
+    "doc_5619.txt",
+    "doc_20827.txt"
+  ]
+}

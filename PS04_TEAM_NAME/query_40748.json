@@ -1,0 +1,10 @@
+{
+  "query": "What is a notable landmark associated with Berlin, Germany?",
+  "response": [
+    "doc_23818.txt",
+    "doc_23822.txt",
+    "doc_23820.txt",
+    "doc_23821.txt",
+    "doc_23816.txt"
+  ]
+}

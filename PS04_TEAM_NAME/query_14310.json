@@ -1,0 +1,10 @@
+{
+  "query": "What does the surname “Zimmerman” derive from, according to the provided text?",
+  "response": [
+    "doc_8296.txt",
+    "doc_8297.txt",
+    "doc_7400.txt",
+    "doc_8299.txt",
+    "doc_14376.txt"
+  ]
+}

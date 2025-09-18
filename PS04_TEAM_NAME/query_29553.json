@@ -1,0 +1,10 @@
+{
+  "query": "What song is Granny’s favorite, as mentioned in a guest appearance by Flatt and Scruggs?",
+  "response": [
+    "doc_17181.txt",
+    "doc_17180.txt",
+    "doc_17179.txt",
+    "doc_17177.txt",
+    "doc_17796.txt"
+  ]
+}

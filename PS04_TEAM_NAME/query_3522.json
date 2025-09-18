@@ -1,0 +1,10 @@
+{
+  "query": "What harmful compounds were detected in the drinking water of six Spanish cities according to a 2005 study?",
+  "response": [
+    "doc_2087.txt",
+    "doc_23717.txt",
+    "doc_22064.txt",
+    "doc_10046.txt",
+    "doc_11229.txt"
+  ]
+}

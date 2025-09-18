@@ -1,0 +1,10 @@
+{
+  "query": "At what age was Henry VIII crowned king?",
+  "response": [
+    "doc_23555.txt",
+    "doc_23548.txt",
+    "doc_23549.txt",
+    "doc_23554.txt",
+    "doc_23550.txt"
+  ]
+}

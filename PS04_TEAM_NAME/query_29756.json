@@ -1,0 +1,10 @@
+{
+  "query": "What college did both Randolph and Monroe attend?",
+  "response": [
+    "doc_17284.txt",
+    "doc_17283.txt",
+    "doc_17285.txt",
+    "doc_17288.txt",
+    "doc_17287.txt"
+  ]
+}

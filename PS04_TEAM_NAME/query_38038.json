@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what type of musical is “Into the Woods” described as?",
+  "response": [
+    "doc_22307.txt",
+    "doc_22306.txt",
+    "doc_22310.txt",
+    "doc_22309.txt",
+    "doc_22308.txt"
+  ]
+}

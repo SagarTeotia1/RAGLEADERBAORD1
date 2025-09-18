@@ -1,0 +1,10 @@
+{
+  "query": "Where is the Secret Garden habitat located?",
+  "response": [
+    "doc_6035.txt",
+    "doc_6039.txt",
+    "doc_6033.txt",
+    "doc_6034.txt",
+    "doc_6042.txt"
+  ]
+}

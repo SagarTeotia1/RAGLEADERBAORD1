@@ -1,0 +1,10 @@
+{
+  "query": "What type of work did James Talley perform besides music, as described in the passage?",
+  "response": [
+    "doc_8310.txt",
+    "doc_19812.txt",
+    "doc_21909.txt",
+    "doc_15244.txt",
+    "doc_5860.txt"
+  ]
+}

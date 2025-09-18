@@ -1,0 +1,10 @@
+{
+  "query": "Who is the Rapporteur for the item regarding the Situation of Roma in Europe?",
+  "response": [
+    "doc_169.txt",
+    "doc_399.txt",
+    "doc_19835.txt",
+    "doc_13928.txt",
+    "doc_6804.txt"
+  ]
+}

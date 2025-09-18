@@ -1,0 +1,10 @@
+{
+  "query": "What was the budget like for Alfred Hitchcock’s “Psycho”?",
+  "response": [
+    "doc_5325.txt",
+    "doc_5327.txt",
+    "doc_5324.txt",
+    "doc_5332.txt",
+    "doc_5323.txt"
+  ]
+}

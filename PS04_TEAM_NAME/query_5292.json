@@ -1,0 +1,10 @@
+{
+  "query": "Where was Scott Totten born?",
+  "response": [
+    "doc_19283.txt",
+    "doc_19273.txt",
+    "doc_19280.txt",
+    "doc_19274.txt",
+    "doc_19271.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who are the “Madres de la Plaza de Mayo” and “de Negro”?",
+  "response": [
+    "doc_21173.txt",
+    "doc_21180.txt",
+    "doc_21172.txt",
+    "doc_21176.txt",
+    "doc_21181.txt"
+  ]
+}

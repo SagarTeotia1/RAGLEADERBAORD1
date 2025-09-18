@@ -1,0 +1,10 @@
+{
+  "query": "In what year did York become the capital of Upper Canada?",
+  "response": [
+    "doc_10057.txt",
+    "doc_10058.txt",
+    "doc_10050.txt",
+    "doc_10053.txt",
+    "doc_10052.txt"
+  ]
+}

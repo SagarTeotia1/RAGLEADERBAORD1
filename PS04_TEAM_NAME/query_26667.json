@@ -1,0 +1,10 @@
+{
+  "query": "What happened to the late Prime Minister Olof Palme regarding the White House?",
+  "response": [
+    "doc_15499.txt",
+    "doc_15494.txt",
+    "doc_15495.txt",
+    "doc_15496.txt",
+    "doc_15500.txt"
+  ]
+}

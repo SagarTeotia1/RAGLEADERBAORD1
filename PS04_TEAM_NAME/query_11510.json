@@ -1,0 +1,10 @@
+{
+  "query": "Which band performed “Shadow of the Day,” and when was it released as a single?",
+  "response": [
+    "doc_22560.txt",
+    "doc_910.txt",
+    "doc_3477.txt",
+    "doc_10069.txt",
+    "doc_11427.txt"
+  ]
+}

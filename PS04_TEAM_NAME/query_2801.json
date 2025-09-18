@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Concerned Women for America hold its first meeting?",
+  "response": [
+    "doc_19327.txt",
+    "doc_10038.txt",
+    "doc_10037.txt",
+    "doc_10041.txt",
+    "doc_18815.txt"
+  ]
+}

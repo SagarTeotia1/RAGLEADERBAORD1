@@ -1,0 +1,10 @@
+{
+  "query": "What American jazz drummer released an album titled *Dear John C.* featuring performances of John Coltrane?",
+  "response": [
+    "doc_23435.txt",
+    "doc_22805.txt",
+    "doc_3911.txt",
+    "doc_23434.txt",
+    "doc_720.txt"
+  ]
+}

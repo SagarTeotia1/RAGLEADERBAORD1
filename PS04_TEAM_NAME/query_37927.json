@@ -1,0 +1,10 @@
+{
+  "query": "When did Dolly Parton make her album debut?",
+  "response": [
+    "doc_6391.txt",
+    "doc_22242.txt",
+    "doc_6381.txt",
+    "doc_17179.txt",
+    "doc_17181.txt"
+  ]
+}

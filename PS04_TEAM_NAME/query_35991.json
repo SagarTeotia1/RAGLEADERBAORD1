@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, when were the speeches and essays that formed the basis of the \"Little Red Book\" written?",
+  "response": [
+    "doc_20986.txt",
+    "doc_20983.txt",
+    "doc_20993.txt",
+    "doc_20988.txt",
+    "doc_20982.txt"
+  ]
+}

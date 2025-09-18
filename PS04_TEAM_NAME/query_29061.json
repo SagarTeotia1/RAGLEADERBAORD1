@@ -1,0 +1,10 @@
+{
+  "query": "Which studio produced the film “Reform School Girl”?",
+  "response": [
+    "doc_22854.txt",
+    "doc_7739.txt",
+    "doc_7757.txt",
+    "doc_22835.txt",
+    "doc_7749.txt"
+  ]
+}

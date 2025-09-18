@@ -1,0 +1,10 @@
+{
+  "query": "Who appeared on the final show featuring Gogi Grant?",
+  "response": [
+    "doc_10362.txt",
+    "doc_10363.txt",
+    "doc_6394.txt",
+    "doc_10357.txt",
+    "doc_10351.txt"
+  ]
+}

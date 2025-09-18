@@ -1,0 +1,10 @@
+{
+  "query": "What types of additives does the report by Åsa Westlund specifically address?",
+  "response": [
+    "doc_11109.txt",
+    "doc_3079.txt",
+    "doc_7099.txt",
+    "doc_12679.txt",
+    "doc_9059.txt"
+  ]
+}

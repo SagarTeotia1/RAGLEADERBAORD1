@@ -1,0 +1,10 @@
+{
+  "query": "According to Piero della Francesca, what did ancient people supposedly do?",
+  "response": [
+    "doc_622.txt",
+    "doc_621.txt",
+    "doc_20211.txt",
+    "doc_624.txt",
+    "doc_10762.txt"
+  ]
+}

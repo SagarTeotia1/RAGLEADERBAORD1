@@ -1,0 +1,10 @@
+{
+  "query": "How many European countries have currently ratified the UN Convention on the Rights of People with Disabilities?",
+  "response": [
+    "doc_5583.txt",
+    "doc_19051.txt",
+    "doc_5287.txt",
+    "doc_5288.txt",
+    "doc_24111.txt"
+  ]
+}

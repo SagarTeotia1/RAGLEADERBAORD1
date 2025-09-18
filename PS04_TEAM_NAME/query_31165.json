@@ -1,0 +1,10 @@
+{
+  "query": "In what county is the Elias H. Geiger House located?",
+  "response": [
+    "doc_20722.txt",
+    "doc_7403.txt",
+    "doc_22424.txt",
+    "doc_7316.txt",
+    "doc_22434.txt"
+  ]
+}

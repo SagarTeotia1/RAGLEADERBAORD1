@@ -1,0 +1,10 @@
+{
+  "query": "Which company produces Diet Dr Pepper, and what ingredient does it replace in its formulation?",
+  "response": [
+    "doc_19643.txt",
+    "doc_7174.txt",
+    "doc_7173.txt",
+    "doc_21556.txt",
+    "doc_0.txt"
+  ]
+}

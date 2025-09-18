@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Mercy Hospital and Medical Center established?",
+  "response": [
+    "doc_8216.txt",
+    "doc_8215.txt",
+    "doc_449.txt",
+    "doc_4615.txt",
+    "doc_3743.txt"
+  ]
+}

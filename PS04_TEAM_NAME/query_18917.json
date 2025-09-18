@@ -1,0 +1,10 @@
+{
+  "query": "What was the location of the political heart of communist China, as described in one of the articles?",
+  "response": [
+    "doc_10973.txt",
+    "doc_1051.txt",
+    "doc_1050.txt",
+    "doc_1048.txt",
+    "doc_1052.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific improvements does the Commission aim to make regarding information provided to patients?",
+  "response": [
+    "doc_8125.txt",
+    "doc_24062.txt",
+    "doc_24044.txt",
+    "doc_20695.txt",
+    "doc_10592.txt"
+  ]
+}

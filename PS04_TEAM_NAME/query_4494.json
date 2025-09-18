@@ -1,0 +1,10 @@
+{
+  "query": "Which team did Marc-André Fleury play for before being drafted to the Vegas Golden Knights?",
+  "response": [
+    "doc_2615.txt",
+    "doc_1994.txt",
+    "doc_21625.txt",
+    "doc_1993.txt",
+    "doc_2006.txt"
+  ]
+}

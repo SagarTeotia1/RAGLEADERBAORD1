@@ -1,0 +1,10 @@
+{
+  "query": "Who was the leading run scorer for the team in the PSL 2016, and how many runs did they score?",
+  "response": [
+    "doc_15163.txt",
+    "doc_15164.txt",
+    "doc_15162.txt",
+    "doc_19174.txt",
+    "doc_24229.txt"
+  ]
+}

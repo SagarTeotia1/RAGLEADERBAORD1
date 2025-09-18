@@ -1,0 +1,10 @@
+{
+  "query": "What specific type of assistance is the European Union offering to the Palestinian government to begin with?",
+  "response": [
+    "doc_2049.txt",
+    "doc_16748.txt",
+    "doc_4825.txt",
+    "doc_10940.txt",
+    "doc_17208.txt"
+  ]
+}

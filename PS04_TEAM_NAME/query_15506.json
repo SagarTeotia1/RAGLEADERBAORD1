@@ -1,0 +1,10 @@
+{
+  "query": "According to the Navy Reserve Homeport document, when did the individual begin service in the U.S. Navy?",
+  "response": [
+    "doc_10893.txt",
+    "doc_13934.txt",
+    "doc_21650.txt",
+    "doc_10892.txt",
+    "doc_6221.txt"
+  ]
+}

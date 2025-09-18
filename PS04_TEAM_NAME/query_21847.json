@@ -1,0 +1,10 @@
+{
+  "query": "Who does Querelle hesitate about?",
+  "response": [
+    "doc_1837.txt",
+    "doc_1843.txt",
+    "doc_1841.txt",
+    "doc_6815.txt",
+    "doc_1838.txt"
+  ]
+}

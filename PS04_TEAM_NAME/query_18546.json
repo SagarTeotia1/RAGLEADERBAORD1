@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the actress discovered by Teguh Karya for his movie “Cinta Pertama”?",
+  "response": [
+    "doc_10766.txt",
+    "doc_24095.txt",
+    "doc_10767.txt",
+    "doc_7777.txt",
+    "doc_5435.txt"
+  ]
+}

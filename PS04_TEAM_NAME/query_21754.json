@@ -1,0 +1,10 @@
+{
+  "query": "How many years did Richard Upjohn serve as the first AIA president?",
+  "response": [
+    "doc_10089.txt",
+    "doc_10088.txt",
+    "doc_10085.txt",
+    "doc_10091.txt",
+    "doc_10090.txt"
+  ]
+}

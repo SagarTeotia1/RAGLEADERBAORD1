@@ -1,0 +1,10 @@
+{
+  "query": "What object, ironically evoking “The Little Red Book,” is held aloft by the driver in the described image?",
+  "response": [
+    "doc_20988.txt",
+    "doc_20983.txt",
+    "doc_20987.txt",
+    "doc_20985.txt",
+    "doc_20998.txt"
+  ]
+}

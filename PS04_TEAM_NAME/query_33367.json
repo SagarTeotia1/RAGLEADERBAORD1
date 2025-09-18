@@ -1,0 +1,10 @@
+{
+  "query": "What type of bird was imported from Turkey and entered bird lore as a misnomer?",
+  "response": [
+    "doc_19439.txt",
+    "doc_19450.txt",
+    "doc_19438.txt",
+    "doc_19437.txt",
+    "doc_19449.txt"
+  ]
+}

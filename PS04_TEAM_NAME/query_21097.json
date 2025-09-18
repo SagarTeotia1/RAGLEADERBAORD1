@@ -1,0 +1,10 @@
+{
+  "query": "What event celebrated all things Turkish in Houston?",
+  "response": [
+    "doc_12175.txt",
+    "doc_15045.txt",
+    "doc_19451.txt",
+    "doc_15002.txt",
+    "doc_15051.txt"
+  ]
+}

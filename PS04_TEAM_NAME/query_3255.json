@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary tool John Henry used to drive the steel drills?",
+  "response": [
+    "doc_1945.txt",
+    "doc_1953.txt",
+    "doc_1946.txt",
+    "doc_1956.txt",
+    "doc_1944.txt"
+  ]
+}

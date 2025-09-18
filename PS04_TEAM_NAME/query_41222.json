@@ -1,0 +1,10 @@
+{
+  "query": "What period does “Wolf Hall” cover, and who is the central figure whose rise to power it documents?",
+  "response": [
+    "doc_21505.txt",
+    "doc_22251.txt",
+    "doc_21502.txt",
+    "doc_21513.txt",
+    "doc_22250.txt"
+  ]
+}

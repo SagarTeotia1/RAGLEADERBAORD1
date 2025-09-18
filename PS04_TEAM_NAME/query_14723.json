@@ -1,0 +1,10 @@
+{
+  "query": "On what record label was “In the Aeroplane Over the Sea” released?",
+  "response": [
+    "doc_19993.txt",
+    "doc_19992.txt",
+    "doc_11418.txt",
+    "doc_15741.txt",
+    "doc_19996.txt"
+  ]
+}

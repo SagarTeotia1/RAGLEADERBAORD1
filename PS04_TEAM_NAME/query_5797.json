@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Singer Building completed?",
+  "response": [
+    "doc_3382.txt",
+    "doc_10090.txt",
+    "doc_10088.txt",
+    "doc_10087.txt",
+    "doc_10093.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the sitcom that made Bill Cosby famous?",
+  "response": [
+    "doc_18843.txt",
+    "doc_18836.txt",
+    "doc_18837.txt",
+    "doc_18854.txt",
+    "doc_18846.txt"
+  ]
+}

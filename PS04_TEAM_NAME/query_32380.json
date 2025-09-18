@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of Mr. Christensen's opinion?",
+  "response": [
+    "doc_18921.txt",
+    "doc_18925.txt",
+    "doc_9539.txt",
+    "doc_4216.txt",
+    "doc_15497.txt"
+  ]
+}

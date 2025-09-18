@@ -1,0 +1,10 @@
+{
+  "query": "What Canadian woman won a Silver Medal?",
+  "response": [
+    "doc_15507.txt",
+    "doc_15508.txt",
+    "doc_13776.txt",
+    "doc_15522.txt",
+    "doc_15518.txt"
+  ]
+}

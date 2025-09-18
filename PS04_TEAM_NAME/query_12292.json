@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the U.S. market share did Anheuser-Busch hold in 2006, according to one of the linked articles?",
+  "response": [
+    "doc_7171.txt",
+    "doc_7172.txt",
+    "doc_7175.txt",
+    "doc_7177.txt",
+    "doc_7173.txt"
+  ]
+}

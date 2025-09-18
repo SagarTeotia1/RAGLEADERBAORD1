@@ -1,0 +1,10 @@
+{
+  "query": "When was the album “Closer” by Better Than Ezra released, and how did it perform on the Billboard charts?",
+  "response": [
+    "doc_14847.txt",
+    "doc_10938.txt",
+    "doc_20314.txt",
+    "doc_20050.txt",
+    "doc_20565.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did Marianne’s grandmother advise her to expect?",
+  "response": [
+    "doc_2318.txt",
+    "doc_1077.txt",
+    "doc_2332.txt",
+    "doc_645.txt",
+    "doc_2333.txt"
+  ]
+}

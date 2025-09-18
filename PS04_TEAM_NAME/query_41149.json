@@ -1,0 +1,10 @@
+{
+  "query": "How many music videos has Nina appeared in?",
+  "response": [
+    "doc_24095.txt",
+    "doc_24094.txt",
+    "doc_6766.txt",
+    "doc_6767.txt",
+    "doc_24092.txt"
+  ]
+}

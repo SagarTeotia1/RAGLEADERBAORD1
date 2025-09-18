@@ -1,0 +1,10 @@
+{
+  "query": "What was the budget of the European Maritime Safety Agency for the financial year 2009?",
+  "response": [
+    "doc_62.txt",
+    "doc_23650.txt",
+    "doc_60.txt",
+    "doc_23613.txt",
+    "doc_23651.txt"
+  ]
+}

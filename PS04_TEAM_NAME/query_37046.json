@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a \"literal\" in the context of Swift?",
+  "response": [
+    "doc_21673.txt",
+    "doc_21676.txt",
+    "doc_21667.txt",
+    "doc_6544.txt",
+    "doc_6538.txt"
+  ]
+}

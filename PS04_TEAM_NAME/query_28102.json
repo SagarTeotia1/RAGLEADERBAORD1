@@ -1,0 +1,10 @@
+{
+  "query": "What trade was Nicolas Poussin involved in?",
+  "response": [
+    "doc_16321.txt",
+    "doc_16320.txt",
+    "doc_16324.txt",
+    "doc_16322.txt",
+    "doc_16318.txt"
+  ]
+}

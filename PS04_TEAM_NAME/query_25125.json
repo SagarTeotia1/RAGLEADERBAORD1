@@ -1,0 +1,10 @@
+{
+  "query": "Why did the NFL decide to stop using Roman numerals for the Super Bowl logo?",
+  "response": [
+    "doc_14591.txt",
+    "doc_14585.txt",
+    "doc_14588.txt",
+    "doc_14586.txt",
+    "doc_14587.txt"
+  ]
+}

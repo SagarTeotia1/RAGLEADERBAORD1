@@ -1,0 +1,10 @@
+{
+  "query": "What was invented in San Francisco in the late 19th century, providing a solution to the city’s obstacles?",
+  "response": [
+    "doc_6888.txt",
+    "doc_6891.txt",
+    "doc_6889.txt",
+    "doc_6890.txt",
+    "doc_6901.txt"
+  ]
+}

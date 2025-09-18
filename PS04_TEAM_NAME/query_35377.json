@@ -1,0 +1,10 @@
+{
+  "query": "What is Pinocchio’s relationship to Figaro and Cleo?",
+  "response": [
+    "doc_20619.txt",
+    "doc_20613.txt",
+    "doc_20614.txt",
+    "doc_20617.txt",
+    "doc_20622.txt"
+  ]
+}

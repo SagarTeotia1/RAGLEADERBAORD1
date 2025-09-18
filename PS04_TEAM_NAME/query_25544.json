@@ -1,0 +1,10 @@
+{
+  "query": "What EU directive outlines the requirements for electronic communications providers regarding information provided to consumers?",
+  "response": [
+    "doc_14814.txt",
+    "doc_15350.txt",
+    "doc_3701.txt",
+    "doc_3702.txt",
+    "doc_23887.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was a car presented at GITEX?",
+  "response": [
+    "doc_6758.txt",
+    "doc_6759.txt",
+    "doc_17154.txt",
+    "doc_17165.txt",
+    "doc_6920.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Stewart Granger’s profession?",
+  "response": [
+    "doc_18824.txt",
+    "doc_18825.txt",
+    "doc_18822.txt",
+    "doc_18823.txt",
+    "doc_18826.txt"
+  ]
+}

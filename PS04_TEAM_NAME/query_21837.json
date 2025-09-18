@@ -1,0 +1,10 @@
+{
+  "query": "Which band did Jeff Beck play with for a short period, and what was a notable contribution he made to that band’s music?",
+  "response": [
+    "doc_12577.txt",
+    "doc_12576.txt",
+    "doc_12575.txt",
+    "doc_12578.txt",
+    "doc_12572.txt"
+  ]
+}

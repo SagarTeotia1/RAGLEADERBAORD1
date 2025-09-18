@@ -1,0 +1,10 @@
+{
+  "query": "What type of story is *The Ox-Bow Incident* described as?",
+  "response": [
+    "doc_12800.txt",
+    "doc_12797.txt",
+    "doc_12794.txt",
+    "doc_12798.txt",
+    "doc_12795.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of team is Aubrey Plaza involved with?",
+  "response": [
+    "doc_10519.txt",
+    "doc_8064.txt",
+    "doc_10508.txt",
+    "doc_8053.txt",
+    "doc_10509.txt"
+  ]
+}

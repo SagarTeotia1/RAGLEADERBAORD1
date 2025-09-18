@@ -1,0 +1,10 @@
+{
+  "query": "When is the Committee on International Trade holding its extraordinary meeting?",
+  "response": [
+    "doc_11142.txt",
+    "doc_15248.txt",
+    "doc_20849.txt",
+    "doc_4786.txt",
+    "doc_20794.txt"
+  ]
+}

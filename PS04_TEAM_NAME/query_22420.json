@@ -1,0 +1,10 @@
+{
+  "query": "On which television network did the sitcom *Newhart* originally air?",
+  "response": [
+    "doc_12928.txt",
+    "doc_12927.txt",
+    "doc_12270.txt",
+    "doc_12931.txt",
+    "doc_10542.txt"
+  ]
+}

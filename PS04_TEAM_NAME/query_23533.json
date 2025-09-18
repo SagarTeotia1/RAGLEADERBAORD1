@@ -1,0 +1,10 @@
+{
+  "query": "Which NFL draft prospect was described as a “DeSean Jackson clone” according to the provided links?",
+  "response": [
+    "doc_11291.txt",
+    "doc_11275.txt",
+    "doc_11276.txt",
+    "doc_11290.txt",
+    "doc_11289.txt"
+  ]
+}

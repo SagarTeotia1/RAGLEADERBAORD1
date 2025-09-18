@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the used car dealership located in Corbin, KY?",
+  "response": [
+    "doc_5955.txt",
+    "doc_21859.txt",
+    "doc_17158.txt",
+    "doc_17156.txt",
+    "doc_9878.txt"
+  ]
+}

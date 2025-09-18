@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission, along with BEREC, currently investigating related to electronic communications?",
+  "response": [
+    "doc_867.txt",
+    "doc_14814.txt",
+    "doc_22989.txt",
+    "doc_133.txt",
+    "doc_3701.txt"
+  ]
+}

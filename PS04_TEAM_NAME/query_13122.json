@@ -1,0 +1,10 @@
+{
+  "query": "What was Joseph Cornell’s first one-man show at the gallery called?",
+  "response": [
+    "doc_10109.txt",
+    "doc_9063.txt",
+    "doc_10108.txt",
+    "doc_9070.txt",
+    "doc_9068.txt"
+  ]
+}

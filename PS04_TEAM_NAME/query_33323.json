@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of infringement proceedings taken out by the Commission concerning the M-501 motorway?",
+  "response": [
+    "doc_19417.txt",
+    "doc_12431.txt",
+    "doc_5494.txt",
+    "doc_16441.txt",
+    "doc_5541.txt"
+  ]
+}

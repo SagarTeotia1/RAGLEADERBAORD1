@@ -1,0 +1,10 @@
+{
+  "query": "What phrase did Herbert Spencer coin to describe an artist’s last great work?",
+  "response": [
+    "doc_10095.txt",
+    "doc_10100.txt",
+    "doc_10112.txt",
+    "doc_10102.txt",
+    "doc_10108.txt"
+  ]
+}

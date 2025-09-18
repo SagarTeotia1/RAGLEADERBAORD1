@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred on June 11, 2003, in New York City?",
+  "response": [
+    "doc_2069.txt",
+    "doc_2071.txt",
+    "doc_18344.txt",
+    "doc_2074.txt",
+    "doc_2083.txt"
+  ]
+}

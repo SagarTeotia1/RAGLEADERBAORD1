@@ -1,0 +1,10 @@
+{
+  "query": "At what university did Jason Bonham attend while living near his father?",
+  "response": [
+    "doc_2389.txt",
+    "doc_2391.txt",
+    "doc_2390.txt",
+    "doc_2403.txt",
+    "doc_2402.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which artists collaborated to write the song \"Lonely Tonight\"?",
+  "response": [
+    "doc_20560.txt",
+    "doc_6382.txt",
+    "doc_20559.txt",
+    "doc_6385.txt",
+    "doc_18968.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the first album released by Bear Hands?",
+  "response": [
+    "doc_19993.txt",
+    "doc_15740.txt",
+    "doc_15739.txt",
+    "doc_16526.txt",
+    "doc_20146.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of plants are described as being used in landscape design, such as those found in Alabama?",
+  "response": [
+    "doc_13976.txt",
+    "doc_13975.txt",
+    "doc_20965.txt",
+    "doc_13977.txt",
+    "doc_13604.txt"
+  ]
+}

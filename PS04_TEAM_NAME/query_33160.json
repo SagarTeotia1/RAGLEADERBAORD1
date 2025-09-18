@@ -1,0 +1,10 @@
+{
+  "query": "What did Wile E. Coyote introduce himself with?",
+  "response": [
+    "doc_19213.txt",
+    "doc_19209.txt",
+    "doc_19216.txt",
+    "doc_19205.txt",
+    "doc_19212.txt"
+  ]
+}

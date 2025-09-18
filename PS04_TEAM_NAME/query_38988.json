@@ -1,0 +1,10 @@
+{
+  "query": "According to “Historic Landmarks of Philadelphia,” what significant event led to the destruction of the first Trinity Church?",
+  "response": [
+    "doc_2710.txt",
+    "doc_22817.txt",
+    "doc_22813.txt",
+    "doc_2711.txt",
+    "doc_2706.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What films did Pierce Brosnan portray James Bond in?",
+  "response": [
+    "doc_23809.txt",
+    "doc_23810.txt",
+    "doc_23806.txt",
+    "doc_23808.txt",
+    "doc_23800.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many members comprised the UK judging panel?",
+  "response": [
+    "doc_22574.txt",
+    "doc_22573.txt",
+    "doc_5774.txt",
+    "doc_3217.txt",
+    "doc_14342.txt"
+  ]
+}

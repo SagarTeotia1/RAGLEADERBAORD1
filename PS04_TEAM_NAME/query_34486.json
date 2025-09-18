@@ -1,0 +1,10 @@
+{
+  "query": "What Christian artist performed during the \"Come Alive Tour 2014\"?",
+  "response": [
+    "doc_20050.txt",
+    "doc_20052.txt",
+    "doc_20054.txt",
+    "doc_20046.txt",
+    "doc_20053.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of Stephen King’s novel that inspired the movie “Needful Things”?",
+  "response": [
+    "doc_3713.txt",
+    "doc_3718.txt",
+    "doc_3712.txt",
+    "doc_3711.txt",
+    "doc_3728.txt"
+  ]
+}

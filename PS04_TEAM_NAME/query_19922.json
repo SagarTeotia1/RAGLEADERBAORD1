@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate distance of Pennsylvania Route 987?",
+  "response": [
+    "doc_7403.txt",
+    "doc_11491.txt",
+    "doc_7402.txt",
+    "doc_5992.txt",
+    "doc_16486.txt"
+  ]
+}

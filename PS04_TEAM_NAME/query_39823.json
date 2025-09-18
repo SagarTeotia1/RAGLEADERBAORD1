@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the venue that changed its name to The Bank in 1969?",
+  "response": [
+    "doc_23298.txt",
+    "doc_8025.txt",
+    "doc_23305.txt",
+    "doc_8017.txt",
+    "doc_8026.txt"
+  ]
+}

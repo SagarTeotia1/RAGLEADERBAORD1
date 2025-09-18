@@ -1,0 +1,10 @@
+{
+  "query": "In what season did Martha Quinn appear on Rawhide?",
+  "response": [
+    "doc_10545.txt",
+    "doc_22682.txt",
+    "doc_22680.txt",
+    "doc_22684.txt",
+    "doc_22681.txt"
+  ]
+}

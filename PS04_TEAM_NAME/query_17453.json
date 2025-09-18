@@ -1,0 +1,10 @@
+{
+  "query": "How did the death of Pablo Picasso impact the artist himself, as described in the passage?",
+  "response": [
+    "doc_22071.txt",
+    "doc_22068.txt",
+    "doc_22070.txt",
+    "doc_9061.txt",
+    "doc_22072.txt"
+  ]
+}

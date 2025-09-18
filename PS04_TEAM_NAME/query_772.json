@@ -1,0 +1,10 @@
+{
+  "query": "Which former First Lady founded the Betty Ford Center?",
+  "response": [
+    "doc_438.txt",
+    "doc_439.txt",
+    "doc_435.txt",
+    "doc_437.txt",
+    "doc_440.txt"
+  ]
+}

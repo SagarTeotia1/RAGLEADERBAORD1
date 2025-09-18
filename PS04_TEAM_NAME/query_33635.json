@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the sources, what did Mister Rogers do nearly every morning of his life?",
+  "response": [
+    "doc_19596.txt",
+    "doc_19594.txt",
+    "doc_19595.txt",
+    "doc_19603.txt",
+    "doc_19593.txt"
+  ]
+}

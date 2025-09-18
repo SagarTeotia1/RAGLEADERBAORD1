@@ -1,0 +1,10 @@
+{
+  "query": "What was Ben Affleck’s first screen appearance, and in what year did it take place?",
+  "response": [
+    "doc_15854.txt",
+    "doc_15013.txt",
+    "doc_23566.txt",
+    "doc_22110.txt",
+    "doc_23562.txt"
+  ]
+}

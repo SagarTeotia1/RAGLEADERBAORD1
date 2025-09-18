@@ -1,0 +1,10 @@
+{
+  "query": "Besides Jeff Lynne, which other musicians from past projects appeared on the \"Dolenz, Jones, Boyce & Hart\" album?",
+  "response": [
+    "doc_19993.txt",
+    "doc_19992.txt",
+    "doc_19998.txt",
+    "doc_20000.txt",
+    "doc_15421.txt"
+  ]
+}

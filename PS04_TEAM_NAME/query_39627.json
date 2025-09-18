@@ -1,0 +1,10 @@
+{
+  "query": "Who was Maurice Costello’s famous relative?",
+  "response": [
+    "doc_23199.txt",
+    "doc_12247.txt",
+    "doc_10923.txt",
+    "doc_10926.txt",
+    "doc_23208.txt"
+  ]
+}

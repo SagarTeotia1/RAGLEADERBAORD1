@@ -1,0 +1,10 @@
+{
+  "query": "Which Indigenous word is referenced as meaning “our land” in relation to the naming of certain Canadian territories?",
+  "response": [
+    "doc_9250.txt",
+    "doc_9251.txt",
+    "doc_6910.txt",
+    "doc_9257.txt",
+    "doc_9249.txt"
+  ]
+}

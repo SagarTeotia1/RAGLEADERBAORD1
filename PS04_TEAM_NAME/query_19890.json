@@ -1,0 +1,10 @@
+{
+  "query": "Which Canadian political figure’s state funeral was to be held at Dame Basilica?",
+  "response": [
+    "doc_11481.txt",
+    "doc_11473.txt",
+    "doc_11471.txt",
+    "doc_11468.txt",
+    "doc_11476.txt"
+  ]
+}

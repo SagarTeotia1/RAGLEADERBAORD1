@@ -1,0 +1,10 @@
+{
+  "query": "Which codes of the United States Code primarily deal with Federal contracts?",
+  "response": [
+    "doc_11383.txt",
+    "doc_11375.txt",
+    "doc_4203.txt",
+    "doc_11368.txt",
+    "doc_4213.txt"
+  ]
+}

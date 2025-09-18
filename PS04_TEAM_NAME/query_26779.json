@@ -1,0 +1,10 @@
+{
+  "query": "What was the first impression publication date of *The Two Towers*?",
+  "response": [
+    "doc_15551.txt",
+    "doc_15549.txt",
+    "doc_15548.txt",
+    "doc_15547.txt",
+    "doc_15550.txt"
+  ]
+}

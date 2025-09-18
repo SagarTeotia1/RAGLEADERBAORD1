@@ -1,0 +1,10 @@
+{
+  "query": "Which islands are primarily included in the Visayan islands mentioned in the passage?",
+  "response": [
+    "doc_12059.txt",
+    "doc_12061.txt",
+    "doc_12057.txt",
+    "doc_12063.txt",
+    "doc_12056.txt"
+  ]
+}

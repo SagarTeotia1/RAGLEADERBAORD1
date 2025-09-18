@@ -1,0 +1,10 @@
+{
+  "query": "What team was Bob Lurtsema a part of, and what was his position?",
+  "response": [
+    "doc_22646.txt",
+    "doc_15540.txt",
+    "doc_20064.txt",
+    "doc_3783.txt",
+    "doc_12999.txt"
+  ]
+}

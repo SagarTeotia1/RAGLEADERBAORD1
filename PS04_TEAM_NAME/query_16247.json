@@ -1,0 +1,10 @@
+{
+  "query": "According to the New York Times article, how does the plant-based pollution tool work?",
+  "response": [
+    "doc_23338.txt",
+    "doc_23335.txt",
+    "doc_23332.txt",
+    "doc_19799.txt",
+    "doc_23342.txt"
+  ]
+}

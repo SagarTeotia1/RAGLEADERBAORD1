@@ -1,0 +1,10 @@
+{
+  "query": "What word did Armstrong respond with?",
+  "response": [
+    "doc_17987.txt",
+    "doc_403.txt",
+    "doc_23186.txt",
+    "doc_151.txt",
+    "doc_9436.txt"
+  ]
+}

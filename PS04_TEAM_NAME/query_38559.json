@@ -1,0 +1,10 @@
+{
+  "query": "When was the first image of a DNA segment showing its helical structure taken with an STM?",
+  "response": [
+    "doc_22602.txt",
+    "doc_22603.txt",
+    "doc_22610.txt",
+    "doc_22609.txt",
+    "doc_22604.txt"
+  ]
+}

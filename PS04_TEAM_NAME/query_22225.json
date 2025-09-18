@@ -1,0 +1,10 @@
+{
+  "query": "What university did Eli Blake attend before moving to Brown University?",
+  "response": [
+    "doc_8994.txt",
+    "doc_8986.txt",
+    "doc_12815.txt",
+    "doc_8990.txt",
+    "doc_8982.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was the first female professor at the University of Paris?",
+  "response": [
+    "doc_7252.txt",
+    "doc_3543.txt",
+    "doc_20266.txt",
+    "doc_23757.txt",
+    "doc_3219.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which teams contested the 2012 World Club Challenge?",
+  "response": [
+    "doc_18658.txt",
+    "doc_18657.txt",
+    "doc_6529.txt",
+    "doc_18742.txt",
+    "doc_22500.txt"
+  ]
+}

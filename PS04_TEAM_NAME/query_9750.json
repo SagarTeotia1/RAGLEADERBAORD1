@@ -1,0 +1,10 @@
+{
+  "query": "What specific actions did the European Parliament call for regarding smoking in enclosed workplaces?",
+  "response": [
+    "doc_12319.txt",
+    "doc_5630.txt",
+    "doc_19483.txt",
+    "doc_22620.txt",
+    "doc_17253.txt"
+  ]
+}

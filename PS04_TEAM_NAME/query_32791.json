@@ -1,0 +1,10 @@
+{
+  "query": "What was the media plan for HBO’s *True Blood* in 2010?",
+  "response": [
+    "doc_7712.txt",
+    "doc_1468.txt",
+    "doc_15016.txt",
+    "doc_15014.txt",
+    "doc_15020.txt"
+  ]
+}

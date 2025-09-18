@@ -1,0 +1,10 @@
+{
+  "query": "Which Catholic figure is associated with the Los Angeles County Museum of Art (LACMA) and the Getty Museum?",
+  "response": [
+    "doc_15617.txt",
+    "doc_15616.txt",
+    "doc_14745.txt",
+    "doc_15626.txt",
+    "doc_15623.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Approximately what percentage of the San Francisco Bay Area’s water supply is imported?",
+  "response": [
+    "doc_3160.txt",
+    "doc_3146.txt",
+    "doc_3149.txt",
+    "doc_3145.txt",
+    "doc_3159.txt"
+  ]
+}

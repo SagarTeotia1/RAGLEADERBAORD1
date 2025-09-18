@@ -1,0 +1,10 @@
+{
+  "query": "What type of reduction did the Council apply to the Commission’s budget in heading 5 (administration)?",
+  "response": [
+    "doc_17550.txt",
+    "doc_17542.txt",
+    "doc_17545.txt",
+    "doc_17563.txt",
+    "doc_17543.txt"
+  ]
+}

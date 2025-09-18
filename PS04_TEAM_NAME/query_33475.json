@@ -1,0 +1,10 @@
+{
+  "query": "What was the length of Charles Keating’s prison sentence?",
+  "response": [
+    "doc_19515.txt",
+    "doc_19513.txt",
+    "doc_19511.txt",
+    "doc_19516.txt",
+    "doc_19509.txt"
+  ]
+}

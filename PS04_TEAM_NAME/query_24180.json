@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate size of the filled area associated with Oahe Dam (in cubic units)?",
+  "response": [
+    "doc_14051.txt",
+    "doc_14046.txt",
+    "doc_14041.txt",
+    "doc_14039.txt",
+    "doc_14049.txt"
+  ]
+}

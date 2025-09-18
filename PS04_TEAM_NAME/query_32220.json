@@ -1,0 +1,10 @@
+{
+  "query": "What terrorist group is depicted as attempting to blow up a Goodyear Blimp over the Super Bowl in the film?",
+  "response": [
+    "doc_18776.txt",
+    "doc_18775.txt",
+    "doc_18773.txt",
+    "doc_18774.txt",
+    "doc_18781.txt"
+  ]
+}

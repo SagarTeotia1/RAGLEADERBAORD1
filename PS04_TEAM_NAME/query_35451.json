@@ -1,0 +1,10 @@
+{
+  "query": "What event in 1842 led to the outbreak of the first Anglo-Afghan War?",
+  "response": [
+    "doc_20658.txt",
+    "doc_20653.txt",
+    "doc_18998.txt",
+    "doc_20655.txt",
+    "doc_20654.txt"
+  ]
+}

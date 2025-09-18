@@ -1,0 +1,10 @@
+{
+  "query": "What happened to the New South Wales Rugby Football Union?",
+  "response": [
+    "doc_20075.txt",
+    "doc_2012.txt",
+    "doc_24243.txt",
+    "doc_24242.txt",
+    "doc_20073.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Sheikh Hamim Boza reading when the statement about Mirza was presented?",
+  "response": [
+    "doc_15053.txt",
+    "doc_17088.txt",
+    "doc_11988.txt",
+    "doc_17089.txt",
+    "doc_15054.txt"
+  ]
+}

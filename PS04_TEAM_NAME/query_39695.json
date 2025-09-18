@@ -1,0 +1,10 @@
+{
+  "query": "What does Jean-Claude Juncker believe is insufficient about the European Council’s proposal for sanctions?",
+  "response": [
+    "doc_23245.txt",
+    "doc_23246.txt",
+    "doc_19832.txt",
+    "doc_18908.txt",
+    "doc_19833.txt"
+  ]
+}

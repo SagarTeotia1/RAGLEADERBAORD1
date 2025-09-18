@@ -1,0 +1,10 @@
+{
+  "query": "According to the articles, what was a key characteristic of the Lincoln S&L that contributed to its downfall?",
+  "response": [
+    "doc_19511.txt",
+    "doc_19517.txt",
+    "doc_19515.txt",
+    "doc_19513.txt",
+    "doc_17163.txt"
+  ]
+}

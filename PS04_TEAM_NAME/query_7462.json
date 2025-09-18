@@ -1,0 +1,10 @@
+{
+  "query": "What action did the Commission request from the Spanish Government in relation to this case?",
+  "response": [
+    "doc_11948.txt",
+    "doc_10501.txt",
+    "doc_16441.txt",
+    "doc_15776.txt",
+    "doc_22064.txt"
+  ]
+}

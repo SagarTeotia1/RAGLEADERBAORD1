@@ -1,0 +1,10 @@
+{
+  "query": "Which river is considered a major commercial waterway in central Europe?",
+  "response": [
+    "doc_85.txt",
+    "doc_80.txt",
+    "doc_78.txt",
+    "doc_77.txt",
+    "doc_79.txt"
+  ]
+}

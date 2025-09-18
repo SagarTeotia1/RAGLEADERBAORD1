@@ -1,0 +1,10 @@
+{
+  "query": "What was happening in New France during the 17th century, according to one of the linked documents?",
+  "response": [
+    "doc_4015.txt",
+    "doc_4021.txt",
+    "doc_18085.txt",
+    "doc_14451.txt",
+    "doc_18074.txt"
+  ]
+}

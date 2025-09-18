@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the Holy League’s actions within two years?",
+  "response": [
+    "doc_22401.txt",
+    "doc_7520.txt",
+    "doc_16513.txt",
+    "doc_16355.txt",
+    "doc_23551.txt"
+  ]
+}

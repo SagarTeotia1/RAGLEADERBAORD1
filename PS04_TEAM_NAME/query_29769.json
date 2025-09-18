@@ -1,0 +1,10 @@
+{
+  "query": "Which college did Peyton Randolph attend?",
+  "response": [
+    "doc_17291.txt",
+    "doc_17287.txt",
+    "doc_14767.txt",
+    "doc_17284.txt",
+    "doc_17295.txt"
+  ]
+}

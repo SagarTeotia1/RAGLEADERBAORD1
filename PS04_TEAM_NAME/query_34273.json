@@ -1,0 +1,10 @@
+{
+  "query": "According to the Wisconsin Department of Natural Resources, what should you do to manage competition between new plantings and existing vegetation?",
+  "response": [
+    "doc_19933.txt",
+    "doc_19925.txt",
+    "doc_19924.txt",
+    "doc_19926.txt",
+    "doc_19927.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What year did *Evita* receive an Emmy Award for Mandy Patinkin’s role?",
+  "response": [
+    "doc_22627.txt",
+    "doc_22628.txt",
+    "doc_22626.txt",
+    "doc_22630.txt",
+    "doc_22622.txt"
+  ]
+}

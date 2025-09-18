@@ -1,0 +1,10 @@
+{
+  "query": "What is the location of SV Darmstadt 98’s stadium?",
+  "response": [
+    "doc_23824.txt",
+    "doc_23825.txt",
+    "doc_23820.txt",
+    "doc_15816.txt",
+    "doc_23828.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which figures or locations are mentioned as being in St. Petersburg, Russia?",
+  "response": [
+    "doc_2539.txt",
+    "doc_2544.txt",
+    "doc_2545.txt",
+    "doc_2537.txt",
+    "doc_2540.txt"
+  ]
+}

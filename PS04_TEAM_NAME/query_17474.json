@@ -1,0 +1,10 @@
+{
+  "query": "What types of training programs are offered in the Tampa area?",
+  "response": [
+    "doc_10119.txt",
+    "doc_14429.txt",
+    "doc_18685.txt",
+    "doc_13430.txt",
+    "doc_13426.txt"
+  ]
+}

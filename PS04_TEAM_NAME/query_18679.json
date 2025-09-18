@@ -1,0 +1,10 @@
+{
+  "query": "What are some of the upgrades found in the BMW M4 compared to the standard BMW 4-Series?",
+  "response": [
+    "doc_10489.txt",
+    "doc_10477.txt",
+    "doc_10488.txt",
+    "doc_11570.txt",
+    "doc_23787.txt"
+  ]
+}

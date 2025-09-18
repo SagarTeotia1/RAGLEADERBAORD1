@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate depth of the Great Glen?",
+  "response": [
+    "doc_373.txt",
+    "doc_377.txt",
+    "doc_375.txt",
+    "doc_369.txt",
+    "doc_376.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was John Cadwalader (1742-1786) and what role did he play in Philadelphia?",
+  "response": [
+    "doc_18673.txt",
+    "doc_2710.txt",
+    "doc_2706.txt",
+    "doc_17298.txt",
+    "doc_2711.txt"
+  ]
+}

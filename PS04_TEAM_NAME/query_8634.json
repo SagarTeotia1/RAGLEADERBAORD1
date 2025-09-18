@@ -1,0 +1,10 @@
+{
+  "query": "Which of James Cameron’s films were considered “big effects films” alongside “The Abyss,” “Terminator 2,” and “Jurassic Park”?",
+  "response": [
+    "doc_4984.txt",
+    "doc_4990.txt",
+    "doc_4987.txt",
+    "doc_4992.txt",
+    "doc_4996.txt"
+  ]
+}

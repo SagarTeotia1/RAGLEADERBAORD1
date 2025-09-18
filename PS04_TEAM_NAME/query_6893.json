@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what role did beer play in the Mayflower’s journey?",
+  "response": [
+    "doc_3946.txt",
+    "doc_3951.txt",
+    "doc_3948.txt",
+    "doc_3945.txt",
+    "doc_3947.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which museum in South Dakota holds the Guinness World Record for the largest teddy bear collection?",
+  "response": [
+    "doc_12729.txt",
+    "doc_12731.txt",
+    "doc_14039.txt",
+    "doc_14040.txt",
+    "doc_14034.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Sideshow Bob’s educational background according to the passage?",
+  "response": [
+    "doc_17776.txt",
+    "doc_8993.txt",
+    "doc_8996.txt",
+    "doc_18835.txt",
+    "doc_19594.txt"
+  ]
+}

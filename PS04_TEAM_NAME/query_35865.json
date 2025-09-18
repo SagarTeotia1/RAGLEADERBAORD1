@@ -1,0 +1,10 @@
+{
+  "query": "How many times has Clapton performed at the Hall?",
+  "response": [
+    "doc_20902.txt",
+    "doc_20901.txt",
+    "doc_20896.txt",
+    "doc_20899.txt",
+    "doc_20903.txt"
+  ]
+}

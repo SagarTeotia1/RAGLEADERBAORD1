@@ -1,0 +1,10 @@
+{
+  "query": "On what date was President Clinton impeached?",
+  "response": [
+    "doc_10676.txt",
+    "doc_10670.txt",
+    "doc_10671.txt",
+    "doc_10672.txt",
+    "doc_10673.txt"
+  ]
+}

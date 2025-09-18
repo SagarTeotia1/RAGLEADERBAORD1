@@ -1,0 +1,10 @@
+{
+  "query": "Does the London Metal Exchange, located in the EU, have data to corroborate the allegations of price manipulation?",
+  "response": [
+    "doc_6940.txt",
+    "doc_19699.txt",
+    "doc_7717.txt",
+    "doc_5006.txt",
+    "doc_19700.txt"
+  ]
+}

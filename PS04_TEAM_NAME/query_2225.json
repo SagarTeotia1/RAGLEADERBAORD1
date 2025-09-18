@@ -1,0 +1,10 @@
+{
+  "query": "Which actors were paired together in the drama “Eternal Happiness” and were noted for their chemistry?",
+  "response": [
+    "doc_1317.txt",
+    "doc_4871.txt",
+    "doc_8812.txt",
+    "doc_22841.txt",
+    "doc_6917.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what law was violated by extending Aung San Suu Kyi’s house arrest?",
+  "response": [
+    "doc_19041.txt",
+    "doc_19042.txt",
+    "doc_3601.txt",
+    "doc_14790.txt",
+    "doc_14791.txt"
+  ]
+}

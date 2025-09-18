@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, how many of the U.N.’s top posts have historically been held by men?",
+  "response": [
+    "doc_15232.txt",
+    "doc_15226.txt",
+    "doc_15224.txt",
+    "doc_15225.txt",
+    "doc_15238.txt"
+  ]
+}

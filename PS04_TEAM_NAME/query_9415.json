@@ -1,0 +1,10 @@
+{
+  "query": "Who was the head coach of the East Carolina Pirates football team in 2013?",
+  "response": [
+    "doc_6725.txt",
+    "doc_24242.txt",
+    "doc_1568.txt",
+    "doc_11274.txt",
+    "doc_20074.txt"
+  ]
+}

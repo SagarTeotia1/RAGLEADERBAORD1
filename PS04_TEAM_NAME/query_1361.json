@@ -1,0 +1,10 @@
+{
+  "query": "Where was the author of “The Big Bounce” located?",
+  "response": [
+    "doc_773.txt",
+    "doc_767.txt",
+    "doc_765.txt",
+    "doc_4238.txt",
+    "doc_24011.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is the title of the Ramones’ 1986 album?",
+  "response": [
+    "doc_16705.txt",
+    "doc_16703.txt",
+    "doc_16700.txt",
+    "doc_16704.txt",
+    "doc_16702.txt"
+  ]
+}

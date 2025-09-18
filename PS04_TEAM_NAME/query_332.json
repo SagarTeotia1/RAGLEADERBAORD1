@@ -1,0 +1,10 @@
+{
+  "query": "Which film starring Sean Pertwee follows a character attempting to reconcile his lifestyle with growing up?",
+  "response": [
+    "doc_216.txt",
+    "doc_184.txt",
+    "doc_6751.txt",
+    "doc_781.txt",
+    "doc_185.txt"
+  ]
+}

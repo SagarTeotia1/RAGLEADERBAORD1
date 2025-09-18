@@ -1,0 +1,10 @@
+{
+  "query": "What is the significance of the title “Cavalleria Rusticana” as it relates to the opera?",
+  "response": [
+    "doc_323.txt",
+    "doc_330.txt",
+    "doc_333.txt",
+    "doc_321.txt",
+    "doc_326.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who replaced Paul Wellstone on the ballot after his death in the 2002 United States Senate election in Minnesota?",
+  "response": [
+    "doc_16615.txt",
+    "doc_16612.txt",
+    "doc_16616.txt",
+    "doc_16623.txt",
+    "doc_16627.txt"
+  ]
+}

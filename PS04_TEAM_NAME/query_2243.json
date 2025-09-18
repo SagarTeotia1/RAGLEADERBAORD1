@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the film “Spring Breakers” released?",
+  "response": [
+    "doc_1324.txt",
+    "doc_3202.txt",
+    "doc_7749.txt",
+    "doc_15253.txt",
+    "doc_15251.txt"
+  ]
+}

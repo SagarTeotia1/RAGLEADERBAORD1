@@ -1,0 +1,10 @@
+{
+  "query": "During which war did General Douglas MacArthur serve as the Commander of United Nations forces in the Far East?",
+  "response": [
+    "doc_18393.txt",
+    "doc_18396.txt",
+    "doc_18392.txt",
+    "doc_18398.txt",
+    "doc_18389.txt"
+  ]
+}

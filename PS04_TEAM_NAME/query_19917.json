@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “Another Margaret: A Randy Craig Mystery” released?",
+  "response": [
+    "doc_5761.txt",
+    "doc_18827.txt",
+    "doc_18825.txt",
+    "doc_18824.txt",
+    "doc_18823.txt"
+  ]
+}

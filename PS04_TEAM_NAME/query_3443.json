@@ -1,0 +1,10 @@
+{
+  "query": "What happened to H. John Heinz III, and when did it occur?",
+  "response": [
+    "doc_2031.txt",
+    "doc_2045.txt",
+    "doc_2042.txt",
+    "doc_2035.txt",
+    "doc_2032.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was the senator from Wisconsin associated with McCarthyism?",
+  "response": [
+    "doc_2107.txt",
+    "doc_2097.txt",
+    "doc_2095.txt",
+    "doc_2089.txt",
+    "doc_2088.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which country is the 17th most-visited in the world, largely due to Hajj and Umrah?",
+  "response": [
+    "doc_15722.txt",
+    "doc_15716.txt",
+    "doc_15736.txt",
+    "doc_15732.txt",
+    "doc_15719.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did “My Little Town” initially appear on a Simon & Garfunkel album?",
+  "response": [
+    "doc_8008.txt",
+    "doc_8007.txt",
+    "doc_19992.txt",
+    "doc_19993.txt",
+    "doc_8006.txt"
+  ]
+}

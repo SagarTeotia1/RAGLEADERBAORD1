@@ -1,0 +1,10 @@
+{
+  "query": "Which NBC police drama, building on “Hill Street Blues,” ran for 12 years and featured a character nicknamed “Buck Naked”?",
+  "response": [
+    "doc_5598.txt",
+    "doc_5596.txt",
+    "doc_5597.txt",
+    "doc_5593.txt",
+    "doc_5603.txt"
+  ]
+}

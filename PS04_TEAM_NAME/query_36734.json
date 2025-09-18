@@ -1,0 +1,10 @@
+{
+  "query": "On what date did the Parliament decide to deliver an opinion from the INTA committee?",
+  "response": [
+    "doc_13231.txt",
+    "doc_13197.txt",
+    "doc_13346.txt",
+    "doc_20849.txt",
+    "doc_19725.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was inducted into the Rock and Roll Hall of Fame in 1989?",
+  "response": [
+    "doc_2796.txt",
+    "doc_2782.txt",
+    "doc_2797.txt",
+    "doc_2785.txt",
+    "doc_2792.txt"
+  ]
+}

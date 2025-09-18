@@ -1,0 +1,10 @@
+{
+  "query": "What action is the UN refugee agency requesting regarding Rohingya individuals in Thai custody?",
+  "response": [
+    "doc_3709.txt",
+    "doc_3708.txt",
+    "doc_2372.txt",
+    "doc_19042.txt",
+    "doc_4063.txt"
+  ]
+}

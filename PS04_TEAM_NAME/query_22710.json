@@ -1,0 +1,10 @@
+{
+  "query": "According to the New York Times article, what is Luis Cancel’s role and what book did he direct?",
+  "response": [
+    "doc_6936.txt",
+    "doc_20261.txt",
+    "doc_6927.txt",
+    "doc_6923.txt",
+    "doc_6938.txt"
+  ]
+}

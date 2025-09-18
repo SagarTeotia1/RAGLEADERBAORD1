@@ -1,0 +1,10 @@
+{
+  "query": "How far is Chalk River from Ottawa?",
+  "response": [
+    "doc_18427.txt",
+    "doc_1646.txt",
+    "doc_18420.txt",
+    "doc_18424.txt",
+    "doc_1647.txt"
+  ]
+}

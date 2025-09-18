@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of a conversation between Slash and Axl Rose after a show, as mentioned in the astrology article?",
+  "response": [
+    "doc_683.txt",
+    "doc_678.txt",
+    "doc_679.txt",
+    "doc_680.txt",
+    "doc_681.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "For which crimes were perpetrators in Estonia, Latvia, and Lithuania prosecuted?",
+  "response": [
+    "doc_13812.txt",
+    "doc_13813.txt",
+    "doc_13811.txt",
+    "doc_3583.txt",
+    "doc_3584.txt"
+  ]
+}

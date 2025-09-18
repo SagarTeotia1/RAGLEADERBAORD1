@@ -1,0 +1,10 @@
+{
+  "query": "What action is the European Parliament instructing its President to take following the adoption of this resolution?",
+  "response": [
+    "doc_19907.txt",
+    "doc_12049.txt",
+    "doc_22885.txt",
+    "doc_15264.txt",
+    "doc_16794.txt"
+  ]
+}

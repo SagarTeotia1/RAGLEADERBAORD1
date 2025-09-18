@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which cities are featured in the novel *On the Road*?",
+  "response": [
+    "doc_9229.txt",
+    "doc_9233.txt",
+    "doc_9245.txt",
+    "doc_9241.txt",
+    "doc_9244.txt"
+  ]
+}

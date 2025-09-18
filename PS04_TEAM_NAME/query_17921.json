@@ -1,0 +1,10 @@
+{
+  "query": "According to the Supreme Court, what was the validity of the original planning and management tool for the Albufera Natural Park Special Protection Plan?",
+  "response": [
+    "doc_10377.txt",
+    "doc_827.txt",
+    "doc_22185.txt",
+    "doc_22064.txt",
+    "doc_12223.txt"
+  ]
+}

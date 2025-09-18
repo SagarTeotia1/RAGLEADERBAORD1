@@ -1,0 +1,10 @@
+{
+  "query": "Which committee co-rapporteurs are responsible for the report on Bulgaria's progress towards accession?",
+  "response": [
+    "doc_18979.txt",
+    "doc_3586.txt",
+    "doc_18982.txt",
+    "doc_18981.txt",
+    "doc_17402.txt"
+  ]
+}

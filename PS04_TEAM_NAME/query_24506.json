@@ -1,0 +1,10 @@
+{
+  "query": "What type of rock formations are featured in the Sedona, Arizona image?",
+  "response": [
+    "doc_9325.txt",
+    "doc_14223.txt",
+    "doc_14224.txt",
+    "doc_9332.txt",
+    "doc_9333.txt"
+  ]
+}

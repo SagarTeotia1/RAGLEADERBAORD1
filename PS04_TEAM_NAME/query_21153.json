@@ -1,0 +1,10 @@
+{
+  "query": "What is the current status of the former Danish ferry ‘Kong Frederik IX’ now known as ‘Ricky’?",
+  "response": [
+    "doc_3484.txt",
+    "doc_3492.txt",
+    "doc_9633.txt",
+    "doc_14197.txt",
+    "doc_6534.txt"
+  ]
+}

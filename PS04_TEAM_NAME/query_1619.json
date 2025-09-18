@@ -1,0 +1,10 @@
+{
+  "query": "What song did Bowie record that was named after Andy Warhol?",
+  "response": [
+    "doc_15060.txt",
+    "doc_15061.txt",
+    "doc_15064.txt",
+    "doc_912.txt",
+    "doc_15062.txt"
+  ]
+}

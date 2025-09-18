@@ -1,0 +1,10 @@
+{
+  "query": "Which film festival did Patricio Guzmán’s “Salvador Allende” premiere at?",
+  "response": [
+    "doc_22714.txt",
+    "doc_14306.txt",
+    "doc_22785.txt",
+    "doc_14307.txt",
+    "doc_22783.txt"
+  ]
+}

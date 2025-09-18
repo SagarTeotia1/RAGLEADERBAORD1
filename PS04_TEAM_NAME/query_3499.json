@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of Iran’s current oil sales will be taken away by the oil embargo?",
+  "response": [
+    "doc_2064.txt",
+    "doc_5519.txt",
+    "doc_2063.txt",
+    "doc_22945.txt",
+    "doc_22946.txt"
+  ]
+}

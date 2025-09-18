@@ -1,0 +1,10 @@
+{
+  "query": "Which states dominated Canada’s top 10 exports in 2016, as indicated by the World’s Top Exports website?",
+  "response": [
+    "doc_9286.txt",
+    "doc_9250.txt",
+    "doc_9249.txt",
+    "doc_1638.txt",
+    "doc_8279.txt"
+  ]
+}

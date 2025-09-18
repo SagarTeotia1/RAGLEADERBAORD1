@@ -1,0 +1,10 @@
+{
+  "query": "Which director’s film, “Wild Man Blues,” is referenced in relation to Woody Allen’s European tour?",
+  "response": [
+    "doc_8712.txt",
+    "doc_8711.txt",
+    "doc_8713.txt",
+    "doc_8714.txt",
+    "doc_8715.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Samson warned not to do?",
+  "response": [
+    "doc_8908.txt",
+    "doc_14536.txt",
+    "doc_8905.txt",
+    "doc_8901.txt",
+    "doc_8902.txt"
+  ]
+}

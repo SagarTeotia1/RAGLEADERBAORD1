@@ -1,0 +1,10 @@
+{
+  "query": "According to one account, what is Mickey Mouse believed to be based on?",
+  "response": [
+    "doc_17196.txt",
+    "doc_17192.txt",
+    "doc_17206.txt",
+    "doc_17191.txt",
+    "doc_17193.txt"
+  ]
+}

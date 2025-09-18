@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the first coach to win both an NCAA and NBA championship title?",
+  "response": [
+    "doc_20188.txt",
+    "doc_20190.txt",
+    "doc_20189.txt",
+    "doc_20191.txt",
+    "doc_24232.txt"
+  ]
+}

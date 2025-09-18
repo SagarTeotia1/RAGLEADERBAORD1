@@ -1,0 +1,10 @@
+{
+  "query": "What is the source of four mighty rivers of Asia, as described in one of the passages?",
+  "response": [
+    "doc_4337.txt",
+    "doc_4342.txt",
+    "doc_8861.txt",
+    "doc_4336.txt",
+    "doc_4338.txt"
+  ]
+}

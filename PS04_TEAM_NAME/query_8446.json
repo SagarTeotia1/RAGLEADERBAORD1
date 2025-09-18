@@ -1,0 +1,10 @@
+{
+  "query": "Which region in Finland is eligible for the phasing in scheme?",
+  "response": [
+    "doc_4904.txt",
+    "doc_23845.txt",
+    "doc_4442.txt",
+    "doc_9963.txt",
+    "doc_20797.txt"
+  ]
+}

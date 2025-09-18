@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what kind of herbs are grown in the Bonnefont Cloister Garden?",
+  "response": [
+    "doc_13576.txt",
+    "doc_6810.txt",
+    "doc_4889.txt",
+    "doc_21929.txt",
+    "doc_18179.txt"
+  ]
+}

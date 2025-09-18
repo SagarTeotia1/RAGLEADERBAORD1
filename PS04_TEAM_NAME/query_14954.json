@@ -1,0 +1,10 @@
+{
+  "query": "What was Stacey-Ann Smith's personal best time in the 200 meters?",
+  "response": [
+    "doc_8678.txt",
+    "doc_13763.txt",
+    "doc_13772.txt",
+    "doc_13774.txt",
+    "doc_13775.txt"
+  ]
+}

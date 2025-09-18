@@ -1,0 +1,10 @@
+{
+  "query": "Who was Scott Wolf interested in, according to the passage?",
+  "response": [
+    "doc_19280.txt",
+    "doc_19283.txt",
+    "doc_19273.txt",
+    "doc_19278.txt",
+    "doc_19271.txt"
+  ]
+}

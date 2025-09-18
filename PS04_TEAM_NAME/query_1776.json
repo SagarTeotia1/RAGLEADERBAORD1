@@ -1,0 +1,10 @@
+{
+  "query": "What is Barcelona’s metropolitan area status in relation to other cities?",
+  "response": [
+    "doc_1002.txt",
+    "doc_1006.txt",
+    "doc_1009.txt",
+    "doc_1003.txt",
+    "doc_1005.txt"
+  ]
+}

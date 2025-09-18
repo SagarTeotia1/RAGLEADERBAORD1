@@ -1,0 +1,10 @@
+{
+  "query": "When was the *Star Wars* comic series published by Marvel Comics, and what time period does it cover?",
+  "response": [
+    "doc_17129.txt",
+    "doc_17130.txt",
+    "doc_8403.txt",
+    "doc_17131.txt",
+    "doc_8404.txt"
+  ]
+}

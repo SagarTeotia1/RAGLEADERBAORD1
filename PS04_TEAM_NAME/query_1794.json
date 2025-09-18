@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Louis Sullivan die?",
+  "response": [
+    "doc_1013.txt",
+    "doc_10088.txt",
+    "doc_1012.txt",
+    "doc_10089.txt",
+    "doc_10090.txt"
+  ]
+}

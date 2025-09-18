@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what did someone say about Pink Floyd when discussing a child’s interests?",
+  "response": [
+    "doc_21419.txt",
+    "doc_11134.txt",
+    "doc_22101.txt",
+    "doc_20280.txt",
+    "doc_24153.txt"
+  ]
+}

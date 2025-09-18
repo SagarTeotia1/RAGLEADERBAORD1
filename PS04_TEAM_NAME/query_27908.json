@@ -1,0 +1,10 @@
+{
+  "query": "Do Coca-Cola and Nescafe use different ingredients for their products in different countries?",
+  "response": [
+    "doc_23963.txt",
+    "doc_23962.txt",
+    "doc_23960.txt",
+    "doc_23957.txt",
+    "doc_23958.txt"
+  ]
+}

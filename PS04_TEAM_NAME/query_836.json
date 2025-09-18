@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what was unique about the apartment setting in the first episode of *Seinfeld*?",
+  "response": [
+    "doc_479.txt",
+    "doc_480.txt",
+    "doc_487.txt",
+    "doc_478.txt",
+    "doc_21992.txt"
+  ]
+}

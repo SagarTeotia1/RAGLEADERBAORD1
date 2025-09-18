@@ -1,0 +1,10 @@
+{
+  "query": "What is the value associated with “Forum européen de la jeunesse”?",
+  "response": [
+    "doc_17490.txt",
+    "doc_9694.txt",
+    "doc_19161.txt",
+    "doc_17352.txt",
+    "doc_17491.txt"
+  ]
+}

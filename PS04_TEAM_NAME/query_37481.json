@@ -1,0 +1,10 @@
+{
+  "query": "Which musical genre did Dave’s work focus on, and what century was it primarily from?",
+  "response": [
+    "doc_21962.txt",
+    "doc_5860.txt",
+    "doc_5859.txt",
+    "doc_5855.txt",
+    "doc_20425.txt"
+  ]
+}

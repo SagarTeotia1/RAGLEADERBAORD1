@@ -1,0 +1,10 @@
+{
+  "query": "What was Michelle Fields wearing?",
+  "response": [
+    "doc_8829.txt",
+    "doc_6735.txt",
+    "doc_7749.txt",
+    "doc_1099.txt",
+    "doc_1071.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How old is Rory when she first appears in the show?",
+  "response": [
+    "doc_7184.txt",
+    "doc_7194.txt",
+    "doc_7193.txt",
+    "doc_7181.txt",
+    "doc_7191.txt"
+  ]
+}

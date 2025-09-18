@@ -1,0 +1,10 @@
+{
+  "query": "In the “Teen Wolf” series, who mentored Tyler Posey’s character Scott?",
+  "response": [
+    "doc_19285.txt",
+    "doc_19275.txt",
+    "doc_19274.txt",
+    "doc_19273.txt",
+    "doc_19284.txt"
+  ]
+}

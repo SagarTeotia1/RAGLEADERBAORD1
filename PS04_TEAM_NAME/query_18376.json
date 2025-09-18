@@ -1,0 +1,10 @@
+{
+  "query": "Which novel by Leon Uris is mentioned in the passage?",
+  "response": [
+    "doc_10621.txt",
+    "doc_10625.txt",
+    "doc_10627.txt",
+    "doc_10619.txt",
+    "doc_10630.txt"
+  ]
+}

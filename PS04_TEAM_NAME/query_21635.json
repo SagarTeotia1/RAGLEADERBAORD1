@@ -1,0 +1,10 @@
+{
+  "query": "Which Treaty articles are referenced in the preamble of this document?",
+  "response": [
+    "doc_4029.txt",
+    "doc_17378.txt",
+    "doc_7019.txt",
+    "doc_13350.txt",
+    "doc_20811.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the LinkedIn article, what is a characteristic of private clubs?",
+  "response": [
+    "doc_21411.txt",
+    "doc_18723.txt",
+    "doc_2183.txt",
+    "doc_2216.txt",
+    "doc_15432.txt"
+  ]
+}

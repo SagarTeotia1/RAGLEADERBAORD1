@@ -1,0 +1,10 @@
+{
+  "query": "What role does Marcellus play in the events depicted in *The Robe* novel?",
+  "response": [
+    "doc_6921.txt",
+    "doc_6932.txt",
+    "doc_6923.txt",
+    "doc_6926.txt",
+    "doc_6922.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific action can the Commission undertake, as described in Article 11, regarding preferential treatment?",
+  "response": [
+    "doc_20809.txt",
+    "doc_20775.txt",
+    "doc_20816.txt",
+    "doc_20825.txt",
+    "doc_20817.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who led the expedition to East Greenland that spanned 2340 miles?",
+  "response": [
+    "doc_23966.txt",
+    "doc_23970.txt",
+    "doc_23968.txt",
+    "doc_23965.txt",
+    "doc_23971.txt"
+  ]
+}

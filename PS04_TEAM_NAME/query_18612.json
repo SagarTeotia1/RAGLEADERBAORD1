@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of Madonna’s signature red lipstick color according to the text?",
+  "response": [
+    "doc_10813.txt",
+    "doc_10809.txt",
+    "doc_10805.txt",
+    "doc_10804.txt",
+    "doc_10808.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s current stance regarding SPA designations submitted by the Spanish authorities?",
+  "response": [
+    "doc_827.txt",
+    "doc_10377.txt",
+    "doc_723.txt",
+    "doc_9671.txt",
+    "doc_22064.txt"
+  ]
+}

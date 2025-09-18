@@ -1,0 +1,10 @@
+{
+  "query": "What action is the European Parliament calling for the Commission to take regarding security for volunteer workers?",
+  "response": [
+    "doc_5458.txt",
+    "doc_11238.txt",
+    "doc_12314.txt",
+    "doc_14254.txt",
+    "doc_3092.txt"
+  ]
+}

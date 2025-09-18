@@ -1,0 +1,10 @@
+{
+  "query": "What is the “récit” subgenre of French novels, as described by Roger Shattuck?",
+  "response": [
+    "doc_4037.txt",
+    "doc_6566.txt",
+    "doc_5772.txt",
+    "doc_1458.txt",
+    "doc_9184.txt"
+  ]
+}

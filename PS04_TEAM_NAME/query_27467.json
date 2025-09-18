@@ -1,0 +1,10 @@
+{
+  "query": "On what date was the New York City Police Department tweeting about the area described in the passage?",
+  "response": [
+    "doc_18347.txt",
+    "doc_18343.txt",
+    "doc_18340.txt",
+    "doc_18345.txt",
+    "doc_18341.txt"
+  ]
+}

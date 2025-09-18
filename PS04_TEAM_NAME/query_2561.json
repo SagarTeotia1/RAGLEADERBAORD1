@@ -1,0 +1,10 @@
+{
+  "query": "What was the author’s experience with Medium?",
+  "response": [
+    "doc_1520.txt",
+    "doc_14993.txt",
+    "doc_4142.txt",
+    "doc_14991.txt",
+    "doc_14984.txt"
+  ]
+}

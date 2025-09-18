@@ -1,0 +1,10 @@
+{
+  "query": "When was the first cable car line established in San Francisco?",
+  "response": [
+    "doc_6886.txt",
+    "doc_6888.txt",
+    "doc_6904.txt",
+    "doc_6890.txt",
+    "doc_6891.txt"
+  ]
+}

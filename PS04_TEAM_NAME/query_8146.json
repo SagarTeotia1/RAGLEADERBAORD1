@@ -1,0 +1,10 @@
+{
+  "query": "What charges were filed against Boaz Johnson in Alaska related to a woman’s death?",
+  "response": [
+    "doc_4714.txt",
+    "doc_4720.txt",
+    "doc_4716.txt",
+    "doc_4717.txt",
+    "doc_4722.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the CEO of Hermes doing for someone who wanted to cancel their subscription?",
+  "response": [
+    "doc_19306.txt",
+    "doc_14600.txt",
+    "doc_24164.txt",
+    "doc_6739.txt",
+    "doc_14601.txt"
+  ]
+}

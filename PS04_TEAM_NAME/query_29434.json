@@ -1,0 +1,10 @@
+{
+  "query": "What are the subsidy amounts for severely disadvantaged areas according to the UK model?",
+  "response": [
+    "doc_17125.txt",
+    "doc_2494.txt",
+    "doc_22998.txt",
+    "doc_15384.txt",
+    "doc_17360.txt"
+  ]
+}

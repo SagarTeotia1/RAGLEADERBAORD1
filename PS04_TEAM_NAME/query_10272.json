@@ -1,0 +1,10 @@
+{
+  "query": "Which individuals are associated with “The Theatre Guild On The Air” as listed in the passages?",
+  "response": [
+    "doc_10352.txt",
+    "doc_9970.txt",
+    "doc_10351.txt",
+    "doc_15904.txt",
+    "doc_15907.txt"
+  ]
+}

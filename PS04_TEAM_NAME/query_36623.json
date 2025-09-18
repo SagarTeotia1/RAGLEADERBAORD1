@@ -1,0 +1,10 @@
+{
+  "query": "What year was the film *It Happened One Night* released?",
+  "response": [
+    "doc_21394.txt",
+    "doc_21395.txt",
+    "doc_21390.txt",
+    "doc_21387.txt",
+    "doc_21389.txt"
+  ]
+}

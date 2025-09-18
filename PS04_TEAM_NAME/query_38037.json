@@ -1,0 +1,10 @@
+{
+  "query": "Who adapted James Lapine and Stephen Sondheim’s Broadway musical “Into the Woods” for the screen?",
+  "response": [
+    "doc_22317.txt",
+    "doc_22309.txt",
+    "doc_22310.txt",
+    "doc_22307.txt",
+    "doc_22311.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Theodore Roosevelt’s first wife’s name?",
+  "response": [
+    "doc_12672.txt",
+    "doc_12670.txt",
+    "doc_12674.txt",
+    "doc_12675.txt",
+    "doc_12673.txt"
+  ]
+}

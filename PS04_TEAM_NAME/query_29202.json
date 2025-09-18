@@ -1,0 +1,10 @@
+{
+  "query": "What is Willy Loman’s profession as described in the passage?",
+  "response": [
+    "doc_16997.txt",
+    "doc_16999.txt",
+    "doc_17009.txt",
+    "doc_17004.txt",
+    "doc_17011.txt"
+  ]
+}

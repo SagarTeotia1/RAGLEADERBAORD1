@@ -1,0 +1,10 @@
+{
+  "query": "What geological formations resulted from biodiversity that evolved from the Aleutians to New Zealand?",
+  "response": [
+    "doc_9612.txt",
+    "doc_9614.txt",
+    "doc_8621.txt",
+    "doc_8610.txt",
+    "doc_8607.txt"
+  ]
+}

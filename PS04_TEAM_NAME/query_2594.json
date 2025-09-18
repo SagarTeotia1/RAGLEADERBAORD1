@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the original “King Kong” film released?",
+  "response": [
+    "doc_22835.txt",
+    "doc_16984.txt",
+    "doc_16988.txt",
+    "doc_22836.txt",
+    "doc_16983.txt"
+  ]
+}

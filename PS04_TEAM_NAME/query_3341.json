@@ -1,0 +1,10 @@
+{
+  "query": "What year did the Pittsburgh Penguins draft their 3rd pick (47th overall)?",
+  "response": [
+    "doc_2003.txt",
+    "doc_1994.txt",
+    "doc_1993.txt",
+    "doc_1992.txt",
+    "doc_2006.txt"
+  ]
+}

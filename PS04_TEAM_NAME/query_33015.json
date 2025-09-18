@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Allan Lockheed regarding his company?",
+  "response": [
+    "doc_19227.txt",
+    "doc_19228.txt",
+    "doc_19224.txt",
+    "doc_19226.txt",
+    "doc_19231.txt"
+  ]
+}

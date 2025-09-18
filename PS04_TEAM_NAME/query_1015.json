@@ -1,0 +1,10 @@
+{
+  "query": "What other notable New York City hotels are mentioned alongside the Waldorf Astoria and St. Regis?",
+  "response": [
+    "doc_573.txt",
+    "doc_565.txt",
+    "doc_563.txt",
+    "doc_564.txt",
+    "doc_571.txt"
+  ]
+}

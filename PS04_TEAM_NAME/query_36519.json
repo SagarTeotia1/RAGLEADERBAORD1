@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what is the nature of the Godfather series?",
+  "response": [
+    "doc_10929.txt",
+    "doc_10925.txt",
+    "doc_10924.txt",
+    "doc_10930.txt",
+    "doc_10926.txt"
+  ]
+}

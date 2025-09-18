@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how far to the east of Easter Island is Chile, and what is the distance to Pitcairn Island to the west?",
+  "response": [
+    "doc_2238.txt",
+    "doc_2253.txt",
+    "doc_2243.txt",
+    "doc_2237.txt",
+    "doc_2245.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which film featured Frank Sinatra and Sammy Davis Jr.?",
+  "response": [
+    "doc_9454.txt",
+    "doc_743.txt",
+    "doc_742.txt",
+    "doc_734.txt",
+    "doc_9468.txt"
+  ]
+}

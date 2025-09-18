@@ -1,0 +1,10 @@
+{
+  "query": "What resolutions has the European Parliament previously addressed regarding the situation in Guatemala?",
+  "response": [
+    "doc_5386.txt",
+    "doc_5387.txt",
+    "doc_9397.txt",
+    "doc_11588.txt",
+    "doc_5185.txt"
+  ]
+}

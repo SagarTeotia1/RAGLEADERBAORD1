@@ -1,0 +1,10 @@
+{
+  "query": "What is the FEMA definition of flooding, as described in one of the linked documents?",
+  "response": [
+    "doc_19087.txt",
+    "doc_19078.txt",
+    "doc_13987.txt",
+    "doc_3155.txt",
+    "doc_19080.txt"
+  ]
+}

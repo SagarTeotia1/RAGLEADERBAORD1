@@ -1,0 +1,10 @@
+{
+  "query": "What island was Josephine, who would become Empress of France, born on?",
+  "response": [
+    "doc_8370.txt",
+    "doc_8372.txt",
+    "doc_8375.txt",
+    "doc_8376.txt",
+    "doc_8368.txt"
+  ]
+}

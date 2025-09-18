@@ -1,0 +1,10 @@
+{
+  "query": "What song by The Who was specifically mentioned as catching someone’s attention, leading to a demo being sent by a record producer?",
+  "response": [
+    "doc_11127.txt",
+    "doc_11124.txt",
+    "doc_11126.txt",
+    "doc_11125.txt",
+    "doc_11128.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the articles, what is the Montreal smoked meat sandwich often compared to?",
+  "response": [
+    "doc_21932.txt",
+    "doc_9407.txt",
+    "doc_10435.txt",
+    "doc_9979.txt",
+    "doc_14355.txt"
+  ]
+}

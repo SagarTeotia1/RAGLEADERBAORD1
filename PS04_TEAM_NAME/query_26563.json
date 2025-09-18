@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the high school student played by Malcolm (Shameik Moore)?",
+  "response": [
+    "doc_15444.txt",
+    "doc_15443.txt",
+    "doc_216.txt",
+    "doc_20067.txt",
+    "doc_15403.txt"
+  ]
+}

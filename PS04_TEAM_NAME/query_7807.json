@@ -1,0 +1,10 @@
+{
+  "query": "How many districts make up Huangpu in Shanghai?",
+  "response": [
+    "doc_4542.txt",
+    "doc_39.txt",
+    "doc_1051.txt",
+    "doc_67.txt",
+    "doc_65.txt"
+  ]
+}

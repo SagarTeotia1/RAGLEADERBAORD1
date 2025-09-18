@@ -1,0 +1,10 @@
+{
+  "query": "In what year is the sixth season of “The Amazing World of Gumball” scheduled to air?",
+  "response": [
+    "doc_10569.txt",
+    "doc_10568.txt",
+    "doc_10567.txt",
+    "doc_20443.txt",
+    "doc_20436.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the 2011-12 Saint Joseph’s Hawks game report, what was the free throw percentage for Lehigh?",
+  "response": [
+    "doc_18569.txt",
+    "doc_5576.txt",
+    "doc_18570.txt",
+    "doc_5578.txt",
+    "doc_18568.txt"
+  ]
+}

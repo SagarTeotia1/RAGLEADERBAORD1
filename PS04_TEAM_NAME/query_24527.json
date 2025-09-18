@@ -1,0 +1,10 @@
+{
+  "query": "What types of films were primarily featured in the \\\"UPN Movie Trailer\\\" series?",
+  "response": [
+    "doc_14257.txt",
+    "doc_12870.txt",
+    "doc_17071.txt",
+    "doc_23570.txt",
+    "doc_23574.txt"
+  ]
+}

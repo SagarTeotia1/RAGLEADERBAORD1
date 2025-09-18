@@ -1,0 +1,10 @@
+{
+  "query": "In what geographic region are *Leptofoenus* wasps primarily found?",
+  "response": [
+    "doc_22345.txt",
+    "doc_22351.txt",
+    "doc_20057.txt",
+    "doc_22347.txt",
+    "doc_22344.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Several sources suggest connections between Opus Dei and figures like Valery Giscard d'Estaing; can you identify one of these connections based on the text?",
+  "response": [
+    "doc_20671.txt",
+    "doc_15055.txt",
+    "doc_10147.txt",
+    "doc_1228.txt",
+    "doc_13785.txt"
+  ]
+}

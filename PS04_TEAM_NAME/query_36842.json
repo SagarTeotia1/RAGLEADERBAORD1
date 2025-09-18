@@ -1,0 +1,10 @@
+{
+  "query": "What type of artwork did Hans Holbein the Younger produce while court painter to Henry VIII?",
+  "response": [
+    "doc_21505.txt",
+    "doc_21503.txt",
+    "doc_21501.txt",
+    "doc_21502.txt",
+    "doc_21504.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what country was “Dog Soldiers” primarily filmed?",
+  "response": [
+    "doc_184.txt",
+    "doc_185.txt",
+    "doc_2979.txt",
+    "doc_11158.txt",
+    "doc_21153.txt"
+  ]
+}

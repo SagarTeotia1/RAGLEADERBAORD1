@@ -1,0 +1,10 @@
+{
+  "query": "Who was the first speaker at Pierre Trudeau’s funeral?",
+  "response": [
+    "doc_11468.txt",
+    "doc_11471.txt",
+    "doc_11467.txt",
+    "doc_11472.txt",
+    "doc_11470.txt"
+  ]
+}

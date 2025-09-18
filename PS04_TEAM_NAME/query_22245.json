@@ -1,0 +1,10 @@
+{
+  "query": "What division of the University of Chicago was the Pinellas Plant associated with?",
+  "response": [
+    "doc_12824.txt",
+    "doc_12825.txt",
+    "doc_12813.txt",
+    "doc_19359.txt",
+    "doc_4291.txt"
+  ]
+}

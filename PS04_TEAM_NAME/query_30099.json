@@ -1,0 +1,10 @@
+{
+  "query": "What was the total stock of RAL at the end of 2004?",
+  "response": [
+    "doc_21496.txt",
+    "doc_692.txt",
+    "doc_691.txt",
+    "doc_21497.txt",
+    "doc_21133.txt"
+  ]
+}

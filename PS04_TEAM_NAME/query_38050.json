@@ -1,0 +1,10 @@
+{
+  "query": "What is the ultimate outcome for the Baker and his wife as depicted in the story?",
+  "response": [
+    "doc_22312.txt",
+    "doc_4150.txt",
+    "doc_22311.txt",
+    "doc_22307.txt",
+    "doc_8165.txt"
+  ]
+}

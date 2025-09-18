@@ -1,0 +1,10 @@
+{
+  "query": "What is “Heart of Darkness” described as?",
+  "response": [
+    "doc_2132.txt",
+    "doc_2136.txt",
+    "doc_2127.txt",
+    "doc_2129.txt",
+    "doc_2142.txt"
+  ]
+}

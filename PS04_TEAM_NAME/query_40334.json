@@ -1,0 +1,10 @@
+{
+  "query": "What is Stephan’s Quintet, and when was it discovered?",
+  "response": [
+    "doc_23604.txt",
+    "doc_23603.txt",
+    "doc_23602.txt",
+    "doc_23605.txt",
+    "doc_23607.txt"
+  ]
+}

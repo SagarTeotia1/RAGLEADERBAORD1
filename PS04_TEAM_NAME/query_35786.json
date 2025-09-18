@@ -1,0 +1,10 @@
+{
+  "query": "What is the person going to do in Europe?",
+  "response": [
+    "doc_5638.txt",
+    "doc_12516.txt",
+    "doc_18264.txt",
+    "doc_78.txt",
+    "doc_2057.txt"
+  ]
+}

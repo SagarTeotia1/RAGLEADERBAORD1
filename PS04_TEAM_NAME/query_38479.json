@@ -1,0 +1,10 @@
+{
+  "query": "What 19th-century novel does “Two Tales of the Sea” package with “The Rime of the Ancient Mariner”?",
+  "response": [
+    "doc_22567.txt",
+    "doc_20016.txt",
+    "doc_9035.txt",
+    "doc_9033.txt",
+    "doc_17769.txt"
+  ]
+}

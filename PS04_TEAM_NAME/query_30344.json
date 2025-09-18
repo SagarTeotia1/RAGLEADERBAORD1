@@ -1,0 +1,10 @@
+{
+  "query": "What train line does Barcelos station belong to?",
+  "response": [
+    "doc_17641.txt",
+    "doc_17644.txt",
+    "doc_17639.txt",
+    "doc_17640.txt",
+    "doc_17642.txt"
+  ]
+}

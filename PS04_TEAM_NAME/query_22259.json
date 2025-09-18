@@ -1,0 +1,10 @@
+{
+  "query": "Which university did Robert H. Jackson attend before becoming a Supreme Court Justice?",
+  "response": [
+    "doc_12830.txt",
+    "doc_12834.txt",
+    "doc_12838.txt",
+    "doc_12837.txt",
+    "doc_12842.txt"
+  ]
+}

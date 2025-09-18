@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the patron saint of the Czech Republic?",
+  "response": [
+    "doc_16215.txt",
+    "doc_16213.txt",
+    "doc_16210.txt",
+    "doc_16209.txt",
+    "doc_16211.txt"
+  ]
+}

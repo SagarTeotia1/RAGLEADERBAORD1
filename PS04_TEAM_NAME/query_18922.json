@@ -1,0 +1,10 @@
+{
+  "query": "What event in May 1989 involved over a million people marching in Beijing?",
+  "response": [
+    "doc_10976.txt",
+    "doc_10975.txt",
+    "doc_10972.txt",
+    "doc_10977.txt",
+    "doc_10982.txt"
+  ]
+}

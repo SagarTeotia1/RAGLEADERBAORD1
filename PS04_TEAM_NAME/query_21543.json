@@ -1,0 +1,10 @@
+{
+  "query": "What country did the original version of the game, Stern-Halma, originate from?",
+  "response": [
+    "doc_12423.txt",
+    "doc_12427.txt",
+    "doc_12424.txt",
+    "doc_12429.txt",
+    "doc_12428.txt"
+  ]
+}

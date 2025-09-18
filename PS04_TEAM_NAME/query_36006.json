@@ -1,0 +1,10 @@
+{
+  "query": "Which committee was initially assigned the responsibility for examining the proposal for a Council framework decision on combating racism and xenophobia?",
+  "response": [
+    "doc_21001.txt",
+    "doc_21000.txt",
+    "doc_9029.txt",
+    "doc_2409.txt",
+    "doc_14900.txt"
+  ]
+}

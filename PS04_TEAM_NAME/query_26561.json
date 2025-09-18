@@ -1,0 +1,10 @@
+{
+  "query": "What is Audra McDonald’s professional background, as described in the Vulture article?",
+  "response": [
+    "doc_15442.txt",
+    "doc_15008.txt",
+    "doc_8994.txt",
+    "doc_15241.txt",
+    "doc_22628.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific examples of emergency decisions highlight a failure in the European Union’s current fishery resource management measures?",
+  "response": [
+    "doc_20099.txt",
+    "doc_12111.txt",
+    "doc_20098.txt",
+    "doc_20101.txt",
+    "doc_12095.txt"
+  ]
+}

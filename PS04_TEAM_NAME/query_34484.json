@@ -1,0 +1,10 @@
+{
+  "query": "Which Pearl Jam album produced the singles “Alive,” “Even Flow,” and “Jeremy”?",
+  "response": [
+    "doc_20042.txt",
+    "doc_20047.txt",
+    "doc_20043.txt",
+    "doc_20044.txt",
+    "doc_20041.txt"
+  ]
+}

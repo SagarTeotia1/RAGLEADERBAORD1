@@ -1,0 +1,10 @@
+{
+  "query": "What action did Rebekah take regarding the servant’s request for water?",
+  "response": [
+    "doc_8107.txt",
+    "doc_8096.txt",
+    "doc_8091.txt",
+    "doc_8093.txt",
+    "doc_8099.txt"
+  ]
+}

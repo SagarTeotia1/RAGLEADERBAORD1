@@ -1,0 +1,10 @@
+{
+  "query": "What unusual behavior did drivers exhibit while driving in Italy, as described in the article about driving in Italy?",
+  "response": [
+    "doc_19816.txt",
+    "doc_15100.txt",
+    "doc_18313.txt",
+    "doc_366.txt",
+    "doc_20245.txt"
+  ]
+}

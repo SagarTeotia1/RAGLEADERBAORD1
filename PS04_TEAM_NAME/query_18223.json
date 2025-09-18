@@ -1,0 +1,10 @@
+{
+  "query": "For which sport does Rick Allen provide play-by-play commentary on an interim basis?",
+  "response": [
+    "doc_10554.txt",
+    "doc_5573.txt",
+    "doc_24248.txt",
+    "doc_5579.txt",
+    "doc_18567.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What evidence did Marcus find regarding tampering by Umbrella Corporation?",
+  "response": [
+    "doc_4834.txt",
+    "doc_10606.txt",
+    "doc_7241.txt",
+    "doc_15108.txt",
+    "doc_4726.txt"
+  ]
+}

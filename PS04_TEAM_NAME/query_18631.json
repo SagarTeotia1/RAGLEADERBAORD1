@@ -1,0 +1,10 @@
+{
+  "query": "What type of field is “Comparative Cognition” associated with, based on the provided text?",
+  "response": [
+    "doc_10824.txt",
+    "doc_10826.txt",
+    "doc_10825.txt",
+    "doc_10657.txt",
+    "doc_10664.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the address of the Nob Hill Hotel?",
+  "response": [
+    "doc_17818.txt",
+    "doc_17809.txt",
+    "doc_17816.txt",
+    "doc_17806.txt",
+    "doc_17805.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of Gian Carlo Menotti’s popular Christmas opera?",
+  "response": [
+    "doc_10455.txt",
+    "doc_10459.txt",
+    "doc_10469.txt",
+    "doc_10464.txt",
+    "doc_10454.txt"
+  ]
+}

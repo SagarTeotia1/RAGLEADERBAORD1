@@ -1,0 +1,10 @@
+{
+  "query": "What role did Andrea McArdle originate on Broadway?",
+  "response": [
+    "doc_17920.txt",
+    "doc_17924.txt",
+    "doc_22311.txt",
+    "doc_17923.txt",
+    "doc_17109.txt"
+  ]
+}

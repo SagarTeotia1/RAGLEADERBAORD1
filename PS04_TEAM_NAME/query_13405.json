@@ -1,0 +1,10 @@
+{
+  "query": "Which Commission member made a statement regarding the Northern Dimension?",
+  "response": [
+    "doc_1256.txt",
+    "doc_20519.txt",
+    "doc_4904.txt",
+    "doc_19259.txt",
+    "doc_10858.txt"
+  ]
+}

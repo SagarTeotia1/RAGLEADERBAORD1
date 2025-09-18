@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a classic New England lobster roll?",
+  "response": [
+    "doc_14350.txt",
+    "doc_14349.txt",
+    "doc_14348.txt",
+    "doc_14354.txt",
+    "doc_14353.txt"
+  ]
+}

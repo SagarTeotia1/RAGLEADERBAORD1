@@ -1,0 +1,10 @@
+{
+  "query": "What was the estimated population of Shenzhou City in 2016?",
+  "response": [
+    "doc_39.txt",
+    "doc_38.txt",
+    "doc_67.txt",
+    "doc_65.txt",
+    "doc_66.txt"
+  ]
+}

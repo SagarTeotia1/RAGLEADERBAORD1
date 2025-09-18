@@ -1,0 +1,10 @@
+{
+  "query": "What was a common occurrence on the Place de Grve?",
+  "response": [
+    "doc_5851.txt",
+    "doc_5854.txt",
+    "doc_5462.txt",
+    "doc_5460.txt",
+    "doc_5861.txt"
+  ]
+}

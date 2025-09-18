@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary element within the internal policies (heading 3) of the PDB 2006?",
+  "response": [
+    "doc_13188.txt",
+    "doc_17624.txt",
+    "doc_17538.txt",
+    "doc_17517.txt",
+    "doc_17550.txt"
+  ]
+}

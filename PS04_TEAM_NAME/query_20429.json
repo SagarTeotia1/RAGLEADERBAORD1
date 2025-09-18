@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was Dali’s alter ego called in his work?",
+  "response": [
+    "doc_11782.txt",
+    "doc_11786.txt",
+    "doc_11784.txt",
+    "doc_11783.txt",
+    "doc_11788.txt"
+  ]
+}

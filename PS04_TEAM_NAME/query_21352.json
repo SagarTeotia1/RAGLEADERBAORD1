@@ -1,0 +1,10 @@
+{
+  "query": "What is the proposed timeline for the committee’s position on the CAP reform to be adopted by Parliament?",
+  "response": [
+    "doc_12316.txt",
+    "doc_9784.txt",
+    "doc_17363.txt",
+    "doc_10803.txt",
+    "doc_4864.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who is Nokomis, and what is her relationship to the dwelling located by the lake?",
+  "response": [
+    "doc_22493.txt",
+    "doc_22497.txt",
+    "doc_22496.txt",
+    "doc_22492.txt",
+    "doc_22494.txt"
+  ]
+}

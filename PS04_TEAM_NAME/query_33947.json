@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the victory of the Jews over Antiochus occur?",
+  "response": [
+    "doc_19763.txt",
+    "doc_19757.txt",
+    "doc_19762.txt",
+    "doc_19766.txt",
+    "doc_19758.txt"
+  ]
+}

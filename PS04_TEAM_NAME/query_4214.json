@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is Sun Myung Moon’s role within the organization?",
+  "response": [
+    "doc_2461.txt",
+    "doc_2463.txt",
+    "doc_2470.txt",
+    "doc_2462.txt",
+    "doc_2469.txt"
+  ]
+}

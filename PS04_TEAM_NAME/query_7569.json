@@ -1,0 +1,10 @@
+{
+  "query": "Is the island of Redonda inhabited, and if not, what is it now?",
+  "response": [
+    "doc_4424.txt",
+    "doc_4418.txt",
+    "doc_4423.txt",
+    "doc_4422.txt",
+    "doc_4413.txt"
+  ]
+}

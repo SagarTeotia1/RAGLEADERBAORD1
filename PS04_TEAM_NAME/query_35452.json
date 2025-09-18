@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how large is Afghanistan in terms of square kilometers?",
+  "response": [
+    "doc_20653.txt",
+    "doc_20658.txt",
+    "doc_20654.txt",
+    "doc_20652.txt",
+    "doc_20656.txt"
+  ]
+}

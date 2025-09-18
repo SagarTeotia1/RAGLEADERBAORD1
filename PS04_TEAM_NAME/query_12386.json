@@ -1,0 +1,10 @@
+{
+  "query": "Approximately when did the Franks become masters of Paris?",
+  "response": [
+    "doc_7207.txt",
+    "doc_7216.txt",
+    "doc_10151.txt",
+    "doc_10147.txt",
+    "doc_7210.txt"
+  ]
+}

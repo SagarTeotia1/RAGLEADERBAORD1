@@ -1,0 +1,10 @@
+{
+  "query": "What action did the European Parliament call for the Indian authorities to take in relation to religious communities following the Mumbai attacks?",
+  "response": [
+    "doc_4550.txt",
+    "doc_22326.txt",
+    "doc_1018.txt",
+    "doc_22583.txt",
+    "doc_21170.txt"
+  ]
+}

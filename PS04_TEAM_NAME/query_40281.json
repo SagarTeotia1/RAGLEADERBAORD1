@@ -1,0 +1,10 @@
+{
+  "query": "In the film *Grande Dame Guignol Cinema*, who plays Margaret Elliot?",
+  "response": [
+    "doc_23565.txt",
+    "doc_18824.txt",
+    "doc_18826.txt",
+    "doc_18829.txt",
+    "doc_18827.txt"
+  ]
+}

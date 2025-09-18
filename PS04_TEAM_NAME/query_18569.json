@@ -1,0 +1,10 @@
+{
+  "query": "Who was an eight-year US president during the conflict against Nazi forces?",
+  "response": [
+    "doc_12523.txt",
+    "doc_10775.txt",
+    "doc_12519.txt",
+    "doc_12522.txt",
+    "doc_12535.txt"
+  ]
+}

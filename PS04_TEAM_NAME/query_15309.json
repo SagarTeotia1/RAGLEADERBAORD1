@@ -1,0 +1,10 @@
+{
+  "query": "What river is prominently featured in the description of El Paso?",
+  "response": [
+    "doc_20375.txt",
+    "doc_20372.txt",
+    "doc_8872.txt",
+    "doc_20376.txt",
+    "doc_11584.txt"
+  ]
+}

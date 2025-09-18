@@ -1,0 +1,10 @@
+{
+  "query": "Which genre is associated with the film *It Happened One Night*?",
+  "response": [
+    "doc_21394.txt",
+    "doc_21389.txt",
+    "doc_21395.txt",
+    "doc_21387.txt",
+    "doc_21386.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many US and Filipino troops were stationed on Corregidor Island before its fall?",
+  "response": [
+    "doc_11632.txt",
+    "doc_11638.txt",
+    "doc_11636.txt",
+    "doc_11630.txt",
+    "doc_11641.txt"
+  ]
+}

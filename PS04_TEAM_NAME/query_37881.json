@@ -1,0 +1,10 @@
+{
+  "query": "How are rentals for Parliament’s buildings calculated, as described in the passage?",
+  "response": [
+    "doc_22213.txt",
+    "doc_22212.txt",
+    "doc_22217.txt",
+    "doc_22215.txt",
+    "doc_22218.txt"
+  ]
+}

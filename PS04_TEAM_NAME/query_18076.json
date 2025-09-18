@@ -1,0 +1,10 @@
+{
+  "query": "What opera did Gian Carlo Menotti write that won him a mass audience?",
+  "response": [
+    "doc_10459.txt",
+    "doc_10471.txt",
+    "doc_10457.txt",
+    "doc_10454.txt",
+    "doc_10464.txt"
+  ]
+}

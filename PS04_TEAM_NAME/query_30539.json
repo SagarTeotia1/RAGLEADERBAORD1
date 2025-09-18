@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the novel that Defoe wrote when he was fifty-nine years old?",
+  "response": [
+    "doc_17762.txt",
+    "doc_17757.txt",
+    "doc_17759.txt",
+    "doc_17767.txt",
+    "doc_17763.txt"
+  ]
+}

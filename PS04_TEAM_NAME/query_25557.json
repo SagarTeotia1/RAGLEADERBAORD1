@@ -1,0 +1,10 @@
+{
+  "query": "In what conference did the Kansas State Wildcats compete?",
+  "response": [
+    "doc_24251.txt",
+    "doc_14819.txt",
+    "doc_24240.txt",
+    "doc_24252.txt",
+    "doc_24238.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many times did Gene Tunney defend his heavyweight title after winning it?",
+  "response": [
+    "doc_7230.txt",
+    "doc_7232.txt",
+    "doc_7234.txt",
+    "doc_7220.txt",
+    "doc_7231.txt"
+  ]
+}

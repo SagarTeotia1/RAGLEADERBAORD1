@@ -1,0 +1,10 @@
+{
+  "query": "What did Paul Gray say about Carver’s art?",
+  "response": [
+    "doc_16337.txt",
+    "doc_527.txt",
+    "doc_528.txt",
+    "doc_529.txt",
+    "doc_526.txt"
+  ]
+}

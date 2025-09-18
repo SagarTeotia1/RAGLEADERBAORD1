@@ -1,0 +1,10 @@
+{
+  "query": "What is Managua’s role in Nicaragua?",
+  "response": [
+    "doc_14501.txt",
+    "doc_14503.txt",
+    "doc_14508.txt",
+    "doc_14500.txt",
+    "doc_14502.txt"
+  ]
+}

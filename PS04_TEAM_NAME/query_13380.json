@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was Jeff Smith’s nickname and what was he known for?",
+  "response": [
+    "doc_7822.txt",
+    "doc_7818.txt",
+    "doc_7825.txt",
+    "doc_7817.txt",
+    "doc_7816.txt"
+  ]
+}

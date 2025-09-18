@@ -1,0 +1,10 @@
+{
+  "query": "Besides an entry ban and asset freeze, what other measures has the EU implemented regarding Belarus, as outlined in the passage?",
+  "response": [
+    "doc_4159.txt",
+    "doc_3210.txt",
+    "doc_8089.txt",
+    "doc_2474.txt",
+    "doc_23375.txt"
+  ]
+}

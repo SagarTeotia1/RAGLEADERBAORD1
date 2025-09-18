@@ -1,0 +1,10 @@
+{
+  "query": "What year did Florida State win their first national championship?",
+  "response": [
+    "doc_20074.txt",
+    "doc_24242.txt",
+    "doc_11271.txt",
+    "doc_11258.txt",
+    "doc_11266.txt"
+  ]
+}

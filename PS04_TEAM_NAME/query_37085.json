@@ -1,0 +1,10 @@
+{
+  "query": "What geographical region does Darjeeling primarily belong to, and what notable feature is it known for?",
+  "response": [
+    "doc_21704.txt",
+    "doc_2590.txt",
+    "doc_2592.txt",
+    "doc_15954.txt",
+    "doc_8860.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What mountain is described as towering above Lake Lucerne?",
+  "response": [
+    "doc_13794.txt",
+    "doc_13796.txt",
+    "doc_7348.txt",
+    "doc_13799.txt",
+    "doc_13798.txt"
+  ]
+}

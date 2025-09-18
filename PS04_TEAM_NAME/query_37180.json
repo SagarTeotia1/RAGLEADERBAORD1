@@ -1,0 +1,10 @@
+{
+  "query": "What led to Mr. Schmidt’s promotion?",
+  "response": [
+    "doc_21734.txt",
+    "doc_21736.txt",
+    "doc_21730.txt",
+    "doc_21745.txt",
+    "doc_21733.txt"
+  ]
+}

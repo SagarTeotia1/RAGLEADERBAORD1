@@ -1,0 +1,10 @@
+{
+  "query": "What did the kings of the Vth and IVth dynasty do, according to the passage?",
+  "response": [
+    "doc_1297.txt",
+    "doc_507.txt",
+    "doc_18487.txt",
+    "doc_22400.txt",
+    "doc_22398.txt"
+  ]
+}

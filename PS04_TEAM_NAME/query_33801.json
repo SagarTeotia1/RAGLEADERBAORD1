@@ -1,0 +1,10 @@
+{
+  "query": "What body of water is Sonoma north of?",
+  "response": [
+    "doc_3149.txt",
+    "doc_19678.txt",
+    "doc_16697.txt",
+    "doc_3145.txt",
+    "doc_1647.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what town was Seco Tools’ market leadership established?",
+  "response": [
+    "doc_23484.txt",
+    "doc_1705.txt",
+    "doc_1697.txt",
+    "doc_1707.txt",
+    "doc_6951.txt"
+  ]
+}

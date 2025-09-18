@@ -1,0 +1,10 @@
+{
+  "query": "Approximately when was Sappho born?",
+  "response": [
+    "doc_20483.txt",
+    "doc_20471.txt",
+    "doc_20478.txt",
+    "doc_20469.txt",
+    "doc_20466.txt"
+  ]
+}

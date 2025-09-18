@@ -1,0 +1,10 @@
+{
+  "query": "Who was Francis Hughes?",
+  "response": [
+    "doc_7563.txt",
+    "doc_17275.txt",
+    "doc_17276.txt",
+    "doc_17274.txt",
+    "doc_17273.txt"
+  ]
+}

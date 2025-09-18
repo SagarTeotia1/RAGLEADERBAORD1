@@ -1,0 +1,10 @@
+{
+  "query": "What country is Montserrat a part of, according to the scientific ranking data?",
+  "response": [
+    "doc_3670.txt",
+    "doc_3666.txt",
+    "doc_4414.txt",
+    "doc_3667.txt",
+    "doc_534.txt"
+  ]
+}

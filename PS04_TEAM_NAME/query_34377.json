@@ -1,0 +1,10 @@
+{
+  "query": "Which song, featuring a cover of a Beach Boys song, was released by Jesse Katsopolis in the series *Full House*?",
+  "response": [
+    "doc_20000.txt",
+    "doc_19993.txt",
+    "doc_19990.txt",
+    "doc_19989.txt",
+    "doc_19997.txt"
+  ]
+}

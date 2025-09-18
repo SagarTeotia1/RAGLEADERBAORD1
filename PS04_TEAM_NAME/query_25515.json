@@ -1,0 +1,10 @@
+{
+  "query": "What specific action is the resolution calling for the SPDC to take regarding the National Convention?",
+  "response": [
+    "doc_1854.txt",
+    "doc_9157.txt",
+    "doc_17134.txt",
+    "doc_8385.txt",
+    "doc_16258.txt"
+  ]
+}

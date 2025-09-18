@@ -1,0 +1,10 @@
+{
+  "query": "What ingredients are mentioned in the recipe for Georgian food that are stirred into the pot just before serving?",
+  "response": [
+    "doc_8752.txt",
+    "doc_14997.txt",
+    "doc_15004.txt",
+    "doc_14996.txt",
+    "doc_14998.txt"
+  ]
+}

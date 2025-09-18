@@ -1,0 +1,10 @@
+{
+  "query": "Which television creator is credited with bringing Franz from “Hill Street Blues” to “NYPD Blue”?",
+  "response": [
+    "doc_5598.txt",
+    "doc_5596.txt",
+    "doc_5606.txt",
+    "doc_5605.txt",
+    "doc_5603.txt"
+  ]
+}

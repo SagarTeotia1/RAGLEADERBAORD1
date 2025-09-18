@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Massachusetts’s 14th congressional district eliminated?",
+  "response": [
+    "doc_19325.txt",
+    "doc_5967.txt",
+    "doc_5966.txt",
+    "doc_5968.txt",
+    "doc_5982.txt"
+  ]
+}

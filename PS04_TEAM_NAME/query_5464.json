@@ -1,0 +1,10 @@
+{
+  "query": "What nationality is Mandy Minella, and what sport does she play?",
+  "response": [
+    "doc_8677.txt",
+    "doc_15513.txt",
+    "doc_18567.txt",
+    "doc_4026.txt",
+    "doc_15507.txt"
+  ]
+}

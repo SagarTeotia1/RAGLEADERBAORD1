@@ -1,0 +1,10 @@
+{
+  "query": "Who ordered Snow White to be... ?",
+  "response": [
+    "doc_9557.txt",
+    "doc_9555.txt",
+    "doc_10880.txt",
+    "doc_6016.txt",
+    "doc_699.txt"
+  ]
+}

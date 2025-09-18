@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is a notable program in Saudi Arabia related to university students?",
+  "response": [
+    "doc_15732.txt",
+    "doc_15724.txt",
+    "doc_15731.txt",
+    "doc_15733.txt",
+    "doc_15722.txt"
+  ]
+}

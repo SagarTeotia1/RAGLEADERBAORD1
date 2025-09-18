@@ -1,0 +1,10 @@
+{
+  "query": "Which delegations are holding briefings on November 10th at 10:20 in Briefing Room LOW N-1/201?",
+  "response": [
+    "doc_8032.txt",
+    "doc_15248.txt",
+    "doc_8029.txt",
+    "doc_20518.txt",
+    "doc_8031.txt"
+  ]
+}

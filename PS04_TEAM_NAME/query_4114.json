@@ -1,0 +1,10 @@
+{
+  "query": "What band did Jason Bonham initially play with before taking over his father’s role?",
+  "response": [
+    "doc_2389.txt",
+    "doc_2391.txt",
+    "doc_2390.txt",
+    "doc_2402.txt",
+    "doc_2403.txt"
+  ]
+}

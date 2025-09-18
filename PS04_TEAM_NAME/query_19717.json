@@ -1,0 +1,10 @@
+{
+  "query": "Which company initially held the contract for the Chicago to San Francisco section of the air mail route in 1925?",
+  "response": [
+    "doc_11378.txt",
+    "doc_11374.txt",
+    "doc_11373.txt",
+    "doc_11380.txt",
+    "doc_11381.txt"
+  ]
+}

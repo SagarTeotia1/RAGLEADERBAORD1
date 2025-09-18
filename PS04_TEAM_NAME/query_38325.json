@@ -1,0 +1,10 @@
+{
+  "query": "What specific action demonstrates Donald Trump reneging on a business deal?",
+  "response": [
+    "doc_22478.txt",
+    "doc_22477.txt",
+    "doc_22487.txt",
+    "doc_22480.txt",
+    "doc_270.txt"
+  ]
+}

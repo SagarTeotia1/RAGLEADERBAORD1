@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what type of film is *Brokeback Mountain*?",
+  "response": [
+    "doc_16175.txt",
+    "doc_11149.txt",
+    "doc_5327.txt",
+    "doc_11148.txt",
+    "doc_23564.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which organizations does Mehta currently serve on the board of?",
+  "response": [
+    "doc_4791.txt",
+    "doc_4792.txt",
+    "doc_4790.txt",
+    "doc_10473.txt",
+    "doc_11169.txt"
+  ]
+}

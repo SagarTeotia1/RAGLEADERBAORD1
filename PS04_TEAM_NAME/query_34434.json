@@ -1,0 +1,10 @@
+{
+  "query": "What was Thomas Oliphant known for, besides writing lyrics?",
+  "response": [
+    "doc_9470.txt",
+    "doc_18943.txt",
+    "doc_16003.txt",
+    "doc_10110.txt",
+    "doc_20554.txt"
+  ]
+}

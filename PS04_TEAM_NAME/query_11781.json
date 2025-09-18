@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate cost of building the Standard Hotel in Manhattan?",
+  "response": [
+    "doc_576.txt",
+    "doc_571.txt",
+    "doc_563.txt",
+    "doc_573.txt",
+    "doc_570.txt"
+  ]
+}

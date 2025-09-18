@@ -1,0 +1,10 @@
+{
+  "query": "Which band performed at Voodoo Fest in 2013, featuring songs like “Jeremy,” “Daughter,” and “Alive”?",
+  "response": [
+    "doc_20054.txt",
+    "doc_20047.txt",
+    "doc_20050.txt",
+    "doc_20043.txt",
+    "doc_20044.txt"
+  ]
+}

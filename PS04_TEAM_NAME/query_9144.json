@@ -1,0 +1,10 @@
+{
+  "query": "What is the date and time of the Wisconsin Governor’s Conference on Tourism?",
+  "response": [
+    "doc_5269.txt",
+    "doc_12164.txt",
+    "doc_4818.txt",
+    "doc_5268.txt",
+    "doc_18425.txt"
+  ]
+}

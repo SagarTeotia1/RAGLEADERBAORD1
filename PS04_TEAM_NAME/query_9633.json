@@ -1,0 +1,10 @@
+{
+  "query": "According to Billboard Magazine, what was the name of Paul McCartney’s 2002 tour that was named “Tour of the Year”?",
+  "response": [
+    "doc_5568.txt",
+    "doc_5567.txt",
+    "doc_5570.txt",
+    "doc_5569.txt",
+    "doc_908.txt"
+  ]
+}

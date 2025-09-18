@@ -1,0 +1,10 @@
+{
+  "query": "What type of food was offered as an alternative to “crab claws and Key lime pie” in Miami?",
+  "response": [
+    "doc_14362.txt",
+    "doc_14351.txt",
+    "doc_10439.txt",
+    "doc_14363.txt",
+    "doc_15454.txt"
+  ]
+}

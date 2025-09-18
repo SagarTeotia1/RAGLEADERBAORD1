@@ -1,0 +1,10 @@
+{
+  "query": "Which three governments submitted an initiative to secure a Framework Decision regarding freezing property orders?",
+  "response": [
+    "doc_19831.txt",
+    "doc_19825.txt",
+    "doc_19822.txt",
+    "doc_19821.txt",
+    "doc_19830.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many discs are included in the “Nirvana 4 Disc Collection” available on eBay?",
+  "response": [
+    "doc_19007.txt",
+    "doc_19008.txt",
+    "doc_19009.txt",
+    "doc_19006.txt",
+    "doc_19005.txt"
+  ]
+}

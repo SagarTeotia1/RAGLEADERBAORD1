@@ -1,0 +1,10 @@
+{
+  "query": "According to the Vox article, what are the potential consequences for race walkers in an Olympic event?",
+  "response": [
+    "doc_12890.txt",
+    "doc_15511.txt",
+    "doc_13777.txt",
+    "doc_15520.txt",
+    "doc_13768.txt"
+  ]
+}

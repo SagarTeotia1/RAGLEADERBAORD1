@@ -1,0 +1,10 @@
+{
+  "query": "What is the location of the Betty Ford Center?",
+  "response": [
+    "doc_435.txt",
+    "doc_438.txt",
+    "doc_444.txt",
+    "doc_433.txt",
+    "doc_446.txt"
+  ]
+}

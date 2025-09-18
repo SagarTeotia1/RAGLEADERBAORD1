@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked articles, what category are names like “Adolf” generally classified?",
+  "response": [
+    "doc_8297.txt",
+    "doc_12391.txt",
+    "doc_12390.txt",
+    "doc_2642.txt",
+    "doc_11835.txt"
+  ]
+}

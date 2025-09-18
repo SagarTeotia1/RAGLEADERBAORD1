@@ -1,0 +1,10 @@
+{
+  "query": "What is the etymology (origin of the word) of the term \"cryptography,\" as described in the Citizendium article?",
+  "response": [
+    "doc_18796.txt",
+    "doc_18793.txt",
+    "doc_18795.txt",
+    "doc_18791.txt",
+    "doc_18810.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what was the original slogan of the Communist League replaced with?",
+  "response": [
+    "doc_124.txt",
+    "doc_115.txt",
+    "doc_111.txt",
+    "doc_110.txt",
+    "doc_109.txt"
+  ]
+}

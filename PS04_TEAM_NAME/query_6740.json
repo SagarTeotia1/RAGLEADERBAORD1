@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the sequel, *Son of Rosemary*, published?",
+  "response": [
+    "doc_3868.txt",
+    "doc_3862.txt",
+    "doc_3863.txt",
+    "doc_3866.txt",
+    "doc_3867.txt"
+  ]
+}

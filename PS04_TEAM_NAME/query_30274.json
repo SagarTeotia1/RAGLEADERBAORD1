@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what two methods were used to calculate the Commission’s request for increases in the PDB 2006?",
+  "response": [
+    "doc_17598.txt",
+    "doc_17550.txt",
+    "doc_17565.txt",
+    "doc_17551.txt",
+    "doc_17578.txt"
+  ]
+}

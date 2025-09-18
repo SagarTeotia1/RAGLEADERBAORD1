@@ -1,0 +1,10 @@
+{
+  "query": "What is the first line of Beck's song \"Loser\"?",
+  "response": [
+    "doc_20146.txt",
+    "doc_20145.txt",
+    "doc_20144.txt",
+    "doc_20150.txt",
+    "doc_20148.txt"
+  ]
+}

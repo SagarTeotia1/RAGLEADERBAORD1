@@ -1,0 +1,10 @@
+{
+  "query": "What year did Peter MacKinnon’s article appear?",
+  "response": [
+    "doc_4044.txt",
+    "doc_19201.txt",
+    "doc_3695.txt",
+    "doc_21257.txt",
+    "doc_21255.txt"
+  ]
+}

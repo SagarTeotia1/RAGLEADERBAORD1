@@ -1,0 +1,10 @@
+{
+  "query": "Who did Paul Wellstone assist after winning his first campaign?",
+  "response": [
+    "doc_16615.txt",
+    "doc_16623.txt",
+    "doc_16612.txt",
+    "doc_16610.txt",
+    "doc_16627.txt"
+  ]
+}

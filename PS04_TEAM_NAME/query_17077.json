@@ -1,0 +1,10 @@
+{
+  "query": "What two professions is Brenda Velez known for?",
+  "response": [
+    "doc_7513.txt",
+    "doc_16669.txt",
+    "doc_8987.txt",
+    "doc_8988.txt",
+    "doc_4715.txt"
+  ]
+}

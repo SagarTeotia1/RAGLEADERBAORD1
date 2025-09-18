@@ -1,0 +1,10 @@
+{
+  "query": "Which court confirmed the election of President Idriss Deby?",
+  "response": [
+    "doc_8725.txt",
+    "doc_5346.txt",
+    "doc_22129.txt",
+    "doc_5345.txt",
+    "doc_9574.txt"
+  ]
+}

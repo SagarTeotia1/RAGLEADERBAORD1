@@ -1,0 +1,10 @@
+{
+  "query": "What caused destruction across a large area following Hurricane Katrina?",
+  "response": [
+    "doc_19080.txt",
+    "doc_19075.txt",
+    "doc_19089.txt",
+    "doc_19083.txt",
+    "doc_19078.txt"
+  ]
+}

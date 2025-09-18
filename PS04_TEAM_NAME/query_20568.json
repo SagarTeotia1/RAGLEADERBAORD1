@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what event was described as “like Black Swan,” but in real life?",
+  "response": [
+    "doc_11859.txt",
+    "doc_11860.txt",
+    "doc_11863.txt",
+    "doc_11861.txt",
+    "doc_11867.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific dates were statements made by the Vice-President of the Commission/EU High Representative regarding Bahrain?",
+  "response": [
+    "doc_2233.txt",
+    "doc_9926.txt",
+    "doc_9927.txt",
+    "doc_6488.txt",
+    "doc_6487.txt"
+  ]
+}

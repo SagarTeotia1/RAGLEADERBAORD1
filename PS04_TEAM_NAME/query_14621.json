@@ -1,0 +1,10 @@
+{
+  "query": "What is the relationship between Batman and Sir Robin of Locksley?",
+  "response": [
+    "doc_8452.txt",
+    "doc_8453.txt",
+    "doc_8456.txt",
+    "doc_8455.txt",
+    "doc_8458.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the Department of Transportation’s “Beyond Traffic” framework, what factors contributed to the decline of car usage in the United States?",
+  "response": [
+    "doc_16108.txt",
+    "doc_16109.txt",
+    "doc_366.txt",
+    "doc_16115.txt",
+    "doc_16107.txt"
+  ]
+}

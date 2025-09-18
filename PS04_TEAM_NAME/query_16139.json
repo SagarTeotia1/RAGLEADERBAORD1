@@ -1,0 +1,10 @@
+{
+  "query": "What geological formation is the Painted Desert primarily composed of?",
+  "response": [
+    "doc_9325.txt",
+    "doc_9331.txt",
+    "doc_9326.txt",
+    "doc_9333.txt",
+    "doc_9336.txt"
+  ]
+}

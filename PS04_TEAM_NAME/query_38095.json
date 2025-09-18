@@ -1,0 +1,10 @@
+{
+  "query": "How many seasons has *Archer* been renewed for?",
+  "response": [
+    "doc_12928.txt",
+    "doc_4470.txt",
+    "doc_15401.txt",
+    "doc_16901.txt",
+    "doc_7194.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was Rihanna’s album “Loud” released?",
+  "response": [
+    "doc_18601.txt",
+    "doc_15613.txt",
+    "doc_18602.txt",
+    "doc_18603.txt",
+    "doc_15009.txt"
+  ]
+}

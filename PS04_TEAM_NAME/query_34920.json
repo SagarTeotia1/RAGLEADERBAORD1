@@ -1,0 +1,10 @@
+{
+  "query": "Through which states does US 50 pass?",
+  "response": [
+    "doc_20376.txt",
+    "doc_18142.txt",
+    "doc_21635.txt",
+    "doc_18131.txt",
+    "doc_18133.txt"
+  ]
+}

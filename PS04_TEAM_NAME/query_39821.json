@@ -1,0 +1,10 @@
+{
+  "query": "Approximately what percentage of Woodstock attendees were still married at the time of the survey?",
+  "response": [
+    "doc_23296.txt",
+    "doc_12020.txt",
+    "doc_9801.txt",
+    "doc_13617.txt",
+    "doc_12019.txt"
+  ]
+}

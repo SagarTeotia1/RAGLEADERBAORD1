@@ -1,0 +1,10 @@
+{
+  "query": "For what film is Johnny Depp credited as \"Himself\"?",
+  "response": [
+    "doc_2191.txt",
+    "doc_2195.txt",
+    "doc_2197.txt",
+    "doc_2196.txt",
+    "doc_2192.txt"
+  ]
+}

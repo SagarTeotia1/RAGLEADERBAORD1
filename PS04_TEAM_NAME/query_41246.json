@@ -1,0 +1,10 @@
+{
+  "query": "Which American figure skating coach is best known for his work with Todd Eldredge?",
+  "response": [
+    "doc_24159.txt",
+    "doc_11352.txt",
+    "doc_11351.txt",
+    "doc_11350.txt",
+    "doc_11342.txt"
+  ]
+}

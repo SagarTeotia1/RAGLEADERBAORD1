@@ -1,0 +1,10 @@
+{
+  "query": "What was the final score of the United States’ game against the Soviet Union in the 1980 Winter Olympics?",
+  "response": [
+    "doc_11351.txt",
+    "doc_11342.txt",
+    "doc_11347.txt",
+    "doc_11344.txt",
+    "doc_11358.txt"
+  ]
+}

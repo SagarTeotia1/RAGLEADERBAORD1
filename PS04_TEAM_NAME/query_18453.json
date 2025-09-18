@@ -1,0 +1,10 @@
+{
+  "query": "What position will Councilwoman Ana Maria Rodriguez hold next year?",
+  "response": [
+    "doc_10700.txt",
+    "doc_8780.txt",
+    "doc_5981.txt",
+    "doc_8775.txt",
+    "doc_8776.txt"
+  ]
+}

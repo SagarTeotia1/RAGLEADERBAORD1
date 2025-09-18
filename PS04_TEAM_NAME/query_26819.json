@@ -1,0 +1,10 @@
+{
+  "query": "What year did the 1995 Nebraska Cornhuskers win the national championship?",
+  "response": [
+    "doc_15565.txt",
+    "doc_24250.txt",
+    "doc_24243.txt",
+    "doc_24252.txt",
+    "doc_24234.txt"
+  ]
+}

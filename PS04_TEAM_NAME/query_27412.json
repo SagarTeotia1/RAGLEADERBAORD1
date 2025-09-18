@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Helsinki Final Act signed?",
+  "response": [
+    "doc_15932.txt",
+    "doc_15944.txt",
+    "doc_15936.txt",
+    "doc_15930.txt",
+    "doc_15942.txt"
+  ]
+}

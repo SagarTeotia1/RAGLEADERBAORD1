@@ -1,0 +1,10 @@
+{
+  "query": "What television network aired “Boy Meets World” and for what duration?",
+  "response": [
+    "doc_12928.txt",
+    "doc_3738.txt",
+    "doc_18635.txt",
+    "doc_19594.txt",
+    "doc_9386.txt"
+  ]
+}

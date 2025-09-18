@@ -1,0 +1,10 @@
+{
+  "query": "What was the initial purpose of the “Jane Arden” comic strip?",
+  "response": [
+    "doc_12270.txt",
+    "doc_2325.txt",
+    "doc_2332.txt",
+    "doc_22854.txt",
+    "doc_2327.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the draft Scenihr opinion, what is the potential risk to MP3 player users who listen at high volume for extended periods?",
+  "response": [
+    "doc_15311.txt",
+    "doc_18888.txt",
+    "doc_18891.txt",
+    "doc_18893.txt",
+    "doc_8706.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did Walt Disney create the first Mickey Mouse cartoon, “Plane Crazy”?",
+  "response": [
+    "doc_17196.txt",
+    "doc_17193.txt",
+    "doc_17206.txt",
+    "doc_17195.txt",
+    "doc_17199.txt"
+  ]
+}

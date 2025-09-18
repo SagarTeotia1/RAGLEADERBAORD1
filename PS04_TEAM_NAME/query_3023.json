@@ -1,0 +1,10 @@
+{
+  "query": "What is the relationship between Tristan and King Arthur?",
+  "response": [
+    "doc_1837.txt",
+    "doc_1838.txt",
+    "doc_1843.txt",
+    "doc_1847.txt",
+    "doc_1846.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the preferred method of travel within the kingdom of Saudi Arabia?",
+  "response": [
+    "doc_15723.txt",
+    "doc_15724.txt",
+    "doc_15725.txt",
+    "doc_15732.txt",
+    "doc_15731.txt"
+  ]
+}

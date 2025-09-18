@@ -1,0 +1,10 @@
+{
+  "query": "Are there any other venomous lizards besides the Gila Monster and Mexican Beaded Lizard?",
+  "response": [
+    "doc_12298.txt",
+    "doc_12296.txt",
+    "doc_12295.txt",
+    "doc_12304.txt",
+    "doc_12309.txt"
+  ]
+}

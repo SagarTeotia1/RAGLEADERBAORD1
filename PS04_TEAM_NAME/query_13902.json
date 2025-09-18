@@ -1,0 +1,10 @@
+{
+  "query": "What military campaign did Highland Patent and John Beardsley participate in during 1776?",
+  "response": [
+    "doc_8083.txt",
+    "doc_4302.txt",
+    "doc_4313.txt",
+    "doc_10409.txt",
+    "doc_4307.txt"
+  ]
+}

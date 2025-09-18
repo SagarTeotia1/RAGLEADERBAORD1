@@ -1,0 +1,10 @@
+{
+  "query": "With what percentage of the vote did Wilson achieve victory?",
+  "response": [
+    "doc_3815.txt",
+    "doc_3813.txt",
+    "doc_1012.txt",
+    "doc_4773.txt",
+    "doc_3814.txt"
+  ]
+}

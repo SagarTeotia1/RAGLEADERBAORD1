@@ -1,0 +1,10 @@
+{
+  "query": "Where did the Sunderland vessel cast off from initially?",
+  "response": [
+    "doc_18157.txt",
+    "doc_14196.txt",
+    "doc_14202.txt",
+    "doc_14201.txt",
+    "doc_9643.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the wrestler who has worked for WWE since 1990?",
+  "response": [
+    "doc_3119.txt",
+    "doc_15017.txt",
+    "doc_14644.txt",
+    "doc_3114.txt",
+    "doc_10550.txt"
+  ]
+}

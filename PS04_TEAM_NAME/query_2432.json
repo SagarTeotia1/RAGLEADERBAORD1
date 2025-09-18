@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what website was presented as an alternative to “.com” for Amnesty International?",
+  "response": [
+    "doc_1430.txt",
+    "doc_1440.txt",
+    "doc_1439.txt",
+    "doc_1433.txt",
+    "doc_1432.txt"
+  ]
+}

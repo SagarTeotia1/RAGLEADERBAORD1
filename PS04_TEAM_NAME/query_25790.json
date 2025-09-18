@@ -1,0 +1,10 @@
+{
+  "query": "What award is associated with Nebula (Science Fiction Writers Association) in the context of novel writing?",
+  "response": [
+    "doc_5774.txt",
+    "doc_5761.txt",
+    "doc_14985.txt",
+    "doc_14983.txt",
+    "doc_5762.txt"
+  ]
+}

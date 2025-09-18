@@ -1,0 +1,10 @@
+{
+  "query": "What type of Camellia varieties are described in the passage?",
+  "response": [
+    "doc_6808.txt",
+    "doc_6813.txt",
+    "doc_6809.txt",
+    "doc_6817.txt",
+    "doc_6812.txt"
+  ]
+}

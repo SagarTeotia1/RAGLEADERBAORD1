@@ -1,0 +1,10 @@
+{
+  "query": "What types of research are requested to be conducted under the Seventh Framework Programme, with the goal of reducing pollutant emissions?",
+  "response": [
+    "doc_18733.txt",
+    "doc_18734.txt",
+    "doc_14406.txt",
+    "doc_181.txt",
+    "doc_12936.txt"
+  ]
+}

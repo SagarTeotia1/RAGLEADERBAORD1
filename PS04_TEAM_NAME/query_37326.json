@@ -1,0 +1,10 @@
+{
+  "query": "What does the phrase \"L'Air du Temps\" mean?",
+  "response": [
+    "doc_21854.txt",
+    "doc_21853.txt",
+    "doc_21855.txt",
+    "doc_12697.txt",
+    "doc_15805.txt"
+  ]
+}

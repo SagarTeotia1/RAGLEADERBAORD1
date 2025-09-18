@@ -1,0 +1,10 @@
+{
+  "query": "What flower did Dumas write about a courtesan who always wore?",
+  "response": [
+    "doc_6808.txt",
+    "doc_6809.txt",
+    "doc_6812.txt",
+    "doc_6817.txt",
+    "doc_6816.txt"
+  ]
+}

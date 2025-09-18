@@ -1,0 +1,10 @@
+{
+  "query": "What type of instrument does Caroline Phillips play?",
+  "response": [
+    "doc_5254.txt",
+    "doc_5253.txt",
+    "doc_16772.txt",
+    "doc_5244.txt",
+    "doc_16778.txt"
+  ]
+}

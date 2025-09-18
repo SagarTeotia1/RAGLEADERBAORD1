@@ -1,0 +1,10 @@
+{
+  "query": "In what county and year was Josiah Gale and Rachel Mead residing?",
+  "response": [
+    "doc_15203.txt",
+    "doc_15201.txt",
+    "doc_15197.txt",
+    "doc_15198.txt",
+    "doc_15206.txt"
+  ]
+}

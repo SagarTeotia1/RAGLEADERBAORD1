@@ -1,0 +1,10 @@
+{
+  "query": "What is the nickname of a district in Denver, Colorado?",
+  "response": [
+    "doc_8952.txt",
+    "doc_8950.txt",
+    "doc_8954.txt",
+    "doc_8959.txt",
+    "doc_18134.txt"
+  ]
+}

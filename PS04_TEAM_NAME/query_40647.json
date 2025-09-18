@@ -1,0 +1,10 @@
+{
+  "query": "What is “Kegel” in the context of the game described?",
+  "response": [
+    "doc_23784.txt",
+    "doc_23786.txt",
+    "doc_23785.txt",
+    "doc_7583.txt",
+    "doc_7592.txt"
+  ]
+}

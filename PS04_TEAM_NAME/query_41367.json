@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Nebraska win the NIT Championship?",
+  "response": [
+    "doc_24252.txt",
+    "doc_24232.txt",
+    "doc_24234.txt",
+    "doc_24233.txt",
+    "doc_24250.txt"
+  ]
+}

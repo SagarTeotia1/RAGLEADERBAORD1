@@ -1,0 +1,10 @@
+{
+  "query": "In the film *Pretty Woman*, what was Julia Roberts’ profession?",
+  "response": [
+    "doc_22845.txt",
+    "doc_22840.txt",
+    "doc_22855.txt",
+    "doc_22839.txt",
+    "doc_22844.txt"
+  ]
+}

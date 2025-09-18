@@ -1,0 +1,10 @@
+{
+  "query": "Who wrote the music for *Into the Woods*?",
+  "response": [
+    "doc_22309.txt",
+    "doc_22322.txt",
+    "doc_22311.txt",
+    "doc_22308.txt",
+    "doc_22310.txt"
+  ]
+}

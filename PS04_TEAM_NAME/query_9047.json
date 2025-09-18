@@ -1,0 +1,10 @@
+{
+  "query": "Besides Ben Stiller and Chris Rock, who else appeared in the episode “Out Where the Buses Don’t Run”?",
+  "response": [
+    "doc_9274.txt",
+    "doc_5205.txt",
+    "doc_5206.txt",
+    "doc_5216.txt",
+    "doc_5209.txt"
+  ]
+}

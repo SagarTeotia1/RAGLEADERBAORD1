@@ -1,0 +1,10 @@
+{
+  "query": "What is one potential tariff related to the Trans-Pacific Partnership (TPP)?",
+  "response": [
+    "doc_8716.txt",
+    "doc_7774.txt",
+    "doc_15036.txt",
+    "doc_12882.txt",
+    "doc_20692.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific tool has the Commission developed to monitor road safety policies and provide information to citizens?",
+  "response": [
+    "doc_18313.txt",
+    "doc_21791.txt",
+    "doc_22240.txt",
+    "doc_21802.txt",
+    "doc_3921.txt"
+  ]
+}

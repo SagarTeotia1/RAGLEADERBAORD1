@@ -1,0 +1,10 @@
+{
+  "query": "What is the maximum value of a single EIB loan that an SME can receive?",
+  "response": [
+    "doc_1620.txt",
+    "doc_21492.txt",
+    "doc_17606.txt",
+    "doc_19535.txt",
+    "doc_17256.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what video game did Living Colour perform the song, and for which wrestler’s entrance?",
+  "response": [
+    "doc_12259.txt",
+    "doc_12258.txt",
+    "doc_2850.txt",
+    "doc_10865.txt",
+    "doc_13010.txt"
+  ]
+}

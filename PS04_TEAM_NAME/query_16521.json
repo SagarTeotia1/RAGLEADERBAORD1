@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the book written by John Berendt?",
+  "response": [
+    "doc_9598.txt",
+    "doc_9600.txt",
+    "doc_9606.txt",
+    "doc_9601.txt",
+    "doc_9599.txt"
+  ]
+}

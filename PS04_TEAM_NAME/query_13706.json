@@ -1,0 +1,10 @@
+{
+  "query": "What was Lee Strasberg’s role at the Actors Studio from 1948 until his death?",
+  "response": [
+    "doc_7987.txt",
+    "doc_7986.txt",
+    "doc_7985.txt",
+    "doc_7988.txt",
+    "doc_7991.txt"
+  ]
+}

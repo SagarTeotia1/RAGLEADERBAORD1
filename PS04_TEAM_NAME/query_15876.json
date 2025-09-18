@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the novel by Victor Hugo that features Quasimodo?",
+  "response": [
+    "doc_9190.txt",
+    "doc_9194.txt",
+    "doc_9193.txt",
+    "doc_9191.txt",
+    "doc_9192.txt"
+  ]
+}

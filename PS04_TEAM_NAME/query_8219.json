@@ -1,0 +1,10 @@
+{
+  "query": "Where was the earthquake that struck Nepal on April 25, 2015, centered?",
+  "response": [
+    "doc_23791.txt",
+    "doc_15957.txt",
+    "doc_2590.txt",
+    "doc_15952.txt",
+    "doc_15953.txt"
+  ]
+}

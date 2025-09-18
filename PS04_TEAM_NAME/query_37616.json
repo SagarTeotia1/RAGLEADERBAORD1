@@ -1,0 +1,10 @@
+{
+  "query": "What happened to George Foreman after he lost his title to Muhammad Ali?",
+  "response": [
+    "doc_22046.txt",
+    "doc_22045.txt",
+    "doc_22047.txt",
+    "doc_22052.txt",
+    "doc_7234.txt"
+  ]
+}

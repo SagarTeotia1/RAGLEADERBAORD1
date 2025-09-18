@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what was the band’s reasoning for not heavily promoting *Incesticide*?",
+  "response": [
+    "doc_19006.txt",
+    "doc_19008.txt",
+    "doc_19009.txt",
+    "doc_19005.txt",
+    "doc_19007.txt"
+  ]
+}

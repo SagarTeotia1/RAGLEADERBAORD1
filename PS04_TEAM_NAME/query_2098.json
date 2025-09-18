@@ -1,0 +1,10 @@
+{
+  "query": "What was Samuel’s role in the selection of Saul as king?",
+  "response": [
+    "doc_1247.txt",
+    "doc_1243.txt",
+    "doc_1246.txt",
+    "doc_1253.txt",
+    "doc_1240.txt"
+  ]
+}

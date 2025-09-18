@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was Mr. Hamer’s initial belief about his own name?",
+  "response": [
+    "doc_11825.txt",
+    "doc_521.txt",
+    "doc_528.txt",
+    "doc_14080.txt",
+    "doc_526.txt"
+  ]
+}

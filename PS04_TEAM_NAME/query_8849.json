@@ -1,0 +1,10 @@
+{
+  "query": "The text references a failed expedition to South America in search of El Dorado.",
+  "response": [
+    "doc_5100.txt",
+    "doc_5101.txt",
+    "doc_5099.txt",
+    "doc_5113.txt",
+    "doc_5104.txt"
+  ]
+}

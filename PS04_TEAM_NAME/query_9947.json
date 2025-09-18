@@ -1,0 +1,10 @@
+{
+  "query": "What category of award did the film “Goldthwait’s films” win at the Provincetown International Film Festival?",
+  "response": [
+    "doc_5773.txt",
+    "doc_1488.txt",
+    "doc_1486.txt",
+    "doc_22105.txt",
+    "doc_7557.txt"
+  ]
+}

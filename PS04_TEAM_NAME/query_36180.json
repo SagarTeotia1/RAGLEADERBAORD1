@@ -1,0 +1,10 @@
+{
+  "query": "What was Robert Ballard’s role before he became a deep-sea explorer?",
+  "response": [
+    "doc_21107.txt",
+    "doc_21094.txt",
+    "doc_21095.txt",
+    "doc_21100.txt",
+    "doc_21108.txt"
+  ]
+}

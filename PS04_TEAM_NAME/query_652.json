@@ -1,0 +1,10 @@
+{
+  "query": "What type of creature is traditionally associated with Loch Ness in Scottish folklore?",
+  "response": [
+    "doc_370.txt",
+    "doc_373.txt",
+    "doc_377.txt",
+    "doc_374.txt",
+    "doc_385.txt"
+  ]
+}

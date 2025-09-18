@@ -1,0 +1,10 @@
+{
+  "query": "What was Bonnie Guitar best known for?",
+  "response": [
+    "doc_15740.txt",
+    "doc_22243.txt",
+    "doc_3475.txt",
+    "doc_916.txt",
+    "doc_15739.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which disco song is mentioned alongside “I Will Survive”?",
+  "response": [
+    "doc_905.txt",
+    "doc_901.txt",
+    "doc_900.txt",
+    "doc_903.txt",
+    "doc_899.txt"
+  ]
+}

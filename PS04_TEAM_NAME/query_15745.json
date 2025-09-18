@@ -1,0 +1,10 @@
+{
+  "query": "According to some historical sources, what was the reward Herodias received for her daughter’s dance?",
+  "response": [
+    "doc_9131.txt",
+    "doc_9132.txt",
+    "doc_9125.txt",
+    "doc_9126.txt",
+    "doc_9130.txt"
+  ]
+}

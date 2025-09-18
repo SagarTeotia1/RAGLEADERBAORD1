@@ -1,0 +1,10 @@
+{
+  "query": "Who was Confederate General Stonewall Jackson?",
+  "response": [
+    "doc_7052.txt",
+    "doc_7051.txt",
+    "doc_22459.txt",
+    "doc_22454.txt",
+    "doc_202.txt"
+  ]
+}

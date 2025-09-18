@@ -1,0 +1,10 @@
+{
+  "query": "Who played Samantha’s character in “Bewitched”?",
+  "response": [
+    "doc_7071.txt",
+    "doc_7075.txt",
+    "doc_7079.txt",
+    "doc_7073.txt",
+    "doc_7072.txt"
+  ]
+}

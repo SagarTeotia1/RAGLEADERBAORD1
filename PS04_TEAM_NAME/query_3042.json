@@ -1,0 +1,10 @@
+{
+  "query": "What qualities were deemed appropriate in King Arthur’s knights?",
+  "response": [
+    "doc_1838.txt",
+    "doc_1835.txt",
+    "doc_1841.txt",
+    "doc_1837.txt",
+    "doc_1844.txt"
+  ]
+}

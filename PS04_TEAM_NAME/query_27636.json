@@ -1,0 +1,10 @@
+{
+  "query": "How many militiamen did a son of a Revolutionary War hero command as a general?",
+  "response": [
+    "doc_10420.txt",
+    "doc_4308.txt",
+    "doc_4310.txt",
+    "doc_10409.txt",
+    "doc_10412.txt"
+  ]
+}

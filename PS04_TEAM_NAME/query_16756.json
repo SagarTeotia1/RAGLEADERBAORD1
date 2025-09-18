@@ -1,0 +1,10 @@
+{
+  "query": "What film inspired the Hollywood remake of “The Woman in Red”?",
+  "response": [
+    "doc_9707.txt",
+    "doc_9711.txt",
+    "doc_9706.txt",
+    "doc_9708.txt",
+    "doc_9705.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How old was James Stephenson on his Oscar win?",
+  "response": [
+    "doc_19572.txt",
+    "doc_4918.txt",
+    "doc_18828.txt",
+    "doc_14342.txt",
+    "doc_19573.txt"
+  ]
+}

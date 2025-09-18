@@ -1,0 +1,10 @@
+{
+  "query": "Which hospital is described as a member of Ascension Health?",
+  "response": [
+    "doc_21166.txt",
+    "doc_15624.txt",
+    "doc_21165.txt",
+    "doc_21161.txt",
+    "doc_21163.txt"
+  ]
+}

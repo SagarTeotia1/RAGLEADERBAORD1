@@ -1,0 +1,10 @@
+{
+  "query": "What was the Commission’s proposal outlined in the communication COM(2006)319 final?",
+  "response": [
+    "doc_24096.txt",
+    "doc_9874.txt",
+    "doc_14226.txt",
+    "doc_2635.txt",
+    "doc_14624.txt"
+  ]
+}

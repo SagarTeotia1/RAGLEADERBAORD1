@@ -1,0 +1,10 @@
+{
+  "query": "How many studio albums has Usher released?",
+  "response": [
+    "doc_12043.txt",
+    "doc_1021.txt",
+    "doc_10582.txt",
+    "doc_7537.txt",
+    "doc_7541.txt"
+  ]
+}

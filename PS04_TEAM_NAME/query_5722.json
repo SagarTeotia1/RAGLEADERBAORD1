@@ -1,0 +1,10 @@
+{
+  "query": "What type of geological feature was Mount Mazama before its eruption?",
+  "response": [
+    "doc_13848.txt",
+    "doc_13850.txt",
+    "doc_3323.txt",
+    "doc_3321.txt",
+    "doc_13849.txt"
+  ]
+}

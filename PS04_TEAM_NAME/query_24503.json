@@ -1,0 +1,10 @@
+{
+  "query": "In what state was the play “Anasazi: The Ancient Ones” presented?",
+  "response": [
+    "doc_14223.txt",
+    "doc_14224.txt",
+    "doc_23888.txt",
+    "doc_23896.txt",
+    "doc_9335.txt"
+  ]
+}

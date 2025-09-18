@@ -1,0 +1,10 @@
+{
+  "query": "In what month was “The Thunder Rolls” released as a single?",
+  "response": [
+    "doc_9704.txt",
+    "doc_9702.txt",
+    "doc_9703.txt",
+    "doc_22560.txt",
+    "doc_3475.txt"
+  ]
+}

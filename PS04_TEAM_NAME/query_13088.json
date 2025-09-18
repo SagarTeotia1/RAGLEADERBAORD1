@@ -1,0 +1,10 @@
+{
+  "query": "What is the Mount of Venus located at the base of?",
+  "response": [
+    "doc_3873.txt",
+    "doc_13849.txt",
+    "doc_13848.txt",
+    "doc_7640.txt",
+    "doc_23686.txt"
+  ]
+}

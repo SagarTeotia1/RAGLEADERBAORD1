@@ -1,0 +1,10 @@
+{
+  "query": "What does “Groovy” mean according to the passage?",
+  "response": [
+    "doc_9801.txt",
+    "doc_1592.txt",
+    "doc_9802.txt",
+    "doc_1585.txt",
+    "doc_9806.txt"
+  ]
+}

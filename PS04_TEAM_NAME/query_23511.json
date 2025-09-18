@@ -1,0 +1,10 @@
+{
+  "query": "If Matt Jones cannot play, who is currently in line to be the lead back for the Redskins, according to the Washington Post article?",
+  "response": [
+    "doc_13635.txt",
+    "doc_11292.txt",
+    "doc_11291.txt",
+    "doc_11280.txt",
+    "doc_11290.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who are some of the individuals listed (e.g., Edith, Robert DuPuy, Carl H. Pforzheimer)?",
+  "response": [
+    "doc_12669.txt",
+    "doc_12671.txt",
+    "doc_12675.txt",
+    "doc_12672.txt",
+    "doc_12670.txt"
+  ]
+}

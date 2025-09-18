@@ -1,0 +1,10 @@
+{
+  "query": "While a student at Oxford, Hugh Grant tried out for this role in the film “Greystoke”?",
+  "response": [
+    "doc_225.txt",
+    "doc_208.txt",
+    "doc_215.txt",
+    "doc_219.txt",
+    "doc_212.txt"
+  ]
+}

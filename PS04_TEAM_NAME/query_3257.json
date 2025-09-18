@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, what was the nature of the competition between John Henry and a steam drill?",
+  "response": [
+    "doc_1945.txt",
+    "doc_1946.txt",
+    "doc_1952.txt",
+    "doc_1959.txt",
+    "doc_1954.txt"
+  ]
+}

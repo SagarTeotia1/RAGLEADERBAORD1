@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what type of disease is frequently associated with Bordetella bronchiceptica in dogs?",
+  "response": [
+    "doc_11394.txt",
+    "doc_11387.txt",
+    "doc_11391.txt",
+    "doc_11385.txt",
+    "doc_11392.txt"
+  ]
+}

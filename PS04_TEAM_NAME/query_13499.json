@@ -1,0 +1,10 @@
+{
+  "query": "What was Sir Gerald du Maurier’s profession?",
+  "response": [
+    "doc_7885.txt",
+    "doc_7883.txt",
+    "doc_7884.txt",
+    "doc_7881.txt",
+    "doc_7886.txt"
+  ]
+}

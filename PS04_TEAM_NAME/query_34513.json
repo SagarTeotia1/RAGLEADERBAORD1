@@ -1,0 +1,10 @@
+{
+  "query": "What role did football play at Notre Dame?",
+  "response": [
+    "doc_20067.txt",
+    "doc_20064.txt",
+    "doc_20068.txt",
+    "doc_20069.txt",
+    "doc_20079.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was the University of Dhaka established?",
+  "response": [
+    "doc_22173.txt",
+    "doc_22174.txt",
+    "doc_22172.txt",
+    "doc_22175.txt",
+    "doc_22177.txt"
+  ]
+}

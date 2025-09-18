@@ -1,0 +1,10 @@
+{
+  "query": "Which composer is frequently associated with being American, according to the provided text?",
+  "response": [
+    "doc_3838.txt",
+    "doc_3843.txt",
+    "doc_19812.txt",
+    "doc_15242.txt",
+    "doc_21963.txt"
+  ]
+}

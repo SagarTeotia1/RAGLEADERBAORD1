@@ -1,0 +1,10 @@
+{
+  "query": "What is \"Tomorrowland\" described as in the film's synopsis?",
+  "response": [
+    "doc_17070.txt",
+    "doc_17074.txt",
+    "doc_17071.txt",
+    "doc_17076.txt",
+    "doc_3060.txt"
+  ]
+}

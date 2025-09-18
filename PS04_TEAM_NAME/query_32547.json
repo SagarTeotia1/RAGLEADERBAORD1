@@ -1,0 +1,10 @@
+{
+  "query": "On what date did the DEVE committee deliver its opinion?",
+  "response": [
+    "doc_15857.txt",
+    "doc_10308.txt",
+    "doc_20849.txt",
+    "doc_20800.txt",
+    "doc_10079.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who did Elizabeth Taylor meet while receiving treatment, according to the provided text?",
+  "response": [
+    "doc_437.txt",
+    "doc_436.txt",
+    "doc_435.txt",
+    "doc_446.txt",
+    "doc_445.txt"
+  ]
+}

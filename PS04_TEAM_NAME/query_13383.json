@@ -1,0 +1,10 @@
+{
+  "query": "What year did Jeff Smith host “The Frugal Gourmet”?",
+  "response": [
+    "doc_7818.txt",
+    "doc_7822.txt",
+    "doc_7831.txt",
+    "doc_7830.txt",
+    "doc_7823.txt"
+  ]
+}

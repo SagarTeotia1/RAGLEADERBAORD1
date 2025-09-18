@@ -1,0 +1,10 @@
+{
+  "query": "Which actress played a role in \"Mad Men\" that helped Laura Ramsey land a lead role?",
+  "response": [
+    "doc_7076.txt",
+    "doc_17172.txt",
+    "doc_7749.txt",
+    "doc_7183.txt",
+    "doc_20927.txt"
+  ]
+}

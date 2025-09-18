@@ -1,0 +1,10 @@
+{
+  "query": "What ancient sites in Ethiopia, including Lalibela, Gondar, and Aksum, are mentioned in the text?",
+  "response": [
+    "doc_18500.txt",
+    "doc_18486.txt",
+    "doc_18503.txt",
+    "doc_18489.txt",
+    "doc_18502.txt"
+  ]
+}

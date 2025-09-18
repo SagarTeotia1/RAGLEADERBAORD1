@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is the original musical *Into The Woods* associated with?",
+  "response": [
+    "doc_22309.txt",
+    "doc_22310.txt",
+    "doc_22323.txt",
+    "doc_22311.txt",
+    "doc_22308.txt"
+  ]
+}

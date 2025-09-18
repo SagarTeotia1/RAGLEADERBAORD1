@@ -1,0 +1,10 @@
+{
+  "query": "What beverage is made from eight vegetables or a mixture of vegetables and fruits, and is owned by the Campbell Soup Company?",
+  "response": [
+    "doc_20325.txt",
+    "doc_20342.txt",
+    "doc_20328.txt",
+    "doc_20327.txt",
+    "doc_20338.txt"
+  ]
+}

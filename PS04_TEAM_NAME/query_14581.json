@@ -1,0 +1,10 @@
+{
+  "query": "Which islands are frequently mentioned in relation to Scotland’s tourism and whisky production?",
+  "response": [
+    "doc_8430.txt",
+    "doc_8429.txt",
+    "doc_8431.txt",
+    "doc_8434.txt",
+    "doc_8441.txt"
+  ]
+}

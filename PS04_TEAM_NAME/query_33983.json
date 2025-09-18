@@ -1,0 +1,10 @@
+{
+  "query": "What festival involves the lighting of candles and commemorates a victory over a Syrian king?",
+  "response": [
+    "doc_19761.txt",
+    "doc_19766.txt",
+    "doc_19769.txt",
+    "doc_19762.txt",
+    "doc_19774.txt"
+  ]
+}

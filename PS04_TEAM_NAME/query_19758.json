@@ -1,0 +1,10 @@
+{
+  "query": "Who co-wrote the song “Up on the Roof” with The Drifters?",
+  "response": [
+    "doc_11418.txt",
+    "doc_11430.txt",
+    "doc_11431.txt",
+    "doc_11417.txt",
+    "doc_11420.txt"
+  ]
+}

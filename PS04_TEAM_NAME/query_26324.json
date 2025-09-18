@@ -1,0 +1,10 @@
+{
+  "query": "What musical outlet is Bis frontman Steven Clark using to release his new album, “Batteries”?",
+  "response": [
+    "doc_15310.txt",
+    "doc_15309.txt",
+    "doc_15742.txt",
+    "doc_21405.txt",
+    "doc_15743.txt"
+  ]
+}

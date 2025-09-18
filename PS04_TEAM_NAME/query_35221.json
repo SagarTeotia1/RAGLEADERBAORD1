@@ -1,0 +1,10 @@
+{
+  "query": "When did Dickens begin publishing novels as “Boz”?",
+  "response": [
+    "doc_20540.txt",
+    "doc_11915.txt",
+    "doc_11914.txt",
+    "doc_20546.txt",
+    "doc_20538.txt"
+  ]
+}

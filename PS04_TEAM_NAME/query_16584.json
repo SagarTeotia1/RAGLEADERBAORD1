@@ -1,0 +1,10 @@
+{
+  "query": "Is the Commission investigating the issue of price fixing on e-books?",
+  "response": [
+    "doc_9625.txt",
+    "doc_86.txt",
+    "doc_19520.txt",
+    "doc_21035.txt",
+    "doc_14815.txt"
+  ]
+}

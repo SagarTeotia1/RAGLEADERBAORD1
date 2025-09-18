@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, who was J.M. Barrie’s favorite actor?",
+  "response": [
+    "doc_7887.txt",
+    "doc_7885.txt",
+    "doc_18829.txt",
+    "doc_18823.txt",
+    "doc_214.txt"
+  ]
+}

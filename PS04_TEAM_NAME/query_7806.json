@@ -1,0 +1,10 @@
+{
+  "query": "What is the average elevation of Khai Shergarh?",
+  "response": [
+    "doc_2590.txt",
+    "doc_2588.txt",
+    "doc_2276.txt",
+    "doc_2278.txt",
+    "doc_8860.txt"
+  ]
+}

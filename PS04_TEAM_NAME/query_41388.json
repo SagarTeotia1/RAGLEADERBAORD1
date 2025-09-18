@@ -1,0 +1,10 @@
+{
+  "query": "Since 1996, how have Army’s football records performed?",
+  "response": [
+    "doc_24246.txt",
+    "doc_24247.txt",
+    "doc_24240.txt",
+    "doc_24239.txt",
+    "doc_20074.txt"
+  ]
+}

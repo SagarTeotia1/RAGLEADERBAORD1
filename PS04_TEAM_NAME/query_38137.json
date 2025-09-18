@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how did the state of Iowa get its name?",
+  "response": [
+    "doc_21210.txt",
+    "doc_8279.txt",
+    "doc_8291.txt",
+    "doc_521.txt",
+    "doc_21213.txt"
+  ]
+}

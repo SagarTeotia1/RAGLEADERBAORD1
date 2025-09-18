@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Nancy Pelosi become the first female speaker of the House?",
+  "response": [
+    "doc_19312.txt",
+    "doc_19325.txt",
+    "doc_19317.txt",
+    "doc_19327.txt",
+    "doc_19315.txt"
+  ]
+}

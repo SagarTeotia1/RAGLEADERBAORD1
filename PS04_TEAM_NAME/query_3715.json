@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what demographic shift is occurring in America regarding the working class?",
+  "response": [
+    "doc_2183.txt",
+    "doc_2186.txt",
+    "doc_2184.txt",
+    "doc_2187.txt",
+    "doc_2185.txt"
+  ]
+}

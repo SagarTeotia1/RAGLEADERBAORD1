@@ -1,0 +1,10 @@
+{
+  "query": "Are baggage handling operations at airports in the EU covered by common rules?",
+  "response": [
+    "doc_1759.txt",
+    "doc_584.txt",
+    "doc_11397.txt",
+    "doc_7007.txt",
+    "doc_5617.txt"
+  ]
+}

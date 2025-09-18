@@ -1,0 +1,10 @@
+{
+  "query": "What Australian band released the song \"New Moon Rising\"?",
+  "response": [
+    "doc_22935.txt",
+    "doc_15743.txt",
+    "doc_20566.txt",
+    "doc_15739.txt",
+    "doc_16312.txt"
+  ]
+}

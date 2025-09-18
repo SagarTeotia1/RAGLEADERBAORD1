@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “A Conversation with Gregory Peck” screened at the Cannes Film Festival?",
+  "response": [
+    "doc_9873.txt",
+    "doc_3225.txt",
+    "doc_3224.txt",
+    "doc_3219.txt",
+    "doc_4924.txt"
+  ]
+}

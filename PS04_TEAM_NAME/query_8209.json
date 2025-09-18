@@ -1,0 +1,10 @@
+{
+  "query": "What is the resolution’s stance on the European security strategy proposed by Javier Solana?",
+  "response": [
+    "doc_4753.txt",
+    "doc_5237.txt",
+    "doc_12049.txt",
+    "doc_5229.txt",
+    "doc_22885.txt"
+  ]
+}

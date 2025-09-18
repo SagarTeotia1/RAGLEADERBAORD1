@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what action is being called for regarding restrictions on internet access in China?",
+  "response": [
+    "doc_10977.txt",
+    "doc_18124.txt",
+    "doc_10984.txt",
+    "doc_1432.txt",
+    "doc_18576.txt"
+  ]
+}

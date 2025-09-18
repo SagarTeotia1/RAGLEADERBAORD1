@@ -1,0 +1,10 @@
+{
+  "query": "What two countries are adjacent to Nigeria, and are located near this area?",
+  "response": [
+    "doc_3268.txt",
+    "doc_3269.txt",
+    "doc_3280.txt",
+    "doc_3271.txt",
+    "doc_3273.txt"
+  ]
+}

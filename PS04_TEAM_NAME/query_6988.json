@@ -1,0 +1,10 @@
+{
+  "query": "When did Louis XIII die, and what was his son’s age at the time?",
+  "response": [
+    "doc_10152.txt",
+    "doc_10146.txt",
+    "doc_10150.txt",
+    "doc_10153.txt",
+    "doc_10151.txt"
+  ]
+}

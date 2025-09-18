@@ -1,0 +1,10 @@
+{
+  "query": "What character from Arthur Miller’s play *Death of a Salesman* is referenced in the text?",
+  "response": [
+    "doc_17002.txt",
+    "doc_16999.txt",
+    "doc_16998.txt",
+    "doc_17001.txt",
+    "doc_16997.txt"
+  ]
+}

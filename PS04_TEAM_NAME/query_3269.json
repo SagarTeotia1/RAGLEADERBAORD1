@@ -1,0 +1,10 @@
+{
+  "query": "Who influenced Arlen Roth’s string-bending style, and at what age did he discover the influence?",
+  "response": [
+    "doc_1963.txt",
+    "doc_20902.txt",
+    "doc_20898.txt",
+    "doc_20895.txt",
+    "doc_2792.txt"
+  ]
+}

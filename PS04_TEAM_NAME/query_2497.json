@@ -1,0 +1,10 @@
+{
+  "query": "Does Shepard support racism?",
+  "response": [
+    "doc_1478.txt",
+    "doc_16338.txt",
+    "doc_12887.txt",
+    "doc_12885.txt",
+    "doc_12891.txt"
+  ]
+}

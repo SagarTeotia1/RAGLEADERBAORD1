@@ -1,0 +1,10 @@
+{
+  "query": "What was Richard Lepsius primarily known for?",
+  "response": [
+    "doc_1296.txt",
+    "doc_1295.txt",
+    "doc_1299.txt",
+    "doc_1306.txt",
+    "doc_1304.txt"
+  ]
+}

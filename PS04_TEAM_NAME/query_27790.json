@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate age of the Papyrus Graecus Holmiensis?",
+  "response": [
+    "doc_1295.txt",
+    "doc_1296.txt",
+    "doc_18487.txt",
+    "doc_1312.txt",
+    "doc_22412.txt"
+  ]
+}

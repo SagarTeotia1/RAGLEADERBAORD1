@@ -1,0 +1,10 @@
+{
+  "query": "In what city was a tomb built for Mumtaz Mahal?",
+  "response": [
+    "doc_3991.txt",
+    "doc_3999.txt",
+    "doc_3996.txt",
+    "doc_3994.txt",
+    "doc_3992.txt"
+  ]
+}

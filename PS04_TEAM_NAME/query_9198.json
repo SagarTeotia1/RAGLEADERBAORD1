@@ -1,0 +1,10 @@
+{
+  "query": "What year did Richard Wright come to Los Angeles to hone his dance skills?",
+  "response": [
+    "doc_5300.txt",
+    "doc_5294.txt",
+    "doc_5298.txt",
+    "doc_5299.txt",
+    "doc_5301.txt"
+  ]
+}

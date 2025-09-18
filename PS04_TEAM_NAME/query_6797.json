@@ -1,0 +1,10 @@
+{
+  "query": "What was Ted Cruz accused of being anti-American for?",
+  "response": [
+    "doc_18665.txt",
+    "doc_3908.txt",
+    "doc_3892.txt",
+    "doc_21937.txt",
+    "doc_21939.txt"
+  ]
+}

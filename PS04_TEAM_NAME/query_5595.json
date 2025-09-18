@@ -1,0 +1,10 @@
+{
+  "query": "What songs are performed by Austin’s Premier Cover Band?",
+  "response": [
+    "doc_3263.txt",
+    "doc_17104.txt",
+    "doc_16530.txt",
+    "doc_20047.txt",
+    "doc_20052.txt"
+  ]
+}

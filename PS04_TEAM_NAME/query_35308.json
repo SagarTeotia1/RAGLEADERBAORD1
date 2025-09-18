@@ -1,0 +1,10 @@
+{
+  "query": "What was the nickname given to *The Grapes of Wrath* at its initial release?",
+  "response": [
+    "doc_20573.txt",
+    "doc_20585.txt",
+    "doc_20582.txt",
+    "doc_20575.txt",
+    "doc_20574.txt"
+  ]
+}

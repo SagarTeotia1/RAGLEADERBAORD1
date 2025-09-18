@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the Japanese manga series based on a couple with a significant age difference?",
+  "response": [
+    "doc_9644.txt",
+    "doc_16933.txt",
+    "doc_12054.txt",
+    "doc_9645.txt",
+    "doc_7134.txt"
+  ]
+}

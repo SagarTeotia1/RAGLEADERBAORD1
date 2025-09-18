@@ -1,0 +1,10 @@
+{
+  "query": "In 1997, what novel did Ira Levin publish as a sequel to *Rosemary's Baby*?",
+  "response": [
+    "doc_3863.txt",
+    "doc_3866.txt",
+    "doc_3864.txt",
+    "doc_3867.txt",
+    "doc_3869.txt"
+  ]
+}

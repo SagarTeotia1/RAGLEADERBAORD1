@@ -1,0 +1,10 @@
+{
+  "query": "What is the Giro One described as?",
+  "response": [
+    "doc_22269.txt",
+    "doc_11191.txt",
+    "doc_20243.txt",
+    "doc_22275.txt",
+    "doc_20244.txt"
+  ]
+}

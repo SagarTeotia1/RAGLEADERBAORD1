@@ -1,0 +1,10 @@
+{
+  "query": "What regulations govern the authorization of medicinal products for the EU market?",
+  "response": [
+    "doc_24003.txt",
+    "doc_20695.txt",
+    "doc_9188.txt",
+    "doc_3021.txt",
+    "doc_17841.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where did George Palmer Putnam II live?",
+  "response": [
+    "doc_5791.txt",
+    "doc_5775.txt",
+    "doc_5785.txt",
+    "doc_5780.txt",
+    "doc_5782.txt"
+  ]
+}

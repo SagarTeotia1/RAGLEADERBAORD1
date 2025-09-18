@@ -1,0 +1,10 @@
+{
+  "query": "What is the Brandenburg Gate’s historical significance in Berlin, Germany?",
+  "response": [
+    "doc_23818.txt",
+    "doc_23814.txt",
+    "doc_23816.txt",
+    "doc_23821.txt",
+    "doc_23815.txt"
+  ]
+}

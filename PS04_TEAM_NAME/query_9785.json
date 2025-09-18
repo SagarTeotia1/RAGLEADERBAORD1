@@ -1,0 +1,10 @@
+{
+  "query": "What specific initiatives received funding through the EU budget during the 2007-2013 period, as mentioned in the passage?",
+  "response": [
+    "doc_5642.txt",
+    "doc_5643.txt",
+    "doc_10364.txt",
+    "doc_1632.txt",
+    "doc_17486.txt"
+  ]
+}

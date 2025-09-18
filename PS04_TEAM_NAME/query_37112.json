@@ -1,0 +1,10 @@
+{
+  "query": "Which battle is mentioned as a significant event involving the Boers and the use of the term “Boer”?",
+  "response": [
+    "doc_21715.txt",
+    "doc_21713.txt",
+    "doc_21271.txt",
+    "doc_21719.txt",
+    "doc_21714.txt"
+  ]
+}

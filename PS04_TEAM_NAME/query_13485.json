@@ -1,0 +1,10 @@
+{
+  "query": "What famous work is mentioned as being Daphne du Maurier’s most famous?",
+  "response": [
+    "doc_7884.txt",
+    "doc_7882.txt",
+    "doc_7885.txt",
+    "doc_7883.txt",
+    "doc_7881.txt"
+  ]
+}

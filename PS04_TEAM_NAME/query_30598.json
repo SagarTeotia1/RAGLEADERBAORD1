@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is one specific action Elvis would take to show gratitude?",
+  "response": [
+    "doc_17785.txt",
+    "doc_16336.txt",
+    "doc_17787.txt",
+    "doc_13935.txt",
+    "doc_20739.txt"
+  ]
+}

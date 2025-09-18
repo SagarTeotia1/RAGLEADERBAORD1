@@ -1,0 +1,10 @@
+{
+  "query": "For which articles does the Committee on Safeguards assist the Commission, as specified in the amendments?",
+  "response": [
+    "doc_20809.txt",
+    "doc_20805.txt",
+    "doc_20813.txt",
+    "doc_20776.txt",
+    "doc_20794.txt"
+  ]
+}

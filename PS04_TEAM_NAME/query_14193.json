@@ -1,0 +1,10 @@
+{
+  "query": "Which European Union directives govern the regulation of nutrient recycling?",
+  "response": [
+    "doc_8239.txt",
+    "doc_23218.txt",
+    "doc_1174.txt",
+    "doc_12470.txt",
+    "doc_9058.txt"
+  ]
+}

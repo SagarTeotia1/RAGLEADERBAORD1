@@ -1,0 +1,10 @@
+{
+  "query": "What anniversary did DARPA celebrate in September 2013?",
+  "response": [
+    "doc_22605.txt",
+    "doc_23948.txt",
+    "doc_22602.txt",
+    "doc_2121.txt",
+    "doc_6233.txt"
+  ]
+}

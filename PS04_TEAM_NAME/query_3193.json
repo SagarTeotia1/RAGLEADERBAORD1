@@ -1,0 +1,10 @@
+{
+  "query": "Who expressed interest in an office that Steiger seemed destined to hold?",
+  "response": [
+    "doc_1932.txt",
+    "doc_21730.txt",
+    "doc_18468.txt",
+    "doc_21734.txt",
+    "doc_22763.txt"
+  ]
+}

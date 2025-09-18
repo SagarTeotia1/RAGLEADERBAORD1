@@ -1,0 +1,10 @@
+{
+  "query": "Which countries currently participate in the Schengen Area, and which EU Member States are not part of it?",
+  "response": [
+    "doc_5634.txt",
+    "doc_7290.txt",
+    "doc_4630.txt",
+    "doc_7288.txt",
+    "doc_14947.txt"
+  ]
+}

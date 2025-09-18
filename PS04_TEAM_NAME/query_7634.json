@@ -1,0 +1,10 @@
+{
+  "query": "Which television series was created and executive produced by Seth Green and Matthew Senreich?",
+  "response": [
+    "doc_22331.txt",
+    "doc_18678.txt",
+    "doc_4444.txt",
+    "doc_6681.txt",
+    "doc_24098.txt"
+  ]
+}

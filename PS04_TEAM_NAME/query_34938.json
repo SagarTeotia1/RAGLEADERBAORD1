@@ -1,0 +1,10 @@
+{
+  "query": "What was the religious function of J.-K. Huysmans’ *Notre-Dame de Paris*?",
+  "response": [
+    "doc_20385.txt",
+    "doc_18074.txt",
+    "doc_3548.txt",
+    "doc_20387.txt",
+    "doc_18073.txt"
+  ]
+}

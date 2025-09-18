@@ -1,0 +1,10 @@
+{
+  "query": "What was the Eastern Partnership summit related to?",
+  "response": [
+    "doc_4824.txt",
+    "doc_4156.txt",
+    "doc_16788.txt",
+    "doc_16789.txt",
+    "doc_5890.txt"
+  ]
+}

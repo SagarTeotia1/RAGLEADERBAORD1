@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Lee Min-ho star in his first leading role in film?",
+  "response": [
+    "doc_18372.txt",
+    "doc_18373.txt",
+    "doc_6916.txt",
+    "doc_6917.txt",
+    "doc_16055.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What words are associated with the state of Hawaii?",
+  "response": [
+    "doc_17438.txt",
+    "doc_17429.txt",
+    "doc_17430.txt",
+    "doc_17440.txt",
+    "doc_17436.txt"
+  ]
+}

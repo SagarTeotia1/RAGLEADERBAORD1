@@ -1,0 +1,10 @@
+{
+  "query": "What team did the Pittsburgh Penguins lose to in the Eastern Conference Semifinals?",
+  "response": [
+    "doc_21628.txt",
+    "doc_1994.txt",
+    "doc_2003.txt",
+    "doc_1993.txt",
+    "doc_1998.txt"
+  ]
+}

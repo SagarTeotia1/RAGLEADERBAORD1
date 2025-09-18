@@ -1,0 +1,10 @@
+{
+  "query": "According to Article 21(1) of the Charter of Fundamental Rights of the European Union, what types of discrimination are prohibited?",
+  "response": [
+    "doc_3090.txt",
+    "doc_11800.txt",
+    "doc_5097.txt",
+    "doc_17376.txt",
+    "doc_24111.txt"
+  ]
+}

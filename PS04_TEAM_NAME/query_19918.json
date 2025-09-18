@@ -1,0 +1,10 @@
+{
+  "query": "Which Alberta historic sites are featured in “Condemned to Repeat: A Randy Craig Mystery”?",
+  "response": [
+    "doc_9250.txt",
+    "doc_9253.txt",
+    "doc_8954.txt",
+    "doc_9256.txt",
+    "doc_20376.txt"
+  ]
+}

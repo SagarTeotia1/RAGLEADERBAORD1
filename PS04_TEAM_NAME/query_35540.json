@@ -1,0 +1,10 @@
+{
+  "query": "In what year did General Grant establish his headquarters at City Point?",
+  "response": [
+    "doc_20715.txt",
+    "doc_20716.txt",
+    "doc_20717.txt",
+    "doc_20725.txt",
+    "doc_11832.txt"
+  ]
+}

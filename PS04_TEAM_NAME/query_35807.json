@@ -1,0 +1,10 @@
+{
+  "query": "Who expressed sympathy with China following the earthquake?",
+  "response": [
+    "doc_20870.txt",
+    "doc_18118.txt",
+    "doc_1278.txt",
+    "doc_14697.txt",
+    "doc_18117.txt"
+  ]
+}

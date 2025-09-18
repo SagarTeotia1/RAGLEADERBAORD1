@@ -1,0 +1,10 @@
+{
+  "query": "According to the Salvation Army guide, what is a maximum team size in the Rookie Basketball program?",
+  "response": [
+    "doc_4368.txt",
+    "doc_10511.txt",
+    "doc_8056.txt",
+    "doc_18570.txt",
+    "doc_18555.txt"
+  ]
+}

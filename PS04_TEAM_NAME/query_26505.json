@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of Charles Lindbergh’s mother?",
+  "response": [
+    "doc_15404.txt",
+    "doc_15410.txt",
+    "doc_15405.txt",
+    "doc_15411.txt",
+    "doc_19229.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who designed the Holmenkollen Ski Jump?",
+  "response": [
+    "doc_17855.txt",
+    "doc_17852.txt",
+    "doc_17854.txt",
+    "doc_17853.txt",
+    "doc_17851.txt"
+  ]
+}

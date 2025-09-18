@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what recreational activities were offered in locations like San Francisco and Indiana (e.g., skating rinks, bowling alleys)?",
+  "response": [
+    "doc_4177.txt",
+    "doc_4176.txt",
+    "doc_4175.txt",
+    "doc_4184.txt",
+    "doc_4187.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was created in 1905 as a response to German pilsner beers and English imported beers?",
+  "response": [
+    "doc_7178.txt",
+    "doc_20916.txt",
+    "doc_7174.txt",
+    "doc_7175.txt",
+    "doc_7171.txt"
+  ]
+}

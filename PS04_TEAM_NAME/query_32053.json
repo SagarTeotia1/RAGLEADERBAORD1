@@ -1,0 +1,10 @@
+{
+  "query": "The passage mentions the Soviets encouraged the declaration of independence in which two states?",
+  "response": [
+    "doc_19732.txt",
+    "doc_19731.txt",
+    "doc_15947.txt",
+    "doc_19733.txt",
+    "doc_3942.txt"
+  ]
+}

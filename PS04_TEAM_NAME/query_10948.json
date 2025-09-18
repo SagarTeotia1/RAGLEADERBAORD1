@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the album “Milk and Honey” released, and what was significant about it in relation to John Lennon’s studio albums?",
+  "response": [
+    "doc_6337.txt",
+    "doc_19992.txt",
+    "doc_5126.txt",
+    "doc_19993.txt",
+    "doc_5568.txt"
+  ]
+}

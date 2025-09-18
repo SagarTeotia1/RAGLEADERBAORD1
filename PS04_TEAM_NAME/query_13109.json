@@ -1,0 +1,10 @@
+{
+  "query": "What type of music did Dot Dizaster perform in Pakistan?",
+  "response": [
+    "doc_7670.txt",
+    "doc_7669.txt",
+    "doc_1425.txt",
+    "doc_23303.txt",
+    "doc_23301.txt"
+  ]
+}

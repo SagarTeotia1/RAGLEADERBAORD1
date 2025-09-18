@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Roscoe Conkling deliver the speech containing the phrase “let the chips fall where they may”?",
+  "response": [
+    "doc_13137.txt",
+    "doc_13136.txt",
+    "doc_13138.txt",
+    "doc_16475.txt",
+    "doc_16472.txt"
+  ]
+}

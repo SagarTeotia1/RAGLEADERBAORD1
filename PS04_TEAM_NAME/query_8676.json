@@ -1,0 +1,10 @@
+{
+  "query": "What is the nickname for Federal National Mortgage Association (FNMA)?",
+  "response": [
+    "doc_5016.txt",
+    "doc_5010.txt",
+    "doc_5007.txt",
+    "doc_5009.txt",
+    "doc_5023.txt"
+  ]
+}

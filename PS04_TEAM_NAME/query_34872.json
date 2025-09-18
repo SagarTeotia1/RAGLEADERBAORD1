@@ -1,0 +1,10 @@
+{
+  "query": "What year was Firehose’s album “Flyin’ the Flannel” released?",
+  "response": [
+    "doc_20314.txt",
+    "doc_5442.txt",
+    "doc_5443.txt",
+    "doc_685.txt",
+    "doc_17731.txt"
+  ]
+}

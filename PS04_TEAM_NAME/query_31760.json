@@ -1,0 +1,10 @@
+{
+  "query": "What actions does the Commission need to take to improve aid appropriation, as highlighted in the passage?",
+  "response": [
+    "doc_9153.txt",
+    "doc_18529.txt",
+    "doc_18521.txt",
+    "doc_18525.txt",
+    "doc_14094.txt"
+  ]
+}

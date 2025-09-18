@@ -1,0 +1,10 @@
+{
+  "query": "Where can one find the text of the European Commission communication on \"GDP and beyond\"?",
+  "response": [
+    "doc_22723.txt",
+    "doc_22724.txt",
+    "doc_10653.txt",
+    "doc_17361.txt",
+    "doc_9269.txt"
+  ]
+}

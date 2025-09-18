@@ -1,0 +1,10 @@
+{
+  "query": "What negative consequence is attributed to President Obama’s speeches, as described in one of the linked articles?",
+  "response": [
+    "doc_16475.txt",
+    "doc_19952.txt",
+    "doc_16239.txt",
+    "doc_17419.txt",
+    "doc_16241.txt"
+  ]
+}

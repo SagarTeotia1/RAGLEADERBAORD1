@@ -1,0 +1,10 @@
+{
+  "query": "What fund was established in Friesland to support farmers affected by the foot-and-mouth disease outbreak?",
+  "response": [
+    "doc_23218.txt",
+    "doc_3734.txt",
+    "doc_17242.txt",
+    "doc_15081.txt",
+    "doc_17241.txt"
+  ]
+}

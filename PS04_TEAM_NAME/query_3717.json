@@ -1,0 +1,10 @@
+{
+  "query": "What celebrity following did The Viper Room initially gain due to its association with films like *Edward Scissorhands*?",
+  "response": [
+    "doc_2191.txt",
+    "doc_2192.txt",
+    "doc_2197.txt",
+    "doc_2198.txt",
+    "doc_2195.txt"
+  ]
+}

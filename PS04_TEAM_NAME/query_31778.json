@@ -1,0 +1,10 @@
+{
+  "query": "What FIFA World Cup campaign was the song \"World Cup Rap\" created for?",
+  "response": [
+    "doc_1425.txt",
+    "doc_22904.txt",
+    "doc_6210.txt",
+    "doc_1426.txt",
+    "doc_19113.txt"
+  ]
+}

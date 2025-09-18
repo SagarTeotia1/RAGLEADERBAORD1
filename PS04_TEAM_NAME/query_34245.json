@@ -1,0 +1,10 @@
+{
+  "query": "In what year was *Le Divorce* published, and what recognition did it receive?",
+  "response": [
+    "doc_19911.txt",
+    "doc_19909.txt",
+    "doc_19913.txt",
+    "doc_19914.txt",
+    "doc_19912.txt"
+  ]
+}

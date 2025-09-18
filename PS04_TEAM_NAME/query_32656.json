@@ -1,0 +1,10 @@
+{
+  "query": "Which U.S. state does Bob Smith currently represent in the State Senate?",
+  "response": [
+    "doc_8283.txt",
+    "doc_16623.txt",
+    "doc_4200.txt",
+    "doc_4211.txt",
+    "doc_8285.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How did Sisi die?",
+  "response": [
+    "doc_18486.txt",
+    "doc_9480.txt",
+    "doc_18498.txt",
+    "doc_18495.txt",
+    "doc_5345.txt"
+  ]
+}

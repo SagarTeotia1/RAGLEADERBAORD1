@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the restaurant in Heidelberg, Germany, referenced in the issuu article?",
+  "response": [
+    "doc_10274.txt",
+    "doc_10275.txt",
+    "doc_10273.txt",
+    "doc_10280.txt",
+    "doc_10279.txt"
+  ]
+}

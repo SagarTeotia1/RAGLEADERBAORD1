@@ -1,0 +1,10 @@
+{
+  "query": "Who was King Victor Emmanuel II?",
+  "response": [
+    "doc_21040.txt",
+    "doc_21039.txt",
+    "doc_10150.txt",
+    "doc_10143.txt",
+    "doc_10146.txt"
+  ]
+}

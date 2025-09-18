@@ -1,0 +1,10 @@
+{
+  "query": "What type of work did James Robinson initially undertake?",
+  "response": [
+    "doc_4266.txt",
+    "doc_19572.txt",
+    "doc_20256.txt",
+    "doc_19566.txt",
+    "doc_9363.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who maintained that Patton’s pistol score was a “bad call”?",
+  "response": [
+    "doc_2681.txt",
+    "doc_2682.txt",
+    "doc_2687.txt",
+    "doc_2688.txt",
+    "doc_2686.txt"
+  ]
+}

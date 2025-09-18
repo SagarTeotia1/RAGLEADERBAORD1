@@ -1,0 +1,10 @@
+{
+  "query": "What specific funding amounts were allocated to research projects involving human embryonic stem cells (hESC) within the 6th and 7th Framework Programmes?",
+  "response": [
+    "doc_6593.txt",
+    "doc_6594.txt",
+    "doc_5642.txt",
+    "doc_3967.txt",
+    "doc_18733.txt"
+  ]
+}

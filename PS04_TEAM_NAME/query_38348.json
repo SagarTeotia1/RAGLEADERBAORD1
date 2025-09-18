@@ -1,0 +1,10 @@
+{
+  "query": "According to multiple sources, where was the poem \"Song of Hiawatha\" set?",
+  "response": [
+    "doc_22493.txt",
+    "doc_22492.txt",
+    "doc_22491.txt",
+    "doc_22495.txt",
+    "doc_22494.txt"
+  ]
+}

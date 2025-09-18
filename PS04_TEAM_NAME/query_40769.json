@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the hotel that replaced the Club Bingo in Las Vegas?",
+  "response": [
+    "doc_23833.txt",
+    "doc_16833.txt",
+    "doc_23837.txt",
+    "doc_16832.txt",
+    "doc_16831.txt"
+  ]
+}

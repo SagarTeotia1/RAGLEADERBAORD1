@@ -1,0 +1,10 @@
+{
+  "query": "According to the Lincoln University yearbook excerpt, what is Marlon Steve Charles’s career objective?",
+  "response": [
+    "doc_3558.txt",
+    "doc_8981.txt",
+    "doc_21972.txt",
+    "doc_21977.txt",
+    "doc_20191.txt"
+  ]
+}

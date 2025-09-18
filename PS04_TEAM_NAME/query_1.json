@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Green Giant make his national ad debut?",
+  "response": [
+    "doc_0.txt",
+    "doc_1.txt",
+    "doc_19112.txt",
+    "doc_12270.txt",
+    "doc_19108.txt"
+  ]
+}

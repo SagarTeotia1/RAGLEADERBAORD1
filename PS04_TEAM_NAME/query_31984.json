@@ -1,0 +1,10 @@
+{
+  "query": "Which actor played the character Brad on “Home Improvement”?",
+  "response": [
+    "doc_18627.txt",
+    "doc_18628.txt",
+    "doc_18630.txt",
+    "doc_18635.txt",
+    "doc_18634.txt"
+  ]
+}

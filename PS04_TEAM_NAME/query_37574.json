@@ -1,0 +1,10 @@
+{
+  "query": "What organization originated in Kyoto, Japan, and is associated with Ikebana?",
+  "response": [
+    "doc_22020.txt",
+    "doc_22018.txt",
+    "doc_22021.txt",
+    "doc_22019.txt",
+    "doc_22023.txt"
+  ]
+}

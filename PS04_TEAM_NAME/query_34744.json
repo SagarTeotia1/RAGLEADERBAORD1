@@ -1,0 +1,10 @@
+{
+  "query": "What was the margin of votes in favor of Nevada achieving statehood?",
+  "response": [
+    "doc_20226.txt",
+    "doc_20228.txt",
+    "doc_20234.txt",
+    "doc_20227.txt",
+    "doc_3813.txt"
+  ]
+}

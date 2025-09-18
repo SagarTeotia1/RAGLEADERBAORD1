@@ -1,0 +1,10 @@
+{
+  "query": "Which committee produced the report titled \"EU/Iraq - A framework for engagement\"?",
+  "response": [
+    "doc_24082.txt",
+    "doc_5076.txt",
+    "doc_5872.txt",
+    "doc_1760.txt",
+    "doc_17567.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the House of the Tragic Poet, and where is it located?",
+  "response": [
+    "doc_20478.txt",
+    "doc_20471.txt",
+    "doc_13668.txt",
+    "doc_13667.txt",
+    "doc_20475.txt"
+  ]
+}

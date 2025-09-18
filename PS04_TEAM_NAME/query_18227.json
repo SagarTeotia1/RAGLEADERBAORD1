@@ -1,0 +1,10 @@
+{
+  "query": "For what sporting events did Smith provide play-by-play commentary during the Olympic Games?",
+  "response": [
+    "doc_15513.txt",
+    "doc_15519.txt",
+    "doc_15511.txt",
+    "doc_15520.txt",
+    "doc_15514.txt"
+  ]
+}

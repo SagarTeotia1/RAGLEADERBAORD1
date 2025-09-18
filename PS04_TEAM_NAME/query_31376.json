@@ -1,0 +1,10 @@
+{
+  "query": "In what year did John Welch earn Most Outstanding Guard and All-Star Five honors?",
+  "response": [
+    "doc_18334.txt",
+    "doc_5573.txt",
+    "doc_6721.txt",
+    "doc_5574.txt",
+    "doc_20201.txt"
+  ]
+}

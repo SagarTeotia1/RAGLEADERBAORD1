@@ -1,0 +1,10 @@
+{
+  "query": "What type of plant was Margot growing in during the fire, and where was it located?",
+  "response": [
+    "doc_6809.txt",
+    "doc_6810.txt",
+    "doc_5752.txt",
+    "doc_13977.txt",
+    "doc_13970.txt"
+  ]
+}

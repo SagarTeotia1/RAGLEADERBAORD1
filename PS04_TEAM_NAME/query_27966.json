@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what did Obama do while in Kenya?",
+  "response": [
+    "doc_3335.txt",
+    "doc_16249.txt",
+    "doc_2645.txt",
+    "doc_16245.txt",
+    "doc_15726.txt"
+  ]
+}

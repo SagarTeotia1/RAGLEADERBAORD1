@@ -1,0 +1,10 @@
+{
+  "query": "In what year was *Sally of the Sawdust* released?",
+  "response": [
+    "doc_1487.txt",
+    "doc_1486.txt",
+    "doc_14394.txt",
+    "doc_1488.txt",
+    "doc_1489.txt"
+  ]
+}

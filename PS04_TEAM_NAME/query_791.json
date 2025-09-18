@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the album “Private Revolution” released?",
+  "response": [
+    "doc_3477.txt",
+    "doc_17732.txt",
+    "doc_3478.txt",
+    "doc_17720.txt",
+    "doc_12045.txt"
+  ]
+}

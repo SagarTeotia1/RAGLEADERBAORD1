@@ -1,0 +1,10 @@
+{
+  "query": "What kind of place did Heidi send a gift to Peter?",
+  "response": [
+    "doc_10275.txt",
+    "doc_10276.txt",
+    "doc_10274.txt",
+    "doc_16571.txt",
+    "doc_6560.txt"
+  ]
+}

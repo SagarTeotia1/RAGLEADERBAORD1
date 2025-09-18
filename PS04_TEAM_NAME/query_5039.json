@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the initial monetary standard of the United States in 1784?",
+  "response": [
+    "doc_23008.txt",
+    "doc_23004.txt",
+    "doc_23014.txt",
+    "doc_46.txt",
+    "doc_2906.txt"
+  ]
+}

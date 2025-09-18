@@ -1,0 +1,10 @@
+{
+  "query": "What specific type of analysis did Sherlock Holmes perform, as described in the passage, involving the examination of ciphers?",
+  "response": [
+    "doc_14015.txt",
+    "doc_14016.txt",
+    "doc_14009.txt",
+    "doc_14019.txt",
+    "doc_14014.txt"
+  ]
+}

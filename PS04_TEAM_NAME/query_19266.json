@@ -1,0 +1,10 @@
+{
+  "query": "What is the slogan of the firm mentioned in the “Who Needs Lobbyists?” article?",
+  "response": [
+    "doc_11171.txt",
+    "doc_10708.txt",
+    "doc_11168.txt",
+    "doc_11167.txt",
+    "doc_11172.txt"
+  ]
+}

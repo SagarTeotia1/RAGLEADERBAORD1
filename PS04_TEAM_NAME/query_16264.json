@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary objective of the proposed Regulation?",
+  "response": [
+    "doc_23627.txt",
+    "doc_12069.txt",
+    "doc_3007.txt",
+    "doc_12067.txt",
+    "doc_12086.txt"
+  ]
+}

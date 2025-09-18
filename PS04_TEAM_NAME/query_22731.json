@@ -1,0 +1,10 @@
+{
+  "query": "What is the location of the One City Chorus rehearsals?",
+  "response": [
+    "doc_13066.txt",
+    "doc_9828.txt",
+    "doc_13065.txt",
+    "doc_17059.txt",
+    "doc_9825.txt"
+  ]
+}

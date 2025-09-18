@@ -1,0 +1,10 @@
+{
+  "query": "What Bureau decisions influenced the appropriations outlined in this document?",
+  "response": [
+    "doc_17599.txt",
+    "doc_8155.txt",
+    "doc_17538.txt",
+    "doc_23660.txt",
+    "doc_17530.txt"
+  ]
+}

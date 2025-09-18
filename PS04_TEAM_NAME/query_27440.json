@@ -1,0 +1,10 @@
+{
+  "query": "Which conference produced the “Final Act” referenced in the passage?",
+  "response": [
+    "doc_15944.txt",
+    "doc_15932.txt",
+    "doc_15936.txt",
+    "doc_15940.txt",
+    "doc_15943.txt"
+  ]
+}

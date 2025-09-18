@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission being asked to do to address driver fatigue?",
+  "response": [
+    "doc_21793.txt",
+    "doc_8747.txt",
+    "doc_5541.txt",
+    "doc_22475.txt",
+    "doc_19839.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of commercials did Bill Cosby appear in?",
+  "response": [
+    "doc_18843.txt",
+    "doc_18836.txt",
+    "doc_18846.txt",
+    "doc_18852.txt",
+    "doc_18837.txt"
+  ]
+}

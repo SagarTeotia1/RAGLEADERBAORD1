@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of Stephen Foster’s first published song?",
+  "response": [
+    "doc_10200.txt",
+    "doc_10194.txt",
+    "doc_10202.txt",
+    "doc_10201.txt",
+    "doc_10198.txt"
+  ]
+}

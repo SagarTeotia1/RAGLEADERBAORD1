@@ -1,0 +1,10 @@
+{
+  "query": "What year was Emilio Estevez drafted?",
+  "response": [
+    "doc_18945.txt",
+    "doc_1995.txt",
+    "doc_18944.txt",
+    "doc_3518.txt",
+    "doc_1996.txt"
+  ]
+}

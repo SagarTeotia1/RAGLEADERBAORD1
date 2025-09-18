@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred on Christmas Day in 1974 in Hawaii?",
+  "response": [
+    "doc_7572.txt",
+    "doc_7569.txt",
+    "doc_21646.txt",
+    "doc_6218.txt",
+    "doc_21636.txt"
+  ]
+}

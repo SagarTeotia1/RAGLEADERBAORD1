@@ -1,0 +1,10 @@
+{
+  "query": "In 1987, what did Mrs. Ford permit reports of?",
+  "response": [
+    "doc_438.txt",
+    "doc_447.txt",
+    "doc_444.txt",
+    "doc_443.txt",
+    "doc_439.txt"
+  ]
+}

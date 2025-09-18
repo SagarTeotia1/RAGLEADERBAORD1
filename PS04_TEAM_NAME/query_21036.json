@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what religious law is practiced in Saudi Arabia?",
+  "response": [
+    "doc_12139.txt",
+    "doc_12758.txt",
+    "doc_5182.txt",
+    "doc_15724.txt",
+    "doc_12138.txt"
+  ]
+}

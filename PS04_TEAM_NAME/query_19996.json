@@ -1,0 +1,10 @@
+{
+  "query": "What was Nikolaus Otto’s accomplishment regarding engine production?",
+  "response": [
+    "doc_11528.txt",
+    "doc_11527.txt",
+    "doc_11537.txt",
+    "doc_11530.txt",
+    "doc_11533.txt"
+  ]
+}

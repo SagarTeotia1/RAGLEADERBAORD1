@@ -1,0 +1,10 @@
+{
+  "query": "What genre is the film “Ball at Savoy (1936 film)”?",
+  "response": [
+    "doc_7554.txt",
+    "doc_21394.txt",
+    "doc_21395.txt",
+    "doc_7553.txt",
+    "doc_21392.txt"
+  ]
+}

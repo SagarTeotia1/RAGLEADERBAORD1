@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the 1955 film *My Sister Eileen* released, and who directed it?",
+  "response": [
+    "doc_21085.txt",
+    "doc_21086.txt",
+    "doc_21089.txt",
+    "doc_21088.txt",
+    "doc_21087.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Lee Harvey Oswald attend a trade dance?",
+  "response": [
+    "doc_9902.txt",
+    "doc_9903.txt",
+    "doc_7737.txt",
+    "doc_3336.txt",
+    "doc_9907.txt"
+  ]
+}

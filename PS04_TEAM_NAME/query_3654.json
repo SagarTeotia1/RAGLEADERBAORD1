@@ -1,0 +1,10 @@
+{
+  "query": "Where is “darkness” located in the Belgian Congo?",
+  "response": [
+    "doc_2143.txt",
+    "doc_2131.txt",
+    "doc_2138.txt",
+    "doc_2139.txt",
+    "doc_2135.txt"
+  ]
+}

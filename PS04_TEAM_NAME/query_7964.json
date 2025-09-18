@@ -1,0 +1,10 @@
+{
+  "query": "According to the article from KFVS, how many people gathered at the site of the former Twin Towers on September 11, 2015?",
+  "response": [
+    "doc_14164.txt",
+    "doc_14166.txt",
+    "doc_4620.txt",
+    "doc_14179.txt",
+    "doc_14167.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was Microsoft’s position relative to Salesforce in the SaaS market?",
+  "response": [
+    "doc_8038.txt",
+    "doc_8039.txt",
+    "doc_10606.txt",
+    "doc_21473.txt",
+    "doc_21476.txt"
+  ]
+}

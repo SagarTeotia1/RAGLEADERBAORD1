@@ -1,0 +1,10 @@
+{
+  "query": "What city is featured in an image from October 2010 related to hockey and the Civic Arena?",
+  "response": [
+    "doc_17689.txt",
+    "doc_17687.txt",
+    "doc_17681.txt",
+    "doc_17688.txt",
+    "doc_17680.txt"
+  ]
+}

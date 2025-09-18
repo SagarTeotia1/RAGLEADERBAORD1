@@ -1,0 +1,10 @@
+{
+  "query": "What book did Sinclair Lewis draw on for inspiration?",
+  "response": [
+    "doc_15829.txt",
+    "doc_15830.txt",
+    "doc_15828.txt",
+    "doc_15831.txt",
+    "doc_15832.txt"
+  ]
+}

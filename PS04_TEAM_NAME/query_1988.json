@@ -1,0 +1,10 @@
+{
+  "query": "What is mentioned as a holy place associated with Buddha’s first sermon?",
+  "response": [
+    "doc_1193.txt",
+    "doc_8861.txt",
+    "doc_1197.txt",
+    "doc_1192.txt",
+    "doc_1196.txt"
+  ]
+}

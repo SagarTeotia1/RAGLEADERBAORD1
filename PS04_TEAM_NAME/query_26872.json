@@ -1,0 +1,10 @@
+{
+  "query": "What specific provisions regarding complaint handling were modified by the Council?",
+  "response": [
+    "doc_15602.txt",
+    "doc_15601.txt",
+    "doc_15603.txt",
+    "doc_15606.txt",
+    "doc_10308.txt"
+  ]
+}

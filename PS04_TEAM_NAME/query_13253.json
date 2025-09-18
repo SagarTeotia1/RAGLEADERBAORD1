@@ -1,0 +1,10 @@
+{
+  "query": "Which films does the passage mention that make us think of characters like Iago or Macbeth?",
+  "response": [
+    "doc_19430.txt",
+    "doc_19427.txt",
+    "doc_19421.txt",
+    "doc_19425.txt",
+    "doc_19432.txt"
+  ]
+}

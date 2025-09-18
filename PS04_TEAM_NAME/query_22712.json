@@ -1,0 +1,10 @@
+{
+  "query": "What is a key reason for Miami’s increasing importance?",
+  "response": [
+    "doc_13056.txt",
+    "doc_13062.txt",
+    "doc_16290.txt",
+    "doc_13055.txt",
+    "doc_16289.txt"
+  ]
+}

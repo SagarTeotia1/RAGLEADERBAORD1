@@ -1,0 +1,10 @@
+{
+  "query": "What was the height of the Home Insurance Building before the addition of the final two floors?",
+  "response": [
+    "doc_10088.txt",
+    "doc_10087.txt",
+    "doc_10085.txt",
+    "doc_10086.txt",
+    "doc_10089.txt"
+  ]
+}

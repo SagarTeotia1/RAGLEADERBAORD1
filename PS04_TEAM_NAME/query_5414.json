@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary source of California’s precipitation that flows into the Sacramento-San Joaquin Delta?",
+  "response": [
+    "doc_3145.txt",
+    "doc_3149.txt",
+    "doc_3153.txt",
+    "doc_3144.txt",
+    "doc_3147.txt"
+  ]
+}

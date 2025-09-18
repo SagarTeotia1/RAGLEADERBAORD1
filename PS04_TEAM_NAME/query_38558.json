@@ -1,0 +1,10 @@
+{
+  "query": "What types of DNA were analyzed using the scanning tunneling microscope (STM)?",
+  "response": [
+    "doc_22602.txt",
+    "doc_22609.txt",
+    "doc_22603.txt",
+    "doc_22604.txt",
+    "doc_22610.txt"
+  ]
+}

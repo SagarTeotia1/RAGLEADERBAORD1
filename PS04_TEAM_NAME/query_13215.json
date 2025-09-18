@@ -1,0 +1,10 @@
+{
+  "query": "What is the \"Legally Blonde\" star described as having, influencing her work?",
+  "response": [
+    "doc_7753.txt",
+    "doc_7739.txt",
+    "doc_7750.txt",
+    "doc_7741.txt",
+    "doc_7740.txt"
+  ]
+}

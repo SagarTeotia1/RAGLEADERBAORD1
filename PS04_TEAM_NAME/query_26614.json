@@ -1,0 +1,10 @@
+{
+  "query": "What artistic works did Leonardo Brescia create?",
+  "response": [
+    "doc_15476.txt",
+    "doc_21751.txt",
+    "doc_21750.txt",
+    "doc_21749.txt",
+    "doc_21748.txt"
+  ]
+}

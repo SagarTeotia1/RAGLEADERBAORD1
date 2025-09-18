@@ -1,0 +1,10 @@
+{
+  "query": "What is the price of a 32-page Hardcover book?",
+  "response": [
+    "doc_7458.txt",
+    "doc_7475.txt",
+    "doc_7474.txt",
+    "doc_7467.txt",
+    "doc_7459.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which U.S. state contains Wayne County, and what was its population in 2016?",
+  "response": [
+    "doc_18428.txt",
+    "doc_1636.txt",
+    "doc_18422.txt",
+    "doc_5992.txt",
+    "doc_18425.txt"
+  ]
+}

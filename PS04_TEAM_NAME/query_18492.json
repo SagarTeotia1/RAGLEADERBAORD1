@@ -1,0 +1,10 @@
+{
+  "query": "Was Grace in love with the man mentioned in the passage?",
+  "response": [
+    "doc_18826.txt",
+    "doc_18829.txt",
+    "doc_1456.txt",
+    "doc_635.txt",
+    "doc_758.txt"
+  ]
+}

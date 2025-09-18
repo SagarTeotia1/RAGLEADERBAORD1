@@ -1,0 +1,10 @@
+{
+  "query": "What specific food items are mentioned as being available at Piccino Coffee Bar?",
+  "response": [
+    "doc_16637.txt",
+    "doc_10438.txt",
+    "doc_10436.txt",
+    "doc_10442.txt",
+    "doc_10241.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which theatre festivals featured “Room”?",
+  "response": [
+    "doc_244.txt",
+    "doc_3228.txt",
+    "doc_22628.txt",
+    "doc_248.txt",
+    "doc_3224.txt"
+  ]
+}

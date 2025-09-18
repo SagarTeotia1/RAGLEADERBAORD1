@@ -1,0 +1,10 @@
+{
+  "query": "Which European agency is located in Thessaloniki and what is its total budget?",
+  "response": [
+    "doc_19622.txt",
+    "doc_20157.txt",
+    "doc_17491.txt",
+    "doc_8814.txt",
+    "doc_17771.txt"
+  ]
+}

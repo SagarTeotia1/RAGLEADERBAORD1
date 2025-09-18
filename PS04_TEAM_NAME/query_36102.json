@@ -1,0 +1,10 @@
+{
+  "query": "What office did Sir Isaac Newton hold, and how frequently was he re-elected to it?",
+  "response": [
+    "doc_21063.txt",
+    "doc_21068.txt",
+    "doc_21072.txt",
+    "doc_21062.txt",
+    "doc_21071.txt"
+  ]
+}

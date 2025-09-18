@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what significant event occurred in Russia around 1700?",
+  "response": [
+    "doc_20861.txt",
+    "doc_2533.txt",
+    "doc_2546.txt",
+    "doc_2540.txt",
+    "doc_20851.txt"
+  ]
+}

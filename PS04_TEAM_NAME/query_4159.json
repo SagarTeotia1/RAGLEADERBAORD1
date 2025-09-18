@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how long ago did the waterfall beneath St. Anthony Falls begin to form?",
+  "response": [
+    "doc_1637.txt",
+    "doc_1645.txt",
+    "doc_1639.txt",
+    "doc_1638.txt",
+    "doc_1640.txt"
+  ]
+}

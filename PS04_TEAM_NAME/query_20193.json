@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Caesar cross into Britain?",
+  "response": [
+    "doc_11652.txt",
+    "doc_7207.txt",
+    "doc_22252.txt",
+    "doc_22251.txt",
+    "doc_7322.txt"
+  ]
+}

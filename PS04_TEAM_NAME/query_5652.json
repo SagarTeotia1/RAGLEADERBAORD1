@@ -1,0 +1,10 @@
+{
+  "query": "How many major championships did Walter Hagen win?",
+  "response": [
+    "doc_3287.txt",
+    "doc_3298.txt",
+    "doc_3292.txt",
+    "doc_3286.txt",
+    "doc_3291.txt"
+  ]
+}

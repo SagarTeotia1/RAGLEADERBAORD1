@@ -1,0 +1,10 @@
+{
+  "query": "What was Dorothy Thornhill’s political party when she was first elected Mayor of Watford?",
+  "response": [
+    "doc_4774.txt",
+    "doc_4772.txt",
+    "doc_15072.txt",
+    "doc_4775.txt",
+    "doc_4784.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is MSG, and what is it used for?",
+  "response": [
+    "doc_5480.txt",
+    "doc_5485.txt",
+    "doc_5481.txt",
+    "doc_5483.txt",
+    "doc_5488.txt"
+  ]
+}

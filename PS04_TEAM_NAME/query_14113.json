@@ -1,0 +1,10 @@
+{
+  "query": "What was the Vienna Opera headed by?",
+  "response": [
+    "doc_14189.txt",
+    "doc_8634.txt",
+    "doc_8645.txt",
+    "doc_651.txt",
+    "doc_8642.txt"
+  ]
+}

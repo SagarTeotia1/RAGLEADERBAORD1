@@ -1,0 +1,10 @@
+{
+  "query": "What was a notable aspect of Pope John Paul II’s visit to the White House?",
+  "response": [
+    "doc_16233.txt",
+    "doc_16243.txt",
+    "doc_16234.txt",
+    "doc_16239.txt",
+    "doc_16237.txt"
+  ]
+}

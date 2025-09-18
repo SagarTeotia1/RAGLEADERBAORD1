@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what change occurred in the League’s motto?",
+  "response": [
+    "doc_14585.txt",
+    "doc_2695.txt",
+    "doc_10702.txt",
+    "doc_10710.txt",
+    "doc_10704.txt"
+  ]
+}

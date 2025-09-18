@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred in 1813 involving French armies and liberty?",
+  "response": [
+    "doc_23519.txt",
+    "doc_10145.txt",
+    "doc_10153.txt",
+    "doc_10154.txt",
+    "doc_23516.txt"
+  ]
+}

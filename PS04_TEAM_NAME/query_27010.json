@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, what was the specific reason for Ham’s punishment?",
+  "response": [
+    "doc_15669.txt",
+    "doc_15670.txt",
+    "doc_15666.txt",
+    "doc_15680.txt",
+    "doc_15675.txt"
+  ]
+}

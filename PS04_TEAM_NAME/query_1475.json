@@ -1,0 +1,10 @@
+{
+  "query": "What color markings do African rock pythons typically have?",
+  "response": [
+    "doc_837.txt",
+    "doc_844.txt",
+    "doc_847.txt",
+    "doc_835.txt",
+    "doc_841.txt"
+  ]
+}

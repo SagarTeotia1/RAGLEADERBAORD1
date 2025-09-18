@@ -1,0 +1,10 @@
+{
+  "query": "Who are some of the other people mentioned in the passage who were part of the “In the Middle group”?",
+  "response": [
+    "doc_14078.txt",
+    "doc_14925.txt",
+    "doc_7518.txt",
+    "doc_17416.txt",
+    "doc_22418.txt"
+  ]
+}

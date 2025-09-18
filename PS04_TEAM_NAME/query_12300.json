@@ -1,0 +1,10 @@
+{
+  "query": "Which company was founded by Adolphus Busch, and what process did he pioneer?",
+  "response": [
+    "doc_7173.txt",
+    "doc_7172.txt",
+    "doc_7171.txt",
+    "doc_7174.txt",
+    "doc_7178.txt"
+  ]
+}

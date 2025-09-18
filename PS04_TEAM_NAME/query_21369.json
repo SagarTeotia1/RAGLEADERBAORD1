@@ -1,0 +1,10 @@
+{
+  "query": "What type of procedure was proposed by the Commission for this legislative text?",
+  "response": [
+    "doc_6761.txt",
+    "doc_20764.txt",
+    "doc_12330.txt",
+    "doc_12065.txt",
+    "doc_24018.txt"
+  ]
+}

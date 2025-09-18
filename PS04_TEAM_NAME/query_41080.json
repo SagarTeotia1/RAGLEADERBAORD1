@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of patients in Europe are on waiting lists for organ transplants according to statistics from 2007?",
+  "response": [
+    "doc_24059.txt",
+    "doc_5631.txt",
+    "doc_24019.txt",
+    "doc_18974.txt",
+    "doc_24057.txt"
+  ]
+}

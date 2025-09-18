@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate size of Rhode Island in relation to the area affected by ice shelf collapses?",
+  "response": [
+    "doc_10331.txt",
+    "doc_10322.txt",
+    "doc_10321.txt",
+    "doc_10324.txt",
+    "doc_10332.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did *Jersey Shore* originally air on MTV?",
+  "response": [
+    "doc_18834.txt",
+    "doc_18833.txt",
+    "doc_18832.txt",
+    "doc_18831.txt",
+    "doc_23418.txt"
+  ]
+}

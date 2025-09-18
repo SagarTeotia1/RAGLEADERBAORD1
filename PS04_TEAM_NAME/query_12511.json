@@ -1,0 +1,10 @@
+{
+  "query": "What Council Decision determined the legal basis for the Schengen acquis?",
+  "response": [
+    "doc_7288.txt",
+    "doc_11793.txt",
+    "doc_8324.txt",
+    "doc_14255.txt",
+    "doc_5634.txt"
+  ]
+}

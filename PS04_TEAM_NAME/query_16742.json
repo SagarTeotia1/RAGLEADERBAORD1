@@ -1,0 +1,10 @@
+{
+  "query": "Which NASCAR drivers achieved a fifth-place finish in the 1990s?",
+  "response": [
+    "doc_9083.txt",
+    "doc_9095.txt",
+    "doc_9701.txt",
+    "doc_9098.txt",
+    "doc_9099.txt"
+  ]
+}

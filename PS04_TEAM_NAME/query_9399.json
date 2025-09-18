@@ -1,0 +1,10 @@
+{
+  "query": "What role did the Pharaoh play in ancient Egypt, according to one of the referenced texts?",
+  "response": [
+    "doc_18487.txt",
+    "doc_12657.txt",
+    "doc_1298.txt",
+    "doc_12653.txt",
+    "doc_1303.txt"
+  ]
+}

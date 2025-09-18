@@ -1,0 +1,10 @@
+{
+  "query": "What is the maximum permissible level of chromium in drinking water, as established by Directive 98/83/EC?",
+  "response": [
+    "doc_12803.txt",
+    "doc_6864.txt",
+    "doc_13932.txt",
+    "doc_2087.txt",
+    "doc_10046.txt"
+  ]
+}

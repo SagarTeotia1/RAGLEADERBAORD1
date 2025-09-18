@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the county route that follows Summit Avenue along the Hudson Palisades?",
+  "response": [
+    "doc_18345.txt",
+    "doc_18341.txt",
+    "doc_18344.txt",
+    "doc_22586.txt",
+    "doc_21401.txt"
+  ]
+}

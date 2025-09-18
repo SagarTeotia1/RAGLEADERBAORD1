@@ -1,0 +1,10 @@
+{
+  "query": "What types of snakes are mentioned in the passage (e.g., Copperheads, Cottonmouths)?",
+  "response": [
+    "doc_839.txt",
+    "doc_834.txt",
+    "doc_840.txt",
+    "doc_848.txt",
+    "doc_838.txt"
+  ]
+}

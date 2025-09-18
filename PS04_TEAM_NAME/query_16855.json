@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Weber appear in London?",
+  "response": [
+    "doc_9487.txt",
+    "doc_20856.txt",
+    "doc_4266.txt",
+    "doc_9184.txt",
+    "doc_14661.txt"
+  ]
+}

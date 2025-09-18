@@ -1,0 +1,10 @@
+{
+  "query": "What types of color deficiencies are currently being addressed by FDA marketing clearance?",
+  "response": [
+    "doc_9912.txt",
+    "doc_8961.txt",
+    "doc_9911.txt",
+    "doc_9913.txt",
+    "doc_8967.txt"
+  ]
+}

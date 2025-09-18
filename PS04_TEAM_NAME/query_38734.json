@@ -1,0 +1,10 @@
+{
+  "query": "Which countries, besides Algeria, are explicitly mentioned as being part of Halliburton’s African operations?",
+  "response": [
+    "doc_22694.txt",
+    "doc_22691.txt",
+    "doc_3273.txt",
+    "doc_22688.txt",
+    "doc_22692.txt"
+  ]
+}

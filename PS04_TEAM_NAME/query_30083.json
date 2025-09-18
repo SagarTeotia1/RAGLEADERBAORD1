@@ -1,0 +1,10 @@
+{
+  "query": "What was the final budget allocated to the Leonardo Da Vinci programme for Budget 2005?",
+  "response": [
+    "doc_17490.txt",
+    "doc_17486.txt",
+    "doc_17552.txt",
+    "doc_17553.txt",
+    "doc_17487.txt"
+  ]
+}

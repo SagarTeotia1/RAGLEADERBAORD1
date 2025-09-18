@@ -1,0 +1,10 @@
+{
+  "query": "Who succeeded Zachary Taylor as President, and how did he attain that position?",
+  "response": [
+    "doc_3757.txt",
+    "doc_2647.txt",
+    "doc_3766.txt",
+    "doc_3765.txt",
+    "doc_3753.txt"
+  ]
+}

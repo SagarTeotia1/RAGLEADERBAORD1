@@ -1,0 +1,10 @@
+{
+  "query": "Which Broadway show did Michael Cavanaugh write the music for, as mentioned in one of the linked articles?",
+  "response": [
+    "doc_9836.txt",
+    "doc_9828.txt",
+    "doc_17095.txt",
+    "doc_9833.txt",
+    "doc_249.txt"
+  ]
+}

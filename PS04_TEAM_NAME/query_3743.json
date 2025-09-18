@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, which EU institutions have significantly improved their language options for citizens?",
+  "response": [
+    "doc_3316.txt",
+    "doc_3315.txt",
+    "doc_2201.txt",
+    "doc_2202.txt",
+    "doc_11065.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Besides Freightliner Trucks, which other American truck manufacturers are owned by Daimler AG?",
+  "response": [
+    "doc_3968.txt",
+    "doc_3969.txt",
+    "doc_21860.txt",
+    "doc_21857.txt",
+    "doc_17150.txt"
+  ]
+}

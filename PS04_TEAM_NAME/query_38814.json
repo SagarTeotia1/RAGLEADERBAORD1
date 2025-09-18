@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did Forrest Gump’s mother say about his back?",
+  "response": [
+    "doc_2818.txt",
+    "doc_12596.txt",
+    "doc_16051.txt",
+    "doc_12662.txt",
+    "doc_15266.txt"
+  ]
+}

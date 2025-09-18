@@ -1,0 +1,10 @@
+{
+  "query": "What was the total amount of financial aid allocated to Côte d'Ivoire under European Development Funds between 2002 and 2007?",
+  "response": [
+    "doc_13872.txt",
+    "doc_1787.txt",
+    "doc_7760.txt",
+    "doc_4941.txt",
+    "doc_9137.txt"
+  ]
+}

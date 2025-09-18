@@ -1,0 +1,10 @@
+{
+  "query": "Which conglomerate owns the Hanwha Eagles baseball club?",
+  "response": [
+    "doc_13726.txt",
+    "doc_13725.txt",
+    "doc_273.txt",
+    "doc_13727.txt",
+    "doc_7372.txt"
+  ]
+}

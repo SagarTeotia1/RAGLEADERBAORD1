@@ -1,0 +1,10 @@
+{
+  "query": "What languages does the “Modern-Day Domesday Book” currently provide information in?",
+  "response": [
+    "doc_14698.txt",
+    "doc_14707.txt",
+    "doc_14706.txt",
+    "doc_14702.txt",
+    "doc_14700.txt"
+  ]
+}

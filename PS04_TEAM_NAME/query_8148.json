@@ -1,0 +1,10 @@
+{
+  "query": "Who was indicted on December 18th in Hawaii, and what is their name?",
+  "response": [
+    "doc_4717.txt",
+    "doc_6218.txt",
+    "doc_6219.txt",
+    "doc_6221.txt",
+    "doc_10676.txt"
+  ]
+}

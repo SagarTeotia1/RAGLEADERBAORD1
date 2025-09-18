@@ -1,0 +1,10 @@
+{
+  "query": "What country are you visiting if you’ve just landed at King Abdul Aziz International Airport?",
+  "response": [
+    "doc_15716.txt",
+    "doc_15736.txt",
+    "doc_15731.txt",
+    "doc_15723.txt",
+    "doc_15722.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was the “Workers of the World, Unite” manifesto released?",
+  "response": [
+    "doc_111.txt",
+    "doc_115.txt",
+    "doc_116.txt",
+    "doc_109.txt",
+    "doc_110.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a notable characteristic of Los Angeles?",
+  "response": [
+    "doc_23080.txt",
+    "doc_15621.txt",
+    "doc_23370.txt",
+    "doc_8782.txt",
+    "doc_8781.txt"
+  ]
+}

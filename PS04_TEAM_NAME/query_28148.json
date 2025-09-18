@@ -1,0 +1,10 @@
+{
+  "query": "What type of music does the band Empty Yard Experiment (EYE) create?",
+  "response": [
+    "doc_16349.txt",
+    "doc_17720.txt",
+    "doc_20047.txt",
+    "doc_20041.txt",
+    "doc_23608.txt"
+  ]
+}

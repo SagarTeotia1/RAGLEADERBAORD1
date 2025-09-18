@@ -1,0 +1,10 @@
+{
+  "query": "What year did Nixon become newly elected?",
+  "response": [
+    "doc_3808.txt",
+    "doc_3807.txt",
+    "doc_22759.txt",
+    "doc_16476.txt",
+    "doc_22755.txt"
+  ]
+}

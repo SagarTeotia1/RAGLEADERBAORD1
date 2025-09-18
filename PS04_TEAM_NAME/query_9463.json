@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which island is considered the heart and origin of Paris?",
+  "response": [
+    "doc_5459.txt",
+    "doc_4680.txt",
+    "doc_14620.txt",
+    "doc_8375.txt",
+    "doc_14617.txt"
+  ]
+}

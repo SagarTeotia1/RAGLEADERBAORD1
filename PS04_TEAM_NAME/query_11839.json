@@ -1,0 +1,10 @@
+{
+  "query": "What type of transportation network does the San Francisco cable car system belong to?",
+  "response": [
+    "doc_6888.txt",
+    "doc_6886.txt",
+    "doc_6904.txt",
+    "doc_6901.txt",
+    "doc_6890.txt"
+  ]
+}

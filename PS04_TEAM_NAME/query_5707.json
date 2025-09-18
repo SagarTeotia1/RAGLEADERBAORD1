@@ -1,0 +1,10 @@
+{
+  "query": "How many official languages did the European Union have at its inception in 1957?",
+  "response": [
+    "doc_3315.txt",
+    "doc_3316.txt",
+    "doc_9204.txt",
+    "doc_2370.txt",
+    "doc_9173.txt"
+  ]
+}

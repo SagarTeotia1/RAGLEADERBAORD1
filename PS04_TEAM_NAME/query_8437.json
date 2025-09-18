@@ -1,0 +1,10 @@
+{
+  "query": "What specific actions is the document calling for regarding Mr. Milli and Mr. Hajizada?",
+  "response": [
+    "doc_4901.txt",
+    "doc_4900.txt",
+    "doc_9926.txt",
+    "doc_9942.txt",
+    "doc_6488.txt"
+  ]
+}

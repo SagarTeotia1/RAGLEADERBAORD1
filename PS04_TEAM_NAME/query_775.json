@@ -1,0 +1,10 @@
+{
+  "query": "Who was acknowledged by President Reagan in 1982?",
+  "response": [
+    "doc_20676.txt",
+    "doc_20675.txt",
+    "doc_20672.txt",
+    "doc_20674.txt",
+    "doc_20677.txt"
+  ]
+}

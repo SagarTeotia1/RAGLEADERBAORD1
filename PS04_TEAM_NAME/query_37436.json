@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the taste of *A. xanthodermus* described as?",
+  "response": [
+    "doc_21926.txt",
+    "doc_21925.txt",
+    "doc_13576.txt",
+    "doc_21922.txt",
+    "doc_18177.txt"
+  ]
+}

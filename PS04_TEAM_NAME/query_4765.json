@@ -1,0 +1,10 @@
+{
+  "query": "What year was Millard Fillmore born?",
+  "response": [
+    "doc_2776.txt",
+    "doc_2779.txt",
+    "doc_2766.txt",
+    "doc_2777.txt",
+    "doc_2774.txt"
+  ]
+}

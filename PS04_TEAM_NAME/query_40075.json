@@ -1,0 +1,10 @@
+{
+  "query": "In what state is the Lost Trail National Wildlife Refuge located?",
+  "response": [
+    "doc_9335.txt",
+    "doc_18133.txt",
+    "doc_9333.txt",
+    "doc_9337.txt",
+    "doc_9331.txt"
+  ]
+}

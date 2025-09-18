@@ -1,0 +1,10 @@
+{
+  "query": "How many terms was Sharkey seeking as House Speaker, according to the article?",
+  "response": [
+    "doc_5969.txt",
+    "doc_5967.txt",
+    "doc_5976.txt",
+    "doc_5966.txt",
+    "doc_5970.txt"
+  ]
+}

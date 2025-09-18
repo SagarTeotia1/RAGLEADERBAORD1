@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Michael Jackson’s initial idea for a film?",
+  "response": [
+    "doc_7613.txt",
+    "doc_7609.txt",
+    "doc_7616.txt",
+    "doc_7608.txt",
+    "doc_7606.txt"
+  ]
+}

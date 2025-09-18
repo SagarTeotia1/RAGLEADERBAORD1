@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the town of Stratford settled?",
+  "response": [
+    "doc_14450.txt",
+    "doc_11200.txt",
+    "doc_10410.txt",
+    "doc_14451.txt",
+    "doc_10412.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many people turned down President Lincoln’s invitation to Ford’s Theatre?",
+  "response": [
+    "doc_7923.txt",
+    "doc_7924.txt",
+    "doc_7922.txt",
+    "doc_7931.txt",
+    "doc_7935.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What film was released in 1951 and featured the title \"Fourteen Hours\"?",
+  "response": [
+    "doc_4590.txt",
+    "doc_4595.txt",
+    "doc_4587.txt",
+    "doc_4594.txt",
+    "doc_4591.txt"
+  ]
+}

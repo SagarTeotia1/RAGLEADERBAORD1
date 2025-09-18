@@ -1,0 +1,10 @@
+{
+  "query": "What geographic area did French fur trappers explore during the 18th century?",
+  "response": [
+    "doc_1638.txt",
+    "doc_1644.txt",
+    "doc_18424.txt",
+    "doc_18420.txt",
+    "doc_9250.txt"
+  ]
+}

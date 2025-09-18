@@ -1,0 +1,10 @@
+{
+  "query": "Who officiated Bruce Willis’s wedding?",
+  "response": [
+    "doc_3258.txt",
+    "doc_3259.txt",
+    "doc_3260.txt",
+    "doc_3261.txt",
+    "doc_3263.txt"
+  ]
+}

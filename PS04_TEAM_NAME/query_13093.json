@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “The Curse of the Cat People” released?",
+  "response": [
+    "doc_7556.txt",
+    "doc_7559.txt",
+    "doc_7546.txt",
+    "doc_23508.txt",
+    "doc_7547.txt"
+  ]
+}

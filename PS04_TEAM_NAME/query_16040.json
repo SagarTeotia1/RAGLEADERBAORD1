@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which region is a major producer of wheat in the United States?",
+  "response": [
+    "doc_9282.txt",
+    "doc_9290.txt",
+    "doc_9291.txt",
+    "doc_9279.txt",
+    "doc_9292.txt"
+  ]
+}

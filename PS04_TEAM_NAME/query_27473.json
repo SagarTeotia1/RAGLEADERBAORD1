@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many miles separate the Southwest border from the area being patrolled?",
+  "response": [
+    "doc_20374.txt",
+    "doc_20371.txt",
+    "doc_4936.txt",
+    "doc_9335.txt",
+    "doc_9326.txt"
+  ]
+}

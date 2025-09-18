@@ -1,0 +1,10 @@
+{
+  "query": "Which motorsport magazine was first published in 1950, immediately prior to the Silverstone International Trophy meeting?",
+  "response": [
+    "doc_18379.txt",
+    "doc_18378.txt",
+    "doc_12599.txt",
+    "doc_23477.txt",
+    "doc_23475.txt"
+  ]
+}

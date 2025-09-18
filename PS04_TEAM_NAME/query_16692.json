@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many Bosniaks and Croats are missing or killed in the Prijedor region?",
+  "response": [
+    "doc_946.txt",
+    "doc_12900.txt",
+    "doc_5501.txt",
+    "doc_3541.txt",
+    "doc_15459.txt"
+  ]
+}

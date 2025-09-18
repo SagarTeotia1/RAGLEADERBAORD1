@@ -1,0 +1,10 @@
+{
+  "query": "Which rapporteur was responsible for the ‘Pericles 2020’ programme?",
+  "response": [
+    "doc_21399.txt",
+    "doc_17264.txt",
+    "doc_21001.txt",
+    "doc_5183.txt",
+    "doc_4530.txt"
+  ]
+}

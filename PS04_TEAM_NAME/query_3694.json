@@ -1,0 +1,10 @@
+{
+  "query": "What impact did the Lexow Committee’s investigation have on New York City politics?",
+  "response": [
+    "doc_2176.txt",
+    "doc_2177.txt",
+    "doc_10676.txt",
+    "doc_18342.txt",
+    "doc_5980.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a book by Betty Edwards that focuses on overcoming creative blocks?",
+  "response": [
+    "doc_7044.txt",
+    "doc_7045.txt",
+    "doc_7047.txt",
+    "doc_7042.txt",
+    "doc_7048.txt"
+  ]
+}

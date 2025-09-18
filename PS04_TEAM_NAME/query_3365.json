@@ -1,0 +1,10 @@
+{
+  "query": "Which NHL team drafted Sidney Crosby, and in what year?",
+  "response": [
+    "doc_2003.txt",
+    "doc_1994.txt",
+    "doc_1997.txt",
+    "doc_1993.txt",
+    "doc_1992.txt"
+  ]
+}

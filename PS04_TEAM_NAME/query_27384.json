@@ -1,0 +1,10 @@
+{
+  "query": "Which country’s people contributed significantly to the victory at the Battle of Stalingrad?",
+  "response": [
+    "doc_15910.txt",
+    "doc_15909.txt",
+    "doc_15915.txt",
+    "doc_15924.txt",
+    "doc_15914.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "With whom has Kirchner performed music, according to the passage?",
+  "response": [
+    "doc_14564.txt",
+    "doc_15907.txt",
+    "doc_167.txt",
+    "doc_14565.txt",
+    "doc_7675.txt"
+  ]
+}

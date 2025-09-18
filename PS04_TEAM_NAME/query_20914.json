@@ -1,0 +1,10 @@
+{
+  "query": "Which film directed by Mike Mitchell stars Kelly Preston?",
+  "response": [
+    "doc_12052.txt",
+    "doc_7750.txt",
+    "doc_9707.txt",
+    "doc_7749.txt",
+    "doc_7741.txt"
+  ]
+}

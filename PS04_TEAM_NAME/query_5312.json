@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the election for the European Ombudsman, and who was elected?",
+  "response": [
+    "doc_23601.txt",
+    "doc_3087.txt",
+    "doc_23240.txt",
+    "doc_13333.txt",
+    "doc_23599.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what role does Mark Ruffalo play in a recent film?",
+  "response": [
+    "doc_9525.txt",
+    "doc_9526.txt",
+    "doc_4636.txt",
+    "doc_14519.txt",
+    "doc_4822.txt"
+  ]
+}

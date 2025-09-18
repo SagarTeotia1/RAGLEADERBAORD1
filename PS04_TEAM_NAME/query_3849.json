@@ -1,0 +1,10 @@
+{
+  "query": "In what year were the 1st Primetime Emmy Awards presented, and where did the ceremony take place?",
+  "response": [
+    "doc_16984.txt",
+    "doc_16987.txt",
+    "doc_16988.txt",
+    "doc_16985.txt",
+    "doc_16989.txt"
+  ]
+}

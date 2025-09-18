@@ -1,0 +1,10 @@
+{
+  "query": "What was mentioned in a Common Sense Media review of *Mass Effect* regarding the game's content compared to a James Bond film?",
+  "response": [
+    "doc_21346.txt",
+    "doc_17074.txt",
+    "doc_17067.txt",
+    "doc_17068.txt",
+    "doc_17075.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of products does the TDE brand sell?",
+  "response": [
+    "doc_20933.txt",
+    "doc_20932.txt",
+    "doc_4572.txt",
+    "doc_23940.txt",
+    "doc_14604.txt"
+  ]
+}

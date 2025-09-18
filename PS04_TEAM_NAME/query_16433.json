@@ -1,0 +1,10 @@
+{
+  "query": "What is the story of Jason and the Argonauts about?",
+  "response": [
+    "doc_9548.txt",
+    "doc_9550.txt",
+    "doc_9547.txt",
+    "doc_9561.txt",
+    "doc_18208.txt"
+  ]
+}

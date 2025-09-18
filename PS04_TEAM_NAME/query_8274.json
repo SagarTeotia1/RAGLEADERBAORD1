@@ -1,0 +1,10 @@
+{
+  "query": "What was the Prime Minister discussing with others on the Middle East?",
+  "response": [
+    "doc_4783.txt",
+    "doc_8032.txt",
+    "doc_19918.txt",
+    "doc_4782.txt",
+    "doc_8029.txt"
+  ]
+}

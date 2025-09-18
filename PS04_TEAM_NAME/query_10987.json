@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary goal of Colonel William Stryker’s plan as depicted in the passage?",
+  "response": [
+    "doc_192.txt",
+    "doc_204.txt",
+    "doc_206.txt",
+    "doc_22449.txt",
+    "doc_195.txt"
+  ]
+}

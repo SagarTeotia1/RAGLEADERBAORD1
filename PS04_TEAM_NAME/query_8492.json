@@ -1,0 +1,10 @@
+{
+  "query": "Who directed *The Hurt Locker*, winning six Academy Awards?",
+  "response": [
+    "doc_3059.txt",
+    "doc_20158.txt",
+    "doc_13428.txt",
+    "doc_13431.txt",
+    "doc_4921.txt"
+  ]
+}

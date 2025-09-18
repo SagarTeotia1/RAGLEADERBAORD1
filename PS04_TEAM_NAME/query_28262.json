@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what is the flag of St. Andrew, patron of Scotland, described as?",
+  "response": [
+    "doc_16463.txt",
+    "doc_16453.txt",
+    "doc_16456.txt",
+    "doc_16455.txt",
+    "doc_16448.txt"
+  ]
+}

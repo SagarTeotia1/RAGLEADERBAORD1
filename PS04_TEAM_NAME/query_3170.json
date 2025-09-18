@@ -1,0 +1,10 @@
+{
+  "query": "What position did Dick Armey hold in the U.S. House of Representatives after Newt Gingrich’s departure?",
+  "response": [
+    "doc_1925.txt",
+    "doc_1934.txt",
+    "doc_1923.txt",
+    "doc_1924.txt",
+    "doc_1926.txt"
+  ]
+}

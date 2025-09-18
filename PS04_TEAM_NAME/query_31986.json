@@ -1,0 +1,10 @@
+{
+  "query": "Besides Tim Allen, who else appeared on “Home Improvement” and what role did they play?",
+  "response": [
+    "doc_18628.txt",
+    "doc_18632.txt",
+    "doc_18627.txt",
+    "doc_18633.txt",
+    "doc_18635.txt"
+  ]
+}

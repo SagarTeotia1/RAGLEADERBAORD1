@@ -1,0 +1,10 @@
+{
+  "query": "When was the oldest bilingual Chinese-English newspaper established?",
+  "response": [
+    "doc_20651.txt",
+    "doc_20650.txt",
+    "doc_23498.txt",
+    "doc_20658.txt",
+    "doc_20655.txt"
+  ]
+}

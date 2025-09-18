@@ -1,0 +1,10 @@
+{
+  "query": "What is the origin of the name \"Mercury\" in both Roman mythology and its association with the planet?",
+  "response": [
+    "doc_21294.txt",
+    "doc_21287.txt",
+    "doc_21297.txt",
+    "doc_21292.txt",
+    "doc_21293.txt"
+  ]
+}

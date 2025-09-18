@@ -1,0 +1,10 @@
+{
+  "query": "When did the Taiwan High Speed Rail line open?",
+  "response": [
+    "doc_20224.txt",
+    "doc_20223.txt",
+    "doc_20225.txt",
+    "doc_5825.txt",
+    "doc_10979.txt"
+  ]
+}

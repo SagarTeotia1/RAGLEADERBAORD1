@@ -1,0 +1,10 @@
+{
+  "query": "What event is scheduled to take place in Times Square on the 50th anniversary?",
+  "response": [
+    "doc_21143.txt",
+    "doc_21146.txt",
+    "doc_21136.txt",
+    "doc_21996.txt",
+    "doc_21646.txt"
+  ]
+}

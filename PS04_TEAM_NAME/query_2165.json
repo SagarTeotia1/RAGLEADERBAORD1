@@ -1,0 +1,10 @@
+{
+  "query": "What type of storm is Jupiter’s Great Red Spot?",
+  "response": [
+    "doc_1282.txt",
+    "doc_1290.txt",
+    "doc_1292.txt",
+    "doc_1289.txt",
+    "doc_1284.txt"
+  ]
+}

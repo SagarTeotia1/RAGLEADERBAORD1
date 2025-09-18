@@ -1,0 +1,10 @@
+{
+  "query": "What events took place around Loch Lomond in June 2013?",
+  "response": [
+    "doc_5334.txt",
+    "doc_5335.txt",
+    "doc_5339.txt",
+    "doc_5336.txt",
+    "doc_5338.txt"
+  ]
+}

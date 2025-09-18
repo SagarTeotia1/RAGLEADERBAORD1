@@ -1,0 +1,10 @@
+{
+  "query": "What role did Ryan Gentles play in the movie “Madea Goes to Jail”?",
+  "response": [
+    "doc_18874.txt",
+    "doc_17034.txt",
+    "doc_7864.txt",
+    "doc_11733.txt",
+    "doc_11735.txt"
+  ]
+}

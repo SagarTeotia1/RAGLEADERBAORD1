@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what film features Saoirse Ronan and was directed by Kevin Macdonald?",
+  "response": [
+    "doc_12760.txt",
+    "doc_14548.txt",
+    "doc_6059.txt",
+    "doc_22713.txt",
+    "doc_23802.txt"
+  ]
+}

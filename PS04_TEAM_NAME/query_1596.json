@@ -1,0 +1,10 @@
+{
+  "query": "Which state is the Rogue River Valley located in?",
+  "response": [
+    "doc_892.txt",
+    "doc_893.txt",
+    "doc_890.txt",
+    "doc_894.txt",
+    "doc_898.txt"
+  ]
+}

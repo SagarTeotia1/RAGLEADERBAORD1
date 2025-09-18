@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the “Jerry Lewis Show” broadcast?",
+  "response": [
+    "doc_734.txt",
+    "doc_12270.txt",
+    "doc_3741.txt",
+    "doc_3742.txt",
+    "doc_18863.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did Senator Mikulski come to the Senate?",
+  "response": [
+    "doc_19315.txt",
+    "doc_19318.txt",
+    "doc_19319.txt",
+    "doc_19316.txt",
+    "doc_19323.txt"
+  ]
+}

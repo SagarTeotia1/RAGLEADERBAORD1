@@ -1,0 +1,10 @@
+{
+  "query": "For what award was Hunter Henry recognized while playing college football at Arkansas?",
+  "response": [
+    "doc_1223.txt",
+    "doc_8088.txt",
+    "doc_24250.txt",
+    "doc_1222.txt",
+    "doc_12992.txt"
+  ]
+}

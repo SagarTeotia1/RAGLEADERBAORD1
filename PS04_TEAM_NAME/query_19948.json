@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what power does Xavier possess?",
+  "response": [
+    "doc_11507.txt",
+    "doc_11508.txt",
+    "doc_11498.txt",
+    "doc_22598.txt",
+    "doc_11516.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Peter J. Woolley’s area of expertise, as described in the passage?",
+  "response": [
+    "doc_16116.txt",
+    "doc_14666.txt",
+    "doc_11702.txt",
+    "doc_11700.txt",
+    "doc_21973.txt"
+  ]
+}

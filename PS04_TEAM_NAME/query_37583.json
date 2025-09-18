@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the individual awarded the Order of the First Class Knight by the Finnish government?",
+  "response": [
+    "doc_23491.txt",
+    "doc_23490.txt",
+    "doc_3883.txt",
+    "doc_23485.txt",
+    "doc_3882.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What action did the Commission take regarding the sectoral driving ban in Austria?",
+  "response": [
+    "doc_8866.txt",
+    "doc_2719.txt",
+    "doc_23787.txt",
+    "doc_10226.txt",
+    "doc_21424.txt"
+  ]
+}

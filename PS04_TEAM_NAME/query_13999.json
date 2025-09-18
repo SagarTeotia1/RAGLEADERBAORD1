@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary cause of the 19 May 2000 coup d’état in Fiji?",
+  "response": [
+    "doc_23099.txt",
+    "doc_23094.txt",
+    "doc_23103.txt",
+    "doc_23101.txt",
+    "doc_4688.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the proposed mechanism for managing the Schengen Information System?",
+  "response": [
+    "doc_7293.txt",
+    "doc_17248.txt",
+    "doc_7296.txt",
+    "doc_7291.txt",
+    "doc_7292.txt"
+  ]
+}

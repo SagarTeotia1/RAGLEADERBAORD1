@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did Kent see while taking the subway?",
+  "response": [
+    "doc_18343.txt",
+    "doc_18339.txt",
+    "doc_18345.txt",
+    "doc_14742.txt",
+    "doc_18344.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many players in NFL history have rushed for 1,000 yards in a season?",
+  "response": [
+    "doc_11281.txt",
+    "doc_6201.txt",
+    "doc_22645.txt",
+    "doc_22638.txt",
+    "doc_6826.txt"
+  ]
+}

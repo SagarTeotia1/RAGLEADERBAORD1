@@ -1,0 +1,10 @@
+{
+  "query": "What was Nebraska’s football record in 1967?",
+  "response": [
+    "doc_8503.txt",
+    "doc_24234.txt",
+    "doc_24235.txt",
+    "doc_24240.txt",
+    "doc_24238.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Greg and Donna’s occupation?",
+  "response": [
+    "doc_22282.txt",
+    "doc_22288.txt",
+    "doc_4406.txt",
+    "doc_9698.txt",
+    "doc_17172.txt"
+  ]
+}

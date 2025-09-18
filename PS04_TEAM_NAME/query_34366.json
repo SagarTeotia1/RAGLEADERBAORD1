@@ -1,0 +1,10 @@
+{
+  "query": "Which four artists are listed as having songs featured in the “Summer Songs 1958-2015” compilation?",
+  "response": [
+    "doc_19992.txt",
+    "doc_19991.txt",
+    "doc_11424.txt",
+    "doc_19996.txt",
+    "doc_11425.txt"
+  ]
+}

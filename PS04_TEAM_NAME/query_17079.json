@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Ruth Pryor perform the role of the Swan Queen in Swan Lake?",
+  "response": [
+    "doc_9901.txt",
+    "doc_9903.txt",
+    "doc_9887.txt",
+    "doc_18765.txt",
+    "doc_13809.txt"
+  ]
+}

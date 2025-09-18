@@ -1,0 +1,10 @@
+{
+  "query": "What specific directives were the oral questions submitted to the Council regarding?",
+  "response": [
+    "doc_10308.txt",
+    "doc_8324.txt",
+    "doc_3330.txt",
+    "doc_1427.txt",
+    "doc_17964.txt"
+  ]
+}

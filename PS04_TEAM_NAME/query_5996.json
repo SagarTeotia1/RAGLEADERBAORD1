@@ -1,0 +1,10 @@
+{
+  "query": "What annual festival is mentioned as occurring after the New Orleans Jazz and Heritage Festival?",
+  "response": [
+    "doc_3500.txt",
+    "doc_3512.txt",
+    "doc_3514.txt",
+    "doc_3515.txt",
+    "doc_3510.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what geographical area is defined by three island groups in the Pacific Ocean?",
+  "response": [
+    "doc_9614.txt",
+    "doc_9611.txt",
+    "doc_9612.txt",
+    "doc_6915.txt",
+    "doc_9613.txt"
+  ]
+}

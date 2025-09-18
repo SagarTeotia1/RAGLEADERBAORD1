@@ -1,0 +1,10 @@
+{
+  "query": "Which private equity firm invested in LenderLive, and where is LenderLive based?",
+  "response": [
+    "doc_21495.txt",
+    "doc_21493.txt",
+    "doc_21496.txt",
+    "doc_273.txt",
+    "doc_277.txt"
+  ]
+}

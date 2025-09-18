@@ -1,0 +1,10 @@
+{
+  "query": "What types of attractions are mentioned as being found in Wisconsin during a tour?",
+  "response": [
+    "doc_20938.txt",
+    "doc_23825.txt",
+    "doc_23823.txt",
+    "doc_23824.txt",
+    "doc_21210.txt"
+  ]
+}

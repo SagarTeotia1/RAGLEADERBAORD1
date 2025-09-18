@@ -1,0 +1,10 @@
+{
+  "query": "In what century did Sir Joshua Reynolds primarily work as a painter?",
+  "response": [
+    "doc_20408.txt",
+    "doc_20411.txt",
+    "doc_20416.txt",
+    "doc_20415.txt",
+    "doc_20407.txt"
+  ]
+}

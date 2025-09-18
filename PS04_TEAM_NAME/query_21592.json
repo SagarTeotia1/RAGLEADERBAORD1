@@ -1,0 +1,10 @@
+{
+  "query": "What is George Steinbrenner’s title according to the provided links?",
+  "response": [
+    "doc_12435.txt",
+    "doc_12432.txt",
+    "doc_12434.txt",
+    "doc_12438.txt",
+    "doc_12433.txt"
+  ]
+}

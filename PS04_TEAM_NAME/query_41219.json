@@ -1,0 +1,10 @@
+{
+  "query": "Which historical novel series did Hilary Mantel write, and what is the subject matter of that series?",
+  "response": [
+    "doc_22251.txt",
+    "doc_20546.txt",
+    "doc_17757.txt",
+    "doc_17767.txt",
+    "doc_22255.txt"
+  ]
+}

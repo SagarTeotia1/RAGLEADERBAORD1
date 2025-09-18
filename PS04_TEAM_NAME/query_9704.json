@@ -1,0 +1,10 @@
+{
+  "query": "What is Steven Bochco’s involvement with the TNT series *Murder in the First*?",
+  "response": [
+    "doc_5604.txt",
+    "doc_5596.txt",
+    "doc_5595.txt",
+    "doc_5605.txt",
+    "doc_5594.txt"
+  ]
+}

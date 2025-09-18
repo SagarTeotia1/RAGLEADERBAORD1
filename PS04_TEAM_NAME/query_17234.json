@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was revealed about the pirates by Ruth?",
+  "response": [
+    "doc_9966.txt",
+    "doc_20011.txt",
+    "doc_20016.txt",
+    "doc_18458.txt",
+    "doc_18444.txt"
+  ]
+}

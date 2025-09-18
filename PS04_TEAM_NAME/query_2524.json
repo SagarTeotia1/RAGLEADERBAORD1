@@ -1,0 +1,10 @@
+{
+  "query": "What role did Buck play on the television series *Dark Shadows*?",
+  "response": [
+    "doc_1490.txt",
+    "doc_7078.txt",
+    "doc_23560.txt",
+    "doc_22682.txt",
+    "doc_21391.txt"
+  ]
+}

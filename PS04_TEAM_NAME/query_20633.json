@@ -1,0 +1,10 @@
+{
+  "query": "What operating systems are required for Android smartphones?",
+  "response": [
+    "doc_14437.txt",
+    "doc_23850.txt",
+    "doc_14433.txt",
+    "doc_4336.txt",
+    "doc_12059.txt"
+  ]
+}

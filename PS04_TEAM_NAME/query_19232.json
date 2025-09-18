@@ -1,0 +1,10 @@
+{
+  "query": "Who wrote the screenplay for *Brokeback Mountain*?",
+  "response": [
+    "doc_4920.txt",
+    "doc_4919.txt",
+    "doc_16175.txt",
+    "doc_16653.txt",
+    "doc_14342.txt"
+  ]
+}

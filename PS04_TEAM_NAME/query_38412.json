@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate length of Interstate 80 in Wyoming, from its Utah border to its Nebraska border?",
+  "response": [
+    "doc_20376.txt",
+    "doc_22539.txt",
+    "doc_18136.txt",
+    "doc_21711.txt",
+    "doc_18131.txt"
+  ]
+}

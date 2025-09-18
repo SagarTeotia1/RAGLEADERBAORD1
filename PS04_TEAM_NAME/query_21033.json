@@ -1,0 +1,10 @@
+{
+  "query": "What terms are used to describe Christians in the provided documents, and what do they signify?",
+  "response": [
+    "doc_12137.txt",
+    "doc_12141.txt",
+    "doc_12135.txt",
+    "doc_12136.txt",
+    "doc_12139.txt"
+  ]
+}

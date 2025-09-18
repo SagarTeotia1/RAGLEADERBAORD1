@@ -1,0 +1,10 @@
+{
+  "query": "What film directed by Francis Ford Coppola is mentioned in the provided links?",
+  "response": [
+    "doc_10925.txt",
+    "doc_10924.txt",
+    "doc_10926.txt",
+    "doc_10929.txt",
+    "doc_10928.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which groups of Members of the European Parliament debated Euro-Mediterranean relations?",
+  "response": [
+    "doc_11103.txt",
+    "doc_11104.txt",
+    "doc_11968.txt",
+    "doc_2493.txt",
+    "doc_2484.txt"
+  ]
+}

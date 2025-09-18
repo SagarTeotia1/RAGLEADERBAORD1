@@ -1,0 +1,10 @@
+{
+  "query": "What Partnership Agreement was signed in Cotonou on June 23, 2000, and subsequently revised in Luxembourg on June 25, 2005?",
+  "response": [
+    "doc_4029.txt",
+    "doc_16821.txt",
+    "doc_16823.txt",
+    "doc_8324.txt",
+    "doc_16818.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which countries are identified as western Slavs according to the provided text?",
+  "response": [
+    "doc_7204.txt",
+    "doc_7217.txt",
+    "doc_7209.txt",
+    "doc_7213.txt",
+    "doc_7210.txt"
+  ]
+}

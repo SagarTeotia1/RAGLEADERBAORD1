@@ -1,0 +1,10 @@
+{
+  "query": "Who volunteered financial support for the Naval Society?",
+  "response": [
+    "doc_9635.txt",
+    "doc_9639.txt",
+    "doc_9636.txt",
+    "doc_9641.txt",
+    "doc_51.txt"
+  ]
+}

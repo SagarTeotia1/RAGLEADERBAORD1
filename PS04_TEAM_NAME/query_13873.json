@@ -1,0 +1,10 @@
+{
+  "query": "Which actors appeared in the film “Lucas”?",
+  "response": [
+    "doc_10357.txt",
+    "doc_10358.txt",
+    "doc_18863.txt",
+    "doc_9275.txt",
+    "doc_10360.txt"
+  ]
+}

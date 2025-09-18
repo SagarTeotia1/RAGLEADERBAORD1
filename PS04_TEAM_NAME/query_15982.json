@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many people lived within the forests covering Maine and the Canadian Maritime Provinces in 1600?",
+  "response": [
+    "doc_9250.txt",
+    "doc_9249.txt",
+    "doc_9251.txt",
+    "doc_9257.txt",
+    "doc_9254.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate time period of Queen Elizabeth I’s reign?",
+  "response": [
+    "doc_24099.txt",
+    "doc_24100.txt",
+    "doc_461.txt",
+    "doc_23555.txt",
+    "doc_460.txt"
+  ]
+}

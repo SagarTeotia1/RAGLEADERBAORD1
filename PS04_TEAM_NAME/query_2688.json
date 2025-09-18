@@ -1,0 +1,10 @@
+{
+  "query": "What is the typical metered taxi rate for travel within a 12-mile radius of downtown Boston?",
+  "response": [
+    "doc_1614.txt",
+    "doc_1615.txt",
+    "doc_1608.txt",
+    "doc_1613.txt",
+    "doc_1607.txt"
+  ]
+}

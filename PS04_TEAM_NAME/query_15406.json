@@ -1,0 +1,10 @@
+{
+  "query": "What did Samson do with a lion?",
+  "response": [
+    "doc_8908.txt",
+    "doc_8905.txt",
+    "doc_8900.txt",
+    "doc_8902.txt",
+    "doc_8901.txt"
+  ]
+}

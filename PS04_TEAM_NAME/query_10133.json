@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred in England several years before the Second Empire, involving a country house?",
+  "response": [
+    "doc_3618.txt",
+    "doc_3612.txt",
+    "doc_3616.txt",
+    "doc_3615.txt",
+    "doc_3623.txt"
+  ]
+}

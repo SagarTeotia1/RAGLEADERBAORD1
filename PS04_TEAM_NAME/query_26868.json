@@ -1,0 +1,10 @@
+{
+  "query": "What action did the Council take regarding the date of application for the forthcoming Regulation?",
+  "response": [
+    "doc_10308.txt",
+    "doc_20849.txt",
+    "doc_20830.txt",
+    "doc_20823.txt",
+    "doc_20832.txt"
+  ]
+}

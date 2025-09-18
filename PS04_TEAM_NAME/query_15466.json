@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Burroughs take on the role of mayor of Newark, New Jersey?",
+  "response": [
+    "doc_24008.txt",
+    "doc_7556.txt",
+    "doc_18257.txt",
+    "doc_14457.txt",
+    "doc_19471.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which office was established by the Constitution of the United States, with Edmund Randolph involved?",
+  "response": [
+    "doc_17285.txt",
+    "doc_17284.txt",
+    "doc_17282.txt",
+    "doc_17286.txt",
+    "doc_17288.txt"
+  ]
+}

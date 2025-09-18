@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what action did a man take regarding his name in relation to Al Capone?",
+  "response": [
+    "doc_12242.txt",
+    "doc_12241.txt",
+    "doc_12234.txt",
+    "doc_12235.txt",
+    "doc_12249.txt"
+  ]
+}

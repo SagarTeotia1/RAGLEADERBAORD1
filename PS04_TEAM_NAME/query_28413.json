@@ -1,0 +1,10 @@
+{
+  "query": "What actions were Roger Chillingworth and the Bristol ship commander observed doing?",
+  "response": [
+    "doc_10409.txt",
+    "doc_10413.txt",
+    "doc_12040.txt",
+    "doc_12034.txt",
+    "doc_10416.txt"
+  ]
+}

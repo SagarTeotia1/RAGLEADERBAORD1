@@ -1,0 +1,10 @@
+{
+  "query": "For which NFL team does Dak Prescott play?",
+  "response": [
+    "doc_8088.txt",
+    "doc_8087.txt",
+    "doc_8086.txt",
+    "doc_6197.txt",
+    "doc_5388.txt"
+  ]
+}

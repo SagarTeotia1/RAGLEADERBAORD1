@@ -1,0 +1,10 @@
+{
+  "query": "According to the article from The Divine Mercy Message, what is Mary believed to do?",
+  "response": [
+    "doc_9318.txt",
+    "doc_9312.txt",
+    "doc_14469.txt",
+    "doc_9322.txt",
+    "doc_9320.txt"
+  ]
+}

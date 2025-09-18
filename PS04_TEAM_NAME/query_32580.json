@@ -1,0 +1,10 @@
+{
+  "query": "What was Mahatma Gandhi’s primary focus during his life, as indicated in the provided text?",
+  "response": [
+    "doc_1411.txt",
+    "doc_1406.txt",
+    "doc_1414.txt",
+    "doc_1404.txt",
+    "doc_1410.txt"
+  ]
+}

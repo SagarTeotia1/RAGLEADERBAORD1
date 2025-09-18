@@ -1,0 +1,10 @@
+{
+  "query": "What natural phenomenon can be frequently observed at Cumberland Falls?",
+  "response": [
+    "doc_20938.txt",
+    "doc_3323.txt",
+    "doc_12700.txt",
+    "doc_12687.txt",
+    "doc_12701.txt"
+  ]
+}

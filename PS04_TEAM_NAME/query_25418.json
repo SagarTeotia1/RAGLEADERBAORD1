@@ -1,0 +1,10 @@
+{
+  "query": "Which museum houses medieval art from The Met, and what kind of setting does it have?",
+  "response": [
+    "doc_20379.txt",
+    "doc_14737.txt",
+    "doc_20382.txt",
+    "doc_14728.txt",
+    "doc_14747.txt"
+  ]
+}

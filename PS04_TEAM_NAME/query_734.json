@@ -1,0 +1,10 @@
+{
+  "query": "What was Robert de Vere’s title, and what role did he have in King Richard II’s court?",
+  "response": [
+    "doc_431.txt",
+    "doc_460.txt",
+    "doc_458.txt",
+    "doc_464.txt",
+    "doc_461.txt"
+  ]
+}

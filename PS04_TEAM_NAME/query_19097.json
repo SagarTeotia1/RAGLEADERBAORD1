@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is Oprah Winfrey known for?",
+  "response": [
+    "doc_4086.txt",
+    "doc_4091.txt",
+    "doc_11079.txt",
+    "doc_4098.txt",
+    "doc_4099.txt"
+  ]
+}

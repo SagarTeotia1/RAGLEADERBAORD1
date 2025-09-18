@@ -1,0 +1,10 @@
+{
+  "query": "Which actors are mentioned as starring in “The Lost World: Jurassic Park”?",
+  "response": [
+    "doc_12870.txt",
+    "doc_12868.txt",
+    "doc_12876.txt",
+    "doc_12875.txt",
+    "doc_12878.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Matthau’s role in the 2000 film “Hanging Up”?",
+  "response": [
+    "doc_18099.txt",
+    "doc_18097.txt",
+    "doc_18098.txt",
+    "doc_18096.txt",
+    "doc_18100.txt"
+  ]
+}

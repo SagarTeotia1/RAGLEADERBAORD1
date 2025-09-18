@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Jem’s debut album, “Finally Woken,” released?",
+  "response": [
+    "doc_7199.txt",
+    "doc_20050.txt",
+    "doc_20044.txt",
+    "doc_20046.txt",
+    "doc_20047.txt"
+  ]
+}

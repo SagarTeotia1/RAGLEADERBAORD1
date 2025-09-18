@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the rate of forest decline in France as of 200510?",
+  "response": [
+    "doc_21567.txt",
+    "doc_17121.txt",
+    "doc_4315.txt",
+    "doc_15124.txt",
+    "doc_20347.txt"
+  ]
+}

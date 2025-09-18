@@ -1,0 +1,10 @@
+{
+  "query": "What was John Snow investigating in relation to water contamination?",
+  "response": [
+    "doc_6788.txt",
+    "doc_19794.txt",
+    "doc_19787.txt",
+    "doc_18282.txt",
+    "doc_19789.txt"
+  ]
+}

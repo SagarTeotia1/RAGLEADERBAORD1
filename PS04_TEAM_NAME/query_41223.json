@@ -1,0 +1,10 @@
+{
+  "query": "What did Hilary Mantel describe the book as?",
+  "response": [
+    "doc_638.txt",
+    "doc_641.txt",
+    "doc_20546.txt",
+    "doc_17767.txt",
+    "doc_17757.txt"
+  ]
+}

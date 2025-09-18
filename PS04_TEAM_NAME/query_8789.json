@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred regarding Kim Kardashian and her family, as reported in the CBS Dallas/Fort Worth article?",
+  "response": [
+    "doc_5068.txt",
+    "doc_9391.txt",
+    "doc_14337.txt",
+    "doc_17312.txt",
+    "doc_3104.txt"
+  ]
+}

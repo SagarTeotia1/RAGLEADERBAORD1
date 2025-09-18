@@ -1,0 +1,10 @@
+{
+  "query": "What issue related to the subsoil of Barcelona led to the Zona Franca Metro Line No 9 being stuck underground for a year, as highlighted in the passage?",
+  "response": [
+    "doc_1006.txt",
+    "doc_1007.txt",
+    "doc_17655.txt",
+    "doc_1009.txt",
+    "doc_7575.txt"
+  ]
+}

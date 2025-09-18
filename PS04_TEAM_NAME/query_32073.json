@@ -1,0 +1,10 @@
+{
+  "query": "What is the maximum mortgage amount allowed when applying for a Dutch mortgage?",
+  "response": [
+    "doc_24226.txt",
+    "doc_3341.txt",
+    "doc_21492.txt",
+    "doc_15349.txt",
+    "doc_21380.txt"
+  ]
+}

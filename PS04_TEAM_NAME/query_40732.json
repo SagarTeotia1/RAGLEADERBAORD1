@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many people live in Berlin?",
+  "response": [
+    "doc_23818.txt",
+    "doc_23819.txt",
+    "doc_3334.txt",
+    "doc_876.txt",
+    "doc_874.txt"
+  ]
+}

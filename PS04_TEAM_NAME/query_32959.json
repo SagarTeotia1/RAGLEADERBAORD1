@@ -1,0 +1,10 @@
+{
+  "query": "Who was Jann Wenner?",
+  "response": [
+    "doc_19187.txt",
+    "doc_19188.txt",
+    "doc_19190.txt",
+    "doc_19202.txt",
+    "doc_19193.txt"
+  ]
+}

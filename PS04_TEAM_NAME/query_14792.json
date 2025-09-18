@@ -1,0 +1,10 @@
+{
+  "query": "What specific item was Elizabeth taking out of the chest at the beginning of the film, according to a movie correction?",
+  "response": [
+    "doc_8475.txt",
+    "doc_8479.txt",
+    "doc_8476.txt",
+    "doc_8481.txt",
+    "doc_8472.txt"
+  ]
+}

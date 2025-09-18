@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was Pocahontas’s relationship with John Smith described as, and what consequence followed?",
+  "response": [
+    "doc_14861.txt",
+    "doc_14862.txt",
+    "doc_14863.txt",
+    "doc_14858.txt",
+    "doc_14859.txt"
+  ]
+}

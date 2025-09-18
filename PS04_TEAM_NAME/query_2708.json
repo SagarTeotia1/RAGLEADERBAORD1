@@ -1,0 +1,10 @@
+{
+  "query": "What event is the European Parliament commemorating on 9 May, and what is its significance?",
+  "response": [
+    "doc_1628.txt",
+    "doc_1630.txt",
+    "doc_1627.txt",
+    "doc_1629.txt",
+    "doc_15249.txt"
+  ]
+}

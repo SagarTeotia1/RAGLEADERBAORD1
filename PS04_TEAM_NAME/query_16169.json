@@ -1,0 +1,10 @@
+{
+  "query": "When did the Codex Alimentarius Commission adopt a standard regarding fermented milk?",
+  "response": [
+    "doc_9361.txt",
+    "doc_16439.txt",
+    "doc_7870.txt",
+    "doc_7871.txt",
+    "doc_9113.txt"
+  ]
+}

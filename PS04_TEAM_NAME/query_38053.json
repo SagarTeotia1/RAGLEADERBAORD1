@@ -1,0 +1,10 @@
+{
+  "query": "Besides *Into the Woods*, what other film adaptation is based on the fairy tale *Jack and the Beanstalk*?",
+  "response": [
+    "doc_22308.txt",
+    "doc_22311.txt",
+    "doc_22313.txt",
+    "doc_22314.txt",
+    "doc_22309.txt"
+  ]
+}

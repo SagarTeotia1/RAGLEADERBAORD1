@@ -1,0 +1,10 @@
+{
+  "query": "What is the potential consequence for the Scottish salmon industry if compensation is not provided?",
+  "response": [
+    "doc_16980.txt",
+    "doc_12095.txt",
+    "doc_12160.txt",
+    "doc_20099.txt",
+    "doc_12098.txt"
+  ]
+}

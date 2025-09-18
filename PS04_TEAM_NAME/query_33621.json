@@ -1,0 +1,10 @@
+{
+  "query": "Which real-life serial killers are the characters Henry and Otis loosely based on?",
+  "response": [
+    "doc_11732.txt",
+    "doc_5325.txt",
+    "doc_9015.txt",
+    "doc_12248.txt",
+    "doc_3040.txt"
+  ]
+}

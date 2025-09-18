@@ -1,0 +1,10 @@
+{
+  "query": "Which rock band composed the soundtrack for the film *Flash Gordon*?",
+  "response": [
+    "doc_9786.txt",
+    "doc_10070.txt",
+    "doc_20903.txt",
+    "doc_2796.txt",
+    "doc_2792.txt"
+  ]
+}

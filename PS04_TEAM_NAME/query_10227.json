@@ -1,0 +1,10 @@
+{
+  "query": "Who designed the obverse and reverse of the colorized US Eisenhower Dollar?",
+  "response": [
+    "doc_5928.txt",
+    "doc_5916.txt",
+    "doc_5914.txt",
+    "doc_5911.txt",
+    "doc_5912.txt"
+  ]
+}

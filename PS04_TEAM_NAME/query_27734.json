@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what happened to Elijah Clark-Ginsberg?",
+  "response": [
+    "doc_15405.txt",
+    "doc_1818.txt",
+    "doc_4308.txt",
+    "doc_16148.txt",
+    "doc_16129.txt"
+  ]
+}

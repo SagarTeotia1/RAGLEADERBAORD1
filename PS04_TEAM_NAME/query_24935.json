@@ -1,0 +1,10 @@
+{
+  "query": "Who is Nicaragua’s national poet, and where can his tomb be found?",
+  "response": [
+    "doc_14500.txt",
+    "doc_14509.txt",
+    "doc_14504.txt",
+    "doc_14508.txt",
+    "doc_14506.txt"
+  ]
+}

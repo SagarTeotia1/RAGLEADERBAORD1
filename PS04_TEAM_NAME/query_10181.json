@@ -1,0 +1,10 @@
+{
+  "query": "What television series did *The Buccaneers* draw inspiration from?",
+  "response": [
+    "doc_5901.txt",
+    "doc_8454.txt",
+    "doc_20016.txt",
+    "doc_5909.txt",
+    "doc_9966.txt"
+  ]
+}

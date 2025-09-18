@@ -1,0 +1,10 @@
+{
+  "query": "What do the Greek words from which the word “geometry” originates literally mean?",
+  "response": [
+    "doc_4321.txt",
+    "doc_4319.txt",
+    "doc_4323.txt",
+    "doc_4325.txt",
+    "doc_4322.txt"
+  ]
+}

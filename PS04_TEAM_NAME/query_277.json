@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked articles, what was Muhammad Ali’s first and greatest love?",
+  "response": [
+    "doc_16958.txt",
+    "doc_3529.txt",
+    "doc_10581.txt",
+    "doc_1658.txt",
+    "doc_21224.txt"
+  ]
+}

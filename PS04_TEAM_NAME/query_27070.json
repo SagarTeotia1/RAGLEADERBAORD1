@@ -1,0 +1,10 @@
+{
+  "query": "What major championships did Dan Henderson win during his career?",
+  "response": [
+    "doc_15715.txt",
+    "doc_19640.txt",
+    "doc_3302.txt",
+    "doc_3303.txt",
+    "doc_19629.txt"
+  ]
+}

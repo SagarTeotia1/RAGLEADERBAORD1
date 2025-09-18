@@ -1,0 +1,10 @@
+{
+  "query": "How long did the Broadway musical *As You Like It* run before touring nationally?",
+  "response": [
+    "doc_248.txt",
+    "doc_17095.txt",
+    "doc_8894.txt",
+    "doc_17927.txt",
+    "doc_245.txt"
+  ]
+}

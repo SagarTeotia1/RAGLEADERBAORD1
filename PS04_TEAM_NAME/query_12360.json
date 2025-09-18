@@ -1,0 +1,10 @@
+{
+  "query": "What diner is frequented by Lorelai and Rory Gilmore?",
+  "response": [
+    "doc_7194.txt",
+    "doc_7197.txt",
+    "doc_7179.txt",
+    "doc_7193.txt",
+    "doc_7183.txt"
+  ]
+}

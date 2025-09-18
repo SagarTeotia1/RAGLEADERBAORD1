@@ -1,0 +1,10 @@
+{
+  "query": "Which committees will assist the Commission in carrying out the measures described in Article 8a, paragraph 1?",
+  "response": [
+    "doc_20813.txt",
+    "doc_20805.txt",
+    "doc_20809.txt",
+    "doc_20794.txt",
+    "doc_20795.txt"
+  ]
+}

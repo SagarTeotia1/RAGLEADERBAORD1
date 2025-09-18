@@ -1,0 +1,10 @@
+{
+  "query": "When was the Séminaire de Québec founded?",
+  "response": [
+    "doc_20266.txt",
+    "doc_21264.txt",
+    "doc_21252.txt",
+    "doc_11473.txt",
+    "doc_21257.txt"
+  ]
+}

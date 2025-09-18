@@ -1,0 +1,10 @@
+{
+  "query": "Can the Commission state whether Turkey recognizes the Republic of Cyprus?",
+  "response": [
+    "doc_7786.txt",
+    "doc_5453.txt",
+    "doc_19257.txt",
+    "doc_20313.txt",
+    "doc_9276.txt"
+  ]
+}

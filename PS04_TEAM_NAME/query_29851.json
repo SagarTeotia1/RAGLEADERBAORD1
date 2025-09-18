@@ -1,0 +1,10 @@
+{
+  "query": "What specific action should European institutions take to address public concerns?",
+  "response": [
+    "doc_17388.txt",
+    "doc_17382.txt",
+    "doc_17369.txt",
+    "doc_3090.txt",
+    "doc_16889.txt"
+  ]
+}

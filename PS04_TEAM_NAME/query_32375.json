@@ -1,0 +1,10 @@
+{
+  "query": "What is Zack Norman best known for, according to the passage?",
+  "response": [
+    "doc_13951.txt",
+    "doc_18634.txt",
+    "doc_22904.txt",
+    "doc_20066.txt",
+    "doc_22296.txt"
+  ]
+}

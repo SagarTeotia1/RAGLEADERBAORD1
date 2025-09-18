@@ -1,0 +1,10 @@
+{
+  "query": "What event, originating in Wyoming, is mentioned as part of a larger phenomenon seen “world-wide”?",
+  "response": [
+    "doc_7573.txt",
+    "doc_16255.txt",
+    "doc_23391.txt",
+    "doc_18132.txt",
+    "doc_7571.txt"
+  ]
+}

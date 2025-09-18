@@ -1,0 +1,10 @@
+{
+  "query": "What did Oliver say to the person he was talking to before taking a walk?",
+  "response": [
+    "doc_20552.txt",
+    "doc_20555.txt",
+    "doc_20540.txt",
+    "doc_20551.txt",
+    "doc_17987.txt"
+  ]
+}

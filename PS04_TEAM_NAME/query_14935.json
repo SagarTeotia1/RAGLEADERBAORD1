@@ -1,0 +1,10 @@
+{
+  "query": "When did Minister Margrethe Vestager make these statements?",
+  "response": [
+    "doc_8671.txt",
+    "doc_8665.txt",
+    "doc_8666.txt",
+    "doc_19528.txt",
+    "doc_942.txt"
+  ]
+}

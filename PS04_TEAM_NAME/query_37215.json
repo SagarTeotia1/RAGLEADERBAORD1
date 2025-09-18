@@ -1,0 +1,10 @@
+{
+  "query": "Besides Sodom and Gomorrah, which other city was also subject to a devastating event involving fire and brimstone, as referenced in several passages?",
+  "response": [
+    "doc_21761.txt",
+    "doc_21756.txt",
+    "doc_21768.txt",
+    "doc_21766.txt",
+    "doc_21762.txt"
+  ]
+}

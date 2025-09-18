@@ -1,0 +1,10 @@
+{
+  "query": "Which company created the mascot for the Green Giant brand?",
+  "response": [
+    "doc_0.txt",
+    "doc_1.txt",
+    "doc_5408.txt",
+    "doc_12195.txt",
+    "doc_19108.txt"
+  ]
+}

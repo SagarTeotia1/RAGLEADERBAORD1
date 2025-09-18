@@ -1,0 +1,10 @@
+{
+  "query": "According to the report, what is the Council’s stance regarding the proposed directive on asbestos exposure?",
+  "response": [
+    "doc_18505.txt",
+    "doc_16970.txt",
+    "doc_17253.txt",
+    "doc_17254.txt",
+    "doc_4676.txt"
+  ]
+}

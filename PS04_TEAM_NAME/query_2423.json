@@ -1,0 +1,10 @@
+{
+  "query": "What actions has Amnesty International taken to combat government attempts to block their website?",
+  "response": [
+    "doc_1431.txt",
+    "doc_1432.txt",
+    "doc_1439.txt",
+    "doc_1430.txt",
+    "doc_1428.txt"
+  ]
+}

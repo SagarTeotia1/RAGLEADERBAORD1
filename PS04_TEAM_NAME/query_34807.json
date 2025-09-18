@@ -1,0 +1,10 @@
+{
+  "query": "What was Theodore Roosevelt’s father involved in, and what event led to his death?",
+  "response": [
+    "doc_12674.txt",
+    "doc_12673.txt",
+    "doc_12675.txt",
+    "doc_12672.txt",
+    "doc_11665.txt"
+  ]
+}

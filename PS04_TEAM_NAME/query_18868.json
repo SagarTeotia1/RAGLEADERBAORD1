@@ -1,0 +1,10 @@
+{
+  "query": "What record did Pete Rose break before publishing his book?",
+  "response": [
+    "doc_10955.txt",
+    "doc_10960.txt",
+    "doc_10951.txt",
+    "doc_10954.txt",
+    "doc_10965.txt"
+  ]
+}

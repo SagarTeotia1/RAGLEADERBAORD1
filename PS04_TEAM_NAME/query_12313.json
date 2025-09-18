@@ -1,0 +1,10 @@
+{
+  "query": "Where is the “Gilmore Girls” revival currently streaming?",
+  "response": [
+    "doc_7182.txt",
+    "doc_7191.txt",
+    "doc_7188.txt",
+    "doc_7194.txt",
+    "doc_7187.txt"
+  ]
+}

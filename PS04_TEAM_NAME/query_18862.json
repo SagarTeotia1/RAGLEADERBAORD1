@@ -1,0 +1,10 @@
+{
+  "query": "Who is the Commanding General, First Army, mentioned in the passage?",
+  "response": [
+    "doc_6481.txt",
+    "doc_18393.txt",
+    "doc_4022.txt",
+    "doc_18392.txt",
+    "doc_6478.txt"
+  ]
+}

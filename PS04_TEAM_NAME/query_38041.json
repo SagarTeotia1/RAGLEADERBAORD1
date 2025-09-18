@@ -1,0 +1,10 @@
+{
+  "query": "What type of production is “Into the Woods” – a stage production or an animated film?",
+  "response": [
+    "doc_22309.txt",
+    "doc_22308.txt",
+    "doc_22307.txt",
+    "doc_22310.txt",
+    "doc_22324.txt"
+  ]
+}

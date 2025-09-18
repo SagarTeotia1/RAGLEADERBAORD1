@@ -1,0 +1,10 @@
+{
+  "query": "What style of painting is exemplified by “Autumn Rhythm: Number 30, 1950”?",
+  "response": [
+    "doc_9063.txt",
+    "doc_9068.txt",
+    "doc_9060.txt",
+    "doc_9069.txt",
+    "doc_9062.txt"
+  ]
+}

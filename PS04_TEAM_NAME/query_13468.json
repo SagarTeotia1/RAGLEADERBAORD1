@@ -1,0 +1,10 @@
+{
+  "query": "How many national tours has the National Theatre of the Deaf undertaken?",
+  "response": [
+    "doc_7875.txt",
+    "doc_1966.txt",
+    "doc_7876.txt",
+    "doc_9828.txt",
+    "doc_9833.txt"
+  ]
+}

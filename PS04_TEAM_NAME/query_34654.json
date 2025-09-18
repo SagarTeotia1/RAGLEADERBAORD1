@@ -1,0 +1,10 @@
+{
+  "query": "What is the Predelta National Park’s purpose, and where is it situated in relation to the Paraná River Delta?",
+  "response": [
+    "doc_20162.txt",
+    "doc_4340.txt",
+    "doc_8841.txt",
+    "doc_4338.txt",
+    "doc_8851.txt"
+  ]
+}

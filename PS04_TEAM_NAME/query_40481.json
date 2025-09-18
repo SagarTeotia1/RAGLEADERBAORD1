@@ -1,0 +1,10 @@
+{
+  "query": "According to official statistics, how many people died in the clashes in Kyrgyzstan?",
+  "response": [
+    "doc_23674.txt",
+    "doc_23673.txt",
+    "doc_19727.txt",
+    "doc_19733.txt",
+    "doc_19726.txt"
+  ]
+}

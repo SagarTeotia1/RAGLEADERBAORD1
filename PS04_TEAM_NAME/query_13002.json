@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what is Scientology’s reaction to attempts to criticize them?",
+  "response": [
+    "doc_7607.txt",
+    "doc_4634.txt",
+    "doc_1664.txt",
+    "doc_2464.txt",
+    "doc_2466.txt"
+  ]
+}

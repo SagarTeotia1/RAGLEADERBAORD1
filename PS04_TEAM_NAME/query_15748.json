@@ -1,0 +1,10 @@
+{
+  "query": "What was John the Baptist’s relationship to Herodias’s daughter?",
+  "response": [
+    "doc_9131.txt",
+    "doc_9128.txt",
+    "doc_9130.txt",
+    "doc_9132.txt",
+    "doc_9129.txt"
+  ]
+}

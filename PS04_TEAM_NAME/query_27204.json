@@ -1,0 +1,10 @@
+{
+  "query": "What types of weather patterns are associated with strong winds in the Hawaiian Islands?",
+  "response": [
+    "doc_15805.txt",
+    "doc_15796.txt",
+    "doc_15804.txt",
+    "doc_15792.txt",
+    "doc_15790.txt"
+  ]
+}

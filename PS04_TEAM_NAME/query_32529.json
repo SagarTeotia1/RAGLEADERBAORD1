@@ -1,0 +1,10 @@
+{
+  "query": "What books were published by Washington Irving between 1831 and 1835?",
+  "response": [
+    "doc_18975.txt",
+    "doc_18976.txt",
+    "doc_18977.txt",
+    "doc_18978.txt",
+    "doc_17767.txt"
+  ]
+}

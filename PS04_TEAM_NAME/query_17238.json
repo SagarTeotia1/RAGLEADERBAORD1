@@ -1,0 +1,10 @@
+{
+  "query": "Who witnessed Jim’s murder, and what was their age?",
+  "response": [
+    "doc_1567.txt",
+    "doc_20022.txt",
+    "doc_18825.txt",
+    "doc_3030.txt",
+    "doc_3036.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did “Car Talk” win a Peabody Award?",
+  "response": [
+    "doc_8708.txt",
+    "doc_23492.txt",
+    "doc_3047.txt",
+    "doc_12267.txt",
+    "doc_12928.txt"
+  ]
+}

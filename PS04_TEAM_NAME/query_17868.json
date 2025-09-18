@@ -1,0 +1,10 @@
+{
+  "query": "What was Gale Gordon’s profession before he joined *The Lucy Show*?",
+  "response": [
+    "doc_10352.txt",
+    "doc_10350.txt",
+    "doc_10349.txt",
+    "doc_10351.txt",
+    "doc_10355.txt"
+  ]
+}

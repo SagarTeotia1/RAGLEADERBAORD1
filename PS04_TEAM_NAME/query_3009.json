@@ -1,0 +1,10 @@
+{
+  "query": "Can you name two specific cases cited in the passage where the judiciary has acted in accordance with European standards?",
+  "response": [
+    "doc_19828.txt",
+    "doc_19823.txt",
+    "doc_3424.txt",
+    "doc_19827.txt",
+    "doc_22233.txt"
+  ]
+}

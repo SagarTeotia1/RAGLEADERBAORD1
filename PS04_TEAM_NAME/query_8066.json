@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of the Letter Post Manual as described in one of the linked documents?",
+  "response": [
+    "doc_4668.txt",
+    "doc_15997.txt",
+    "doc_4670.txt",
+    "doc_4669.txt",
+    "doc_4671.txt"
+  ]
+}

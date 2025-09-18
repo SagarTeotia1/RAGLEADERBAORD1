@@ -1,0 +1,10 @@
+{
+  "query": "Which artist’s music is available to stream on Deezer?",
+  "response": [
+    "doc_1425.txt",
+    "doc_1421.txt",
+    "doc_1423.txt",
+    "doc_1422.txt",
+    "doc_1424.txt"
+  ]
+}

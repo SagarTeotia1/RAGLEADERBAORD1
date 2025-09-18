@@ -1,0 +1,10 @@
+{
+  "query": "What is the location of the Belgian Consulate according to the passage?",
+  "response": [
+    "doc_14622.txt",
+    "doc_14623.txt",
+    "doc_21165.txt",
+    "doc_14619.txt",
+    "doc_14617.txt"
+  ]
+}

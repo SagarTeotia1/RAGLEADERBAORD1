@@ -1,0 +1,10 @@
+{
+  "query": "Which river does the Lake Oahe Dam border?",
+  "response": [
+    "doc_14048.txt",
+    "doc_14039.txt",
+    "doc_14053.txt",
+    "doc_14034.txt",
+    "doc_14046.txt"
+  ]
+}

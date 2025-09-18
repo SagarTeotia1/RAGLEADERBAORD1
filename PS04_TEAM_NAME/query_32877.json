@@ -1,0 +1,10 @@
+{
+  "query": "In 1968, what action did the Soviet Union and the people of Czechoslovakia undertake?",
+  "response": [
+    "doc_10982.txt",
+    "doc_6653.txt",
+    "doc_10981.txt",
+    "doc_15938.txt",
+    "doc_15931.txt"
+  ]
+}

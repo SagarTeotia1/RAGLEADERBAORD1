@@ -1,0 +1,10 @@
+{
+  "query": "What year was “Love’s Labour’s Lost,” a film adaptation of Shakespeare’s play, released?",
+  "response": [
+    "doc_781.txt",
+    "doc_782.txt",
+    "doc_216.txt",
+    "doc_23546.txt",
+    "doc_215.txt"
+  ]
+}

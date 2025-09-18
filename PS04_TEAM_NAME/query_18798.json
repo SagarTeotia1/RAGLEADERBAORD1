@@ -1,0 +1,10 @@
+{
+  "query": "What is Tupperware’s sales model described as?",
+  "response": [
+    "doc_10914.txt",
+    "doc_10913.txt",
+    "doc_18719.txt",
+    "doc_10915.txt",
+    "doc_10918.txt"
+  ]
+}

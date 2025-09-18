@@ -1,0 +1,10 @@
+{
+  "query": "In what village was Guru Nanak Dev born, and what is its current name?",
+  "response": [
+    "doc_12961.txt",
+    "doc_12968.txt",
+    "doc_12959.txt",
+    "doc_12972.txt",
+    "doc_12970.txt"
+  ]
+}

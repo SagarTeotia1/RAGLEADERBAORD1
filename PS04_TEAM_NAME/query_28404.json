@@ -1,0 +1,10 @@
+{
+  "query": "What is described as creating a Miami-like atmosphere in St. Armands?",
+  "response": [
+    "doc_569.txt",
+    "doc_7301.txt",
+    "doc_7316.txt",
+    "doc_3511.txt",
+    "doc_3513.txt"
+  ]
+}

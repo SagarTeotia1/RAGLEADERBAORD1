@@ -1,0 +1,10 @@
+{
+  "query": "Can you summarize the relevant EU law regarding membership restrictions on board directors?",
+  "response": [
+    "doc_828.txt",
+    "doc_23655.txt",
+    "doc_5477.txt",
+    "doc_13173.txt",
+    "doc_13191.txt"
+  ]
+}

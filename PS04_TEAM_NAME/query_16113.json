@@ -1,0 +1,10 @@
+{
+  "query": "Who was the first archbishop of Magdeburg, according to Thietmar of Merseburg?",
+  "response": [
+    "doc_22251.txt",
+    "doc_18414.txt",
+    "doc_7210.txt",
+    "doc_21509.txt",
+    "doc_7323.txt"
+  ]
+}

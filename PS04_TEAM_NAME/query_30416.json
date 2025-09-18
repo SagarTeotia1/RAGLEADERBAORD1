@@ -1,0 +1,10 @@
+{
+  "query": "When did Prince play shows at the Mellon Arena?",
+  "response": [
+    "doc_17693.txt",
+    "doc_17682.txt",
+    "doc_17687.txt",
+    "doc_17688.txt",
+    "doc_17677.txt"
+  ]
+}

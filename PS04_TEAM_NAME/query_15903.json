@@ -1,0 +1,10 @@
+{
+  "query": "Which EU policy document does the Commission highlight as particularly important for addressing the impacts of ocean acidification?",
+  "response": [
+    "doc_9205.txt",
+    "doc_8142.txt",
+    "doc_23626.txt",
+    "doc_24110.txt",
+    "doc_15949.txt"
+  ]
+}

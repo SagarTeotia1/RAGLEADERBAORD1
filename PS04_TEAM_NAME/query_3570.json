@@ -1,0 +1,10 @@
+{
+  "query": "Who was the junior Senator from Wisconsin who conducted hearings during “The Red Scare”?",
+  "response": [
+    "doc_2107.txt",
+    "doc_2095.txt",
+    "doc_2097.txt",
+    "doc_2089.txt",
+    "doc_2098.txt"
+  ]
+}

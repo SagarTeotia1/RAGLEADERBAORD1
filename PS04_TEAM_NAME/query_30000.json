@@ -1,0 +1,10 @@
+{
+  "query": "What type of nut is associated with Hawaii?",
+  "response": [
+    "doc_17430.txt",
+    "doc_17438.txt",
+    "doc_17437.txt",
+    "doc_17429.txt",
+    "doc_17433.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which city is the capital of Scotland?",
+  "response": [
+    "doc_8430.txt",
+    "doc_8429.txt",
+    "doc_8441.txt",
+    "doc_8439.txt",
+    "doc_8426.txt"
+  ]
+}

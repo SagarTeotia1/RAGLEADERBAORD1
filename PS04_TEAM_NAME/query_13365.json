@@ -1,0 +1,10 @@
+{
+  "query": "What television shows did Jeff Smith host?",
+  "response": [
+    "doc_7825.txt",
+    "doc_7822.txt",
+    "doc_7830.txt",
+    "doc_7818.txt",
+    "doc_7831.txt"
+  ]
+}

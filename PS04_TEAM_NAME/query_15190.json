@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the play by John Patrick mentioned in the passage?",
+  "response": [
+    "doc_8808.txt",
+    "doc_8804.txt",
+    "doc_8805.txt",
+    "doc_8801.txt",
+    "doc_8806.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what geological feature is located near Loch Ness?",
+  "response": [
+    "doc_375.txt",
+    "doc_370.txt",
+    "doc_378.txt",
+    "doc_373.txt",
+    "doc_376.txt"
+  ]
+}

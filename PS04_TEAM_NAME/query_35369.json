@@ -1,0 +1,10 @@
+{
+  "query": "What kind of trouble does Pinocchio get into during the movie?",
+  "response": [
+    "doc_20615.txt",
+    "doc_20622.txt",
+    "doc_20619.txt",
+    "doc_20614.txt",
+    "doc_20618.txt"
+  ]
+}

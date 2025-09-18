@@ -1,0 +1,10 @@
+{
+  "query": "What is De La Rosa’s ERA this year?",
+  "response": [
+    "doc_2366.txt",
+    "doc_2365.txt",
+    "doc_2361.txt",
+    "doc_2351.txt",
+    "doc_2360.txt"
+  ]
+}

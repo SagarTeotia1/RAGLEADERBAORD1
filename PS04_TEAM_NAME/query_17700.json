@@ -1,0 +1,10 @@
+{
+  "query": "What musical adaptation was being produced in Heidelberg until November 26, 1924?",
+  "response": [
+    "doc_10270.txt",
+    "doc_10269.txt",
+    "doc_10276.txt",
+    "doc_248.txt",
+    "doc_10268.txt"
+  ]
+}

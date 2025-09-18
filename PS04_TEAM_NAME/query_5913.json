@@ -1,0 +1,10 @@
+{
+  "query": "If claiming interest, what are the options for specifying the interest rate (e.g., a percentage above the ECB base rate or ‘other’)?",
+  "response": [
+    "doc_3444.txt",
+    "doc_3443.txt",
+    "doc_11960.txt",
+    "doc_3442.txt",
+    "doc_3426.txt"
+  ]
+}

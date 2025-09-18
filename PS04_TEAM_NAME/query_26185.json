@@ -1,0 +1,10 @@
+{
+  "query": "What type of real estate is available for sale in Dong Nai?",
+  "response": [
+    "doc_15217.txt",
+    "doc_15221.txt",
+    "doc_15218.txt",
+    "doc_15222.txt",
+    "doc_15214.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What television show did Scott Wolf appear in during the 1990s?",
+  "response": [
+    "doc_19271.txt",
+    "doc_19280.txt",
+    "doc_19274.txt",
+    "doc_19278.txt",
+    "doc_19273.txt"
+  ]
+}

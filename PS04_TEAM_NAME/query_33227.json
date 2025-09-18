@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was a previous government program in California related to wildlife?",
+  "response": [
+    "doc_14328.txt",
+    "doc_14327.txt",
+    "doc_14331.txt",
+    "doc_19332.txt",
+    "doc_14330.txt"
+  ]
+}

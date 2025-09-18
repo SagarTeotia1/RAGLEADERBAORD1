@@ -1,0 +1,10 @@
+{
+  "query": "Which film featured Mary Garden in her film debut and is considered a major financial failure?",
+  "response": [
+    "doc_18826.txt",
+    "doc_4595.txt",
+    "doc_18827.txt",
+    "doc_18824.txt",
+    "doc_14391.txt"
+  ]
+}

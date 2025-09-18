@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Emma published, according to the passage?",
+  "response": [
+    "doc_7976.txt",
+    "doc_2329.txt",
+    "doc_7980.txt",
+    "doc_7975.txt",
+    "doc_2332.txt"
+  ]
+}

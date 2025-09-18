@@ -1,0 +1,10 @@
+{
+  "query": "Which rapper collaborated with Rihanna on the song “Love the Way You Lie (Part II)”?",
+  "response": [
+    "doc_18601.txt",
+    "doc_18602.txt",
+    "doc_18603.txt",
+    "doc_11679.txt",
+    "doc_15613.txt"
+  ]
+}

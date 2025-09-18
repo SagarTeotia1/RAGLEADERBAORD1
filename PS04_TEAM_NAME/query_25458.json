@@ -1,0 +1,10 @@
+{
+  "query": "In June 1909, what event took place at the Indianapolis Motor Speedway?",
+  "response": [
+    "doc_9099.txt",
+    "doc_9086.txt",
+    "doc_9098.txt",
+    "doc_9092.txt",
+    "doc_9096.txt"
+  ]
+}

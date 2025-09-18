@@ -1,0 +1,10 @@
+{
+  "query": "Who portrayed Nathan Young in the television series “Misfits”?",
+  "response": [
+    "doc_6751.txt",
+    "doc_6753.txt",
+    "doc_3521.txt",
+    "doc_5240.txt",
+    "doc_185.txt"
+  ]
+}

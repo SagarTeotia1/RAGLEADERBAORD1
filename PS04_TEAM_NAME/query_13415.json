@@ -1,0 +1,10 @@
+{
+  "query": "What type of document was received from the Council regarding machinery and amending Directive 95/16/EC?",
+  "response": [
+    "doc_18013.txt",
+    "doc_18011.txt",
+    "doc_14566.txt",
+    "doc_18012.txt",
+    "doc_3243.txt"
+  ]
+}

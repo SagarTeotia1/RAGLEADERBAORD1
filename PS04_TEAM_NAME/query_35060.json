@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what type of content was included in the initial programming of the Noggin service?",
+  "response": [
+    "doc_20442.txt",
+    "doc_20439.txt",
+    "doc_20440.txt",
+    "doc_20436.txt",
+    "doc_20444.txt"
+  ]
+}

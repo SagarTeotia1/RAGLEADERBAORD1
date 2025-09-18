@@ -1,0 +1,10 @@
+{
+  "query": "Who is Patrick F. McManus and what type of writing does he do?",
+  "response": [
+    "doc_1724.txt",
+    "doc_1725.txt",
+    "doc_1726.txt",
+    "doc_1727.txt",
+    "doc_1723.txt"
+  ]
+}

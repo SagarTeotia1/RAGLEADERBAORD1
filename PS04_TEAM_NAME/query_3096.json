@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is San Francisco known for regarding car chases?",
+  "response": [
+    "doc_1887.txt",
+    "doc_1890.txt",
+    "doc_1888.txt",
+    "doc_1889.txt",
+    "doc_1886.txt"
+  ]
+}

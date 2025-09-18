@@ -1,0 +1,10 @@
+{
+  "query": "How many Tony Awards did the musical *Evita* win in 1980?",
+  "response": [
+    "doc_22622.txt",
+    "doc_22624.txt",
+    "doc_22628.txt",
+    "doc_22630.txt",
+    "doc_22631.txt"
+  ]
+}

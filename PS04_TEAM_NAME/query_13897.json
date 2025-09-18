@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, where did battles during the Revolutionary War frequently take place?",
+  "response": [
+    "doc_4303.txt",
+    "doc_4066.txt",
+    "doc_4310.txt",
+    "doc_4307.txt",
+    "doc_4305.txt"
+  ]
+}

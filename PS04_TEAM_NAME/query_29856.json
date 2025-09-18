@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is being proposed to improve democracy within the European decision-making process?",
+  "response": [
+    "doc_12150.txt",
+    "doc_22884.txt",
+    "doc_17350.txt",
+    "doc_22882.txt",
+    "doc_22883.txt"
+  ]
+}

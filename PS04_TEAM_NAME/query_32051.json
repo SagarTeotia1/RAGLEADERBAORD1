@@ -1,0 +1,10 @@
+{
+  "query": "According to the “Benjamin Franklin Papers” link, what role did Franklin have in 1729?",
+  "response": [
+    "doc_41.txt",
+    "doc_40.txt",
+    "doc_18662.txt",
+    "doc_52.txt",
+    "doc_51.txt"
+  ]
+}

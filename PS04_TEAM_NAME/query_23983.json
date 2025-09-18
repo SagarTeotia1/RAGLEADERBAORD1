@@ -1,0 +1,10 @@
+{
+  "query": "What type of ship was the SS Michael E, and what was a notable feature of its design?",
+  "response": [
+    "doc_21097.txt",
+    "doc_18157.txt",
+    "doc_21096.txt",
+    "doc_21112.txt",
+    "doc_21098.txt"
+  ]
+}

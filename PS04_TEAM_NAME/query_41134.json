@@ -1,0 +1,10 @@
+{
+  "query": "What is the historical origin of the term “Claymore”?",
+  "response": [
+    "doc_24089.txt",
+    "doc_24083.txt",
+    "doc_24088.txt",
+    "doc_24084.txt",
+    "doc_24085.txt"
+  ]
+}

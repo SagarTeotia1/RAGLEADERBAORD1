@@ -1,0 +1,10 @@
+{
+  "query": "What was the attempted plot involving the Super Bowl in the film *Black Sunday*?",
+  "response": [
+    "doc_18776.txt",
+    "doc_18781.txt",
+    "doc_18773.txt",
+    "doc_18780.txt",
+    "doc_18774.txt"
+  ]
+}

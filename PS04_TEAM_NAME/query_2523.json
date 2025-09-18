@@ -1,0 +1,10 @@
+{
+  "query": "Name two television shows featuring an actor who was nominated for an Academy Award.",
+  "response": [
+    "doc_1488.txt",
+    "doc_2265.txt",
+    "doc_20928.txt",
+    "doc_1492.txt",
+    "doc_1487.txt"
+  ]
+}

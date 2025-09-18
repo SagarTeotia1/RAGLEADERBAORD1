@@ -1,0 +1,10 @@
+{
+  "query": "What specific action did the European Parliament call for regarding the situation in Tunisia?",
+  "response": [
+    "doc_1656.txt",
+    "doc_15250.txt",
+    "doc_15468.txt",
+    "doc_3495.txt",
+    "doc_9920.txt"
+  ]
+}

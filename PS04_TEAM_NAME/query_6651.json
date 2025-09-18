@@ -1,0 +1,10 @@
+{
+  "query": "What was Mr. Harris’s assessment of a particular sale event?",
+  "response": [
+    "doc_23938.txt",
+    "doc_21494.txt",
+    "doc_23581.txt",
+    "doc_20124.txt",
+    "doc_21496.txt"
+  ]
+}

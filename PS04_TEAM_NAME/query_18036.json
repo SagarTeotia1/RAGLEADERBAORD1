@@ -1,0 +1,10 @@
+{
+  "query": "What foods were made by the speaker and John Thomson?",
+  "response": [
+    "doc_5270.txt",
+    "doc_10440.txt",
+    "doc_6695.txt",
+    "doc_19406.txt",
+    "doc_8225.txt"
+  ]
+}

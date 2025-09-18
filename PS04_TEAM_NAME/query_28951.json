@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Parliament’s role, as outlined in the text, in relation to EU citizens’ concerns about Union policies?",
+  "response": [
+    "doc_16882.txt",
+    "doc_16884.txt",
+    "doc_17382.txt",
+    "doc_17404.txt",
+    "doc_23233.txt"
+  ]
+}

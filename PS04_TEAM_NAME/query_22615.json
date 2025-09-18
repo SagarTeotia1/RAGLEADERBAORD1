@@ -1,0 +1,10 @@
+{
+  "query": "What is Georgios Toussas accused of having done?",
+  "response": [
+    "doc_13011.txt",
+    "doc_11948.txt",
+    "doc_21084.txt",
+    "doc_8585.txt",
+    "doc_20528.txt"
+  ]
+}

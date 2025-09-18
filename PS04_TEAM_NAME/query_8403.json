@@ -1,0 +1,10 @@
+{
+  "query": "Where was Mr. Mariano Parrucci located and what was his disability status?",
+  "response": [
+    "doc_17701.txt",
+    "doc_19567.txt",
+    "doc_22292.txt",
+    "doc_17705.txt",
+    "doc_17714.txt"
+  ]
+}

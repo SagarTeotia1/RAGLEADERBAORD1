@@ -1,0 +1,10 @@
+{
+  "query": "What was Raven doing in the episode \"Unhappy Medium\" that required her to use a psychic ability?",
+  "response": [
+    "doc_3352.txt",
+    "doc_3345.txt",
+    "doc_3342.txt",
+    "doc_3350.txt",
+    "doc_3349.txt"
+  ]
+}

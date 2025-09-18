@@ -1,0 +1,10 @@
+{
+  "query": "What did David, a veteran, enjoy as a young boy?",
+  "response": [
+    "doc_13686.txt",
+    "doc_13429.txt",
+    "doc_13545.txt",
+    "doc_13680.txt",
+    "doc_13935.txt"
+  ]
+}

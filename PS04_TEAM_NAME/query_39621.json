@@ -1,0 +1,10 @@
+{
+  "query": "What stage name did Maurice Barrymore use?",
+  "response": [
+    "doc_23203.txt",
+    "doc_23195.txt",
+    "doc_23198.txt",
+    "doc_7556.txt",
+    "doc_10353.txt"
+  ]
+}

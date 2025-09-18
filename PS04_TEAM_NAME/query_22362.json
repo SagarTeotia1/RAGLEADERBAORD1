@@ -1,0 +1,10 @@
+{
+  "query": "How does the Huffington Post article define a problematic statement regarding someone’s ability to do their job based on their race?",
+  "response": [
+    "doc_12887.txt",
+    "doc_1477.txt",
+    "doc_12885.txt",
+    "doc_12890.txt",
+    "doc_12886.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what radio show featured Red Skelton performing skits?",
+  "response": [
+    "doc_15907.txt",
+    "doc_15904.txt",
+    "doc_12261.txt",
+    "doc_15905.txt",
+    "doc_15906.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What neighborhoods border St. George?",
+  "response": [
+    "doc_15624.txt",
+    "doc_8952.txt",
+    "doc_15623.txt",
+    "doc_21163.txt",
+    "doc_21161.txt"
+  ]
+}

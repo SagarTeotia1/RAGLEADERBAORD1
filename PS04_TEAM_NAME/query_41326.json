@@ -1,0 +1,10 @@
+{
+  "query": "What metal was used for Irish coins from 1942 to 1968?",
+  "response": [
+    "doc_24223.txt",
+    "doc_24221.txt",
+    "doc_24212.txt",
+    "doc_24213.txt",
+    "doc_24224.txt"
+  ]
+}

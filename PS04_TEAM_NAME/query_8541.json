@@ -1,0 +1,10 @@
+{
+  "query": "What type of establishment hosted the Mayo holiday party?",
+  "response": [
+    "doc_5267.txt",
+    "doc_3505.txt",
+    "doc_20326.txt",
+    "doc_575.txt",
+    "doc_5058.txt"
+  ]
+}

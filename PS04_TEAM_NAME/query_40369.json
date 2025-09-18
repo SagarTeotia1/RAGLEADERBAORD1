@@ -1,0 +1,10 @@
+{
+  "query": "What are the primary responsibilities of the Agency, according to the text?",
+  "response": [
+    "doc_23666.txt",
+    "doc_8141.txt",
+    "doc_7813.txt",
+    "doc_8140.txt",
+    "doc_23634.txt"
+  ]
+}

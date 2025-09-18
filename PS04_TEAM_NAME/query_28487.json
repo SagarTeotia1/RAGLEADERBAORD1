@@ -1,0 +1,10 @@
+{
+  "query": "What temperature is ideal for Champagne?",
+  "response": [
+    "doc_16605.txt",
+    "doc_16601.txt",
+    "doc_16603.txt",
+    "doc_16602.txt",
+    "doc_16606.txt"
+  ]
+}

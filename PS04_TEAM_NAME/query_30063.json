@@ -1,0 +1,10 @@
+{
+  "query": "What is the total amount of payments related to the PDB, and how does it compare to the 2005 payment level?",
+  "response": [
+    "doc_17624.txt",
+    "doc_17551.txt",
+    "doc_17565.txt",
+    "doc_17538.txt",
+    "doc_17529.txt"
+  ]
+}

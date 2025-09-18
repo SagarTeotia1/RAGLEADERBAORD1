@@ -1,0 +1,10 @@
+{
+  "query": "What nationality was Pinchas Zukerman?",
+  "response": [
+    "doc_13615.txt",
+    "doc_10387.txt",
+    "doc_10388.txt",
+    "doc_10391.txt",
+    "doc_10400.txt"
+  ]
+}

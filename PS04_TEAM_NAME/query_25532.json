@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the world’s population, as indicated by the World Development Report 2012, live in rural areas?",
+  "response": [
+    "doc_19555.txt",
+    "doc_17362.txt",
+    "doc_9278.txt",
+    "doc_11335.txt",
+    "doc_9282.txt"
+  ]
+}

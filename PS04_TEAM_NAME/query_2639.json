@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a film about the battle of Iwo Jima?",
+  "response": [
+    "doc_1577.txt",
+    "doc_1580.txt",
+    "doc_1570.txt",
+    "doc_1575.txt",
+    "doc_1576.txt"
+  ]
+}

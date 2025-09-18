@@ -1,0 +1,10 @@
+{
+  "query": "What was the initial year of production for \"Jaane Jaan,\" despite its release in 1983?",
+  "response": [
+    "doc_12935.txt",
+    "doc_4748.txt",
+    "doc_14685.txt",
+    "doc_14684.txt",
+    "doc_22841.txt"
+  ]
+}

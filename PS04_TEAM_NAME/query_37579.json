@@ -1,0 +1,10 @@
+{
+  "query": "During his military career, who was awarded the Grand Cordon from Japan?",
+  "response": [
+    "doc_22013.txt",
+    "doc_22010.txt",
+    "doc_22022.txt",
+    "doc_22011.txt",
+    "doc_18393.txt"
+  ]
+}

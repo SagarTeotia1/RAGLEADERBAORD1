@@ -1,0 +1,10 @@
+{
+  "query": "When was the book “Meridian” originally published?",
+  "response": [
+    "doc_14275.txt",
+    "doc_14278.txt",
+    "doc_14264.txt",
+    "doc_14274.txt",
+    "doc_7636.txt"
+  ]
+}

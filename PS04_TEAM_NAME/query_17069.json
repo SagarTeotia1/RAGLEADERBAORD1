@@ -1,0 +1,10 @@
+{
+  "query": "What was the Commission’s assessment of the criteria proposed by the Danish authorities following the Court’s judgment?",
+  "response": [
+    "doc_9879.txt",
+    "doc_9880.txt",
+    "doc_14226.txt",
+    "doc_9874.txt",
+    "doc_18314.txt"
+  ]
+}

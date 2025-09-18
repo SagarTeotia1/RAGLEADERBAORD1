@@ -1,0 +1,10 @@
+{
+  "query": "What experience from Harper Lee’s childhood did the author draw upon when writing *In Cold Blood*?",
+  "response": [
+    "doc_3024.txt",
+    "doc_3026.txt",
+    "doc_3041.txt",
+    "doc_3025.txt",
+    "doc_3037.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the articles, what is one of the top targets for potential terrorist attacks in Europe?",
+  "response": [
+    "doc_14618.txt",
+    "doc_10131.txt",
+    "doc_407.txt",
+    "doc_80.txt",
+    "doc_81.txt"
+  ]
+}

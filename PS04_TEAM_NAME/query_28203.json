@@ -1,0 +1,10 @@
+{
+  "query": "According to the Commission’s calculations, what percentage of work is undeclared, and what is its impact on competitiveness per EU Member State?",
+  "response": [
+    "doc_16390.txt",
+    "doc_23471.txt",
+    "doc_19053.txt",
+    "doc_161.txt",
+    "doc_18443.txt"
+  ]
+}

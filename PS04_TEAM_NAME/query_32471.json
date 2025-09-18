@@ -1,0 +1,10 @@
+{
+  "query": "What film did Oliver Stone ask Emilio Estevez to star in?",
+  "response": [
+    "doc_18945.txt",
+    "doc_18944.txt",
+    "doc_3518.txt",
+    "doc_16966.txt",
+    "doc_3519.txt"
+  ]
+}

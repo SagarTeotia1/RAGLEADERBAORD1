@@ -1,0 +1,10 @@
+{
+  "query": "What was Croesus, the king of Lydia, doing at the time described in the provided texts?",
+  "response": [
+    "doc_503.txt",
+    "doc_504.txt",
+    "doc_509.txt",
+    "doc_513.txt",
+    "doc_515.txt"
+  ]
+}

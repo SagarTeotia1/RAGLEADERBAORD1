@@ -1,0 +1,10 @@
+{
+  "query": "What ingredients are featured in the dish described at Le First restaurant?",
+  "response": [
+    "doc_21932.txt",
+    "doc_15000.txt",
+    "doc_21928.txt",
+    "doc_8758.txt",
+    "doc_8765.txt"
+  ]
+}

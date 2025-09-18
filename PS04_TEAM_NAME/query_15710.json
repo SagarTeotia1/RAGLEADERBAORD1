@@ -1,0 +1,10 @@
+{
+  "query": "What is Fort Pickering, and when was its construction begun?",
+  "response": [
+    "doc_9109.txt",
+    "doc_16697.txt",
+    "doc_16687.txt",
+    "doc_10051.txt",
+    "doc_16685.txt"
+  ]
+}

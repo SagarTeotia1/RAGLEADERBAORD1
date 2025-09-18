@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the primary conflict in the film *Independence Day*?",
+  "response": [
+    "doc_21444.txt",
+    "doc_21446.txt",
+    "doc_21445.txt",
+    "doc_21461.txt",
+    "doc_21448.txt"
+  ]
+}

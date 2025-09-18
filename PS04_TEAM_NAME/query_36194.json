@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what was the Titanic’s size relative to other ships of the time?",
+  "response": [
+    "doc_21098.txt",
+    "doc_21099.txt",
+    "doc_18157.txt",
+    "doc_21097.txt",
+    "doc_21106.txt"
+  ]
+}

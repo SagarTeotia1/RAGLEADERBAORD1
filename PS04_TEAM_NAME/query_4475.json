@@ -1,0 +1,10 @@
+{
+  "query": "What bands were previously associated with Glass Cloud’s lead vocalist, Jerry Roush?",
+  "response": [
+    "doc_2602.txt",
+    "doc_20053.txt",
+    "doc_20045.txt",
+    "doc_2400.txt",
+    "doc_16276.txt"
+  ]
+}

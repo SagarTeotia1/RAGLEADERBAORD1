@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the title of a book by John Grisham?",
+  "response": [
+    "doc_19888.txt",
+    "doc_19885.txt",
+    "doc_19884.txt",
+    "doc_19889.txt",
+    "doc_19879.txt"
+  ]
+}

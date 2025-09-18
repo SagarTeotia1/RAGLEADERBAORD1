@@ -1,0 +1,10 @@
+{
+  "query": "What event will the Women’s Rights and Gender Equality Committee hold on 16 March?",
+  "response": [
+    "doc_7785.txt",
+    "doc_1719.txt",
+    "doc_5291.txt",
+    "doc_13312.txt",
+    "doc_17974.txt"
+  ]
+}

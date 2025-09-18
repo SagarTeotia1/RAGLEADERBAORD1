@@ -1,0 +1,10 @@
+{
+  "query": "When does the President call for nominations for the office of Ombudsman?",
+  "response": [
+    "doc_13290.txt",
+    "doc_13333.txt",
+    "doc_23601.txt",
+    "doc_13291.txt",
+    "doc_13334.txt"
+  ]
+}

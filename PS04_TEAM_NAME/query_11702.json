@@ -1,0 +1,10 @@
+{
+  "query": "What flower did the courtesan Camille consistently wear, according to Alexandre Dumas’s novel *La Dame aux Camélias*?",
+  "response": [
+    "doc_6808.txt",
+    "doc_6817.txt",
+    "doc_6809.txt",
+    "doc_6812.txt",
+    "doc_6816.txt"
+  ]
+}

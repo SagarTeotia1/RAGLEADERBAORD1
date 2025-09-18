@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary focus of the \"Game of Thrones\" article, as indicated by the text?",
+  "response": [
+    "doc_21229.txt",
+    "doc_8070.txt",
+    "doc_15101.txt",
+    "doc_4137.txt",
+    "doc_21615.txt"
+  ]
+}

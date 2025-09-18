@@ -1,0 +1,10 @@
+{
+  "query": "What discussions occurred in November 2007 involving the Turkish Foreign Minister and the EU troika?",
+  "response": [
+    "doc_2314.txt",
+    "doc_4133.txt",
+    "doc_12231.txt",
+    "doc_14543.txt",
+    "doc_7786.txt"
+  ]
+}

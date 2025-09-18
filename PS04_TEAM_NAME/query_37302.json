@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is the relationship between the Earth, Moon, and Sun during an eclipse?",
+  "response": [
+    "doc_21833.txt",
+    "doc_21840.txt",
+    "doc_21837.txt",
+    "doc_21838.txt",
+    "doc_21831.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who noticed artists and intellectuals, such as Eva Cockcroft, engaging in this collaboration?",
+  "response": [
+    "doc_4042.txt",
+    "doc_14660.txt",
+    "doc_14668.txt",
+    "doc_13666.txt",
+    "doc_14664.txt"
+  ]
+}

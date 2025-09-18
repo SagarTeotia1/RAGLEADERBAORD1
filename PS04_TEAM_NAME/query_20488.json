@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s current stance regarding a specific decree?",
+  "response": [
+    "doc_11821.txt",
+    "doc_23845.txt",
+    "doc_10501.txt",
+    "doc_20822.txt",
+    "doc_16441.txt"
+  ]
+}

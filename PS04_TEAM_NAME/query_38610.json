@@ -1,0 +1,10 @@
+{
+  "query": "What was a notable event involving Jim Marshall mentioned in the provided texts?",
+  "response": [
+    "doc_1570.txt",
+    "doc_1568.txt",
+    "doc_12269.txt",
+    "doc_1566.txt",
+    "doc_1574.txt"
+  ]
+}

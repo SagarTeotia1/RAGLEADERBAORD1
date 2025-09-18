@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided documents, what percentage of Conservative candidates were women in 2016?",
+  "response": [
+    "doc_9116.txt",
+    "doc_14803.txt",
+    "doc_9122.txt",
+    "doc_9118.txt",
+    "doc_9117.txt"
+  ]
+}

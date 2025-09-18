@@ -1,0 +1,10 @@
+{
+  "query": "What musical institutions has Bleu attended?",
+  "response": [
+    "doc_15243.txt",
+    "doc_15242.txt",
+    "doc_15246.txt",
+    "doc_15244.txt",
+    "doc_2376.txt"
+  ]
+}

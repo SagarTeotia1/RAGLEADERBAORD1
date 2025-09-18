@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which actress has won the most Emmy Awards among the *Seinfeld* cast?",
+  "response": [
+    "doc_4462.txt",
+    "doc_4459.txt",
+    "doc_4470.txt",
+    "doc_4464.txt",
+    "doc_4471.txt"
+  ]
+}

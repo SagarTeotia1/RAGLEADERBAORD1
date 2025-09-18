@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Little Mix release their debut single, “Cannonball”?",
+  "response": [
+    "doc_24092.txt",
+    "doc_17720.txt",
+    "doc_17723.txt",
+    "doc_17117.txt",
+    "doc_17118.txt"
+  ]
+}

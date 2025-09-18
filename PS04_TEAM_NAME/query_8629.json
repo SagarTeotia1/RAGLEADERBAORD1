@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was a reason for James Cameron’s departure from *Piranha II: The Spawning*?",
+  "response": [
+    "doc_4990.txt",
+    "doc_4991.txt",
+    "doc_4988.txt",
+    "doc_4984.txt",
+    "doc_4985.txt"
+  ]
+}

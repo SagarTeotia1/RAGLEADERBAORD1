@@ -1,0 +1,10 @@
+{
+  "query": "What museum is located in Shreveport, Louisiana, and what does it feature?",
+  "response": [
+    "doc_3512.txt",
+    "doc_3513.txt",
+    "doc_21161.txt",
+    "doc_12731.txt",
+    "doc_16586.txt"
+  ]
+}

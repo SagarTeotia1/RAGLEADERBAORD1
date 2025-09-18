@@ -1,0 +1,10 @@
+{
+  "query": "What was Stephen King’s complaint about Kubrick’s approach to *The Shining*?",
+  "response": [
+    "doc_3728.txt",
+    "doc_3727.txt",
+    "doc_3924.txt",
+    "doc_3720.txt",
+    "doc_3927.txt"
+  ]
+}

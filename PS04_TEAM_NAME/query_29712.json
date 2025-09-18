@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary purpose of the European Schools, as outlined in the report by Herbert Bösch?",
+  "response": [
+    "doc_21825.txt",
+    "doc_17267.txt",
+    "doc_19150.txt",
+    "doc_21824.txt",
+    "doc_19149.txt"
+  ]
+}

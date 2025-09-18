@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the band \"Alive Like Me\"?",
+  "response": [
+    "doc_20047.txt",
+    "doc_20049.txt",
+    "doc_20046.txt",
+    "doc_20043.txt",
+    "doc_20050.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the musical “It’s a Bird It’s a Plane It’s Superman!” premiere?",
+  "response": [
+    "doc_21358.txt",
+    "doc_21367.txt",
+    "doc_21371.txt",
+    "doc_21372.txt",
+    "doc_21370.txt"
+  ]
+}

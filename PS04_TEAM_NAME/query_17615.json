@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what type of music did Bing Crosby record in 1953?",
+  "response": [
+    "doc_9465.txt",
+    "doc_17784.txt",
+    "doc_9454.txt",
+    "doc_9458.txt",
+    "doc_10199.txt"
+  ]
+}

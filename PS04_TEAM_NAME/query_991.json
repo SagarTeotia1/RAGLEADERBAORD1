@@ -1,0 +1,10 @@
+{
+  "query": "According to the articles, what was the effect of the FBI report on Hillary Clinton’s presidential campaign?",
+  "response": [
+    "doc_10676.txt",
+    "doc_10671.txt",
+    "doc_22278.txt",
+    "doc_1660.txt",
+    "doc_10006.txt"
+  ]
+}

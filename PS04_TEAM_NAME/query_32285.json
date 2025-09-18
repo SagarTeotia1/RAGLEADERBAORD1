@@ -1,0 +1,10 @@
+{
+  "query": "Who starred in the film “Green Fire” alongside Stewart Granger?",
+  "response": [
+    "doc_18824.txt",
+    "doc_18826.txt",
+    "doc_18823.txt",
+    "doc_18827.txt",
+    "doc_18828.txt"
+  ]
+}

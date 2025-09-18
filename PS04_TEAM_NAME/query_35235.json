@@ -1,0 +1,10 @@
+{
+  "query": "The passage mentions Oliver Twist; what specific element of the novel is highlighted as a potentially impactful theme?",
+  "response": [
+    "doc_20539.txt",
+    "doc_20552.txt",
+    "doc_20544.txt",
+    "doc_20538.txt",
+    "doc_20542.txt"
+  ]
+}

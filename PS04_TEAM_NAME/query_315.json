@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of EU energy demand for oil is met from imports?",
+  "response": [
+    "doc_19176.txt",
+    "doc_175.txt",
+    "doc_19177.txt",
+    "doc_174.txt",
+    "doc_19178.txt"
+  ]
+}

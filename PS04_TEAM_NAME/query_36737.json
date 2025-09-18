@@ -1,0 +1,10 @@
+{
+  "query": "When was Microsoft PowerPoint officially launched?",
+  "response": [
+    "doc_21469.txt",
+    "doc_21477.txt",
+    "doc_21476.txt",
+    "doc_21471.txt",
+    "doc_21474.txt"
+  ]
+}

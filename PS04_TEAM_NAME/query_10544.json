@@ -1,0 +1,10 @@
+{
+  "query": "From which city is the person writing about Latin America?",
+  "response": [
+    "doc_8848.txt",
+    "doc_8851.txt",
+    "doc_16290.txt",
+    "doc_21177.txt",
+    "doc_14307.txt"
+  ]
+}

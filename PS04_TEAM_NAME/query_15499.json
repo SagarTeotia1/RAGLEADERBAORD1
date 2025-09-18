@@ -1,0 +1,10 @@
+{
+  "query": "In what year did this person work as a Professor of Acting in Film at UCLA?",
+  "response": [
+    "doc_7991.txt",
+    "doc_7987.txt",
+    "doc_8987.txt",
+    "doc_7994.txt",
+    "doc_8994.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What event is mentioned as occurring “10 years later” of the French Revolution?",
+  "response": [
+    "doc_10148.txt",
+    "doc_10145.txt",
+    "doc_10151.txt",
+    "doc_10149.txt",
+    "doc_18666.txt"
+  ]
+}

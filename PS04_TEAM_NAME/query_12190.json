@@ -1,0 +1,10 @@
+{
+  "query": "When was Nathaniel Hawthorne’s novel *Twice-Told Tales* published?",
+  "response": [
+    "doc_7128.txt",
+    "doc_7123.txt",
+    "doc_7121.txt",
+    "doc_7127.txt",
+    "doc_7125.txt"
+  ]
+}

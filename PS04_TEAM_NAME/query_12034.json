@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of Betty Edwards’s first book, and when was it published?",
+  "response": [
+    "doc_7044.txt",
+    "doc_7048.txt",
+    "doc_7045.txt",
+    "doc_7043.txt",
+    "doc_7042.txt"
+  ]
+}

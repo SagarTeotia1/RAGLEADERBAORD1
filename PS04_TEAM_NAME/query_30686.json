@@ -1,0 +1,10 @@
+{
+  "query": "What kind of museum is located inside the Holmenkollen Ski Jump?",
+  "response": [
+    "doc_17855.txt",
+    "doc_17851.txt",
+    "doc_17860.txt",
+    "doc_17852.txt",
+    "doc_17856.txt"
+  ]
+}

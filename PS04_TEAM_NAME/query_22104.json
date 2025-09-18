@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Hawker Hurricane restored and shown as a “classic fighter”?",
+  "response": [
+    "doc_12765.txt",
+    "doc_12767.txt",
+    "doc_12766.txt",
+    "doc_12768.txt",
+    "doc_12764.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific action is the European Parliament instructed to take regarding the Commission’s proposal?",
+  "response": [
+    "doc_19662.txt",
+    "doc_21624.txt",
+    "doc_20830.txt",
+    "doc_9874.txt",
+    "doc_14226.txt"
+  ]
+}

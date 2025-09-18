@@ -1,0 +1,10 @@
+{
+  "query": "What action does the European Parliament call on the Commission to take if the Commission intends to substantially amend the proposal?",
+  "response": [
+    "doc_20830.txt",
+    "doc_20757.txt",
+    "doc_13360.txt",
+    "doc_20771.txt",
+    "doc_20832.txt"
+  ]
+}

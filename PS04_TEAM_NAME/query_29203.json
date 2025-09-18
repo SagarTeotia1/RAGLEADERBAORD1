@@ -1,0 +1,10 @@
+{
+  "query": "What does Willy Loman carry with him?",
+  "response": [
+    "doc_16999.txt",
+    "doc_16997.txt",
+    "doc_17002.txt",
+    "doc_17001.txt",
+    "doc_17011.txt"
+  ]
+}

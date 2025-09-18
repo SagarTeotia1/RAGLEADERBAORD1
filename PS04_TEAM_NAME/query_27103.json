@@ -1,0 +1,10 @@
+{
+  "query": "Who is Bandar's father?",
+  "response": [
+    "doc_15735.txt",
+    "doc_17089.txt",
+    "doc_15734.txt",
+    "doc_15729.txt",
+    "doc_17088.txt"
+  ]
+}

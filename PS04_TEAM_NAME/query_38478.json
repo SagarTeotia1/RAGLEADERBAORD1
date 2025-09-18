@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is one of Tommy James and The Shondells' songs listed?",
+  "response": [
+    "doc_22548.txt",
+    "doc_22559.txt",
+    "doc_22562.txt",
+    "doc_22565.txt",
+    "doc_22566.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of one of Salieri’s early comic operas?",
+  "response": [
+    "doc_14189.txt",
+    "doc_14184.txt",
+    "doc_14183.txt",
+    "doc_14187.txt",
+    "doc_14190.txt"
+  ]
+}

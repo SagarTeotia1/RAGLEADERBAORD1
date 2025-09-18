@@ -1,0 +1,10 @@
+{
+  "query": "Which Air Force base houses the headquarters of the Space and Missile Systems Center?",
+  "response": [
+    "doc_14897.txt",
+    "doc_14281.txt",
+    "doc_14898.txt",
+    "doc_14280.txt",
+    "doc_3410.txt"
+  ]
+}

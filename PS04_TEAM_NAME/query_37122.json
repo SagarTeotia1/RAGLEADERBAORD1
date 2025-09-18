@@ -1,0 +1,10 @@
+{
+  "query": "What historical event is mentioned as contributing to hostility towards imperialism, specifically in relation to South Africa?",
+  "response": [
+    "doc_21720.txt",
+    "doc_21271.txt",
+    "doc_21283.txt",
+    "doc_21275.txt",
+    "doc_21278.txt"
+  ]
+}

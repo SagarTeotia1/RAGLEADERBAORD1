@@ -1,0 +1,10 @@
+{
+  "query": "What illness caused Ludwig Boltzmann’s death?",
+  "response": [
+    "doc_9480.txt",
+    "doc_8207.txt",
+    "doc_9477.txt",
+    "doc_9478.txt",
+    "doc_9486.txt"
+  ]
+}

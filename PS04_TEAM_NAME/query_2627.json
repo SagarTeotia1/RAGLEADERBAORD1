@@ -1,0 +1,10 @@
+{
+  "query": "Who directed “Che: Part One”?",
+  "response": [
+    "doc_1575.txt",
+    "doc_21390.txt",
+    "doc_21387.txt",
+    "doc_23511.txt",
+    "doc_23512.txt"
+  ]
+}

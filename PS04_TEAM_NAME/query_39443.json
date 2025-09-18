@@ -1,0 +1,10 @@
+{
+  "query": "According to the Washington Post, what was a notable characteristic of summer concerts in 1969?",
+  "response": [
+    "doc_9801.txt",
+    "doc_12401.txt",
+    "doc_8019.txt",
+    "doc_8025.txt",
+    "doc_732.txt"
+  ]
+}

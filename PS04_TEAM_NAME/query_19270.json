@@ -1,0 +1,10 @@
+{
+  "query": "In what city is the American Association of Blacks in Energy incorporated?",
+  "response": [
+    "doc_11169.txt",
+    "doc_13062.txt",
+    "doc_11168.txt",
+    "doc_17320.txt",
+    "doc_24008.txt"
+  ]
+}

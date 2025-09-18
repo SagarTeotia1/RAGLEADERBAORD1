@@ -1,0 +1,10 @@
+{
+  "query": "How many films did Ronald Reagan appear in during the following two decades after his gunshot wound recovery?",
+  "response": [
+    "doc_3564.txt",
+    "doc_19558.txt",
+    "doc_18600.txt",
+    "doc_18599.txt",
+    "doc_18597.txt"
+  ]
+}

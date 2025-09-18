@@ -1,0 +1,10 @@
+{
+  "query": "What recognition did Jane Darwell receive for her performance as Ma Joad in the 1940 film?",
+  "response": [
+    "doc_20581.txt",
+    "doc_20582.txt",
+    "doc_20578.txt",
+    "doc_20576.txt",
+    "doc_20583.txt"
+  ]
+}

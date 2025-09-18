@@ -1,0 +1,10 @@
+{
+  "query": "Which film was produced by the World Wrestling Federation to boost Hulk Hogan’s acting career?",
+  "response": [
+    "doc_20957.txt",
+    "doc_20955.txt",
+    "doc_20956.txt",
+    "doc_14644.txt",
+    "doc_2850.txt"
+  ]
+}

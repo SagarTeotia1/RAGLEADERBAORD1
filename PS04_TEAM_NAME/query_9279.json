@@ -1,0 +1,10 @@
+{
+  "query": "Who performed “Walking in the Air” in the film, and when was it reissued?",
+  "response": [
+    "doc_9709.txt",
+    "doc_7556.txt",
+    "doc_7543.txt",
+    "doc_1969.txt",
+    "doc_9708.txt"
+  ]
+}

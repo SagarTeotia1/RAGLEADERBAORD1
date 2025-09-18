@@ -1,0 +1,10 @@
+{
+  "query": "What inspired political and popular opposition in Argentina during the specified period?",
+  "response": [
+    "doc_16977.txt",
+    "doc_14307.txt",
+    "doc_14305.txt",
+    "doc_14306.txt",
+    "doc_8843.txt"
+  ]
+}

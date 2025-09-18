@@ -1,0 +1,10 @@
+{
+  "query": "What year did John Wilson direct and choreograph the Broadway revival?",
+  "response": [
+    "doc_17095.txt",
+    "doc_17094.txt",
+    "doc_17920.txt",
+    "doc_17926.txt",
+    "doc_9834.txt"
+  ]
+}

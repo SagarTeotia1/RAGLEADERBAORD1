@@ -1,0 +1,10 @@
+{
+  "query": "What was Barth Eide’s previous role?",
+  "response": [
+    "doc_15233.txt",
+    "doc_15232.txt",
+    "doc_15229.txt",
+    "doc_15231.txt",
+    "doc_15230.txt"
+  ]
+}

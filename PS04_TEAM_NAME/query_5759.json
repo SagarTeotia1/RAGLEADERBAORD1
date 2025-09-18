@@ -1,0 +1,10 @@
+{
+  "query": "Which American singer-songwriter wrote and produced the song “Try”?",
+  "response": [
+    "doc_18972.txt",
+    "doc_18971.txt",
+    "doc_18968.txt",
+    "doc_18966.txt",
+    "doc_18965.txt"
+  ]
+}

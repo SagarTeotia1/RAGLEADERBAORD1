@@ -1,0 +1,10 @@
+{
+  "query": "What was the Smashing Pumpkins’ preferred album?",
+  "response": [
+    "doc_24149.txt",
+    "doc_24147.txt",
+    "doc_24152.txt",
+    "doc_24156.txt",
+    "doc_24151.txt"
+  ]
+}

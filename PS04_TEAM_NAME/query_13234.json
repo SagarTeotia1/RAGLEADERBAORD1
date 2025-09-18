@@ -1,0 +1,10 @@
+{
+  "query": "What kind of theatre company is Charles Busch a founding member of?",
+  "response": [
+    "doc_7994.txt",
+    "doc_7988.txt",
+    "doc_7875.txt",
+    "doc_7985.txt",
+    "doc_9821.txt"
+  ]
+}

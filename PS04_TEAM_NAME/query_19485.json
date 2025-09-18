@@ -1,0 +1,10 @@
+{
+  "query": "When did the Green Wave begin playing their home games at the Louisiana Superdome?",
+  "response": [
+    "doc_11265.txt",
+    "doc_11262.txt",
+    "doc_11270.txt",
+    "doc_11263.txt",
+    "doc_11267.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a characteristic of surprises at Torinos?",
+  "response": [
+    "doc_7570.txt",
+    "doc_861.txt",
+    "doc_1461.txt",
+    "doc_21612.txt",
+    "doc_858.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What problem has the Council created regarding taxpayers?",
+  "response": [
+    "doc_18477.txt",
+    "doc_17529.txt",
+    "doc_3330.txt",
+    "doc_17513.txt",
+    "doc_23027.txt"
+  ]
+}

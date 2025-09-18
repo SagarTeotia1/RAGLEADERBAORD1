@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, when did *Home Improvement* originally premiere?",
+  "response": [
+    "doc_18636.txt",
+    "doc_18628.txt",
+    "doc_18635.txt",
+    "doc_18627.txt",
+    "doc_18633.txt"
+  ]
+}

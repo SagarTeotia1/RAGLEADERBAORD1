@@ -1,0 +1,10 @@
+{
+  "query": "With whom did Oliver Hardy appear in 107 short films?",
+  "response": [
+    "doc_18935.txt",
+    "doc_18934.txt",
+    "doc_18954.txt",
+    "doc_18939.txt",
+    "doc_18951.txt"
+  ]
+}

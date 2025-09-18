@@ -1,0 +1,10 @@
+{
+  "query": "Which investment firm downgraded Mattel to a \"Market Perform\" rating in August 2016, citing a lack of upside catalysts?",
+  "response": [
+    "doc_3672.txt",
+    "doc_3673.txt",
+    "doc_3682.txt",
+    "doc_3681.txt",
+    "doc_3676.txt"
+  ]
+}

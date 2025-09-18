@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what similarity do *Jane Eyre* and *Agnes Grey* share?",
+  "response": [
+    "doc_632.txt",
+    "doc_645.txt",
+    "doc_642.txt",
+    "doc_646.txt",
+    "doc_634.txt"
+  ]
+}

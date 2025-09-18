@@ -1,0 +1,10 @@
+{
+  "query": "What movie featured Jim Lovell in an uncredited role, as indicated in the “collection.xml” file?",
+  "response": [
+    "doc_1570.txt",
+    "doc_1566.txt",
+    "doc_1567.txt",
+    "doc_1576.txt",
+    "doc_1568.txt"
+  ]
+}

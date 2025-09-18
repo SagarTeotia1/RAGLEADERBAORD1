@@ -1,0 +1,10 @@
+{
+  "query": "What was the “The Village Voice” and when did it begin publication?",
+  "response": [
+    "doc_10942.txt",
+    "doc_19190.txt",
+    "doc_23494.txt",
+    "doc_13066.txt",
+    "doc_23498.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to a Quandl data point, what was the price-to-earnings ratio for Mattel Inc. as of June 30, 2016?",
+  "response": [
+    "doc_3682.txt",
+    "doc_3678.txt",
+    "doc_3681.txt",
+    "doc_3673.txt",
+    "doc_3674.txt"
+  ]
+}

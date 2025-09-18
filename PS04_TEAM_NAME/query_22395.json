@@ -1,0 +1,10 @@
+{
+  "query": "Who wrote the “Burke” series?",
+  "response": [
+    "doc_5598.txt",
+    "doc_1728.txt",
+    "doc_5764.txt",
+    "doc_1727.txt",
+    "doc_7792.txt"
+  ]
+}

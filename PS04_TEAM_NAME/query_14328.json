@@ -1,0 +1,10 @@
+{
+  "query": "What does the name \"Zimmerman\" mean in German?",
+  "response": [
+    "doc_8296.txt",
+    "doc_8299.txt",
+    "doc_8314.txt",
+    "doc_8303.txt",
+    "doc_8297.txt"
+  ]
+}

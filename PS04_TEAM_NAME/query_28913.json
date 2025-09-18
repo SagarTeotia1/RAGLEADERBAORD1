@@ -1,0 +1,10 @@
+{
+  "query": "What was the duration of the Nasdaq trading halt?",
+  "response": [
+    "doc_16856.txt",
+    "doc_23587.txt",
+    "doc_23591.txt",
+    "doc_16850.txt",
+    "doc_23589.txt"
+  ]
+}

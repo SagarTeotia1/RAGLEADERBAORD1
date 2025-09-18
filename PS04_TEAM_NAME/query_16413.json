@@ -1,0 +1,10 @@
+{
+  "query": "What target for greenhouse gas emission cuts was initially proposed by the Commission?",
+  "response": [
+    "doc_9536.txt",
+    "doc_19508.txt",
+    "doc_5613.txt",
+    "doc_10597.txt",
+    "doc_4315.txt"
+  ]
+}

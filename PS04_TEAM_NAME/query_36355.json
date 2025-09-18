@@ -1,0 +1,10 @@
+{
+  "query": "What type of food was being used for stock by homesteaders in New Mexico?",
+  "response": [
+    "doc_23385.txt",
+    "doc_8920.txt",
+    "doc_23397.txt",
+    "doc_15000.txt",
+    "doc_23386.txt"
+  ]
+}

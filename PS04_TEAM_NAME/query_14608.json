@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of Camilo Nogueira Román’s oral question?",
+  "response": [
+    "doc_2635.txt",
+    "doc_23870.txt",
+    "doc_16191.txt",
+    "doc_4080.txt",
+    "doc_24096.txt"
+  ]
+}

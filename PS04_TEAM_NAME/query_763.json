@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, who visited a Straight facility in Florida in 1982?",
+  "response": [
+    "doc_442.txt",
+    "doc_448.txt",
+    "doc_439.txt",
+    "doc_446.txt",
+    "doc_444.txt"
+  ]
+}

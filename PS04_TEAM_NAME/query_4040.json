@@ -1,0 +1,10 @@
+{
+  "query": "Which pitchers form a “deadly pitching trio” for the Indians?",
+  "response": [
+    "doc_2361.txt",
+    "doc_2367.txt",
+    "doc_2366.txt",
+    "doc_2360.txt",
+    "doc_2352.txt"
+  ]
+}

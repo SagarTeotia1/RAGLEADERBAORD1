@@ -1,0 +1,10 @@
+{
+  "query": "Who was an apprentice to the Queen’s jeweller and created a notable portrait of Elizabeth I, known as “The Pelican Portrait”?",
+  "response": [
+    "doc_24099.txt",
+    "doc_21505.txt",
+    "doc_21506.txt",
+    "doc_21513.txt",
+    "doc_24100.txt"
+  ]
+}

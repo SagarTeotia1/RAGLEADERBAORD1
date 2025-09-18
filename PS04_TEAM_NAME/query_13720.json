@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Robert Loggia an Oscar-nominated actor and director?",
+  "response": [
+    "doc_7991.txt",
+    "doc_7990.txt",
+    "doc_22105.txt",
+    "doc_22121.txt",
+    "doc_1488.txt"
+  ]
+}

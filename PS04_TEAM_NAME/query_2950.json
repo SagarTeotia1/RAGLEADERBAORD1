@@ -1,0 +1,10 @@
+{
+  "query": "Which band did Spike Edney perform with during the early 1980s, besides Queen?",
+  "response": [
+    "doc_3475.txt",
+    "doc_3476.txt",
+    "doc_15741.txt",
+    "doc_3477.txt",
+    "doc_11129.txt"
+  ]
+}

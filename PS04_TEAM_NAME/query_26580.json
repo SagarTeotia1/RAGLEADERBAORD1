@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary nationality of individuals currently reaching the EU from the Southern Mediterranean countries?",
+  "response": [
+    "doc_3279.txt",
+    "doc_3275.txt",
+    "doc_15524.txt",
+    "doc_3278.txt",
+    "doc_3276.txt"
+  ]
+}

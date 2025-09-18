@@ -1,0 +1,10 @@
+{
+  "query": "Over which geographical feature did the French retreat from the Iberian peninsula?",
+  "response": [
+    "doc_10367.txt",
+    "doc_23531.txt",
+    "doc_23525.txt",
+    "doc_23532.txt",
+    "doc_10370.txt"
+  ]
+}

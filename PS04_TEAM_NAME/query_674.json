@@ -1,0 +1,10 @@
+{
+  "query": "What was Kirk Kerkorian’s role in the acquisition of United Artists by MGM?",
+  "response": [
+    "doc_16835.txt",
+    "doc_389.txt",
+    "doc_16827.txt",
+    "doc_22835.txt",
+    "doc_16830.txt"
+  ]
+}

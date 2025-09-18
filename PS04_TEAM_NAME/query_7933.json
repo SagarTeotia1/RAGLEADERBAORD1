@@ -1,0 +1,10 @@
+{
+  "query": "When was “The Essential Mariah Carey” released, and how did its US release differ from its UK and Ireland release?",
+  "response": [
+    "doc_4606.txt",
+    "doc_4605.txt",
+    "doc_12046.txt",
+    "doc_7544.txt",
+    "doc_7545.txt"
+  ]
+}

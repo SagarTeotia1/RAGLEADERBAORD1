@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the song “Lady Madonna” released as a single?",
+  "response": [
+    "doc_908.txt",
+    "doc_21307.txt",
+    "doc_6767.txt",
+    "doc_6766.txt",
+    "doc_20559.txt"
+  ]
+}

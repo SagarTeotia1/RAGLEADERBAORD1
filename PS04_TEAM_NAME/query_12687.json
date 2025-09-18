@@ -1,0 +1,10 @@
+{
+  "query": "According to the Nicholas Mead article, what is a recurring perception of Sweden?",
+  "response": [
+    "doc_15497.txt",
+    "doc_22770.txt",
+    "doc_15496.txt",
+    "doc_7393.txt",
+    "doc_15495.txt"
+  ]
+}

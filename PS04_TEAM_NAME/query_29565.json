@@ -1,0 +1,10 @@
+{
+  "query": "In what Tennessee town was Granny frequently born and raised?",
+  "response": [
+    "doc_17181.txt",
+    "doc_17186.txt",
+    "doc_17180.txt",
+    "doc_17179.txt",
+    "doc_17177.txt"
+  ]
+}

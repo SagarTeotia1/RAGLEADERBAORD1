@@ -1,0 +1,10 @@
+{
+  "query": "What ancient civilization did Persia conquer?",
+  "response": [
+    "doc_506.txt",
+    "doc_8356.txt",
+    "doc_18487.txt",
+    "doc_22398.txt",
+    "doc_7211.txt"
+  ]
+}

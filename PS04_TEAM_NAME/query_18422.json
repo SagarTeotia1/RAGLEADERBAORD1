@@ -1,0 +1,10 @@
+{
+  "query": "What was De Vos’s approach to athlete participation in the 2008 Beijing Olympics?",
+  "response": [
+    "doc_10681.txt",
+    "doc_15510.txt",
+    "doc_15513.txt",
+    "doc_13771.txt",
+    "doc_15508.txt"
+  ]
+}

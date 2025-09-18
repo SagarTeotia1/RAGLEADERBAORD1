@@ -1,0 +1,10 @@
+{
+  "query": "Which countries are included in the Baltic tour?",
+  "response": [
+    "doc_12333.txt",
+    "doc_12335.txt",
+    "doc_3583.txt",
+    "doc_12334.txt",
+    "doc_13812.txt"
+  ]
+}

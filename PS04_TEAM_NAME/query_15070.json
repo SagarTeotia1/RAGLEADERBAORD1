@@ -1,0 +1,10 @@
+{
+  "query": "What does the letter “K” stand for in American chess notation?",
+  "response": [
+    "doc_8732.txt",
+    "doc_8736.txt",
+    "doc_8731.txt",
+    "doc_8733.txt",
+    "doc_8735.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What flavor profile is associated with Fever Tree mixers?",
+  "response": [
+    "doc_21554.txt",
+    "doc_21555.txt",
+    "doc_21552.txt",
+    "doc_4944.txt",
+    "doc_4943.txt"
+  ]
+}

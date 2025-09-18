@@ -1,0 +1,10 @@
+{
+  "query": "What prompted Congress to allocate $50,000 for a survey?",
+  "response": [
+    "doc_14328.txt",
+    "doc_2755.txt",
+    "doc_5884.txt",
+    "doc_2938.txt",
+    "doc_3814.txt"
+  ]
+}

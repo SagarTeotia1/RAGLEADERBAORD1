@@ -1,0 +1,10 @@
+{
+  "query": "Which author wrote the play *Jane Eyre* a few years earlier than *Pride and Prejudice*?",
+  "response": [
+    "doc_2320.txt",
+    "doc_2321.txt",
+    "doc_2332.txt",
+    "doc_2322.txt",
+    "doc_2333.txt"
+  ]
+}

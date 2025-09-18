@@ -1,0 +1,10 @@
+{
+  "query": "What film, directed by Frank Oz, provides a comedic example related to the poem’s subject matter?",
+  "response": [
+    "doc_6065.txt",
+    "doc_6064.txt",
+    "doc_6062.txt",
+    "doc_6067.txt",
+    "doc_14867.txt"
+  ]
+}

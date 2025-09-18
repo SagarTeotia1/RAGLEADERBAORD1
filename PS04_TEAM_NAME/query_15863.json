@@ -1,0 +1,10 @@
+{
+  "query": "What was Linda Davis's highest chart position as a solo artist?",
+  "response": [
+    "doc_11424.txt",
+    "doc_7542.txt",
+    "doc_11422.txt",
+    "doc_7541.txt",
+    "doc_7544.txt"
+  ]
+}

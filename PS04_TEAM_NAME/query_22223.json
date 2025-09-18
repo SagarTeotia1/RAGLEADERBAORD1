@@ -1,0 +1,10 @@
+{
+  "query": "Which individual received the Nobel Peace Prize in 1952?",
+  "response": [
+    "doc_11671.txt",
+    "doc_11667.txt",
+    "doc_11664.txt",
+    "doc_11665.txt",
+    "doc_11669.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who directed the Arrow pilot?",
+  "response": [
+    "doc_15401.txt",
+    "doc_15400.txt",
+    "doc_21366.txt",
+    "doc_21371.txt",
+    "doc_15402.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the man from Benjamin whose son was Kish?",
+  "response": [
+    "doc_1241.txt",
+    "doc_1248.txt",
+    "doc_1249.txt",
+    "doc_1253.txt",
+    "doc_1237.txt"
+  ]
+}

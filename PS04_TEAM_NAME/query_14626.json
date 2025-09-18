@@ -1,0 +1,10 @@
+{
+  "query": "Where do Robin and Batman visit in medieval England?",
+  "response": [
+    "doc_8456.txt",
+    "doc_8453.txt",
+    "doc_8452.txt",
+    "doc_8458.txt",
+    "doc_8455.txt"
+  ]
+}

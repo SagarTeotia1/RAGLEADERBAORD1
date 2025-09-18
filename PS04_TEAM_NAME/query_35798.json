@@ -1,0 +1,10 @@
+{
+  "query": "Who photographed three of America’s most famous artists, including Frank Lloyd Wright and Louise Nevelson?",
+  "response": [
+    "doc_5590.txt",
+    "doc_21894.txt",
+    "doc_12455.txt",
+    "doc_355.txt",
+    "doc_21890.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which EU groups were represented by speakers during the debate on the EU-Russia Summit?",
+  "response": [
+    "doc_1035.txt",
+    "doc_18357.txt",
+    "doc_20520.txt",
+    "doc_1034.txt",
+    "doc_5890.txt"
+  ]
+}

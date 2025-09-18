@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many Havasupai Indians lived at the location of Supai village?",
+  "response": [
+    "doc_23889.txt",
+    "doc_23894.txt",
+    "doc_23893.txt",
+    "doc_23891.txt",
+    "doc_23888.txt"
+  ]
+}

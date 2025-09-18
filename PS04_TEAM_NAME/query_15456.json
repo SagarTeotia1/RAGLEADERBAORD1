@@ -1,0 +1,10 @@
+{
+  "query": "In 1990, what did San Francisco’s mayor wager?",
+  "response": [
+    "doc_8950.txt",
+    "doc_8952.txt",
+    "doc_8951.txt",
+    "doc_8959.txt",
+    "doc_8955.txt"
+  ]
+}

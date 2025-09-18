@@ -1,0 +1,10 @@
+{
+  "query": "What position did Stuart serve in during the period of 1850-1853?",
+  "response": [
+    "doc_19683.txt",
+    "doc_19682.txt",
+    "doc_20718.txt",
+    "doc_17294.txt",
+    "doc_7926.txt"
+  ]
+}

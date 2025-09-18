@@ -1,0 +1,10 @@
+{
+  "query": "How is the word “manche” defined in French, according to the text?",
+  "response": [
+    "doc_23168.txt",
+    "doc_23170.txt",
+    "doc_23175.txt",
+    "doc_23169.txt",
+    "doc_23172.txt"
+  ]
+}

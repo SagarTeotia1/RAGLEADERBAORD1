@@ -1,0 +1,10 @@
+{
+  "query": "What types of businesses are typically associated with the donations received at the Salvation Army center?",
+  "response": [
+    "doc_5226.txt",
+    "doc_5225.txt",
+    "doc_4759.txt",
+    "doc_4761.txt",
+    "doc_4756.txt"
+  ]
+}

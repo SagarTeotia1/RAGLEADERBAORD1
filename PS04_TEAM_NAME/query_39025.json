@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was the initial concept of *Pretty Woman* before revisions?",
+  "response": [
+    "doc_22840.txt",
+    "doc_22845.txt",
+    "doc_22843.txt",
+    "doc_22839.txt",
+    "doc_22841.txt"
+  ]
+}

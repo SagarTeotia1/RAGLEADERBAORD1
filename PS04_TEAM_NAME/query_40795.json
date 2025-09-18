@@ -1,0 +1,10 @@
+{
+  "query": "Which official language of Pakistan is derived from Hindustani?",
+  "response": [
+    "doc_23850.txt",
+    "doc_23848.txt",
+    "doc_23855.txt",
+    "doc_23847.txt",
+    "doc_23856.txt"
+  ]
+}

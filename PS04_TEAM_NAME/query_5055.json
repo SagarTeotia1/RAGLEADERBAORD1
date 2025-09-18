@@ -1,0 +1,10 @@
+{
+  "query": "What team did Ted Whitten play for in the Victorian Football League (VFL)?",
+  "response": [
+    "doc_20076.txt",
+    "doc_15808.txt",
+    "doc_20064.txt",
+    "doc_3783.txt",
+    "doc_3782.txt"
+  ]
+}

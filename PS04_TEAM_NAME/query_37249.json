@@ -1,0 +1,10 @@
+{
+  "query": "What specific testing procedures are considered important for improving vehicle safety in Europe?",
+  "response": [
+    "doc_21796.txt",
+    "doc_21801.txt",
+    "doc_6486.txt",
+    "doc_318.txt",
+    "doc_21795.txt"
+  ]
+}

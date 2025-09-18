@@ -1,0 +1,10 @@
+{
+  "query": "What is Taoism described as being in the passage?",
+  "response": [
+    "doc_18297.txt",
+    "doc_18298.txt",
+    "doc_18296.txt",
+    "doc_18295.txt",
+    "doc_18294.txt"
+  ]
+}

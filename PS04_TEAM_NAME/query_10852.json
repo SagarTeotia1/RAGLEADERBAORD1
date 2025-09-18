@@ -1,0 +1,10 @@
+{
+  "query": "How many Grand Slam doubles titles did Evonne Goolagong win?",
+  "response": [
+    "doc_3292.txt",
+    "doc_3287.txt",
+    "doc_19632.txt",
+    "doc_3299.txt",
+    "doc_3289.txt"
+  ]
+}

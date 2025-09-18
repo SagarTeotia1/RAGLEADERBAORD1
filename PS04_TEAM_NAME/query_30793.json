@@ -1,0 +1,10 @@
+{
+  "query": "Who played Cassie in the recent revival of “A Chorus Line” on Broadway?",
+  "response": [
+    "doc_9820.txt",
+    "doc_17095.txt",
+    "doc_17921.txt",
+    "doc_17094.txt",
+    "doc_17924.txt"
+  ]
+}

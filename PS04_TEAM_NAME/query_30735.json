@@ -1,0 +1,10 @@
+{
+  "query": "When did Frank Foster make his debut appearance on “Coronation Street”?",
+  "response": [
+    "doc_744.txt",
+    "doc_730.txt",
+    "doc_18829.txt",
+    "doc_742.txt",
+    "doc_735.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the restaurant threatening the Chill Grill?",
+  "response": [
+    "doc_12262.txt",
+    "doc_10243.txt",
+    "doc_3342.txt",
+    "doc_11892.txt",
+    "doc_14361.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of opera is described as having a plot similar to “Romeo & Juliet”?",
+  "response": [
+    "doc_326.txt",
+    "doc_323.txt",
+    "doc_322.txt",
+    "doc_327.txt",
+    "doc_333.txt"
+  ]
+}

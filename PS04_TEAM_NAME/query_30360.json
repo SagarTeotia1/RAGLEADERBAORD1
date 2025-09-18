@@ -1,0 +1,10 @@
+{
+  "query": "What is the capital of the Iberian region?",
+  "response": [
+    "doc_17656.txt",
+    "doc_1002.txt",
+    "doc_10367.txt",
+    "doc_10370.txt",
+    "doc_1003.txt"
+  ]
+}

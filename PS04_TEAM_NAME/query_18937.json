@@ -1,0 +1,10 @@
+{
+  "query": "What has been alleged to have occurred in the aftermath of the Tiananmen Square massacre?",
+  "response": [
+    "doc_10972.txt",
+    "doc_10976.txt",
+    "doc_10982.txt",
+    "doc_10983.txt",
+    "doc_10975.txt"
+  ]
+}

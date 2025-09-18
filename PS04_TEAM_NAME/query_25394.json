@@ -1,0 +1,10 @@
+{
+  "query": "Which video game featured “Strong Again” in its soundtrack?",
+  "response": [
+    "doc_14727.txt",
+    "doc_10864.txt",
+    "doc_6690.txt",
+    "doc_14726.txt",
+    "doc_22672.txt"
+  ]
+}

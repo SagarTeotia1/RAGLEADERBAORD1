@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the TV show that Jimmy starred in?",
+  "response": [
+    "doc_10723.txt",
+    "doc_10719.txt",
+    "doc_10362.txt",
+    "doc_5600.txt",
+    "doc_10724.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "On what date did Connecticut become the fifth state to join the United States?",
+  "response": [
+    "doc_4200.txt",
+    "doc_4202.txt",
+    "doc_4199.txt",
+    "doc_11200.txt",
+    "doc_11199.txt"
+  ]
+}

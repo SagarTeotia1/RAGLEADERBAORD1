@@ -1,0 +1,10 @@
+{
+  "query": "In what year were Elisha and Elizabeth Derrick married?",
+  "response": [
+    "doc_1755.txt",
+    "doc_11251.txt",
+    "doc_19537.txt",
+    "doc_12672.txt",
+    "doc_12675.txt"
+  ]
+}

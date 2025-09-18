@@ -1,0 +1,10 @@
+{
+  "query": "What was the Molotov-Ribbentrop Pact, and when did it occur?",
+  "response": [
+    "doc_10776.txt",
+    "doc_10775.txt",
+    "doc_10771.txt",
+    "doc_10772.txt",
+    "doc_10774.txt"
+  ]
+}

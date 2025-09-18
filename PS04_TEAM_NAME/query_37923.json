@@ -1,0 +1,10 @@
+{
+  "query": "What program will the suggestion for an EU road safety ambassador be considered within?",
+  "response": [
+    "doc_22240.txt",
+    "doc_6486.txt",
+    "doc_21802.txt",
+    "doc_21798.txt",
+    "doc_21791.txt"
+  ]
+}

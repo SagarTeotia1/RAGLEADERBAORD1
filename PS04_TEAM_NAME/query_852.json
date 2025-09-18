@@ -1,0 +1,10 @@
+{
+  "query": "Who played Melander in the movie *Parker*?",
+  "response": [
+    "doc_485.txt",
+    "doc_22749.txt",
+    "doc_20927.txt",
+    "doc_745.txt",
+    "doc_8982.txt"
+  ]
+}

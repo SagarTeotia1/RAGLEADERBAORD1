@@ -1,0 +1,10 @@
+{
+  "query": "Besides leather goods, what other product category is Fendi particularly known for?",
+  "response": [
+    "doc_20932.txt",
+    "doc_6729.txt",
+    "doc_21601.txt",
+    "doc_22590.txt",
+    "doc_20931.txt"
+  ]
+}

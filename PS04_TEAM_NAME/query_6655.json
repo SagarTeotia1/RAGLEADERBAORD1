@@ -1,0 +1,10 @@
+{
+  "query": "What recent survey concerning the frequency with which antibiotics are being taken in the EU Member States prompted this question?",
+  "response": [
+    "doc_3827.txt",
+    "doc_10632.txt",
+    "doc_16926.txt",
+    "doc_16927.txt",
+    "doc_16928.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is Luke Bryan’s home state?",
+  "response": [
+    "doc_16530.txt",
+    "doc_23865.txt",
+    "doc_17216.txt",
+    "doc_8216.txt",
+    "doc_9697.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "At what age did Gandhi move to New York and Philadelphia in search of work?",
+  "response": [
+    "doc_1411.txt",
+    "doc_1404.txt",
+    "doc_1415.txt",
+    "doc_1405.txt",
+    "doc_1403.txt"
+  ]
+}

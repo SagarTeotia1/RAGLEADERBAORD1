@@ -1,0 +1,10 @@
+{
+  "query": "In *Hush, Hush, Sweet Charlotte*, who does Charlotte Hollis have an affair with?",
+  "response": [
+    "doc_23557.txt",
+    "doc_23558.txt",
+    "doc_18829.txt",
+    "doc_18823.txt",
+    "doc_23565.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Calvin Coolidge’s first name?",
+  "response": [
+    "doc_11836.txt",
+    "doc_11835.txt",
+    "doc_11838.txt",
+    "doc_11830.txt",
+    "doc_11833.txt"
+  ]
+}

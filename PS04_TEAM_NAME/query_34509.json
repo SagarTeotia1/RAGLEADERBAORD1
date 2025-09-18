@@ -1,0 +1,10 @@
+{
+  "query": "What did Larry Mahoney write about in his article regarding Notre Dame joining Hockey East?",
+  "response": [
+    "doc_20066.txt",
+    "doc_20075.txt",
+    "doc_20078.txt",
+    "doc_20076.txt",
+    "doc_20065.txt"
+  ]
+}

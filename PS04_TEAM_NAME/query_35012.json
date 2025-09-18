@@ -1,0 +1,10 @@
+{
+  "query": "What period in music did Ottorino Respighi work during?",
+  "response": [
+    "doc_20427.txt",
+    "doc_20424.txt",
+    "doc_20425.txt",
+    "doc_20426.txt",
+    "doc_20423.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the penalty reduction for LSU basketball in 1993-94?",
+  "response": [
+    "doc_20081.txt",
+    "doc_20075.txt",
+    "doc_20069.txt",
+    "doc_6713.txt",
+    "doc_24246.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Jann Wenner’s role according to the article referencing MEDIA Inc.?",
+  "response": [
+    "doc_19187.txt",
+    "doc_19203.txt",
+    "doc_19190.txt",
+    "doc_19188.txt",
+    "doc_19191.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How long after Orson Welles’ death was the Best Original Screenplay Oscar for *Citizen Kane* rediscovered?",
+  "response": [
+    "doc_4911.txt",
+    "doc_4912.txt",
+    "doc_4910.txt",
+    "doc_4914.txt",
+    "doc_4926.txt"
+  ]
+}

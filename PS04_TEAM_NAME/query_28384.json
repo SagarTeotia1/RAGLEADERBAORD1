@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, what was the purpose of the Index, a list maintained by the Roman Catholic Church?",
+  "response": [
+    "doc_16505.txt",
+    "doc_16511.txt",
+    "doc_16509.txt",
+    "doc_16507.txt",
+    "doc_16522.txt"
+  ]
+}

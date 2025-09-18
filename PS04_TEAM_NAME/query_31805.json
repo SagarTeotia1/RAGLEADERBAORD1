@@ -1,0 +1,10 @@
+{
+  "query": "How many of the highest points in the US states has someone visited, as described in one of the linked documents?",
+  "response": [
+    "doc_18538.txt",
+    "doc_18543.txt",
+    "doc_18544.txt",
+    "doc_18552.txt",
+    "doc_18541.txt"
+  ]
+}

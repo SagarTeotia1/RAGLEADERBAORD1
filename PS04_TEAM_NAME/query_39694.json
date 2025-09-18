@@ -1,0 +1,10 @@
+{
+  "query": "What is the Council’s current thinking on this issue?",
+  "response": [
+    "doc_17964.txt",
+    "doc_3330.txt",
+    "doc_10308.txt",
+    "doc_8324.txt",
+    "doc_19507.txt"
+  ]
+}

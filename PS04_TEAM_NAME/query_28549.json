@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the color that gave the Red Hills their name?",
+  "response": [
+    "doc_9325.txt",
+    "doc_9326.txt",
+    "doc_9331.txt",
+    "doc_9337.txt",
+    "doc_9336.txt"
+  ]
+}

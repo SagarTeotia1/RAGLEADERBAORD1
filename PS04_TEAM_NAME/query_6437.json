@@ -1,0 +1,10 @@
+{
+  "query": "Which actor portrayed Leland Gaunt in the Stephen King mini-series *IT*?",
+  "response": [
+    "doc_3720.txt",
+    "doc_3728.txt",
+    "doc_3719.txt",
+    "doc_10357.txt",
+    "doc_3521.txt"
+  ]
+}

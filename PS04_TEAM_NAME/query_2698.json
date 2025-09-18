@@ -1,0 +1,10 @@
+{
+  "query": "What types of investments are eligible for EIB credits provided to SMEs?",
+  "response": [
+    "doc_1620.txt",
+    "doc_3266.txt",
+    "doc_2490.txt",
+    "doc_17606.txt",
+    "doc_17481.txt"
+  ]
+}

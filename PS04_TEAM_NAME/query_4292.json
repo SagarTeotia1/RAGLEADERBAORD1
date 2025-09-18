@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what type of structures are found in La Laguna de San Gabriel?",
+  "response": [
+    "doc_16695.txt",
+    "doc_23073.txt",
+    "doc_16694.txt",
+    "doc_8685.txt",
+    "doc_16696.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was the head coach of the 2016 Indiana Hoosiers football team?",
+  "response": [
+    "doc_9861.txt",
+    "doc_76.txt",
+    "doc_20075.txt",
+    "doc_9860.txt",
+    "doc_24244.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the estimated contract value for the Berlaymont building?",
+  "response": [
+    "doc_17317.txt",
+    "doc_17315.txt",
+    "doc_17314.txt",
+    "doc_2426.txt",
+    "doc_2423.txt"
+  ]
+}

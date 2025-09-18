@@ -1,0 +1,10 @@
+{
+  "query": "When was the Wings' biggest period in the Stanley Cup Final since April 26, 1966?",
+  "response": [
+    "doc_1999.txt",
+    "doc_1998.txt",
+    "doc_2001.txt",
+    "doc_1997.txt",
+    "doc_1996.txt"
+  ]
+}

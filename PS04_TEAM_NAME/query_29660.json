@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of the Sakharov Prize, and who was the 2002 winner?",
+  "response": [
+    "doc_12312.txt",
+    "doc_17240.txt",
+    "doc_13827.txt",
+    "doc_16712.txt",
+    "doc_4298.txt"
+  ]
+}

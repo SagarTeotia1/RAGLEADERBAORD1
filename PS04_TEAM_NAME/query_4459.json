@@ -1,0 +1,10 @@
+{
+  "query": "What is the Yarlung Tsangpo/Brahmaputra river known as?",
+  "response": [
+    "doc_8860.txt",
+    "doc_8856.txt",
+    "doc_4337.txt",
+    "doc_4339.txt",
+    "doc_4342.txt"
+  ]
+}

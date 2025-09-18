@@ -1,0 +1,10 @@
+{
+  "query": "What is Walter Matthau’s profession in the film *The Bad News Bears*?",
+  "response": [
+    "doc_3771.txt",
+    "doc_3789.txt",
+    "doc_3781.txt",
+    "doc_3780.txt",
+    "doc_3777.txt"
+  ]
+}

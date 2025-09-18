@@ -1,0 +1,10 @@
+{
+  "query": "According to Goodreads, how many ratings and reviews does “Big Bad Beast” have?",
+  "response": [
+    "doc_9518.txt",
+    "doc_9519.txt",
+    "doc_9524.txt",
+    "doc_9522.txt",
+    "doc_9528.txt"
+  ]
+}

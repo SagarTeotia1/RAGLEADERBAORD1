@@ -1,0 +1,10 @@
+{
+  "query": "How many copies of Jeremy Morris’s “ALIVE” album were originally pressed?",
+  "response": [
+    "doc_20050.txt",
+    "doc_20053.txt",
+    "doc_20047.txt",
+    "doc_20045.txt",
+    "doc_20054.txt"
+  ]
+}

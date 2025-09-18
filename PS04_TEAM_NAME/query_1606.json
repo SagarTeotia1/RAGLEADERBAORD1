@@ -1,0 +1,10 @@
+{
+  "query": "Which artist performed the song “I Will Survive”?",
+  "response": [
+    "doc_905.txt",
+    "doc_901.txt",
+    "doc_918.txt",
+    "doc_916.txt",
+    "doc_903.txt"
+  ]
+}

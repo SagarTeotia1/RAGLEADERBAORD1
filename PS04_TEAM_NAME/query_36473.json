@@ -1,0 +1,10 @@
+{
+  "query": "When was the Union of South Africa established?",
+  "response": [
+    "doc_21280.txt",
+    "doc_21271.txt",
+    "doc_21281.txt",
+    "doc_21272.txt",
+    "doc_21279.txt"
+  ]
+}

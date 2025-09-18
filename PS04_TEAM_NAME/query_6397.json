@@ -1,0 +1,10 @@
+{
+  "query": "What legal procedure will the Commission follow to address the issue raised in this case?",
+  "response": [
+    "doc_11948.txt",
+    "doc_10501.txt",
+    "doc_16441.txt",
+    "doc_23845.txt",
+    "doc_11821.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of Finland’s GDP does the Greater Helsinki metropolitan area produce?",
+  "response": [
+    "doc_9268.txt",
+    "doc_3883.txt",
+    "doc_3882.txt",
+    "doc_9260.txt",
+    "doc_9262.txt"
+  ]
+}

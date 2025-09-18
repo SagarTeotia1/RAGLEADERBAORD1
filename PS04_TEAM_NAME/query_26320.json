@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what kind of music is featured on the “Themes From Classic Science Fiction, Fantasy And Horror Films” release?",
+  "response": [
+    "doc_15304.txt",
+    "doc_15303.txt",
+    "doc_15305.txt",
+    "doc_15310.txt",
+    "doc_15312.txt"
+  ]
+}

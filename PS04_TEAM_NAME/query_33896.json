@@ -1,0 +1,10 @@
+{
+  "query": "What event was celebrated on May 8th, a day before a Russian celebration?",
+  "response": [
+    "doc_13037.txt",
+    "doc_13034.txt",
+    "doc_13043.txt",
+    "doc_13044.txt",
+    "doc_13046.txt"
+  ]
+}

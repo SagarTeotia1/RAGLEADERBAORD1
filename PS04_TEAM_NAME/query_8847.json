@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the initial perception of El Dorado?",
+  "response": [
+    "doc_5100.txt",
+    "doc_5099.txt",
+    "doc_5106.txt",
+    "doc_5113.txt",
+    "doc_858.txt"
+  ]
+}

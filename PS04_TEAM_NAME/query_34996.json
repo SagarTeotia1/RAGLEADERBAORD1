@@ -1,0 +1,10 @@
+{
+  "query": "Where was the painting “Mrs. Siddons as the Tragic Muse” originally hung?",
+  "response": [
+    "doc_20415.txt",
+    "doc_20417.txt",
+    "doc_20411.txt",
+    "doc_20410.txt",
+    "doc_20405.txt"
+  ]
+}

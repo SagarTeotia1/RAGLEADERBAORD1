@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “Just Dance 3” released?",
+  "response": [
+    "doc_10864.txt",
+    "doc_10865.txt",
+    "doc_22673.txt",
+    "doc_1425.txt",
+    "doc_5439.txt"
+  ]
+}

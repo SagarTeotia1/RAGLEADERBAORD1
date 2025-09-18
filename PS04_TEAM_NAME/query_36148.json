@@ -1,0 +1,10 @@
+{
+  "query": "What year did “Disney Wonder” enter service, and how does this relate to the year “Disney Magic” entered service?",
+  "response": [
+    "doc_21080.txt",
+    "doc_21081.txt",
+    "doc_21082.txt",
+    "doc_21079.txt",
+    "doc_16833.txt"
+  ]
+}

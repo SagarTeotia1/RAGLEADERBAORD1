@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Paul Wellstone after his death?",
+  "response": [
+    "doc_16616.txt",
+    "doc_16612.txt",
+    "doc_16617.txt",
+    "doc_16625.txt",
+    "doc_16621.txt"
+  ]
+}

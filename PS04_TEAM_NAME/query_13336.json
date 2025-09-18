@@ -1,0 +1,10 @@
+{
+  "query": "Which committees’ reports and opinions are referenced in relation to this European Parliament decision?",
+  "response": [
+    "doc_9874.txt",
+    "doc_16744.txt",
+    "doc_21624.txt",
+    "doc_14226.txt",
+    "doc_19662.txt"
+  ]
+}

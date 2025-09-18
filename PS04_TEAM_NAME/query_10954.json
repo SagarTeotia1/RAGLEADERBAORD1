@@ -1,0 +1,10 @@
+{
+  "query": "In which region is the “leonine monarch” associated with a figure named Don Lope DIAZ de HARO?",
+  "response": [
+    "doc_6340.txt",
+    "doc_6339.txt",
+    "doc_858.txt",
+    "doc_13836.txt",
+    "doc_10370.txt"
+  ]
+}

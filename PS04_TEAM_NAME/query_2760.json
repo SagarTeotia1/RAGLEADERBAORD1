@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of the Parliament of Las Canoas?",
+  "response": [
+    "doc_5101.txt",
+    "doc_14306.txt",
+    "doc_5100.txt",
+    "doc_8782.txt",
+    "doc_5102.txt"
+  ]
+}

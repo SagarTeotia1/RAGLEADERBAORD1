@@ -1,0 +1,10 @@
+{
+  "query": "What company did Reese Witherspoon own?",
+  "response": [
+    "doc_7739.txt",
+    "doc_7740.txt",
+    "doc_7745.txt",
+    "doc_7746.txt",
+    "doc_14605.txt"
+  ]
+}

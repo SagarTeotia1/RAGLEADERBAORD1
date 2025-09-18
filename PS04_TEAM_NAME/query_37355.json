@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was used to drive Asmodeus into Egypt?",
+  "response": [
+    "doc_7917.txt",
+    "doc_7153.txt",
+    "doc_7915.txt",
+    "doc_20645.txt",
+    "doc_1302.txt"
+  ]
+}

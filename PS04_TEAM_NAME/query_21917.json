@@ -1,0 +1,10 @@
+{
+  "query": "Which awards did Cate Blanchett win for her performance in the 1998 film “Elizabeth”?",
+  "response": [
+    "doc_21156.txt",
+    "doc_12638.txt",
+    "doc_12637.txt",
+    "doc_20924.txt",
+    "doc_20925.txt"
+  ]
+}

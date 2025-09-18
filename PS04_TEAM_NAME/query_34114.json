@@ -1,0 +1,10 @@
+{
+  "query": "Is the Commission considering similar measures for the EU?",
+  "response": [
+    "doc_14226.txt",
+    "doc_9874.txt",
+    "doc_20830.txt",
+    "doc_14624.txt",
+    "doc_16441.txt"
+  ]
+}

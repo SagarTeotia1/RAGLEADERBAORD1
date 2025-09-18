@@ -1,0 +1,10 @@
+{
+  "query": "What was Zinn’s two-run homer related to?",
+  "response": [
+    "doc_23058.txt",
+    "doc_2359.txt",
+    "doc_2447.txt",
+    "doc_23047.txt",
+    "doc_2440.txt"
+  ]
+}

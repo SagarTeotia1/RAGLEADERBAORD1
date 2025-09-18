@@ -1,0 +1,10 @@
+{
+  "query": "What is the Agency’s role in assisting the Commission with the Common Fisheries Policy?",
+  "response": [
+    "doc_12104.txt",
+    "doc_10572.txt",
+    "doc_24110.txt",
+    "doc_23666.txt",
+    "doc_8140.txt"
+  ]
+}

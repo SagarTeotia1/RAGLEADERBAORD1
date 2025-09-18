@@ -1,0 +1,10 @@
+{
+  "query": "What was Ralph Waldo Emerson's middle name?",
+  "response": [
+    "doc_14087.txt",
+    "doc_14089.txt",
+    "doc_14072.txt",
+    "doc_14088.txt",
+    "doc_14074.txt"
+  ]
+}

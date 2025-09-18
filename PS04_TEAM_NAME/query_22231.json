@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Gabriel García Márquez receive the Nobel Prize for Literature?",
+  "response": [
+    "doc_13669.txt",
+    "doc_12817.txt",
+    "doc_5774.txt",
+    "doc_22574.txt",
+    "doc_22577.txt"
+  ]
+}

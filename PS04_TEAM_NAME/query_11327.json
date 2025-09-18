@@ -1,0 +1,10 @@
+{
+  "query": "What kind of tree is mentioned in the Ellery Queen mystery?",
+  "response": [
+    "doc_9604.txt",
+    "doc_6808.txt",
+    "doc_6554.txt",
+    "doc_9603.txt",
+    "doc_16195.txt"
+  ]
+}

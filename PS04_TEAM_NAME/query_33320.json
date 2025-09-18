@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was a traditional offering in the Semitic peoples’ culture?",
+  "response": [
+    "doc_15450.txt",
+    "doc_8103.txt",
+    "doc_15449.txt",
+    "doc_8093.txt",
+    "doc_15454.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What did Tyrker find on his way to his ship?",
+  "response": [
+    "doc_6512.txt",
+    "doc_6503.txt",
+    "doc_6506.txt",
+    "doc_6500.txt",
+    "doc_6494.txt"
+  ]
+}

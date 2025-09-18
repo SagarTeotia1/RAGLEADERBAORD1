@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what organization recognized the White Rose Walk as a long distance walk?",
+  "response": [
+    "doc_21724.txt",
+    "doc_19917.txt",
+    "doc_15936.txt",
+    "doc_15944.txt",
+    "doc_21713.txt"
+  ]
+}

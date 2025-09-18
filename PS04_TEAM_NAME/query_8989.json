@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Einang Sound Bridge constructed?",
+  "response": [
+    "doc_5188.txt",
+    "doc_5186.txt",
+    "doc_12605.txt",
+    "doc_12606.txt",
+    "doc_5189.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to one simulation, what atmospheric carbon dioxide level is required for the East Antarctic ice sheet to begin melting significantly?",
+  "response": [
+    "doc_10327.txt",
+    "doc_10318.txt",
+    "doc_10322.txt",
+    "doc_10332.txt",
+    "doc_10329.txt"
+  ]
+}

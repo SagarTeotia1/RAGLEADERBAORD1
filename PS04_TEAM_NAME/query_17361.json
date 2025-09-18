@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, who was named Commodore of the American fleet on Lake Ontario?",
+  "response": [
+    "doc_10057.txt",
+    "doc_10050.txt",
+    "doc_10051.txt",
+    "doc_10052.txt",
+    "doc_10053.txt"
+  ]
+}

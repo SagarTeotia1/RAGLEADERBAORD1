@@ -1,0 +1,10 @@
+{
+  "query": "How many consecutive terms did Peter Courtney serve as Senate?",
+  "response": [
+    "doc_5979.txt",
+    "doc_5978.txt",
+    "doc_16615.txt",
+    "doc_1931.txt",
+    "doc_19315.txt"
+  ]
+}

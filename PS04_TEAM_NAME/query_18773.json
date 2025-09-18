@@ -1,0 +1,10 @@
+{
+  "query": "Which film stars Scarlett Johansson and Steve Buscemi, and is based on a comic book by Daniel Clowes?",
+  "response": [
+    "doc_10902.txt",
+    "doc_10901.txt",
+    "doc_10904.txt",
+    "doc_10903.txt",
+    "doc_5240.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the 15th-century Palazzo that now houses the Center for [something] in Perugia?",
+  "response": [
+    "doc_20238.txt",
+    "doc_20250.txt",
+    "doc_20386.txt",
+    "doc_14741.txt",
+    "doc_3688.txt"
+  ]
+}

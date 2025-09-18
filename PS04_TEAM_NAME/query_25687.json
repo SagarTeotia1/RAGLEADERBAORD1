@@ -1,0 +1,10 @@
+{
+  "query": "What nationality were the three EU citizens who were murdered in Pakistan?",
+  "response": [
+    "doc_14895.txt",
+    "doc_17975.txt",
+    "doc_15578.txt",
+    "doc_4550.txt",
+    "doc_12030.txt"
+  ]
+}

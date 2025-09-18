@@ -1,0 +1,10 @@
+{
+  "query": "What was Schoenberg’s reaction to Mahler’s work, as described in the passage?",
+  "response": [
+    "doc_19613.txt",
+    "doc_19617.txt",
+    "doc_19619.txt",
+    "doc_14555.txt",
+    "doc_14562.txt"
+  ]
+}

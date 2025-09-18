@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how much did the administration costs of the European Schools amount to in 2000?",
+  "response": [
+    "doc_17267.txt",
+    "doc_21825.txt",
+    "doc_21824.txt",
+    "doc_17620.txt",
+    "doc_17491.txt"
+  ]
+}

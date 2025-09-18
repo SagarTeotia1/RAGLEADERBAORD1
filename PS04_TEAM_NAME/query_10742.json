@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary fear of the Chief of Naval Operations regarding a potential Japanese attack?",
+  "response": [
+    "doc_6218.txt",
+    "doc_6217.txt",
+    "doc_6221.txt",
+    "doc_6214.txt",
+    "doc_6216.txt"
+  ]
+}

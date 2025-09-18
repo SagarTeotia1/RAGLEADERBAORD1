@@ -1,0 +1,10 @@
+{
+  "query": "What was Carl von Linde’s primary area of technological innovation?",
+  "response": [
+    "doc_11542.txt",
+    "doc_4286.txt",
+    "doc_11541.txt",
+    "doc_11540.txt",
+    "doc_11538.txt"
+  ]
+}

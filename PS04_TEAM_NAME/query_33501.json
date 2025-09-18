@@ -1,0 +1,10 @@
+{
+  "query": "What European Council meetings and resolutions are referenced in this document?",
+  "response": [
+    "doc_18908.txt",
+    "doc_8324.txt",
+    "doc_3243.txt",
+    "doc_22885.txt",
+    "doc_14254.txt"
+  ]
+}

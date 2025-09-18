@@ -1,0 +1,10 @@
+{
+  "query": "How was the battle known by the Union and the Confederacy?",
+  "response": [
+    "doc_200.txt",
+    "doc_197.txt",
+    "doc_194.txt",
+    "doc_192.txt",
+    "doc_195.txt"
+  ]
+}

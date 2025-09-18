@@ -1,0 +1,10 @@
+{
+  "query": "What time does the presentation of the Portuguese presidency’s programme begin?",
+  "response": [
+    "doc_2058.txt",
+    "doc_2057.txt",
+    "doc_2051.txt",
+    "doc_19294.txt",
+    "doc_13374.txt"
+  ]
+}

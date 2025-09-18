@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, what was Manoah doing when Samson was born?",
+  "response": [
+    "doc_8904.txt",
+    "doc_8902.txt",
+    "doc_8907.txt",
+    "doc_8908.txt",
+    "doc_8903.txt"
+  ]
+}

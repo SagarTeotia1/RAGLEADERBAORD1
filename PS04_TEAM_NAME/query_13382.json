@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what are some qualities that Julia Child and Yan Can Cook were known for?",
+  "response": [
+    "doc_7826.txt",
+    "doc_12218.txt",
+    "doc_5796.txt",
+    "doc_7829.txt",
+    "doc_5798.txt"
+  ]
+}

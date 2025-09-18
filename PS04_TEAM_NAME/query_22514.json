@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a “guru” in pan-Indian traditions?",
+  "response": [
+    "doc_12959.txt",
+    "doc_12974.txt",
+    "doc_12967.txt",
+    "doc_12976.txt",
+    "doc_12975.txt"
+  ]
+}

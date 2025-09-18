@@ -1,0 +1,10 @@
+{
+  "query": "Who was the British Prime Minister who “stonewalled” Ian Smith in 1964?",
+  "response": [
+    "doc_4773.txt",
+    "doc_4776.txt",
+    "doc_4782.txt",
+    "doc_4784.txt",
+    "doc_4778.txt"
+  ]
+}

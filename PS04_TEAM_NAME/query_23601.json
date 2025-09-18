@@ -1,0 +1,10 @@
+{
+  "query": "What is Kirk’s temper like?",
+  "response": [
+    "doc_15113.txt",
+    "doc_15120.txt",
+    "doc_15121.txt",
+    "doc_19020.txt",
+    "doc_15112.txt"
+  ]
+}

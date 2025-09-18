@@ -1,0 +1,10 @@
+{
+  "query": "Which record label initially released two singles from \"Hammer and Tongs\"?",
+  "response": [
+    "doc_8025.txt",
+    "doc_22548.txt",
+    "doc_20560.txt",
+    "doc_20559.txt",
+    "doc_22560.txt"
+  ]
+}

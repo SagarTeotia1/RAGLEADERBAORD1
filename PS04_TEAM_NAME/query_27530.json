@@ -1,0 +1,10 @@
+{
+  "query": "How did Thomas More’s work, *Utopia*, relate to earlier philosophical works like Plato’s *Republic*?",
+  "response": [
+    "doc_16003.txt",
+    "doc_16002.txt",
+    "doc_16001.txt",
+    "doc_16010.txt",
+    "doc_16000.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What words begin with the letter “C”?",
+  "response": [
+    "doc_21319.txt",
+    "doc_16368.txt",
+    "doc_18315.txt",
+    "doc_3635.txt",
+    "doc_1119.txt"
+  ]
+}

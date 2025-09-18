@@ -1,0 +1,10 @@
+{
+  "query": "According to the “3ders.org” article, what was a researcher at USC working on using 3D printing to help with?",
+  "response": [
+    "doc_9372.txt",
+    "doc_9362.txt",
+    "doc_18159.txt",
+    "doc_11237.txt",
+    "doc_9367.txt"
+  ]
+}

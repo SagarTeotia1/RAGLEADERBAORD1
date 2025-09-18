@@ -1,0 +1,10 @@
+{
+  "query": "What is the current death toll in Southern Sudan, and how does it compare to the situation in Darfur?",
+  "response": [
+    "doc_19581.txt",
+    "doc_6750.txt",
+    "doc_10124.txt",
+    "doc_16466.txt",
+    "doc_19182.txt"
+  ]
+}

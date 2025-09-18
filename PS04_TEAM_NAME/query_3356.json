@@ -1,0 +1,10 @@
+{
+  "query": "Which player was selected as the number one pick at the NHL Entry Draft in 1984?",
+  "response": [
+    "doc_1992.txt",
+    "doc_1995.txt",
+    "doc_1991.txt",
+    "doc_1996.txt",
+    "doc_2000.txt"
+  ]
+}

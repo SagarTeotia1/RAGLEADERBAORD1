@@ -1,0 +1,10 @@
+{
+  "query": "How many times did Pierce Brosnan play James Bond according to the passage?",
+  "response": [
+    "doc_23809.txt",
+    "doc_23800.txt",
+    "doc_23799.txt",
+    "doc_23810.txt",
+    "doc_23811.txt"
+  ]
+}

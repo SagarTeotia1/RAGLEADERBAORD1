@@ -1,0 +1,10 @@
+{
+  "query": "Who are some notable figures mentioned in the text (e.g., Oprah Winfrey, President Obama)?",
+  "response": [
+    "doc_4086.txt",
+    "doc_4098.txt",
+    "doc_4097.txt",
+    "doc_4099.txt",
+    "doc_4091.txt"
+  ]
+}

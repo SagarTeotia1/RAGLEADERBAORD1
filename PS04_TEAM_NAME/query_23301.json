@@ -1,0 +1,10 @@
+{
+  "query": "Who wrote the melody for the Marines’ Hymn?",
+  "response": [
+    "doc_13492.txt",
+    "doc_13498.txt",
+    "doc_21906.txt",
+    "doc_13491.txt",
+    "doc_21911.txt"
+  ]
+}

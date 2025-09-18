@@ -1,0 +1,10 @@
+{
+  "query": "What qualities does Glenn Gould describe as characteristic of Bach’s music?",
+  "response": [
+    "doc_22033.txt",
+    "doc_10109.txt",
+    "doc_19936.txt",
+    "doc_18405.txt",
+    "doc_19938.txt"
+  ]
+}

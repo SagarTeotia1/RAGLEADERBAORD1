@@ -1,0 +1,10 @@
+{
+  "query": "Which team has the most Hall of Fame players among its franchise history?",
+  "response": [
+    "doc_22500.txt",
+    "doc_13000.txt",
+    "doc_13001.txt",
+    "doc_12999.txt",
+    "doc_12990.txt"
+  ]
+}

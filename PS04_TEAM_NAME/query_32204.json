@@ -1,0 +1,10 @@
+{
+  "query": "Who created the music for Sergei Diaghilev’s ballet company?",
+  "response": [
+    "doc_19811.txt",
+    "doc_18766.txt",
+    "doc_19809.txt",
+    "doc_19808.txt",
+    "doc_18765.txt"
+  ]
+}

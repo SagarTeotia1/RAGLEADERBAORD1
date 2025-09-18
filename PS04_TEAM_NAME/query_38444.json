@@ -1,0 +1,10 @@
+{
+  "query": "Besides “I Love Rock ‘N’ Roll” and “Crimson and Clover,” what other song was mentioned as a hit for Joan Jett and the Blackhearts?",
+  "response": [
+    "doc_22565.txt",
+    "doc_22553.txt",
+    "doc_22549.txt",
+    "doc_22554.txt",
+    "doc_22548.txt"
+  ]
+}

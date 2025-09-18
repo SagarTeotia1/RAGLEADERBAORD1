@@ -1,0 +1,10 @@
+{
+  "query": "What country was Mike Packer born in?",
+  "response": [
+    "doc_17035.txt",
+    "doc_1774.txt",
+    "doc_17048.txt",
+    "doc_17049.txt",
+    "doc_17042.txt"
+  ]
+}

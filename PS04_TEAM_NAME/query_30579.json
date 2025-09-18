@@ -1,0 +1,10 @@
+{
+  "query": "Who was invited to read from the Torah at Krusty’s Bar Mitzvah?",
+  "response": [
+    "doc_17776.txt",
+    "doc_17777.txt",
+    "doc_482.txt",
+    "doc_10401.txt",
+    "doc_483.txt"
+  ]
+}

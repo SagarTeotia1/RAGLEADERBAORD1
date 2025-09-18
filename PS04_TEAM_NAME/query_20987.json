@@ -1,0 +1,10 @@
+{
+  "query": "For how long can the Commission implement emergency measures related to fishing activities?",
+  "response": [
+    "doc_12100.txt",
+    "doc_7434.txt",
+    "doc_12079.txt",
+    "doc_12097.txt",
+    "doc_12075.txt"
+  ]
+}

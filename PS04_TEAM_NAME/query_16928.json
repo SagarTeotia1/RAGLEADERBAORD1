@@ -1,0 +1,10 @@
+{
+  "query": "What type of clothing is described in the “Vintage Indian Dress Anokhi” eBay listing?",
+  "response": [
+    "doc_1073.txt",
+    "doc_1086.txt",
+    "doc_1071.txt",
+    "doc_1072.txt",
+    "doc_1088.txt"
+  ]
+}

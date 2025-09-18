@@ -1,0 +1,10 @@
+{
+  "query": "What is Maine Medical Center’s Level of Trauma Center designation, and in which region does it hold this ranking?",
+  "response": [
+    "doc_12229.txt",
+    "doc_893.txt",
+    "doc_892.txt",
+    "doc_7958.txt",
+    "doc_12230.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "For which film was Joan Hackett nominated for the BAFTA Award for Best Foreign Actress?",
+  "response": [
+    "doc_20927.txt",
+    "doc_3230.txt",
+    "doc_20924.txt",
+    "doc_3231.txt",
+    "doc_20925.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did Philadelphia experience a major financial crisis?",
+  "response": [
+    "doc_2710.txt",
+    "doc_2714.txt",
+    "doc_2715.txt",
+    "doc_2705.txt",
+    "doc_2706.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the role of the Bureau according to the passage?",
+  "response": [
+    "doc_13188.txt",
+    "doc_17533.txt",
+    "doc_23634.txt",
+    "doc_17373.txt",
+    "doc_17532.txt"
+  ]
+}

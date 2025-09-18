@@ -1,0 +1,10 @@
+{
+  "query": "According to Eurostat data, which European Union Member State is currently the poorest?",
+  "response": [
+    "doc_3654.txt",
+    "doc_18746.txt",
+    "doc_226.txt",
+    "doc_3583.txt",
+    "doc_16896.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of events are held in Wagga Wagga, according to one of the linked articles?",
+  "response": [
+    "doc_9734.txt",
+    "doc_1769.txt",
+    "doc_1774.txt",
+    "doc_1770.txt",
+    "doc_3499.txt"
+  ]
+}

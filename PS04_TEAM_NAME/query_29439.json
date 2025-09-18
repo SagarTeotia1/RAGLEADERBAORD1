@@ -1,0 +1,10 @@
+{
+  "query": "In what state and county is the city of Logan, Ohio located?",
+  "response": [
+    "doc_17127.txt",
+    "doc_19469.txt",
+    "doc_15207.txt",
+    "doc_19360.txt",
+    "doc_15198.txt"
+  ]
+}

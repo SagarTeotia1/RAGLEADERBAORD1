@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what were some of the beliefs of Voltaire and other ancient Greek philosophers?",
+  "response": [
+    "doc_20305.txt",
+    "doc_20306.txt",
+    "doc_11050.txt",
+    "doc_5099.txt",
+    "doc_20301.txt"
+  ]
+}

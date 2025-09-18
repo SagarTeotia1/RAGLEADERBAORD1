@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the museum that David Chipperfield Architects has worked on in Mexico City?",
+  "response": [
+    "doc_13060.txt",
+    "doc_20381.txt",
+    "doc_13054.txt",
+    "doc_21180.txt",
+    "doc_13062.txt"
+  ]
+}

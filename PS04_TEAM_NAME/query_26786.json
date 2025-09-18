@@ -1,0 +1,10 @@
+{
+  "query": "When was the final volume of “The Two Towers” published?",
+  "response": [
+    "doc_15551.txt",
+    "doc_15555.txt",
+    "doc_15552.txt",
+    "doc_15546.txt",
+    "doc_15548.txt"
+  ]
+}

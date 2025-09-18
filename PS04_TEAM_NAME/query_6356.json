@@ -1,0 +1,10 @@
+{
+  "query": "Does the passage suggest that Greek authorities are interpreting the quota requirement in a way that contradicts the principles of equal treatment outlined in European Directives?",
+  "response": [
+    "doc_3683.txt",
+    "doc_20320.txt",
+    "doc_3704.txt",
+    "doc_6010.txt",
+    "doc_8979.txt"
+  ]
+}

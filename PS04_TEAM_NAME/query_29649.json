@@ -1,0 +1,10 @@
+{
+  "query": "What is the size of the bed in a bedroom at the Century 21 hotel?",
+  "response": [
+    "doc_6852.txt",
+    "doc_22180.txt",
+    "doc_6855.txt",
+    "doc_21535.txt",
+    "doc_575.txt"
+  ]
+}

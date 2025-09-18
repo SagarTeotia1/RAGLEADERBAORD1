@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary route of the Akola - Kacheguda Intercity Express train?",
+  "response": [
+    "doc_14852.txt",
+    "doc_22540.txt",
+    "doc_22538.txt",
+    "doc_17641.txt",
+    "doc_16582.txt"
+  ]
+}

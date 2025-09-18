@@ -1,0 +1,10 @@
+{
+  "query": "What countries share a border with India?",
+  "response": [
+    "doc_18986.txt",
+    "doc_18993.txt",
+    "doc_23422.txt",
+    "doc_23421.txt",
+    "doc_19003.txt"
+  ]
+}

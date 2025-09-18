@@ -1,0 +1,10 @@
+{
+  "query": "In what state did the Battle of Antietam occur, and what town was it near?",
+  "response": [
+    "doc_190.txt",
+    "doc_194.txt",
+    "doc_202.txt",
+    "doc_206.txt",
+    "doc_195.txt"
+  ]
+}

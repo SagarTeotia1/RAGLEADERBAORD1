@@ -1,0 +1,10 @@
+{
+  "query": "In what year was George Chuvalo inducted into the Ontario Sports Hall of Fame?",
+  "response": [
+    "doc_22053.txt",
+    "doc_15522.txt",
+    "doc_1994.txt",
+    "doc_1996.txt",
+    "doc_1995.txt"
+  ]
+}

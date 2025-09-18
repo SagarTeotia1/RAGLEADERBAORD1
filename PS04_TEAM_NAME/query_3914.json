@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Marco Polo and his family arrive in China?",
+  "response": [
+    "doc_2300.txt",
+    "doc_2298.txt",
+    "doc_2299.txt",
+    "doc_2308.txt",
+    "doc_2297.txt"
+  ]
+}

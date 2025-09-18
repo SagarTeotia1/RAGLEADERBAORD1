@@ -1,0 +1,10 @@
+{
+  "query": "How many studio albums did King Diamond release?",
+  "response": [
+    "doc_3728.txt",
+    "doc_19019.txt",
+    "doc_3723.txt",
+    "doc_20561.txt",
+    "doc_15739.txt"
+  ]
+}

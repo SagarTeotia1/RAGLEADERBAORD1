@@ -1,0 +1,10 @@
+{
+  "query": "What type of news does *The Wall Street Journal* primarily focus on?",
+  "response": [
+    "doc_23494.txt",
+    "doc_23501.txt",
+    "doc_23503.txt",
+    "doc_23495.txt",
+    "doc_23496.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which actress starred as Grace Van Owen on *L.A. Law*?",
+  "response": [
+    "doc_10727.txt",
+    "doc_10724.txt",
+    "doc_10725.txt",
+    "doc_18660.txt",
+    "doc_10723.txt"
+  ]
+}

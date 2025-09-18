@@ -1,0 +1,10 @@
+{
+  "query": "What two major rivers drain the Sierra Nevada into the San Joaquin?",
+  "response": [
+    "doc_3153.txt",
+    "doc_3145.txt",
+    "doc_3147.txt",
+    "doc_3149.txt",
+    "doc_3144.txt"
+  ]
+}

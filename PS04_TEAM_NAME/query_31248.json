@@ -1,0 +1,10 @@
+{
+  "query": "What mythological figure is referenced in a document related to the film *My Big Fat Greek Wedding*?",
+  "response": [
+    "doc_18211.txt",
+    "doc_9554.txt",
+    "doc_10881.txt",
+    "doc_9555.txt",
+    "doc_18212.txt"
+  ]
+}

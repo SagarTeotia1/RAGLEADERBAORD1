@@ -1,0 +1,10 @@
+{
+  "query": "What are the names of William Blake’s two famous collections of poetry mentioned in the text?",
+  "response": [
+    "doc_20532.txt",
+    "doc_20534.txt",
+    "doc_20531.txt",
+    "doc_20533.txt",
+    "doc_20536.txt"
+  ]
+}

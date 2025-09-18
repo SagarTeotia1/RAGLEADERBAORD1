@@ -1,0 +1,10 @@
+{
+  "query": "In what year did significant flooding affect Townsville, Queensland?",
+  "response": [
+    "doc_1764.txt",
+    "doc_1774.txt",
+    "doc_1780.txt",
+    "doc_1776.txt",
+    "doc_1765.txt"
+  ]
+}

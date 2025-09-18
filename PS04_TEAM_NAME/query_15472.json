@@ -1,0 +1,10 @@
+{
+  "query": "What city is associated with the Rocky Mountain Arsenal National Wildlife Refuge?",
+  "response": [
+    "doc_8959.txt",
+    "doc_18134.txt",
+    "doc_8950.txt",
+    "doc_18133.txt",
+    "doc_18549.txt"
+  ]
+}

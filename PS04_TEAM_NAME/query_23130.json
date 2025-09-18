@@ -1,0 +1,10 @@
+{
+  "query": "How should documents with highly sensitive content be handled, and what mechanism is proposed for informing the European Parliament about their content?",
+  "response": [
+    "doc_13318.txt",
+    "doc_13319.txt",
+    "doc_13369.txt",
+    "doc_13317.txt",
+    "doc_13370.txt"
+  ]
+}

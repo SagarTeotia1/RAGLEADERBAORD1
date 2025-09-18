@@ -1,0 +1,10 @@
+{
+  "query": "What is Barcelona’s role within Spain (e.g., capital of a region)?",
+  "response": [
+    "doc_1006.txt",
+    "doc_1002.txt",
+    "doc_1009.txt",
+    "doc_1003.txt",
+    "doc_1005.txt"
+  ]
+}

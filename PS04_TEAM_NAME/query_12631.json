@@ -1,0 +1,10 @@
+{
+  "query": "What country is associated with Arthur’s domains?",
+  "response": [
+    "doc_7346.txt",
+    "doc_22254.txt",
+    "doc_22245.txt",
+    "doc_1846.txt",
+    "doc_13847.txt"
+  ]
+}

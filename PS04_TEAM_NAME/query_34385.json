@@ -1,0 +1,10 @@
+{
+  "query": "What specific human rights article is the Anti-Conversion Bill said to violate?",
+  "response": [
+    "doc_20005.txt",
+    "doc_11888.txt",
+    "doc_7525.txt",
+    "doc_5182.txt",
+    "doc_17302.txt"
+  ]
+}

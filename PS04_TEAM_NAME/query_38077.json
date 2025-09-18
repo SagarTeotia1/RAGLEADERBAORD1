@@ -1,0 +1,10 @@
+{
+  "query": "What is Jack doing at the beginning of the passage?",
+  "response": [
+    "doc_703.txt",
+    "doc_22376.txt",
+    "doc_700.txt",
+    "doc_702.txt",
+    "doc_6570.txt"
+  ]
+}

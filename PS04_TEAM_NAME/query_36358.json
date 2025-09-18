@@ -1,0 +1,10 @@
+{
+  "query": "What names do the monarchs bearing the titles Corn, Blue Grass, and Coal represent?",
+  "response": [
+    "doc_21212.txt",
+    "doc_972.txt",
+    "doc_971.txt",
+    "doc_1351.txt",
+    "doc_968.txt"
+  ]
+}

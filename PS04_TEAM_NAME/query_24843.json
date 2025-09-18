@@ -1,0 +1,10 @@
+{
+  "query": "In “Zootopia,” what is the central conflict of the story?",
+  "response": [
+    "doc_19211.txt",
+    "doc_19210.txt",
+    "doc_19213.txt",
+    "doc_23765.txt",
+    "doc_4830.txt"
+  ]
+}

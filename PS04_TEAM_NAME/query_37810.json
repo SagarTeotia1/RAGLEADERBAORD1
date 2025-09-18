@@ -1,0 +1,10 @@
+{
+  "query": "Has the Commission taken action to prevent this serious damage?",
+  "response": [
+    "doc_22168.txt",
+    "doc_16441.txt",
+    "doc_10823.txt",
+    "doc_23845.txt",
+    "doc_9669.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is the significance of the term “Catch-22”?",
+  "response": [
+    "doc_10623.txt",
+    "doc_10629.txt",
+    "doc_10628.txt",
+    "doc_10615.txt",
+    "doc_10622.txt"
+  ]
+}

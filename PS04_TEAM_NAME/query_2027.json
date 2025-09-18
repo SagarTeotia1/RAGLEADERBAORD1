@@ -1,0 +1,10 @@
+{
+  "query": "What honors did Slate earn while playing for Marshall University?",
+  "response": [
+    "doc_1221.txt",
+    "doc_13001.txt",
+    "doc_20067.txt",
+    "doc_24241.txt",
+    "doc_24248.txt"
+  ]
+}

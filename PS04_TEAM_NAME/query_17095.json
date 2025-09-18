@@ -1,0 +1,10 @@
+{
+  "query": "What example of film footage is mentioned as being used for a 1943 Pluto cartoon?",
+  "response": [
+    "doc_17202.txt",
+    "doc_20620.txt",
+    "doc_17196.txt",
+    "doc_22835.txt",
+    "doc_17195.txt"
+  ]
+}

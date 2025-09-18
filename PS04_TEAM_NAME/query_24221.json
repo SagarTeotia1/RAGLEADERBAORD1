@@ -1,0 +1,10 @@
+{
+  "query": "Which organizations does Queen Noor support through her charitable work, as highlighted in one of the provided links?",
+  "response": [
+    "doc_14057.txt",
+    "doc_14058.txt",
+    "doc_14059.txt",
+    "doc_14060.txt",
+    "doc_14061.txt"
+  ]
+}

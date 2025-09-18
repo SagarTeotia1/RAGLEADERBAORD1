@@ -1,0 +1,10 @@
+{
+  "query": "Which European Councils were referenced in the text prior to the Barcelona European Council?",
+  "response": [
+    "doc_8324.txt",
+    "doc_18908.txt",
+    "doc_23467.txt",
+    "doc_15182.txt",
+    "doc_4133.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what event led to the rededication of the Temple and the celebration of Hanukkah?",
+  "response": [
+    "doc_19769.txt",
+    "doc_19766.txt",
+    "doc_19762.txt",
+    "doc_19761.txt",
+    "doc_19763.txt"
+  ]
+}

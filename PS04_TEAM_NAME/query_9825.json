@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what did John Adams admit to his wife?",
+  "response": [
+    "doc_53.txt",
+    "doc_18663.txt",
+    "doc_18668.txt",
+    "doc_41.txt",
+    "doc_18673.txt"
+  ]
+}

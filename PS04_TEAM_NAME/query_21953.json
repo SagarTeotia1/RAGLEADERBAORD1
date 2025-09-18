@@ -1,0 +1,10 @@
+{
+  "query": "What is the name given to King Pharaoh in the provided texts?",
+  "response": [
+    "doc_12657.txt",
+    "doc_12654.txt",
+    "doc_12653.txt",
+    "doc_18487.txt",
+    "doc_1302.txt"
+  ]
+}

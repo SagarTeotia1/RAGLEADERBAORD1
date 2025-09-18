@@ -1,0 +1,10 @@
+{
+  "query": "Who is Judge Scott?",
+  "response": [
+    "doc_16226.txt",
+    "doc_12840.txt",
+    "doc_12845.txt",
+    "doc_16225.txt",
+    "doc_12841.txt"
+  ]
+}

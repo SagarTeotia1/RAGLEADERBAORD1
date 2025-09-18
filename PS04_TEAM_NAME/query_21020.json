@@ -1,0 +1,10 @@
+{
+  "query": "What was the reward offered for the “body dead or alive” mentioned in the “Punch” article?",
+  "response": [
+    "doc_11153.txt",
+    "doc_6564.txt",
+    "doc_4722.txt",
+    "doc_5771.txt",
+    "doc_10942.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who answered the oral questions posed by Malcolm Harbour?",
+  "response": [
+    "doc_15121.txt",
+    "doc_19020.txt",
+    "doc_15123.txt",
+    "doc_15118.txt",
+    "doc_15403.txt"
+  ]
+}

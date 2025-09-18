@@ -1,0 +1,10 @@
+{
+  "query": "What types of monkeys are classified as New World monkeys?",
+  "response": [
+    "doc_21585.txt",
+    "doc_21590.txt",
+    "doc_21586.txt",
+    "doc_21581.txt",
+    "doc_21579.txt"
+  ]
+}

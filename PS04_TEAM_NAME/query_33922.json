@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s stance regarding the exhaustion of intellectual property rights?",
+  "response": [
+    "doc_19746.txt",
+    "doc_19745.txt",
+    "doc_23976.txt",
+    "doc_5469.txt",
+    "doc_6556.txt"
+  ]
+}

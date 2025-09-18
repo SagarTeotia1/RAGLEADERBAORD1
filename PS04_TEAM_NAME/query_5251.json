@@ -1,0 +1,10 @@
+{
+  "query": "What era does the film “The Iron Giant” take place in?",
+  "response": [
+    "doc_3061.txt",
+    "doc_1959.txt",
+    "doc_3060.txt",
+    "doc_14266.txt",
+    "doc_14262.txt"
+  ]
+}

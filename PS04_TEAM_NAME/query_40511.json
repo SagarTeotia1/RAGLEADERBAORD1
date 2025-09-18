@@ -1,0 +1,10 @@
+{
+  "query": "What specific scene is depicted in the left-hand mosaic panel at Sinai?",
+  "response": [
+    "doc_23693.txt",
+    "doc_23689.txt",
+    "doc_23688.txt",
+    "doc_23682.txt",
+    "doc_23694.txt"
+  ]
+}

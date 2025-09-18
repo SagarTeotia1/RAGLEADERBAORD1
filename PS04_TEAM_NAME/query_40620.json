@@ -1,0 +1,10 @@
+{
+  "query": "Who was elected every two months by Florentine guild members?",
+  "response": [
+    "doc_10760.txt",
+    "doc_23747.txt",
+    "doc_10761.txt",
+    "doc_3688.txt",
+    "doc_23761.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What role did Scott Wolf play in the television series “Teen Wolf”?",
+  "response": [
+    "doc_19274.txt",
+    "doc_19285.txt",
+    "doc_19273.txt",
+    "doc_19276.txt",
+    "doc_19275.txt"
+  ]
+}

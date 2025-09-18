@@ -1,0 +1,10 @@
+{
+  "query": "Which fashion designer’s name is associated with Calvin Klein Inc.?",
+  "response": [
+    "doc_6730.txt",
+    "doc_6729.txt",
+    "doc_6740.txt",
+    "doc_6731.txt",
+    "doc_6732.txt"
+  ]
+}

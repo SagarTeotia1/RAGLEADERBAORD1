@@ -1,0 +1,10 @@
+{
+  "query": "What was the central slogan proclaimed by Karl Marx and Engels in *The Communist Manifesto*?",
+  "response": [
+    "doc_111.txt",
+    "doc_112.txt",
+    "doc_109.txt",
+    "doc_115.txt",
+    "doc_124.txt"
+  ]
+}

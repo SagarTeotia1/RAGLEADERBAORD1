@@ -1,0 +1,10 @@
+{
+  "query": "What does “Green” refer to in the context of the supply chain?",
+  "response": [
+    "doc_8049.txt",
+    "doc_16118.txt",
+    "doc_16120.txt",
+    "doc_280.txt",
+    "doc_16114.txt"
+  ]
+}

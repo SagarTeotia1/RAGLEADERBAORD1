@@ -1,0 +1,10 @@
+{
+  "query": "What was the Heinz family’s primary business before John Heinz’s death?",
+  "response": [
+    "doc_2031.txt",
+    "doc_2045.txt",
+    "doc_2033.txt",
+    "doc_2038.txt",
+    "doc_2032.txt"
+  ]
+}

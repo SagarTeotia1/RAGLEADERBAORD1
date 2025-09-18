@@ -1,0 +1,10 @@
+{
+  "query": "Besides mobiles, what other types of artwork did Alexander Calder create, as mentioned in the provided text?",
+  "response": [
+    "doc_21892.txt",
+    "doc_21889.txt",
+    "doc_21893.txt",
+    "doc_21894.txt",
+    "doc_21888.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how far is the site of the monument from Boston Common?",
+  "response": [
+    "doc_22815.txt",
+    "doc_22813.txt",
+    "doc_7959.txt",
+    "doc_22819.txt",
+    "doc_22814.txt"
+  ]
+}

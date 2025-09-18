@@ -1,0 +1,10 @@
+{
+  "query": "What type of food is featured in the “Cold Pea Salad” recipe, and where did the creator initially find it?",
+  "response": [
+    "doc_15001.txt",
+    "doc_9720.txt",
+    "doc_9716.txt",
+    "doc_10433.txt",
+    "doc_9713.txt"
+  ]
+}

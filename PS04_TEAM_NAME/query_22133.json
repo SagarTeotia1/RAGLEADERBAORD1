@@ -1,0 +1,10 @@
+{
+  "query": "What is Glenn Anderson known for regarding his performance in the NHL playoffs?",
+  "response": [
+    "doc_1998.txt",
+    "doc_1995.txt",
+    "doc_2008.txt",
+    "doc_2000.txt",
+    "doc_1996.txt"
+  ]
+}

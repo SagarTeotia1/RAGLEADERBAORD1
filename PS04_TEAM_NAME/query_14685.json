@@ -1,0 +1,10 @@
+{
+  "query": "What is the French name for the diamond known as the *Heart of the Ocean*?",
+  "response": [
+    "doc_8479.txt",
+    "doc_8478.txt",
+    "doc_8484.txt",
+    "doc_8474.txt",
+    "doc_8485.txt"
+  ]
+}

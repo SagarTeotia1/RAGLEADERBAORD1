@@ -1,0 +1,10 @@
+{
+  "query": "Which record label released “Voivod”?",
+  "response": [
+    "doc_16874.txt",
+    "doc_1424.txt",
+    "doc_17727.txt",
+    "doc_1421.txt",
+    "doc_1423.txt"
+  ]
+}

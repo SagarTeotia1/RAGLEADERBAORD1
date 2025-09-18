@@ -1,0 +1,10 @@
+{
+  "query": "Who directed “Alone in the Dark (2005 film)”?",
+  "response": [
+    "doc_2850.txt",
+    "doc_3202.txt",
+    "doc_5332.txt",
+    "doc_3201.txt",
+    "doc_21378.txt"
+  ]
+}

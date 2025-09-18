@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of the email sent by Gerald Cohen on June 7, 1999?",
+  "response": [
+    "doc_22280.txt",
+    "doc_16333.txt",
+    "doc_11993.txt",
+    "doc_2074.txt",
+    "doc_19568.txt"
+  ]
+}

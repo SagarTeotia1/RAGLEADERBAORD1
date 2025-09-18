@@ -1,0 +1,10 @@
+{
+  "query": "What is the purported purpose of the Torah, as described in one of the linked texts?",
+  "response": [
+    "doc_7132.txt",
+    "doc_7531.txt",
+    "doc_7135.txt",
+    "doc_7131.txt",
+    "doc_7528.txt"
+  ]
+}

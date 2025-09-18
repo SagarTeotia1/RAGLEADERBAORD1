@@ -1,0 +1,10 @@
+{
+  "query": "What was Gene Tunney’s victory against Tommy Loughran described as?",
+  "response": [
+    "doc_7230.txt",
+    "doc_7223.txt",
+    "doc_7232.txt",
+    "doc_7234.txt",
+    "doc_7231.txt"
+  ]
+}

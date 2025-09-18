@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what design was featured on the reverse of the Eisenhower dollar from 2000 to 2008?",
+  "response": [
+    "doc_5912.txt",
+    "doc_5920.txt",
+    "doc_5928.txt",
+    "doc_5911.txt",
+    "doc_5913.txt"
+  ]
+}

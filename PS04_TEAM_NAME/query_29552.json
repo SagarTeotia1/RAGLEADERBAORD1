@@ -1,0 +1,10 @@
+{
+  "query": "What is Granny’s full name, according to the provided text?",
+  "response": [
+    "doc_17173.txt",
+    "doc_1077.txt",
+    "doc_17174.txt",
+    "doc_17181.txt",
+    "doc_17187.txt"
+  ]
+}

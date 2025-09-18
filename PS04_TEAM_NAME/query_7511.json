@@ -1,0 +1,10 @@
+{
+  "query": "Where did Hitler’s suicide take place?",
+  "response": [
+    "doc_4346.txt",
+    "doc_4348.txt",
+    "doc_4350.txt",
+    "doc_4351.txt",
+    "doc_4344.txt"
+  ]
+}

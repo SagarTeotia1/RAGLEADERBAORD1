@@ -1,0 +1,10 @@
+{
+  "query": "According to the Cambridge English Dictionary, what is the definition of “once bitten, twice shy”?",
+  "response": [
+    "doc_23908.txt",
+    "doc_23907.txt",
+    "doc_23917.txt",
+    "doc_23913.txt",
+    "doc_23912.txt"
+  ]
+}

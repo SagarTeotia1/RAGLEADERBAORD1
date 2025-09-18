@@ -1,0 +1,10 @@
+{
+  "query": "In what region of Michigan is Iron County located?",
+  "response": [
+    "doc_18425.txt",
+    "doc_18421.txt",
+    "doc_18426.txt",
+    "doc_1655.txt",
+    "doc_18420.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the offer made to Jack regarding his travel expenses?",
+  "response": [
+    "doc_6570.txt",
+    "doc_22487.txt",
+    "doc_22296.txt",
+    "doc_6572.txt",
+    "doc_219.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the relationship between Brian Wilson and David Campbell as described in one of the linked articles?",
+  "response": [
+    "doc_19991.txt",
+    "doc_10199.txt",
+    "doc_19993.txt",
+    "doc_19995.txt",
+    "doc_10196.txt"
+  ]
+}

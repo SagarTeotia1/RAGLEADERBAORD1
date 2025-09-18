@@ -1,0 +1,10 @@
+{
+  "query": "Besides the Spahn Movie Ranch, what other ranch did Charles Manson’s “family” inhabit?",
+  "response": [
+    "doc_8997.txt",
+    "doc_8998.txt",
+    "doc_9004.txt",
+    "doc_9006.txt",
+    "doc_9015.txt"
+  ]
+}

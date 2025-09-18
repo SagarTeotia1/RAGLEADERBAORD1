@@ -1,0 +1,10 @@
+{
+  "query": "What television programme is produced by ITN and launched in November 1982?",
+  "response": [
+    "doc_12014.txt",
+    "doc_12928.txt",
+    "doc_12271.txt",
+    "doc_15744.txt",
+    "doc_2078.txt"
+  ]
+}

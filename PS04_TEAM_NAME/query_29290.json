@@ -1,0 +1,10 @@
+{
+  "query": "What is the third-largest city in the state of Kansas?",
+  "response": [
+    "doc_17060.txt",
+    "doc_17057.txt",
+    "doc_17062.txt",
+    "doc_17063.txt",
+    "doc_17061.txt"
+  ]
+}

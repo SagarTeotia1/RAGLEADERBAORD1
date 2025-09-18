@@ -1,0 +1,10 @@
+{
+  "query": "Who were the members present for the final vote besides Jean-Pierre Audy?",
+  "response": [
+    "doc_23003.txt",
+    "doc_19135.txt",
+    "doc_3255.txt",
+    "doc_14162.txt",
+    "doc_17635.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the article, what was a key focus of the academics and activists at the Barcelona conference in 2010?",
+  "response": [
+    "doc_7785.txt",
+    "doc_5381.txt",
+    "doc_11105.txt",
+    "doc_15182.txt",
+    "doc_12348.txt"
+  ]
+}

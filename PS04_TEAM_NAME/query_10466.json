@@ -1,0 +1,10 @@
+{
+  "query": "In what year was L. Frank Baum's *The Wonderful Wizard of Oz* originally published?",
+  "response": [
+    "doc_6062.txt",
+    "doc_6064.txt",
+    "doc_6065.txt",
+    "doc_6068.txt",
+    "doc_6067.txt"
+  ]
+}

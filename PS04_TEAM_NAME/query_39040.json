@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what genre is *Pretty Woman* classified as?",
+  "response": [
+    "doc_22839.txt",
+    "doc_22843.txt",
+    "doc_22845.txt",
+    "doc_22840.txt",
+    "doc_22846.txt"
+  ]
+}

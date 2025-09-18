@@ -1,0 +1,10 @@
+{
+  "query": "According to John Milton, what sounds filled Hell?",
+  "response": [
+    "doc_18246.txt",
+    "doc_18245.txt",
+    "doc_8728.txt",
+    "doc_8729.txt",
+    "doc_18255.txt"
+  ]
+}

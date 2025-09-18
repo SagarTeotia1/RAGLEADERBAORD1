@@ -1,0 +1,10 @@
+{
+  "query": "What was the capital of the EBRD doubled to in 1997?",
+  "response": [
+    "doc_17256.txt",
+    "doc_17564.txt",
+    "doc_1270.txt",
+    "doc_9141.txt",
+    "doc_1271.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which actor, alongside Tuesday Weld, was mentioned as appearing in a film directed by Roman Polanski?",
+  "response": [
+    "doc_13628.txt",
+    "doc_13619.txt",
+    "doc_13618.txt",
+    "doc_13622.txt",
+    "doc_13612.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What document was submitted to the summit by the Commission regarding Latin America?",
+  "response": [
+    "doc_9398.txt",
+    "doc_9397.txt",
+    "doc_9399.txt",
+    "doc_12781.txt",
+    "doc_17561.txt"
+  ]
+}

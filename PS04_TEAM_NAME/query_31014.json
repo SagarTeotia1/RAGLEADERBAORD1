@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of the European Parliament’s legislative resolution regarding VAT?",
+  "response": [
+    "doc_18092.txt",
+    "doc_18093.txt",
+    "doc_3593.txt",
+    "doc_23027.txt",
+    "doc_12148.txt"
+  ]
+}

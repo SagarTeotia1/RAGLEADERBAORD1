@@ -1,0 +1,10 @@
+{
+  "query": "In what battle did Robert de Vere, Earl of Oxford, accompany Edward II and ultimately face defeat?",
+  "response": [
+    "doc_430.txt",
+    "doc_22251.txt",
+    "doc_22253.txt",
+    "doc_7335.txt",
+    "doc_22257.txt"
+  ]
+}

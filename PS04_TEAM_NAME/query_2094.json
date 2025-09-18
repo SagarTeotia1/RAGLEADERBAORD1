@@ -1,0 +1,10 @@
+{
+  "query": "What tribe was Saul from, and where was he born?",
+  "response": [
+    "doc_1241.txt",
+    "doc_1246.txt",
+    "doc_1242.txt",
+    "doc_1253.txt",
+    "doc_1243.txt"
+  ]
+}

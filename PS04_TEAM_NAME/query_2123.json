@@ -1,0 +1,10 @@
+{
+  "query": "According to multiple sources, what specific lines of text are associated with the pursuit of Moby Dick?",
+  "response": [
+    "doc_1267.txt",
+    "doc_1259.txt",
+    "doc_1261.txt",
+    "doc_1262.txt",
+    "doc_1264.txt"
+  ]
+}

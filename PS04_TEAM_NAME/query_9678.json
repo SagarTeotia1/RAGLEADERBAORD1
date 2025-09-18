@@ -1,0 +1,10 @@
+{
+  "query": "In what year did David Milch marry Rita Stern?",
+  "response": [
+    "doc_5595.txt",
+    "doc_5593.txt",
+    "doc_5601.txt",
+    "doc_5599.txt",
+    "doc_1490.txt"
+  ]
+}

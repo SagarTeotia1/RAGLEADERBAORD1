@@ -1,0 +1,10 @@
+{
+  "query": "According to the articles, what specific instruction did David Bowie leave regarding his work?",
+  "response": [
+    "doc_15064.txt",
+    "doc_15067.txt",
+    "doc_15061.txt",
+    "doc_15065.txt",
+    "doc_15068.txt"
+  ]
+}

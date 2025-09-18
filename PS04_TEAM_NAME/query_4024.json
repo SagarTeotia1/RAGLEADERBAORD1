@@ -1,0 +1,10 @@
+{
+  "query": "What is Matt Cain’s primary position?",
+  "response": [
+    "doc_2351.txt",
+    "doc_1925.txt",
+    "doc_1926.txt",
+    "doc_11280.txt",
+    "doc_1920.txt"
+  ]
+}

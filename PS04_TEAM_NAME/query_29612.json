@@ -1,0 +1,10 @@
+{
+  "query": "When was Mickey Mouse born, according to the passage?",
+  "response": [
+    "doc_17192.txt",
+    "doc_17196.txt",
+    "doc_17206.txt",
+    "doc_17193.txt",
+    "doc_17205.txt"
+  ]
+}

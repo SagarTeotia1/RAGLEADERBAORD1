@@ -1,0 +1,10 @@
+{
+  "query": "What specific articles of the Treaty on the Functioning of the European Union (TFEU) prohibit discrimination based on nationality when imposing quotas on radio stations?",
+  "response": [
+    "doc_4600.txt",
+    "doc_356.txt",
+    "doc_3683.txt",
+    "doc_23001.txt",
+    "doc_22870.txt"
+  ]
+}

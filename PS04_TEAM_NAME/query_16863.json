@@ -1,0 +1,10 @@
+{
+  "query": "What other Labour parties are being referenced as sister parties?",
+  "response": [
+    "doc_9774.txt",
+    "doc_4774.txt",
+    "doc_5934.txt",
+    "doc_4775.txt",
+    "doc_4780.txt"
+  ]
+}

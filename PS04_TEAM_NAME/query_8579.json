@@ -1,0 +1,10 @@
+{
+  "query": "What was the birthplace of Harriet Tubman, and when was she likely born?",
+  "response": [
+    "doc_4967.txt",
+    "doc_4977.txt",
+    "doc_4964.txt",
+    "doc_4965.txt",
+    "doc_4963.txt"
+  ]
+}

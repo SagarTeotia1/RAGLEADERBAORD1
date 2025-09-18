@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the Cadogan book mentioned in the editorial reviews?",
+  "response": [
+    "doc_6927.txt",
+    "doc_3712.txt",
+    "doc_11700.txt",
+    "doc_19911.txt",
+    "doc_6561.txt"
+  ]
+}

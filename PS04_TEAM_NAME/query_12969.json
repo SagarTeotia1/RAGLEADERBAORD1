@@ -1,0 +1,10 @@
+{
+  "query": "What year was the Oxford Companion to American Theatre published?",
+  "response": [
+    "doc_17095.txt",
+    "doc_1966.txt",
+    "doc_5298.txt",
+    "doc_1015.txt",
+    "doc_7985.txt"
+  ]
+}

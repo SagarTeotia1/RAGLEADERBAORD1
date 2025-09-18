@@ -1,0 +1,10 @@
+{
+  "query": "What type of beer is highlighted in the Broken Axe Brewery document (e.g., farmhouse ales, Imperial Stout)?",
+  "response": [
+    "doc_7172.txt",
+    "doc_10215.txt",
+    "doc_7171.txt",
+    "doc_3950.txt",
+    "doc_11725.txt"
+  ]
+}

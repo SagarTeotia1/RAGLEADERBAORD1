@@ -1,0 +1,10 @@
+{
+  "query": "What do the three dots in the Domino’s logo represent?",
+  "response": [
+    "doc_10227.txt",
+    "doc_10228.txt",
+    "doc_10235.txt",
+    "doc_10246.txt",
+    "doc_10231.txt"
+  ]
+}

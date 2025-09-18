@@ -1,0 +1,10 @@
+{
+  "query": "What is the largest owner of Capital, and what is their ownership amount?",
+  "response": [
+    "doc_276.txt",
+    "doc_277.txt",
+    "doc_271.txt",
+    "doc_275.txt",
+    "doc_278.txt"
+  ]
+}

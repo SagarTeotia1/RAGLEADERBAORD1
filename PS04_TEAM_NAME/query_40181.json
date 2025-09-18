@@ -1,0 +1,10 @@
+{
+  "query": "What was the location of the headquarters of the military in Vienna before World War I?",
+  "response": [
+    "doc_8638.txt",
+    "doc_8636.txt",
+    "doc_8642.txt",
+    "doc_8641.txt",
+    "doc_8645.txt"
+  ]
+}

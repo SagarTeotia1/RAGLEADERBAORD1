@@ -1,0 +1,10 @@
+{
+  "query": "What album debuted at number 1 on the U.S. charts in 1997?",
+  "response": [
+    "doc_12045.txt",
+    "doc_4606.txt",
+    "doc_17730.txt",
+    "doc_17732.txt",
+    "doc_4604.txt"
+  ]
+}

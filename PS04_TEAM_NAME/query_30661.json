@@ -1,0 +1,10 @@
+{
+  "query": "What type of film is described as a “Science fiction thriller”?",
+  "response": [
+    "doc_15312.txt",
+    "doc_21444.txt",
+    "doc_21446.txt",
+    "doc_17070.txt",
+    "doc_21445.txt"
+  ]
+}

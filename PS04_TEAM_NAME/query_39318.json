@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what type of securities were used to advance money in the 8th Bogd’s treasury?",
+  "response": [
+    "doc_23008.txt",
+    "doc_23005.txt",
+    "doc_23021.txt",
+    "doc_23006.txt",
+    "doc_23011.txt"
+  ]
+}

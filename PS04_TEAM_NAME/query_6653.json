@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was a notable characteristic of labor in an Arizona mine?",
+  "response": [
+    "doc_1953.txt",
+    "doc_23891.txt",
+    "doc_5153.txt",
+    "doc_20371.txt",
+    "doc_5164.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific areas of EU legislation concerning food safety, environment, and animal welfare are currently not fully implemented?",
+  "response": [
+    "doc_20004.txt",
+    "doc_14302.txt",
+    "doc_19241.txt",
+    "doc_7868.txt",
+    "doc_9977.txt"
+  ]
+}

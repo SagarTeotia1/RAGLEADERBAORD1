@@ -1,0 +1,10 @@
+{
+  "query": "What was the director’s last significant film, and how was it connected to a Boy Scout camp?",
+  "response": [
+    "doc_3523.txt",
+    "doc_7558.txt",
+    "doc_7559.txt",
+    "doc_4917.txt",
+    "doc_7547.txt"
+  ]
+}

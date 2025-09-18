@@ -1,0 +1,10 @@
+{
+  "query": "What was Sienna spotted doing in New York City?",
+  "response": [
+    "doc_21997.txt",
+    "doc_22587.txt",
+    "doc_14648.txt",
+    "doc_21991.txt",
+    "doc_22588.txt"
+  ]
+}

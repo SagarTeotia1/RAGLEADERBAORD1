@@ -1,0 +1,10 @@
+{
+  "query": "Which provinces does the Pearl River Basin drain within China?",
+  "response": [
+    "doc_2578.txt",
+    "doc_2588.txt",
+    "doc_7263.txt",
+    "doc_12062.txt",
+    "doc_12063.txt"
+  ]
+}

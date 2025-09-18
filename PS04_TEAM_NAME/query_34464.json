@@ -1,0 +1,10 @@
+{
+  "query": "Which Pearl Jam singles were released alongside the album *Ten*?",
+  "response": [
+    "doc_20047.txt",
+    "doc_20043.txt",
+    "doc_20042.txt",
+    "doc_20041.txt",
+    "doc_20044.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where is the headquarters for the Wetland Management District located, and how far is it from Bismarck, North Dakota?",
+  "response": [
+    "doc_14040.txt",
+    "doc_14043.txt",
+    "doc_14042.txt",
+    "doc_16253.txt",
+    "doc_14052.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Al Capone’s real name?",
+  "response": [
+    "doc_12242.txt",
+    "doc_12249.txt",
+    "doc_12244.txt",
+    "doc_12234.txt",
+    "doc_12233.txt"
+  ]
+}

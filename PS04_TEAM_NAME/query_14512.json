@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is Doc Brown’s full name?",
+  "response": [
+    "doc_8392.txt",
+    "doc_8391.txt",
+    "doc_8387.txt",
+    "doc_8388.txt",
+    "doc_8390.txt"
+  ]
+}

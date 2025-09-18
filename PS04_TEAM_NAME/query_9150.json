@@ -1,0 +1,10 @@
+{
+  "query": "What activities was Jason involved in while in high school?",
+  "response": [
+    "doc_22906.txt",
+    "doc_22901.txt",
+    "doc_22903.txt",
+    "doc_22905.txt",
+    "doc_22909.txt"
+  ]
+}

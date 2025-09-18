@@ -1,0 +1,10 @@
+{
+  "query": "Which city in the West Bank is the home of Palestinian Americans mentioned in the passage?",
+  "response": [
+    "doc_13057.txt",
+    "doc_13056.txt",
+    "doc_7402.txt",
+    "doc_12817.txt",
+    "doc_7398.txt"
+  ]
+}

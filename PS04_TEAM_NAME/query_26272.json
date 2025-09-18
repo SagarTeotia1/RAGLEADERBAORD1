@@ -1,0 +1,10 @@
+{
+  "query": "How many Syrian refugees have sought refuge in Turkey since March 2011?",
+  "response": [
+    "doc_15261.txt",
+    "doc_15257.txt",
+    "doc_987.txt",
+    "doc_15264.txt",
+    "doc_1939.txt"
+  ]
+}

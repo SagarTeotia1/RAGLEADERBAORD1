@@ -1,0 +1,10 @@
+{
+  "query": "Which actress starred in *My Little Chickadee* alongside W.C. Fields, and is described as “Belle Of The Nineties”?",
+  "response": [
+    "doc_14394.txt",
+    "doc_14395.txt",
+    "doc_14386.txt",
+    "doc_14393.txt",
+    "doc_14397.txt"
+  ]
+}

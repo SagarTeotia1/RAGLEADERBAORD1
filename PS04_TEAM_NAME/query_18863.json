@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the document titled “Medieval France; a companion to French studies”?",
+  "response": [
+    "doc_20387.txt",
+    "doc_20266.txt",
+    "doc_20265.txt",
+    "doc_23751.txt",
+    "doc_20267.txt"
+  ]
+}

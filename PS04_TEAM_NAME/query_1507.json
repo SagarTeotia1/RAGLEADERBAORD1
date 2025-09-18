@@ -1,0 +1,10 @@
+{
+  "query": "What types of animals were found in the country explored by Coronado and his men?",
+  "response": [
+    "doc_858.txt",
+    "doc_857.txt",
+    "doc_861.txt",
+    "doc_864.txt",
+    "doc_12300.txt"
+  ]
+}

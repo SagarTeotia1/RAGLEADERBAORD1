@@ -1,0 +1,10 @@
+{
+  "query": "Which sections of Commission Directive 2005/78/EC address the potential fraudulent use of the SCR system?",
+  "response": [
+    "doc_7909.txt",
+    "doc_21822.txt",
+    "doc_3021.txt",
+    "doc_11959.txt",
+    "doc_10989.txt"
+  ]
+}

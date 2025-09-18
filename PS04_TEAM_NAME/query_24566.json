@@ -1,0 +1,10 @@
+{
+  "query": "What does “A.F.” stand for in the context of the passage?",
+  "response": [
+    "doc_16498.txt",
+    "doc_12132.txt",
+    "doc_18323.txt",
+    "doc_3643.txt",
+    "doc_12130.txt"
+  ]
+}

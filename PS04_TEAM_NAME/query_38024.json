@@ -1,0 +1,10 @@
+{
+  "query": "Which country produced the CAC Boomerang, and when was it manufactured?",
+  "response": [
+    "doc_22299.txt",
+    "doc_16040.txt",
+    "doc_16039.txt",
+    "doc_3413.txt",
+    "doc_13902.txt"
+  ]
+}

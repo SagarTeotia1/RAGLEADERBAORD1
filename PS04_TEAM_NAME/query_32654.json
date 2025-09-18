@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, how many Somalis have arrived in Kenya in the last two weeks?",
+  "response": [
+    "doc_17133.txt",
+    "doc_19034.txt",
+    "doc_14401.txt",
+    "doc_21403.txt",
+    "doc_14402.txt"
+  ]
+}

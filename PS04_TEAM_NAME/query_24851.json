@@ -1,0 +1,10 @@
+{
+  "query": "In what year did a new piece of European legislation concerning the “Energy performance of buildings” come into effect?",
+  "response": [
+    "doc_23444.txt",
+    "doc_22065.txt",
+    "doc_14447.txt",
+    "doc_12619.txt",
+    "doc_14448.txt"
+  ]
+}

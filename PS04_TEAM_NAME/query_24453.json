@@ -1,0 +1,10 @@
+{
+  "query": "Which coastline does the “Oasi Naturale di Vendicari” lie along, and what is the approximate distance from Trapani to Cape Bon in Tunisia?",
+  "response": [
+    "doc_14192.txt",
+    "doc_14191.txt",
+    "doc_14193.txt",
+    "doc_14194.txt",
+    "doc_14202.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When will the TRAN Committee meeting take place?",
+  "response": [
+    "doc_19685.txt",
+    "doc_21339.txt",
+    "doc_10838.txt",
+    "doc_21803.txt",
+    "doc_14834.txt"
+  ]
+}

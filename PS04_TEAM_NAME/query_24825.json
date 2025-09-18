@@ -1,0 +1,10 @@
+{
+  "query": "What are some of the payment methods available for booking a flight with KLM?",
+  "response": [
+    "doc_14431.txt",
+    "doc_14429.txt",
+    "doc_3442.txt",
+    "doc_1149.txt",
+    "doc_14435.txt"
+  ]
+}

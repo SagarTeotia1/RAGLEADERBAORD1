@@ -1,0 +1,10 @@
+{
+  "query": "In what context did Andy Samberg use the phrase “I’m going to steal the Declaration of Independence” during a school event?",
+  "response": [
+    "doc_7161.txt",
+    "doc_7159.txt",
+    "doc_7158.txt",
+    "doc_7157.txt",
+    "doc_7162.txt"
+  ]
+}

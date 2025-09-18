@@ -1,0 +1,10 @@
+{
+  "query": "What effect does Jupiter’s Great Red Spot have on the planet’s atmosphere?",
+  "response": [
+    "doc_1290.txt",
+    "doc_1289.txt",
+    "doc_1281.txt",
+    "doc_1284.txt",
+    "doc_1282.txt"
+  ]
+}

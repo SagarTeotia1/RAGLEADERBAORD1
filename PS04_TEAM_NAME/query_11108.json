@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of the written question E-005845/2011?",
+  "response": [
+    "doc_14624.txt",
+    "doc_17964.txt",
+    "doc_9874.txt",
+    "doc_14226.txt",
+    "doc_19143.txt"
+  ]
+}

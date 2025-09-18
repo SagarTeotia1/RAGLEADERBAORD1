@@ -1,0 +1,10 @@
+{
+  "query": "What report did the Commission produce to analyze the issue of varying fines?",
+  "response": [
+    "doc_5541.txt",
+    "doc_21035.txt",
+    "doc_21034.txt",
+    "doc_12089.txt",
+    "doc_23845.txt"
+  ]
+}

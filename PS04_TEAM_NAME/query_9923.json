@@ -1,0 +1,10 @@
+{
+  "query": "Which award was given to Rex Stout and John McAleer?",
+  "response": [
+    "doc_5762.txt",
+    "doc_5761.txt",
+    "doc_5763.txt",
+    "doc_23289.txt",
+    "doc_22577.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In 1984, which team received the 24th pick in the draft after Roberto Clemente signed with Detroit?",
+  "response": [
+    "doc_23051.txt",
+    "doc_1994.txt",
+    "doc_2000.txt",
+    "doc_1992.txt",
+    "doc_1993.txt"
+  ]
+}

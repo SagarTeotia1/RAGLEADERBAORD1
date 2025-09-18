@@ -1,0 +1,10 @@
+{
+  "query": "How was Kramer initially referred to in the pilot episode of *Seinfeld*?",
+  "response": [
+    "doc_479.txt",
+    "doc_478.txt",
+    "doc_487.txt",
+    "doc_480.txt",
+    "doc_481.txt"
+  ]
+}

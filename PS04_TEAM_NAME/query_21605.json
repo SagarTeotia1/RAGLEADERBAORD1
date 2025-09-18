@@ -1,0 +1,10 @@
+{
+  "query": "What type of art is described as “conceptual art” in relation to the plaque at the Lincoln Memorial?",
+  "response": [
+    "doc_12450.txt",
+    "doc_354.txt",
+    "doc_12461.txt",
+    "doc_12453.txt",
+    "doc_355.txt"
+  ]
+}

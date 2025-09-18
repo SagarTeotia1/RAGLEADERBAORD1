@@ -1,0 +1,10 @@
+{
+  "query": "Which deities were involved in Perseus’s quest to confront the Gorgons, as described in one of the linked texts?",
+  "response": [
+    "doc_23039.txt",
+    "doc_6048.txt",
+    "doc_6047.txt",
+    "doc_23034.txt",
+    "doc_18199.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What statewide offices currently held by Republicans are mentioned in the passage?",
+  "response": [
+    "doc_5966.txt",
+    "doc_5979.txt",
+    "doc_5978.txt",
+    "doc_5973.txt",
+    "doc_1924.txt"
+  ]
+}

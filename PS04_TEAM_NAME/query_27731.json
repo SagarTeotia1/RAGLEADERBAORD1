@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of one of the novels Mark Hamill wrote, as mentioned in the text?",
+  "response": [
+    "doc_16137.txt",
+    "doc_16136.txt",
+    "doc_3714.txt",
+    "doc_16135.txt",
+    "doc_4139.txt"
+  ]
+}

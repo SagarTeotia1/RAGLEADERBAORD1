@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “The Enforcer,” directed by Sydney Fargo, released?",
+  "response": [
+    "doc_2679.txt",
+    "doc_2680.txt",
+    "doc_7557.txt",
+    "doc_6590.txt",
+    "doc_19256.txt"
+  ]
+}

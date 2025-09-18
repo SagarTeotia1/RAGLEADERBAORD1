@@ -1,0 +1,10 @@
+{
+  "query": "When did the anime series *Shigofumi* air in Japan?",
+  "response": [
+    "doc_3451.txt",
+    "doc_12054.txt",
+    "doc_3450.txt",
+    "doc_595.txt",
+    "doc_10567.txt"
+  ]
+}

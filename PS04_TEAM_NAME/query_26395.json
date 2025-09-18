@@ -1,0 +1,10 @@
+{
+  "query": "Which tribes are associated with the Algonquian R-dialect, specifically the Lenni Lenape tribes?",
+  "response": [
+    "doc_15356.txt",
+    "doc_15358.txt",
+    "doc_15362.txt",
+    "doc_15363.txt",
+    "doc_15366.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s current stance on the Biolamp concept?",
+  "response": [
+    "doc_22863.txt",
+    "doc_133.txt",
+    "doc_15577.txt",
+    "doc_3661.txt",
+    "doc_14226.txt"
+  ]
+}

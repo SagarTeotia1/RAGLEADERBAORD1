@@ -1,0 +1,10 @@
+{
+  "query": "According to the Commission, what is the current status of human and minority rights in Turkey?",
+  "response": [
+    "doc_11485.txt",
+    "doc_7761.txt",
+    "doc_1939.txt",
+    "doc_14971.txt",
+    "doc_1831.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In 1818, what did John Sr. give up?",
+  "response": [
+    "doc_14862.txt",
+    "doc_7520.txt",
+    "doc_1754.txt",
+    "doc_14858.txt",
+    "doc_19676.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which musician is credited with writing the English lyrics for “Deck the Halls”?",
+  "response": [
+    "doc_10464.txt",
+    "doc_10465.txt",
+    "doc_11461.txt",
+    "doc_10469.txt",
+    "doc_10470.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Siege of Petersburg begin?",
+  "response": [
+    "doc_20719.txt",
+    "doc_20718.txt",
+    "doc_20717.txt",
+    "doc_20727.txt",
+    "doc_20726.txt"
+  ]
+}

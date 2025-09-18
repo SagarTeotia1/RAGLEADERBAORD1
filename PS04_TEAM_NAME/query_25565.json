@@ -1,0 +1,10 @@
+{
+  "query": "According to Ms. Nkrumah, what is the European Parliament’s role in relation to immigration?",
+  "response": [
+    "doc_14823.txt",
+    "doc_14822.txt",
+    "doc_24201.txt",
+    "doc_3093.txt",
+    "doc_5635.txt"
+  ]
+}

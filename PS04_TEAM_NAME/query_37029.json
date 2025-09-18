@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the film featuring Jack Lauderdale and Ray Charles?",
+  "response": [
+    "doc_21657.txt",
+    "doc_7556.txt",
+    "doc_18952.txt",
+    "doc_7551.txt",
+    "doc_16185.txt"
+  ]
+}

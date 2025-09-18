@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Joan Jett and the Blackhearts release the cover of “Crimson and Clover”?",
+  "response": [
+    "doc_22555.txt",
+    "doc_22551.txt",
+    "doc_22549.txt",
+    "doc_22558.txt",
+    "doc_22547.txt"
+  ]
+}

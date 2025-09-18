@@ -1,0 +1,10 @@
+{
+  "query": "What action is the text condemning the Syrian regime for regarding its population?",
+  "response": [
+    "doc_15257.txt",
+    "doc_15258.txt",
+    "doc_15263.txt",
+    "doc_15262.txt",
+    "doc_15264.txt"
+  ]
+}

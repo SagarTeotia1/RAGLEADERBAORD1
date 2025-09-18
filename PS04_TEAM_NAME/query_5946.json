@@ -1,0 +1,10 @@
+{
+  "query": "Which member of Fleetwood Mac had a Top 10 solo hit in 1981 with the song “Trouble”?",
+  "response": [
+    "doc_3470.txt",
+    "doc_3471.txt",
+    "doc_3472.txt",
+    "doc_3479.txt",
+    "doc_3475.txt"
+  ]
+}

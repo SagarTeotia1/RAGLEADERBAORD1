@@ -1,0 +1,10 @@
+{
+  "query": "Which countries are excluded from the jurisdiction of the International Criminal Court according to the USA?",
+  "response": [
+    "doc_22974.txt",
+    "doc_22127.txt",
+    "doc_22128.txt",
+    "doc_22129.txt",
+    "doc_9677.txt"
+  ]
+}

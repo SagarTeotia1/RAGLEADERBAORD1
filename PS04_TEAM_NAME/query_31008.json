@@ -1,0 +1,10 @@
+{
+  "query": "What is the ISBN of the publication “France”?",
+  "response": [
+    "doc_10141.txt",
+    "doc_3546.txt",
+    "doc_10370.txt",
+    "doc_20265.txt",
+    "doc_20266.txt"
+  ]
+}

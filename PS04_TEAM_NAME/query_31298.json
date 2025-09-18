@@ -1,0 +1,10 @@
+{
+  "query": "What was the situation in Georgia described as by protesters?",
+  "response": [
+    "doc_12051.txt",
+    "doc_7265.txt",
+    "doc_971.txt",
+    "doc_973.txt",
+    "doc_15472.txt"
+  ]
+}

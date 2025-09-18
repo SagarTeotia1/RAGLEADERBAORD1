@@ -1,0 +1,10 @@
+{
+  "query": "In what year was *The Big Sleep* first published as a novel?",
+  "response": [
+    "doc_21534.txt",
+    "doc_21532.txt",
+    "doc_21531.txt",
+    "doc_21533.txt",
+    "doc_21530.txt"
+  ]
+}

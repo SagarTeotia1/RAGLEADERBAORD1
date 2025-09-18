@@ -1,0 +1,10 @@
+{
+  "query": "What geological events led to the formation of the Table Rocks?",
+  "response": [
+    "doc_8621.txt",
+    "doc_8612.txt",
+    "doc_8617.txt",
+    "doc_8610.txt",
+    "doc_8616.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Powers’s stance on abortion?",
+  "response": [
+    "doc_1432.txt",
+    "doc_1929.txt",
+    "doc_2770.txt",
+    "doc_5975.txt",
+    "doc_18471.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What features does the Aston Martin DB5 have according to the passage?",
+  "response": [
+    "doc_9788.txt",
+    "doc_11191.txt",
+    "doc_1891.txt",
+    "doc_17154.txt",
+    "doc_16108.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What city is referred to as “the City of Brotherly Love”?",
+  "response": [
+    "doc_7239.txt",
+    "doc_2710.txt",
+    "doc_2706.txt",
+    "doc_2711.txt",
+    "doc_18249.txt"
+  ]
+}

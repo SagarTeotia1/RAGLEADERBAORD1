@@ -1,0 +1,10 @@
+{
+  "query": "For what occasion did Menotti write the opera “Amahl and the Night Visitors”?",
+  "response": [
+    "doc_10469.txt",
+    "doc_10464.txt",
+    "doc_10466.txt",
+    "doc_10455.txt",
+    "doc_10471.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Dustin Johnson's initial action at the US Open of 2016?",
+  "response": [
+    "doc_3297.txt",
+    "doc_3296.txt",
+    "doc_19629.txt",
+    "doc_19633.txt",
+    "doc_19632.txt"
+  ]
+}

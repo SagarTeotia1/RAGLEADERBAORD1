@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the Arizona Cardinals’ season?",
+  "response": [
+    "doc_13005.txt",
+    "doc_12989.txt",
+    "doc_13004.txt",
+    "doc_12992.txt",
+    "doc_13003.txt"
+  ]
+}

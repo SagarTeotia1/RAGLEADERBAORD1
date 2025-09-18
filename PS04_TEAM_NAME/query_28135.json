@@ -1,0 +1,10 @@
+{
+  "query": "What did Ice Cube do at the Apollo stage?",
+  "response": [
+    "doc_12024.txt",
+    "doc_18854.txt",
+    "doc_12019.txt",
+    "doc_12021.txt",
+    "doc_7549.txt"
+  ]
+}

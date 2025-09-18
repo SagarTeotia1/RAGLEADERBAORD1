@@ -1,0 +1,10 @@
+{
+  "query": "What is the Latin root of the unit name “Scoville”?",
+  "response": [
+    "doc_18651.txt",
+    "doc_13433.txt",
+    "doc_20369.txt",
+    "doc_13426.txt",
+    "doc_18649.txt"
+  ]
+}

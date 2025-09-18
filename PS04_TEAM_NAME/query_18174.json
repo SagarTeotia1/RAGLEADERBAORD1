@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the Global Fund’s budget did the Community contribute?",
+  "response": [
+    "doc_10522.txt",
+    "doc_22712.txt",
+    "doc_23029.txt",
+    "doc_17528.txt",
+    "doc_23863.txt"
+  ]
+}

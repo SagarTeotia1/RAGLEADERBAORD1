@@ -1,0 +1,10 @@
+{
+  "query": "What is Roberto Duran’s role, as described in the text?",
+  "response": [
+    "doc_10580.txt",
+    "doc_10581.txt",
+    "doc_10586.txt",
+    "doc_10576.txt",
+    "doc_10584.txt"
+  ]
+}

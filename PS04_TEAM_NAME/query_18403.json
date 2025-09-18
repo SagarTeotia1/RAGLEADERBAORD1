@@ -1,0 +1,10 @@
+{
+  "query": "Besides pizza franchises, what other types of businesses did Rabbe Grönblom establish?",
+  "response": [
+    "doc_10669.txt",
+    "doc_10229.txt",
+    "doc_10235.txt",
+    "doc_6702.txt",
+    "doc_10227.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where was W.C. Handy’s work as a musician primarily located in the early 1900s?",
+  "response": [
+    "doc_1908.txt",
+    "doc_1907.txt",
+    "doc_1911.txt",
+    "doc_1906.txt",
+    "doc_1910.txt"
+  ]
+}

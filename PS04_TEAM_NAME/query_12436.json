@@ -1,0 +1,10 @@
+{
+  "query": "Who defeated Jack Dempsey for the World Heavyweight Boxing Championship, and when did this occur?",
+  "response": [
+    "doc_7233.txt",
+    "doc_7234.txt",
+    "doc_7236.txt",
+    "doc_7238.txt",
+    "doc_7237.txt"
+  ]
+}

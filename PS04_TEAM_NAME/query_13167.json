@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Robert Pollard’s album “Elephant Jokes” released?",
+  "response": [
+    "doc_7719.txt",
+    "doc_7718.txt",
+    "doc_5443.txt",
+    "doc_2785.txt",
+    "doc_2782.txt"
+  ]
+}

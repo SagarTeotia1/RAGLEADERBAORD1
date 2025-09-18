@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, who wrote the novel *The Verdict*?",
+  "response": [
+    "doc_16223.txt",
+    "doc_16225.txt",
+    "doc_16226.txt",
+    "doc_16220.txt",
+    "doc_19888.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who is Madonna’s son, mentioned in several of the linked articles?",
+  "response": [
+    "doc_21314.txt",
+    "doc_21306.txt",
+    "doc_21312.txt",
+    "doc_21307.txt",
+    "doc_21308.txt"
+  ]
+}

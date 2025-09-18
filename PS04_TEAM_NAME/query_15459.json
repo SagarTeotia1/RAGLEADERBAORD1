@@ -1,0 +1,10 @@
+{
+  "query": "In what year did city residents vote Boudin their favorite San Francisco bread?",
+  "response": [
+    "doc_8951.txt",
+    "doc_8950.txt",
+    "doc_2111.txt",
+    "doc_6904.txt",
+    "doc_1319.txt"
+  ]
+}

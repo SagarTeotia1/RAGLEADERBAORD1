@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s stated concern regarding the implementation of the Data Retention Directive, as highlighted in the report?",
+  "response": [
+    "doc_10125.txt",
+    "doc_15446.txt",
+    "doc_21812.txt",
+    "doc_23887.txt",
+    "doc_17468.txt"
+  ]
+}

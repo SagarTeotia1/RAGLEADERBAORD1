@@ -1,0 +1,10 @@
+{
+  "query": "What is Golden’s current political role?",
+  "response": [
+    "doc_5971.txt",
+    "doc_18471.txt",
+    "doc_18468.txt",
+    "doc_1925.txt",
+    "doc_18470.txt"
+  ]
+}

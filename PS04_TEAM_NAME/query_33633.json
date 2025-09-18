@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the television series produced by The Fred Rogers...?",
+  "response": [
+    "doc_19594.txt",
+    "doc_20436.txt",
+    "doc_20439.txt",
+    "doc_20442.txt",
+    "doc_19595.txt"
+  ]
+}

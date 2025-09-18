@@ -1,0 +1,10 @@
+{
+  "query": "What significant event occurred in Mark Twain’s life after the Civil War?",
+  "response": [
+    "doc_20258.txt",
+    "doc_20262.txt",
+    "doc_20257.txt",
+    "doc_8206.txt",
+    "doc_20261.txt"
+  ]
+}

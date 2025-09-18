@@ -1,0 +1,10 @@
+{
+  "query": "What artistic flourishing occurred during the reign of Charles?",
+  "response": [
+    "doc_21507.txt",
+    "doc_21506.txt",
+    "doc_21515.txt",
+    "doc_21505.txt",
+    "doc_21516.txt"
+  ]
+}

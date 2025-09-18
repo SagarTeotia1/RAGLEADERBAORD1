@@ -1,0 +1,10 @@
+{
+  "query": "What was the original name of the Ruff, according to the passage?",
+  "response": [
+    "doc_22376.txt",
+    "doc_23168.txt",
+    "doc_22375.txt",
+    "doc_23167.txt",
+    "doc_23169.txt"
+  ]
+}

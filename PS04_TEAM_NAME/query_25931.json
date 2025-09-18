@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Amy Klobuchar win the 2012 United States Senate election in Minnesota?",
+  "response": [
+    "doc_16623.txt",
+    "doc_16627.txt",
+    "doc_16620.txt",
+    "doc_16619.txt",
+    "doc_16626.txt"
+  ]
+}

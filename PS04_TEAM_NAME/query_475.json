@@ -1,0 +1,10 @@
+{
+  "query": "Which national road connects Lampeia and Ancient Olympia?",
+  "response": [
+    "doc_22657.txt",
+    "doc_22659.txt",
+    "doc_22656.txt",
+    "doc_5197.txt",
+    "doc_22661.txt"
+  ]
+}

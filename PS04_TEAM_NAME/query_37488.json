@@ -1,0 +1,10 @@
+{
+  "query": "Who composed the libretto for the opera, alongside Giovanni Ruffini?",
+  "response": [
+    "doc_333.txt",
+    "doc_322.txt",
+    "doc_244.txt",
+    "doc_14189.txt",
+    "doc_323.txt"
+  ]
+}

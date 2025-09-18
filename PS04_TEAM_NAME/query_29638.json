@@ -1,0 +1,10 @@
+{
+  "query": "Which Sydney landmark is described as symbolizing the movement of the earth?",
+  "response": [
+    "doc_17217.txt",
+    "doc_11013.txt",
+    "doc_17218.txt",
+    "doc_11010.txt",
+    "doc_11011.txt"
+  ]
+}

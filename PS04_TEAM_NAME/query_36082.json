@@ -1,0 +1,10 @@
+{
+  "query": "Who grinned as Cowell covered his face?",
+  "response": [
+    "doc_17118.txt",
+    "doc_17117.txt",
+    "doc_17119.txt",
+    "doc_20152.txt",
+    "doc_6394.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many Oscars did “All the King’s Men” win?",
+  "response": [
+    "doc_16172.txt",
+    "doc_16182.txt",
+    "doc_16186.txt",
+    "doc_16171.txt",
+    "doc_16184.txt"
+  ]
+}

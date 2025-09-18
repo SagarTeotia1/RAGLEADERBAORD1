@@ -1,0 +1,10 @@
+{
+  "query": "Who is Herman Cain, and what is his profession according to the passage?",
+  "response": [
+    "doc_7055.txt",
+    "doc_18251.txt",
+    "doc_14925.txt",
+    "doc_11685.txt",
+    "doc_10005.txt"
+  ]
+}

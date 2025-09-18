@@ -1,0 +1,10 @@
+{
+  "query": "What product was featured in a commercial that is now part of the Clio Hall of Fame?",
+  "response": [
+    "doc_19114.txt",
+    "doc_19115.txt",
+    "doc_19110.txt",
+    "doc_19108.txt",
+    "doc_19111.txt"
+  ]
+}

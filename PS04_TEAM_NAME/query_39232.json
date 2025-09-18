@@ -1,0 +1,10 @@
+{
+  "query": "Besides being an opera singer, what other artistic skill did Helge Lindberg possess?",
+  "response": [
+    "doc_22959.txt",
+    "doc_22079.txt",
+    "doc_22080.txt",
+    "doc_22082.txt",
+    "doc_656.txt"
+  ]
+}

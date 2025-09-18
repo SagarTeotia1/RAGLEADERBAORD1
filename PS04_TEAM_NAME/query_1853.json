@@ -1,0 +1,10 @@
+{
+  "query": "When will the EMPL committee hearing take place?",
+  "response": [
+    "doc_1068.txt",
+    "doc_18876.txt",
+    "doc_2760.txt",
+    "doc_20349.txt",
+    "doc_23869.txt"
+  ]
+}

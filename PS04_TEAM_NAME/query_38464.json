@@ -1,0 +1,10 @@
+{
+  "query": "Which song was another hit for Joan Jett, as mentioned in the “L Files SEPTEMBER 06” link?",
+  "response": [
+    "doc_22547.txt",
+    "doc_22549.txt",
+    "doc_22551.txt",
+    "doc_22553.txt",
+    "doc_22565.txt"
+  ]
+}

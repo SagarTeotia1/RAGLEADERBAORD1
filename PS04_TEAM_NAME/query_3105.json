@@ -1,0 +1,10 @@
+{
+  "query": "On what date is the next meeting scheduled to take place in Brussels?",
+  "response": [
+    "doc_1145.txt",
+    "doc_1146.txt",
+    "doc_11018.txt",
+    "doc_1144.txt",
+    "doc_20849.txt"
+  ]
+}

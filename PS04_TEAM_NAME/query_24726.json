@@ -1,0 +1,10 @@
+{
+  "query": "What process is named the “Bologna” process?",
+  "response": [
+    "doc_5383.txt",
+    "doc_20239.txt",
+    "doc_20240.txt",
+    "doc_14377.txt",
+    "doc_5640.txt"
+  ]
+}

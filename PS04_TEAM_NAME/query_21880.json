@@ -1,0 +1,10 @@
+{
+  "query": "On which television anthology series was “Little House on the Prairie” broadcast?",
+  "response": [
+    "doc_12613.txt",
+    "doc_3738.txt",
+    "doc_12612.txt",
+    "doc_3742.txt",
+    "doc_12270.txt"
+  ]
+}

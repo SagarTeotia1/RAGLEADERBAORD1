@@ -1,0 +1,10 @@
+{
+  "query": "Where did the conflict between Thackeray and Dickens, known as the “Garrick Club Affair,” take place?",
+  "response": [
+    "doc_1444.txt",
+    "doc_1443.txt",
+    "doc_1445.txt",
+    "doc_1460.txt",
+    "doc_1450.txt"
+  ]
+}

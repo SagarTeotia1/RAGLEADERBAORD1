@@ -1,0 +1,10 @@
+{
+  "query": "In what country was the film “Toys in the Attic” primarily produced, and when was it first released in the Czech Republic?",
+  "response": [
+    "doc_7454.txt",
+    "doc_7456.txt",
+    "doc_16215.txt",
+    "doc_21394.txt",
+    "doc_2434.txt"
+  ]
+}

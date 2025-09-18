@@ -1,0 +1,10 @@
+{
+  "query": "Which Council Regulation, established in 1992, forms the basis of the Community Customs Code?",
+  "response": [
+    "doc_20777.txt",
+    "doc_20782.txt",
+    "doc_15036.txt",
+    "doc_15035.txt",
+    "doc_3796.txt"
+  ]
+}

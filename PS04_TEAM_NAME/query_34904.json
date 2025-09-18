@@ -1,0 +1,10 @@
+{
+  "query": "Does the EU know whether these fuels are produced in an environmentally harmful or friendly way?",
+  "response": [
+    "doc_20347.txt",
+    "doc_17408.txt",
+    "doc_175.txt",
+    "doc_16371.txt",
+    "doc_5615.txt"
+  ]
+}

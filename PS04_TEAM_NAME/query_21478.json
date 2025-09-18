@@ -1,0 +1,10 @@
+{
+  "query": "On what date did the British evacuate a city?",
+  "response": [
+    "doc_12376.txt",
+    "doc_12368.txt",
+    "doc_12377.txt",
+    "doc_10053.txt",
+    "doc_12369.txt"
+  ]
+}

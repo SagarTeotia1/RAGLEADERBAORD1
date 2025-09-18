@@ -1,0 +1,10 @@
+{
+  "query": "What type of music was Big Brother and The Holding Company known for?",
+  "response": [
+    "doc_8026.txt",
+    "doc_8010.txt",
+    "doc_8020.txt",
+    "doc_8013.txt",
+    "doc_8025.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was the first report of the Food Task Force’s findings published?",
+  "response": [
+    "doc_929.txt",
+    "doc_924.txt",
+    "doc_933.txt",
+    "doc_5262.txt",
+    "doc_932.txt"
+  ]
+}

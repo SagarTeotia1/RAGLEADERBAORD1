@@ -1,0 +1,10 @@
+{
+  "query": "For which Super Bowl did Jim Sorgi play as a backup quarterback?",
+  "response": [
+    "doc_3577.txt",
+    "doc_6195.txt",
+    "doc_6194.txt",
+    "doc_6197.txt",
+    "doc_6204.txt"
+  ]
+}

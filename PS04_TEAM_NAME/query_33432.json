@@ -1,0 +1,10 @@
+{
+  "query": "In 1688, how many ships visited the seaport of Port Royal?",
+  "response": [
+    "doc_19464.txt",
+    "doc_19474.txt",
+    "doc_19480.txt",
+    "doc_19478.txt",
+    "doc_19471.txt"
+  ]
+}

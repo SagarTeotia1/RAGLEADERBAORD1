@@ -1,0 +1,10 @@
+{
+  "query": "In what location did the first Academy Awards ceremony take place?",
+  "response": [
+    "doc_16984.txt",
+    "doc_16987.txt",
+    "doc_16988.txt",
+    "doc_16989.txt",
+    "doc_16985.txt"
+  ]
+}

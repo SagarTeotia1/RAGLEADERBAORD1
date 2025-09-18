@@ -1,0 +1,10 @@
+{
+  "query": "Who won an Academy Award for portraying Willie Stark in the film *All the King’s Men*?",
+  "response": [
+    "doc_16182.txt",
+    "doc_16172.txt",
+    "doc_16183.txt",
+    "doc_16171.txt",
+    "doc_16174.txt"
+  ]
+}

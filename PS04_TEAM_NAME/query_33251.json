@@ -1,0 +1,10 @@
+{
+  "query": "Who presented the draft outline of a European constitution?",
+  "response": [
+    "doc_19355.txt",
+    "doc_17341.txt",
+    "doc_17350.txt",
+    "doc_17370.txt",
+    "doc_1493.txt"
+  ]
+}

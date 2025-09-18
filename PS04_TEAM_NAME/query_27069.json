@@ -1,0 +1,10 @@
+{
+  "query": "How many professional MMA wins does Ricardo Arona have listed in the passage?",
+  "response": [
+    "doc_10578.txt",
+    "doc_10587.txt",
+    "doc_10586.txt",
+    "doc_8328.txt",
+    "doc_3113.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to Article 28(f) of the Staff Regulations, what are the required language skills for European Commission officials?",
+  "response": [
+    "doc_11065.txt",
+    "doc_3315.txt",
+    "doc_3316.txt",
+    "doc_2201.txt",
+    "doc_21824.txt"
+  ]
+}

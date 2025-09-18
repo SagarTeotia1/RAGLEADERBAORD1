@@ -1,0 +1,10 @@
+{
+  "query": "Where are the majority of Chile’s copper and gold deposits located?",
+  "response": [
+    "doc_5146.txt",
+    "doc_5143.txt",
+    "doc_5145.txt",
+    "doc_5149.txt",
+    "doc_5154.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What are some hotels located near Boston Logan International Airport (BOS)?",
+  "response": [
+    "doc_1607.txt",
+    "doc_1608.txt",
+    "doc_1611.txt",
+    "doc_1615.txt",
+    "doc_1605.txt"
+  ]
+}

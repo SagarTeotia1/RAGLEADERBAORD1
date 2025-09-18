@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was built in place of the deer park at Mount Vernon?",
+  "response": [
+    "doc_2706.txt",
+    "doc_12981.txt",
+    "doc_18663.txt",
+    "doc_20719.txt",
+    "doc_20717.txt"
+  ]
+}

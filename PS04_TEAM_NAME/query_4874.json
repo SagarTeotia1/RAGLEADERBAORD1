@@ -1,0 +1,10 @@
+{
+  "query": "Which existing European Directives does this Directive amend?",
+  "response": [
+    "doc_14226.txt",
+    "doc_21823.txt",
+    "doc_9874.txt",
+    "doc_14624.txt",
+    "doc_16441.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Based on the Heritage Foundation's Country Rankings, what is the overall score for the country being evaluated?",
+  "response": [
+    "doc_541.txt",
+    "doc_546.txt",
+    "doc_8033.txt",
+    "doc_545.txt",
+    "doc_536.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In which Brussels suburb is discrimination against French speakers reportedly occurring?",
+  "response": [
+    "doc_19586.txt",
+    "doc_14460.txt",
+    "doc_3090.txt",
+    "doc_14459.txt",
+    "doc_4600.txt"
+  ]
+}

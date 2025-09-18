@@ -1,0 +1,10 @@
+{
+  "query": "What record was certified an official Guinness World Record in 2004, as documented by the Sword Swallowers Association?",
+  "response": [
+    "doc_12728.txt",
+    "doc_12727.txt",
+    "doc_6448.txt",
+    "doc_12723.txt",
+    "doc_12730.txt"
+  ]
+}

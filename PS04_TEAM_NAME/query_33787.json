@@ -1,0 +1,10 @@
+{
+  "query": "Who gave the Golden Gate Bridge its name?",
+  "response": [
+    "doc_19672.txt",
+    "doc_19671.txt",
+    "doc_19678.txt",
+    "doc_19675.txt",
+    "doc_19676.txt"
+  ]
+}

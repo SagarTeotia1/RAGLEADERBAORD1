@@ -1,0 +1,10 @@
+{
+  "query": "What is the Bank’s anticipated funding situation for 2006?",
+  "response": [
+    "doc_17604.txt",
+    "doc_17563.txt",
+    "doc_17564.txt",
+    "doc_17475.txt",
+    "doc_17617.txt"
+  ]
+}

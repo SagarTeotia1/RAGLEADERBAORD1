@@ -1,0 +1,10 @@
+{
+  "query": "What was the topic of the conference held in St. Paul, Minnesota, in August 2016?",
+  "response": [
+    "doc_18078.txt",
+    "doc_18086.txt",
+    "doc_18077.txt",
+    "doc_18075.txt",
+    "doc_18081.txt"
+  ]
+}

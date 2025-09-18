@@ -1,0 +1,10 @@
+{
+  "query": "What type of artwork is Ingres known for?",
+  "response": [
+    "doc_6959.txt",
+    "doc_6976.txt",
+    "doc_6963.txt",
+    "doc_6964.txt",
+    "doc_6977.txt"
+  ]
+}

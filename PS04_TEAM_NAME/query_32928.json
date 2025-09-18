@@ -1,0 +1,10 @@
+{
+  "query": "How many refugees from Sudan are currently hosted in camps along Chad’s eastern border?",
+  "response": [
+    "doc_19186.txt",
+    "doc_19182.txt",
+    "doc_19181.txt",
+    "doc_19581.txt",
+    "doc_780.txt"
+  ]
+}

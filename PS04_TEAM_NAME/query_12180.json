@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, who is Ophelia’s brother?",
+  "response": [
+    "doc_7104.txt",
+    "doc_7105.txt",
+    "doc_7111.txt",
+    "doc_7103.txt",
+    "doc_7106.txt"
+  ]
+}

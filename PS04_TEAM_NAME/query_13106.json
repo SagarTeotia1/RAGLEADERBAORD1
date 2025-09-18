@@ -1,0 +1,10 @@
+{
+  "query": "What musical element is specifically mentioned as being present in a song by The Supremes?",
+  "response": [
+    "doc_11430.txt",
+    "doc_11423.txt",
+    "doc_7663.txt",
+    "doc_11426.txt",
+    "doc_11433.txt"
+  ]
+}

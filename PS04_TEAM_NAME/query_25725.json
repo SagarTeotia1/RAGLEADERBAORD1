@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred in North America during the Great Ice Age, as described in one of the linked documents?",
+  "response": [
+    "doc_8617.txt",
+    "doc_18680.txt",
+    "doc_663.txt",
+    "doc_2743.txt",
+    "doc_8613.txt"
+  ]
+}

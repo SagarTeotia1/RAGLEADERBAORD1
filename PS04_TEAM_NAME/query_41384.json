@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Nebraska football team win back-to-back national championships?",
+  "response": [
+    "doc_24250.txt",
+    "doc_24240.txt",
+    "doc_24235.txt",
+    "doc_24232.txt",
+    "doc_15564.txt"
+  ]
+}

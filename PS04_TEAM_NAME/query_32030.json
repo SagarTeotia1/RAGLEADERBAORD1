@@ -1,0 +1,10 @@
+{
+  "query": "What motion did Lee present to Congress?",
+  "response": [
+    "doc_19852.txt",
+    "doc_7932.txt",
+    "doc_7933.txt",
+    "doc_206.txt",
+    "doc_22445.txt"
+  ]
+}

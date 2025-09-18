@@ -1,0 +1,10 @@
+{
+  "query": "What happened in North Carolina in 1828, according to the text?",
+  "response": [
+    "doc_4067.txt",
+    "doc_7520.txt",
+    "doc_981.txt",
+    "doc_4068.txt",
+    "doc_7518.txt"
+  ]
+}

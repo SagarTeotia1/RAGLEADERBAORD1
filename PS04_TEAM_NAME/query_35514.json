@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was the U.S. President's role in the events surrounding the Guatemalan military in 1960?",
+  "response": [
+    "doc_20681.txt",
+    "doc_22762.txt",
+    "doc_20678.txt",
+    "doc_22761.txt",
+    "doc_22760.txt"
+  ]
+}

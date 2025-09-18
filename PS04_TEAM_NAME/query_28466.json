@@ -1,0 +1,10 @@
+{
+  "query": "What is the address of the Marriott hotel near Chattanooga tourist attractions?",
+  "response": [
+    "doc_16584.txt",
+    "doc_16587.txt",
+    "doc_16578.txt",
+    "doc_16588.txt",
+    "doc_16577.txt"
+  ]
+}

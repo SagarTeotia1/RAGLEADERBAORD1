@@ -1,0 +1,10 @@
+{
+  "query": "What does Article 7 state about traders who fulfill the information requirements outlined in the article?",
+  "response": [
+    "doc_3011.txt",
+    "doc_3015.txt",
+    "doc_5477.txt",
+    "doc_20801.txt",
+    "doc_2837.txt"
+  ]
+}

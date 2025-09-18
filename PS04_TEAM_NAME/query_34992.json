@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the portrait Sarah Siddons is depicted in, and who painted it?",
+  "response": [
+    "doc_20415.txt",
+    "doc_20410.txt",
+    "doc_20407.txt",
+    "doc_20408.txt",
+    "doc_20405.txt"
+  ]
+}

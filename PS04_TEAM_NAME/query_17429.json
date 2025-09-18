@@ -1,0 +1,10 @@
+{
+  "query": "When was Isabella Stewart Gardner born and died?",
+  "response": [
+    "doc_21068.txt",
+    "doc_3848.txt",
+    "doc_529.txt",
+    "doc_3841.txt",
+    "doc_24099.txt"
+  ]
+}

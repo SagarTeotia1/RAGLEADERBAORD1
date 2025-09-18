@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked articles, what kind of injuries did Wile E. Coyote often experience?",
+  "response": [
+    "doc_19213.txt",
+    "doc_19211.txt",
+    "doc_19205.txt",
+    "doc_19212.txt",
+    "doc_19208.txt"
+  ]
+}

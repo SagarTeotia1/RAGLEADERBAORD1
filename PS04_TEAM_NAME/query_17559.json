@@ -1,0 +1,10 @@
+{
+  "query": "Which clothing and tea companies are supporting the “Enormous Elephant Run”?",
+  "response": [
+    "doc_10165.txt",
+    "doc_10164.txt",
+    "doc_10173.txt",
+    "doc_10172.txt",
+    "doc_10171.txt"
+  ]
+}

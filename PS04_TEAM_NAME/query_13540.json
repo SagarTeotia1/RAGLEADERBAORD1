@@ -1,0 +1,10 @@
+{
+  "query": "What materials were used to create decorative elements like fleur-de-lis?",
+  "response": [
+    "doc_10781.txt",
+    "doc_7907.txt",
+    "doc_7903.txt",
+    "doc_7904.txt",
+    "doc_10780.txt"
+  ]
+}

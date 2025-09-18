@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what does the surname “Klein” signify?",
+  "response": [
+    "doc_8296.txt",
+    "doc_6503.txt",
+    "doc_1078.txt",
+    "doc_21322.txt",
+    "doc_1081.txt"
+  ]
+}

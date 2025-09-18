@@ -1,0 +1,10 @@
+{
+  "query": "When did Mickey Cohen become the boss of the Cohen crime family?",
+  "response": [
+    "doc_4275.txt",
+    "doc_12236.txt",
+    "doc_4273.txt",
+    "doc_10925.txt",
+    "doc_10930.txt"
+  ]
+}

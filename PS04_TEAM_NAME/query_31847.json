@@ -1,0 +1,10 @@
+{
+  "query": "What was the LMU’s per game average for field goal percentage before the abbreviation?",
+  "response": [
+    "doc_18572.txt",
+    "doc_18571.txt",
+    "doc_18570.txt",
+    "doc_18566.txt",
+    "doc_18568.txt"
+  ]
+}

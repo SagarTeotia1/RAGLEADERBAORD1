@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which groups were involved in defeating the Avars?",
+  "response": [
+    "doc_7202.txt",
+    "doc_7215.txt",
+    "doc_7205.txt",
+    "doc_7203.txt",
+    "doc_7208.txt"
+  ]
+}

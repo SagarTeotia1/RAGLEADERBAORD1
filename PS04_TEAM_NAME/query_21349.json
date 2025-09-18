@@ -1,0 +1,10 @@
+{
+  "query": "What contact information is provided for press enquiries related to the Strasbourg plenary session?",
+  "response": [
+    "doc_2051.txt",
+    "doc_19580.txt",
+    "doc_4408.txt",
+    "doc_16746.txt",
+    "doc_2057.txt"
+  ]
+}

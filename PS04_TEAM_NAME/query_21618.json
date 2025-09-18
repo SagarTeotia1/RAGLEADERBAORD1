@@ -1,0 +1,10 @@
+{
+  "query": "What type of objects are featured in the Smithsonian Institution’s collection, according to the passage?",
+  "response": [
+    "doc_14120.txt",
+    "doc_14118.txt",
+    "doc_14121.txt",
+    "doc_14119.txt",
+    "doc_20384.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred in 1605-6 involving the Poles and Moscow?",
+  "response": [
+    "doc_16513.txt",
+    "doc_2539.txt",
+    "doc_2535.txt",
+    "doc_2538.txt",
+    "doc_2545.txt"
+  ]
+}

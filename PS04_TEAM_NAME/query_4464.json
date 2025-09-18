@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate area covered by Nepal in square kilometers?",
+  "response": [
+    "doc_23791.txt",
+    "doc_2590.txt",
+    "doc_14693.txt",
+    "doc_14692.txt",
+    "doc_14696.txt"
+  ]
+}

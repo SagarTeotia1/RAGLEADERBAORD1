@@ -1,0 +1,10 @@
+{
+  "query": "What type of literature does the encyclopedia of American Literature focus on?",
+  "response": [
+    "doc_14082.txt",
+    "doc_14083.txt",
+    "doc_14077.txt",
+    "doc_14088.txt",
+    "doc_5774.txt"
+  ]
+}

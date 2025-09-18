@@ -1,0 +1,10 @@
+{
+  "query": "Who was Matthew Paris, and what was his role?",
+  "response": [
+    "doc_4048.txt",
+    "doc_3554.txt",
+    "doc_8802.txt",
+    "doc_10145.txt",
+    "doc_485.txt"
+  ]
+}

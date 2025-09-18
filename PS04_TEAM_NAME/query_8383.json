@@ -1,0 +1,10 @@
+{
+  "query": "According to the FEMA training document, what does preparedness involve in the context of emergency management?",
+  "response": [
+    "doc_4849.txt",
+    "doc_4852.txt",
+    "doc_4851.txt",
+    "doc_18685.txt",
+    "doc_5735.txt"
+  ]
+}

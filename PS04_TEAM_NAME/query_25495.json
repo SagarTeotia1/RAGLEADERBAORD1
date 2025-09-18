@@ -1,0 +1,10 @@
+{
+  "query": "What Roman goddess is Eos assimilated with?",
+  "response": [
+    "doc_14774.txt",
+    "doc_14772.txt",
+    "doc_14770.txt",
+    "doc_14771.txt",
+    "doc_14776.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the alleged issue regarding English lawyers advising criminals?",
+  "response": [
+    "doc_22234.txt",
+    "doc_19829.txt",
+    "doc_15125.txt",
+    "doc_9540.txt",
+    "doc_22233.txt"
+  ]
+}

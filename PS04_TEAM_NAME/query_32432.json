@@ -1,0 +1,10 @@
+{
+  "query": "What was the maximum term of imprisonment for a conviction as an alien unlawfully present in the United States following a conspiracy to commit murder?",
+  "response": [
+    "doc_18915.txt",
+    "doc_8939.txt",
+    "doc_9541.txt",
+    "doc_8937.txt",
+    "doc_19262.txt"
+  ]
+}

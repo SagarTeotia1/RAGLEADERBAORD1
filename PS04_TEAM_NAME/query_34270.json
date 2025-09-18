@@ -1,0 +1,10 @@
+{
+  "query": "Which album marked DJ Drama’s first entry onto the Hot 100, and what was its peak position?",
+  "response": [
+    "doc_19921.txt",
+    "doc_19920.txt",
+    "doc_19922.txt",
+    "doc_19923.txt",
+    "doc_12045.txt"
+  ]
+}

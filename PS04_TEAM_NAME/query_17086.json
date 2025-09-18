@@ -1,0 +1,10 @@
+{
+  "query": "In what film did Manuel Esperón’s song “The Three Caballeros” first appear?",
+  "response": [
+    "doc_9891.txt",
+    "doc_9892.txt",
+    "doc_10469.txt",
+    "doc_12359.txt",
+    "doc_16034.txt"
+  ]
+}

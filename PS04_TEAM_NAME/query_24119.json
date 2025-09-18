@@ -1,0 +1,10 @@
+{
+  "query": "What did Allan send to Poe besides money and clothes?",
+  "response": [
+    "doc_14008.txt",
+    "doc_14007.txt",
+    "doc_14005.txt",
+    "doc_14022.txt",
+    "doc_14010.txt"
+  ]
+}

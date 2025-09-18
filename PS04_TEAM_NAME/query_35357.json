@@ -1,0 +1,10 @@
+{
+  "query": "Who hosts “CNN Tonight”?",
+  "response": [
+    "doc_20608.txt",
+    "doc_20607.txt",
+    "doc_20606.txt",
+    "doc_12267.txt",
+    "doc_3903.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of climate attracts human populations along the coastal Mediterranean area?",
+  "response": [
+    "doc_3270.txt",
+    "doc_3267.txt",
+    "doc_3271.txt",
+    "doc_3280.txt",
+    "doc_3278.txt"
+  ]
+}

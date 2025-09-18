@@ -1,0 +1,10 @@
+{
+  "query": "What year was “The Woman in Red” released as a film?",
+  "response": [
+    "doc_9707.txt",
+    "doc_9711.txt",
+    "doc_9706.txt",
+    "doc_9705.txt",
+    "doc_22854.txt"
+  ]
+}

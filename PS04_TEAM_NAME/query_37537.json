@@ -1,0 +1,10 @@
+{
+  "query": "Where was Travis, the young prostitute, initially seen in the passage?",
+  "response": [
+    "doc_21993.txt",
+    "doc_1738.txt",
+    "doc_18346.txt",
+    "doc_18347.txt",
+    "doc_20375.txt"
+  ]
+}

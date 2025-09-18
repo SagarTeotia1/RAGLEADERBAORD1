@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Barry Switzer begin his tenure as head coach?",
+  "response": [
+    "doc_19125.txt",
+    "doc_24242.txt",
+    "doc_20074.txt",
+    "doc_24240.txt",
+    "doc_24248.txt"
+  ]
+}

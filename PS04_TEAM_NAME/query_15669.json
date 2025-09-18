@@ -1,0 +1,10 @@
+{
+  "query": "Which NASCAR driver won the 2015 Sprint Cup Series Championship?",
+  "response": [
+    "doc_9098.txt",
+    "doc_9099.txt",
+    "doc_9083.txt",
+    "doc_9101.txt",
+    "doc_9095.txt"
+  ]
+}

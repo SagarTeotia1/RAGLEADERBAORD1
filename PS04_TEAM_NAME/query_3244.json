@@ -1,0 +1,10 @@
+{
+  "query": "What racial group is associated with the legend of John Henry, and what role did they typically hold in the context of the story?",
+  "response": [
+    "doc_1952.txt",
+    "doc_1941.txt",
+    "doc_1944.txt",
+    "doc_1949.txt",
+    "doc_1943.txt"
+  ]
+}

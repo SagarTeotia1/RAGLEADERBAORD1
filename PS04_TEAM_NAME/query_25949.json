@@ -1,0 +1,10 @@
+{
+  "query": "According to the Fox News article, what is the approximate distance from the Metro stop to one of the churches mentioned?",
+  "response": [
+    "doc_16237.txt",
+    "doc_16236.txt",
+    "doc_16245.txt",
+    "doc_16238.txt",
+    "doc_16239.txt"
+  ]
+}

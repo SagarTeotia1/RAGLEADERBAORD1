@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the subject of Directive 1999/44/EC?",
+  "response": [
+    "doc_16599.txt",
+    "doc_16441.txt",
+    "doc_24096.txt",
+    "doc_14226.txt",
+    "doc_9874.txt"
+  ]
+}

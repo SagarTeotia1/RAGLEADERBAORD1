@@ -1,0 +1,10 @@
+{
+  "query": "What is the shape of the tip on a \"Phillips screwdriver,\" and how does this shape relate to its function?",
+  "response": [
+    "doc_1697.txt",
+    "doc_1708.txt",
+    "doc_1709.txt",
+    "doc_1707.txt",
+    "doc_1705.txt"
+  ]
+}

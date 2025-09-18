@@ -1,0 +1,10 @@
+{
+  "query": "What artists are featured on the album \"Endless Love Luther Vandross & Mariah Carey\"?",
+  "response": [
+    "doc_7544.txt",
+    "doc_7538.txt",
+    "doc_7539.txt",
+    "doc_7536.txt",
+    "doc_7541.txt"
+  ]
+}

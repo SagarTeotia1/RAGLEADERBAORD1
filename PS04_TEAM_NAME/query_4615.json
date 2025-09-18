@@ -1,0 +1,10 @@
+{
+  "query": "In what city does Imp Kerr currently reside?",
+  "response": [
+    "doc_15905.txt",
+    "doc_13786.txt",
+    "doc_16137.txt",
+    "doc_24011.txt",
+    "doc_2111.txt"
+  ]
+}

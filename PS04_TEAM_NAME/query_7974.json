@@ -1,0 +1,10 @@
+{
+  "query": "Which groups in Iraq, besides displaced Iraqis, are specifically mentioned as suffering persecution?",
+  "response": [
+    "doc_5074.txt",
+    "doc_5077.txt",
+    "doc_4626.txt",
+    "doc_5075.txt",
+    "doc_24082.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Charles Frohman’s role in Oscar Wilde’s play?",
+  "response": [
+    "doc_748.txt",
+    "doc_760.txt",
+    "doc_21394.txt",
+    "doc_756.txt",
+    "doc_17001.txt"
+  ]
+}

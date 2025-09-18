@@ -1,0 +1,10 @@
+{
+  "query": "Which document was passed by the Continental Congress, and what was its purpose?",
+  "response": [
+    "doc_19850.txt",
+    "doc_19852.txt",
+    "doc_19845.txt",
+    "doc_19846.txt",
+    "doc_19853.txt"
+  ]
+}

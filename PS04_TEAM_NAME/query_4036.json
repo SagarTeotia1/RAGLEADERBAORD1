@@ -1,0 +1,10 @@
+{
+  "query": "Which pitcher is highlighted as a “lefty ace” and a key contributor to the San Francisco Giants’ championship victory?",
+  "response": [
+    "doc_2365.txt",
+    "doc_2356.txt",
+    "doc_2367.txt",
+    "doc_2363.txt",
+    "doc_2357.txt"
+  ]
+}

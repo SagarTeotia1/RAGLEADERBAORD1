@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided information, what should you do if someone is bitten by a snake in Liberia?",
+  "response": [
+    "doc_834.txt",
+    "doc_836.txt",
+    "doc_835.txt",
+    "doc_848.txt",
+    "doc_845.txt"
+  ]
+}

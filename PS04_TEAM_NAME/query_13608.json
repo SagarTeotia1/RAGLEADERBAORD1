@@ -1,0 +1,10 @@
+{
+  "query": "Who was General Robert E. Lee in relation to the assassination plot?",
+  "response": [
+    "doc_7929.txt",
+    "doc_6110.txt",
+    "doc_7926.txt",
+    "doc_7928.txt",
+    "doc_7935.txt"
+  ]
+}

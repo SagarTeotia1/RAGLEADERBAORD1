@@ -1,0 +1,10 @@
+{
+  "query": "Which publishing house released the British edition of the book titled “I Do Not Want To Remember”?",
+  "response": [
+    "doc_22573.txt",
+    "doc_22574.txt",
+    "doc_22576.txt",
+    "doc_22570.txt",
+    "doc_22571.txt"
+  ]
+}

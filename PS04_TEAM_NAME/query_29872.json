@@ -1,0 +1,10 @@
+{
+  "query": "Which regions are specifically highlighted as needing increased support to promote growth and eradicate poverty within the EU?",
+  "response": [
+    "doc_17360.txt",
+    "doc_3654.txt",
+    "doc_17604.txt",
+    "doc_23493.txt",
+    "doc_16895.txt"
+  ]
+}

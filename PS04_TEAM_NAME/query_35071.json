@@ -1,0 +1,10 @@
+{
+  "query": "The article “American Wartime Indifference to the Plight of the European Jews” discusses a historical myth, what was that myth?",
+  "response": [
+    "doc_12526.txt",
+    "doc_10775.txt",
+    "doc_10771.txt",
+    "doc_9958.txt",
+    "doc_10774.txt"
+  ]
+}

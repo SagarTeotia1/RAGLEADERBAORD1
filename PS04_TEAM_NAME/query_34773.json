@@ -1,0 +1,10 @@
+{
+  "query": "Which cities rivaled the Italian city-states for economic prominence?",
+  "response": [
+    "doc_20240.txt",
+    "doc_20245.txt",
+    "doc_8356.txt",
+    "doc_8355.txt",
+    "doc_20239.txt"
+  ]
+}

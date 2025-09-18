@@ -1,0 +1,10 @@
+{
+  "query": "What film features Steve Carell and Steve Buscemi?",
+  "response": [
+    "doc_10903.txt",
+    "doc_10904.txt",
+    "doc_10902.txt",
+    "doc_10901.txt",
+    "doc_13825.txt"
+  ]
+}

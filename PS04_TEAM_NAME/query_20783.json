@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, which Muses are associated with dance and song?",
+  "response": [
+    "doc_11998.txt",
+    "doc_15662.txt",
+    "doc_15651.txt",
+    "doc_15653.txt",
+    "doc_15661.txt"
+  ]
+}

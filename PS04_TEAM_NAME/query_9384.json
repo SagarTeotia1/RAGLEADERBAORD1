@@ -1,0 +1,10 @@
+{
+  "query": "What is the literal meaning of the name \"Mohenjo Daro\"?",
+  "response": [
+    "doc_5420.txt",
+    "doc_3996.txt",
+    "doc_5419.txt",
+    "doc_3993.txt",
+    "doc_3992.txt"
+  ]
+}

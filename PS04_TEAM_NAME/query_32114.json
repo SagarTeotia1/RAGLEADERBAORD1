@@ -1,0 +1,10 @@
+{
+  "query": "According to the Weight Watchers article, what is a key element of their diet plan?",
+  "response": [
+    "doc_18716.txt",
+    "doc_18717.txt",
+    "doc_7033.txt",
+    "doc_7030.txt",
+    "doc_7031.txt"
+  ]
+}

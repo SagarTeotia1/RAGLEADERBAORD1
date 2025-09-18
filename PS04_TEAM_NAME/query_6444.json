@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the town newspaper owner in “Under the Dome,” as referenced in an episode of *The Simpsons*?",
+  "response": [
+    "doc_19705.txt",
+    "doc_7716.txt",
+    "doc_12734.txt",
+    "doc_6681.txt",
+    "doc_6684.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the 2012-newsletter from the University of Connecticut, where did one of the chemistry graduate students earn her Ph.D.?",
+  "response": [
+    "doc_20590.txt",
+    "doc_14764.txt",
+    "doc_8990.txt",
+    "doc_8994.txt",
+    "doc_20602.txt"
+  ]
+}

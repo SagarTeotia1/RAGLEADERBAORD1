@@ -1,0 +1,10 @@
+{
+  "query": "The passage mentions a specific book, “Old Yeller,” and its subject matter. What is the primary focus of this book?",
+  "response": [
+    "doc_23765.txt",
+    "doc_23775.txt",
+    "doc_23767.txt",
+    "doc_23782.txt",
+    "doc_23766.txt"
+  ]
+}

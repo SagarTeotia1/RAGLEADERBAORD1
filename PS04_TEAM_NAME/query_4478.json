@@ -1,0 +1,10 @@
+{
+  "query": "When was the Bund or German Football Association founded in Leipzig?",
+  "response": [
+    "doc_23516.txt",
+    "doc_23523.txt",
+    "doc_23521.txt",
+    "doc_23518.txt",
+    "doc_23824.txt"
+  ]
+}

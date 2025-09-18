@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary prohibition regarding state aid according to the EC Treaty?",
+  "response": [
+    "doc_1782.txt",
+    "doc_19723.txt",
+    "doc_15684.txt",
+    "doc_942.txt",
+    "doc_23946.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many copies of the “Little Red Book” were distributed worldwide?",
+  "response": [
+    "doc_20988.txt",
+    "doc_20983.txt",
+    "doc_20986.txt",
+    "doc_20998.txt",
+    "doc_20991.txt"
+  ]
+}

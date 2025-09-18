@@ -1,0 +1,10 @@
+{
+  "query": "Who wrote “My Little Town,” and on which of his solo albums did it later appear?",
+  "response": [
+    "doc_8008.txt",
+    "doc_8007.txt",
+    "doc_15741.txt",
+    "doc_3477.txt",
+    "doc_13100.txt"
+  ]
+}

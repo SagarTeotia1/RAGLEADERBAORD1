@@ -1,0 +1,10 @@
+{
+  "query": "What degrees did Mr. Zimmerman earn, and from which universities?",
+  "response": [
+    "doc_8987.txt",
+    "doc_8296.txt",
+    "doc_8984.txt",
+    "doc_8981.txt",
+    "doc_12819.txt"
+  ]
+}

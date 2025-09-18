@@ -1,0 +1,10 @@
+{
+  "query": "Which actors starred in “Get Him to the Greek”?",
+  "response": [
+    "doc_13823.txt",
+    "doc_24189.txt",
+    "doc_9274.txt",
+    "doc_24188.txt",
+    "doc_18874.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the Irish referendum regarding the EU Treaty?",
+  "response": [
+    "doc_5649.txt",
+    "doc_17378.txt",
+    "doc_3496.txt",
+    "doc_20035.txt",
+    "doc_9204.txt"
+  ]
+}

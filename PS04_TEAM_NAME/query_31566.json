@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary concern of Upper Peninsula lawmakers regarding a ballot measure?",
+  "response": [
+    "doc_18423.txt",
+    "doc_18422.txt",
+    "doc_18426.txt",
+    "doc_18425.txt",
+    "doc_18421.txt"
+  ]
+}

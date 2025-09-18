@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked articles, what did Marjorie teach for many years?",
+  "response": [
+    "doc_3737.txt",
+    "doc_3740.txt",
+    "doc_22415.txt",
+    "doc_3736.txt",
+    "doc_3739.txt"
+  ]
+}

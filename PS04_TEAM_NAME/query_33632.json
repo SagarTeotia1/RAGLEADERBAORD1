@@ -1,0 +1,10 @@
+{
+  "query": "In the excerpt from “Mister Pip,” what color were the clothes worn by Mrs. Pop Eye?",
+  "response": [
+    "doc_21613.txt",
+    "doc_11914.txt",
+    "doc_20538.txt",
+    "doc_11915.txt",
+    "doc_1077.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of pesticides are commonly used in the Valencian Autonomous Community on sites with beehives?",
+  "response": [
+    "doc_15926.txt",
+    "doc_18382.txt",
+    "doc_8948.txt",
+    "doc_10377.txt",
+    "doc_21866.txt"
+  ]
+}

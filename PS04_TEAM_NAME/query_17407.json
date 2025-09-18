@@ -1,0 +1,10 @@
+{
+  "query": "How many records have Fleetwood Mac sold worldwide, and when were some of its members inducted into the Rock and Roll Hall of Fame?",
+  "response": [
+    "doc_3470.txt",
+    "doc_3473.txt",
+    "doc_3476.txt",
+    "doc_3479.txt",
+    "doc_3475.txt"
+  ]
+}

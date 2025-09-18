@@ -1,0 +1,10 @@
+{
+  "query": "Since 1935, what has the Handel Choir of Baltimore consistently performed?",
+  "response": [
+    "doc_22961.txt",
+    "doc_22958.txt",
+    "doc_22959.txt",
+    "doc_18405.txt",
+    "doc_9821.txt"
+  ]
+}

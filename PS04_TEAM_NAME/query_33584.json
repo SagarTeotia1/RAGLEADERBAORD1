@@ -1,0 +1,10 @@
+{
+  "query": "What was Jim’s profession before founding his own business?",
+  "response": [
+    "doc_1567.txt",
+    "doc_1566.txt",
+    "doc_1570.txt",
+    "doc_1568.txt",
+    "doc_8983.txt"
+  ]
+}

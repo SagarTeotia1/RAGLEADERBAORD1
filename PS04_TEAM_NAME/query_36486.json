@@ -1,0 +1,10 @@
+{
+  "query": "Which Roman god is mercury named after, and what was the god known for?",
+  "response": [
+    "doc_21294.txt",
+    "doc_21287.txt",
+    "doc_21290.txt",
+    "doc_21288.txt",
+    "doc_21296.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what types of texts did Sophocles author?",
+  "response": [
+    "doc_8267.txt",
+    "doc_8266.txt",
+    "doc_8271.txt",
+    "doc_8262.txt",
+    "doc_8268.txt"
+  ]
+}

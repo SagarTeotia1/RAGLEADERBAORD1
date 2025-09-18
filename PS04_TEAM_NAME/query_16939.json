@@ -1,0 +1,10 @@
+{
+  "query": "How long did “A Chorus Line” run in Baltimore?",
+  "response": [
+    "doc_9821.txt",
+    "doc_9820.txt",
+    "doc_9825.txt",
+    "doc_9819.txt",
+    "doc_9828.txt"
+  ]
+}

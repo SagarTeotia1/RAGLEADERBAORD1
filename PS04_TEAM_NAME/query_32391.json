@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is a key difference between the Ztar and other MIDI guitar controllers?",
+  "response": [
+    "doc_18889.txt",
+    "doc_18895.txt",
+    "doc_18887.txt",
+    "doc_18888.txt",
+    "doc_5256.txt"
+  ]
+}

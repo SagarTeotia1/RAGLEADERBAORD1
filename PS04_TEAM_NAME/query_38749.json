@@ -1,0 +1,10 @@
+{
+  "query": "In what year did North Dakota hold its statewide elections, including primary and general elections?",
+  "response": [
+    "doc_8283.txt",
+    "doc_8279.txt",
+    "doc_8280.txt",
+    "doc_8285.txt",
+    "doc_16620.txt"
+  ]
+}

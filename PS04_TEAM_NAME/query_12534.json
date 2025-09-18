@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the railroad established in Florida by Peter Demens in 1885?",
+  "response": [
+    "doc_7301.txt",
+    "doc_7316.txt",
+    "doc_7302.txt",
+    "doc_7309.txt",
+    "doc_7304.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Nick take Mary to safety in Japan?",
+  "response": [
+    "doc_8799.txt",
+    "doc_8808.txt",
+    "doc_1571.txt",
+    "doc_3523.txt",
+    "doc_8796.txt"
+  ]
+}

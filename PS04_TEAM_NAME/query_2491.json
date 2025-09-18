@@ -1,0 +1,10 @@
+{
+  "query": "According to the New Yorker article, what was Saul Bellow’s initial job?",
+  "response": [
+    "doc_1473.txt",
+    "doc_12814.txt",
+    "doc_14081.txt",
+    "doc_14090.txt",
+    "doc_9238.txt"
+  ]
+}

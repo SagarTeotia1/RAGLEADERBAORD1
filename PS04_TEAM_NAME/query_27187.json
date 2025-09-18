@@ -1,0 +1,10 @@
+{
+  "query": "What are some of the weather conditions described as persistent on the Falkland Islands?",
+  "response": [
+    "doc_15792.txt",
+    "doc_15804.txt",
+    "doc_15805.txt",
+    "doc_15791.txt",
+    "doc_8843.txt"
+  ]
+}

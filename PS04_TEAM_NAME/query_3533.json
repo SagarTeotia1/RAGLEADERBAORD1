@@ -1,0 +1,10 @@
+{
+  "query": "What was Joseph McCarthy’s position during the period described in the passages?",
+  "response": [
+    "doc_2089.txt",
+    "doc_2093.txt",
+    "doc_2088.txt",
+    "doc_2090.txt",
+    "doc_2095.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what are the six main areas of concentration within Global Supply Chain Management?",
+  "response": [
+    "doc_280.txt",
+    "doc_14292.txt",
+    "doc_19524.txt",
+    "doc_2552.txt",
+    "doc_693.txt"
+  ]
+}

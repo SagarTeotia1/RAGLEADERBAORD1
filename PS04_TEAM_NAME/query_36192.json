@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary reason for the Titanic’s sinking, as described in the documents?",
+  "response": [
+    "doc_21106.txt",
+    "doc_21099.txt",
+    "doc_21110.txt",
+    "doc_21097.txt",
+    "doc_21098.txt"
+  ]
+}

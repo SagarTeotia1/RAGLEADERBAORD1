@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the individual retire from command and move to Detroit?",
+  "response": [
+    "doc_6481.txt",
+    "doc_1568.txt",
+    "doc_2991.txt",
+    "doc_1567.txt",
+    "doc_10895.txt"
+  ]
+}

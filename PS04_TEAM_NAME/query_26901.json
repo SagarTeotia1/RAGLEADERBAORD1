@@ -1,0 +1,10 @@
+{
+  "query": "What seminary did Cardinal George attend before leaving the city?",
+  "response": [
+    "doc_15624.txt",
+    "doc_15623.txt",
+    "doc_16353.txt",
+    "doc_13785.txt",
+    "doc_15619.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the connection drawn between Sylvester Stallone and his alter ego, Rocky?",
+  "response": [
+    "doc_16958.txt",
+    "doc_16950.txt",
+    "doc_16953.txt",
+    "doc_16954.txt",
+    "doc_16969.txt"
+  ]
+}

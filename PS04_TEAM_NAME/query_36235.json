@@ -1,0 +1,10 @@
+{
+  "query": "How many Europeans are currently employed in the e-content sector?",
+  "response": [
+    "doc_21117.txt",
+    "doc_21121.txt",
+    "doc_23471.txt",
+    "doc_21124.txt",
+    "doc_8451.txt"
+  ]
+}

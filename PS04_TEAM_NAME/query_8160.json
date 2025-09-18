@@ -1,0 +1,10 @@
+{
+  "query": "What was Mark’s profession in the film “22 Films”?",
+  "response": [
+    "doc_5060.txt",
+    "doc_5053.txt",
+    "doc_16137.txt",
+    "doc_5057.txt",
+    "doc_213.txt"
+  ]
+}

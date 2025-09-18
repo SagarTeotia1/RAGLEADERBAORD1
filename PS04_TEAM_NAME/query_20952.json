@@ -1,0 +1,10 @@
+{
+  "query": "What type of fishing activities are specifically mentioned as requiring consideration of Regional Fisheries Management Organisations?",
+  "response": [
+    "doc_10572.txt",
+    "doc_12070.txt",
+    "doc_22164.txt",
+    "doc_12107.txt",
+    "doc_12086.txt"
+  ]
+}

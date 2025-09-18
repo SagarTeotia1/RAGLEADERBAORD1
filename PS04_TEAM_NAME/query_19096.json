@@ -1,0 +1,10 @@
+{
+  "query": "In the article about Donald Trump from 1990, what did Trump do to pieces of paper given to him by his classmates?",
+  "response": [
+    "doc_11078.txt",
+    "doc_11077.txt",
+    "doc_19306.txt",
+    "doc_22650.txt",
+    "doc_19303.txt"
+  ]
+}

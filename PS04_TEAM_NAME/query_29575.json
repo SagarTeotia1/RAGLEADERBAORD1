@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided information, what was the significance of the Steamboat Willie film?",
+  "response": [
+    "doc_17191.txt",
+    "doc_17206.txt",
+    "doc_17197.txt",
+    "doc_20620.txt",
+    "doc_17198.txt"
+  ]
+}

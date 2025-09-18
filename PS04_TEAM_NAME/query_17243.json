@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a concert featuring a tribute to John Williams?",
+  "response": [
+    "doc_9825.txt",
+    "doc_9834.txt",
+    "doc_9969.txt",
+    "doc_9971.txt",
+    "doc_12399.txt"
+  ]
+}

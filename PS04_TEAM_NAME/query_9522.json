@@ -1,0 +1,10 @@
+{
+  "query": "In what month and year did Patrycja first appear in *Playboy* magazine?",
+  "response": [
+    "doc_5491.txt",
+    "doc_5490.txt",
+    "doc_5492.txt",
+    "doc_5493.txt",
+    "doc_17030.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, who is Bette Davis?",
+  "response": [
+    "doc_23567.txt",
+    "doc_23564.txt",
+    "doc_23563.txt",
+    "doc_23558.txt",
+    "doc_4648.txt"
+  ]
+}

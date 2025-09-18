@@ -1,0 +1,10 @@
+{
+  "query": "What role did Kathy Bates play in the movie “Misery”?",
+  "response": [
+    "doc_22745.txt",
+    "doc_22744.txt",
+    "doc_22750.txt",
+    "doc_22747.txt",
+    "doc_22749.txt"
+  ]
+}

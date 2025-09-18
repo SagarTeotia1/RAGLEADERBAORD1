@@ -1,0 +1,10 @@
+{
+  "query": "What was the Trabant’s production period?",
+  "response": [
+    "doc_8708.txt",
+    "doc_11184.txt",
+    "doc_17162.txt",
+    "doc_8707.txt",
+    "doc_23482.txt"
+  ]
+}

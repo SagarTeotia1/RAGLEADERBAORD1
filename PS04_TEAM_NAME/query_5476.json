@@ -1,0 +1,10 @@
+{
+  "query": "Besides Sam Raimi, who else co-wrote “It’s Murder!”?",
+  "response": [
+    "doc_5329.txt",
+    "doc_5324.txt",
+    "doc_5325.txt",
+    "doc_21394.txt",
+    "doc_10018.txt"
+  ]
+}

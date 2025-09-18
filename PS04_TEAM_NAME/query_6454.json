@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what other Stephen King novels were released in 2013?",
+  "response": [
+    "doc_3714.txt",
+    "doc_3712.txt",
+    "doc_3713.txt",
+    "doc_3711.txt",
+    "doc_3728.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of wildlife can be found in Alaska?",
+  "response": [
+    "doc_16230.txt",
+    "doc_9608.txt",
+    "doc_9620.txt",
+    "doc_16231.txt",
+    "doc_9609.txt"
+  ]
+}

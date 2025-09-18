@@ -1,0 +1,10 @@
+{
+  "query": "What specific EU legislation provides tax relief for takeovers involving an exchange of shares?",
+  "response": [
+    "doc_9432.txt",
+    "doc_22385.txt",
+    "doc_5476.txt",
+    "doc_5472.txt",
+    "doc_5473.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the Jeopardy game that included a question about Roman mythology concerning a powerful figure and serpents?",
+  "response": [
+    "doc_6057.txt",
+    "doc_14776.txt",
+    "doc_6046.txt",
+    "doc_12567.txt",
+    "doc_21300.txt"
+  ]
+}

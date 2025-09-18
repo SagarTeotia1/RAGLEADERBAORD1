@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what song did Beck perform a revised version of that was originally a non-used song called “Fume”?",
+  "response": [
+    "doc_20150.txt",
+    "doc_20145.txt",
+    "doc_20146.txt",
+    "doc_20152.txt",
+    "doc_20148.txt"
+  ]
+}

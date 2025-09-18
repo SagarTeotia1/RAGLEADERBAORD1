@@ -1,0 +1,10 @@
+{
+  "query": "Which artist was inducted into the Rock and Roll Hall of Fame due to their work with Phil Spector’s “Wall of Sound”?",
+  "response": [
+    "doc_2796.txt",
+    "doc_2793.txt",
+    "doc_2792.txt",
+    "doc_2788.txt",
+    "doc_2785.txt"
+  ]
+}

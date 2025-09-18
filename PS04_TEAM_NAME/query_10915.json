@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of Tumen’s population is of Korean descent?",
+  "response": [
+    "doc_16205.txt",
+    "doc_19737.txt",
+    "doc_16206.txt",
+    "doc_6315.txt",
+    "doc_19522.txt"
+  ]
+}

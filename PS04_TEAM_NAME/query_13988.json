@@ -1,0 +1,10 @@
+{
+  "query": "On which record label did Howard Hughes and The Western Approaches release their singles?",
+  "response": [
+    "doc_9464.txt",
+    "doc_9457.txt",
+    "doc_15739.txt",
+    "doc_9469.txt",
+    "doc_24011.txt"
+  ]
+}

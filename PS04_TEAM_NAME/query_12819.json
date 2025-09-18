@@ -1,0 +1,10 @@
+{
+  "query": "Which film featured Kevin Kline in a role previously played by Estelle Parsons?",
+  "response": [
+    "doc_10357.txt",
+    "doc_21390.txt",
+    "doc_20929.txt",
+    "doc_21391.txt",
+    "doc_20927.txt"
+  ]
+}

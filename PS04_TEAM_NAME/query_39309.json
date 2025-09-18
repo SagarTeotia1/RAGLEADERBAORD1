@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate debt associated with the Yellowstone Club?",
+  "response": [
+    "doc_23011.txt",
+    "doc_23023.txt",
+    "doc_18141.txt",
+    "doc_2197.txt",
+    "doc_22305.txt"
+  ]
+}

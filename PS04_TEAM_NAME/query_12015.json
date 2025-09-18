@@ -1,0 +1,10 @@
+{
+  "query": "Who starred as Mack Sennett in the musical “Mack & Mabel”?",
+  "response": [
+    "doc_7023.txt",
+    "doc_7020.txt",
+    "doc_7024.txt",
+    "doc_7027.txt",
+    "doc_7028.txt"
+  ]
+}

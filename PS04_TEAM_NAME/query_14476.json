@@ -1,0 +1,10 @@
+{
+  "query": "On which Caribbean island was Napoleon’s Empress Josephine born?",
+  "response": [
+    "doc_8368.txt",
+    "doc_8375.txt",
+    "doc_8370.txt",
+    "doc_8372.txt",
+    "doc_8367.txt"
+  ]
+}

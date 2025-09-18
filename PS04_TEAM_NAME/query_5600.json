@@ -1,0 +1,10 @@
+{
+  "query": "What legal document outlines the EGF Regulation referenced in the passage?",
+  "response": [
+    "doc_3247.txt",
+    "doc_3248.txt",
+    "doc_3251.txt",
+    "doc_9028.txt",
+    "doc_6170.txt"
+  ]
+}

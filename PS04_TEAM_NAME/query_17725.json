@@ -1,0 +1,10 @@
+{
+  "query": "What specific theatrical production was performed in the courtyard of the University in Heidelberg?",
+  "response": [
+    "doc_10276.txt",
+    "doc_10270.txt",
+    "doc_10274.txt",
+    "doc_10272.txt",
+    "doc_10269.txt"
+  ]
+}

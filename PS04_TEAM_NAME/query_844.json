@@ -1,0 +1,10 @@
+{
+  "query": "What television show features a character named Kramer played by Michael Richards?",
+  "response": [
+    "doc_4460.txt",
+    "doc_4469.txt",
+    "doc_4474.txt",
+    "doc_4472.txt",
+    "doc_481.txt"
+  ]
+}

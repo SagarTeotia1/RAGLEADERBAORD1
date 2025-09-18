@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “Autumn Rhythm (Number 30)” created?",
+  "response": [
+    "doc_15663.txt",
+    "doc_15657.txt",
+    "doc_15659.txt",
+    "doc_15658.txt",
+    "doc_15660.txt"
+  ]
+}

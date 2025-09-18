@@ -1,0 +1,10 @@
+{
+  "query": "What was the profession of Peg Entwhistle?",
+  "response": [
+    "doc_11759.txt",
+    "doc_11745.txt",
+    "doc_11753.txt",
+    "doc_11756.txt",
+    "doc_11748.txt"
+  ]
+}

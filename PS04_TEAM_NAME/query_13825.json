@@ -1,0 +1,10 @@
+{
+  "query": "What was the ranking of Hawaii in the annual state rankings for overall well-being, as reported in “Hawaii tops list of states with highest overall well-being - TODAY.com”?",
+  "response": [
+    "doc_8044.txt",
+    "doc_21636.txt",
+    "doc_21638.txt",
+    "doc_21635.txt",
+    "doc_18545.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary goal of the aliens invading Earth, according to the provided text?",
+  "response": [
+    "doc_21452.txt",
+    "doc_21461.txt",
+    "doc_21460.txt",
+    "doc_21451.txt",
+    "doc_21444.txt"
+  ]
+}

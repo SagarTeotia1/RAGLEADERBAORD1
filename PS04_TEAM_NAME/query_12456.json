@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Jack Dempsey first hold the heavyweight title?",
+  "response": [
+    "doc_7233.txt",
+    "doc_7234.txt",
+    "doc_7236.txt",
+    "doc_7222.txt",
+    "doc_7221.txt"
+  ]
+}

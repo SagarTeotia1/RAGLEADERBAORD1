@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is the National Civic League’s assessment of the Bronx in 1997?",
+  "response": [
+    "doc_13052.txt",
+    "doc_13058.txt",
+    "doc_13053.txt",
+    "doc_13062.txt",
+    "doc_18342.txt"
+  ]
+}

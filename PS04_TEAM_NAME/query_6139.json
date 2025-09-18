@@ -1,0 +1,10 @@
+{
+  "query": "In what city and state was Ronald Reagan born?",
+  "response": [
+    "doc_3571.txt",
+    "doc_3567.txt",
+    "doc_3564.txt",
+    "doc_3566.txt",
+    "doc_3563.txt"
+  ]
+}

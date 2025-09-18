@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of David Lowenthal’s book about the past?",
+  "response": [
+    "doc_14704.txt",
+    "doc_14705.txt",
+    "doc_6939.txt",
+    "doc_14699.txt",
+    "doc_2074.txt"
+  ]
+}

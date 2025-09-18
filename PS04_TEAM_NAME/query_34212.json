@@ -1,0 +1,10 @@
+{
+  "query": "When was the EU-US Declaration on Combating Terrorism issued?",
+  "response": [
+    "doc_19901.txt",
+    "doc_15132.txt",
+    "doc_15133.txt",
+    "doc_19900.txt",
+    "doc_19899.txt"
+  ]
+}

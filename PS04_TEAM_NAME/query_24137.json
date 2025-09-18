@@ -1,0 +1,10 @@
+{
+  "query": "What method for solving a simple substitution cipher is explained in Edgar Allan Poe’s *The Gold Bug*?",
+  "response": [
+    "doc_14015.txt",
+    "doc_14005.txt",
+    "doc_14019.txt",
+    "doc_14018.txt",
+    "doc_14020.txt"
+  ]
+}

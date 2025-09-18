@@ -1,0 +1,10 @@
+{
+  "query": "Which actors appeared in the 2004 film, *The Ladykillers*?",
+  "response": [
+    "doc_2549.txt",
+    "doc_22105.txt",
+    "doc_2548.txt",
+    "doc_20159.txt",
+    "doc_4871.txt"
+  ]
+}

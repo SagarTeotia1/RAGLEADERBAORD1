@@ -1,0 +1,10 @@
+{
+  "query": "When was the decision EUCO 11/10 adopted?",
+  "response": [
+    "doc_14624.txt",
+    "doc_9874.txt",
+    "doc_22443.txt",
+    "doc_14226.txt",
+    "doc_13828.txt"
+  ]
+}

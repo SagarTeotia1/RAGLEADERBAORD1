@@ -1,0 +1,10 @@
+{
+  "query": "Which municipalities have *not* received funding through the Civitas Initiative?",
+  "response": [
+    "doc_12293.txt",
+    "doc_8187.txt",
+    "doc_3660.txt",
+    "doc_23844.txt",
+    "doc_477.txt"
+  ]
+}

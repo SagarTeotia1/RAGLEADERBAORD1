@@ -1,0 +1,10 @@
+{
+  "query": "What does the Business Insider article suggest genetic testing can reveal about individuals?",
+  "response": [
+    "doc_6122.txt",
+    "doc_6123.txt",
+    "doc_6120.txt",
+    "doc_6119.txt",
+    "doc_12883.txt"
+  ]
+}

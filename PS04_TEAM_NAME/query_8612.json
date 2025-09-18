@@ -1,0 +1,10 @@
+{
+  "query": "Where did Holly Golightly live in the story?",
+  "response": [
+    "doc_4982.txt",
+    "doc_4981.txt",
+    "doc_21996.txt",
+    "doc_21992.txt",
+    "doc_21997.txt"
+  ]
+}

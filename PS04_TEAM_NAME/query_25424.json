@@ -1,0 +1,10 @@
+{
+  "query": "Where is the Metropolitan Museum of Art located?",
+  "response": [
+    "doc_20379.txt",
+    "doc_14736.txt",
+    "doc_14729.txt",
+    "doc_20384.txt",
+    "doc_14747.txt"
+  ]
+}

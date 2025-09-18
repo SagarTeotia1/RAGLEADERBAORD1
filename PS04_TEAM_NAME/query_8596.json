@@ -1,0 +1,10 @@
+{
+  "query": "What was Frederick Douglass’s birth name and where was he born?",
+  "response": [
+    "doc_4963.txt",
+    "doc_4962.txt",
+    "doc_17274.txt",
+    "doc_17276.txt",
+    "doc_17275.txt"
+  ]
+}

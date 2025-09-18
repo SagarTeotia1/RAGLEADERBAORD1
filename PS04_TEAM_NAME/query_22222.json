@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Saul Bellow win the Nobel Prize in Literature?",
+  "response": [
+    "doc_12814.txt",
+    "doc_13669.txt",
+    "doc_13670.txt",
+    "doc_13668.txt",
+    "doc_13671.txt"
+  ]
+}

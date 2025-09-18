@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the world’s largest open-pit copper mine located in the Atacama Desert of Northern Chile?",
+  "response": [
+    "doc_5143.txt",
+    "doc_5142.txt",
+    "doc_5145.txt",
+    "doc_5151.txt",
+    "doc_5144.txt"
+  ]
+}

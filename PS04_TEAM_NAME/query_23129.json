@@ -1,0 +1,10 @@
+{
+  "query": "What specific articles of the EU Treaty and Charter of Fundamental Rights relate to the regulation’s focus on fundamental rights?",
+  "response": [
+    "doc_13376.txt",
+    "doc_11793.txt",
+    "doc_5368.txt",
+    "doc_11792.txt",
+    "doc_7625.txt"
+  ]
+}

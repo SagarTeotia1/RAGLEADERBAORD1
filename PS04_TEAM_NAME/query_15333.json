@@ -1,0 +1,10 @@
+{
+  "query": "What type of legislative procedure is suitable for implementing rules beyond the technical measures outlined in the Regulation?",
+  "response": [
+    "doc_8878.txt",
+    "doc_13348.txt",
+    "doc_20771.txt",
+    "doc_13200.txt",
+    "doc_8887.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What style of production did Phil Spector utilize, as referenced in multiple sources?",
+  "response": [
+    "doc_2783.txt",
+    "doc_2795.txt",
+    "doc_2785.txt",
+    "doc_2788.txt",
+    "doc_2784.txt"
+  ]
+}

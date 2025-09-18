@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of a film mentioned that took place in Heidelberg University?",
+  "response": [
+    "doc_10274.txt",
+    "doc_10276.txt",
+    "doc_10270.txt",
+    "doc_10269.txt",
+    "doc_10273.txt"
+  ]
+}

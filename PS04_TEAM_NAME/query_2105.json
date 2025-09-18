@@ -1,0 +1,10 @@
+{
+  "query": "Which tribe was Kish, Saul’s father, from?",
+  "response": [
+    "doc_1241.txt",
+    "doc_1237.txt",
+    "doc_1246.txt",
+    "doc_1248.txt",
+    "doc_1243.txt"
+  ]
+}

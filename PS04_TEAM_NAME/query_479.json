@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what was the prince in *Hamlet* contemplating doing?",
+  "response": [
+    "doc_7111.txt",
+    "doc_7113.txt",
+    "doc_7104.txt",
+    "doc_7109.txt",
+    "doc_7103.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the total expenditure on administrative management of the European Regional Development Fund (ERDF)?",
+  "response": [
+    "doc_17498.txt",
+    "doc_17607.txt",
+    "doc_22210.txt",
+    "doc_17541.txt",
+    "doc_17996.txt"
+  ]
+}

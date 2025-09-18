@@ -1,0 +1,10 @@
+{
+  "query": "When did the first year of N+2 decommitments occur for the programming period 2000-2006?",
+  "response": [
+    "doc_17502.txt",
+    "doc_17501.txt",
+    "doc_6027.txt",
+    "doc_9493.txt",
+    "doc_17503.txt"
+  ]
+}

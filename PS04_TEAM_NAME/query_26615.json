@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Acadia National Park initially created?",
+  "response": [
+    "doc_15477.txt",
+    "doc_16263.txt",
+    "doc_19466.txt",
+    "doc_16262.txt",
+    "doc_16272.txt"
+  ]
+}

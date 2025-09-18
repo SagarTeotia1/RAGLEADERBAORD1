@@ -1,0 +1,10 @@
+{
+  "query": "What is the stance regarding the holding of sporting events in Belarus?",
+  "response": [
+    "doc_4160.txt",
+    "doc_4159.txt",
+    "doc_10301.txt",
+    "doc_23376.txt",
+    "doc_8089.txt"
+  ]
+}

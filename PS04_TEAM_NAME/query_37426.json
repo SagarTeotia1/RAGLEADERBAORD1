@@ -1,0 +1,10 @@
+{
+  "query": "What does the French word “champignon comestible” mean?",
+  "response": [
+    "doc_21917.txt",
+    "doc_21919.txt",
+    "doc_21923.txt",
+    "doc_21925.txt",
+    "doc_21924.txt"
+  ]
+}

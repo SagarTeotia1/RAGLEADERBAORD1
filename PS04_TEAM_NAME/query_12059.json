@@ -1,0 +1,10 @@
+{
+  "query": "Who was General Grant, and what role did he play in the Civil War?",
+  "response": [
+    "doc_3850.txt",
+    "doc_11837.txt",
+    "doc_16063.txt",
+    "doc_11822.txt",
+    "doc_3849.txt"
+  ]
+}

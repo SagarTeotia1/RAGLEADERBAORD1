@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Teri Pall claim to have invented a version of the cordless phone?",
+  "response": [
+    "doc_2013.txt",
+    "doc_2014.txt",
+    "doc_2022.txt",
+    "doc_2017.txt",
+    "doc_2015.txt"
+  ]
+}

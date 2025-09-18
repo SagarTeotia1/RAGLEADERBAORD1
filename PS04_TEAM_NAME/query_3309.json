@@ -1,0 +1,10 @@
+{
+  "query": "Which British comics characters were revived as a result of the deal between DC Comics and IPC Media for the “Albion” series?",
+  "response": [
+    "doc_8458.txt",
+    "doc_1981.txt",
+    "doc_8456.txt",
+    "doc_8459.txt",
+    "doc_8455.txt"
+  ]
+}

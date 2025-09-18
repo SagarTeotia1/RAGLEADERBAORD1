@@ -1,0 +1,10 @@
+{
+  "query": "Who wrote the book “My Prison Without Bars” alongside Pete Rose?",
+  "response": [
+    "doc_10965.txt",
+    "doc_10955.txt",
+    "doc_10954.txt",
+    "doc_10952.txt",
+    "doc_10960.txt"
+  ]
+}

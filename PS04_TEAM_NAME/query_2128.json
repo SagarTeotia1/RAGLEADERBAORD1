@@ -1,0 +1,10 @@
+{
+  "query": "What was the conversion rate between the euro and the Irish punt (IR£) as of December 19, 2002?",
+  "response": [
+    "doc_1270.txt",
+    "doc_3080.txt",
+    "doc_9167.txt",
+    "doc_3578.txt",
+    "doc_18984.txt"
+  ]
+}

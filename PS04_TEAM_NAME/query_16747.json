@@ -1,0 +1,10 @@
+{
+  "query": "What sound did Garth Brooks and Pat Alger add to the song “The Thunder Rolls” when they were finished writing it?",
+  "response": [
+    "doc_9703.txt",
+    "doc_9702.txt",
+    "doc_9704.txt",
+    "doc_9697.txt",
+    "doc_9698.txt"
+  ]
+}

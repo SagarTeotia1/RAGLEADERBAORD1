@@ -1,0 +1,10 @@
+{
+  "query": "What types of roles does Oliver Hardy have (e.g., singer, actor, cowboy)?",
+  "response": [
+    "doc_18935.txt",
+    "doc_18943.txt",
+    "doc_18934.txt",
+    "doc_18951.txt",
+    "doc_18939.txt"
+  ]
+}

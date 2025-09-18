@@ -1,0 +1,10 @@
+{
+  "query": "In what Shakespearean play does the line “Cry ‘Havoc!’ and let slip the dogs of war” appear?",
+  "response": [
+    "doc_16728.txt",
+    "doc_16729.txt",
+    "doc_16731.txt",
+    "doc_16737.txt",
+    "doc_16730.txt"
+  ]
+}

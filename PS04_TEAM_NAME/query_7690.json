@@ -1,0 +1,10 @@
+{
+  "query": "Who were the other main cast members of *Seinfeld* besides Michael Richards?",
+  "response": [
+    "doc_4459.txt",
+    "doc_4460.txt",
+    "doc_4463.txt",
+    "doc_4471.txt",
+    "doc_4469.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what happened to the kingdoms of Shu and Ba in 316 BC?",
+  "response": [
+    "doc_22398.txt",
+    "doc_1193.txt",
+    "doc_9844.txt",
+    "doc_510.txt",
+    "doc_7211.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What significant visual effects were praised in the passage, specifically mentioning *Terminator 2: Judgment Day*?",
+  "response": [
+    "doc_4988.txt",
+    "doc_4995.txt",
+    "doc_4994.txt",
+    "doc_4987.txt",
+    "doc_4993.txt"
+  ]
+}

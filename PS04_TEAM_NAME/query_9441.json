@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject matter of the report authored by Bill Miller, identified as A5-0116/2004?",
+  "response": [
+    "doc_23845.txt",
+    "doc_2635.txt",
+    "doc_19587.txt",
+    "doc_1916.txt",
+    "doc_13814.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Jerry Lee Lewis currently doing?",
+  "response": [
+    "doc_18863.txt",
+    "doc_7505.txt",
+    "doc_734.txt",
+    "doc_16336.txt",
+    "doc_7506.txt"
+  ]
+}

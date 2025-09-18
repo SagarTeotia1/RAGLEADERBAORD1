@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate percentage of Oxford University’s income derived from public funds, according to one of the linked articles?",
+  "response": [
+    "doc_5311.txt",
+    "doc_5312.txt",
+    "doc_5307.txt",
+    "doc_5308.txt",
+    "doc_5309.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which director is credited with adapting a John Grisham novel into a film about bringing down a corrupt insurance company?",
+  "response": [
+    "doc_19881.txt",
+    "doc_19878.txt",
+    "doc_19879.txt",
+    "doc_19877.txt",
+    "doc_19880.txt"
+  ]
+}

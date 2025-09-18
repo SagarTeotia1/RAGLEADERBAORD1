@@ -1,0 +1,10 @@
+{
+  "query": "What specific location in Miami featured Jahn’s Ice Cream Parlors during the 1950s and 60s?",
+  "response": [
+    "doc_7316.txt",
+    "doc_18848.txt",
+    "doc_19360.txt",
+    "doc_7301.txt",
+    "doc_11892.txt"
+  ]
+}

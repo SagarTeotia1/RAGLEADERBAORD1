@@ -1,0 +1,10 @@
+{
+  "query": "What does the American flag represent, as stated in one of the linked articles?",
+  "response": [
+    "doc_21647.txt",
+    "doc_21642.txt",
+    "doc_21646.txt",
+    "doc_21640.txt",
+    "doc_21636.txt"
+  ]
+}

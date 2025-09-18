@@ -1,0 +1,10 @@
+{
+  "query": "What is one of the roles someone held at KCRW?",
+  "response": [
+    "doc_16904.txt",
+    "doc_16903.txt",
+    "doc_19191.txt",
+    "doc_16899.txt",
+    "doc_16897.txt"
+  ]
+}

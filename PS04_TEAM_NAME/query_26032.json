@@ -1,0 +1,10 @@
+{
+  "query": "What specific action is the European Council calling for regarding compensation to victims of serious crimes and terrorism?",
+  "response": [
+    "doc_22584.txt",
+    "doc_22583.txt",
+    "doc_15133.txt",
+    "doc_3092.txt",
+    "doc_21012.txt"
+  ]
+}

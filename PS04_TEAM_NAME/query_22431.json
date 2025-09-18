@@ -1,0 +1,10 @@
+{
+  "query": "Which Bollywood films were directed by Raj N. Sippy?",
+  "response": [
+    "doc_12933.txt",
+    "doc_4748.txt",
+    "doc_12935.txt",
+    "doc_4747.txt",
+    "doc_5434.txt"
+  ]
+}

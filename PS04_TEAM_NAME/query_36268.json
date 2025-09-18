@@ -1,0 +1,10 @@
+{
+  "query": "What event was commemorated by the Singapore students as part of the SG50 celebrations?",
+  "response": [
+    "doc_10974.txt",
+    "doc_10972.txt",
+    "doc_10979.txt",
+    "doc_1628.txt",
+    "doc_1627.txt"
+  ]
+}

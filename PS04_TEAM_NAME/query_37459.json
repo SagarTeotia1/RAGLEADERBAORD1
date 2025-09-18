@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a key legal principle being debated regarding Ted Cruz’s presidential eligibility?",
+  "response": [
+    "doc_21937.txt",
+    "doc_21939.txt",
+    "doc_18665.txt",
+    "doc_21940.txt",
+    "doc_4213.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many legal immigrants reside in the European Union?",
+  "response": [
+    "doc_24201.txt",
+    "doc_2740.txt",
+    "doc_22578.txt",
+    "doc_5635.txt",
+    "doc_5634.txt"
+  ]
+}

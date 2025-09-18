@@ -1,0 +1,10 @@
+{
+  "query": "How many children does Tim Taylor have in the TV show “Home Improvement”?",
+  "response": [
+    "doc_18628.txt",
+    "doc_18630.txt",
+    "doc_18629.txt",
+    "doc_18632.txt",
+    "doc_18627.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was Millard Fillmore running as a presidential candidate in 1856, and which party was he backing?",
+  "response": [
+    "doc_2776.txt",
+    "doc_2777.txt",
+    "doc_2779.txt",
+    "doc_2761.txt",
+    "doc_2778.txt"
+  ]
+}

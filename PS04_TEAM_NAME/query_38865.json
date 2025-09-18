@@ -1,0 +1,10 @@
+{
+  "query": "In 1960, who lost his first bid for the U.S. Senate?",
+  "response": [
+    "doc_22756.txt",
+    "doc_22757.txt",
+    "doc_22763.txt",
+    "doc_22762.txt",
+    "doc_3807.txt"
+  ]
+}

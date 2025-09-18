@@ -1,0 +1,10 @@
+{
+  "query": "What types of legal matters is the Committee on Legal Affairs responsible for?",
+  "response": [
+    "doc_13311.txt",
+    "doc_13310.txt",
+    "doc_13194.txt",
+    "doc_13312.txt",
+    "doc_13305.txt"
+  ]
+}

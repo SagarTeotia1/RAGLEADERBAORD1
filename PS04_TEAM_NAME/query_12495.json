@@ -1,0 +1,10 @@
+{
+  "query": "What types of animals do the Komodo dragons prey upon, according to the passage?",
+  "response": [
+    "doc_12305.txt",
+    "doc_847.txt",
+    "doc_12296.txt",
+    "doc_16554.txt",
+    "doc_12309.txt"
+  ]
+}

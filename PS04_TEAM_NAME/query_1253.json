@@ -1,0 +1,10 @@
+{
+  "query": "According to “Modern Drummer,” what was Mosley described as?",
+  "response": [
+    "doc_720.txt",
+    "doc_2407.txt",
+    "doc_719.txt",
+    "doc_24154.txt",
+    "doc_17002.txt"
+  ]
+}

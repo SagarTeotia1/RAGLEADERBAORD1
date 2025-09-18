@@ -1,0 +1,10 @@
+{
+  "query": "In which provinces of Argentina is the Paraná Miní River located?",
+  "response": [
+    "doc_14306.txt",
+    "doc_8850.txt",
+    "doc_20163.txt",
+    "doc_8851.txt",
+    "doc_8842.txt"
+  ]
+}

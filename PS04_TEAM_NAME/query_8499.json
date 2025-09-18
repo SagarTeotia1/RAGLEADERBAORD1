@@ -1,0 +1,10 @@
+{
+  "query": "What award did Rothberg share with another person?",
+  "response": [
+    "doc_12814.txt",
+    "doc_12821.txt",
+    "doc_11662.txt",
+    "doc_5773.txt",
+    "doc_15826.txt"
+  ]
+}

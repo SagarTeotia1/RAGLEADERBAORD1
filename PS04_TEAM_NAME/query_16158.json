@@ -1,0 +1,10 @@
+{
+  "query": "What action will the Commission take if the Irish authorities fail to comply with the European Court of Justice’s findings?",
+  "response": [
+    "doc_14301.txt",
+    "doc_9340.txt",
+    "doc_20272.txt",
+    "doc_23813.txt",
+    "doc_19073.txt"
+  ]
+}

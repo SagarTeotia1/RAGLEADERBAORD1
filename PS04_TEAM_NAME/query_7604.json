@@ -1,0 +1,10 @@
+{
+  "query": "Which island is specifically mentioned alongside Redonda Island?",
+  "response": [
+    "doc_4424.txt",
+    "doc_4423.txt",
+    "doc_4426.txt",
+    "doc_4418.txt",
+    "doc_4422.txt"
+  ]
+}

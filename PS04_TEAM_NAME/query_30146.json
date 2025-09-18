@@ -1,0 +1,10 @@
+{
+  "query": "According to the EP’s negotiating position, what mechanism is proposed for controlling agency spending?",
+  "response": [
+    "doc_17535.txt",
+    "doc_17537.txt",
+    "doc_23653.txt",
+    "doc_17533.txt",
+    "doc_17532.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the book that covers the history of MGM since 1969?",
+  "response": [
+    "doc_16833.txt",
+    "doc_389.txt",
+    "doc_16832.txt",
+    "doc_16831.txt",
+    "doc_16835.txt"
+  ]
+}

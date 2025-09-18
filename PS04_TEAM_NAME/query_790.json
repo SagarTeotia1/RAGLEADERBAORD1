@@ -1,0 +1,10 @@
+{
+  "query": "What specific changes were MEPs proposing regarding farm aid payments for farmers receiving above €5000?",
+  "response": [
+    "doc_455.txt",
+    "doc_4864.txt",
+    "doc_4708.txt",
+    "doc_4710.txt",
+    "doc_10803.txt"
+  ]
+}

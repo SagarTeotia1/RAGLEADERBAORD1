@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of the research conducted at the Saint Louis Zoo, as described in the passage?",
+  "response": [
+    "doc_21590.txt",
+    "doc_19332.txt",
+    "doc_19333.txt",
+    "doc_23395.txt",
+    "doc_1371.txt"
+  ]
+}

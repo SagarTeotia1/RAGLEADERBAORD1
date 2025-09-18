@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, what is one of the lines from Emily Dickinson’s poetry?",
+  "response": [
+    "doc_5517.txt",
+    "doc_5513.txt",
+    "doc_5511.txt",
+    "doc_5512.txt",
+    "doc_5508.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Amelia Earhart’s marriage referred to as, according to the text?",
+  "response": [
+    "doc_5789.txt",
+    "doc_5782.txt",
+    "doc_5778.txt",
+    "doc_5781.txt",
+    "doc_5788.txt"
+  ]
+}

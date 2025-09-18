@@ -1,0 +1,10 @@
+{
+  "query": "According to Wiley, is the event described a common occurrence?",
+  "response": [
+    "doc_7571.txt",
+    "doc_1338.txt",
+    "doc_19209.txt",
+    "doc_2155.txt",
+    "doc_1336.txt"
+  ]
+}

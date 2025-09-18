@@ -1,0 +1,10 @@
+{
+  "query": "What is the band doing in Tokyo?",
+  "response": [
+    "doc_5126.txt",
+    "doc_680.txt",
+    "doc_23606.txt",
+    "doc_16527.txt",
+    "doc_16528.txt"
+  ]
+}

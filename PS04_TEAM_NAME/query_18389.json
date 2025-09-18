@@ -1,0 +1,10 @@
+{
+  "query": "What economic variables are included in the tables compiled by the Commission?",
+  "response": [
+    "doc_10653.txt",
+    "doc_6171.txt",
+    "doc_24096.txt",
+    "doc_14944.txt",
+    "doc_2635.txt"
+  ]
+}

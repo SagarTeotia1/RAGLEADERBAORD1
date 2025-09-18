@@ -1,0 +1,10 @@
+{
+  "query": "What action is the passage calling for regarding the Treaty setting up the International Criminal Court?",
+  "response": [
+    "doc_22127.txt",
+    "doc_22129.txt",
+    "doc_12631.txt",
+    "doc_17824.txt",
+    "doc_22126.txt"
+  ]
+}

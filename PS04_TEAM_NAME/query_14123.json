@@ -1,0 +1,10 @@
+{
+  "query": "What country did Emmelie de Forest represent in the Eurovision Song Contest 2013?",
+  "response": [
+    "doc_8182.txt",
+    "doc_8183.txt",
+    "doc_15502.txt",
+    "doc_15494.txt",
+    "doc_22770.txt"
+  ]
+}

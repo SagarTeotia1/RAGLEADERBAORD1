@@ -1,0 +1,10 @@
+{
+  "query": "What was the consequence of the Belgian authorities failing to respond to the Commission’s reasoned opinion within the specified deadline?",
+  "response": [
+    "doc_10819.txt",
+    "doc_16441.txt",
+    "doc_20828.txt",
+    "doc_20829.txt",
+    "doc_20825.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which Council of Europe conventions and recommendations are referenced in this document?",
+  "response": [
+    "doc_18094.txt",
+    "doc_21000.txt",
+    "doc_23108.txt",
+    "doc_5283.txt",
+    "doc_3090.txt"
+  ]
+}

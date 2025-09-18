@@ -1,0 +1,10 @@
+{
+  "query": "Which dam is described as the highest of six major dams along the Missouri River?",
+  "response": [
+    "doc_14052.txt",
+    "doc_14051.txt",
+    "doc_14039.txt",
+    "doc_14048.txt",
+    "doc_14046.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which governor of Nevada lost the 1982 gubernatorial election to Richard Bryan?",
+  "response": [
+    "doc_16627.txt",
+    "doc_20675.txt",
+    "doc_18600.txt",
+    "doc_11483.txt",
+    "doc_20676.txt"
+  ]
+}

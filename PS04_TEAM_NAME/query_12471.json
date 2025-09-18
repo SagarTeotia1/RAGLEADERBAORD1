@@ -1,0 +1,10 @@
+{
+  "query": "What was Henri Justel’s profession?",
+  "response": [
+    "doc_7253.txt",
+    "doc_16643.txt",
+    "doc_20266.txt",
+    "doc_7252.txt",
+    "doc_16324.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the university that opened UNC Health Care in 1952?",
+  "response": [
+    "doc_20193.txt",
+    "doc_20192.txt",
+    "doc_20200.txt",
+    "doc_14767.txt",
+    "doc_9023.txt"
+  ]
+}

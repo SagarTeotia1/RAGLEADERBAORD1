@@ -1,0 +1,10 @@
+{
+  "query": "Which historical figure is associated with owning the Sperry House in Willmar, MN, and who lived there during the 16th century?",
+  "response": [
+    "doc_18077.txt",
+    "doc_18075.txt",
+    "doc_18085.txt",
+    "doc_18078.txt",
+    "doc_18091.txt"
+  ]
+}

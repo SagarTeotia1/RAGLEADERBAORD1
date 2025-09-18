@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what subject matter does the ballet Apollo explore?",
+  "response": [
+    "doc_15658.txt",
+    "doc_15663.txt",
+    "doc_15660.txt",
+    "doc_15656.txt",
+    "doc_15657.txt"
+  ]
+}

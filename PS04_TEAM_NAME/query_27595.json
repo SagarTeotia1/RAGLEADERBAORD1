@@ -1,0 +1,10 @@
+{
+  "query": "What type of air support was present on the first day of the Campbell’s trip?",
+  "response": [
+    "doc_16040.txt",
+    "doc_13902.txt",
+    "doc_13906.txt",
+    "doc_13901.txt",
+    "doc_3418.txt"
+  ]
+}

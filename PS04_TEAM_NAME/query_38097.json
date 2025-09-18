@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Parliament’s stance on the US Travel Promotion Act?",
+  "response": [
+    "doc_22332.txt",
+    "doc_23429.txt",
+    "doc_19900.txt",
+    "doc_19907.txt",
+    "doc_22333.txt"
+  ]
+}

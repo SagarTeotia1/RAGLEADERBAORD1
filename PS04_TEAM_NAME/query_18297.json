@@ -1,0 +1,10 @@
+{
+  "query": "Who penned the libretto for Monpou’s “Le Piquillo”?",
+  "response": [
+    "doc_10591.txt",
+    "doc_244.txt",
+    "doc_327.txt",
+    "doc_21967.txt",
+    "doc_10469.txt"
+  ]
+}

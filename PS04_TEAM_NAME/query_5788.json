@@ -1,0 +1,10 @@
+{
+  "query": "What musical artists are associated with the Pygmies, according to one source?",
+  "response": [
+    "doc_15420.txt",
+    "doc_15422.txt",
+    "doc_23299.txt",
+    "doc_17720.txt",
+    "doc_8025.txt"
+  ]
+}

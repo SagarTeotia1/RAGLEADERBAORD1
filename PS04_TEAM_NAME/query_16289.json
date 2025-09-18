@@ -1,0 +1,10 @@
+{
+  "query": "When did Frank Sinatra first make his first recording?",
+  "response": [
+    "doc_9454.txt",
+    "doc_9463.txt",
+    "doc_9455.txt",
+    "doc_9471.txt",
+    "doc_9467.txt"
+  ]
+}

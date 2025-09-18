@@ -1,0 +1,10 @@
+{
+  "query": "What is the maximum duration for a suspension of treatment under Article 5, paragraph 4?",
+  "response": [
+    "doc_20797.txt",
+    "doc_20847.txt",
+    "doc_20828.txt",
+    "doc_8158.txt",
+    "doc_3432.txt"
+  ]
+}

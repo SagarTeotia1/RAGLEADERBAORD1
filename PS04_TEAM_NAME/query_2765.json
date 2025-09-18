@@ -1,0 +1,10 @@
+{
+  "query": "In what part of the United States is this county located?",
+  "response": [
+    "doc_10502.txt",
+    "doc_10503.txt",
+    "doc_20729.txt",
+    "doc_10506.txt",
+    "doc_10504.txt"
+  ]
+}

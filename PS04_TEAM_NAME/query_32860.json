@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Parliament’s stated goal regarding schools and school education?",
+  "response": [
+    "doc_19150.txt",
+    "doc_19149.txt",
+    "doc_10364.txt",
+    "doc_4535.txt",
+    "doc_17267.txt"
+  ]
+}

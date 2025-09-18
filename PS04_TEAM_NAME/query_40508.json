@@ -1,0 +1,10 @@
+{
+  "query": "How old are some of the olive trees located in Gethsemane?",
+  "response": [
+    "doc_23693.txt",
+    "doc_23692.txt",
+    "doc_23680.txt",
+    "doc_23682.txt",
+    "doc_23681.txt"
+  ]
+}

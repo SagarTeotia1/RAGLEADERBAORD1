@@ -1,0 +1,10 @@
+{
+  "query": "What specific goal regarding research and development investment was set by the European Union at the Barcelona summit?",
+  "response": [
+    "doc_17261.txt",
+    "doc_15182.txt",
+    "doc_14284.txt",
+    "doc_17479.txt",
+    "doc_14291.txt"
+  ]
+}

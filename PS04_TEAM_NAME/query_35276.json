@@ -1,0 +1,10 @@
+{
+  "query": "Which studio produced “The Shaggy D.A.”?",
+  "response": [
+    "doc_22838.txt",
+    "doc_4582.txt",
+    "doc_7547.txt",
+    "doc_22833.txt",
+    "doc_18940.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was the first stop-motion animated film about Cheburashka made?",
+  "response": [
+    "doc_9909.txt",
+    "doc_9908.txt",
+    "doc_20624.txt",
+    "doc_20623.txt",
+    "doc_3307.txt"
+  ]
+}

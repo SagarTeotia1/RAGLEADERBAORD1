@@ -1,0 +1,10 @@
+{
+  "query": "Which characters are explicitly linked to Ophelia in the provided snippets?",
+  "response": [
+    "doc_7105.txt",
+    "doc_7104.txt",
+    "doc_7118.txt",
+    "doc_7111.txt",
+    "doc_7117.txt"
+  ]
+}

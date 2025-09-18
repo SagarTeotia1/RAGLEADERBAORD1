@@ -1,0 +1,10 @@
+{
+  "query": "Which Member States receive gross rebates?",
+  "response": [
+    "doc_2494.txt",
+    "doc_7866.txt",
+    "doc_7775.txt",
+    "doc_7865.txt",
+    "doc_14226.txt"
+  ]
+}

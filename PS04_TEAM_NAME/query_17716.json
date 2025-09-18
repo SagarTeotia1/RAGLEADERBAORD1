@@ -1,0 +1,10 @@
+{
+  "query": "What university did Oliver graduate from with an MSc in Management?",
+  "response": [
+    "doc_10278.txt",
+    "doc_10276.txt",
+    "doc_8990.txt",
+    "doc_10281.txt",
+    "doc_11702.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How old was Carter when he performed his last tour?",
+  "response": [
+    "doc_12403.txt",
+    "doc_23291.txt",
+    "doc_7505.txt",
+    "doc_5568.txt",
+    "doc_5567.txt"
+  ]
+}

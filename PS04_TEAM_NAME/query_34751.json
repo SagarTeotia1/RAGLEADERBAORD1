@@ -1,0 +1,10 @@
+{
+  "query": "During the Civil War, which new states joined the Union?",
+  "response": [
+    "doc_8286.txt",
+    "doc_20228.txt",
+    "doc_8292.txt",
+    "doc_8280.txt",
+    "doc_206.txt"
+  ]
+}

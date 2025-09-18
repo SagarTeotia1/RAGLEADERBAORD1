@@ -1,0 +1,10 @@
+{
+  "query": "First name shared by Charles Lindbergh’s mother & Longfellow’s Acadian heroine",
+  "response": [
+    "doc_15404.txt",
+    "doc_15410.txt",
+    "doc_15407.txt",
+    "doc_15406.txt",
+    "doc_15408.txt"
+  ]
+}

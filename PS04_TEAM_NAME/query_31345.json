@@ -1,0 +1,10 @@
+{
+  "query": "What specific action did the resolution of 4 May 1999 request the Commission to undertake regarding European stock markets?",
+  "response": [
+    "doc_18302.txt",
+    "doc_18310.txt",
+    "doc_18303.txt",
+    "doc_18305.txt",
+    "doc_18304.txt"
+  ]
+}

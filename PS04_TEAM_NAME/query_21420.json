@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, where was Emerson’s essay “Self-Reliance” written?",
+  "response": [
+    "doc_12353.txt",
+    "doc_12350.txt",
+    "doc_12352.txt",
+    "doc_12354.txt",
+    "doc_12351.txt"
+  ]
+}

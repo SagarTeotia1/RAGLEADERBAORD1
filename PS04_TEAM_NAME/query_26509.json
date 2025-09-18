@@ -1,0 +1,10 @@
+{
+  "query": "What was Louis “Weezie” Jefferson’s role in the movie?",
+  "response": [
+    "doc_19250.txt",
+    "doc_15486.txt",
+    "doc_7556.txt",
+    "doc_18949.txt",
+    "doc_7551.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was the Mayor’s request of Harry in the audio clip?",
+  "response": [
+    "doc_292.txt",
+    "doc_20281.txt",
+    "doc_17986.txt",
+    "doc_18249.txt",
+    "doc_17987.txt"
+  ]
+}

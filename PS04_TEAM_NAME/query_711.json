@@ -1,0 +1,10 @@
+{
+  "query": "The passage mentions several countries – Turkey, Arab Gulf states, Lebanon, Jordan, and Israel – and states that some of them failed to sway Israelis regarding a proposed deal. Which countries are specifically named in this context?",
+  "response": [
+    "doc_1987.txt",
+    "doc_409.txt",
+    "doc_3284.txt",
+    "doc_13517.txt",
+    "doc_1211.txt"
+  ]
+}

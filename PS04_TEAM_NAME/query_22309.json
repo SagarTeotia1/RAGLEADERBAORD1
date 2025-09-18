@@ -1,0 +1,10 @@
+{
+  "query": "What is one reason David Lynch didn't want to be with his family, as described in a provided document?",
+  "response": [
+    "doc_9013.txt",
+    "doc_9003.txt",
+    "doc_9004.txt",
+    "doc_9015.txt",
+    "doc_9005.txt"
+  ]
+}

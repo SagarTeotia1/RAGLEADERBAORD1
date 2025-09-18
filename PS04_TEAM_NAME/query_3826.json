@@ -1,0 +1,10 @@
+{
+  "query": "Will the Commission update the figures from a previous answer to include the latest available year?",
+  "response": [
+    "doc_23845.txt",
+    "doc_2635.txt",
+    "doc_23870.txt",
+    "doc_14226.txt",
+    "doc_9874.txt"
+  ]
+}

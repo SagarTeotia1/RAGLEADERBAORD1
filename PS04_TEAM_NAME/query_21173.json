@@ -1,0 +1,10 @@
+{
+  "query": "What type of text is the ‘European agreement on the reduction of workers' exposure to work-related musculoskeletal disorders in agriculture’, according to Annex 2 of the Commission communication?",
+  "response": [
+    "doc_12232.txt",
+    "doc_20757.txt",
+    "doc_16970.txt",
+    "doc_21886.txt",
+    "doc_10305.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is the title of a bestselling book by Harris?",
+  "response": [
+    "doc_22489.txt",
+    "doc_22488.txt",
+    "doc_19888.txt",
+    "doc_19885.txt",
+    "doc_7043.txt"
+  ]
+}

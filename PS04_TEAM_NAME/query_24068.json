@@ -1,0 +1,10 @@
+{
+  "query": "Who was one of Egypt’s greatest Kings mentioned in the passage?",
+  "response": [
+    "doc_18487.txt",
+    "doc_18486.txt",
+    "doc_18490.txt",
+    "doc_12655.txt",
+    "doc_12657.txt"
+  ]
+}

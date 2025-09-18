@@ -1,0 +1,10 @@
+{
+  "query": "What is the size of the ice sheet located in Antarctica?",
+  "response": [
+    "doc_10332.txt",
+    "doc_10324.txt",
+    "doc_10326.txt",
+    "doc_10320.txt",
+    "doc_10319.txt"
+  ]
+}

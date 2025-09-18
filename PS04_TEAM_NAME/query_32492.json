@@ -1,0 +1,10 @@
+{
+  "query": "What color was the wall that Randall painted over?",
+  "response": [
+    "doc_18630.txt",
+    "doc_18629.txt",
+    "doc_18631.txt",
+    "doc_18635.txt",
+    "doc_18634.txt"
+  ]
+}

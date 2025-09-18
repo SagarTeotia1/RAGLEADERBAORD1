@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is the purpose of the ‘Blue Belt’ project, and how does it aim to reduce administrative burdens?",
+  "response": [
+    "doc_23625.txt",
+    "doc_8137.txt",
+    "doc_23626.txt",
+    "doc_23619.txt",
+    "doc_23648.txt"
+  ]
+}

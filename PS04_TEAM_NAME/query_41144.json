@@ -1,0 +1,10 @@
+{
+  "query": "When was the album “Fire from the Sky” released?",
+  "response": [
+    "doc_24093.txt",
+    "doc_24092.txt",
+    "doc_17720.txt",
+    "doc_17727.txt",
+    "doc_17730.txt"
+  ]
+}

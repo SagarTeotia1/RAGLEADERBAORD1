@@ -1,0 +1,10 @@
+{
+  "query": "According to eyewitness accounts, what was the approximate length of the “black hump” seen in Loch Ness?",
+  "response": [
+    "doc_373.txt",
+    "doc_370.txt",
+    "doc_375.txt",
+    "doc_383.txt",
+    "doc_377.txt"
+  ]
+}

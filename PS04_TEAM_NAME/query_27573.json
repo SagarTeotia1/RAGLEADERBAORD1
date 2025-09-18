@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the song featured in the film “Brokeback Mountain,” and who composed it?",
+  "response": [
+    "doc_244.txt",
+    "doc_18943.txt",
+    "doc_247.txt",
+    "doc_18938.txt",
+    "doc_9702.txt"
+  ]
+}

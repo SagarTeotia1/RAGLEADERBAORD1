@@ -1,0 +1,10 @@
+{
+  "query": "What film features the character “The Godfather”?",
+  "response": [
+    "doc_10929.txt",
+    "doc_10924.txt",
+    "doc_18483.txt",
+    "doc_21310.txt",
+    "doc_10930.txt"
+  ]
+}

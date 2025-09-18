@@ -1,0 +1,10 @@
+{
+  "query": "How many African Union soldiers have been deployed to Somalia so far?",
+  "response": [
+    "doc_21403.txt",
+    "doc_14403.txt",
+    "doc_14401.txt",
+    "doc_14402.txt",
+    "doc_17133.txt"
+  ]
+}

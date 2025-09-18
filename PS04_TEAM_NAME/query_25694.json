@@ -1,0 +1,10 @@
+{
+  "query": "What branch of the U.S. military originally operated LID: COF?",
+  "response": [
+    "doc_14898.txt",
+    "doc_6247.txt",
+    "doc_3419.txt",
+    "doc_13426.txt",
+    "doc_6249.txt"
+  ]
+}

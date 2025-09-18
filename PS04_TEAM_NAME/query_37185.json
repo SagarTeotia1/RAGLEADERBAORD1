@@ -1,0 +1,10 @@
+{
+  "query": "What materials were used in the creation of the “Mademoiselle Pogany” series?",
+  "response": [
+    "doc_21748.txt",
+    "doc_21751.txt",
+    "doc_21747.txt",
+    "doc_21750.txt",
+    "doc_21752.txt"
+  ]
+}

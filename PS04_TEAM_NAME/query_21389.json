@@ -1,0 +1,10 @@
+{
+  "query": "What bands are John Lennon and Ringo Starr associated with?",
+  "response": [
+    "doc_12826.txt",
+    "doc_5126.txt",
+    "doc_20902.txt",
+    "doc_5568.txt",
+    "doc_12827.txt"
+  ]
+}

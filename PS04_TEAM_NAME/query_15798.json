@@ -1,0 +1,10 @@
+{
+  "query": "What are the Commission’s past policies regarding the use of budget support funds?",
+  "response": [
+    "doc_9150.txt",
+    "doc_9151.txt",
+    "doc_22712.txt",
+    "doc_8890.txt",
+    "doc_14094.txt"
+  ]
+}

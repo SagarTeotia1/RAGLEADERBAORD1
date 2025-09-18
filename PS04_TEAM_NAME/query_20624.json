@@ -1,0 +1,10 @@
+{
+  "query": "What course did Ben Cohen take that led to his involvement in starting an ice cream business?",
+  "response": [
+    "doc_11891.txt",
+    "doc_11889.txt",
+    "doc_11890.txt",
+    "doc_11901.txt",
+    "doc_11892.txt"
+  ]
+}

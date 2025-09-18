@@ -1,0 +1,10 @@
+{
+  "query": "What specific restriction did the publisher impose on Andrew Vachss regarding his novel, *Batman: The Ultimate Evil*?",
+  "response": [
+    "doc_16144.txt",
+    "doc_21620.txt",
+    "doc_8405.txt",
+    "doc_21619.txt",
+    "doc_21621.txt"
+  ]
+}

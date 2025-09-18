@@ -1,0 +1,10 @@
+{
+  "query": "Who replaced Joe Oliver in the band?",
+  "response": [
+    "doc_2395.txt",
+    "doc_11129.txt",
+    "doc_2393.txt",
+    "doc_2406.txt",
+    "doc_15739.txt"
+  ]
+}

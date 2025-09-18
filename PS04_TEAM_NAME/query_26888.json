@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what is the historical significance of St. Augustine?",
+  "response": [
+    "doc_15626.txt",
+    "doc_15618.txt",
+    "doc_15617.txt",
+    "doc_15616.txt",
+    "doc_15623.txt"
+  ]
+}

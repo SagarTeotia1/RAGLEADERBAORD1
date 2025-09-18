@@ -1,0 +1,10 @@
+{
+  "query": "What letters are consistently omitted more often than others in Finnish names, according to the linked text?",
+  "response": [
+    "doc_9265.txt",
+    "doc_9262.txt",
+    "doc_9260.txt",
+    "doc_12381.txt",
+    "doc_12394.txt"
+  ]
+}

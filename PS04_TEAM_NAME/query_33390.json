@@ -1,0 +1,10 @@
+{
+  "query": "This word appears frequently in a file containing common English words.",
+  "response": [
+    "doc_16497.txt",
+    "doc_14031.txt",
+    "doc_12854.txt",
+    "doc_21603.txt",
+    "doc_12383.txt"
+  ]
+}

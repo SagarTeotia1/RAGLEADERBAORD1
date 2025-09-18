@@ -1,0 +1,10 @@
+{
+  "query": "Which goddess is described as the “divine mother” of ancient Egypt, according to one of the sources?",
+  "response": [
+    "doc_12551.txt",
+    "doc_12556.txt",
+    "doc_12560.txt",
+    "doc_12550.txt",
+    "doc_12552.txt"
+  ]
+}

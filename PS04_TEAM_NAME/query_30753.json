@@ -1,0 +1,10 @@
+{
+  "query": "At what age did a child receive an IEP following a traumatic brain injury?",
+  "response": [
+    "doc_17905.txt",
+    "doc_1666.txt",
+    "doc_20183.txt",
+    "doc_18926.txt",
+    "doc_20077.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was William C. Durant invested in General Motors?",
+  "response": [
+    "doc_17154.txt",
+    "doc_11544.txt",
+    "doc_15340.txt",
+    "doc_11534.txt",
+    "doc_19230.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Jerry Lee Lewis known for, according to one of the articles?",
+  "response": [
+    "doc_16336.txt",
+    "doc_16340.txt",
+    "doc_18949.txt",
+    "doc_18863.txt",
+    "doc_16337.txt"
+  ]
+}

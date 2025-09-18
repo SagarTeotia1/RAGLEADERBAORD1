@@ -1,0 +1,10 @@
+{
+  "query": "What action did the author personally frustrate involving a Turk in an embassy?",
+  "response": [
+    "doc_17466.txt",
+    "doc_15053.txt",
+    "doc_12231.txt",
+    "doc_15048.txt",
+    "doc_15050.txt"
+  ]
+}

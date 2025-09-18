@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the name of the restaurant adjacent to the Electric Diner?",
+  "response": [
+    "doc_22281.txt",
+    "doc_22429.txt",
+    "doc_12262.txt",
+    "doc_22586.txt",
+    "doc_5806.txt"
+  ]
+}

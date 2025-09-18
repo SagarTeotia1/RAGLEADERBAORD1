@@ -1,0 +1,10 @@
+{
+  "query": "What action did the Commission and Member States take in 2010 related to renewable energy?",
+  "response": [
+    "doc_1316.txt",
+    "doc_12677.txt",
+    "doc_9622.txt",
+    "doc_5614.txt",
+    "doc_12678.txt"
+  ]
+}

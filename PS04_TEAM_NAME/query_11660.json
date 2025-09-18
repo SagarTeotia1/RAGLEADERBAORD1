@@ -1,0 +1,10 @@
+{
+  "query": "What was the focus of the professor’s work highlighted in the Washington Post article?",
+  "response": [
+    "doc_11702.txt",
+    "doc_10732.txt",
+    "doc_13860.txt",
+    "doc_12458.txt",
+    "doc_11705.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What organization is associated with Kurtz?",
+  "response": [
+    "doc_21497.txt",
+    "doc_1439.txt",
+    "doc_1438.txt",
+    "doc_10044.txt",
+    "doc_21458.txt"
+  ]
+}

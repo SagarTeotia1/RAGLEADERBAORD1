@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Frosty made of?",
+  "response": [
+    "doc_702.txt",
+    "doc_700.txt",
+    "doc_11939.txt",
+    "doc_703.txt",
+    "doc_699.txt"
+  ]
+}

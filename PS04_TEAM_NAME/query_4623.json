@@ -1,0 +1,10 @@
+{
+  "query": "What is Syd’s full name and where was she born?",
+  "response": [
+    "doc_7757.txt",
+    "doc_7557.txt",
+    "doc_17186.txt",
+    "doc_15008.txt",
+    "doc_10833.txt"
+  ]
+}

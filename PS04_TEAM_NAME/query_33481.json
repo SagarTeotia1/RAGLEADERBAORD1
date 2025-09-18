@@ -1,0 +1,10 @@
+{
+  "query": "What company owned a number of small S&Ls, including one large one?",
+  "response": [
+    "doc_19517.txt",
+    "doc_19515.txt",
+    "doc_10529.txt",
+    "doc_19511.txt",
+    "doc_21861.txt"
+  ]
+}

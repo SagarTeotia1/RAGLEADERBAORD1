@@ -1,0 +1,10 @@
+{
+  "query": "Should Mrs. Andreasen have been recruited?",
+  "response": [
+    "doc_15499.txt",
+    "doc_15179.txt",
+    "doc_1766.txt",
+    "doc_11301.txt",
+    "doc_15227.txt"
+  ]
+}

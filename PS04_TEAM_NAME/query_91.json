@@ -1,0 +1,10 @@
+{
+  "query": "During which years did George Washington serve as President?",
+  "response": [
+    "doc_40.txt",
+    "doc_46.txt",
+    "doc_54.txt",
+    "doc_41.txt",
+    "doc_4021.txt"
+  ]
+}

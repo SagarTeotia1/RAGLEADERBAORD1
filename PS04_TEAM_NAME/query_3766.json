@@ -1,0 +1,10 @@
+{
+  "query": "What does the USGS publication describe about the properties of certain sandstone beds?",
+  "response": [
+    "doc_8620.txt",
+    "doc_13997.txt",
+    "doc_13982.txt",
+    "doc_13985.txt",
+    "doc_13981.txt"
+  ]
+}

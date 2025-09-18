@@ -1,0 +1,10 @@
+{
+  "query": "What Roman numeral did Churchill have at the head of a page?",
+  "response": [
+    "doc_14106.txt",
+    "doc_14115.txt",
+    "doc_14101.txt",
+    "doc_14109.txt",
+    "doc_14103.txt"
+  ]
+}

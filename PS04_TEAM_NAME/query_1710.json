@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the colony of Georgia established by royal charter?",
+  "response": [
+    "doc_971.txt",
+    "doc_968.txt",
+    "doc_969.txt",
+    "doc_970.txt",
+    "doc_973.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to Mr. Fischler, what is the Commission’s preferred approach to managing sea angling?",
+  "response": [
+    "doc_10572.txt",
+    "doc_12107.txt",
+    "doc_17406.txt",
+    "doc_14542.txt",
+    "doc_12106.txt"
+  ]
+}

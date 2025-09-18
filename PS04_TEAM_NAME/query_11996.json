@@ -1,0 +1,10 @@
+{
+  "query": "Besides Robert Preston, which other actor is mentioned as having starred in the original 1974 Broadway production of “Mack & Mabel”?",
+  "response": [
+    "doc_7025.txt",
+    "doc_7022.txt",
+    "doc_7027.txt",
+    "doc_7028.txt",
+    "doc_7023.txt"
+  ]
+}

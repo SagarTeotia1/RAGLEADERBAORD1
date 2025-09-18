@@ -1,0 +1,10 @@
+{
+  "query": "What might a Guam judge dislike about a contestant’s costume?",
+  "response": [
+    "doc_22476.txt",
+    "doc_21606.txt",
+    "doc_21598.txt",
+    "doc_21616.txt",
+    "doc_19946.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many copies of *Drawing on the Right Side of the Brain* have been sold?",
+  "response": [
+    "doc_7045.txt",
+    "doc_7042.txt",
+    "doc_7044.txt",
+    "doc_7046.txt",
+    "doc_7041.txt"
+  ]
+}

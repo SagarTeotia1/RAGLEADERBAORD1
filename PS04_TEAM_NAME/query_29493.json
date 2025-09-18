@@ -1,0 +1,10 @@
+{
+  "query": "How much was the prototype Atlantic Tank Truck sold for?",
+  "response": [
+    "doc_17157.txt",
+    "doc_17154.txt",
+    "doc_17156.txt",
+    "doc_17162.txt",
+    "doc_17150.txt"
+  ]
+}

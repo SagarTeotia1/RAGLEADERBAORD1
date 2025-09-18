@@ -1,0 +1,10 @@
+{
+  "query": "What Broadway show featured a Glasgow lad making his debut?",
+  "response": [
+    "doc_1966.txt",
+    "doc_17926.txt",
+    "doc_17098.txt",
+    "doc_22311.txt",
+    "doc_17095.txt"
+  ]
+}

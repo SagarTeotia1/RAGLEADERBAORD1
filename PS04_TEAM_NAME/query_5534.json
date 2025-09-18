@@ -1,0 +1,10 @@
+{
+  "query": "What award did Jane Campion receive at the 1993 Cannes Film Festival for her film *The Piano*?",
+  "response": [
+    "doc_3228.txt",
+    "doc_3226.txt",
+    "doc_3223.txt",
+    "doc_3227.txt",
+    "doc_3219.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which hotel is located at 1333 Old Bayshore Avenue?",
+  "response": [
+    "doc_17816.txt",
+    "doc_17806.txt",
+    "doc_17817.txt",
+    "doc_17819.txt",
+    "doc_568.txt"
+  ]
+}

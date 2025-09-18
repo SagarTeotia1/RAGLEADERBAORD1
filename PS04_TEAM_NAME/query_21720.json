@@ -1,0 +1,10 @@
+{
+  "query": "What was President Franklin D. Roosevelt doing in French Morocco during World War II?",
+  "response": [
+    "doc_12526.txt",
+    "doc_12519.txt",
+    "doc_12518.txt",
+    "doc_12525.txt",
+    "doc_12528.txt"
+  ]
+}

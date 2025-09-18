@@ -1,0 +1,10 @@
+{
+  "query": "Which rally event began on January 19th, 2017, marking the start of the 2017 FIA World Rally Championship?",
+  "response": [
+    "doc_8854.txt",
+    "doc_8855.txt",
+    "doc_8853.txt",
+    "doc_9406.txt",
+    "doc_6758.txt"
+  ]
+}

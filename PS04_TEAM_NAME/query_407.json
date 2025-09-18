@@ -1,0 +1,10 @@
+{
+  "query": "Who auditioned for roles in the film “The Lion, the Witch and the Wardrobe”?",
+  "response": [
+    "doc_219.txt",
+    "doc_22314.txt",
+    "doc_22323.txt",
+    "doc_22315.txt",
+    "doc_22311.txt"
+  ]
+}

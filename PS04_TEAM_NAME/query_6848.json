@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is Stephen King’s Riding the Bullet about?",
+  "response": [
+    "doc_3924.txt",
+    "doc_3925.txt",
+    "doc_3923.txt",
+    "doc_3929.txt",
+    "doc_3926.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What geographical feature does California share a border with to the north?",
+  "response": [
+    "doc_3153.txt",
+    "doc_18133.txt",
+    "doc_3145.txt",
+    "doc_16231.txt",
+    "doc_18142.txt"
+  ]
+}

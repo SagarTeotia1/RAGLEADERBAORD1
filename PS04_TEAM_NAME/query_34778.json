@@ -1,0 +1,10 @@
+{
+  "query": "Which city in Lombardy was the focus of Leonardo da Vinci’s ideal plan in the late 15th century?",
+  "response": [
+    "doc_20243.txt",
+    "doc_20245.txt",
+    "doc_20237.txt",
+    "doc_20253.txt",
+    "doc_20239.txt"
+  ]
+}

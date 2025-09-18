@@ -1,0 +1,10 @@
+{
+  "query": "What gift did France give to America, and where is it located?",
+  "response": [
+    "doc_21168.txt",
+    "doc_11198.txt",
+    "doc_22812.txt",
+    "doc_3546.txt",
+    "doc_23172.txt"
+  ]
+}

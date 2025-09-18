@@ -1,0 +1,10 @@
+{
+  "query": "In what country was Christiaan Barnard, the surgeon who performed the first human heart transplant, based?",
+  "response": [
+    "doc_11096.txt",
+    "doc_11085.txt",
+    "doc_11083.txt",
+    "doc_11087.txt",
+    "doc_11084.txt"
+  ]
+}

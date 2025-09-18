@@ -1,0 +1,10 @@
+{
+  "query": "What type of show was described as “the biggest and best rock 'n' roll show Osheaga…”?",
+  "response": [
+    "doc_24150.txt",
+    "doc_12024.txt",
+    "doc_24149.txt",
+    "doc_17728.txt",
+    "doc_12019.txt"
+  ]
+}

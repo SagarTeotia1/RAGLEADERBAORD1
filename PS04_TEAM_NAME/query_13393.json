@@ -1,0 +1,10 @@
+{
+  "query": "Considering the situation in Libya and the transition periods in several countries, what is the Commission concerned about regarding EU security?",
+  "response": [
+    "doc_15457.txt",
+    "doc_20519.txt",
+    "doc_19782.txt",
+    "doc_23110.txt",
+    "doc_7833.txt"
+  ]
+}

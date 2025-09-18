@@ -1,0 +1,10 @@
+{
+  "query": "Which television show listed included Beverly Hillbillies and The Lucy Show?",
+  "response": [
+    "doc_17181.txt",
+    "doc_17172.txt",
+    "doc_3742.txt",
+    "doc_17176.txt",
+    "doc_17178.txt"
+  ]
+}

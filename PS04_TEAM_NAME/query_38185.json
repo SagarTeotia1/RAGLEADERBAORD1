@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate date of birth for Esau and Jacob?",
+  "response": [
+    "doc_18618.txt",
+    "doc_22403.txt",
+    "doc_18613.txt",
+    "doc_18612.txt",
+    "doc_18617.txt"
+  ]
+}

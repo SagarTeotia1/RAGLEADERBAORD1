@@ -1,0 +1,10 @@
+{
+  "query": "Who wrote *On the History of Plants*?",
+  "response": [
+    "doc_13574.txt",
+    "doc_13581.txt",
+    "doc_13587.txt",
+    "doc_1459.txt",
+    "doc_20266.txt"
+  ]
+}

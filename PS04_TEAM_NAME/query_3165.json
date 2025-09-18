@@ -1,0 +1,10 @@
+{
+  "query": "What position did Congressman Dick Armey hold in the House of Representatives, according to one of the provided links?",
+  "response": [
+    "doc_1928.txt",
+    "doc_1933.txt",
+    "doc_1920.txt",
+    "doc_1930.txt",
+    "doc_1937.txt"
+  ]
+}

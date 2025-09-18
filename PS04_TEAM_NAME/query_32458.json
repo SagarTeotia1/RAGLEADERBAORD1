@@ -1,0 +1,10 @@
+{
+  "query": "What type of roles did Bob Steele primarily pursue during his Western movie career?",
+  "response": [
+    "doc_18937.txt",
+    "doc_18936.txt",
+    "doc_18944.txt",
+    "doc_18949.txt",
+    "doc_18934.txt"
+  ]
+}

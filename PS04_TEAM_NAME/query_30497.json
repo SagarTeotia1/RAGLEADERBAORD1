@@ -1,0 +1,10 @@
+{
+  "query": "Which year was the song “Firestarter” released by The Prodigy?",
+  "response": [
+    "doc_17719.txt",
+    "doc_17726.txt",
+    "doc_17722.txt",
+    "doc_17725.txt",
+    "doc_17718.txt"
+  ]
+}

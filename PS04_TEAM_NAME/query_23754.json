@@ -1,0 +1,10 @@
+{
+  "query": "What type of media is being based on the “Quantum Leap” TV series, according to the text?",
+  "response": [
+    "doc_6664.txt",
+    "doc_6663.txt",
+    "doc_15016.txt",
+    "doc_21374.txt",
+    "doc_2849.txt"
+  ]
+}

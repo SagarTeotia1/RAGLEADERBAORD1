@@ -1,0 +1,10 @@
+{
+  "query": "Where is the Pink Triangle Park located?",
+  "response": [
+    "doc_22586.txt",
+    "doc_9337.txt",
+    "doc_9328.txt",
+    "doc_6641.txt",
+    "doc_2500.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What two individuals are the show \"The Merchants of Bollywood\" named after?",
+  "response": [
+    "doc_17089.txt",
+    "doc_1716.txt",
+    "doc_1718.txt",
+    "doc_4008.txt",
+    "doc_1717.txt"
+  ]
+}

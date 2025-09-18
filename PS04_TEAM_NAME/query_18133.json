@@ -1,0 +1,10 @@
+{
+  "query": "Which counties are included in the area served by the Anthem Blue Cross & Blue Shield/Wellpoint insurance plan?",
+  "response": [
+    "doc_10504.txt",
+    "doc_10505.txt",
+    "doc_10503.txt",
+    "doc_10506.txt",
+    "doc_10502.txt"
+  ]
+}

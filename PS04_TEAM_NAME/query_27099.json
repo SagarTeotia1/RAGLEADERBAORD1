@@ -1,0 +1,10 @@
+{
+  "query": "What airport is mentioned in relation to King Abdulaziz?",
+  "response": [
+    "doc_15722.txt",
+    "doc_15729.txt",
+    "doc_15724.txt",
+    "doc_15731.txt",
+    "doc_15723.txt"
+  ]
+}

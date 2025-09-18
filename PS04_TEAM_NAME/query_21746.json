@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Franklin D. Roosevelt deliver his State of the Address?",
+  "response": [
+    "doc_19116.txt",
+    "doc_19119.txt",
+    "doc_12522.txt",
+    "doc_12518.txt",
+    "doc_12519.txt"
+  ]
+}

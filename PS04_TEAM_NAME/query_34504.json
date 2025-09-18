@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Bob Foster lose a title fight?",
+  "response": [
+    "doc_6795.txt",
+    "doc_7234.txt",
+    "doc_7237.txt",
+    "doc_7226.txt",
+    "doc_7230.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Edgar Allan Poe’s role in the development of literature related to cryptography?",
+  "response": [
+    "doc_14007.txt",
+    "doc_14006.txt",
+    "doc_14008.txt",
+    "doc_14010.txt",
+    "doc_14018.txt"
+  ]
+}

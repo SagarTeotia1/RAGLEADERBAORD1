@@ -1,0 +1,10 @@
+{
+  "query": "What specific criticisms regarding the EU's human rights record are highlighted in the draft report?",
+  "response": [
+    "doc_3090.txt",
+    "doc_16992.txt",
+    "doc_14902.txt",
+    "doc_3092.txt",
+    "doc_9171.txt"
+  ]
+}

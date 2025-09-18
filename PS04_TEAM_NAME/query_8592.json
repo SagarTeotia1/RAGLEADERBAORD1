@@ -1,0 +1,10 @@
+{
+  "query": "In what city and state was Turner born?",
+  "response": [
+    "doc_529.txt",
+    "doc_4972.txt",
+    "doc_978.txt",
+    "doc_19377.txt",
+    "doc_8213.txt"
+  ]
+}

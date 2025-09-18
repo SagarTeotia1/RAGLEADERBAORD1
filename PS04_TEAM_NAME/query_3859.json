@@ -1,0 +1,10 @@
+{
+  "query": "What is the maximum electricity production capacity of Nordjylland Power Station’s Unit 3?",
+  "response": [
+    "doc_21116.txt",
+    "doc_14334.txt",
+    "doc_22337.txt",
+    "doc_23211.txt",
+    "doc_22336.txt"
+  ]
+}

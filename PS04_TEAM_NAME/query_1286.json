@@ -1,0 +1,10 @@
+{
+  "query": "What was the relationship between the writers of *Rubble on the Flintstones*?",
+  "response": [
+    "doc_737.txt",
+    "doc_738.txt",
+    "doc_18940.txt",
+    "doc_12270.txt",
+    "doc_11418.txt"
+  ]
+}

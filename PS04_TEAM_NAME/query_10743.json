@@ -1,0 +1,10 @@
+{
+  "query": "Who did not pass on warnings about the proposed attack on Pearl Harbor?",
+  "response": [
+    "doc_6218.txt",
+    "doc_6220.txt",
+    "doc_6217.txt",
+    "doc_6215.txt",
+    "doc_6214.txt"
+  ]
+}

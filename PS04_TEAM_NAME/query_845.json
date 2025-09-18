@@ -1,0 +1,10 @@
+{
+  "query": "Which actor portrayed Philip Roth characters in “Goodbye” and ran for president in 1986?",
+  "response": [
+    "doc_19247.txt",
+    "doc_3564.txt",
+    "doc_19256.txt",
+    "doc_3569.txt",
+    "doc_3573.txt"
+  ]
+}

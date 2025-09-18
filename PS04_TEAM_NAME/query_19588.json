@@ -1,0 +1,10 @@
+{
+  "query": "What European legislation already provides some protection to consumers when hiring cars?",
+  "response": [
+    "doc_11328.txt",
+    "doc_17443.txt",
+    "doc_11329.txt",
+    "doc_24161.txt",
+    "doc_5625.txt"
+  ]
+}

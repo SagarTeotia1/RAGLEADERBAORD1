@@ -1,0 +1,10 @@
+{
+  "query": "What does Mrs. Elton remind Jane of, referencing a specific quote from *Emma*?",
+  "response": [
+    "doc_7976.txt",
+    "doc_645.txt",
+    "doc_644.txt",
+    "doc_7977.txt",
+    "doc_640.txt"
+  ]
+}

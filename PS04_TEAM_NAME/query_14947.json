@@ -1,0 +1,10 @@
+{
+  "query": "How many gold medals did Luigi Gnocchi win in a single edition of the Mediterranean Games?",
+  "response": [
+    "doc_15513.txt",
+    "doc_15517.txt",
+    "doc_15510.txt",
+    "doc_15521.txt",
+    "doc_15514.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what happened to many cities due to European actions?",
+  "response": [
+    "doc_23519.txt",
+    "doc_5586.txt",
+    "doc_23362.txt",
+    "doc_20211.txt",
+    "doc_8352.txt"
+  ]
+}

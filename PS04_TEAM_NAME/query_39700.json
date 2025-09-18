@@ -1,0 +1,10 @@
+{
+  "query": "For which American Revolutionary War battle was USS Bennington named?",
+  "response": [
+    "doc_10413.txt",
+    "doc_10420.txt",
+    "doc_4303.txt",
+    "doc_4307.txt",
+    "doc_4310.txt"
+  ]
+}

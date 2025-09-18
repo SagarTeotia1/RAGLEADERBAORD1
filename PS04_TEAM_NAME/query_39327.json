@@ -1,0 +1,10 @@
+{
+  "query": "Does the Council intend to protect the victim of this crime in any way?",
+  "response": [
+    "doc_23026.txt",
+    "doc_21009.txt",
+    "doc_21023.txt",
+    "doc_10306.txt",
+    "doc_21017.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What directives were referenced in Mr. McCreevy’s answer regarding public procurement?",
+  "response": [
+    "doc_5726.txt",
+    "doc_14815.txt",
+    "doc_19723.txt",
+    "doc_15684.txt",
+    "doc_4907.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many Sloops or Schooners did Sir Charles Hardy take over the following weeks?",
+  "response": [
+    "doc_17982.txt",
+    "doc_5988.txt",
+    "doc_12040.txt",
+    "doc_17983.txt",
+    "doc_9035.txt"
+  ]
+}

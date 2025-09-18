@@ -1,0 +1,10 @@
+{
+  "query": "What musical styles are associated with artists like Solomon Burke, Etta James, and Screamin' Jay Hawkins?",
+  "response": [
+    "doc_7858.txt",
+    "doc_7857.txt",
+    "doc_7852.txt",
+    "doc_7853.txt",
+    "doc_9464.txt"
+  ]
+}

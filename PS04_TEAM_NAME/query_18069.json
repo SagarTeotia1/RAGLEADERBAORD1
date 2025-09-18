@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the opera directed by Gian Carlo Menotti in Spoleto?",
+  "response": [
+    "doc_10459.txt",
+    "doc_10454.txt",
+    "doc_10462.txt",
+    "doc_10469.txt",
+    "doc_10455.txt"
+  ]
+}

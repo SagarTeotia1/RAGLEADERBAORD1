@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the song by classical composer Franz Schubert?",
+  "response": [
+    "doc_19618.txt",
+    "doc_19617.txt",
+    "doc_19613.txt",
+    "doc_19938.txt",
+    "doc_19615.txt"
+  ]
+}

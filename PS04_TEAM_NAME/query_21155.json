@@ -1,0 +1,10 @@
+{
+  "query": "What international organizations is the Commission supporting to improve ship recycling practices?",
+  "response": [
+    "doc_12226.txt",
+    "doc_12225.txt",
+    "doc_23628.txt",
+    "doc_9588.txt",
+    "doc_8143.txt"
+  ]
+}

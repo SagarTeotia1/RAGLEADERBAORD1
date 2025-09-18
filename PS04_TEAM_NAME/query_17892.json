@@ -1,0 +1,10 @@
+{
+  "query": "What role did Gordon initially play?",
+  "response": [
+    "doc_10352.txt",
+    "doc_10362.txt",
+    "doc_10351.txt",
+    "doc_10353.txt",
+    "doc_10349.txt"
+  ]
+}

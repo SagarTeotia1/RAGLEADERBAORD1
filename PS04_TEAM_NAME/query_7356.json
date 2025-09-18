@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Gorki leave Russia?",
+  "response": [
+    "doc_17969.txt",
+    "doc_9899.txt",
+    "doc_23267.txt",
+    "doc_23271.txt",
+    "doc_23353.txt"
+  ]
+}

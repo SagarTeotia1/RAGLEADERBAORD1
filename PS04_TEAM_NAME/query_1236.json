@@ -1,0 +1,10 @@
+{
+  "query": "What is Jack Frost traditionally associated with, according to the provided text?",
+  "response": [
+    "doc_699.txt",
+    "doc_700.txt",
+    "doc_698.txt",
+    "doc_702.txt",
+    "doc_703.txt"
+  ]
+}

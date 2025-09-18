@@ -1,0 +1,10 @@
+{
+  "query": "Who succeeded Bob Coble as Mayor of Columbia, South Carolina?",
+  "response": [
+    "doc_16627.txt",
+    "doc_24007.txt",
+    "doc_24008.txt",
+    "doc_5982.txt",
+    "doc_9603.txt"
+  ]
+}

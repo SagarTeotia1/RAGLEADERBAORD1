@@ -1,0 +1,10 @@
+{
+  "query": "What is the German longhaired pointer used for?",
+  "response": [
+    "doc_17014.txt",
+    "doc_21851.txt",
+    "doc_17015.txt",
+    "doc_17017.txt",
+    "doc_17013.txt"
+  ]
+}

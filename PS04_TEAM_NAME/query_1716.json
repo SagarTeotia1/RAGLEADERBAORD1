@@ -1,0 +1,10 @@
+{
+  "query": "What year did King George II meet with George III?",
+  "response": [
+    "doc_972.txt",
+    "doc_970.txt",
+    "doc_968.txt",
+    "doc_975.txt",
+    "doc_985.txt"
+  ]
+}

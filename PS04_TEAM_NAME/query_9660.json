@@ -1,0 +1,10 @@
+{
+  "query": "How many Member States had ratified the Convention by the end of 2010, according to the passage?",
+  "response": [
+    "doc_5583.txt",
+    "doc_10858.txt",
+    "doc_6070.txt",
+    "doc_23242.txt",
+    "doc_14902.txt"
+  ]
+}

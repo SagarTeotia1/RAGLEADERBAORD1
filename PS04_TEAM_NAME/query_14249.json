@@ -1,0 +1,10 @@
+{
+  "query": "Which Greek playwright’s tragedies were notably absent from Dufriche’s letters?",
+  "response": [
+    "doc_8268.txt",
+    "doc_8272.txt",
+    "doc_8267.txt",
+    "doc_8266.txt",
+    "doc_8271.txt"
+  ]
+}

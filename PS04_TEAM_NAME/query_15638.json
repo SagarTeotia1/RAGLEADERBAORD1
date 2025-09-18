@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was a key characteristic of Pollock’s painting process regarding the source of the paint?",
+  "response": [
+    "doc_9067.txt",
+    "doc_9062.txt",
+    "doc_9069.txt",
+    "doc_9061.txt",
+    "doc_9068.txt"
+  ]
+}

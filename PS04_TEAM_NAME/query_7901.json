@@ -1,0 +1,10 @@
+{
+  "query": "What caused the first and second Hourman to give up the costume?",
+  "response": [
+    "doc_4590.txt",
+    "doc_8458.txt",
+    "doc_21618.txt",
+    "doc_8455.txt",
+    "doc_22118.txt"
+  ]
+}

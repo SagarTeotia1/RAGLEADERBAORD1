@@ -1,0 +1,10 @@
+{
+  "query": "Which magazine named Q-Sign “one of the best unsigned bands in America”?",
+  "response": [
+    "doc_19200.txt",
+    "doc_685.txt",
+    "doc_19197.txt",
+    "doc_23606.txt",
+    "doc_7859.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How often was Newton re-elected as president of the Royal Society?",
+  "response": [
+    "doc_21068.txt",
+    "doc_21069.txt",
+    "doc_21063.txt",
+    "doc_21072.txt",
+    "doc_21062.txt"
+  ]
+}

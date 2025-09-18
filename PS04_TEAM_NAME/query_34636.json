@@ -1,0 +1,10 @@
+{
+  "query": "Who presented at the CULT 2011 event?",
+  "response": [
+    "doc_3110.txt",
+    "doc_3113.txt",
+    "doc_8987.txt",
+    "doc_15019.txt",
+    "doc_8985.txt"
+  ]
+}

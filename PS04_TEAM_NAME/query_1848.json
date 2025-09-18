@@ -1,0 +1,10 @@
+{
+  "query": "How many acres did the purchases in Illinois total?",
+  "response": [
+    "doc_14933.txt",
+    "doc_270.txt",
+    "doc_271.txt",
+    "doc_2990.txt",
+    "doc_5974.txt"
+  ]
+}

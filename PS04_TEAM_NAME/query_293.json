@@ -1,0 +1,10 @@
+{
+  "query": "What is the current status of the Italian Government’s challenge regarding Cesare Battisti’s extradition?",
+  "response": [
+    "doc_164.txt",
+    "doc_163.txt",
+    "doc_1898.txt",
+    "doc_16628.txt",
+    "doc_3074.txt"
+  ]
+}

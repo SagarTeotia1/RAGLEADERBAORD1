@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Council Decision 1999/436/EC adopted?",
+  "response": [
+    "doc_9874.txt",
+    "doc_14226.txt",
+    "doc_14624.txt",
+    "doc_24096.txt",
+    "doc_3243.txt"
+  ]
+}

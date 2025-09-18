@@ -1,0 +1,10 @@
+{
+  "query": "What was Mary L. Landrieu doing in the Capitol in 1996?",
+  "response": [
+    "doc_1921.txt",
+    "doc_1929.txt",
+    "doc_19330.txt",
+    "doc_19327.txt",
+    "doc_1920.txt"
+  ]
+}

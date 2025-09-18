@@ -1,0 +1,10 @@
+{
+  "query": "Who founded Canonical Ltd., the company behind the development of Ubuntu?",
+  "response": [
+    "doc_11535.txt",
+    "doc_11193.txt",
+    "doc_10606.txt",
+    "doc_11181.txt",
+    "doc_21266.txt"
+  ]
+}

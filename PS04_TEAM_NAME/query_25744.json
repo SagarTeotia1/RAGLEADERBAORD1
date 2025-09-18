@@ -1,0 +1,10 @@
+{
+  "query": "Does the Commission agree that vehicle length impacts road safety?",
+  "response": [
+    "doc_14949.txt",
+    "doc_14566.txt",
+    "doc_14948.txt",
+    "doc_22475.txt",
+    "doc_21791.txt"
+  ]
+}

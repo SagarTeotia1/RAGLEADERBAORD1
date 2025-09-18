@@ -1,0 +1,10 @@
+{
+  "query": "On what date did Mr. Barroso provide the referenced answer?",
+  "response": [
+    "doc_23870.txt",
+    "doc_24096.txt",
+    "doc_2635.txt",
+    "doc_19803.txt",
+    "doc_12899.txt"
+  ]
+}

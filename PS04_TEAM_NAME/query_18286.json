@@ -1,0 +1,10 @@
+{
+  "query": "Besides Roberto Duran, which other boxers are listed as being part of the boxing roster referenced?",
+  "response": [
+    "doc_10586.txt",
+    "doc_10580.txt",
+    "doc_10578.txt",
+    "doc_10581.txt",
+    "doc_10584.txt"
+  ]
+}

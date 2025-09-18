@@ -1,0 +1,10 @@
+{
+  "query": "What architectural style is 252 East 57th Street described as?",
+  "response": [
+    "doc_21996.txt",
+    "doc_10091.txt",
+    "doc_21992.txt",
+    "doc_563.txt",
+    "doc_10090.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which NFL players were selected in the first round of the 1965 draft?",
+  "response": [
+    "doc_5390.txt",
+    "doc_22636.txt",
+    "doc_22643.txt",
+    "doc_22634.txt",
+    "doc_22644.txt"
+  ]
+}

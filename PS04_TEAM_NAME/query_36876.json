@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of an Olive Drab musical project based on *The Big Sleep*?",
+  "response": [
+    "doc_21536.txt",
+    "doc_21532.txt",
+    "doc_21530.txt",
+    "doc_21533.txt",
+    "doc_21529.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which groups were represented by speakers such as Joseph Daul, Hannes Swoboda, and Guy Verhofstadt?",
+  "response": [
+    "doc_3917.txt",
+    "doc_20526.txt",
+    "doc_20518.txt",
+    "doc_20513.txt",
+    "doc_20514.txt"
+  ]
+}

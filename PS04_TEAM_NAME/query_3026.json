@@ -1,0 +1,10 @@
+{
+  "query": "What was unique about the shape of the table where the knights of the Round Table sat?",
+  "response": [
+    "doc_1833.txt",
+    "doc_1834.txt",
+    "doc_1840.txt",
+    "doc_1835.txt",
+    "doc_1846.txt"
+  ]
+}

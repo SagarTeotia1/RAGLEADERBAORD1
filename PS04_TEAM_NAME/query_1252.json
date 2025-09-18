@@ -1,0 +1,10 @@
+{
+  "query": "Which band did Mosley previously work as a session drummer for?",
+  "response": [
+    "doc_720.txt",
+    "doc_719.txt",
+    "doc_8025.txt",
+    "doc_2404.txt",
+    "doc_2407.txt"
+  ]
+}

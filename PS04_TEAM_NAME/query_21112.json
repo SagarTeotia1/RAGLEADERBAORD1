@@ -1,0 +1,10 @@
+{
+  "query": "What was the theme of the 25th annual DuPont-Salem County Science Fair?",
+  "response": [
+    "doc_16092.txt",
+    "doc_6233.txt",
+    "doc_3099.txt",
+    "doc_7406.txt",
+    "doc_5528.txt"
+  ]
+}

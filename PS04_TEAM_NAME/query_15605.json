@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the book detailing the rise of Jack Aubrey?",
+  "response": [
+    "doc_9031.txt",
+    "doc_9032.txt",
+    "doc_9033.txt",
+    "doc_9034.txt",
+    "doc_9030.txt"
+  ]
+}

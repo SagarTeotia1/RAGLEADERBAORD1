@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was John Hope Franklin’s role in President Clinton’s Initiative?",
+  "response": [
+    "doc_8981.txt",
+    "doc_2645.txt",
+    "doc_10676.txt",
+    "doc_22760.txt",
+    "doc_22758.txt"
+  ]
+}

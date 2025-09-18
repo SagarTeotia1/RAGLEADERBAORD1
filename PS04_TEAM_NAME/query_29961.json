@@ -1,0 +1,10 @@
+{
+  "query": "What aspects of vaccines are of interest to the Commission from a public health perspective?",
+  "response": [
+    "doc_17405.txt",
+    "doc_16280.txt",
+    "doc_17841.txt",
+    "doc_23024.txt",
+    "doc_24003.txt"
+  ]
+}

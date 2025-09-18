@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a book mentioned in relation to the “Rule of Three” trope?",
+  "response": [
+    "doc_14988.txt",
+    "doc_15553.txt",
+    "doc_15546.txt",
+    "doc_15558.txt",
+    "doc_15559.txt"
+  ]
+}

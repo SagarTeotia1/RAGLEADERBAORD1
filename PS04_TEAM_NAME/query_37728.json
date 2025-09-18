@@ -1,0 +1,10 @@
+{
+  "query": "When was much of *Superman II* filmed?",
+  "response": [
+    "doc_22118.txt",
+    "doc_21372.txt",
+    "doc_22117.txt",
+    "doc_500.txt",
+    "doc_21373.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What locations were associated with Brigadier General Francis A. Osborn?",
+  "response": [
+    "doc_20719.txt",
+    "doc_20720.txt",
+    "doc_16697.txt",
+    "doc_16693.txt",
+    "doc_6481.txt"
+  ]
+}

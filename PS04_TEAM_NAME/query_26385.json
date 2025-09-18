@@ -1,0 +1,10 @@
+{
+  "query": "If the Commission’s proposal for harmonized information requirements is adopted, which directive should service providers follow?",
+  "response": [
+    "doc_15350.txt",
+    "doc_14814.txt",
+    "doc_3015.txt",
+    "doc_21822.txt",
+    "doc_20824.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the size of the house where Vladislav Funtyakov and his family live?",
+  "response": [
+    "doc_7317.txt",
+    "doc_7318.txt",
+    "doc_7311.txt",
+    "doc_7309.txt",
+    "doc_7313.txt"
+  ]
+}

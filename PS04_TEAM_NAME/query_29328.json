@@ -1,0 +1,10 @@
+{
+  "query": "According to the BCG Perspectives article, what is a common pattern observed in industries facing disruption (e.g., Apple vs. Atari)?",
+  "response": [
+    "doc_18719.txt",
+    "doc_10606.txt",
+    "doc_11773.txt",
+    "doc_8411.txt",
+    "doc_10344.txt"
+  ]
+}

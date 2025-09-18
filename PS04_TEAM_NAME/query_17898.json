@@ -1,0 +1,10 @@
+{
+  "query": "What countries were involved in the military conflict known as the Peninsular War?",
+  "response": [
+    "doc_10366.txt",
+    "doc_10373.txt",
+    "doc_10367.txt",
+    "doc_10368.txt",
+    "doc_10371.txt"
+  ]
+}

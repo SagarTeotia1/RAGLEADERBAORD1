@@ -1,0 +1,10 @@
+{
+  "query": "What year was “Miles to Louisville” recorded by Grandpa Jones?",
+  "response": [
+    "doc_17796.txt",
+    "doc_17789.txt",
+    "doc_17788.txt",
+    "doc_17791.txt",
+    "doc_9464.txt"
+  ]
+}

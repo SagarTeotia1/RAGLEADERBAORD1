@@ -1,0 +1,10 @@
+{
+  "query": "What type of film is “New York, New York,” and who are the main actors?",
+  "response": [
+    "doc_21996.txt",
+    "doc_21991.txt",
+    "doc_8896.txt",
+    "doc_7546.txt",
+    "doc_7556.txt"
+  ]
+}

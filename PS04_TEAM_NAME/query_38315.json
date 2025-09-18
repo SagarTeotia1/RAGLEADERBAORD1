@@ -1,0 +1,10 @@
+{
+  "query": "When was Mary Queen of Scots married to the Earl of Bothwell?",
+  "response": [
+    "doc_22466.txt",
+    "doc_22471.txt",
+    "doc_22473.txt",
+    "doc_22467.txt",
+    "doc_22465.txt"
+  ]
+}

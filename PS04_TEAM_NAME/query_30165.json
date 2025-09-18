@@ -1,0 +1,10 @@
+{
+  "query": "Which heading experienced a reduction of -516 million, as noted by the EP delegation?",
+  "response": [
+    "doc_17549.txt",
+    "doc_17548.txt",
+    "doc_17550.txt",
+    "doc_17545.txt",
+    "doc_17559.txt"
+  ]
+}

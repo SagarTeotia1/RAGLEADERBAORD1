@@ -1,0 +1,10 @@
+{
+  "query": "How many years did John Wayne fight cancer?",
+  "response": [
+    "doc_23281.txt",
+    "doc_23282.txt",
+    "doc_23291.txt",
+    "doc_23288.txt",
+    "doc_23278.txt"
+  ]
+}

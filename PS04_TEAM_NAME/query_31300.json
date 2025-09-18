@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred in Brixton in April 1981, as described in one of the articles?",
+  "response": [
+    "doc_19606.txt",
+    "doc_12007.txt",
+    "doc_12015.txt",
+    "doc_12021.txt",
+    "doc_20680.txt"
+  ]
+}

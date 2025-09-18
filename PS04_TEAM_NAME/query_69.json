@@ -1,0 +1,10 @@
+{
+  "query": "Which city in China is located on the Tuo River?",
+  "response": [
+    "doc_39.txt",
+    "doc_38.txt",
+    "doc_2588.txt",
+    "doc_66.txt",
+    "doc_67.txt"
+  ]
+}

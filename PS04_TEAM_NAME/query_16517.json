@@ -1,0 +1,10 @@
+{
+  "query": "What kind of story is described as being “about Savannah and the characters that give pulse to that city”?",
+  "response": [
+    "doc_9601.txt",
+    "doc_9600.txt",
+    "doc_9598.txt",
+    "doc_9602.txt",
+    "doc_9599.txt"
+  ]
+}

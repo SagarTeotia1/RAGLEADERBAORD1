@@ -1,0 +1,10 @@
+{
+  "query": "What is the “zero vision” outlined in the resolution, and what is the passage’s assessment of current road safety policy compared to other EU policy areas?",
+  "response": [
+    "doc_21796.txt",
+    "doc_21791.txt",
+    "doc_21802.txt",
+    "doc_21798.txt",
+    "doc_6486.txt"
+  ]
+}

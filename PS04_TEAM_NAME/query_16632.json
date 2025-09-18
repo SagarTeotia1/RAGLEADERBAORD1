@@ -1,0 +1,10 @@
+{
+  "query": "In what publication was the manga “Reverse Edge: Ōkawabata Tanteisha” initially published?",
+  "response": [
+    "doc_9644.txt",
+    "doc_9645.txt",
+    "doc_599.txt",
+    "doc_7142.txt",
+    "doc_16933.txt"
+  ]
+}

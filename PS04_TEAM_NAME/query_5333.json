@@ -1,0 +1,10 @@
+{
+  "query": "What is Jeff Probst’s astrological sign?",
+  "response": [
+    "doc_3103.txt",
+    "doc_3122.txt",
+    "doc_3108.txt",
+    "doc_7832.txt",
+    "doc_6667.txt"
+  ]
+}

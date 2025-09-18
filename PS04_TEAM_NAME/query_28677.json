@@ -1,0 +1,10 @@
+{
+  "query": "What are some of the Ramones albums listed as having expanded and remastered versions available for download?",
+  "response": [
+    "doc_16702.txt",
+    "doc_16703.txt",
+    "doc_16701.txt",
+    "doc_16704.txt",
+    "doc_16700.txt"
+  ]
+}

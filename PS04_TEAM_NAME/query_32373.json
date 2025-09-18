@@ -1,0 +1,10 @@
+{
+  "query": "In what television shows did Larry Bishop appear?",
+  "response": [
+    "doc_10357.txt",
+    "doc_12928.txt",
+    "doc_3741.txt",
+    "doc_3738.txt",
+    "doc_5208.txt"
+  ]
+}

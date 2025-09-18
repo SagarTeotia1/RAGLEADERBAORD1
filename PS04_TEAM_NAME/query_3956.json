@@ -1,0 +1,10 @@
+{
+  "query": "Since 1999, how many northern states in Nigeria have implemented strict Islamic Sharia law?",
+  "response": [
+    "doc_2315.txt",
+    "doc_1825.txt",
+    "doc_7808.txt",
+    "doc_4665.txt",
+    "doc_1824.txt"
+  ]
+}

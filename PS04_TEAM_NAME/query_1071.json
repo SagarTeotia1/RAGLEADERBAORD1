@@ -1,0 +1,10 @@
+{
+  "query": "What type of film is “Spacehunter: Adventures in the Forbidden Zone”?",
+  "response": [
+    "doc_15304.txt",
+    "doc_15110.txt",
+    "doc_15312.txt",
+    "doc_8321.txt",
+    "doc_15308.txt"
+  ]
+}

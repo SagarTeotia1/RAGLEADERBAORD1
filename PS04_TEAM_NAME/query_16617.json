@@ -1,0 +1,10 @@
+{
+  "query": "What year was Roger Keyes killed in action?",
+  "response": [
+    "doc_6483.txt",
+    "doc_6481.txt",
+    "doc_9640.txt",
+    "doc_6482.txt",
+    "doc_17969.txt"
+  ]
+}

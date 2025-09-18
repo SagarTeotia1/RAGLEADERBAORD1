@@ -1,0 +1,10 @@
+{
+  "query": "What happened to the car from *Mad Max 2* and how was it used in subsequent films?",
+  "response": [
+    "doc_16102.txt",
+    "doc_16096.txt",
+    "doc_16093.txt",
+    "doc_16094.txt",
+    "doc_16095.txt"
+  ]
+}

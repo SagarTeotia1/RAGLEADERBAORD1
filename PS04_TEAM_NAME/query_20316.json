@@ -1,0 +1,10 @@
+{
+  "query": "The passage mentions a connection between French and English vocabulary. What specific area of terminology was influenced by French?",
+  "response": [
+    "doc_21924.txt",
+    "doc_23172.txt",
+    "doc_21920.txt",
+    "doc_5858.txt",
+    "doc_11721.txt"
+  ]
+}

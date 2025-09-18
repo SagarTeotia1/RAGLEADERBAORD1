@@ -1,0 +1,10 @@
+{
+  "query": "Where were Daniel Boone and his wife’s original graves located?",
+  "response": [
+    "doc_1744.txt",
+    "doc_1751.txt",
+    "doc_1746.txt",
+    "doc_1741.txt",
+    "doc_1745.txt"
+  ]
+}

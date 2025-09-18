@@ -1,0 +1,10 @@
+{
+  "query": "What method has the U.S. Senate established for receiving complaints regarding unfair trade practices?",
+  "response": [
+    "doc_10602.txt",
+    "doc_15036.txt",
+    "doc_9986.txt",
+    "doc_20842.txt",
+    "doc_10604.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what happened to the company formerly known as Giant?",
+  "response": [
+    "doc_0.txt",
+    "doc_1.txt",
+    "doc_274.txt",
+    "doc_3627.txt",
+    "doc_3674.txt"
+  ]
+}

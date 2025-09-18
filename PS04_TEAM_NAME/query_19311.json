@@ -1,0 +1,10 @@
+{
+  "query": "What type of engine did the Norton motorcycle utilize in 1908?",
+  "response": [
+    "doc_11193.txt",
+    "doc_11184.txt",
+    "doc_11186.txt",
+    "doc_11183.txt",
+    "doc_11182.txt"
+  ]
+}

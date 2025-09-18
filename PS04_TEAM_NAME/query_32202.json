@@ -1,0 +1,10 @@
+{
+  "query": "What year was Tamara Karsavina in “The Firebird”?",
+  "response": [
+    "doc_18765.txt",
+    "doc_18764.txt",
+    "doc_18772.txt",
+    "doc_18768.txt",
+    "doc_18766.txt"
+  ]
+}

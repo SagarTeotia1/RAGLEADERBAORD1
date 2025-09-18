@@ -1,0 +1,10 @@
+{
+  "query": "What were the marching-songs of Tyrtus accompanied by?",
+  "response": [
+    "doc_11998.txt",
+    "doc_8357.txt",
+    "doc_19620.txt",
+    "doc_5860.txt",
+    "doc_19619.txt"
+  ]
+}

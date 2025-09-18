@@ -1,0 +1,10 @@
+{
+  "query": "What words are listed under the category of “HAWAII”?",
+  "response": [
+    "doc_17438.txt",
+    "doc_17430.txt",
+    "doc_17440.txt",
+    "doc_17436.txt",
+    "doc_17429.txt"
+  ]
+}

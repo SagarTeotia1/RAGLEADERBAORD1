@@ -1,0 +1,10 @@
+{
+  "query": "What significant event occurred in November 1962 during the Cuban Missile Crisis?",
+  "response": [
+    "doc_11839.txt",
+    "doc_11840.txt",
+    "doc_22757.txt",
+    "doc_3336.txt",
+    "doc_3333.txt"
+  ]
+}

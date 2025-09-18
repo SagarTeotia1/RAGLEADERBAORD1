@@ -1,0 +1,10 @@
+{
+  "query": "Before Wood took the Point Mugu job, what position did he previously hold?",
+  "response": [
+    "doc_7800.txt",
+    "doc_7801.txt",
+    "doc_1337.txt",
+    "doc_6534.txt",
+    "doc_1331.txt"
+  ]
+}

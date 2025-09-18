@@ -1,0 +1,10 @@
+{
+  "query": "For how many years has Tibet been under Chinese rule?",
+  "response": [
+    "doc_2593.txt",
+    "doc_2582.txt",
+    "doc_2579.txt",
+    "doc_2595.txt",
+    "doc_22703.txt"
+  ]
+}

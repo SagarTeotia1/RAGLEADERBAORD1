@@ -1,0 +1,10 @@
+{
+  "query": "Approximately when did the German army begin its advance into Russia, contributing to the conflict?",
+  "response": [
+    "doc_10771.txt",
+    "doc_10775.txt",
+    "doc_10774.txt",
+    "doc_10772.txt",
+    "doc_10777.txt"
+  ]
+}

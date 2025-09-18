@@ -1,0 +1,10 @@
+{
+  "query": "What document was deliberately written into the Constitution according to one of the provided links?",
+  "response": [
+    "doc_4203.txt",
+    "doc_4214.txt",
+    "doc_4201.txt",
+    "doc_4206.txt",
+    "doc_19850.txt"
+  ]
+}

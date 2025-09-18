@@ -1,0 +1,10 @@
+{
+  "query": "Which countries maintain air defense early-warning and missile-tracking radars that extend over the North Pole?",
+  "response": [
+    "doc_3414.txt",
+    "doc_3409.txt",
+    "doc_3404.txt",
+    "doc_3419.txt",
+    "doc_3410.txt"
+  ]
+}

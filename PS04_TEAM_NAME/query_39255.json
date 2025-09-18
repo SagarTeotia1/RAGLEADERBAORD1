@@ -1,0 +1,10 @@
+{
+  "query": "What is the EU’s stance regarding freedom of religion and religious organization?",
+  "response": [
+    "doc_11888.txt",
+    "doc_19522.txt",
+    "doc_5182.txt",
+    "doc_7761.txt",
+    "doc_19038.txt"
+  ]
+}

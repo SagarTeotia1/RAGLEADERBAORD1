@@ -1,0 +1,10 @@
+{
+  "query": "Where was Thomas Wolfe born?",
+  "response": [
+    "doc_7311.txt",
+    "doc_14085.txt",
+    "doc_18975.txt",
+    "doc_1012.txt",
+    "doc_1013.txt"
+  ]
+}

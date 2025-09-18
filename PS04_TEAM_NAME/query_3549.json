@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred in 1961 that divided Berlin?",
+  "response": [
+    "doc_3333.txt",
+    "doc_3332.txt",
+    "doc_3334.txt",
+    "doc_876.txt",
+    "doc_3336.txt"
+  ]
+}

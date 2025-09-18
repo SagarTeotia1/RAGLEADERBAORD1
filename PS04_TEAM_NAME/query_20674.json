@@ -1,0 +1,10 @@
+{
+  "query": "What role did Alexis Ohanian have at Hipmunk?",
+  "response": [
+    "doc_14335.txt",
+    "doc_20441.txt",
+    "doc_20665.txt",
+    "doc_19311.txt",
+    "doc_2121.txt"
+  ]
+}

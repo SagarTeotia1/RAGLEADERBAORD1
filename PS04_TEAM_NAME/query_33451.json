@@ -1,0 +1,10 @@
+{
+  "query": "What measures did the European Parliament undertake to address the 2012 budget?",
+  "response": [
+    "doc_19503.txt",
+    "doc_19504.txt",
+    "doc_12033.txt",
+    "doc_23975.txt",
+    "doc_22157.txt"
+  ]
+}

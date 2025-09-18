@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of Pietro Mascagni’s opera that premiered in 1890, and what is it about?",
+  "response": [
+    "doc_322.txt",
+    "doc_333.txt",
+    "doc_323.txt",
+    "doc_327.txt",
+    "doc_330.txt"
+  ]
+}

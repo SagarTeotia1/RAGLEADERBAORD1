@@ -1,0 +1,10 @@
+{
+  "query": "Who was Mick Jagger’s former partner?",
+  "response": [
+    "doc_15709.txt",
+    "doc_737.txt",
+    "doc_15712.txt",
+    "doc_732.txt",
+    "doc_20587.txt"
+  ]
+}

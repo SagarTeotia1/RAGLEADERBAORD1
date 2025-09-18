@@ -1,0 +1,10 @@
+{
+  "query": "Where is Dresden located?",
+  "response": [
+    "doc_79.txt",
+    "doc_23824.txt",
+    "doc_78.txt",
+    "doc_6193.txt",
+    "doc_23825.txt"
+  ]
+}

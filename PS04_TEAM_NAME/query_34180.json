@@ -1,0 +1,10 @@
+{
+  "query": "What type of crime does Rudy Baylor investigate in “The Rainmaker”?",
+  "response": [
+    "doc_19881.txt",
+    "doc_19878.txt",
+    "doc_19882.txt",
+    "doc_19877.txt",
+    "doc_19884.txt"
+  ]
+}

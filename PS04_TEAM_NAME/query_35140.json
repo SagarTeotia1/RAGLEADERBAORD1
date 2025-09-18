@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, what activities were associated with Greek festivals and celebrations?",
+  "response": [
+    "doc_20488.txt",
+    "doc_20496.txt",
+    "doc_20497.txt",
+    "doc_20492.txt",
+    "doc_20494.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the peak position of The Breeders’ album “Last Splash” on the Billboard 200 chart?",
+  "response": [
+    "doc_20315.txt",
+    "doc_20314.txt",
+    "doc_19997.txt",
+    "doc_24147.txt",
+    "doc_6772.txt"
+  ]
+}

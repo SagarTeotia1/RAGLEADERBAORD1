@@ -1,0 +1,10 @@
+{
+  "query": "What argument did a Harvard professor make regarding Ted Cruz’s eligibility for the presidency?",
+  "response": [
+    "doc_21939.txt",
+    "doc_21937.txt",
+    "doc_21940.txt",
+    "doc_21938.txt",
+    "doc_18665.txt"
+  ]
+}

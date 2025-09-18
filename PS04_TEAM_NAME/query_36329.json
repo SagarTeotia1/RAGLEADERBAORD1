@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what aspects of Mexico's history are not adequately addressed in its official records?",
+  "response": [
+    "doc_21179.txt",
+    "doc_21184.txt",
+    "doc_21180.txt",
+    "doc_21187.txt",
+    "doc_21181.txt"
+  ]
+}

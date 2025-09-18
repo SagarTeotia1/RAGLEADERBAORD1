@@ -1,0 +1,10 @@
+{
+  "query": "What is the Ronnie Van Zant Memorial Park, and why was it created?",
+  "response": [
+    "doc_1978.txt",
+    "doc_2395.txt",
+    "doc_1977.txt",
+    "doc_2393.txt",
+    "doc_2397.txt"
+  ]
+}

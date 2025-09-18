@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary purpose of the NCAA Woman of the Year Award?",
+  "response": [
+    "doc_20201.txt",
+    "doc_24250.txt",
+    "doc_20192.txt",
+    "doc_20193.txt",
+    "doc_20191.txt"
+  ]
+}

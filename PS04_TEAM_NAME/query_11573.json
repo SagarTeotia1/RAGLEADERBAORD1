@@ -1,0 +1,10 @@
+{
+  "query": "What was Anne Klein’s original name?",
+  "response": [
+    "doc_6730.txt",
+    "doc_6729.txt",
+    "doc_6732.txt",
+    "doc_6742.txt",
+    "doc_6744.txt"
+  ]
+}

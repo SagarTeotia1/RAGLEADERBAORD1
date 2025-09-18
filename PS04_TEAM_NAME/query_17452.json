@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a key aspect of an artist’s work, as exemplified by the reference to Pablo Picasso?",
+  "response": [
+    "doc_10098.txt",
+    "doc_10108.txt",
+    "doc_10096.txt",
+    "doc_9064.txt",
+    "doc_10100.txt"
+  ]
+}

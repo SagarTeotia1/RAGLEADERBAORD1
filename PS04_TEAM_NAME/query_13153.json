@@ -1,0 +1,10 @@
+{
+  "query": "What is one reason cited for the fascination with a specific television show (\"The X-Files\")?",
+  "response": [
+    "doc_7701.txt",
+    "doc_4392.txt",
+    "doc_3726.txt",
+    "doc_7703.txt",
+    "doc_3723.txt"
+  ]
+}

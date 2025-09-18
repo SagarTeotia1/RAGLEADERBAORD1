@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Europeans first discover Easter Island?",
+  "response": [
+    "doc_2253.txt",
+    "doc_2244.txt",
+    "doc_2238.txt",
+    "doc_2239.txt",
+    "doc_2243.txt"
+  ]
+}

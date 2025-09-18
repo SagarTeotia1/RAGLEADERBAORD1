@@ -1,0 +1,10 @@
+{
+  "query": "What is Mr. Kurtz’s position within the Company’s operations?",
+  "response": [
+    "doc_21496.txt",
+    "doc_21497.txt",
+    "doc_692.txt",
+    "doc_3678.txt",
+    "doc_691.txt"
+  ]
+}

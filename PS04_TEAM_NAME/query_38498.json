@@ -1,0 +1,10 @@
+{
+  "query": "In what year did J.M. Coetzee win the Booker Prize for *Disgrace*?",
+  "response": [
+    "doc_22569.txt",
+    "doc_22570.txt",
+    "doc_22568.txt",
+    "doc_22574.txt",
+    "doc_22577.txt"
+  ]
+}

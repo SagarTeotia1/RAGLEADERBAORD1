@@ -1,0 +1,10 @@
+{
+  "query": "What is the reported cost per job associated with Obama’s economic stimulus?",
+  "response": [
+    "doc_22953.txt",
+    "doc_22954.txt",
+    "doc_22955.txt",
+    "doc_22952.txt",
+    "doc_23086.txt"
+  ]
+}

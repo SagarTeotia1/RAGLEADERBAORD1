@@ -1,0 +1,10 @@
+{
+  "query": "What movie depicts the events surrounding the raising of the flag on Iwo Jima?",
+  "response": [
+    "doc_1577.txt",
+    "doc_1570.txt",
+    "doc_1580.txt",
+    "doc_1576.txt",
+    "doc_1578.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what television series did Bill Murray first gain exposure?",
+  "response": [
+    "doc_10018.txt",
+    "doc_10015.txt",
+    "doc_10013.txt",
+    "doc_10012.txt",
+    "doc_10029.txt"
+  ]
+}

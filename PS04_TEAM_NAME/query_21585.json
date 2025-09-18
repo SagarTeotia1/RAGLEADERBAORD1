@@ -1,0 +1,10 @@
+{
+  "query": "Who owned the Islanders hockey team in 1981, according to one of the linked articles?",
+  "response": [
+    "doc_12435.txt",
+    "doc_12432.txt",
+    "doc_12440.txt",
+    "doc_11349.txt",
+    "doc_11352.txt"
+  ]
+}

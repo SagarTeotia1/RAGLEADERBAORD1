@@ -1,0 +1,10 @@
+{
+  "query": "What was the first book Jane Austen to be published?",
+  "response": [
+    "doc_2320.txt",
+    "doc_2332.txt",
+    "doc_2327.txt",
+    "doc_2333.txt",
+    "doc_2321.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary subject of Barbara Kopple’s film, “Wild Man Blues”?",
+  "response": [
+    "doc_8713.txt",
+    "doc_8714.txt",
+    "doc_8712.txt",
+    "doc_8715.txt",
+    "doc_8709.txt"
+  ]
+}

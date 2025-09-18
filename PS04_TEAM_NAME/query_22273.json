@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the document related to Constitution Day?",
+  "response": [
+    "doc_19853.txt",
+    "doc_19854.txt",
+    "doc_19852.txt",
+    "doc_19844.txt",
+    "doc_19850.txt"
+  ]
+}

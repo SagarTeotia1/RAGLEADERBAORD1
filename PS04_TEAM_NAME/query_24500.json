@@ -1,0 +1,10 @@
+{
+  "query": "According to the Lisbon Treaty, what is the primary legislative procedure for fisheries?",
+  "response": [
+    "doc_14222.txt",
+    "doc_20398.txt",
+    "doc_9271.txt",
+    "doc_13310.txt",
+    "doc_12115.txt"
+  ]
+}

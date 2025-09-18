@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of the KIDS COUNT Data Book on Louisiana’s children?",
+  "response": [
+    "doc_3500.txt",
+    "doc_10710.txt",
+    "doc_3664.txt",
+    "doc_6842.txt",
+    "doc_3512.txt"
+  ]
+}

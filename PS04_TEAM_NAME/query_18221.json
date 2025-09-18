@@ -1,0 +1,10 @@
+{
+  "query": "Who managed Cincinnati and Detroit to World Series wins?",
+  "response": [
+    "doc_12440.txt",
+    "doc_12445.txt",
+    "doc_12438.txt",
+    "doc_12437.txt",
+    "doc_22500.txt"
+  ]
+}

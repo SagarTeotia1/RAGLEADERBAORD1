@@ -1,0 +1,10 @@
+{
+  "query": "The Breitbart article describes Oakland occupiers as being characterized by what type of behavior?",
+  "response": [
+    "doc_18248.txt",
+    "doc_24131.txt",
+    "doc_23186.txt",
+    "doc_18247.txt",
+    "doc_18262.txt"
+  ]
+}

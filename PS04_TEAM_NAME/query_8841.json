@@ -1,0 +1,10 @@
+{
+  "query": "What types of violations are mentioned as occurring in China and Latin America?",
+  "response": [
+    "doc_18124.txt",
+    "doc_18123.txt",
+    "doc_9172.txt",
+    "doc_15087.txt",
+    "doc_10977.txt"
+  ]
+}

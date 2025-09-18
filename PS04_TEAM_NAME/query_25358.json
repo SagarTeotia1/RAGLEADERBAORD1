@@ -1,0 +1,10 @@
+{
+  "query": "What types of historical documents are specifically mentioned as examples of records from the past (e.g., “Annual Register,” “Domesday Book”)?",
+  "response": [
+    "doc_14698.txt",
+    "doc_14699.txt",
+    "doc_14707.txt",
+    "doc_14700.txt",
+    "doc_14705.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the initial amount of the first loan obtained by the Russian government?",
+  "response": [
+    "doc_23008.txt",
+    "doc_23268.txt",
+    "doc_23267.txt",
+    "doc_23271.txt",
+    "doc_23269.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was ESPN NBA 2K5 released in North America?",
+  "response": [
+    "doc_10291.txt",
+    "doc_10292.txt",
+    "doc_6720.txt",
+    "doc_10511.txt",
+    "doc_8056.txt"
+  ]
+}

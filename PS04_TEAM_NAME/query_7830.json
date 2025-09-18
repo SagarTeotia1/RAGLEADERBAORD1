@@ -1,0 +1,10 @@
+{
+  "query": "Which Spanish museum features “The Garden of Earthly Delights” by Hieronymus Bosch?",
+  "response": [
+    "doc_4560.txt",
+    "doc_4558.txt",
+    "doc_4563.txt",
+    "doc_4564.txt",
+    "doc_4568.txt"
+  ]
+}

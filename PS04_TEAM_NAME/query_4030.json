@@ -1,0 +1,10 @@
+{
+  "query": "What teams were mentioned in the same sentence as the San Francisco Giants?",
+  "response": [
+    "doc_2357.txt",
+    "doc_2355.txt",
+    "doc_2363.txt",
+    "doc_2353.txt",
+    "doc_2367.txt"
+  ]
+}

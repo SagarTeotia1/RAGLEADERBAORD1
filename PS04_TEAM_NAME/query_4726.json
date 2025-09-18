@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate weight of an African elephant?",
+  "response": [
+    "doc_10159.txt",
+    "doc_10160.txt",
+    "doc_2343.txt",
+    "doc_10158.txt",
+    "doc_10157.txt"
+  ]
+}

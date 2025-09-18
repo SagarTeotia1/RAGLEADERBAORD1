@@ -1,0 +1,10 @@
+{
+  "query": "What is the current economic growth rate in Europe, and why is it considered insufficient?",
+  "response": [
+    "doc_16484.txt",
+    "doc_10081.txt",
+    "doc_16314.txt",
+    "doc_22794.txt",
+    "doc_22795.txt"
+  ]
+}

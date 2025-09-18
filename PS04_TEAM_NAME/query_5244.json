@@ -1,0 +1,10 @@
+{
+  "query": "Which actor voiced Anton Ego in *Ratatouille*?",
+  "response": [
+    "doc_1968.txt",
+    "doc_20160.txt",
+    "doc_9274.txt",
+    "doc_18103.txt",
+    "doc_10357.txt"
+  ]
+}

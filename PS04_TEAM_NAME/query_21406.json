@@ -1,0 +1,10 @@
+{
+  "query": "Which Japanese film magazine ranked “Osaka Elegy” and “Sisters of the Gion” among the top three films of 1936?",
+  "response": [
+    "doc_7134.txt",
+    "doc_12347.txt",
+    "doc_7130.txt",
+    "doc_7137.txt",
+    "doc_7144.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, when was *World So Wide* published?",
+  "response": [
+    "doc_14267.txt",
+    "doc_15829.txt",
+    "doc_14265.txt",
+    "doc_14264.txt",
+    "doc_14266.txt"
+  ]
+}

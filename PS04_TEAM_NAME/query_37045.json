@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what does the curly brace symbol denote in the Oz programming language?",
+  "response": [
+    "doc_21672.txt",
+    "doc_21667.txt",
+    "doc_21668.txt",
+    "doc_21669.txt",
+    "doc_12383.txt"
+  ]
+}

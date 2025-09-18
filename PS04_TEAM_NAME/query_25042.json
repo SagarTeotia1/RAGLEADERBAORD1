@@ -1,0 +1,10 @@
+{
+  "query": "At what age did Claudio Abbado make his debut as a conductor?",
+  "response": [
+    "doc_10464.txt",
+    "doc_15242.txt",
+    "doc_10471.txt",
+    "doc_10469.txt",
+    "doc_10465.txt"
+  ]
+}

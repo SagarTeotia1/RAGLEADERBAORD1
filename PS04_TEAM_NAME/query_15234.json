@@ -1,0 +1,10 @@
+{
+  "query": "In which country does the Patagonian region of South America primarily lie?",
+  "response": [
+    "doc_8839.txt",
+    "doc_8841.txt",
+    "doc_8842.txt",
+    "doc_8844.txt",
+    "doc_8838.txt"
+  ]
+}

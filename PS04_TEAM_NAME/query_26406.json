@@ -1,0 +1,10 @@
+{
+  "query": "What does the word “powwaw” mean, according to the Dictionary.com article?",
+  "response": [
+    "doc_15367.txt",
+    "doc_15363.txt",
+    "doc_15352.txt",
+    "doc_15368.txt",
+    "doc_15356.txt"
+  ]
+}

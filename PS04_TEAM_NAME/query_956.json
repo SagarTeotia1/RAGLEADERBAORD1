@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate area of Central America in square kilometers?",
+  "response": [
+    "doc_536.txt",
+    "doc_534.txt",
+    "doc_537.txt",
+    "doc_535.txt",
+    "doc_543.txt"
+  ]
+}

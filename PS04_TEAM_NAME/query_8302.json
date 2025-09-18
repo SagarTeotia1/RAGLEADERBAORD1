@@ -1,0 +1,10 @@
+{
+  "query": "What was the Chiricahua Apache tribe’s territory, as described in one of the linked documents?",
+  "response": [
+    "doc_20371.txt",
+    "doc_23889.txt",
+    "doc_9332.txt",
+    "doc_9325.txt",
+    "doc_4794.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where is the headquarters of the Salvation Army World Service Office located?",
+  "response": [
+    "doc_4762.txt",
+    "doc_4756.txt",
+    "doc_4759.txt",
+    "doc_4758.txt",
+    "doc_4757.txt"
+  ]
+}

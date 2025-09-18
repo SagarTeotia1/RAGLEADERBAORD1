@@ -1,0 +1,10 @@
+{
+  "query": "Are there any entries with the same IPR number listed multiple times?",
+  "response": [
+    "doc_6555.txt",
+    "doc_14298.txt",
+    "doc_5655.txt",
+    "doc_4858.txt",
+    "doc_5654.txt"
+  ]
+}

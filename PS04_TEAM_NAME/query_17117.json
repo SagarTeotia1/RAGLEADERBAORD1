@@ -1,0 +1,10 @@
+{
+  "query": "What significant event occurred in 1961 involving Rudolf Nureyev?",
+  "response": [
+    "doc_9899.txt",
+    "doc_9903.txt",
+    "doc_9900.txt",
+    "doc_9901.txt",
+    "doc_9898.txt"
+  ]
+}

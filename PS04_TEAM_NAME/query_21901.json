@@ -1,0 +1,10 @@
+{
+  "query": "According to OCHA, how many attacks against humanitarian workers occurred in 2009?",
+  "response": [
+    "doc_17636.txt",
+    "doc_12630.txt",
+    "doc_12631.txt",
+    "doc_1825.txt",
+    "doc_5896.txt"
+  ]
+}

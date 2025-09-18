@@ -1,0 +1,10 @@
+{
+  "query": "When did the ceasefire agreement between the Ugandan government and the LRA expire?",
+  "response": [
+    "doc_10801.txt",
+    "doc_8116.txt",
+    "doc_8115.txt",
+    "doc_12631.txt",
+    "doc_12630.txt"
+  ]
+}

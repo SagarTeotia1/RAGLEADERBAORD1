@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Porter receive the Queen’s Award for technological achievement?",
+  "response": [
+    "doc_9633.txt",
+    "doc_6238.txt",
+    "doc_6232.txt",
+    "doc_6229.txt",
+    "doc_6227.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of text was popularized by Aldus, resembling the twentieth-century octavo size?",
+  "response": [
+    "doc_8260.txt",
+    "doc_20267.txt",
+    "doc_10784.txt",
+    "doc_7907.txt",
+    "doc_14712.txt"
+  ]
+}

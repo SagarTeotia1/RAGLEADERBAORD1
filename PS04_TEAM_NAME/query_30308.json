@@ -1,0 +1,10 @@
+{
+  "query": "What was the Parliament's decision regarding the proposed Erasmus student mobility grants?",
+  "response": [
+    "doc_17622.txt",
+    "doc_17489.txt",
+    "doc_17625.txt",
+    "doc_5642.txt",
+    "doc_17621.txt"
+  ]
+}

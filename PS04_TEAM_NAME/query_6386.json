@@ -1,0 +1,10 @@
+{
+  "query": "Who directed the first episode of “Gravity Falls”?",
+  "response": [
+    "doc_3723.txt",
+    "doc_22838.txt",
+    "doc_22835.txt",
+    "doc_12270.txt",
+    "doc_20441.txt"
+  ]
+}

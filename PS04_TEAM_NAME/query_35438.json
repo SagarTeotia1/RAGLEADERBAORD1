@@ -1,0 +1,10 @@
+{
+  "query": "How many people died as a result of the toxic waste dumping in Abidjan?",
+  "response": [
+    "doc_20648.txt",
+    "doc_20154.txt",
+    "doc_2026.txt",
+    "doc_15998.txt",
+    "doc_6131.txt"
+  ]
+}

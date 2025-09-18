@@ -1,0 +1,10 @@
+{
+  "query": "Who narrated the 2001 Dutch television documentary film about Anne Frank?",
+  "response": [
+    "doc_20927.txt",
+    "doc_6744.txt",
+    "doc_22906.txt",
+    "doc_20929.txt",
+    "doc_15021.txt"
+  ]
+}

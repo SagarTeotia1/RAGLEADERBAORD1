@@ -1,0 +1,10 @@
+{
+  "query": "What is Newton’s Apple, and what does it broadcast on?",
+  "response": [
+    "doc_12928.txt",
+    "doc_14336.txt",
+    "doc_2121.txt",
+    "doc_10544.txt",
+    "doc_2111.txt"
+  ]
+}

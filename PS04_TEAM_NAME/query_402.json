@@ -1,0 +1,10 @@
+{
+  "query": "What film starred Samuel L Jackson?",
+  "response": [
+    "doc_7546.txt",
+    "doc_11148.txt",
+    "doc_7655.txt",
+    "doc_21447.txt",
+    "doc_7564.txt"
+  ]
+}

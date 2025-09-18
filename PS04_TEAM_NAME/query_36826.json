@@ -1,0 +1,10 @@
+{
+  "query": "What types of subjects did English paintings of the century depict?",
+  "response": [
+    "doc_20415.txt",
+    "doc_20408.txt",
+    "doc_20409.txt",
+    "doc_15837.txt",
+    "doc_21505.txt"
+  ]
+}

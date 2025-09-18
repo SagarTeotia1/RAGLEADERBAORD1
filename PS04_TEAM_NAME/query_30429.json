@@ -1,0 +1,10 @@
+{
+  "query": "Where did the events of *Il Postino* primarily take place?",
+  "response": [
+    "doc_17701.txt",
+    "doc_17709.txt",
+    "doc_17706.txt",
+    "doc_17704.txt",
+    "doc_17699.txt"
+  ]
+}

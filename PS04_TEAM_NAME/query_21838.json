@@ -1,0 +1,10 @@
+{
+  "query": "Besides Stevie Wonder, which other artist covered “Superstition,” and what was the reason for the initial intended recipient of the song?",
+  "response": [
+    "doc_12578.txt",
+    "doc_12570.txt",
+    "doc_12577.txt",
+    "doc_12572.txt",
+    "doc_12571.txt"
+  ]
+}

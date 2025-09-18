@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, how many pairs of clean animals were Noah instructed to take onto the ark?",
+  "response": [
+    "doc_7437.txt",
+    "doc_7441.txt",
+    "doc_7436.txt",
+    "doc_7447.txt",
+    "doc_7438.txt"
+  ]
+}

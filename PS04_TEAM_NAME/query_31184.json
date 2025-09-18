@@ -1,0 +1,10 @@
+{
+  "query": "What kind of events were predicted for Bermuda?",
+  "response": [
+    "doc_7570.txt",
+    "doc_15800.txt",
+    "doc_7277.txt",
+    "doc_15799.txt",
+    "doc_19079.txt"
+  ]
+}

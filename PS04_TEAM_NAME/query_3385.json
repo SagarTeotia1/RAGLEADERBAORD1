@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the 2009 Oklahoma State Cowboys football team’s Cotton Bowl Classic?",
+  "response": [
+    "doc_2012.txt",
+    "doc_11116.txt",
+    "doc_2011.txt",
+    "doc_11115.txt",
+    "doc_14819.txt"
+  ]
+}

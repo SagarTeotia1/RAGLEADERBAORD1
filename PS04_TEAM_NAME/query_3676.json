@@ -1,0 +1,10 @@
+{
+  "query": "What types of items does the Bruno Gmnder team promote (e.g., toys, leather events)?",
+  "response": [
+    "doc_2167.txt",
+    "doc_2166.txt",
+    "doc_21148.txt",
+    "doc_21149.txt",
+    "doc_11776.txt"
+  ]
+}

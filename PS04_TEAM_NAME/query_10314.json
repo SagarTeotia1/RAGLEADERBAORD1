@@ -1,0 +1,10 @@
+{
+  "query": "How many terms is Bernie Sanders currently serving in the U.S. Senate?",
+  "response": [
+    "doc_5978.txt",
+    "doc_16623.txt",
+    "doc_19315.txt",
+    "doc_2476.txt",
+    "doc_2475.txt"
+  ]
+}

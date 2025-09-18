@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is being attempted in Mumbai related to education?",
+  "response": [
+    "doc_11411.txt",
+    "doc_11401.txt",
+    "doc_11405.txt",
+    "doc_11412.txt",
+    "doc_22098.txt"
+  ]
+}

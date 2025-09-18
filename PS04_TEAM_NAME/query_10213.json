@@ -1,0 +1,10 @@
+{
+  "query": "What was the first U.S. Mint coin to honor a specific event, and who was featured on that coin?",
+  "response": [
+    "doc_5921.txt",
+    "doc_5912.txt",
+    "doc_5916.txt",
+    "doc_5922.txt",
+    "doc_5914.txt"
+  ]
+}

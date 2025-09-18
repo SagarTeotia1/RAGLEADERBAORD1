@@ -1,0 +1,10 @@
+{
+  "query": "What event was reconfirmed at Cannes in 1957?",
+  "response": [
+    "doc_3224.txt",
+    "doc_3225.txt",
+    "doc_16984.txt",
+    "doc_16989.txt",
+    "doc_3219.txt"
+  ]
+}

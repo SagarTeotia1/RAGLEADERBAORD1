@@ -1,0 +1,10 @@
+{
+  "query": "According to some accounts, what reward did Jesus offer Veronica for her actions?",
+  "response": [
+    "doc_9314.txt",
+    "doc_9303.txt",
+    "doc_9307.txt",
+    "doc_9312.txt",
+    "doc_9313.txt"
+  ]
+}

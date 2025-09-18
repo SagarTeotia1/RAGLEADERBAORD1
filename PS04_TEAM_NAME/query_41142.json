@@ -1,0 +1,10 @@
+{
+  "query": "What awards did Beyoncé’s “Crazy in Love” music video win in 2003?",
+  "response": [
+    "doc_7536.txt",
+    "doc_20928.txt",
+    "doc_20197.txt",
+    "doc_18219.txt",
+    "doc_5441.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What kind of news is shared at Smith?",
+  "response": [
+    "doc_11706.txt",
+    "doc_11707.txt",
+    "doc_23494.txt",
+    "doc_19192.txt",
+    "doc_11705.txt"
+  ]
+}

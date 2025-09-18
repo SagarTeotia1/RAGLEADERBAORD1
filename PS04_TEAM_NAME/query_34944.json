@@ -1,0 +1,10 @@
+{
+  "query": "What happened to the Jewish religious buildings in Vilnius, Lithuania?",
+  "response": [
+    "doc_20393.txt",
+    "doc_11989.txt",
+    "doc_3939.txt",
+    "doc_3942.txt",
+    "doc_11992.txt"
+  ]
+}

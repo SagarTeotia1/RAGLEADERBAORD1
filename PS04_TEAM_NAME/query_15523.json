@@ -1,0 +1,10 @@
+{
+  "query": "What was a key interest detailed in prison records from the early 1960s regarding Charles Manson?",
+  "response": [
+    "doc_9012.txt",
+    "doc_9011.txt",
+    "doc_9007.txt",
+    "doc_9003.txt",
+    "doc_9010.txt"
+  ]
+}

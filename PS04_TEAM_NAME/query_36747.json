@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what Office applications are supported by the Office File Converter (OFC)?",
+  "response": [
+    "doc_21472.txt",
+    "doc_21471.txt",
+    "doc_21473.txt",
+    "doc_21475.txt",
+    "doc_21469.txt"
+  ]
+}

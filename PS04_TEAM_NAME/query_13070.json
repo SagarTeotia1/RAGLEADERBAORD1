@@ -1,0 +1,10 @@
+{
+  "query": "When did “Pawn Stars” premiere, and on what channel?",
+  "response": [
+    "doc_7639.txt",
+    "doc_7637.txt",
+    "doc_7638.txt",
+    "doc_4027.txt",
+    "doc_5205.txt"
+  ]
+}

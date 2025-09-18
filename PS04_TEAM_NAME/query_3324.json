@@ -1,0 +1,10 @@
+{
+  "query": "What does the European Parliament request regarding the progress of the negotiations following the Sharm el-Sheikh agreements?",
+  "response": [
+    "doc_1987.txt",
+    "doc_15468.txt",
+    "doc_2484.txt",
+    "doc_1988.txt",
+    "doc_2492.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What cruise line currently offers seven-night Eastern or Western Caribbean cruises?",
+  "response": [
+    "doc_4425.txt",
+    "doc_4414.txt",
+    "doc_16912.txt",
+    "doc_4421.txt",
+    "doc_16905.txt"
+  ]
+}

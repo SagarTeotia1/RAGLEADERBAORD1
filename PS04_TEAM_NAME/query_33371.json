@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked documents, what is a key ingredient for a classic US Thanksgiving dinner?",
+  "response": [
+    "doc_19441.txt",
+    "doc_19436.txt",
+    "doc_19444.txt",
+    "doc_19440.txt",
+    "doc_17322.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was King Philip assassinated?",
+  "response": [
+    "doc_5196.txt",
+    "doc_11212.txt",
+    "doc_5198.txt",
+    "doc_5192.txt",
+    "doc_10420.txt"
+  ]
+}

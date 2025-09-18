@@ -1,0 +1,10 @@
+{
+  "query": "In what region of Oklahoma did people live during the Dust Bowl?",
+  "response": [
+    "doc_21984.txt",
+    "doc_21990.txt",
+    "doc_21981.txt",
+    "doc_21982.txt",
+    "doc_21985.txt"
+  ]
+}

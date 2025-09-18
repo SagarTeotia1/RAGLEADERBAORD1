@@ -1,0 +1,10 @@
+{
+  "query": "What is Thebes referred to as in the provided text?",
+  "response": [
+    "doc_5425.txt",
+    "doc_5423.txt",
+    "doc_5424.txt",
+    "doc_5415.txt",
+    "doc_5416.txt"
+  ]
+}

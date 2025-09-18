@@ -1,0 +1,10 @@
+{
+  "query": "How many European citizens are thought to be affected by brain diseases?",
+  "response": [
+    "doc_2262.txt",
+    "doc_16229.txt",
+    "doc_3967.txt",
+    "doc_5124.txt",
+    "doc_5284.txt"
+  ]
+}

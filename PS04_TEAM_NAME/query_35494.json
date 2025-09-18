@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, who was present at President Reagan’s first state dinner in February 1981?",
+  "response": [
+    "doc_20676.txt",
+    "doc_20675.txt",
+    "doc_11483.txt",
+    "doc_20671.txt",
+    "doc_20674.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which Regulation, besides Regulation (EC) No 153/2002, dictates the procedures for safeguard measures in certain cases?",
+  "response": [
+    "doc_20780.txt",
+    "doc_20785.txt",
+    "doc_20786.txt",
+    "doc_20754.txt",
+    "doc_20832.txt"
+  ]
+}

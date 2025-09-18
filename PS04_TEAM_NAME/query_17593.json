@@ -1,0 +1,10 @@
+{
+  "query": "What event is scheduled for September in Brooklyn, featuring a movie matinee?",
+  "response": [
+    "doc_23514.txt",
+    "doc_7551.txt",
+    "doc_23510.txt",
+    "doc_23513.txt",
+    "doc_23511.txt"
+  ]
+}

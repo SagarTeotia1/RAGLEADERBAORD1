@@ -1,0 +1,10 @@
+{
+  "query": "Besides toys, what other types of products does Bandai create, according to the provided links?",
+  "response": [
+    "doc_11765.txt",
+    "doc_11763.txt",
+    "doc_11764.txt",
+    "doc_11766.txt",
+    "doc_11773.txt"
+  ]
+}

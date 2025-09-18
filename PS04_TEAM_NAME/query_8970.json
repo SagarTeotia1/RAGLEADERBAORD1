@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the first Francis inward-flow water turbine placed in service?",
+  "response": [
+    "doc_5176.txt",
+    "doc_14049.txt",
+    "doc_14042.txt",
+    "doc_1639.txt",
+    "doc_14048.txt"
+  ]
+}

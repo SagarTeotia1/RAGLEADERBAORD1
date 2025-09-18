@@ -1,0 +1,10 @@
+{
+  "query": "How many Academy Awards was “The War of the Ring” nominated for?",
+  "response": [
+    "doc_4434.txt",
+    "doc_4436.txt",
+    "doc_4432.txt",
+    "doc_4435.txt",
+    "doc_4433.txt"
+  ]
+}

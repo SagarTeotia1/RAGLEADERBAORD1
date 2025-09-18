@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the Google+ listing referenced in the passage?",
+  "response": [
+    "doc_22587.txt",
+    "doc_5397.txt",
+    "doc_5398.txt",
+    "doc_20946.txt",
+    "doc_22586.txt"
+  ]
+}

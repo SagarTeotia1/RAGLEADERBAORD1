@@ -1,0 +1,10 @@
+{
+  "query": "How many Japanese-Americans were serving in the United States military in 1941?",
+  "response": [
+    "doc_6221.txt",
+    "doc_12522.txt",
+    "doc_12523.txt",
+    "doc_6220.txt",
+    "doc_6216.txt"
+  ]
+}

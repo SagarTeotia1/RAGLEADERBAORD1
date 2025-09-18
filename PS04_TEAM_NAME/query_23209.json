@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, was the individual referred to as “not a Nazi”?",
+  "response": [
+    "doc_2875.txt",
+    "doc_10136.txt",
+    "doc_12527.txt",
+    "doc_21738.txt",
+    "doc_17418.txt"
+  ]
+}

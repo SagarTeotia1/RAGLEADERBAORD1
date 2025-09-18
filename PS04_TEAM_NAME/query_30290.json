@@ -1,0 +1,10 @@
+{
+  "query": "What amount of funding was transferred from heading 1a to heading 1b due to the Council’s decision on revision of the financial perspective?",
+  "response": [
+    "doc_17471.txt",
+    "doc_17482.txt",
+    "doc_17604.txt",
+    "doc_17545.txt",
+    "doc_17549.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific law from Italy’s Criminal Code is cited as being passed during the Fascist dictatorship?",
+  "response": [
+    "doc_16628.txt",
+    "doc_16814.txt",
+    "doc_3602.txt",
+    "doc_7432.txt",
+    "doc_4734.txt"
+  ]
+}

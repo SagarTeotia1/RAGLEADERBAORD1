@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary influence on Dam’s musical style, according to the passage?",
+  "response": [
+    "doc_21962.txt",
+    "doc_21521.txt",
+    "doc_5859.txt",
+    "doc_10096.txt",
+    "doc_10110.txt"
+  ]
+}

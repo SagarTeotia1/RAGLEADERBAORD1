@@ -1,0 +1,10 @@
+{
+  "query": "What territory was the Scottish-born director of the Canadian Pacific Railway (CPR) associated with?",
+  "response": [
+    "doc_9250.txt",
+    "doc_4245.txt",
+    "doc_9256.txt",
+    "doc_4247.txt",
+    "doc_4244.txt"
+  ]
+}

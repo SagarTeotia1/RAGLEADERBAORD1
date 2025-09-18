@@ -1,0 +1,10 @@
+{
+  "query": "When did the Court of Justice rule on the Framework Decision?",
+  "response": [
+    "doc_8324.txt",
+    "doc_9885.txt",
+    "doc_19829.txt",
+    "doc_17214.txt",
+    "doc_10308.txt"
+  ]
+}

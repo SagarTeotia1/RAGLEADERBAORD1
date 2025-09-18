@@ -1,0 +1,10 @@
+{
+  "query": "Which hotel is located in the upper floors of The Waldorf Astoria New York?",
+  "response": [
+    "doc_565.txt",
+    "doc_563.txt",
+    "doc_574.txt",
+    "doc_573.txt",
+    "doc_576.txt"
+  ]
+}

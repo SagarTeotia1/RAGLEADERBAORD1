@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the ISBN of *A Wizard of Earthsea*?",
+  "response": [
+    "doc_14989.txt",
+    "doc_14975.txt",
+    "doc_14993.txt",
+    "doc_14976.txt",
+    "doc_14994.txt"
+  ]
+}

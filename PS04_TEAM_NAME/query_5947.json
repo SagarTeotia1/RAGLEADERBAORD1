@@ -1,0 +1,10 @@
+{
+  "query": "Which Fleetwood Mac album produced hits like “Red Rover” and “Peacekeeper”?",
+  "response": [
+    "doc_3479.txt",
+    "doc_3476.txt",
+    "doc_10070.txt",
+    "doc_3470.txt",
+    "doc_3471.txt"
+  ]
+}

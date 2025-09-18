@@ -1,0 +1,10 @@
+{
+  "query": "Which region of Italy is known for producing numerous varieties of apples?",
+  "response": [
+    "doc_6695.txt",
+    "doc_6701.txt",
+    "doc_6699.txt",
+    "doc_6710.txt",
+    "doc_6691.txt"
+  ]
+}

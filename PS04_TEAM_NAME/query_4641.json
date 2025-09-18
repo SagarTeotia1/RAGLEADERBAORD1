@@ -1,0 +1,10 @@
+{
+  "query": "How many innings did Mays pitch in 1917 and 1918?",
+  "response": [
+    "doc_2356.txt",
+    "doc_12440.txt",
+    "doc_2689.txt",
+    "doc_2443.txt",
+    "doc_23062.txt"
+  ]
+}

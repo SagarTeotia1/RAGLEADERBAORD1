@@ -1,0 +1,10 @@
+{
+  "query": "What year did Frank Sinatra join the Tommy Dorsey Orchestra?",
+  "response": [
+    "doc_9455.txt",
+    "doc_9454.txt",
+    "doc_9468.txt",
+    "doc_9456.txt",
+    "doc_9463.txt"
+  ]
+}

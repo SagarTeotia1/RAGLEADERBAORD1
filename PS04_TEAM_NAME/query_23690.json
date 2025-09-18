@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary role of the Sicherheitsdienst (SD)?",
+  "response": [
+    "doc_13739.txt",
+    "doc_10771.txt",
+    "doc_10772.txt",
+    "doc_10770.txt",
+    "doc_10777.txt"
+  ]
+}

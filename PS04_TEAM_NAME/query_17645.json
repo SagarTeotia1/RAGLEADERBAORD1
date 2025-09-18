@@ -1,0 +1,10 @@
+{
+  "query": "What regulations were put in place by the Mexican government regarding the production of tequila?",
+  "response": [
+    "doc_16948.txt",
+    "doc_723.txt",
+    "doc_16947.txt",
+    "doc_19533.txt",
+    "doc_5724.txt"
+  ]
+}

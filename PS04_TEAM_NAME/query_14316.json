@@ -1,0 +1,10 @@
+{
+  "query": "According to the IMDb article, what was Bob Dylan’s original name before becoming Bob Dylan?",
+  "response": [
+    "doc_8304.txt",
+    "doc_8313.txt",
+    "doc_8298.txt",
+    "doc_8310.txt",
+    "doc_8297.txt"
+  ]
+}

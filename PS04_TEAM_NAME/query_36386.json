@@ -1,0 +1,10 @@
+{
+  "query": "What year was “the finest recording of Erich Wolfgang Korngold’s Robin Hood” released?",
+  "response": [
+    "doc_21246.txt",
+    "doc_21245.txt",
+    "doc_21247.txt",
+    "doc_21248.txt",
+    "doc_10464.txt"
+  ]
+}

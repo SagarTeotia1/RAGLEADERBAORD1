@@ -1,0 +1,10 @@
+{
+  "query": "What is on the crown of Martin’s head?",
+  "response": [
+    "doc_7904.txt",
+    "doc_7897.txt",
+    "doc_7892.txt",
+    "doc_626.txt",
+    "doc_462.txt"
+  ]
+}

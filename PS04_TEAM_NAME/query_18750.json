@@ -1,0 +1,10 @@
+{
+  "query": "In what city did Donald Young eventually settle, and what river was it located on?",
+  "response": [
+    "doc_10895.txt",
+    "doc_10894.txt",
+    "doc_10899.txt",
+    "doc_10896.txt",
+    "doc_10892.txt"
+  ]
+}

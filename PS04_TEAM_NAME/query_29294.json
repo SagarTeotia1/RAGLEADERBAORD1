@@ -1,0 +1,10 @@
+{
+  "query": "What is Twin City Tavern known for, according to the provided sources?",
+  "response": [
+    "doc_17058.txt",
+    "doc_17057.txt",
+    "doc_17060.txt",
+    "doc_17059.txt",
+    "doc_2111.txt"
+  ]
+}

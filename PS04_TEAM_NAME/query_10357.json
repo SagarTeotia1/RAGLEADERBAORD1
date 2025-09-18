@@ -1,0 +1,10 @@
+{
+  "query": "Which film received the \\\"Best Film\\\" award at the 1991 Australian Film Institute Awards?",
+  "response": [
+    "doc_11146.txt",
+    "doc_3231.txt",
+    "doc_3230.txt",
+    "doc_20927.txt",
+    "doc_22117.txt"
+  ]
+}

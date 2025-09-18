@@ -1,0 +1,10 @@
+{
+  "query": "What is the composition of a Spanish monarchy?",
+  "response": [
+    "doc_10370.txt",
+    "doc_10372.txt",
+    "doc_10374.txt",
+    "doc_10366.txt",
+    "doc_10373.txt"
+  ]
+}

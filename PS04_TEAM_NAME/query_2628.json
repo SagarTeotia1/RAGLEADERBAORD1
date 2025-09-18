@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the astronaut played by Tom Hanks in the movie referenced?",
+  "response": [
+    "doc_1576.txt",
+    "doc_12759.txt",
+    "doc_1568.txt",
+    "doc_1566.txt",
+    "doc_1569.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the origin of the song “Luton Airport”?",
+  "response": [
+    "doc_17720.txt",
+    "doc_15741.txt",
+    "doc_17723.txt",
+    "doc_17722.txt",
+    "doc_1423.txt"
+  ]
+}

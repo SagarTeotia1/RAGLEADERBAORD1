@@ -1,0 +1,10 @@
+{
+  "query": "What type of film is being referenced as an example (\"The Thin Man\")?",
+  "response": [
+    "doc_5327.txt",
+    "doc_21534.txt",
+    "doc_5324.txt",
+    "doc_21394.txt",
+    "doc_15484.txt"
+  ]
+}

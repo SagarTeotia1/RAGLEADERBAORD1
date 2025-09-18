@@ -1,0 +1,10 @@
+{
+  "query": "How is the Scottish inch related to the Latin word “uncia”?",
+  "response": [
+    "doc_12749.txt",
+    "doc_12750.txt",
+    "doc_12748.txt",
+    "doc_12747.txt",
+    "doc_12746.txt"
+  ]
+}

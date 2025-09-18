@@ -1,0 +1,10 @@
+{
+  "query": "Who are the producers of the film “Ade: A Love Story”?",
+  "response": [
+    "doc_23255.txt",
+    "doc_23258.txt",
+    "doc_5504.txt",
+    "doc_4747.txt",
+    "doc_7551.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What Super Bowl championships did Chuck Noll coach?",
+  "response": [
+    "doc_12994.txt",
+    "doc_12988.txt",
+    "doc_12993.txt",
+    "doc_6195.txt",
+    "doc_6206.txt"
+  ]
+}

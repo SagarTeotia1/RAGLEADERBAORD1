@@ -1,0 +1,10 @@
+{
+  "query": "Who led the team that discovered the wreck of the Titanic?",
+  "response": [
+    "doc_21107.txt",
+    "doc_21112.txt",
+    "doc_21094.txt",
+    "doc_21099.txt",
+    "doc_21106.txt"
+  ]
+}

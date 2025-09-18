@@ -1,0 +1,10 @@
+{
+  "query": "What significant fossil discovery, dating back 3 million years, was found in Ethiopia in 1974?",
+  "response": [
+    "doc_18504.txt",
+    "doc_2280.txt",
+    "doc_18485.txt",
+    "doc_10159.txt",
+    "doc_18497.txt"
+  ]
+}

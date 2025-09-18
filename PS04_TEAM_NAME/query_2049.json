@@ -1,0 +1,10 @@
+{
+  "query": "Besides “Back from the Dead,” with which other 1957 film did “The Unknown Terror” share a double billing?",
+  "response": [
+    "doc_1230.txt",
+    "doc_1229.txt",
+    "doc_7680.txt",
+    "doc_9710.txt",
+    "doc_21391.txt"
+  ]
+}

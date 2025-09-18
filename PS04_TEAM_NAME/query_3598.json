@@ -1,0 +1,10 @@
+{
+  "query": "In what year did a devastating earthquake and fire strike San Francisco?",
+  "response": [
+    "doc_7567.txt",
+    "doc_2122.txt",
+    "doc_7568.txt",
+    "doc_7581.txt",
+    "doc_16682.txt"
+  ]
+}

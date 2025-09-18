@@ -1,0 +1,10 @@
+{
+  "query": "In 1912, who founded a company in Santa Ana?",
+  "response": [
+    "doc_17204.txt",
+    "doc_19227.txt",
+    "doc_19229.txt",
+    "doc_10533.txt",
+    "doc_16299.txt"
+  ]
+}

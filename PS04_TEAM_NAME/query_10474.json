@@ -1,0 +1,10 @@
+{
+  "query": "What were WWF Germany and BUND’s previous stances regarding the Nord Stream gas pipeline project?",
+  "response": [
+    "doc_6069.txt",
+    "doc_24180.txt",
+    "doc_5891.txt",
+    "doc_7120.txt",
+    "doc_24179.txt"
+  ]
+}

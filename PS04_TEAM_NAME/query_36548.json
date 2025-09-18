@@ -1,0 +1,10 @@
+{
+  "query": "Which committee is responsible for the “Agreement between the EC and Armenia on certain aspects of air services”?",
+  "response": [
+    "doc_13309.txt",
+    "doc_9429.txt",
+    "doc_2227.txt",
+    "doc_21339.txt",
+    "doc_24071.txt"
+  ]
+}

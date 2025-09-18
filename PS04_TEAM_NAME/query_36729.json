@@ -1,0 +1,10 @@
+{
+  "query": "What is Karachi’s primary role as a city within Pakistan?",
+  "response": [
+    "doc_21465.txt",
+    "doc_6433.txt",
+    "doc_21464.txt",
+    "doc_22173.txt",
+    "doc_23852.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which political groups were represented in the debate on the Berlin Declaration?",
+  "response": [
+    "doc_3334.txt",
+    "doc_3333.txt",
+    "doc_3332.txt",
+    "doc_11963.txt",
+    "doc_3336.txt"
+  ]
+}

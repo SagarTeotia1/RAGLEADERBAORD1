@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Pearson achieve 1,866 sales and 1,997 sales?",
+  "response": [
+    "doc_19886.txt",
+    "doc_19885.txt",
+    "doc_692.txt",
+    "doc_691.txt",
+    "doc_677.txt"
+  ]
+}

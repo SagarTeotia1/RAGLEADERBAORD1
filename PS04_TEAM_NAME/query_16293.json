@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Tommy Dorsey and his Orchestra make their debut?",
+  "response": [
+    "doc_9455.txt",
+    "doc_9468.txt",
+    "doc_9454.txt",
+    "doc_9456.txt",
+    "doc_9457.txt"
+  ]
+}

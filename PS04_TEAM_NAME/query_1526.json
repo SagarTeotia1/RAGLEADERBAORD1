@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many people lived in Berlin during the time of the Berlin Airlift?",
+  "response": [
+    "doc_876.txt",
+    "doc_883.txt",
+    "doc_874.txt",
+    "doc_875.txt",
+    "doc_881.txt"
+  ]
+}

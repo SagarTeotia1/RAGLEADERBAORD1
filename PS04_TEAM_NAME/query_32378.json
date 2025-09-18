@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Gayatri known for her role in “Auto Raja”?",
+  "response": [
+    "doc_18875.txt",
+    "doc_12935.txt",
+    "doc_5435.txt",
+    "doc_2964.txt",
+    "doc_6757.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Benjamin “Bugsy” Siegel’s role in the Los Angeles crime scene?",
+  "response": [
+    "doc_4275.txt",
+    "doc_12248.txt",
+    "doc_2195.txt",
+    "doc_12237.txt",
+    "doc_12239.txt"
+  ]
+}

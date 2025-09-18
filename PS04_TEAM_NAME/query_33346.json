@@ -1,0 +1,10 @@
+{
+  "query": "What poetic form, popularized in France, is referenced in the passage and provides an example from Shakespeare’s *Richard III*?",
+  "response": [
+    "doc_19427.txt",
+    "doc_19420.txt",
+    "doc_5858.txt",
+    "doc_19419.txt",
+    "doc_6544.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the ratio of Asians to whites in the class of 2019, as mentioned in one of the linked articles?",
+  "response": [
+    "doc_12891.txt",
+    "doc_14763.txt",
+    "doc_8995.txt",
+    "doc_6741.txt",
+    "doc_6612.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the work Harold Innis wrote?",
+  "response": [
+    "doc_4784.txt",
+    "doc_15829.txt",
+    "doc_4782.txt",
+    "doc_4266.txt",
+    "doc_4780.txt"
+  ]
+}

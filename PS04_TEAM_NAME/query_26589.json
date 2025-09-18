@@ -1,0 +1,10 @@
+{
+  "query": "For the last twenty years, has the Commission created a table showing the average three-month interest rate for each Member State?",
+  "response": [
+    "doc_15461.txt",
+    "doc_18877.txt",
+    "doc_10653.txt",
+    "doc_11960.txt",
+    "doc_15648.txt"
+  ]
+}

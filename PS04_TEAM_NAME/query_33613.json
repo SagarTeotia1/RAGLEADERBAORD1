@@ -1,0 +1,10 @@
+{
+  "query": "When and where was the television film “Catwalk Dogs” first shown?",
+  "response": [
+    "doc_18215.txt",
+    "doc_21996.txt",
+    "doc_18219.txt",
+    "doc_7547.txt",
+    "doc_2067.txt"
+  ]
+}

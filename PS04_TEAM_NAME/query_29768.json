@@ -1,0 +1,10 @@
+{
+  "query": "What college did Samuel Cooke graduate from?",
+  "response": [
+    "doc_17290.txt",
+    "doc_17289.txt",
+    "doc_15194.txt",
+    "doc_19365.txt",
+    "doc_14767.txt"
+  ]
+}

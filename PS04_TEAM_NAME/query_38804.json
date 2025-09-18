@@ -1,0 +1,10 @@
+{
+  "query": "What two specific questions does the passage raise regarding potential regulations for advertisers using Facebook?",
+  "response": [
+    "doc_22725.txt",
+    "doc_19856.txt",
+    "doc_2232.txt",
+    "doc_9785.txt",
+    "doc_12419.txt"
+  ]
+}

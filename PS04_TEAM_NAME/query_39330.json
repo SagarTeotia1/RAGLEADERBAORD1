@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the original Commission proposal (COM(2002)0064) published?",
+  "response": [
+    "doc_9874.txt",
+    "doc_14226.txt",
+    "doc_24096.txt",
+    "doc_3243.txt",
+    "doc_14624.txt"
+  ]
+}

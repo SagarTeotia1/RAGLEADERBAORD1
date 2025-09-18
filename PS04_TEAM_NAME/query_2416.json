@@ -1,0 +1,10 @@
+{
+  "query": "What types of information does Amnesty International’s website offer, such as news indexes, publications, and fact sheets?",
+  "response": [
+    "doc_1439.txt",
+    "doc_1430.txt",
+    "doc_1428.txt",
+    "doc_1438.txt",
+    "doc_1433.txt"
+  ]
+}

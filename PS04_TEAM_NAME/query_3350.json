@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, which NHL teams have historically had intense rivalries?",
+  "response": [
+    "doc_1998.txt",
+    "doc_2003.txt",
+    "doc_1994.txt",
+    "doc_1993.txt",
+    "doc_17689.txt"
+  ]
+}

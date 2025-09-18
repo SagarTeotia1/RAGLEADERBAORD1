@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary source of funding for the European College of Parma?",
+  "response": [
+    "doc_16217.txt",
+    "doc_10314.txt",
+    "doc_17486.txt",
+    "doc_5642.txt",
+    "doc_20111.txt"
+  ]
+}

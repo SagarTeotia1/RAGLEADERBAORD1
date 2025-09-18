@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many students applied for need-based aid at George Mason University last year?",
+  "response": [
+    "doc_10309.txt",
+    "doc_13860.txt",
+    "doc_10310.txt",
+    "doc_10313.txt",
+    "doc_10312.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What country is mentioned as being “in the China Sea”?",
+  "response": [
+    "doc_16045.txt",
+    "doc_12058.txt",
+    "doc_16042.txt",
+    "doc_16043.txt",
+    "doc_12064.txt"
+  ]
+}

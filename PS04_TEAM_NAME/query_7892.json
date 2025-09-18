@@ -1,0 +1,10 @@
+{
+  "query": "What is Tom Sharky’s profession as a narcotics sergeant?",
+  "response": [
+    "doc_4577.txt",
+    "doc_4578.txt",
+    "doc_4581.txt",
+    "doc_4583.txt",
+    "doc_4582.txt"
+  ]
+}

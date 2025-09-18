@@ -1,0 +1,10 @@
+{
+  "query": "What musical is being performed at Drury Lane in Oakbrook, IL?",
+  "response": [
+    "doc_9828.txt",
+    "doc_248.txt",
+    "doc_17920.txt",
+    "doc_17094.txt",
+    "doc_17922.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is a potential reaction to the claim that Germans are rude?",
+  "response": [
+    "doc_12501.txt",
+    "doc_12500.txt",
+    "doc_12502.txt",
+    "doc_6252.txt",
+    "doc_12503.txt"
+  ]
+}

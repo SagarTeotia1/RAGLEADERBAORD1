@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s overall responsibility regarding aid, as stated in Amendment 19?",
+  "response": [
+    "doc_13358.txt",
+    "doc_19723.txt",
+    "doc_20776.txt",
+    "doc_18521.txt",
+    "doc_18523.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What seasons did Keegan-Michael Key spend as a cast member?",
+  "response": [
+    "doc_17034.txt",
+    "doc_17035.txt",
+    "doc_10568.txt",
+    "doc_10570.txt",
+    "doc_4472.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was the mixtape “Radical” released?",
+  "response": [
+    "doc_2673.txt",
+    "doc_11679.txt",
+    "doc_2674.txt",
+    "doc_11678.txt",
+    "doc_19923.txt"
+  ]
+}

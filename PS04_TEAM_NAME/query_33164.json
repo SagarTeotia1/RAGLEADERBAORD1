@@ -1,0 +1,10 @@
+{
+  "query": "What did the person in the article \"Meet the Philly genius who turned a dumpster into a pool - Billy Penn\" put on the dumpster?",
+  "response": [
+    "doc_13424.txt",
+    "doc_19493.txt",
+    "doc_17693.txt",
+    "doc_19491.txt",
+    "doc_17691.txt"
+  ]
+}

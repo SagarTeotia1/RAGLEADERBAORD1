@@ -1,0 +1,10 @@
+{
+  "query": "In what year did President Obama grace the cover of the ESSENCE magazine?",
+  "response": [
+    "doc_6183.txt",
+    "doc_21936.txt",
+    "doc_19251.txt",
+    "doc_2645.txt",
+    "doc_21941.txt"
+  ]
+}

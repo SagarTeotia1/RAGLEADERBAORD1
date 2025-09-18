@@ -1,0 +1,10 @@
+{
+  "query": "What was the relationship of Louis Napoleon to Napoleon Bonaparte?",
+  "response": [
+    "doc_10141.txt",
+    "doc_10150.txt",
+    "doc_10146.txt",
+    "doc_10140.txt",
+    "doc_10142.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who visited Port Edgar in 1962?",
+  "response": [
+    "doc_9633.txt",
+    "doc_12040.txt",
+    "doc_9632.txt",
+    "doc_23966.txt",
+    "doc_14198.txt"
+  ]
+}

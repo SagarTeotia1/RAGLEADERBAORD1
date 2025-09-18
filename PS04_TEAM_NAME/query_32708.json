@@ -1,0 +1,10 @@
+{
+  "query": "What does the Commission express regarding political parties’ campaigns that could increase racism or xenophobia?",
+  "response": [
+    "doc_19060.txt",
+    "doc_9029.txt",
+    "doc_21001.txt",
+    "doc_21017.txt",
+    "doc_21015.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Is the city of Augusta, GA, offering to cover the cost of address changes for the author?",
+  "response": [
+    "doc_24164.txt",
+    "doc_9602.txt",
+    "doc_24163.txt",
+    "doc_7468.txt",
+    "doc_9606.txt"
+  ]
+}

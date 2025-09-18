@@ -1,0 +1,10 @@
+{
+  "query": "In 1945, who transferred a large group of German specialists into the British Zone of Occupation in Germany?",
+  "response": [
+    "doc_883.txt",
+    "doc_872.txt",
+    "doc_880.txt",
+    "doc_884.txt",
+    "doc_876.txt"
+  ]
+}

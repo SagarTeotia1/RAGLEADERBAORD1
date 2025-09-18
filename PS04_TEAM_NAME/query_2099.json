@@ -1,0 +1,10 @@
+{
+  "query": "What was Kish’s relationship to Samuel?",
+  "response": [
+    "doc_1248.txt",
+    "doc_1241.txt",
+    "doc_1249.txt",
+    "doc_1240.txt",
+    "doc_1236.txt"
+  ]
+}

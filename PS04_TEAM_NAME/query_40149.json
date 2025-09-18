@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate distance of the White Rose Walk?",
+  "response": [
+    "doc_23505.txt",
+    "doc_23506.txt",
+    "doc_23504.txt",
+    "doc_3617.txt",
+    "doc_3616.txt"
+  ]
+}

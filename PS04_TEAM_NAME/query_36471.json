@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Jewish congregation founded in Cape Town?",
+  "response": [
+    "doc_21282.txt",
+    "doc_21281.txt",
+    "doc_21280.txt",
+    "doc_21277.txt",
+    "doc_21275.txt"
+  ]
+}

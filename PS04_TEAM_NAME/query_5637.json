@@ -1,0 +1,10 @@
+{
+  "query": "How much of the world’s land area does the Sahara Desert currently comprise?",
+  "response": [
+    "doc_3281.txt",
+    "doc_3280.txt",
+    "doc_3273.txt",
+    "doc_3271.txt",
+    "doc_3267.txt"
+  ]
+}

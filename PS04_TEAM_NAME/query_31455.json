@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Jackie Stewart win the 1973 Dutch Grand Prix?",
+  "response": [
+    "doc_18377.txt",
+    "doc_18379.txt",
+    "doc_18378.txt",
+    "doc_6758.txt",
+    "doc_2009.txt"
+  ]
+}

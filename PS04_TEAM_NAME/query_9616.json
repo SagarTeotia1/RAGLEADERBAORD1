@@ -1,0 +1,10 @@
+{
+  "query": "Who is Chelsea Clinton’s father?",
+  "response": [
+    "doc_16022.txt",
+    "doc_10676.txt",
+    "doc_1659.txt",
+    "doc_1660.txt",
+    "doc_16026.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which actor produced a singing cowboy Western adaptation that never made it beyond initial talks?",
+  "response": [
+    "doc_18952.txt",
+    "doc_18935.txt",
+    "doc_18949.txt",
+    "doc_18939.txt",
+    "doc_18948.txt"
+  ]
+}

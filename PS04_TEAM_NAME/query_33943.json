@@ -1,0 +1,10 @@
+{
+  "query": "Who was the Syrian king involved in the events that led to the celebration of Hanukkah?",
+  "response": [
+    "doc_19774.txt",
+    "doc_19768.txt",
+    "doc_19763.txt",
+    "doc_19758.txt",
+    "doc_19760.txt"
+  ]
+}

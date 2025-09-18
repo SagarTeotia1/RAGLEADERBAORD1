@@ -1,0 +1,10 @@
+{
+  "query": "Which room in Brussels will be used for the meeting?",
+  "response": [
+    "doc_15248.txt",
+    "doc_2059.txt",
+    "doc_2055.txt",
+    "doc_1145.txt",
+    "doc_2056.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What R&B chart position did the song \"We've Got Tonight\" reach?",
+  "response": [
+    "doc_6381.txt",
+    "doc_6392.txt",
+    "doc_6382.txt",
+    "doc_6380.txt",
+    "doc_6390.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the Parliament, what steps are needed regarding the Israel-Palestinian conflict?",
+  "response": [
+    "doc_22333.txt",
+    "doc_16748.txt",
+    "doc_5823.txt",
+    "doc_22719.txt",
+    "doc_1987.txt"
+  ]
+}

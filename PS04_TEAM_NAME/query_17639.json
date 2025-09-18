@@ -1,0 +1,10 @@
+{
+  "query": "How did Corona beer become popular in the United States?",
+  "response": [
+    "doc_10219.txt",
+    "doc_10209.txt",
+    "doc_10220.txt",
+    "doc_10211.txt",
+    "doc_10210.txt"
+  ]
+}

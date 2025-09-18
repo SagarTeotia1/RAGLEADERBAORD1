@@ -1,0 +1,10 @@
+{
+  "query": "What degrees did Stephanie Smith receive?",
+  "response": [
+    "doc_4589.txt",
+    "doc_8995.txt",
+    "doc_8982.txt",
+    "doc_8986.txt",
+    "doc_11697.txt"
+  ]
+}

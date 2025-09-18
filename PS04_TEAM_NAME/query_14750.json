@@ -1,0 +1,10 @@
+{
+  "query": "How many miles is Virginia from Pimlico Race Course?",
+  "response": [
+    "doc_20722.txt",
+    "doc_10504.txt",
+    "doc_10505.txt",
+    "doc_20729.txt",
+    "doc_20719.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how much have EU emissions decreased from 1990 to 2010?",
+  "response": [
+    "doc_10597.txt",
+    "doc_4667.txt",
+    "doc_4315.txt",
+    "doc_9536.txt",
+    "doc_5613.txt"
+  ]
+}

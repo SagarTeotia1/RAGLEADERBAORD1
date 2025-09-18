@@ -1,0 +1,10 @@
+{
+  "query": "What was Lucy Liu’s role in the “Elementary” Season 3 episode?",
+  "response": [
+    "doc_15011.txt",
+    "doc_500.txt",
+    "doc_15020.txt",
+    "doc_498.txt",
+    "doc_501.txt"
+  ]
+}

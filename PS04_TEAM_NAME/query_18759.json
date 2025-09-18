@@ -1,0 +1,10 @@
+{
+  "query": "Which river is mentioned in connection with barge operations and deliveries in Alaska?",
+  "response": [
+    "doc_10894.txt",
+    "doc_10896.txt",
+    "doc_10895.txt",
+    "doc_10899.txt",
+    "doc_10893.txt"
+  ]
+}

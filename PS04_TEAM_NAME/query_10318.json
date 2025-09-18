@@ -1,0 +1,10 @@
+{
+  "query": "What is Melissa Mark-Viverito’s position?",
+  "response": [
+    "doc_5981.txt",
+    "doc_19325.txt",
+    "doc_1931.txt",
+    "doc_19317.txt",
+    "doc_19319.txt"
+  ]
+}

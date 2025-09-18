@@ -1,0 +1,10 @@
+{
+  "query": "What is Parliament’s role in examining Community legislation?",
+  "response": [
+    "doc_13361.txt",
+    "doc_13194.txt",
+    "doc_13355.txt",
+    "doc_13814.txt",
+    "doc_13199.txt"
+  ]
+}

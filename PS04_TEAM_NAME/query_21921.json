@@ -1,0 +1,10 @@
+{
+  "query": "For what project did Warner perform an uncredited rewrite?",
+  "response": [
+    "doc_9711.txt",
+    "doc_17846.txt",
+    "doc_16144.txt",
+    "doc_8454.txt",
+    "doc_21247.txt"
+  ]
+}

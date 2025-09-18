@@ -1,0 +1,10 @@
+{
+  "query": "What is the maximum length of a Smooth Green Snake or Grass Snake, as mentioned in the passage?",
+  "response": [
+    "doc_842.txt",
+    "doc_847.txt",
+    "doc_834.txt",
+    "doc_843.txt",
+    "doc_835.txt"
+  ]
+}

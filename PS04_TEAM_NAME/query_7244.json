@@ -1,0 +1,10 @@
+{
+  "query": "Historically, where has most of Lexington, Kentucky’s growth been concentrated?",
+  "response": [
+    "doc_13600.txt",
+    "doc_13601.txt",
+    "doc_13597.txt",
+    "doc_13596.txt",
+    "doc_2424.txt"
+  ]
+}

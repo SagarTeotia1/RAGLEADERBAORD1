@@ -1,0 +1,10 @@
+{
+  "query": "What type of desserts does “Puddings & Desserts” offer?",
+  "response": [
+    "doc_21693.txt",
+    "doc_21692.txt",
+    "doc_21685.txt",
+    "doc_21698.txt",
+    "doc_21687.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In 2008, what was Britney Spears described as in a review on “How I Met Your Mother”?",
+  "response": [
+    "doc_15023.txt",
+    "doc_7746.txt",
+    "doc_15022.txt",
+    "doc_813.txt",
+    "doc_3352.txt"
+  ]
+}

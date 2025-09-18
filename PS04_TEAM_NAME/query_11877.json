@@ -1,0 +1,10 @@
+{
+  "query": "What message is inscribed on the wall in front of the National World War II Memorial?",
+  "response": [
+    "doc_12535.txt",
+    "doc_12523.txt",
+    "doc_19116.txt",
+    "doc_12520.txt",
+    "doc_19117.txt"
+  ]
+}

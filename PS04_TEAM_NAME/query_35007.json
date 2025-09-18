@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Sir Joshua Reynolds first meet Giuseppe Marchi?",
+  "response": [
+    "doc_20420.txt",
+    "doc_20408.txt",
+    "doc_20411.txt",
+    "doc_20416.txt",
+    "doc_20410.txt"
+  ]
+}

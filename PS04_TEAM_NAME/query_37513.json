@@ -1,0 +1,10 @@
+{
+  "query": "During which time period does the story *Out of the Dust* primarily take place?",
+  "response": [
+    "doc_21982.txt",
+    "doc_21984.txt",
+    "doc_21981.txt",
+    "doc_21983.txt",
+    "doc_21985.txt"
+  ]
+}

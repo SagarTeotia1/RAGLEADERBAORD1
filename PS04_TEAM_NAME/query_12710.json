@@ -1,0 +1,10 @@
+{
+  "query": "What group of people established the mission in Bethlehem, Pennsylvania in 1741?",
+  "response": [
+    "doc_7404.txt",
+    "doc_7401.txt",
+    "doc_7407.txt",
+    "doc_7405.txt",
+    "doc_7396.txt"
+  ]
+}

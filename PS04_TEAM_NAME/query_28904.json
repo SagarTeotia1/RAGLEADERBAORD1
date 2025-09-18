@@ -1,0 +1,10 @@
+{
+  "query": "According to some reports, what was allegedly happening with flight simulators in Minnesota in the months prior to September 11, 2001?",
+  "response": [
+    "doc_16845.txt",
+    "doc_16622.txt",
+    "doc_16616.txt",
+    "doc_16619.txt",
+    "doc_16846.txt"
+  ]
+}

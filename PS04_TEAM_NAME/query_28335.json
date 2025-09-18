@@ -1,0 +1,10 @@
+{
+  "query": "Which countries are proposing the transfer of the Indian, Chinese, and Malayan pangolins to CITES Appendix I?",
+  "response": [
+    "doc_16479.txt",
+    "doc_22066.txt",
+    "doc_16477.txt",
+    "doc_16478.txt",
+    "doc_19338.txt"
+  ]
+}

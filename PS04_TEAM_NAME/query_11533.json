@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was Jalen Rose’s point total in one game?",
+  "response": [
+    "doc_6722.txt",
+    "doc_6717.txt",
+    "doc_6720.txt",
+    "doc_6714.txt",
+    "doc_6712.txt"
+  ]
+}

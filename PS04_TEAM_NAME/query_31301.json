@@ -1,0 +1,10 @@
+{
+  "query": "What was the Post newspaper’s coverage during the riots, according to one of the articles?",
+  "response": [
+    "doc_18249.txt",
+    "doc_18255.txt",
+    "doc_23499.txt",
+    "doc_18260.txt",
+    "doc_23501.txt"
+  ]
+}

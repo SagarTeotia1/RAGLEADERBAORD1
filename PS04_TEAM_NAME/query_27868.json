@@ -1,0 +1,10 @@
+{
+  "query": "What architectural landmark is located at the top of Wenceslas Square in Prague?",
+  "response": [
+    "doc_16210.txt",
+    "doc_16211.txt",
+    "doc_16208.txt",
+    "doc_16209.txt",
+    "doc_16216.txt"
+  ]
+}

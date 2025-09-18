@@ -1,0 +1,10 @@
+{
+  "query": "When was the Ninth Symphony first performed in Vienna?",
+  "response": [
+    "doc_14554.txt",
+    "doc_14555.txt",
+    "doc_14560.txt",
+    "doc_14552.txt",
+    "doc_14553.txt"
+  ]
+}

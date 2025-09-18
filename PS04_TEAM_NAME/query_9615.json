@@ -1,0 +1,10 @@
+{
+  "query": "What organizations fund the International Council on Clean Transportation?",
+  "response": [
+    "doc_5559.txt",
+    "doc_15928.txt",
+    "doc_10666.txt",
+    "doc_8465.txt",
+    "doc_11545.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What trail crosses Glacier National Park from north to south?",
+  "response": [
+    "doc_18129.txt",
+    "doc_18139.txt",
+    "doc_18136.txt",
+    "doc_18142.txt",
+    "doc_18137.txt"
+  ]
+}

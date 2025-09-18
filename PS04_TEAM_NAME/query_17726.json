@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of the book published in 1999 by the University Press of New England?",
+  "response": [
+    "doc_21977.txt",
+    "doc_10531.txt",
+    "doc_14452.txt",
+    "doc_11700.txt",
+    "doc_7802.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which film directed by Vincent Ward was invited to play in the competitive section of the 1984 Cannes Film Festival?",
+  "response": [
+    "doc_7557.txt",
+    "doc_9707.txt",
+    "doc_7546.txt",
+    "doc_23565.txt",
+    "doc_9709.txt"
+  ]
+}

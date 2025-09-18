@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the ship arrive in La Caldera?",
+  "response": [
+    "doc_14207.txt",
+    "doc_21112.txt",
+    "doc_12040.txt",
+    "doc_14192.txt",
+    "doc_14202.txt"
+  ]
+}

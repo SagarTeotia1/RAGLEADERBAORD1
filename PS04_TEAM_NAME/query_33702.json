@@ -1,0 +1,10 @@
+{
+  "query": "How many NCAA Player of the Year honors did the individual earn?",
+  "response": [
+    "doc_20190.txt",
+    "doc_20188.txt",
+    "doc_20201.txt",
+    "doc_3292.txt",
+    "doc_19633.txt"
+  ]
+}

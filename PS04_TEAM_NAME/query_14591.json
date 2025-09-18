@@ -1,0 +1,10 @@
+{
+  "query": "Which countries are mentioned as comprising most of England, Scotland, and Wales?",
+  "response": [
+    "doc_8429.txt",
+    "doc_8430.txt",
+    "doc_8433.txt",
+    "doc_16455.txt",
+    "doc_8428.txt"
+  ]
+}

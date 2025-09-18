@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “Mack the Knife” by Bobby Darin bought?",
+  "response": [
+    "doc_17803.txt",
+    "doc_12271.txt",
+    "doc_17789.txt",
+    "doc_17785.txt",
+    "doc_17784.txt"
+  ]
+}

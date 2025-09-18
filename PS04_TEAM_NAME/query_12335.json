@@ -1,0 +1,10 @@
+{
+  "query": "Who are the main characters in the *Gilmore Girls* series?",
+  "response": [
+    "doc_7188.txt",
+    "doc_7190.txt",
+    "doc_7189.txt",
+    "doc_7194.txt",
+    "doc_7191.txt"
+  ]
+}

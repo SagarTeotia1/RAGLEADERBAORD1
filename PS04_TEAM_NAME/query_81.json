@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did Alexander Hamilton believe was crucial for America’s future?",
+  "response": [
+    "doc_50.txt",
+    "doc_53.txt",
+    "doc_41.txt",
+    "doc_42.txt",
+    "doc_44.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What action did the Commission take regarding Greece’s staffing issues in control services?",
+  "response": [
+    "doc_19241.txt",
+    "doc_17996.txt",
+    "doc_17771.txt",
+    "doc_8979.txt",
+    "doc_11948.txt"
+  ]
+}

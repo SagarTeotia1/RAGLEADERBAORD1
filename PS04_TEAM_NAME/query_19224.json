@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Woody Allen’s first professionally produced play adapted into a film, as mentioned in the fourth URL?",
+  "response": [
+    "doc_8711.txt",
+    "doc_8712.txt",
+    "doc_8709.txt",
+    "doc_8713.txt",
+    "doc_8710.txt"
+  ]
+}

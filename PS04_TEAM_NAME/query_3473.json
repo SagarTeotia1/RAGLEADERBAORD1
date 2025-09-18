@@ -1,0 +1,10 @@
+{
+  "query": "Which Committee is discussing the human rights situation in Uzbekistan?",
+  "response": [
+    "doc_14913.txt",
+    "doc_491.txt",
+    "doc_2052.txt",
+    "doc_15248.txt",
+    "doc_1896.txt"
+  ]
+}

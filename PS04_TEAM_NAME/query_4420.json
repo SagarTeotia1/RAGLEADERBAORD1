@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate date of birth for Nancy Lee Crook, as mentioned in the provided obituaries?",
+  "response": [
+    "doc_2568.txt",
+    "doc_2569.txt",
+    "doc_2566.txt",
+    "doc_3025.txt",
+    "doc_2567.txt"
+  ]
+}

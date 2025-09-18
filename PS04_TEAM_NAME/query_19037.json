@@ -1,0 +1,10 @@
+{
+  "query": "When was the annual visit to the European Court of Auditors in Luxembourg scheduled to take place?",
+  "response": [
+    "doc_11035.txt",
+    "doc_11034.txt",
+    "doc_2052.txt",
+    "doc_12147.txt",
+    "doc_10474.txt"
+  ]
+}

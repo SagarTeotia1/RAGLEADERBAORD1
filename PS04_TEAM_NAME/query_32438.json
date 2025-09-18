@@ -1,0 +1,10 @@
+{
+  "query": "According to Section 15 of the Equality Act, what constitutes a crime against humanity?",
+  "response": [
+    "doc_21021.txt",
+    "doc_21007.txt",
+    "doc_21003.txt",
+    "doc_21020.txt",
+    "doc_21006.txt"
+  ]
+}

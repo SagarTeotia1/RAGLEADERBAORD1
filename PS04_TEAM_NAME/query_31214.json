@@ -1,0 +1,10 @@
+{
+  "query": "What is the definition of “lofty” as provided in the Merriam-Webster dictionary?",
+  "response": [
+    "doc_10092.txt",
+    "doc_10087.txt",
+    "doc_12620.txt",
+    "doc_8240.txt",
+    "doc_4395.txt"
+  ]
+}

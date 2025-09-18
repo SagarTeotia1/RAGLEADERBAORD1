@@ -1,0 +1,10 @@
+{
+  "query": "What was Edwin Dalton’s place of birth?",
+  "response": [
+    "doc_19096.txt",
+    "doc_19099.txt",
+    "doc_19104.txt",
+    "doc_19097.txt",
+    "doc_14661.txt"
+  ]
+}

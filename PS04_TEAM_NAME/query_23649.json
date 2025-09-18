@@ -1,0 +1,10 @@
+{
+  "query": "What subjects did Darwin study at school, as mentioned in one of the provided links?",
+  "response": [
+    "doc_12039.txt",
+    "doc_21062.txt",
+    "doc_21064.txt",
+    "doc_21072.txt",
+    "doc_21061.txt"
+  ]
+}

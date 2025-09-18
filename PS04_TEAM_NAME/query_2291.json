@@ -1,0 +1,10 @@
+{
+  "query": "What is the state flower of New Jersey, according to the provided links?",
+  "response": [
+    "doc_1361.txt",
+    "doc_1360.txt",
+    "doc_1350.txt",
+    "doc_1352.txt",
+    "doc_1357.txt"
+  ]
+}

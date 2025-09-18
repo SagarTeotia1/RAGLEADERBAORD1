@@ -1,0 +1,10 @@
+{
+  "query": "In what city and state did Janis Joplin’s daughter celebrate her second birthday?",
+  "response": [
+    "doc_1128.txt",
+    "doc_1132.txt",
+    "doc_1142.txt",
+    "doc_1129.txt",
+    "doc_1131.txt"
+  ]
+}

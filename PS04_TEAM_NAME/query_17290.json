@@ -1,0 +1,10 @@
+{
+  "query": "Which movie is mentioned as being a \"PG\" (CC) Movie alongside Ghostbusters II?",
+  "response": [
+    "doc_9709.txt",
+    "doc_12870.txt",
+    "doc_8392.txt",
+    "doc_15854.txt",
+    "doc_10018.txt"
+  ]
+}

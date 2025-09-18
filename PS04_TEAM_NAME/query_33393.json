@@ -1,0 +1,10 @@
+{
+  "query": "What types of sports did “Sports Illustrated for Women” cover?",
+  "response": [
+    "doc_19456.txt",
+    "doc_4026.txt",
+    "doc_15511.txt",
+    "doc_5493.txt",
+    "doc_15521.txt"
+  ]
+}

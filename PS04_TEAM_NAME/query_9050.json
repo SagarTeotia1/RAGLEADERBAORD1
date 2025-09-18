@@ -1,0 +1,10 @@
+{
+  "query": "Which actor appeared as Inspector Bryn Carson?",
+  "response": [
+    "doc_23809.txt",
+    "doc_23798.txt",
+    "doc_4871.txt",
+    "doc_23806.txt",
+    "doc_19585.txt"
+  ]
+}

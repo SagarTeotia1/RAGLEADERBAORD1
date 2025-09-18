@@ -1,0 +1,10 @@
+{
+  "query": "What is the central theme of the “Sam & Ralph” project described in the biography of Wile E. Coyote?",
+  "response": [
+    "doc_19213.txt",
+    "doc_19209.txt",
+    "doc_17195.txt",
+    "doc_19205.txt",
+    "doc_17196.txt"
+  ]
+}

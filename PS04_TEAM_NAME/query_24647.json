@@ -1,0 +1,10 @@
+{
+  "query": "What department does the Bureau of Land Management now belong to?",
+  "response": [
+    "doc_14329.txt",
+    "doc_14328.txt",
+    "doc_14331.txt",
+    "doc_14325.txt",
+    "doc_14330.txt"
+  ]
+}

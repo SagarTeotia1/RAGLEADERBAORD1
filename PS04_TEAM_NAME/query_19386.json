@@ -1,0 +1,10 @@
+{
+  "query": "Which NBA team did Ray Allen play for before joining the Sonics in 2003-04?",
+  "response": [
+    "doc_18335.txt",
+    "doc_11227.txt",
+    "doc_24143.txt",
+    "doc_11228.txt",
+    "doc_5573.txt"
+  ]
+}

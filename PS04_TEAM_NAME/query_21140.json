@@ -1,0 +1,10 @@
+{
+  "query": "What did the slogan for M&M's aim to communicate about the product?",
+  "response": [
+    "doc_12196.txt",
+    "doc_12198.txt",
+    "doc_12194.txt",
+    "doc_12193.txt",
+    "doc_12195.txt"
+  ]
+}

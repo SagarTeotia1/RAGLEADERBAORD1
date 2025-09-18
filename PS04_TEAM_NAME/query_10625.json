@@ -1,0 +1,10 @@
+{
+  "query": "According to Article 3(3) of the Treaty on European Union, what is a key goal of the European Union’s work?",
+  "response": [
+    "doc_13395.txt",
+    "doc_19151.txt",
+    "doc_5381.txt",
+    "doc_22882.txt",
+    "doc_10364.txt"
+  ]
+}

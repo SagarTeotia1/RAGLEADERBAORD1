@@ -1,0 +1,10 @@
+{
+  "query": "What was Ludwig's relationship to Wagner?",
+  "response": [
+    "doc_9487.txt",
+    "doc_9477.txt",
+    "doc_9479.txt",
+    "doc_9478.txt",
+    "doc_9483.txt"
+  ]
+}

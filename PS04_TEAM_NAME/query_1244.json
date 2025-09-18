@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the weather like on the morning described in “Zorba The Greek”?",
+  "response": [
+    "doc_714.txt",
+    "doc_20494.txt",
+    "doc_11050.txt",
+    "doc_20497.txt",
+    "doc_9931.txt"
+  ]
+}

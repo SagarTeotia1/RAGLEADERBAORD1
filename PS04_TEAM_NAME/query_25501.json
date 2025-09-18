@@ -1,0 +1,10 @@
+{
+  "query": "Can the Commission confirm whether, in order to be classified as beer, an alcoholic drink must contain malt?",
+  "response": [
+    "doc_11718.txt",
+    "doc_11720.txt",
+    "doc_10219.txt",
+    "doc_10212.txt",
+    "doc_11715.txt"
+  ]
+}

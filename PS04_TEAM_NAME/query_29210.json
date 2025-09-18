@@ -1,0 +1,10 @@
+{
+  "query": "What are the names of the individuals mentioned in the passage: John Underwood, David Willy, and...?",
+  "response": [
+    "doc_17011.txt",
+    "doc_17010.txt",
+    "doc_11318.txt",
+    "doc_210.txt",
+    "doc_17298.txt"
+  ]
+}

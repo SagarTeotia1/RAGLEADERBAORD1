@@ -1,0 +1,10 @@
+{
+  "query": "Which war involved a battle fought at Nanshan?",
+  "response": [
+    "doc_12608.txt",
+    "doc_12609.txt",
+    "doc_12607.txt",
+    "doc_1048.txt",
+    "doc_12604.txt"
+  ]
+}

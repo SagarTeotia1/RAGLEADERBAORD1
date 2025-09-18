@@ -1,0 +1,10 @@
+{
+  "query": "What specific act was performed before a person was killed in the Wal-Mart parking lot?",
+  "response": [
+    "doc_18933.txt",
+    "doc_18919.txt",
+    "doc_14888.txt",
+    "doc_14889.txt",
+    "doc_14891.txt"
+  ]
+}

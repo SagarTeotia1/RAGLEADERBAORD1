@@ -1,0 +1,10 @@
+{
+  "query": "According to the Oshkosh Public Library, what was happening in Oshkosh in 1919?",
+  "response": [
+    "doc_7729.txt",
+    "doc_15342.txt",
+    "doc_7726.txt",
+    "doc_7725.txt",
+    "doc_21212.txt"
+  ]
+}

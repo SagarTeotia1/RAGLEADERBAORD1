@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the cigar brand produced by La Aurora S.A.?",
+  "response": [
+    "doc_4598.txt",
+    "doc_10220.txt",
+    "doc_10219.txt",
+    "doc_4597.txt",
+    "doc_10214.txt"
+  ]
+}

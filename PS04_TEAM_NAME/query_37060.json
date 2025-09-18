@@ -1,0 +1,10 @@
+{
+  "query": "What is the traditional sweetening used in Indian pudding?",
+  "response": [
+    "doc_21695.txt",
+    "doc_21699.txt",
+    "doc_21685.txt",
+    "doc_21696.txt",
+    "doc_21692.txt"
+  ]
+}

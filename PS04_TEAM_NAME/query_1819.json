@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of the report discussed by Manfred Weber?",
+  "response": [
+    "doc_23715.txt",
+    "doc_23845.txt",
+    "doc_9115.txt",
+    "doc_12547.txt",
+    "doc_9172.txt"
+  ]
+}

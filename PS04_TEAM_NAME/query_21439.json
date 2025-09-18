@@ -1,0 +1,10 @@
+{
+  "query": "Which film featured John Cacavas’ arrangements of Marvin Hamlisch adaptations of Scott Joplin’s music?",
+  "response": [
+    "doc_12359.txt",
+    "doc_12358.txt",
+    "doc_12360.txt",
+    "doc_12363.txt",
+    "doc_12364.txt"
+  ]
+}

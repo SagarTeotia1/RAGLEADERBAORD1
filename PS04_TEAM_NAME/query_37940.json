@@ -1,0 +1,10 @@
+{
+  "query": "What year was *Morte Darthur* completed?",
+  "response": [
+    "doc_22245.txt",
+    "doc_22247.txt",
+    "doc_22249.txt",
+    "doc_22246.txt",
+    "doc_22244.txt"
+  ]
+}

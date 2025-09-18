@@ -1,0 +1,10 @@
+{
+  "query": "Has this inventory now been made? When does the Commission expect it to be completed?",
+  "response": [
+    "doc_5721.txt",
+    "doc_23845.txt",
+    "doc_9669.txt",
+    "doc_19288.txt",
+    "doc_16441.txt"
+  ]
+}

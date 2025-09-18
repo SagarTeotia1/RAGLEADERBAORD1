@@ -1,0 +1,10 @@
+{
+  "query": "Who was Marvin Hamlisch, according to the passages?",
+  "response": [
+    "doc_9830.txt",
+    "doc_12363.txt",
+    "doc_12360.txt",
+    "doc_9824.txt",
+    "doc_9819.txt"
+  ]
+}

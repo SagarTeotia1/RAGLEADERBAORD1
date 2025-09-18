@@ -1,0 +1,10 @@
+{
+  "query": "At what Super Bowl will Jewel be singing the national anthem?",
+  "response": [
+    "doc_6203.txt",
+    "doc_6196.txt",
+    "doc_6197.txt",
+    "doc_6195.txt",
+    "doc_6202.txt"
+  ]
+}

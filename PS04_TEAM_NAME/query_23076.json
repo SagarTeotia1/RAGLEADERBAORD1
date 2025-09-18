@@ -1,0 +1,10 @@
+{
+  "query": "Which Treaty is referenced as providing the framework for the agreement’s interpretation?",
+  "response": [
+    "doc_13350.txt",
+    "doc_10858.txt",
+    "doc_11020.txt",
+    "doc_7019.txt",
+    "doc_23109.txt"
+  ]
+}

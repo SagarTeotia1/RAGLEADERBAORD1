@@ -1,0 +1,10 @@
+{
+  "query": "What was a consequence of the 9/11 attacks on the U.S.?",
+  "response": [
+    "doc_2079.txt",
+    "doc_12537.txt",
+    "doc_16843.txt",
+    "doc_20686.txt",
+    "doc_22088.txt"
+  ]
+}

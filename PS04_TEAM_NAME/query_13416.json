@@ -1,0 +1,10 @@
+{
+  "query": "Which committees were responsible for the directives amending Directive 95/16/EC and Directive 91/157/EEC?",
+  "response": [
+    "doc_20795.txt",
+    "doc_20805.txt",
+    "doc_20813.txt",
+    "doc_20849.txt",
+    "doc_3021.txt"
+  ]
+}

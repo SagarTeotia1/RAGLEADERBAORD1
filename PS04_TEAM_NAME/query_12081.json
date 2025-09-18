@@ -1,0 +1,10 @@
+{
+  "query": "What did the President of Mexico compare Donald Trump to?",
+  "response": [
+    "doc_21183.txt",
+    "doc_21180.txt",
+    "doc_21175.txt",
+    "doc_23178.txt",
+    "doc_21188.txt"
+  ]
+}

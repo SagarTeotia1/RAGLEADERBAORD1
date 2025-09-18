@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the book by Betty Edwards that became a bestseller and is considered one of the most popular drawing instruction books?",
+  "response": [
+    "doc_7044.txt",
+    "doc_7045.txt",
+    "doc_7048.txt",
+    "doc_7042.txt",
+    "doc_7041.txt"
+  ]
+}

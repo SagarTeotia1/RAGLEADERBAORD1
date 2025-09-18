@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of Brian Crowley’s question to the Commission?",
+  "response": [
+    "doc_2635.txt",
+    "doc_23845.txt",
+    "doc_23789.txt",
+    "doc_14624.txt",
+    "doc_23870.txt"
+  ]
+}

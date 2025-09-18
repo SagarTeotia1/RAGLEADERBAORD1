@@ -1,0 +1,10 @@
+{
+  "query": "What’s the booth number for European Flavors at PMA Fresh Summit?",
+  "response": [
+    "doc_3079.txt",
+    "doc_19289.txt",
+    "doc_15389.txt",
+    "doc_1807.txt",
+    "doc_2057.txt"
+  ]
+}

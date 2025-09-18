@@ -1,0 +1,10 @@
+{
+  "query": "What was the amount spent on renovations at Two Trees’ 50 West 23rd Street?",
+  "response": [
+    "doc_2430.txt",
+    "doc_576.txt",
+    "doc_571.txt",
+    "doc_563.txt",
+    "doc_572.txt"
+  ]
+}

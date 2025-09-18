@@ -1,0 +1,10 @@
+{
+  "query": "What is the date of the Belarusian presidential elections?",
+  "response": [
+    "doc_4156.txt",
+    "doc_4159.txt",
+    "doc_4157.txt",
+    "doc_4155.txt",
+    "doc_23374.txt"
+  ]
+}

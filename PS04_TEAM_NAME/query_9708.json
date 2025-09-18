@@ -1,0 +1,10 @@
+{
+  "query": "Who brought Franz with him from *Hill Street Blues* to *Blue*?",
+  "response": [
+    "doc_5596.txt",
+    "doc_5598.txt",
+    "doc_5606.txt",
+    "doc_5605.txt",
+    "doc_5599.txt"
+  ]
+}

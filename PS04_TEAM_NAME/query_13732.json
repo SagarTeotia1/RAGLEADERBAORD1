@@ -1,0 +1,10 @@
+{
+  "query": "Is the Council aware of this extremely serious incident?",
+  "response": [
+    "doc_5701.txt",
+    "doc_5686.txt",
+    "doc_5666.txt",
+    "doc_5662.txt",
+    "doc_5670.txt"
+  ]
+}

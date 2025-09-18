@@ -1,0 +1,10 @@
+{
+  "query": "What did the Council adopt?",
+  "response": [
+    "doc_10308.txt",
+    "doc_8324.txt",
+    "doc_18908.txt",
+    "doc_3243.txt",
+    "doc_17964.txt"
+  ]
+}

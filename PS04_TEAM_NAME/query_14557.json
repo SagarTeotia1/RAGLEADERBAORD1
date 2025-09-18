@@ -1,0 +1,10 @@
+{
+  "query": "What is Holmes’ net worth, according to Forbes?",
+  "response": [
+    "doc_8414.txt",
+    "doc_8415.txt",
+    "doc_3527.txt",
+    "doc_4253.txt",
+    "doc_16224.txt"
+  ]
+}

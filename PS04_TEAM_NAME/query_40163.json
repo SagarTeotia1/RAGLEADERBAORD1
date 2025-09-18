@@ -1,0 +1,10 @@
+{
+  "query": "What year did Cher win the Academy Award for Best Actress for her role in *Moonstruck*?",
+  "response": [
+    "doc_23508.txt",
+    "doc_23507.txt",
+    "doc_23515.txt",
+    "doc_23512.txt",
+    "doc_23509.txt"
+  ]
+}

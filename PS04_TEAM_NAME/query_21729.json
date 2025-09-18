@@ -1,0 +1,10 @@
+{
+  "query": "Who was the first Canadian involved in the RAF?",
+  "response": [
+    "doc_21264.txt",
+    "doc_21252.txt",
+    "doc_21258.txt",
+    "doc_21257.txt",
+    "doc_21251.txt"
+  ]
+}

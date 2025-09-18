@@ -1,0 +1,10 @@
+{
+  "query": "What is the EU’s stated goal regarding aid effectiveness, as highlighted in the passage?",
+  "response": [
+    "doc_18526.txt",
+    "doc_18515.txt",
+    "doc_18529.txt",
+    "doc_18514.txt",
+    "doc_18528.txt"
+  ]
+}

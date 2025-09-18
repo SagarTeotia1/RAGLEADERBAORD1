@@ -1,0 +1,10 @@
+{
+  "query": "When did “Once Upon a Time” premiere on ABC?",
+  "response": [
+    "doc_6604.txt",
+    "doc_6603.txt",
+    "doc_22314.txt",
+    "doc_6018.txt",
+    "doc_6016.txt"
+  ]
+}

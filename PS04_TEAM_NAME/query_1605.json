@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what musical style is exemplified by Gloria Gaynor’s “I Will Survive”?",
+  "response": [
+    "doc_901.txt",
+    "doc_905.txt",
+    "doc_899.txt",
+    "doc_903.txt",
+    "doc_902.txt"
+  ]
+}

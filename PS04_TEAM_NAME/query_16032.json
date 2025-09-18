@@ -1,0 +1,10 @@
+{
+  "query": "Which region of the United States ranks second in wheat production, and where is the main wheat production region located?",
+  "response": [
+    "doc_9282.txt",
+    "doc_9290.txt",
+    "doc_9291.txt",
+    "doc_9292.txt",
+    "doc_9279.txt"
+  ]
+}

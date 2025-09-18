@@ -1,0 +1,10 @@
+{
+  "query": "When did the 100 Series Shinkansen operate?",
+  "response": [
+    "doc_6901.txt",
+    "doc_6904.txt",
+    "doc_7134.txt",
+    "doc_12609.txt",
+    "doc_7146.txt"
+  ]
+}

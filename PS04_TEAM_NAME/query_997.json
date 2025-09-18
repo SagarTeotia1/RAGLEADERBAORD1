@@ -1,0 +1,10 @@
+{
+  "query": "Which New York City hotel is located on the west side of Grand Army Plaza?",
+  "response": [
+    "doc_563.txt",
+    "doc_565.txt",
+    "doc_574.txt",
+    "doc_572.txt",
+    "doc_575.txt"
+  ]
+}

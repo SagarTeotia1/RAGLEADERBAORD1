@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the saloon that Miss Kitty owned?",
+  "response": [
+    "doc_22684.txt",
+    "doc_22681.txt",
+    "doc_22679.txt",
+    "doc_22680.txt",
+    "doc_22683.txt"
+  ]
+}

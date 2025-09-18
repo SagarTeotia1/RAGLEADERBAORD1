@@ -1,0 +1,10 @@
+{
+  "query": "Who wrote the hymn “A Mighty Fortress is Our God”?",
+  "response": [
+    "doc_18414.txt",
+    "doc_18405.txt",
+    "doc_18418.txt",
+    "doc_18408.txt",
+    "doc_18401.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who is the leader of the Union forces that are seen in the provided texts?",
+  "response": [
+    "doc_7069.txt",
+    "doc_7052.txt",
+    "doc_7051.txt",
+    "doc_7053.txt",
+    "doc_7058.txt"
+  ]
+}

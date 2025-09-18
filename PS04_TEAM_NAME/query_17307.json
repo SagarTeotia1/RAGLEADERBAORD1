@@ -1,0 +1,10 @@
+{
+  "query": "According to the document, what is explicitly prohibited regarding the discussion of Islamic terrorist acts?",
+  "response": [
+    "doc_10031.txt",
+    "doc_21021.txt",
+    "doc_21007.txt",
+    "doc_21020.txt",
+    "doc_21006.txt"
+  ]
+}

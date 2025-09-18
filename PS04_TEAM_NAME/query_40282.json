@@ -1,0 +1,10 @@
+{
+  "query": "What roles did Alan Hale, Ben Johnson, Bruce Dern, and James MacArthur play in the film referenced?",
+  "response": [
+    "doc_23570.txt",
+    "doc_23561.txt",
+    "doc_22105.txt",
+    "doc_23562.txt",
+    "doc_23565.txt"
+  ]
+}

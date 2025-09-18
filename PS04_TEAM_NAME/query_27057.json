@@ -1,0 +1,10 @@
+{
+  "query": "What type of dogs are mentioned by name in the Bible, according to one of the snippets?",
+  "response": [
+    "doc_7447.txt",
+    "doc_7441.txt",
+    "doc_7437.txt",
+    "doc_15150.txt",
+    "doc_7438.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What statue does Garfield have?",
+  "response": [
+    "doc_12459.txt",
+    "doc_11198.txt",
+    "doc_7897.txt",
+    "doc_14643.txt",
+    "doc_7896.txt"
+  ]
+}

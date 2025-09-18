@@ -1,0 +1,10 @@
+{
+  "query": "What kind of novel did Gore Vidal initially start writing?",
+  "response": [
+    "doc_5771.txt",
+    "doc_14274.txt",
+    "doc_5102.txt",
+    "doc_5101.txt",
+    "doc_9245.txt"
+  ]
+}

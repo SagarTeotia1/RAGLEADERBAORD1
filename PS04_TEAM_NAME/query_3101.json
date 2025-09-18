@@ -1,0 +1,10 @@
+{
+  "query": "Which film features Steve McQueen?",
+  "response": [
+    "doc_1888.txt",
+    "doc_1894.txt",
+    "doc_1892.txt",
+    "doc_9788.txt",
+    "doc_23565.txt"
+  ]
+}

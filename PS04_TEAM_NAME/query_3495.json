@@ -1,0 +1,10 @@
+{
+  "query": "What country did the swimmer represent at the Olympics?",
+  "response": [
+    "doc_2062.txt",
+    "doc_8678.txt",
+    "doc_22769.txt",
+    "doc_15517.txt",
+    "doc_15519.txt"
+  ]
+}

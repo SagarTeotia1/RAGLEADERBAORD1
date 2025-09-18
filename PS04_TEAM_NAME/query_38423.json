@@ -1,0 +1,10 @@
+{
+  "query": "Which river is the longest in the New England region of the United States?",
+  "response": [
+    "doc_22543.txt",
+    "doc_22542.txt",
+    "doc_4199.txt",
+    "doc_11200.txt",
+    "doc_12371.txt"
+  ]
+}

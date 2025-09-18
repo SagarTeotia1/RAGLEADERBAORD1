@@ -1,0 +1,10 @@
+{
+  "query": "How many of Handel’s works were unpublished in the collection?",
+  "response": [
+    "doc_22961.txt",
+    "doc_22960.txt",
+    "doc_22959.txt",
+    "doc_22958.txt",
+    "doc_3556.txt"
+  ]
+}

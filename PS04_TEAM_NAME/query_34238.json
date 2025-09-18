@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of the permanent European Parliament post in Washington DC?",
+  "response": [
+    "doc_19907.txt",
+    "doc_8652.txt",
+    "doc_5723.txt",
+    "doc_17403.txt",
+    "doc_17355.txt"
+  ]
+}

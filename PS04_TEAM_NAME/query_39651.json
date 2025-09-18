@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what event contributed to changes in transport patterns within the Baltic Sea area?",
+  "response": [
+    "doc_23410.txt",
+    "doc_870.txt",
+    "doc_23409.txt",
+    "doc_878.txt",
+    "doc_78.txt"
+  ]
+}

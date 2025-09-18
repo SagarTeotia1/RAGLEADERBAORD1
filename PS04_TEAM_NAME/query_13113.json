@@ -1,0 +1,10 @@
+{
+  "query": "When was “The Seventh Seal” released?",
+  "response": [
+    "doc_7687.txt",
+    "doc_7686.txt",
+    "doc_7692.txt",
+    "doc_7679.txt",
+    "doc_7691.txt"
+  ]
+}

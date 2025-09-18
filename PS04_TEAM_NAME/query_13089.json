@@ -1,0 +1,10 @@
+{
+  "query": "Which film released in 1942 was the sequel to “Mexican Spitfire at Sea”?",
+  "response": [
+    "doc_12519.txt",
+    "doc_19558.txt",
+    "doc_9892.txt",
+    "doc_19572.txt",
+    "doc_8798.txt"
+  ]
+}

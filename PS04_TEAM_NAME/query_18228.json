@@ -1,0 +1,10 @@
+{
+  "query": "What award did Smith receive in 2013, and in what category?",
+  "response": [
+    "doc_7818.txt",
+    "doc_7825.txt",
+    "doc_5767.txt",
+    "doc_7829.txt",
+    "doc_7817.txt"
+  ]
+}

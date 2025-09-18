@@ -1,0 +1,10 @@
+{
+  "query": "What does the Norse word “vindauga” mean?",
+  "response": [
+    "doc_12508.txt",
+    "doc_12505.txt",
+    "doc_12509.txt",
+    "doc_12506.txt",
+    "doc_12512.txt"
+  ]
+}

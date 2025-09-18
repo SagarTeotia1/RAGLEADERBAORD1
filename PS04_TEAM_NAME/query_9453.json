@@ -1,0 +1,10 @@
+{
+  "query": "Besides Belgian chocolate, what other European products have been subject to import bans by China?",
+  "response": [
+    "doc_5455.txt",
+    "doc_18124.txt",
+    "doc_11221.txt",
+    "doc_9986.txt",
+    "doc_12882.txt"
+  ]
+}

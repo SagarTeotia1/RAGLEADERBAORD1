@@ -1,0 +1,10 @@
+{
+  "query": "What state did Dick Cheney represent in Congress between 1979 and 1989?",
+  "response": [
+    "doc_2561.txt",
+    "doc_2560.txt",
+    "doc_2559.txt",
+    "doc_2562.txt",
+    "doc_2569.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where did the characters in *My Big Fat Greek Wedding* hold their reception?",
+  "response": [
+    "doc_18219.txt",
+    "doc_18211.txt",
+    "doc_18212.txt",
+    "doc_18216.txt",
+    "doc_575.txt"
+  ]
+}

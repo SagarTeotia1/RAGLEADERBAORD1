@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the URLs, what was the score of Utah’s season-opener against South Carolina Upstate?",
+  "response": [
+    "doc_18567.txt",
+    "doc_18566.txt",
+    "doc_20074.txt",
+    "doc_8869.txt",
+    "doc_24248.txt"
+  ]
+}

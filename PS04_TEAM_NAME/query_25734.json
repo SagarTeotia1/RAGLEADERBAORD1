@@ -1,0 +1,10 @@
+{
+  "query": "What was a notable activity occurring in Mexico during the timeframe of the provided documents, as referenced in the “Messagforum” excerpt?",
+  "response": [
+    "doc_21184.txt",
+    "doc_21179.txt",
+    "doc_21185.txt",
+    "doc_21189.txt",
+    "doc_21180.txt"
+  ]
+}

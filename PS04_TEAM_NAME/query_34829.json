@@ -1,0 +1,10 @@
+{
+  "query": "What activity are children participating in that leads to a conflict, as described in the “Blunt Talk” review?",
+  "response": [
+    "doc_20667.txt",
+    "doc_20660.txt",
+    "doc_20661.txt",
+    "doc_22089.txt",
+    "doc_20273.txt"
+  ]
+}

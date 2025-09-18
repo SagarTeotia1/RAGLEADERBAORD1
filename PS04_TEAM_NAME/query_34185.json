@@ -1,0 +1,10 @@
+{
+  "query": "What type of story did John Grisham write that involved suing an insurance company?",
+  "response": [
+    "doc_19879.txt",
+    "doc_19878.txt",
+    "doc_19881.txt",
+    "doc_19880.txt",
+    "doc_19884.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the relationship between the Upper Peninsula and the rest of Michigan?",
+  "response": [
+    "doc_18421.txt",
+    "doc_18420.txt",
+    "doc_18425.txt",
+    "doc_18422.txt",
+    "doc_18423.txt"
+  ]
+}

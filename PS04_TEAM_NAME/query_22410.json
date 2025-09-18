@@ -1,0 +1,10 @@
+{
+  "query": "In 1997, what significant change occurred within the Universiti Tenaga Nasional?",
+  "response": [
+    "doc_12911.txt",
+    "doc_15231.txt",
+    "doc_19737.txt",
+    "doc_19738.txt",
+    "doc_11401.txt"
+  ]
+}

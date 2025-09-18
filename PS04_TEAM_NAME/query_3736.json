@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Johnny Depp experience a drug overdose outside The Viper Room?",
+  "response": [
+    "doc_2197.txt",
+    "doc_2193.txt",
+    "doc_2192.txt",
+    "doc_2195.txt",
+    "doc_2191.txt"
+  ]
+}

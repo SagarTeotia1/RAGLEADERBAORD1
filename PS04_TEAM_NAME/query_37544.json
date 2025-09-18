@@ -1,0 +1,10 @@
+{
+  "query": "Where was the original Tiffany & Young store located?",
+  "response": [
+    "doc_21996.txt",
+    "doc_22000.txt",
+    "doc_21993.txt",
+    "doc_21995.txt",
+    "doc_21994.txt"
+  ]
+}

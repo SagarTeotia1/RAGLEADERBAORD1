@@ -1,0 +1,10 @@
+{
+  "query": "According to the assessment of air quality in Shenandoah National Park, what type of aquatic life was negatively impacted by acidic episodes?",
+  "response": [
+    "doc_19798.txt",
+    "doc_19784.txt",
+    "doc_19799.txt",
+    "doc_19800.txt",
+    "doc_19783.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did Rosy become the first secretary of the United States?",
+  "response": [
+    "doc_48.txt",
+    "doc_12528.txt",
+    "doc_57.txt",
+    "doc_54.txt",
+    "doc_49.txt"
+  ]
+}

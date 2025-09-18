@@ -1,0 +1,10 @@
+{
+  "query": "When were the 2nd Tony Awards held?",
+  "response": [
+    "doc_13456.txt",
+    "doc_14575.txt",
+    "doc_9835.txt",
+    "doc_17095.txt",
+    "doc_17912.txt"
+  ]
+}

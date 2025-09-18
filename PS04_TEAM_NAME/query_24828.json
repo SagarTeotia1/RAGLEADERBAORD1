@@ -1,0 +1,10 @@
+{
+  "query": "What identification is required to take a domestic flight according to the Secure Air Travel Regulations?",
+  "response": [
+    "doc_14433.txt",
+    "doc_7909.txt",
+    "doc_14430.txt",
+    "doc_584.txt",
+    "doc_6989.txt"
+  ]
+}

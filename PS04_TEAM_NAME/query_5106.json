@@ -1,0 +1,10 @@
+{
+  "query": "What was a significant event related to Northwest Orient Airlines in 1971?",
+  "response": [
+    "doc_2987.txt",
+    "doc_2984.txt",
+    "doc_2986.txt",
+    "doc_2995.txt",
+    "doc_2990.txt"
+  ]
+}

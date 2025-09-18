@@ -1,0 +1,10 @@
+{
+  "query": "What year did Bonnie and Clyde drive their 1934 Ford Model 730 Deluxe Sedan?",
+  "response": [
+    "doc_7735.txt",
+    "doc_7727.txt",
+    "doc_7731.txt",
+    "doc_7737.txt",
+    "doc_4872.txt"
+  ]
+}

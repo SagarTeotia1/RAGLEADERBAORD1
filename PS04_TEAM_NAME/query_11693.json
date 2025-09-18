@@ -1,0 +1,10 @@
+{
+  "query": "What degrees does Michael Savage hold?",
+  "response": [
+    "doc_8986.txt",
+    "doc_8990.txt",
+    "doc_8982.txt",
+    "doc_8994.txt",
+    "doc_8987.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In 1900, what position did a legislator hold in Iowa before being elected to the U.S. Congress?",
+  "response": [
+    "doc_23151.txt",
+    "doc_23157.txt",
+    "doc_23152.txt",
+    "doc_23155.txt",
+    "doc_23153.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific pledge did representatives make in support of the Declaration?",
+  "response": [
+    "doc_19845.txt",
+    "doc_19852.txt",
+    "doc_19846.txt",
+    "doc_19850.txt",
+    "doc_19842.txt"
+  ]
+}

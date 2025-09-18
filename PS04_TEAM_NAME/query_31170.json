@@ -1,0 +1,10 @@
+{
+  "query": "What is the potential impact on commercial traffic to the Saginaw area docks due to the Act?",
+  "response": [
+    "doc_23219.txt",
+    "doc_23620.txt",
+    "doc_19653.txt",
+    "doc_19652.txt",
+    "doc_6749.txt"
+  ]
+}

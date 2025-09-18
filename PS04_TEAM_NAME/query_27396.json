@@ -1,0 +1,10 @@
+{
+  "query": "By 1942, what territory did Germany already control?",
+  "response": [
+    "doc_10771.txt",
+    "doc_10775.txt",
+    "doc_10772.txt",
+    "doc_10774.txt",
+    "doc_10777.txt"
+  ]
+}

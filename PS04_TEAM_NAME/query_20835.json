@@ -1,0 +1,10 @@
+{
+  "query": "How many people were expected to watch the Live 8 event?",
+  "response": [
+    "doc_12010.txt",
+    "doc_12017.txt",
+    "doc_12019.txt",
+    "doc_12024.txt",
+    "doc_12020.txt"
+  ]
+}

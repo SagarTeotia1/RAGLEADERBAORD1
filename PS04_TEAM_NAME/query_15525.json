@@ -1,0 +1,10 @@
+{
+  "query": "In what decade did Jim Morrison live in a home on Rothdell Trail?",
+  "response": [
+    "doc_9009.txt",
+    "doc_9001.txt",
+    "doc_9016.txt",
+    "doc_8999.txt",
+    "doc_9012.txt"
+  ]
+}

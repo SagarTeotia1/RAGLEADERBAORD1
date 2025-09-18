@@ -1,0 +1,10 @@
+{
+  "query": "Did any of the mentioned bands (Bucks Fizz, Sugababes, Fleetwood Mac) have a member achieve a number one hit?",
+  "response": [
+    "doc_3476.txt",
+    "doc_3470.txt",
+    "doc_3475.txt",
+    "doc_3473.txt",
+    "doc_3479.txt"
+  ]
+}

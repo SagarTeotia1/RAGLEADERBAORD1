@@ -1,0 +1,10 @@
+{
+  "query": "What is Honolulu’s status in relation to Hawaii?",
+  "response": [
+    "doc_21636.txt",
+    "doc_21635.txt",
+    "doc_21646.txt",
+    "doc_4686.txt",
+    "doc_21638.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the total amount decommitted under the N+2 rule in 2004, and what percentage of the corresponding commitments of 2001 did it represent?",
+  "response": [
+    "doc_17502.txt",
+    "doc_17501.txt",
+    "doc_9493.txt",
+    "doc_17503.txt",
+    "doc_6027.txt"
+  ]
+}

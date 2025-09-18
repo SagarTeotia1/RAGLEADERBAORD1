@@ -1,0 +1,10 @@
+{
+  "query": "What roles has the actor Whitworth portrayed in films like *Whitworth*, *30 Days of...*, and *Moll Flanders*?",
+  "response": [
+    "doc_185.txt",
+    "doc_6006.txt",
+    "doc_8655.txt",
+    "doc_15709.txt",
+    "doc_215.txt"
+  ]
+}

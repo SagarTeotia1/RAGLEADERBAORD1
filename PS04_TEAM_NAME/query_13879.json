@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked articles, how many states does a Republican candidate need to win to be considered a nominee at the Republican National Convention?",
+  "response": [
+    "doc_8071.txt",
+    "doc_4201.txt",
+    "doc_4206.txt",
+    "doc_5978.txt",
+    "doc_5981.txt"
+  ]
+}

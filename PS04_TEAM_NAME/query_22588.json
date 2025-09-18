@@ -1,0 +1,10 @@
+{
+  "query": "How much more did the Steelers favor the receiver compared to other teams?",
+  "response": [
+    "doc_12999.txt",
+    "doc_13000.txt",
+    "doc_12989.txt",
+    "doc_13003.txt",
+    "doc_13002.txt"
+  ]
+}

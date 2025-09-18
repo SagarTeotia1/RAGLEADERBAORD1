@@ -1,0 +1,10 @@
+{
+  "query": "What two documents did the Commission cite as outlining the challenges facing Europe’s universities?",
+  "response": [
+    "doc_5379.txt",
+    "doc_5384.txt",
+    "doc_5375.txt",
+    "doc_5376.txt",
+    "doc_5385.txt"
+  ]
+}

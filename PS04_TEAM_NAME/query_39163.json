@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what does Trump believe about models?",
+  "response": [
+    "doc_23181.txt",
+    "doc_22931.txt",
+    "doc_23182.txt",
+    "doc_7697.txt",
+    "doc_7244.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What year did George Deukmejian become California’s governor?",
+  "response": [
+    "doc_8780.txt",
+    "doc_8775.txt",
+    "doc_8779.txt",
+    "doc_8776.txt",
+    "doc_8774.txt"
+  ]
+}

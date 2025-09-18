@@ -1,0 +1,10 @@
+{
+  "query": "Which film by Red Queen Productions received a Gemini Award?",
+  "response": [
+    "doc_9711.txt",
+    "doc_9710.txt",
+    "doc_9707.txt",
+    "doc_9706.txt",
+    "doc_9708.txt"
+  ]
+}

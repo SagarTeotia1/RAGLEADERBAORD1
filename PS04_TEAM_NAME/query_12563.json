@@ -1,0 +1,10 @@
+{
+  "query": "What type of transportation was used to connect most cities in Russia after the breakup of the Soviet Union?",
+  "response": [
+    "doc_23271.txt",
+    "doc_5501.txt",
+    "doc_19732.txt",
+    "doc_23267.txt",
+    "doc_23269.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What event takes place annually in Sturgis, South Dakota?",
+  "response": [
+    "doc_16012.txt",
+    "doc_16013.txt",
+    "doc_16019.txt",
+    "doc_16020.txt",
+    "doc_16014.txt"
+  ]
+}

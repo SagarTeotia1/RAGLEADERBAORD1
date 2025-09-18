@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the \"Red Tour\" begin and conclude?",
+  "response": [
+    "doc_5568.txt",
+    "doc_2403.txt",
+    "doc_2404.txt",
+    "doc_2540.txt",
+    "doc_2535.txt"
+  ]
+}

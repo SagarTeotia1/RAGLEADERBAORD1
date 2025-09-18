@@ -1,0 +1,10 @@
+{
+  "query": "What is the University of Adelaide associated with in terms of Nobel laureates?",
+  "response": [
+    "doc_12813.txt",
+    "doc_12814.txt",
+    "doc_12819.txt",
+    "doc_12815.txt",
+    "doc_5609.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who painted the crayon portrait of Christina Rossetti, and what evidence of beauty remains in it?",
+  "response": [
+    "doc_6309.txt",
+    "doc_6310.txt",
+    "doc_6301.txt",
+    "doc_6304.txt",
+    "doc_6305.txt"
+  ]
+}

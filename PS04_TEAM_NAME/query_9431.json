@@ -1,0 +1,10 @@
+{
+  "query": "Which record label released music by Joe Stubbs, the brother of Levi Stubbs?",
+  "response": [
+    "doc_2416.txt",
+    "doc_8014.txt",
+    "doc_8025.txt",
+    "doc_8010.txt",
+    "doc_9464.txt"
+  ]
+}

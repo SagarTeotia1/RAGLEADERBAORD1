@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Kish’s family lineage?",
+  "response": [
+    "doc_1249.txt",
+    "doc_1252.txt",
+    "doc_1250.txt",
+    "doc_1236.txt",
+    "doc_1241.txt"
+  ]
+}

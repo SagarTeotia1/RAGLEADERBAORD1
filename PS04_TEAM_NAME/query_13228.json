@@ -1,0 +1,10 @@
+{
+  "query": "What was Ellie’s role in a previous Footlights production mentioned in the blog post?",
+  "response": [
+    "doc_22315.txt",
+    "doc_6572.txt",
+    "doc_21086.txt",
+    "doc_22314.txt",
+    "doc_19023.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When does the Advent season begin according to the provided texts?",
+  "response": [
+    "doc_9658.txt",
+    "doc_9664.txt",
+    "doc_9657.txt",
+    "doc_9650.txt",
+    "doc_9665.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was King Minos’s motivation for hiding his shame?",
+  "response": [
+    "doc_18193.txt",
+    "doc_18204.txt",
+    "doc_18205.txt",
+    "doc_18208.txt",
+    "doc_18206.txt"
+  ]
+}

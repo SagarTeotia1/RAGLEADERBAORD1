@@ -1,0 +1,10 @@
+{
+  "query": "Which actor played Mr. Mooney on *The Lucy Show*?",
+  "response": [
+    "doc_10349.txt",
+    "doc_10361.txt",
+    "doc_10353.txt",
+    "doc_10363.txt",
+    "doc_10359.txt"
+  ]
+}

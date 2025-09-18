@@ -1,0 +1,10 @@
+{
+  "query": "What was Boris Yeltsin’s role in the military invasion of Chechnya?",
+  "response": [
+    "doc_23268.txt",
+    "doc_23267.txt",
+    "doc_23269.txt",
+    "doc_23272.txt",
+    "doc_23265.txt"
+  ]
+}

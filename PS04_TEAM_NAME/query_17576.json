@@ -1,0 +1,10 @@
+{
+  "query": "According to Mr. Dalli, does the Commission believe the World Health Organization’s recommendations violate the World Trade Organization agreement?",
+  "response": [
+    "doc_10175.txt",
+    "doc_12941.txt",
+    "doc_20787.txt",
+    "doc_9361.txt",
+    "doc_20756.txt"
+  ]
+}

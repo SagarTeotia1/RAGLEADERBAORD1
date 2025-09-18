@@ -1,0 +1,10 @@
+{
+  "query": "What opera did Gian Carlo Menotti compose in 1951?",
+  "response": [
+    "doc_10469.txt",
+    "doc_10459.txt",
+    "doc_10457.txt",
+    "doc_10455.txt",
+    "doc_10471.txt"
+  ]
+}

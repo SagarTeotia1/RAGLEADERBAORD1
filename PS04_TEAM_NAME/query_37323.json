@@ -1,0 +1,10 @@
+{
+  "query": "What information did the Commission receive from the Spanish authorities regarding compliance with Council Directive 92/43/EEC?",
+  "response": [
+    "doc_16441.txt",
+    "doc_721.txt",
+    "doc_4317.txt",
+    "doc_22064.txt",
+    "doc_8398.txt"
+  ]
+}

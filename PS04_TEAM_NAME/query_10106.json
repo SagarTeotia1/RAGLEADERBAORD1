@@ -1,0 +1,10 @@
+{
+  "query": "Who directed “Illya Darling,” the musical based on “Never on Sunday”?",
+  "response": [
+    "doc_5867.txt",
+    "doc_244.txt",
+    "doc_7556.txt",
+    "doc_17926.txt",
+    "doc_17094.txt"
+  ]
+}

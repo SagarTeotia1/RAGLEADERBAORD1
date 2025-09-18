@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is considered Orson Welles’s finest film after *Citizen Kane*?",
+  "response": [
+    "doc_4926.txt",
+    "doc_4922.txt",
+    "doc_4916.txt",
+    "doc_4912.txt",
+    "doc_4925.txt"
+  ]
+}

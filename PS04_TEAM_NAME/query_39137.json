@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the television show starring David Jason featured in one of the links?",
+  "response": [
+    "doc_21248.txt",
+    "doc_22902.txt",
+    "doc_15853.txt",
+    "doc_19572.txt",
+    "doc_19571.txt"
+  ]
+}

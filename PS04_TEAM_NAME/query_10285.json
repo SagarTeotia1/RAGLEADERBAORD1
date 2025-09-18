@@ -1,0 +1,10 @@
+{
+  "query": "What happened during the 2016 House sit-in regarding the Democratic majority?",
+  "response": [
+    "doc_5980.txt",
+    "doc_1925.txt",
+    "doc_5966.txt",
+    "doc_1926.txt",
+    "doc_5976.txt"
+  ]
+}

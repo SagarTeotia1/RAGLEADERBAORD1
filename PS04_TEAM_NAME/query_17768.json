@@ -1,0 +1,10 @@
+{
+  "query": "Which rapporteur is responsible for the recommendation to the Council on the new EU-Russia agreement?",
+  "response": [
+    "doc_18357.txt",
+    "doc_10307.txt",
+    "doc_16789.txt",
+    "doc_16794.txt",
+    "doc_16786.txt"
+  ]
+}

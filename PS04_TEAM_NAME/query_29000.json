@@ -1,0 +1,10 @@
+{
+  "query": "Where was Martin born?",
+  "response": [
+    "doc_10359.txt",
+    "doc_8375.txt",
+    "doc_8370.txt",
+    "doc_10361.txt",
+    "doc_8369.txt"
+  ]
+}

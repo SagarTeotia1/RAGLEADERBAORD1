@@ -1,0 +1,10 @@
+{
+  "query": "What information does the Commission specifically seek regarding vaccines?",
+  "response": [
+    "doc_17405.txt",
+    "doc_23845.txt",
+    "doc_16280.txt",
+    "doc_24003.txt",
+    "doc_23024.txt"
+  ]
+}

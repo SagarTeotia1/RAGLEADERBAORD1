@@ -1,0 +1,10 @@
+{
+  "query": "In what year was a plaque erected honoring a prominent figure associated with a church in Jamaica Plain?",
+  "response": [
+    "doc_22819.txt",
+    "doc_22813.txt",
+    "doc_22815.txt",
+    "doc_22827.txt",
+    "doc_22824.txt"
+  ]
+}

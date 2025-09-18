@@ -1,0 +1,10 @@
+{
+  "query": "What was Lincoln's role during his first term as president, according to one of the linked articles?",
+  "response": [
+    "doc_53.txt",
+    "doc_7057.txt",
+    "doc_22455.txt",
+    "doc_7052.txt",
+    "doc_22445.txt"
+  ]
+}

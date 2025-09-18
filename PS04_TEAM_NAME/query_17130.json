@@ -1,0 +1,10 @@
+{
+  "query": "What year was the animated film “Cheburashka Goes to School” released?",
+  "response": [
+    "doc_9909.txt",
+    "doc_9908.txt",
+    "doc_3307.txt",
+    "doc_3313.txt",
+    "doc_3525.txt"
+  ]
+}

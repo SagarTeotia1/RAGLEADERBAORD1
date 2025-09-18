@@ -1,0 +1,10 @@
+{
+  "query": "What types of research projects does the Agency analyze for potential regulatory follow-up measures?",
+  "response": [
+    "doc_23627.txt",
+    "doc_7099.txt",
+    "doc_8142.txt",
+    "doc_24003.txt",
+    "doc_20695.txt"
+  ]
+}

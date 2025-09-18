@@ -1,0 +1,10 @@
+{
+  "query": "In 1965, Alice Walker met whom, and what was his profession?",
+  "response": [
+    "doc_23256.txt",
+    "doc_23259.txt",
+    "doc_23254.txt",
+    "doc_14081.txt",
+    "doc_23251.txt"
+  ]
+}

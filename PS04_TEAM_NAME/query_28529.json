@@ -1,0 +1,10 @@
+{
+  "query": "What happened in Minnesota in November 2002?",
+  "response": [
+    "doc_16616.txt",
+    "doc_16612.txt",
+    "doc_16619.txt",
+    "doc_16620.txt",
+    "doc_16615.txt"
+  ]
+}

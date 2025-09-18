@@ -1,0 +1,10 @@
+{
+  "query": "Which movie did Talia Shire star in as Connie?",
+  "response": [
+    "doc_10922.txt",
+    "doc_10927.txt",
+    "doc_10924.txt",
+    "doc_10925.txt",
+    "doc_10923.txt"
+  ]
+}

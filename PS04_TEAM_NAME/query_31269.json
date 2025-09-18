@@ -1,0 +1,10 @@
+{
+  "query": "Who is Bob Eubanks?",
+  "response": [
+    "doc_18239.txt",
+    "doc_18240.txt",
+    "doc_22056.txt",
+    "doc_18871.txt",
+    "doc_6620.txt"
+  ]
+}

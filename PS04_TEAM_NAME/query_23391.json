@@ -1,0 +1,10 @@
+{
+  "query": "What types of arts did Anna Braden explore while walking in the park?",
+  "response": [
+    "doc_354.txt",
+    "doc_6960.txt",
+    "doc_14735.txt",
+    "doc_16525.txt",
+    "doc_9371.txt"
+  ]
+}

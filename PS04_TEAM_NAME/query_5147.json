@@ -1,0 +1,10 @@
+{
+  "query": "What types of infringements does this Regulation specifically address?",
+  "response": [
+    "doc_3005.txt",
+    "doc_2829.txt",
+    "doc_16441.txt",
+    "doc_3012.txt",
+    "doc_12089.txt"
+  ]
+}

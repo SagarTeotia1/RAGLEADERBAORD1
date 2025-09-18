@@ -1,0 +1,10 @@
+{
+  "query": "What crops are grown in India, and what is the average precipitation required for wheat cultivation there?",
+  "response": [
+    "doc_9289.txt",
+    "doc_9290.txt",
+    "doc_9278.txt",
+    "doc_9288.txt",
+    "doc_9283.txt"
+  ]
+}

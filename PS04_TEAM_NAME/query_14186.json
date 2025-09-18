@@ -1,0 +1,10 @@
+{
+  "query": "What year was a specific cabbage variety introduced from Russia?",
+  "response": [
+    "doc_8233.txt",
+    "doc_9284.txt",
+    "doc_10687.txt",
+    "doc_3137.txt",
+    "doc_9720.txt"
+  ]
+}

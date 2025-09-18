@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a New York Times article about Hollywood Walk of Fame?",
+  "response": [
+    "doc_11747.txt",
+    "doc_11754.txt",
+    "doc_11749.txt",
+    "doc_11752.txt",
+    "doc_11751.txt"
+  ]
+}

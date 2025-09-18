@@ -1,0 +1,10 @@
+{
+  "query": "What song did the individual hear that influenced their move to China?",
+  "response": [
+    "doc_8302.txt",
+    "doc_1050.txt",
+    "doc_20293.txt",
+    "doc_1049.txt",
+    "doc_1661.txt"
+  ]
+}

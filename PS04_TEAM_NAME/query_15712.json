@@ -1,0 +1,10 @@
+{
+  "query": "What additional funding was the Commission planning to allocate for information and promotion programs related to the E. coli crisis?",
+  "response": [
+    "doc_9110.txt",
+    "doc_9111.txt",
+    "doc_17587.txt",
+    "doc_22712.txt",
+    "doc_3827.txt"
+  ]
+}

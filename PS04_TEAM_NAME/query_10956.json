@@ -1,0 +1,10 @@
+{
+  "query": "What is the legal status of the declaration from the Convention that led to the misunderstanding?",
+  "response": [
+    "doc_6343.txt",
+    "doc_1213.txt",
+    "doc_5583.txt",
+    "doc_8324.txt",
+    "doc_15944.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Ed during an event involving a policeman's helmet?",
+  "response": [
+    "doc_15437.txt",
+    "doc_4149.txt",
+    "doc_4392.txt",
+    "doc_4151.txt",
+    "doc_4148.txt"
+  ]
+}

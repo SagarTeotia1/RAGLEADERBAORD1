@@ -1,0 +1,10 @@
+{
+  "query": "Which English counties are mentioned as being most productive in poultry, according to the passage?",
+  "response": [
+    "doc_19437.txt",
+    "doc_19449.txt",
+    "doc_19444.txt",
+    "doc_19445.txt",
+    "doc_19443.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what do wild turkeys in Montana typically eat?",
+  "response": [
+    "doc_19443.txt",
+    "doc_19441.txt",
+    "doc_19440.txt",
+    "doc_16554.txt",
+    "doc_4489.txt"
+  ]
+}

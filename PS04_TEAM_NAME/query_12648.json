@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what type of housing is offered at “The Jetty Senior Apartments”?",
+  "response": [
+    "doc_7360.txt",
+    "doc_7362.txt",
+    "doc_7365.txt",
+    "doc_7361.txt",
+    "doc_7367.txt"
+  ]
+}

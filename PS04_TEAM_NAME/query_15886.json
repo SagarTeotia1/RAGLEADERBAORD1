@@ -1,0 +1,10 @@
+{
+  "query": "What is one way to say “thank you” in Pig Latin, according to the text?",
+  "response": [
+    "doc_9196.txt",
+    "doc_9197.txt",
+    "doc_9200.txt",
+    "doc_9201.txt",
+    "doc_9198.txt"
+  ]
+}

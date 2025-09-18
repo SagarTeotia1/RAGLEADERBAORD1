@@ -1,0 +1,10 @@
+{
+  "query": "What is the Arnolds Park-based Rock Hall?",
+  "response": [
+    "doc_2792.txt",
+    "doc_2789.txt",
+    "doc_685.txt",
+    "doc_2796.txt",
+    "doc_2782.txt"
+  ]
+}

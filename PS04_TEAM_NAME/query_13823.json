@@ -1,0 +1,10 @@
+{
+  "query": "What was Virgin America’s ranking for 2015, according to a CNN article?",
+  "response": [
+    "doc_8043.txt",
+    "doc_2990.txt",
+    "doc_8036.txt",
+    "doc_8033.txt",
+    "doc_2987.txt"
+  ]
+}

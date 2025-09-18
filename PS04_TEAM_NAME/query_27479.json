@@ -1,0 +1,10 @@
+{
+  "query": "Which group wondered, “Say, do you remember... dancing in September” in a No. 1 R&B hit?",
+  "response": [
+    "doc_15970.txt",
+    "doc_6772.txt",
+    "doc_6767.txt",
+    "doc_7542.txt",
+    "doc_7541.txt"
+  ]
+}

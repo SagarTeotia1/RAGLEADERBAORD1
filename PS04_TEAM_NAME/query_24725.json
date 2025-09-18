@@ -1,0 +1,10 @@
+{
+  "query": "What year was the 2011 Annual Report published?",
+  "response": [
+    "doc_17964.txt",
+    "doc_9139.txt",
+    "doc_19143.txt",
+    "doc_9105.txt",
+    "doc_10402.txt"
+  ]
+}

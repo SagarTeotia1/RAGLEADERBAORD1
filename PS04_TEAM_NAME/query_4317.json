@@ -1,0 +1,10 @@
+{
+  "query": "Where is “Suddenly, Last Summer” being performed according to the Gambit New Orleans article?",
+  "response": [
+    "doc_2510.txt",
+    "doc_2508.txt",
+    "doc_2512.txt",
+    "doc_2511.txt",
+    "doc_2506.txt"
+  ]
+}

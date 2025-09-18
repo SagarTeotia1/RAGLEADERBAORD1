@@ -1,0 +1,10 @@
+{
+  "query": "What offer was made to the speaker related to Caltech?",
+  "response": [
+    "doc_1926.txt",
+    "doc_8783.txt",
+    "doc_5966.txt",
+    "doc_5965.txt",
+    "doc_5978.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which city is the Presidio located near?",
+  "response": [
+    "doc_16691.txt",
+    "doc_16682.txt",
+    "doc_16686.txt",
+    "doc_16685.txt",
+    "doc_16687.txt"
+  ]
+}

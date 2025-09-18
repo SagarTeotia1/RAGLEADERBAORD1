@@ -1,0 +1,10 @@
+{
+  "query": "Which game designer worked on products for both TSR and Wizards of the Coast?",
+  "response": [
+    "doc_20297.txt",
+    "doc_7627.txt",
+    "doc_20296.txt",
+    "doc_11770.txt",
+    "doc_11771.txt"
+  ]
+}

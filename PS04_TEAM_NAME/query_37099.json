@@ -1,0 +1,10 @@
+{
+  "query": "Where does New Mexico State Road 501 end, and what security measures are in place when entering that area?",
+  "response": [
+    "doc_20371.txt",
+    "doc_20376.txt",
+    "doc_20370.txt",
+    "doc_20373.txt",
+    "doc_20374.txt"
+  ]
+}

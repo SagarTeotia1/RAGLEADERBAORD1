@@ -1,0 +1,10 @@
+{
+  "query": "In what city was Elmore Leonard’s home in Bloomfield Village located?",
+  "response": [
+    "doc_765.txt",
+    "doc_764.txt",
+    "doc_766.txt",
+    "doc_769.txt",
+    "doc_771.txt"
+  ]
+}

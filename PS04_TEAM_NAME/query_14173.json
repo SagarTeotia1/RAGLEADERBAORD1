@@ -1,0 +1,10 @@
+{
+  "query": "Where did the play *The Miracle Worker* take place, and when did it typically occur?",
+  "response": [
+    "doc_8216.txt",
+    "doc_8217.txt",
+    "doc_8212.txt",
+    "doc_8214.txt",
+    "doc_8211.txt"
+  ]
+}

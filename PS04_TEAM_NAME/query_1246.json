@@ -1,0 +1,10 @@
+{
+  "query": "With which band was Hilly Michaels primarily known for playing drums?",
+  "response": [
+    "doc_718.txt",
+    "doc_11128.txt",
+    "doc_2404.txt",
+    "doc_11127.txt",
+    "doc_15739.txt"
+  ]
+}

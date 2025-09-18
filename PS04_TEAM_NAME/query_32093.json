@@ -1,0 +1,10 @@
+{
+  "query": "What color is the leaf of *A. tricolor* according to the first passage?",
+  "response": [
+    "doc_18705.txt",
+    "doc_18706.txt",
+    "doc_18708.txt",
+    "doc_18710.txt",
+    "doc_18709.txt"
+  ]
+}

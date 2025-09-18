@@ -1,0 +1,10 @@
+{
+  "query": "What was the Pittsburgh Penguins’ record during the 2011–12 season?",
+  "response": [
+    "doc_1993.txt",
+    "doc_21626.txt",
+    "doc_2003.txt",
+    "doc_21628.txt",
+    "doc_1994.txt"
+  ]
+}

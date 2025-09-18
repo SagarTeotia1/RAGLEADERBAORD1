@@ -1,0 +1,10 @@
+{
+  "query": "Since what year have annual EU-China summits been held?",
+  "response": [
+    "doc_18117.txt",
+    "doc_18116.txt",
+    "doc_18119.txt",
+    "doc_23720.txt",
+    "doc_18122.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was Arnold Schwarzenegger’s career before becoming a Hollywood star?",
+  "response": [
+    "doc_18587.txt",
+    "doc_18584.txt",
+    "doc_18586.txt",
+    "doc_18585.txt",
+    "doc_18588.txt"
+  ]
+}

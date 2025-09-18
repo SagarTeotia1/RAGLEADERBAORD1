@@ -1,0 +1,10 @@
+{
+  "query": "What is a common rating given to Ben & Jerry’s ice cream, as mentioned in one of the snippets?",
+  "response": [
+    "doc_11901.txt",
+    "doc_11889.txt",
+    "doc_11890.txt",
+    "doc_11906.txt",
+    "doc_11904.txt"
+  ]
+}

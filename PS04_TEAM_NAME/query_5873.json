@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is the shortest route a Russian air attack could take to reach North America?",
+  "response": [
+    "doc_3404.txt",
+    "doc_3416.txt",
+    "doc_3406.txt",
+    "doc_3412.txt",
+    "doc_3407.txt"
+  ]
+}

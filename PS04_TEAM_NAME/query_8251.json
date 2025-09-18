@@ -1,0 +1,10 @@
+{
+  "query": "Under which Labour Prime Minister did the immigration policy become a serious political issue?",
+  "response": [
+    "doc_4773.txt",
+    "doc_4771.txt",
+    "doc_4780.txt",
+    "doc_4784.txt",
+    "doc_4770.txt"
+  ]
+}

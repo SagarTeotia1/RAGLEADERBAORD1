@@ -1,0 +1,10 @@
+{
+  "query": "During the American Revolutionary War, which city served as the temporary capital of the United States?",
+  "response": [
+    "doc_2709.txt",
+    "doc_2711.txt",
+    "doc_2706.txt",
+    "doc_2710.txt",
+    "doc_2705.txt"
+  ]
+}

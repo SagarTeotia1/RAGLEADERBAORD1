@@ -1,0 +1,10 @@
+{
+  "query": "What year did the first West Coast chapter of the organization mentioned in the passage form in Los Angeles, California?",
+  "response": [
+    "doc_23162.txt",
+    "doc_23161.txt",
+    "doc_23158.txt",
+    "doc_23164.txt",
+    "doc_23160.txt"
+  ]
+}

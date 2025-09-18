@@ -1,0 +1,10 @@
+{
+  "query": "According to Article 2, what is the monetary limit for claims covered by this Regulation?",
+  "response": [
+    "doc_3429.txt",
+    "doc_3439.txt",
+    "doc_3430.txt",
+    "doc_15591.txt",
+    "doc_3432.txt"
+  ]
+}

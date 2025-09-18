@@ -1,0 +1,10 @@
+{
+  "query": "How far is Levidi from Tripoli?",
+  "response": [
+    "doc_14199.txt",
+    "doc_3269.txt",
+    "doc_3276.txt",
+    "doc_14206.txt",
+    "doc_3268.txt"
+  ]
+}

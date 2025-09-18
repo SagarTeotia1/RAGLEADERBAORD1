@@ -1,0 +1,10 @@
+{
+  "query": "Where does the play *Romeo and Juliet* begin?",
+  "response": [
+    "doc_23473.txt",
+    "doc_23472.txt",
+    "doc_8894.txt",
+    "doc_14830.txt",
+    "doc_8899.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the phone number associated with William Eason in Irvine, California?",
+  "response": [
+    "doc_11324.txt",
+    "doc_11323.txt",
+    "doc_5960.txt",
+    "doc_5957.txt",
+    "doc_8991.txt"
+  ]
+}

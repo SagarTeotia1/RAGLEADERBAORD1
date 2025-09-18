@@ -1,0 +1,10 @@
+{
+  "query": "What is the total amount of development aid allocated to Madagascar by the Community through the 9th European Development Fund (EDF)?",
+  "response": [
+    "doc_9890.txt",
+    "doc_7760.txt",
+    "doc_9142.txt",
+    "doc_9137.txt",
+    "doc_13872.txt"
+  ]
+}

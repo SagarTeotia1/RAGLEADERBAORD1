@@ -1,0 +1,10 @@
+{
+  "query": "Who originally voiced Snow White?",
+  "response": [
+    "doc_23866.txt",
+    "doc_22314.txt",
+    "doc_18940.txt",
+    "doc_17198.txt",
+    "doc_17199.txt"
+  ]
+}

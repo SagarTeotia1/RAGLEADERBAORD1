@@ -1,0 +1,10 @@
+{
+  "query": "Which novel won the Betty Trask Award and was later adapted for film, according to the provided links?",
+  "response": [
+    "doc_3523.txt",
+    "doc_5763.txt",
+    "doc_5765.txt",
+    "doc_21089.txt",
+    "doc_5767.txt"
+  ]
+}

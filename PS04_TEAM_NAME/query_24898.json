@@ -1,0 +1,10 @@
+{
+  "query": "Where were the two businesses located in relation to the Center Theater?",
+  "response": [
+    "doc_21996.txt",
+    "doc_21993.txt",
+    "doc_21997.txt",
+    "doc_21998.txt",
+    "doc_22429.txt"
+  ]
+}

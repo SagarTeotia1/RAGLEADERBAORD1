@@ -1,0 +1,10 @@
+{
+  "query": "What car is the Anteros Coachworks based on?",
+  "response": [
+    "doc_17163.txt",
+    "doc_17151.txt",
+    "doc_17164.txt",
+    "doc_17157.txt",
+    "doc_17160.txt"
+  ]
+}

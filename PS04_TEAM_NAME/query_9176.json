@@ -1,0 +1,10 @@
+{
+  "query": "What specific EU expert report’s recommendations should be implemented without delay, and what action is being called for regarding its revisions?",
+  "response": [
+    "doc_18529.txt",
+    "doc_3090.txt",
+    "doc_20830.txt",
+    "doc_21798.txt",
+    "doc_4677.txt"
+  ]
+}

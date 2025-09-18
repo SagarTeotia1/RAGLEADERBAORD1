@@ -1,0 +1,10 @@
+{
+  "query": "What natural disaster is described as “one of the worst in recorded history” in Vanuatu?",
+  "response": [
+    "doc_23105.txt",
+    "doc_23097.txt",
+    "doc_23104.txt",
+    "doc_23103.txt",
+    "doc_23096.txt"
+  ]
+}

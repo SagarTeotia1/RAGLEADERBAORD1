@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the European Parliament’s actions relate to enhancing linguistic and cultural customisation?",
+  "response": [
+    "doc_21128.txt",
+    "doc_161.txt",
+    "doc_3316.txt",
+    "doc_9173.txt",
+    "doc_17251.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the current risk estimate, including in the context of US tax legislation?",
+  "response": [
+    "doc_5560.txt",
+    "doc_13068.txt",
+    "doc_4677.txt",
+    "doc_19903.txt",
+    "doc_10496.txt"
+  ]
+}

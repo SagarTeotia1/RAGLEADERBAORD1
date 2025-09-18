@@ -1,0 +1,10 @@
+{
+  "query": "What does the University of Leicester’s style guide recommend regarding the use of numbers in academic writing?",
+  "response": [
+    "doc_14592.txt",
+    "doc_14112.txt",
+    "doc_14591.txt",
+    "doc_14597.txt",
+    "doc_14598.txt"
+  ]
+}

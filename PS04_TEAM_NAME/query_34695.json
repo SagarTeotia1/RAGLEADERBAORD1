@@ -1,0 +1,10 @@
+{
+  "query": "Where did Michael Jordan play college basketball?",
+  "response": [
+    "doc_20201.txt",
+    "doc_20200.txt",
+    "doc_20191.txt",
+    "doc_20189.txt",
+    "doc_20188.txt"
+  ]
+}

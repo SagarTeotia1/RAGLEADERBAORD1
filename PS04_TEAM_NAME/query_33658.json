@@ -1,0 +1,10 @@
+{
+  "query": "Which composer used melodic material based on a song in his opera, as mentioned in the Classical Diary article?",
+  "response": [
+    "doc_331.txt",
+    "doc_328.txt",
+    "doc_323.txt",
+    "doc_322.txt",
+    "doc_327.txt"
+  ]
+}

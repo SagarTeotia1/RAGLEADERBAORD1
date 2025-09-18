@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the French colony in Eastern Canada mentioned in one of the excerpts?",
+  "response": [
+    "doc_10051.txt",
+    "doc_9249.txt",
+    "doc_10052.txt",
+    "doc_9251.txt",
+    "doc_10050.txt"
+  ]
+}

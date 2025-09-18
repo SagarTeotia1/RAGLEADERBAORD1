@@ -1,0 +1,10 @@
+{
+  "query": "What river did Don Young operate a barge operation along?",
+  "response": [
+    "doc_10895.txt",
+    "doc_10899.txt",
+    "doc_10896.txt",
+    "doc_10894.txt",
+    "doc_10893.txt"
+  ]
+}

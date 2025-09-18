@@ -1,0 +1,10 @@
+{
+  "query": "What was Brass Bancroft’s profession?",
+  "response": [
+    "doc_19569.txt",
+    "doc_19572.txt",
+    "doc_19574.txt",
+    "doc_19556.txt",
+    "doc_19564.txt"
+  ]
+}

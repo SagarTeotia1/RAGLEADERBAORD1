@@ -1,0 +1,10 @@
+{
+  "query": "What inspired Grant Wood’s painting of Paul Revere?",
+  "response": [
+    "doc_19976.txt",
+    "doc_22813.txt",
+    "doc_19975.txt",
+    "doc_22824.txt",
+    "doc_4305.txt"
+  ]
+}

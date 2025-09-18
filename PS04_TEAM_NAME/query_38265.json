@@ -1,0 +1,10 @@
+{
+  "query": "Which general’s name was associated with the Army of the Potomac?",
+  "response": [
+    "doc_7051.txt",
+    "doc_22444.txt",
+    "doc_22447.txt",
+    "doc_7052.txt",
+    "doc_22445.txt"
+  ]
+}

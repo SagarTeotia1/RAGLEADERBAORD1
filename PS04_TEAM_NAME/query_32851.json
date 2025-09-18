@@ -1,0 +1,10 @@
+{
+  "query": "What resolutions did the 'Socrates' programme reference?",
+  "response": [
+    "doc_17264.txt",
+    "doc_17487.txt",
+    "doc_17488.txt",
+    "doc_17491.txt",
+    "doc_19145.txt"
+  ]
+}

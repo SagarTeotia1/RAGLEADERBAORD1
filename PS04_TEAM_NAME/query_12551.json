@@ -1,0 +1,10 @@
+{
+  "query": "Who visited FDR aboard his houseboat, the Larooco?",
+  "response": [
+    "doc_22763.txt",
+    "doc_12519.txt",
+    "doc_12676.txt",
+    "doc_12531.txt",
+    "doc_12518.txt"
+  ]
+}

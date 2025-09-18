@@ -1,0 +1,10 @@
+{
+  "query": "What locations are associated with the name \"Lucerne\"?",
+  "response": [
+    "doc_7348.txt",
+    "doc_13794.txt",
+    "doc_13800.txt",
+    "doc_13807.txt",
+    "doc_7343.txt"
+  ]
+}

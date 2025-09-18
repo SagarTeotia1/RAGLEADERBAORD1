@@ -1,0 +1,10 @@
+{
+  "query": "What kind of materials are available on microfilm from the University of Florida, as mentioned in one of the URLs?",
+  "response": [
+    "doc_19367.txt",
+    "doc_1353.txt",
+    "doc_19374.txt",
+    "doc_19371.txt",
+    "doc_4510.txt"
+  ]
+}

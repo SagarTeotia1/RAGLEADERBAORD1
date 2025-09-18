@@ -1,0 +1,10 @@
+{
+  "query": "Did the British actively engage in slave-trading?",
+  "response": [
+    "doc_9255.txt",
+    "doc_13471.txt",
+    "doc_13488.txt",
+    "doc_19474.txt",
+    "doc_23008.txt"
+  ]
+}

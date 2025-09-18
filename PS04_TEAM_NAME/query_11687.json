@@ -1,0 +1,10 @@
+{
+  "query": "When was the Parliament’s decision to initiate the Roma Pilot Project made?",
+  "response": [
+    "doc_6803.txt",
+    "doc_169.txt",
+    "doc_170.txt",
+    "doc_6804.txt",
+    "doc_171.txt"
+  ]
+}

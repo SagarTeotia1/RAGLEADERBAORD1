@@ -1,0 +1,10 @@
+{
+  "query": "Which studio produced the 1940 film *My Little Chickadee*?",
+  "response": [
+    "doc_14394.txt",
+    "doc_14390.txt",
+    "doc_14386.txt",
+    "doc_14389.txt",
+    "doc_14393.txt"
+  ]
+}

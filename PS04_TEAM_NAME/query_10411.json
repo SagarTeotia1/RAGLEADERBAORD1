@@ -1,0 +1,10 @@
+{
+  "query": "What event prompted Toby and Spencer to team up?",
+  "response": [
+    "doc_3700.txt",
+    "doc_17048.txt",
+    "doc_6038.txt",
+    "doc_5218.txt",
+    "doc_19283.txt"
+  ]
+}

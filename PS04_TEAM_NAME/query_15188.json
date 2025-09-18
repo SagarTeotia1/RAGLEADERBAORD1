@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “The Teahouse of the August Moon” released as a film?",
+  "response": [
+    "doc_8798.txt",
+    "doc_8797.txt",
+    "doc_8807.txt",
+    "doc_8796.txt",
+    "doc_8799.txt"
+  ]
+}

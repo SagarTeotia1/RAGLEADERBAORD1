@@ -1,0 +1,10 @@
+{
+  "query": "What musical was presented at the Riviera in 1962?",
+  "response": [
+    "doc_734.txt",
+    "doc_8894.txt",
+    "doc_8896.txt",
+    "doc_8899.txt",
+    "doc_23842.txt"
+  ]
+}

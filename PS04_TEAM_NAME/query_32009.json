@@ -1,0 +1,10 @@
+{
+  "query": "What is traditionally associated with the plant known as the \"Kaaps viooltje\"?",
+  "response": [
+    "doc_18707.txt",
+    "doc_18181.txt",
+    "doc_18187.txt",
+    "doc_13583.txt",
+    "doc_18179.txt"
+  ]
+}

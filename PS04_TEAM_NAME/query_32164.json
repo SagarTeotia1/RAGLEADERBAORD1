@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, was the last line of *Casablanca* originally included in the film’s script?",
+  "response": [
+    "doc_18756.txt",
+    "doc_18761.txt",
+    "doc_18748.txt",
+    "doc_18753.txt",
+    "doc_18749.txt"
+  ]
+}

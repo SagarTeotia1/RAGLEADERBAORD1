@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, how old was the main character in *Sense and Sensibility* during the BBC adaptation?",
+  "response": [
+    "doc_2322.txt",
+    "doc_2320.txt",
+    "doc_2333.txt",
+    "doc_2329.txt",
+    "doc_2330.txt"
+  ]
+}

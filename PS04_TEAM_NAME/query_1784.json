@@ -1,0 +1,10 @@
+{
+  "query": "What was Thomas Woodrow Wilson’s role during World War I?",
+  "response": [
+    "doc_1013.txt",
+    "doc_1017.txt",
+    "doc_1012.txt",
+    "doc_11664.txt",
+    "doc_11660.txt"
+  ]
+}

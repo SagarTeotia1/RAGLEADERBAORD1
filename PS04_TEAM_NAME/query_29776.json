@@ -1,0 +1,10 @@
+{
+  "query": "What was William Lenoir’s position before the porch was removed?",
+  "response": [
+    "doc_17294.txt",
+    "doc_10090.txt",
+    "doc_10088.txt",
+    "doc_17285.txt",
+    "doc_10089.txt"
+  ]
+}

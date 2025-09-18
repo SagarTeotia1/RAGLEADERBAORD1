@@ -1,0 +1,10 @@
+{
+  "query": "Before joining Disney, what positions did Robert Allen Iger previously hold?",
+  "response": [
+    "doc_20140.txt",
+    "doc_20141.txt",
+    "doc_17197.txt",
+    "doc_16833.txt",
+    "doc_17204.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which organizations are being supported in their dialogue with the Azerbaijani government?",
+  "response": [
+    "doc_4901.txt",
+    "doc_8771.txt",
+    "doc_8770.txt",
+    "doc_4902.txt",
+    "doc_12938.txt"
+  ]
+}

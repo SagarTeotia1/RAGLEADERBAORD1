@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was a characteristic of Sir Joshua Reynolds’s portraiture compared to that of the previous century?",
+  "response": [
+    "doc_20408.txt",
+    "doc_20410.txt",
+    "doc_20407.txt",
+    "doc_20409.txt",
+    "doc_20415.txt"
+  ]
+}

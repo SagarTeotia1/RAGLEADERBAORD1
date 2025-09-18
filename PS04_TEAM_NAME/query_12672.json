@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what is a key characteristic of the Nordic model’s welfare system?",
+  "response": [
+    "doc_14129.txt",
+    "doc_24201.txt",
+    "doc_14142.txt",
+    "doc_19621.txt",
+    "doc_14139.txt"
+  ]
+}

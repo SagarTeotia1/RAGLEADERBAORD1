@@ -1,0 +1,10 @@
+{
+  "query": "Which band, led by Nile Rodgers and Bernard Edwards, released the song “Everybody Dance”?",
+  "response": [
+    "doc_12409.txt",
+    "doc_20566.txt",
+    "doc_910.txt",
+    "doc_903.txt",
+    "doc_908.txt"
+  ]
+}

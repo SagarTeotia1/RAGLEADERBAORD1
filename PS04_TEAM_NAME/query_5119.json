@@ -1,0 +1,10 @@
+{
+  "query": "In what month and year did Dick experience a significant event involving a Frenchman that impacted his life?",
+  "response": [
+    "doc_1338.txt",
+    "doc_16144.txt",
+    "doc_17799.txt",
+    "doc_18747.txt",
+    "doc_18749.txt"
+  ]
+}

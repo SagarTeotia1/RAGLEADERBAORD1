@@ -1,0 +1,10 @@
+{
+  "query": "What was the term used to describe the electronic music score of *Forbidden Planet*?",
+  "response": [
+    "doc_15304.txt",
+    "doc_15303.txt",
+    "doc_1424.txt",
+    "doc_15309.txt",
+    "doc_1421.txt"
+  ]
+}

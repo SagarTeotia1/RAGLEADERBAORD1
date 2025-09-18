@@ -1,0 +1,10 @@
+{
+  "query": "What was assembled as a museum in San Francisco, surpassing any private collection?",
+  "response": [
+    "doc_6888.txt",
+    "doc_6904.txt",
+    "doc_20391.txt",
+    "doc_6897.txt",
+    "doc_16683.txt"
+  ]
+}

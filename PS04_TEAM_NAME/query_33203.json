@@ -1,0 +1,10 @@
+{
+  "query": "Who was the first woman elected to Congress from Illinois?",
+  "response": [
+    "doc_19322.txt",
+    "doc_19312.txt",
+    "doc_19325.txt",
+    "doc_19328.txt",
+    "doc_19326.txt"
+  ]
+}

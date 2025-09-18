@@ -1,0 +1,10 @@
+{
+  "query": "What is the ‘Web Check-In’ service offered by Ryanair?",
+  "response": [
+    "doc_7962.txt",
+    "doc_6989.txt",
+    "doc_12419.txt",
+    "doc_4502.txt",
+    "doc_5616.txt"
+  ]
+}

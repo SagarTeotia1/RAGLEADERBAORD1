@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the projected percentage of the European population over the age of 65 in 2050?",
+  "response": [
+    "doc_14139.txt",
+    "doc_3095.txt",
+    "doc_14140.txt",
+    "doc_22858.txt",
+    "doc_5284.txt"
+  ]
+}

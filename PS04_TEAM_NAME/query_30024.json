@@ -1,0 +1,10 @@
+{
+  "query": "Besides X-rays, what other imaging methods are mentioned as being used at El Camino Hospital?",
+  "response": [
+    "doc_17455.txt",
+    "doc_17451.txt",
+    "doc_17461.txt",
+    "doc_17454.txt",
+    "doc_17453.txt"
+  ]
+}

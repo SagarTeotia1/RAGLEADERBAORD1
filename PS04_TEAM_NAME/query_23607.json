@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is a notable challenge associated with crossing Lake Erie?",
+  "response": [
+    "doc_1638.txt",
+    "doc_1643.txt",
+    "doc_1645.txt",
+    "doc_1647.txt",
+    "doc_1636.txt"
+  ]
+}

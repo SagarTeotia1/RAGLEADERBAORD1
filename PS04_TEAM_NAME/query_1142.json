@@ -1,0 +1,10 @@
+{
+  "query": "Which author is associated with the novel “Jane Eyre,” as indicated by several of the linked resources?",
+  "response": [
+    "doc_642.txt",
+    "doc_645.txt",
+    "doc_644.txt",
+    "doc_643.txt",
+    "doc_634.txt"
+  ]
+}

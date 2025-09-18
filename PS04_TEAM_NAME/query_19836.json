@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what historical context is cited to explain the origins of Sinterklaas?",
+  "response": [
+    "doc_11444.txt",
+    "doc_11446.txt",
+    "doc_11443.txt",
+    "doc_11450.txt",
+    "doc_11451.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which musical revival featured Brooke Shields as Sally Bowles?",
+  "response": [
+    "doc_17919.txt",
+    "doc_17920.txt",
+    "doc_17922.txt",
+    "doc_17921.txt",
+    "doc_17927.txt"
+  ]
+}

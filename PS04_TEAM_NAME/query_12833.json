@@ -1,0 +1,10 @@
+{
+  "query": "What is the cost of postage for a cheque with RM0.32 service fee?",
+  "response": [
+    "doc_7461.txt",
+    "doc_7459.txt",
+    "doc_7467.txt",
+    "doc_7464.txt",
+    "doc_7458.txt"
+  ]
+}

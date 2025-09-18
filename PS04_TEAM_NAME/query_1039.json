@@ -1,0 +1,10 @@
+{
+  "query": "In what month and year was Stephen shooting scenes for the film ‘Whiteblade’?",
+  "response": [
+    "doc_580.txt",
+    "doc_581.txt",
+    "doc_3928.txt",
+    "doc_1396.txt",
+    "doc_3929.txt"
+  ]
+}

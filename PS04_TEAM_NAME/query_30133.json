@@ -1,0 +1,10 @@
+{
+  "query": "What was the budget allocated for the project focused on measuring the EU Member States’ population knowledge on European citizenship and fundamental rights?",
+  "response": [
+    "doc_17514.txt",
+    "doc_17513.txt",
+    "doc_17486.txt",
+    "doc_17527.txt",
+    "doc_5642.txt"
+  ]
+}

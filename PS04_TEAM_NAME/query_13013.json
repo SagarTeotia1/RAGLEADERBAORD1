@@ -1,0 +1,10 @@
+{
+  "query": "What was Merrill’s treatment of CDO managers described as?",
+  "response": [
+    "doc_19516.txt",
+    "doc_21494.txt",
+    "doc_21493.txt",
+    "doc_19511.txt",
+    "doc_21497.txt"
+  ]
+}

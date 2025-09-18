@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was the relationship between Latino voters and Latino candidates in 1998?",
+  "response": [
+    "doc_8777.txt",
+    "doc_8775.txt",
+    "doc_8774.txt",
+    "doc_8776.txt",
+    "doc_8780.txt"
+  ]
+}

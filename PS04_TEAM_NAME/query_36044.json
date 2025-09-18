@@ -1,0 +1,10 @@
+{
+  "query": "In what county does Paythorne primarily fall under?",
+  "response": [
+    "doc_10502.txt",
+    "doc_10504.txt",
+    "doc_10503.txt",
+    "doc_894.txt",
+    "doc_10505.txt"
+  ]
+}

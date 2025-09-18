@@ -1,0 +1,10 @@
+{
+  "query": "What party did Millard Fillmore represent as a presidential candidate in 1860?",
+  "response": [
+    "doc_2779.txt",
+    "doc_2778.txt",
+    "doc_2776.txt",
+    "doc_2762.txt",
+    "doc_2777.txt"
+  ]
+}

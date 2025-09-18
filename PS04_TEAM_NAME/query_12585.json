@@ -1,0 +1,10 @@
+{
+  "query": "At what age did William succeed as Duke?",
+  "response": [
+    "doc_7333.txt",
+    "doc_7323.txt",
+    "doc_7331.txt",
+    "doc_7324.txt",
+    "doc_7334.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Between what months were the Beach Boys' eighth studio album recorded?",
+  "response": [
+    "doc_19993.txt",
+    "doc_19991.txt",
+    "doc_19992.txt",
+    "doc_19989.txt",
+    "doc_19988.txt"
+  ]
+}

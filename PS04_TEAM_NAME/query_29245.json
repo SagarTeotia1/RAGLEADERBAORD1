@@ -1,0 +1,10 @@
+{
+  "query": "What was Larry Flynt’s profession, according to the provided text?",
+  "response": [
+    "doc_11683.txt",
+    "doc_11682.txt",
+    "doc_11704.txt",
+    "doc_18468.txt",
+    "doc_19190.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many of the running programmes were located within the European Union?",
+  "response": [
+    "doc_5643.txt",
+    "doc_12811.txt",
+    "doc_986.txt",
+    "doc_9747.txt",
+    "doc_16859.txt"
+  ]
+}

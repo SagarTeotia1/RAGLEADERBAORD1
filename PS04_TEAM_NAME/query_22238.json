@@ -1,0 +1,10 @@
+{
+  "query": "Name a Nobel Prize-winning economist mentioned in the provided text.",
+  "response": [
+    "doc_12825.txt",
+    "doc_12812.txt",
+    "doc_12813.txt",
+    "doc_12821.txt",
+    "doc_12819.txt"
+  ]
+}

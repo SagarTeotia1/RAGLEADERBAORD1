@@ -1,0 +1,10 @@
+{
+  "query": "What colors were used in the Stroop test, according to the provided text?",
+  "response": [
+    "doc_8960.txt",
+    "doc_8971.txt",
+    "doc_8969.txt",
+    "doc_8975.txt",
+    "doc_8963.txt"
+  ]
+}

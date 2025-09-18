@@ -1,0 +1,10 @@
+{
+  "query": "On April 24, 1984, what significant event occurred in a Montreal Canadiens playoff game?",
+  "response": [
+    "doc_1992.txt",
+    "doc_1999.txt",
+    "doc_2000.txt",
+    "doc_2006.txt",
+    "doc_2001.txt"
+  ]
+}

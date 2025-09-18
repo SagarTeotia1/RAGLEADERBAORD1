@@ -1,0 +1,10 @@
+{
+  "query": "What was Michael Jackson’s relationship with his brothers and/or alone?",
+  "response": [
+    "doc_7609.txt",
+    "doc_7610.txt",
+    "doc_7608.txt",
+    "doc_7613.txt",
+    "doc_7606.txt"
+  ]
+}

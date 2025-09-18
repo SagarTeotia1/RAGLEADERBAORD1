@@ -1,0 +1,10 @@
+{
+  "query": "What was Jeff Smith previously known for?",
+  "response": [
+    "doc_7825.txt",
+    "doc_7818.txt",
+    "doc_7822.txt",
+    "doc_7826.txt",
+    "doc_7817.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What titles are associated with the knights mentioned (e.g., Lancelot, Gawain)?",
+  "response": [
+    "doc_1848.txt",
+    "doc_1838.txt",
+    "doc_1835.txt",
+    "doc_1841.txt",
+    "doc_1842.txt"
+  ]
+}

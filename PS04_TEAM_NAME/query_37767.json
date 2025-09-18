@@ -1,0 +1,10 @@
+{
+  "query": "What was Brian Eno describing when he said, “That painting is in the context of every picture you’ve ever seen”?",
+  "response": [
+    "doc_354.txt",
+    "doc_10100.txt",
+    "doc_4560.txt",
+    "doc_4561.txt",
+    "doc_4568.txt"
+  ]
+}

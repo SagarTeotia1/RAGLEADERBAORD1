@@ -1,0 +1,10 @@
+{
+  "query": "Who is Carl Richard Lepsius, and what did he do?",
+  "response": [
+    "doc_1295.txt",
+    "doc_1299.txt",
+    "doc_1296.txt",
+    "doc_1304.txt",
+    "doc_1294.txt"
+  ]
+}

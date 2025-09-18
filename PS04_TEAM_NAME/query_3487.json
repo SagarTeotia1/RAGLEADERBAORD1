@@ -1,0 +1,10 @@
+{
+  "query": "Which European countries are represented by stands on Froissart Street?",
+  "response": [
+    "doc_2058.txt",
+    "doc_2051.txt",
+    "doc_2059.txt",
+    "doc_5462.txt",
+    "doc_2057.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What medals did Stafford win?",
+  "response": [
+    "doc_17049.txt",
+    "doc_2681.txt",
+    "doc_15826.txt",
+    "doc_2682.txt",
+    "doc_15821.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What role did Dan Hammer have in the Obama Administration?",
+  "response": [
+    "doc_55.txt",
+    "doc_21936.txt",
+    "doc_11161.txt",
+    "doc_48.txt",
+    "doc_1936.txt"
+  ]
+}

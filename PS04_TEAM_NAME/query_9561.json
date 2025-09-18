@@ -1,0 +1,10 @@
+{
+  "query": "What did Emily Dickinson’s poem “Some keep the Sabbath going to church” include?",
+  "response": [
+    "doc_5514.txt",
+    "doc_5512.txt",
+    "doc_5507.txt",
+    "doc_5510.txt",
+    "doc_5509.txt"
+  ]
+}

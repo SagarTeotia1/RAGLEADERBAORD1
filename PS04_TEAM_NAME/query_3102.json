@@ -1,0 +1,10 @@
+{
+  "query": "In what city was a “deranged ‘Sherlock’ ” plot set?",
+  "response": [
+    "doc_17843.txt",
+    "doc_6573.txt",
+    "doc_1895.txt",
+    "doc_2801.txt",
+    "doc_2800.txt"
+  ]
+}

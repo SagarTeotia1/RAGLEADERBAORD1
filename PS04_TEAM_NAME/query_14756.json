@@ -1,0 +1,10 @@
+{
+  "query": "How many miles does a person walk each time they visit Charleston Town?",
+  "response": [
+    "doc_8546.txt",
+    "doc_8537.txt",
+    "doc_8549.txt",
+    "doc_8542.txt",
+    "doc_8248.txt"
+  ]
+}

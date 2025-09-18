@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, who discovered the wreckage of the Titanic?",
+  "response": [
+    "doc_21107.txt",
+    "doc_21112.txt",
+    "doc_21110.txt",
+    "doc_21094.txt",
+    "doc_21098.txt"
+  ]
+}

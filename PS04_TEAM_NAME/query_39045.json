@@ -1,0 +1,10 @@
+{
+  "query": "Who are some famous people who stutter, according to the Stuttering Foundation?",
+  "response": [
+    "doc_18942.txt",
+    "doc_22848.txt",
+    "doc_19025.txt",
+    "doc_23199.txt",
+    "doc_18950.txt"
+  ]
+}

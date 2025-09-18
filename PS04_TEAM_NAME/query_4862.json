@@ -1,0 +1,10 @@
+{
+  "query": "What skills did Alabama’s father retain from his apprenticeship?",
+  "response": [
+    "doc_8216.txt",
+    "doc_13597.txt",
+    "doc_13601.txt",
+    "doc_13600.txt",
+    "doc_13606.txt"
+  ]
+}

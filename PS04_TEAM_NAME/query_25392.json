@@ -1,0 +1,10 @@
+{
+  "query": "What year was “Bye Bye Bye” released by NSYNC?",
+  "response": [
+    "doc_14725.txt",
+    "doc_6766.txt",
+    "doc_14726.txt",
+    "doc_6772.txt",
+    "doc_6773.txt"
+  ]
+}

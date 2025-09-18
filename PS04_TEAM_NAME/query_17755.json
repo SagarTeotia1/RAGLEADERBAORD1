@@ -1,0 +1,10 @@
+{
+  "query": "Which European country is specifically mentioned as having experienced problems with Belarusian children traveling on aid trips and holidays?",
+  "response": [
+    "doc_10301.txt",
+    "doc_12032.txt",
+    "doc_4159.txt",
+    "doc_2474.txt",
+    "doc_4160.txt"
+  ]
+}

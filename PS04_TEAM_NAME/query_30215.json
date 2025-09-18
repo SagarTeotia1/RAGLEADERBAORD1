@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary goal of “Trade-related assistance (TRA)” as described in the text?",
+  "response": [
+    "doc_17573.txt",
+    "doc_17572.txt",
+    "doc_17574.txt",
+    "doc_17575.txt",
+    "doc_15032.txt"
+  ]
+}

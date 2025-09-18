@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “Drop Zone” released in the United States?",
+  "response": [
+    "doc_6590.txt",
+    "doc_18913.txt",
+    "doc_19881.txt",
+    "doc_12870.txt",
+    "doc_7564.txt"
+  ]
+}

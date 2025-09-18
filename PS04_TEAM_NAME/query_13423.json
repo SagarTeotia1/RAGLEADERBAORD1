@@ -1,0 +1,10 @@
+{
+  "query": "What kind of musician was Jay Hawkins described as being marketed as?",
+  "response": [
+    "doc_7852.txt",
+    "doc_7853.txt",
+    "doc_7857.txt",
+    "doc_7858.txt",
+    "doc_7861.txt"
+  ]
+}

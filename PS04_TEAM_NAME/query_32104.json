@@ -1,0 +1,10 @@
+{
+  "query": "Which Major League Baseball teams did Munenori Kawasaki play for?",
+  "response": [
+    "doc_18714.txt",
+    "doc_18715.txt",
+    "doc_22499.txt",
+    "doc_22500.txt",
+    "doc_10294.txt"
+  ]
+}

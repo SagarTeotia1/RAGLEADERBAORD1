@@ -1,0 +1,10 @@
+{
+  "query": "When was the Battle of Stalingrad fought?",
+  "response": [
+    "doc_15910.txt",
+    "doc_15918.txt",
+    "doc_15916.txt",
+    "doc_15908.txt",
+    "doc_15924.txt"
+  ]
+}

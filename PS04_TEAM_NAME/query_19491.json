@@ -1,0 +1,10 @@
+{
+  "query": "Which defensive line coach left Oklahoma in August 2015?",
+  "response": [
+    "doc_2012.txt",
+    "doc_11274.txt",
+    "doc_11115.txt",
+    "doc_12993.txt",
+    "doc_11116.txt"
+  ]
+}

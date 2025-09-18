@@ -1,0 +1,10 @@
+{
+  "query": "How many Primetime Emmy Awards did *Lost* receive?",
+  "response": [
+    "doc_2265.txt",
+    "doc_12870.txt",
+    "doc_2264.txt",
+    "doc_12879.txt",
+    "doc_14342.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What happened when there’s a full moon over Brooklyn, according to the passage?",
+  "response": [
+    "doc_18347.txt",
+    "doc_18344.txt",
+    "doc_18339.txt",
+    "doc_18341.txt",
+    "doc_18345.txt"
+  ]
+}

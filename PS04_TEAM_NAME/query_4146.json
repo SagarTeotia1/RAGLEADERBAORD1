@@ -1,0 +1,10 @@
+{
+  "query": "What was the highest pre-order price offered for packages related to “Symphony Soldier”?",
+  "response": [
+    "doc_11774.txt",
+    "doc_8415.txt",
+    "doc_11773.txt",
+    "doc_11772.txt",
+    "doc_9072.txt"
+  ]
+}

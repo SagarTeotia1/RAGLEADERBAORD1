@@ -1,0 +1,10 @@
+{
+  "query": "What country’s forces were involved in the Italian force that was sunk?",
+  "response": [
+    "doc_14203.txt",
+    "doc_14204.txt",
+    "doc_14194.txt",
+    "doc_14202.txt",
+    "doc_14198.txt"
+  ]
+}

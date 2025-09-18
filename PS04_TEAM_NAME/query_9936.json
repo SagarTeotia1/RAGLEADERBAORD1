@@ -1,0 +1,10 @@
+{
+  "query": "What award did Jon Stephen Cleary receive from the Sydney Daily Mirror?",
+  "response": [
+    "doc_5768.txt",
+    "doc_22570.txt",
+    "doc_22571.txt",
+    "doc_17049.txt",
+    "doc_17044.txt"
+  ]
+}

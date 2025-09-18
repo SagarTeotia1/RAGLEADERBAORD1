@@ -1,0 +1,10 @@
+{
+  "query": "What year did Labour return to power after the general election?",
+  "response": [
+    "doc_4773.txt",
+    "doc_4768.txt",
+    "doc_4772.txt",
+    "doc_4774.txt",
+    "doc_4780.txt"
+  ]
+}

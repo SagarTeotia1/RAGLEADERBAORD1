@@ -1,0 +1,10 @@
+{
+  "query": "The article from thelastpsychiatrist.com discusses reactions to women wearing makeup; what is one specific criticism presented in this article?",
+  "response": [
+    "doc_7380.txt",
+    "doc_6465.txt",
+    "doc_6464.txt",
+    "doc_6466.txt",
+    "doc_16867.txt"
+  ]
+}

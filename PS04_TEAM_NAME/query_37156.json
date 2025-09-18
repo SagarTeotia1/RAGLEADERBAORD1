@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the first US president forced to resign after the Watergate Scandal?",
+  "response": [
+    "doc_21735.txt",
+    "doc_22759.txt",
+    "doc_21737.txt",
+    "doc_10670.txt",
+    "doc_22755.txt"
+  ]
+}

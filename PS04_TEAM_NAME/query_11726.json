@@ -1,0 +1,10 @@
+{
+  "query": "Who collaborated on the album \"Brewster's Rooster\"?",
+  "response": [
+    "doc_15739.txt",
+    "doc_8025.txt",
+    "doc_15741.txt",
+    "doc_20896.txt",
+    "doc_6390.txt"
+  ]
+}

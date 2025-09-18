@@ -1,0 +1,10 @@
+{
+  "query": "What television network aired “ER” from 1994 to 2009?",
+  "response": [
+    "doc_5053.txt",
+    "doc_5054.txt",
+    "doc_5072.txt",
+    "doc_3738.txt",
+    "doc_8985.txt"
+  ]
+}

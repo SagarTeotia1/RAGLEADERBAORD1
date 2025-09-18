@@ -1,0 +1,10 @@
+{
+  "query": "Who was born on March 15, 1989, in Skrapar, Albania?",
+  "response": [
+    "doc_18609.txt",
+    "doc_947.txt",
+    "doc_4476.txt",
+    "doc_22968.txt",
+    "doc_8128.txt"
+  ]
+}

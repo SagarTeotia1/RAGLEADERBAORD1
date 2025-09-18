@@ -1,0 +1,10 @@
+{
+  "query": "What is the height of Pico de Aneto, the highest mountain of the Pyrenees?",
+  "response": [
+    "doc_23528.txt",
+    "doc_23529.txt",
+    "doc_23525.txt",
+    "doc_23524.txt",
+    "doc_23531.txt"
+  ]
+}

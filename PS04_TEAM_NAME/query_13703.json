@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is one thing the 621 Gallery provides?",
+  "response": [
+    "doc_22588.txt",
+    "doc_9368.txt",
+    "doc_14742.txt",
+    "doc_9364.txt",
+    "doc_17232.txt"
+  ]
+}

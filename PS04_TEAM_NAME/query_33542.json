@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided list, what was Alice Wrench’s profession?",
+  "response": [
+    "doc_19543.txt",
+    "doc_19545.txt",
+    "doc_19538.txt",
+    "doc_19552.txt",
+    "doc_19537.txt"
+  ]
+}

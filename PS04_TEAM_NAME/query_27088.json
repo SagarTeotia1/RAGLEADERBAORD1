@@ -1,0 +1,10 @@
+{
+  "query": "Who greeted Barack Obama upon his arrival in Saudi Arabia?",
+  "response": [
+    "doc_15735.txt",
+    "doc_15736.txt",
+    "doc_15726.txt",
+    "doc_15729.txt",
+    "doc_15727.txt"
+  ]
+}

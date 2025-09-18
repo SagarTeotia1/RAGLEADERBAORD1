@@ -1,0 +1,10 @@
+{
+  "query": "Who was Marlow hired to retrieve, and from whom?",
+  "response": [
+    "doc_21532.txt",
+    "doc_21539.txt",
+    "doc_21529.txt",
+    "doc_21536.txt",
+    "doc_21534.txt"
+  ]
+}

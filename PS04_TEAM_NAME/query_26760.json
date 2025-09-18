@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, which Hall of Fame class included Luc Robitaille?",
+  "response": [
+    "doc_15536.txt",
+    "doc_15537.txt",
+    "doc_15538.txt",
+    "doc_15539.txt",
+    "doc_15543.txt"
+  ]
+}

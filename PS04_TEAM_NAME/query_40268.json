@@ -1,0 +1,10 @@
+{
+  "query": "Who starred as Charlotte Hollis in the film *The Eyes of...*?",
+  "response": [
+    "doc_23558.txt",
+    "doc_3523.txt",
+    "doc_22105.txt",
+    "doc_4631.txt",
+    "doc_18828.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What line did Ronald Reagan later entitle his autobiography after?",
+  "response": [
+    "doc_18593.txt",
+    "doc_18592.txt",
+    "doc_18600.txt",
+    "doc_18597.txt",
+    "doc_14917.txt"
+  ]
+}

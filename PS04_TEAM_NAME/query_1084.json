@@ -1,0 +1,10 @@
+{
+  "query": "What was Yuri Gagarin's shout when his rocket launched for liftoff?",
+  "response": [
+    "doc_617.txt",
+    "doc_604.txt",
+    "doc_600.txt",
+    "doc_607.txt",
+    "doc_602.txt"
+  ]
+}

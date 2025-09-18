@@ -1,0 +1,10 @@
+{
+  "query": "Which city is referenced in relation to the KKK artwork?",
+  "response": [
+    "doc_13600.txt",
+    "doc_13065.txt",
+    "doc_13062.txt",
+    "doc_18254.txt",
+    "doc_9607.txt"
+  ]
+}

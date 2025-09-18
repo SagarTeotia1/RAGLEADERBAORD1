@@ -1,0 +1,10 @@
+{
+  "query": "What is the reference number for the European Parliament’s legislative resolution regarding the directive?",
+  "response": [
+    "doc_21823.txt",
+    "doc_13140.txt",
+    "doc_5827.txt",
+    "doc_16441.txt",
+    "doc_8445.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the Constitution referred to as?",
+  "response": [
+    "doc_4214.txt",
+    "doc_4213.txt",
+    "doc_4203.txt",
+    "doc_4206.txt",
+    "doc_4209.txt"
+  ]
+}

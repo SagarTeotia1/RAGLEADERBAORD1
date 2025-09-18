@@ -1,0 +1,10 @@
+{
+  "query": "What type of food is served at restaurants near Ulupınar?",
+  "response": [
+    "doc_3658.txt",
+    "doc_4546.txt",
+    "doc_15004.txt",
+    "doc_8755.txt",
+    "doc_15002.txt"
+  ]
+}

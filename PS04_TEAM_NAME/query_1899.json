@@ -1,0 +1,10 @@
+{
+  "query": "Which artists are mentioned in the same sentence as Janis Joplin, suggesting a connection to the \"27 Club\"?",
+  "response": [
+    "doc_8022.txt",
+    "doc_8023.txt",
+    "doc_8019.txt",
+    "doc_8011.txt",
+    "doc_8012.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who fatally shot Philip Hamilton, and in what year did this occur?",
+  "response": [
+    "doc_17295.txt",
+    "doc_2781.txt",
+    "doc_10676.txt",
+    "doc_51.txt",
+    "doc_19266.txt"
+  ]
+}

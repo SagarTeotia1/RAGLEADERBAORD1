@@ -1,0 +1,10 @@
+{
+  "query": "What is the political group affiliation of Rainer Wieland?",
+  "response": [
+    "doc_21736.txt",
+    "doc_21730.txt",
+    "doc_21741.txt",
+    "doc_21740.txt",
+    "doc_21739.txt"
+  ]
+}

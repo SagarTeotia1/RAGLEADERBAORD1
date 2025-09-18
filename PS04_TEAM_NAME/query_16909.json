@@ -1,0 +1,10 @@
+{
+  "query": "What is Auric Goldfinger suspected of smuggling?",
+  "response": [
+    "doc_9788.txt",
+    "doc_9791.txt",
+    "doc_9786.txt",
+    "doc_9790.txt",
+    "doc_9794.txt"
+  ]
+}

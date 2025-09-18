@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the new medical schools mentioned in the UT System blog?",
+  "response": [
+    "doc_8871.txt",
+    "doc_8868.txt",
+    "doc_12229.txt",
+    "doc_8873.txt",
+    "doc_8867.txt"
+  ]
+}

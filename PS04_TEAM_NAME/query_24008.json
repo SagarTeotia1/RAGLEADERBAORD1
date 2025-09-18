@@ -1,0 +1,10 @@
+{
+  "query": "What types of musical groups does the MYA Chamber Music Program consist of?",
+  "response": [
+    "doc_16775.txt",
+    "doc_4451.txt",
+    "doc_16781.txt",
+    "doc_16780.txt",
+    "doc_16782.txt"
+  ]
+}

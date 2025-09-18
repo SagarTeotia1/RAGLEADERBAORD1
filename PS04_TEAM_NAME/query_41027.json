@@ -1,0 +1,10 @@
+{
+  "query": "What was the year the church in Muskegon, Michigan, was completed?",
+  "response": [
+    "doc_4615.txt",
+    "doc_4612.txt",
+    "doc_18077.txt",
+    "doc_21212.txt",
+    "doc_4613.txt"
+  ]
+}

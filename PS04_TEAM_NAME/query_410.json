@@ -1,0 +1,10 @@
+{
+  "query": "Which actor is described as “making for a winning bumbling hero in the Hugh Grant mould”?",
+  "response": [
+    "doc_215.txt",
+    "doc_208.txt",
+    "doc_18829.txt",
+    "doc_212.txt",
+    "doc_19584.txt"
+  ]
+}

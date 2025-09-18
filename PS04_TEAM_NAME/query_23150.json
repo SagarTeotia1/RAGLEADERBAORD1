@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s annual reporting obligation related to communication priorities?",
+  "response": [
+    "doc_6589.txt",
+    "doc_17384.txt",
+    "doc_13374.txt",
+    "doc_13394.txt",
+    "doc_13395.txt"
+  ]
+}

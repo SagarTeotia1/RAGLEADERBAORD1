@@ -1,0 +1,10 @@
+{
+  "query": "Which countries have mansions in New York City valued at millions of dollars?",
+  "response": [
+    "doc_13057.txt",
+    "doc_576.txt",
+    "doc_276.txt",
+    "doc_2422.txt",
+    "doc_13067.txt"
+  ]
+}

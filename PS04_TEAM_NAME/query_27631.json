@@ -1,0 +1,10 @@
+{
+  "query": "Which President Lincoln instructed McClellan regarding the supreme command of the Army?",
+  "response": [
+    "doc_7052.txt",
+    "doc_22455.txt",
+    "doc_22449.txt",
+    "doc_16063.txt",
+    "doc_7934.txt"
+  ]
+}

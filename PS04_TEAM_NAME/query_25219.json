@@ -1,0 +1,10 @@
+{
+  "query": "Who was elected as President of Sri Lanka?",
+  "response": [
+    "doc_14632.txt",
+    "doc_14628.txt",
+    "doc_14637.txt",
+    "doc_14633.txt",
+    "doc_14634.txt"
+  ]
+}

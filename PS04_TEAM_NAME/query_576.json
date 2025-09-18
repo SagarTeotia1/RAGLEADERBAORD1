@@ -1,0 +1,10 @@
+{
+  "query": "What was Patrick Henry’s reaction to someone being beaten?",
+  "response": [
+    "doc_345.txt",
+    "doc_342.txt",
+    "doc_341.txt",
+    "doc_339.txt",
+    "doc_340.txt"
+  ]
+}

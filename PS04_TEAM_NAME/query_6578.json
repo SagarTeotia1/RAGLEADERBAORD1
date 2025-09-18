@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, when was *The Bad News Bears* first released?",
+  "response": [
+    "doc_3777.txt",
+    "doc_3781.txt",
+    "doc_3783.txt",
+    "doc_3782.txt",
+    "doc_3789.txt"
+  ]
+}

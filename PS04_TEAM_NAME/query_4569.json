@@ -1,0 +1,10 @@
+{
+  "query": "What was J.J. Watt's father's profession?",
+  "response": [
+    "doc_2646.txt",
+    "doc_22640.txt",
+    "doc_23199.txt",
+    "doc_11278.txt",
+    "doc_20067.txt"
+  ]
+}

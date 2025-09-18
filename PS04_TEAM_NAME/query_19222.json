@@ -1,0 +1,10 @@
+{
+  "query": "According to the Wikipedia list, what is the earliest film title starting with \"T\" listed?",
+  "response": [
+    "doc_22833.txt",
+    "doc_22835.txt",
+    "doc_22836.txt",
+    "doc_15484.txt",
+    "doc_22834.txt"
+  ]
+}

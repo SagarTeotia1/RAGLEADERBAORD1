@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the company that became Phelps Dodge?",
+  "response": [
+    "doc_10529.txt",
+    "doc_10530.txt",
+    "doc_674.txt",
+    "doc_16299.txt",
+    "doc_11534.txt"
+  ]
+}

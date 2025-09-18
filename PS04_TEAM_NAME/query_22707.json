@@ -1,0 +1,10 @@
+{
+  "query": "What street names have been retained in Boston?",
+  "response": [
+    "doc_6608.txt",
+    "doc_6609.txt",
+    "doc_6607.txt",
+    "doc_22820.txt",
+    "doc_22814.txt"
+  ]
+}

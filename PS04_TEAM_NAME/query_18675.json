@@ -1,0 +1,10 @@
+{
+  "query": "What was the BMW i8’s all-electric range under the New European Driving Cycle?",
+  "response": [
+    "doc_10666.txt",
+    "doc_19679.txt",
+    "doc_5614.txt",
+    "doc_11545.txt",
+    "doc_367.txt"
+  ]
+}

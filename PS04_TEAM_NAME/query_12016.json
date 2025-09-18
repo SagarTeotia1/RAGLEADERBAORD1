@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Mabel Normand pass away?",
+  "response": [
+    "doc_7028.txt",
+    "doc_7027.txt",
+    "doc_4645.txt",
+    "doc_4647.txt",
+    "doc_7022.txt"
+  ]
+}

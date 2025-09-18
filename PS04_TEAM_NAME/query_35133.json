@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what was the ancient Greek festival dedicated to?",
+  "response": [
+    "doc_20496.txt",
+    "doc_20488.txt",
+    "doc_20492.txt",
+    "doc_20497.txt",
+    "doc_20486.txt"
+  ]
+}

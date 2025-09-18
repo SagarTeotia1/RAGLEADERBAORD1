@@ -1,0 +1,10 @@
+{
+  "query": "How many US dollar millionaires are there in the world, according to the provided text?",
+  "response": [
+    "doc_23011.txt",
+    "doc_2946.txt",
+    "doc_23007.txt",
+    "doc_11080.txt",
+    "doc_23014.txt"
+  ]
+}

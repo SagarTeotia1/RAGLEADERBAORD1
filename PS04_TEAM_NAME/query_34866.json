@@ -1,0 +1,10 @@
+{
+  "query": "What is the Hatter often referred to as?",
+  "response": [
+    "doc_20311.txt",
+    "doc_20310.txt",
+    "doc_10946.txt",
+    "doc_22311.txt",
+    "doc_22315.txt"
+  ]
+}

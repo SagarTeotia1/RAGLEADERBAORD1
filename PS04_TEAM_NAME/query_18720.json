@@ -1,0 +1,10 @@
+{
+  "query": "During the Trojan War, who was abducted and held captive by Achilles?",
+  "response": [
+    "doc_10878.txt",
+    "doc_10870.txt",
+    "doc_10877.txt",
+    "doc_10871.txt",
+    "doc_10879.txt"
+  ]
+}

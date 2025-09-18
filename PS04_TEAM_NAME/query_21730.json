@@ -1,0 +1,10 @@
+{
+  "query": "What was Charles Montgomery Burns’ role during World War II, as described in one of the linked texts?",
+  "response": [
+    "doc_12524.txt",
+    "doc_12532.txt",
+    "doc_12520.txt",
+    "doc_12521.txt",
+    "doc_12534.txt"
+  ]
+}

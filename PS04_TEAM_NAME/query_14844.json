@@ -1,0 +1,10 @@
+{
+  "query": "During which geological period did the Smoky Hill Chalk Formation exist?",
+  "response": [
+    "doc_8616.txt",
+    "doc_8617.txt",
+    "doc_8621.txt",
+    "doc_8612.txt",
+    "doc_8606.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who is the captain of the recovery carrier USS Iwo Jima mentioned in the text?",
+  "response": [
+    "doc_6221.txt",
+    "doc_1577.txt",
+    "doc_1568.txt",
+    "doc_1570.txt",
+    "doc_6219.txt"
+  ]
+}

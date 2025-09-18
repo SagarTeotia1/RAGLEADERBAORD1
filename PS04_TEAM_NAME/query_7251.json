@@ -1,0 +1,10 @@
+{
+  "query": "Which movie is listed as being directed by Joel Schumacher, Tim Burton, and Akiva Goldsman, and released on Blu-Ray?",
+  "response": [
+    "doc_21621.txt",
+    "doc_12873.txt",
+    "doc_21619.txt",
+    "doc_90.txt",
+    "doc_3202.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "On what record label was the album “Butter 08” released, and which band was associated with that label?",
+  "response": [
+    "doc_20218.txt",
+    "doc_1421.txt",
+    "doc_15738.txt",
+    "doc_15739.txt",
+    "doc_1424.txt"
+  ]
+}

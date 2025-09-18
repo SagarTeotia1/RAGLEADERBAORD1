@@ -1,0 +1,10 @@
+{
+  "query": "Where is the Upper Valley Mall located?",
+  "response": [
+    "doc_9778.txt",
+    "doc_2180.txt",
+    "doc_9777.txt",
+    "doc_2181.txt",
+    "doc_7958.txt"
+  ]
+}

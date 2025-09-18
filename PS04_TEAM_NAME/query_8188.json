@@ -1,0 +1,10 @@
+{
+  "query": "Where did Stan Cornelius attend high school before transferring to Anchorage High School?",
+  "response": [
+    "doc_10895.txt",
+    "doc_10894.txt",
+    "doc_10896.txt",
+    "doc_16231.txt",
+    "doc_10899.txt"
+  ]
+}

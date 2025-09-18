@@ -1,0 +1,10 @@
+{
+  "query": "What action does the European Parliament call on the Commission to undertake regarding legal acts?",
+  "response": [
+    "doc_13355.txt",
+    "doc_13359.txt",
+    "doc_13194.txt",
+    "doc_13360.txt",
+    "doc_17251.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who is Talia Shire’s brother, as mentioned in one of the linked articles?",
+  "response": [
+    "doc_10922.txt",
+    "doc_10924.txt",
+    "doc_10923.txt",
+    "doc_10925.txt",
+    "doc_10931.txt"
+  ]
+}

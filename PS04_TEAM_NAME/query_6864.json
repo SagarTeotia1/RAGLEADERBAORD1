@@ -1,0 +1,10 @@
+{
+  "query": "According to the Op-Ed Project, what percentage of op-eds were authored by women in “The Wall Street Journal” in 2011?",
+  "response": [
+    "doc_14804.txt",
+    "doc_14795.txt",
+    "doc_14796.txt",
+    "doc_23494.txt",
+    "doc_9116.txt"
+  ]
+}

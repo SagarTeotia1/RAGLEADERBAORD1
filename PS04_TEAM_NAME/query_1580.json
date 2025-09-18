@@ -1,0 +1,10 @@
+{
+  "query": "Where is Medford, Oregon, located geographically?",
+  "response": [
+    "doc_890.txt",
+    "doc_893.txt",
+    "doc_898.txt",
+    "doc_891.txt",
+    "doc_894.txt"
+  ]
+}

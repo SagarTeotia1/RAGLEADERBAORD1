@@ -1,0 +1,10 @@
+{
+  "query": "Which company is associated with the “Pathfinder Adventure Card Game: Summoner Class Deck” mentioned in the links?",
+  "response": [
+    "doc_11771.txt",
+    "doc_11770.txt",
+    "doc_11774.txt",
+    "doc_11769.txt",
+    "doc_11768.txt"
+  ]
+}

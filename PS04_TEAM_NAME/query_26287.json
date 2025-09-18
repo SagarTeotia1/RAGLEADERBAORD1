@@ -1,0 +1,10 @@
+{
+  "query": "Which film is described as a modern remake of “Dial M for Murder”?",
+  "response": [
+    "doc_15277.txt",
+    "doc_5329.txt",
+    "doc_5324.txt",
+    "doc_17068.txt",
+    "doc_17075.txt"
+  ]
+}

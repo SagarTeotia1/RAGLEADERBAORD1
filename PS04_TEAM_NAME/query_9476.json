@@ -1,0 +1,10 @@
+{
+  "query": "Why has the deputy minister responsible not submitted any EU funding applications this year, according to the passage?",
+  "response": [
+    "doc_15384.txt",
+    "doc_5466.txt",
+    "doc_17482.txt",
+    "doc_18381.txt",
+    "doc_17507.txt"
+  ]
+}

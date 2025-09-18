@@ -1,0 +1,10 @@
+{
+  "query": "What television network aired Australia’s Got Talent (season 6)?",
+  "response": [
+    "doc_17118.txt",
+    "doc_17119.txt",
+    "doc_17116.txt",
+    "doc_17117.txt",
+    "doc_17034.txt"
+  ]
+}

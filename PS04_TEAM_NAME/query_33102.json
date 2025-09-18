@@ -1,0 +1,10 @@
+{
+  "query": "During what period were many New York's playhouses built?",
+  "response": [
+    "doc_9184.txt",
+    "doc_13065.txt",
+    "doc_17095.txt",
+    "doc_21996.txt",
+    "doc_3976.txt"
+  ]
+}

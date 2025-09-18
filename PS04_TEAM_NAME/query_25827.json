@@ -1,0 +1,10 @@
+{
+  "query": "How old was George Washington when he became the first FBM?",
+  "response": [
+    "doc_4015.txt",
+    "doc_4020.txt",
+    "doc_4021.txt",
+    "doc_40.txt",
+    "doc_4023.txt"
+  ]
+}

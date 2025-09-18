@@ -1,0 +1,10 @@
+{
+  "query": "To which countries did UK MEPs send election observation teams between 2004 and 2008?",
+  "response": [
+    "doc_5646.txt",
+    "doc_15525.txt",
+    "doc_3746.txt",
+    "doc_5647.txt",
+    "doc_5645.txt"
+  ]
+}

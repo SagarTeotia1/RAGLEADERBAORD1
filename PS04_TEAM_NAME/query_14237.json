@@ -1,0 +1,10 @@
+{
+  "query": "Which playwright is cited as having used the elite as subject matter in a work like Sophocles’ *Antigone*?",
+  "response": [
+    "doc_8271.txt",
+    "doc_7105.txt",
+    "doc_8266.txt",
+    "doc_8267.txt",
+    "doc_8263.txt"
+  ]
+}

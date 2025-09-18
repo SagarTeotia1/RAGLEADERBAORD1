@@ -1,0 +1,10 @@
+{
+  "query": "Who was a fan of one of Jane Austen’s contemporaries?",
+  "response": [
+    "doc_2321.txt",
+    "doc_2320.txt",
+    "doc_2326.txt",
+    "doc_7980.txt",
+    "doc_2325.txt"
+  ]
+}

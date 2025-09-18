@@ -1,0 +1,10 @@
+{
+  "query": "Which televangelist founded the Crystal Cathedral church?",
+  "response": [
+    "doc_4610.txt",
+    "doc_4616.txt",
+    "doc_4607.txt",
+    "doc_4608.txt",
+    "doc_4612.txt"
+  ]
+}

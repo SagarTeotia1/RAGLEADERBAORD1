@@ -1,0 +1,10 @@
+{
+  "query": "What specific area of research should not be a task for the Agency, according to the justification provided?",
+  "response": [
+    "doc_23627.txt",
+    "doc_8135.txt",
+    "doc_8142.txt",
+    "doc_23653.txt",
+    "doc_23616.txt"
+  ]
+}

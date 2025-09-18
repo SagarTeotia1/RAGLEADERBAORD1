@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the first settlement established in Riverhead?",
+  "response": [
+    "doc_19470.txt",
+    "doc_15356.txt",
+    "doc_14451.txt",
+    "doc_14450.txt",
+    "doc_8081.txt"
+  ]
+}

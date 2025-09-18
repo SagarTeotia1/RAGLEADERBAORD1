@@ -1,0 +1,10 @@
+{
+  "query": "What is a dessert from Italy, besides Amaretti, that utilizes almond paste?",
+  "response": [
+    "doc_23458.txt",
+    "doc_23456.txt",
+    "doc_23451.txt",
+    "doc_23445.txt",
+    "doc_23447.txt"
+  ]
+}

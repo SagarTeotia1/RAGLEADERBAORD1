@@ -1,0 +1,10 @@
+{
+  "query": "What was the total compensation figure for the Spanish and Portuguese fishing fleets?",
+  "response": [
+    "doc_12160.txt",
+    "doc_7434.txt",
+    "doc_12159.txt",
+    "doc_12161.txt",
+    "doc_1275.txt"
+  ]
+}

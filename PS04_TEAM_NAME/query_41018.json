@@ -1,0 +1,10 @@
+{
+  "query": "In 1968, what city did the St. Louis Hawks fly to?",
+  "response": [
+    "doc_24004.txt",
+    "doc_24007.txt",
+    "doc_24012.txt",
+    "doc_24008.txt",
+    "doc_24011.txt"
+  ]
+}

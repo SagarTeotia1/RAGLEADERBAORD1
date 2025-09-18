@@ -1,0 +1,10 @@
+{
+  "query": "How many Berliners were reliant on an airlift to survive?",
+  "response": [
+    "doc_876.txt",
+    "doc_875.txt",
+    "doc_874.txt",
+    "doc_881.txt",
+    "doc_883.txt"
+  ]
+}

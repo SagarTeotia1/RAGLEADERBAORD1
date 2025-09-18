@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the actress marry Hal Wallis?",
+  "response": [
+    "doc_732.txt",
+    "doc_743.txt",
+    "doc_731.txt",
+    "doc_20587.txt",
+    "doc_744.txt"
+  ]
+}

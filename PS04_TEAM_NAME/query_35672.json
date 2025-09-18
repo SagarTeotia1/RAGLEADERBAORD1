@@ -1,0 +1,10 @@
+{
+  "query": "Which Regulation is being amended by this amending act?",
+  "response": [
+    "doc_20831.txt",
+    "doc_20791.txt",
+    "doc_20792.txt",
+    "doc_20772.txt",
+    "doc_20830.txt"
+  ]
+}

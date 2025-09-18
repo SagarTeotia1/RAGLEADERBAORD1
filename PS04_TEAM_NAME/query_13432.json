@@ -1,0 +1,10 @@
+{
+  "query": "What is one characteristic of the music described in the “Theme Time Radio Hour” episode featuring Screaming Jay Hawkins?",
+  "response": [
+    "doc_7852.txt",
+    "doc_7853.txt",
+    "doc_7857.txt",
+    "doc_7858.txt",
+    "doc_7861.txt"
+  ]
+}

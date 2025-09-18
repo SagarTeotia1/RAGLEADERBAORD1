@@ -1,0 +1,10 @@
+{
+  "query": "Which committee provided the opinion for the draft Commission regulation amending Regulation (EC) No 440/2008 (D010407/01)?",
+  "response": [
+    "doc_20805.txt",
+    "doc_20795.txt",
+    "doc_14226.txt",
+    "doc_20830.txt",
+    "doc_20813.txt"
+  ]
+}

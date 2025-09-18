@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary reason Jude loves the song?",
+  "response": [
+    "doc_20182.txt",
+    "doc_23472.txt",
+    "doc_20042.txt",
+    "doc_20276.txt",
+    "doc_8305.txt"
+  ]
+}

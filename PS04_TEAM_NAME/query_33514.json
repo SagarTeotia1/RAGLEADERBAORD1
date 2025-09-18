@@ -1,0 +1,10 @@
+{
+  "query": "Which specific cities are identified as needing increased staffing within Commission delegations?",
+  "response": [
+    "doc_3806.txt",
+    "doc_17531.txt",
+    "doc_17532.txt",
+    "doc_17550.txt",
+    "doc_9153.txt"
+  ]
+}

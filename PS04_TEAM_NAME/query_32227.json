@@ -1,0 +1,10 @@
+{
+  "query": "What was the attempted target of the Black September terrorist group’s plot during the 1977 Super Bowl?",
+  "response": [
+    "doc_18776.txt",
+    "doc_18780.txt",
+    "doc_18775.txt",
+    "doc_18773.txt",
+    "doc_18774.txt"
+  ]
+}

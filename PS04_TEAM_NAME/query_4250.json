@@ -1,0 +1,10 @@
+{
+  "query": "In the 2012 United States presidential election, who were the Democratic and Republican nominees?",
+  "response": [
+    "doc_17419.txt",
+    "doc_17416.txt",
+    "doc_17415.txt",
+    "doc_2647.txt",
+    "doc_16812.txt"
+  ]
+}

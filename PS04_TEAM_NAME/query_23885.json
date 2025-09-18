@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what regulations govern working time in the United Kingdom?",
+  "response": [
+    "doc_19838.txt",
+    "doc_8425.txt",
+    "doc_18301.txt",
+    "doc_19839.txt",
+    "doc_9886.txt"
+  ]
+}

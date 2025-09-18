@@ -1,0 +1,10 @@
+{
+  "query": "What type of event is taking place in Adamstown, PA?",
+  "response": [
+    "doc_12186.txt",
+    "doc_7403.txt",
+    "doc_12187.txt",
+    "doc_7409.txt",
+    "doc_7408.txt"
+  ]
+}

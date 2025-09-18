@@ -1,0 +1,10 @@
+{
+  "query": "In what town in Turkey was Bağarası located, and what was its approximate population in 2011?",
+  "response": [
+    "doc_4546.txt",
+    "doc_3914.txt",
+    "doc_3658.txt",
+    "doc_15045.txt",
+    "doc_11485.txt"
+  ]
+}

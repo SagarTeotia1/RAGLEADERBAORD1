@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate length of New Mexico State Road 126?",
+  "response": [
+    "doc_21712.txt",
+    "doc_20370.txt",
+    "doc_21711.txt",
+    "doc_20376.txt",
+    "doc_21709.txt"
+  ]
+}

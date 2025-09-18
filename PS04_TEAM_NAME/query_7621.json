@@ -1,0 +1,10 @@
+{
+  "query": "What year was “The Lord of the Rings: The Two Towers” released?",
+  "response": [
+    "doc_4432.txt",
+    "doc_4433.txt",
+    "doc_4431.txt",
+    "doc_15551.txt",
+    "doc_4436.txt"
+  ]
+}

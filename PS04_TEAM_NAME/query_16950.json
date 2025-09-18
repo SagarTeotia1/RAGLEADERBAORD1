@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the tribute concert honoring Marvin Hamlisch’s legacy?",
+  "response": [
+    "doc_9830.txt",
+    "doc_9824.txt",
+    "doc_9827.txt",
+    "doc_9821.txt",
+    "doc_9829.txt"
+  ]
+}

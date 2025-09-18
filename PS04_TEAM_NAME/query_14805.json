@@ -1,0 +1,10 @@
+{
+  "query": "What instrument was Patton proficient in playing, according to the provided text?",
+  "response": [
+    "doc_2681.txt",
+    "doc_14754.txt",
+    "doc_14752.txt",
+    "doc_2682.txt",
+    "doc_14751.txt"
+  ]
+}

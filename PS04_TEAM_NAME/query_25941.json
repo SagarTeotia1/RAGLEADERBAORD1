@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of the oral question \"Google's project to digitise the world's book heritage\"?",
+  "response": [
+    "doc_21125.txt",
+    "doc_21124.txt",
+    "doc_14815.txt",
+    "doc_19520.txt",
+    "doc_21117.txt"
+  ]
+}

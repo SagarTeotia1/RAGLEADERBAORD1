@@ -1,0 +1,10 @@
+{
+  "query": "What geographical area is currently experiencing warming due to a phenomenon linked to the Pacific Ocean ‘blob’?",
+  "response": [
+    "doc_9616.txt",
+    "doc_9617.txt",
+    "doc_2589.txt",
+    "doc_9614.txt",
+    "doc_2592.txt"
+  ]
+}

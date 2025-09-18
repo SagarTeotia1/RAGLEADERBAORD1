@@ -1,0 +1,10 @@
+{
+  "query": "What specific type of dish is described in the \"Shepherd's Pie\" article, and what material should be used for baking it under the broiler?",
+  "response": [
+    "doc_2208.txt",
+    "doc_2209.txt",
+    "doc_8751.txt",
+    "doc_8750.txt",
+    "doc_8749.txt"
+  ]
+}

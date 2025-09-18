@@ -1,0 +1,10 @@
+{
+  "query": "What region is heavily impacted by refugee flows originating from Africa?",
+  "response": [
+    "doc_3279.txt",
+    "doc_3284.txt",
+    "doc_3276.txt",
+    "doc_3273.txt",
+    "doc_3278.txt"
+  ]
+}

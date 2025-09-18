@@ -1,0 +1,10 @@
+{
+  "query": "How did Jason Bonham contribute to a recent Led Zeppelin performance?",
+  "response": [
+    "doc_2390.txt",
+    "doc_2402.txt",
+    "doc_2394.txt",
+    "doc_2395.txt",
+    "doc_2405.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Louis’s relationship to the ruler of France before the Second Republic?",
+  "response": [
+    "doc_10151.txt",
+    "doc_10150.txt",
+    "doc_10152.txt",
+    "doc_10143.txt",
+    "doc_10148.txt"
+  ]
+}

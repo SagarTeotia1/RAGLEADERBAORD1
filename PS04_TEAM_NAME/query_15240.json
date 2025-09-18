@@ -1,0 +1,10 @@
+{
+  "query": "Where is Easter Island located in relation to Chile?",
+  "response": [
+    "doc_2253.txt",
+    "doc_8839.txt",
+    "doc_2238.txt",
+    "doc_2243.txt",
+    "doc_2245.txt"
+  ]
+}

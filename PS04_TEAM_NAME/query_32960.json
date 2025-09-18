@@ -1,0 +1,10 @@
+{
+  "query": "What was the Hall of Fame’s rule mentioned in the passage?",
+  "response": [
+    "doc_10957.txt",
+    "doc_23056.txt",
+    "doc_10960.txt",
+    "doc_5581.txt",
+    "doc_10958.txt"
+  ]
+}

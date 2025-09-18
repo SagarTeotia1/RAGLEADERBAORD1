@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, what was the official Israeli position regarding the displacement of Palestinian refugees?",
+  "response": [
+    "doc_16748.txt",
+    "doc_15946.txt",
+    "doc_5822.txt",
+    "doc_5823.txt",
+    "doc_15936.txt"
+  ]
+}

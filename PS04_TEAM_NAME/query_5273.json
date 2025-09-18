@@ -1,0 +1,10 @@
+{
+  "query": "By approximately how many images has Kerry Waghorn’s “Faces in the News” feature been published?",
+  "response": [
+    "doc_11692.txt",
+    "doc_19190.txt",
+    "doc_23501.txt",
+    "doc_11705.txt",
+    "doc_11700.txt"
+  ]
+}

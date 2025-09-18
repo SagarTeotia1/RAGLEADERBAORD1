@@ -1,0 +1,10 @@
+{
+  "query": "What does the Italian phrase “You are always in my heart” mean in relation to the title of the opera, *Cavalleria Rusticana*?",
+  "response": [
+    "doc_323.txt",
+    "doc_324.txt",
+    "doc_325.txt",
+    "doc_326.txt",
+    "doc_330.txt"
+  ]
+}

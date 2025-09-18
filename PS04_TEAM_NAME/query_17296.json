@@ -1,0 +1,10 @@
+{
+  "query": "What film features Robert Ryan and was described as better than “The Big Lebowski”?",
+  "response": [
+    "doc_22848.txt",
+    "doc_22851.txt",
+    "doc_4917.txt",
+    "doc_16175.txt",
+    "doc_4924.txt"
+  ]
+}

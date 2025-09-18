@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject matter of the artwork described as “14 Scenes from the life of Saint Francis”?",
+  "response": [
+    "doc_4564.txt",
+    "doc_10764.txt",
+    "doc_4560.txt",
+    "doc_16319.txt",
+    "doc_3685.txt"
+  ]
+}

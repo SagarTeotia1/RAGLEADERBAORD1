@@ -1,0 +1,10 @@
+{
+  "query": "What makes Pope Francis the first pope in history?",
+  "response": [
+    "doc_16248.txt",
+    "doc_16244.txt",
+    "doc_16245.txt",
+    "doc_16243.txt",
+    "doc_16239.txt"
+  ]
+}

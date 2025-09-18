@@ -1,0 +1,10 @@
+{
+  "query": "According to the WSJ article, which companies are doing well in China?",
+  "response": [
+    "doc_23494.txt",
+    "doc_23500.txt",
+    "doc_23591.txt",
+    "doc_23502.txt",
+    "doc_23496.txt"
+  ]
+}

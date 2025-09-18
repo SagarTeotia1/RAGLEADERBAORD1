@@ -1,0 +1,10 @@
+{
+  "query": "What language was primarily used for teaching in ancient Greek schools?",
+  "response": [
+    "doc_15374.txt",
+    "doc_15373.txt",
+    "doc_15376.txt",
+    "doc_15377.txt",
+    "doc_15379.txt"
+  ]
+}

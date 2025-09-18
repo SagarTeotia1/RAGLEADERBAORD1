@@ -1,0 +1,10 @@
+{
+  "query": "What was Captain Robert FitzRoy’s role during Charles Darwin’s voyage?",
+  "response": [
+    "doc_12034.txt",
+    "doc_12036.txt",
+    "doc_12039.txt",
+    "doc_12040.txt",
+    "doc_12037.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the Pew Research Fact Tank, is “Hispanic” considered a race or an ethnicity, and what other factors contribute to identifying as Hispanic?",
+  "response": [
+    "doc_12883.txt",
+    "doc_12884.txt",
+    "doc_12888.txt",
+    "doc_538.txt",
+    "doc_5222.txt"
+  ]
+}

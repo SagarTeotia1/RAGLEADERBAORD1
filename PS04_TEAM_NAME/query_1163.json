@@ -1,0 +1,10 @@
+{
+  "query": "Who wrote “Whatever its … Italian Opera, and toured frequently in Europe and America with Italian opera …”?",
+  "response": [
+    "doc_331.txt",
+    "doc_328.txt",
+    "doc_334.txt",
+    "doc_327.txt",
+    "doc_323.txt"
+  ]
+}

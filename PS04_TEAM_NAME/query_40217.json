@@ -1,0 +1,10 @@
+{
+  "query": "What is the highest peak in the Maladeta Massif?",
+  "response": [
+    "doc_23525.txt",
+    "doc_23533.txt",
+    "doc_23534.txt",
+    "doc_23527.txt",
+    "doc_23536.txt"
+  ]
+}

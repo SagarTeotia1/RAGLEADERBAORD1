@@ -1,0 +1,10 @@
+{
+  "query": "What is the PCPE’s belief regarding the basis of these prosecutions?",
+  "response": [
+    "doc_10001.txt",
+    "doc_7430.txt",
+    "doc_9539.txt",
+    "doc_18919.txt",
+    "doc_9540.txt"
+  ]
+}

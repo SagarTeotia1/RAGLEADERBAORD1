@@ -1,0 +1,10 @@
+{
+  "query": "What is Gawain’s role in Sir Thomas Malory’s *Le Morte d’Arthur*?",
+  "response": [
+    "doc_1846.txt",
+    "doc_1848.txt",
+    "doc_1849.txt",
+    "doc_1843.txt",
+    "doc_1838.txt"
+  ]
+}

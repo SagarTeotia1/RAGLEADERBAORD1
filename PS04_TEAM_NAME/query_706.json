@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of the documentary “The Czar of Black Hollywood”?",
+  "response": [
+    "doc_7549.txt",
+    "doc_7552.txt",
+    "doc_7551.txt",
+    "doc_7556.txt",
+    "doc_7550.txt"
+  ]
+}

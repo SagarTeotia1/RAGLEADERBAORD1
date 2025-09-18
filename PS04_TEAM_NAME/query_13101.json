@@ -1,0 +1,10 @@
+{
+  "query": "Who produced the film *The A-Team*?",
+  "response": [
+    "doc_7655.txt",
+    "doc_22117.txt",
+    "doc_7654.txt",
+    "doc_4984.txt",
+    "doc_22105.txt"
+  ]
+}

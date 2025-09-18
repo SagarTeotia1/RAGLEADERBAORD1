@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was the relationship between Sodom and Gomorrah?",
+  "response": [
+    "doc_21756.txt",
+    "doc_21768.txt",
+    "doc_21761.txt",
+    "doc_21766.txt",
+    "doc_21765.txt"
+  ]
+}

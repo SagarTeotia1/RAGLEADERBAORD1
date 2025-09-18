@@ -1,0 +1,10 @@
+{
+  "query": "With whom was Janis Joplin considering joining before joining Big Brother?",
+  "response": [
+    "doc_8019.txt",
+    "doc_8026.txt",
+    "doc_8012.txt",
+    "doc_8013.txt",
+    "doc_8020.txt"
+  ]
+}

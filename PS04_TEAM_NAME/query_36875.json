@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what is a key characteristic of *The Big Sleep* as a story?",
+  "response": [
+    "doc_21531.txt",
+    "doc_21530.txt",
+    "doc_21534.txt",
+    "doc_21532.txt",
+    "doc_21529.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is one notable characteristic of the Metallica double album?",
+  "response": [
+    "doc_21407.txt",
+    "doc_18879.txt",
+    "doc_18884.txt",
+    "doc_2785.txt",
+    "doc_19008.txt"
+  ]
+}

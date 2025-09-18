@@ -1,0 +1,10 @@
+{
+  "query": "What date was Minnesota admitted to the Union?",
+  "response": [
+    "doc_8286.txt",
+    "doc_8280.txt",
+    "doc_8285.txt",
+    "doc_8279.txt",
+    "doc_8278.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Union’s stance, as expressed in the passage, regarding the Kingdom of Morocco’s actions?",
+  "response": [
+    "doc_1180.txt",
+    "doc_3127.txt",
+    "doc_14518.txt",
+    "doc_21150.txt",
+    "doc_4235.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the deadliest aircraft accident involving an A320 family aircraft at the time of the event described in the passage?",
+  "response": [
+    "doc_22505.txt",
+    "doc_22504.txt",
+    "doc_16847.txt",
+    "doc_16839.txt",
+    "doc_16854.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many medals did Canada collect at the Winter X Games in 2016?",
+  "response": [
+    "doc_15508.txt",
+    "doc_15517.txt",
+    "doc_15519.txt",
+    "doc_15514.txt",
+    "doc_15509.txt"
+  ]
+}

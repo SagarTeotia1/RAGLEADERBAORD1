@@ -1,0 +1,10 @@
+{
+  "query": "What are the names of Pinocchio’s animal companions featured in several of the sources?",
+  "response": [
+    "doc_20619.txt",
+    "doc_20614.txt",
+    "doc_20622.txt",
+    "doc_20611.txt",
+    "doc_20613.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which co-stars has William Hamm dated according to the passage?",
+  "response": [
+    "doc_20588.txt",
+    "doc_4871.txt",
+    "doc_10903.txt",
+    "doc_495.txt",
+    "doc_15118.txt"
+  ]
+}

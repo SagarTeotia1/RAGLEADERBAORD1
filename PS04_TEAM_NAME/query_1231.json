@@ -1,0 +1,10 @@
+{
+  "query": "According to legend, what is Jack Frost’s typical demeanor – is he generally considered a harmless spirit or an evil figure?",
+  "response": [
+    "doc_699.txt",
+    "doc_700.txt",
+    "doc_702.txt",
+    "doc_698.txt",
+    "doc_703.txt"
+  ]
+}

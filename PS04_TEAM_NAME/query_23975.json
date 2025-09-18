@@ -1,0 +1,10 @@
+{
+  "query": "What type of aircraft was the Army lacking during Operation Desert Storm, according to the passage?",
+  "response": [
+    "doc_13907.txt",
+    "doc_13906.txt",
+    "doc_13902.txt",
+    "doc_13901.txt",
+    "doc_10848.txt"
+  ]
+}

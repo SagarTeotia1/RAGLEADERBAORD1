@@ -1,0 +1,10 @@
+{
+  "query": "How many episodes did “Dear John” air over its four-season run?",
+  "response": [
+    "doc_23435.txt",
+    "doc_23434.txt",
+    "doc_23433.txt",
+    "doc_8994.txt",
+    "doc_730.txt"
+  ]
+}

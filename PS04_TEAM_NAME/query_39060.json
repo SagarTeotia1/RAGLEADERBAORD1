@@ -1,0 +1,10 @@
+{
+  "query": "What type of businessman is Edward (Richard Gere) described as?",
+  "response": [
+    "doc_22842.txt",
+    "doc_22841.txt",
+    "doc_22853.txt",
+    "doc_22855.txt",
+    "doc_22843.txt"
+  ]
+}

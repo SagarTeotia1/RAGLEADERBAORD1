@@ -1,0 +1,10 @@
+{
+  "query": "What type of budgeting method should the Agency’s budget be based on, according to the Commission’s proposal?",
+  "response": [
+    "doc_23660.txt",
+    "doc_8155.txt",
+    "doc_23657.txt",
+    "doc_23653.txt",
+    "doc_23643.txt"
+  ]
+}

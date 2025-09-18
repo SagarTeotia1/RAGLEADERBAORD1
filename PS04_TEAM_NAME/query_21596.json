@@ -1,0 +1,10 @@
+{
+  "query": "Who is being compared to George Steinbrenner in one of the provided articles?",
+  "response": [
+    "doc_12435.txt",
+    "doc_12438.txt",
+    "doc_12432.txt",
+    "doc_12434.txt",
+    "doc_12445.txt"
+  ]
+}

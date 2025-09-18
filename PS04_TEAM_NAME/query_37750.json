@@ -1,0 +1,10 @@
+{
+  "query": "What two countries referred cases to the International Criminal Court, and what action did the Court take in response?",
+  "response": [
+    "doc_22129.txt",
+    "doc_22127.txt",
+    "doc_17824.txt",
+    "doc_15459.txt",
+    "doc_22128.txt"
+  ]
+}

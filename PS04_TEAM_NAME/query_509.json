@@ -1,0 +1,10 @@
+{
+  "query": "What was Commissioner Verheugen’s response to a question regarding the possibility of the Commission conducting further impact studies?",
+  "response": [
+    "doc_312.txt",
+    "doc_23845.txt",
+    "doc_19507.txt",
+    "doc_20829.txt",
+    "doc_23870.txt"
+  ]
+}

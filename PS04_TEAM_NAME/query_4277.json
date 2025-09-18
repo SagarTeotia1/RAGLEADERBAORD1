@@ -1,0 +1,10 @@
+{
+  "query": "What type of fund was announced within the framework of the UfM to finance infrastructure projects?",
+  "response": [
+    "doc_17499.txt",
+    "doc_2491.txt",
+    "doc_2490.txt",
+    "doc_3734.txt",
+    "doc_10797.txt"
+  ]
+}

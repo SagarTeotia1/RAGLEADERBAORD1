@@ -1,0 +1,10 @@
+{
+  "query": "Who founded Rolling Stone magazine?",
+  "response": [
+    "doc_19187.txt",
+    "doc_19190.txt",
+    "doc_19200.txt",
+    "doc_19202.txt",
+    "doc_19196.txt"
+  ]
+}

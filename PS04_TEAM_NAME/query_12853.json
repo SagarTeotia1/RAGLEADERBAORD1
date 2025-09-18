@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Bill a Fulton High School valedictorian?",
+  "response": [
+    "doc_8991.txt",
+    "doc_18835.txt",
+    "doc_14764.txt",
+    "doc_16811.txt",
+    "doc_16810.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked articles, what is a key characteristic of Superman as depicted in comics?",
+  "response": [
+    "doc_21362.txt",
+    "doc_21366.txt",
+    "doc_21363.txt",
+    "doc_21359.txt",
+    "doc_21373.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When is the REGI EGTC conference being held?",
+  "response": [
+    "doc_1507.txt",
+    "doc_18909.txt",
+    "doc_2053.txt",
+    "doc_2050.txt",
+    "doc_8718.txt"
+  ]
+}

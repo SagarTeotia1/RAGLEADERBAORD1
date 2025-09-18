@@ -1,0 +1,10 @@
+{
+  "query": "What event did Sheikha Mayassa open in 2015?",
+  "response": [
+    "doc_14061.txt",
+    "doc_15736.txt",
+    "doc_14057.txt",
+    "doc_14059.txt",
+    "doc_14060.txt"
+  ]
+}

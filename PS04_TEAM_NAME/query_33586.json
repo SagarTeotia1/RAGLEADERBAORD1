@@ -1,0 +1,10 @@
+{
+  "query": "What organization did Jerry Parr work for?",
+  "response": [
+    "doc_19558.txt",
+    "doc_19568.txt",
+    "doc_19567.txt",
+    "doc_6249.txt",
+    "doc_10038.txt"
+  ]
+}

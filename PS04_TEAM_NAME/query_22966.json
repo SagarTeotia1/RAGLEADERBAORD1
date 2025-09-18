@@ -1,0 +1,10 @@
+{
+  "query": "In what order are votes taken when multiple amendments to the Council’s position have been tabled?",
+  "response": [
+    "doc_13213.txt",
+    "doc_13266.txt",
+    "doc_13212.txt",
+    "doc_13265.txt",
+    "doc_13268.txt"
+  ]
+}

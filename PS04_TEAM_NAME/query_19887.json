@@ -1,0 +1,10 @@
+{
+  "query": "What significant event occurred in February 1984 regarding Prime Minister Trudeau?",
+  "response": [
+    "doc_11476.txt",
+    "doc_11472.txt",
+    "doc_11468.txt",
+    "doc_11469.txt",
+    "doc_11467.txt"
+  ]
+}

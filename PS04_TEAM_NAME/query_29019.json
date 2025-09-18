@@ -1,0 +1,10 @@
+{
+  "query": "According to ABC News, which Caribbean islands generally avoid hurricanes?",
+  "response": [
+    "doc_4414.txt",
+    "doc_16912.txt",
+    "doc_4425.txt",
+    "doc_4422.txt",
+    "doc_4424.txt"
+  ]
+}

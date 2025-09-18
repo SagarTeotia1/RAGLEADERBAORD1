@@ -1,0 +1,10 @@
+{
+  "query": "When was a complaint submitted to the Commission regarding the ‘tax shield’ legislation?",
+  "response": [
+    "doc_23210.txt",
+    "doc_23355.txt",
+    "doc_17404.txt",
+    "doc_20842.txt",
+    "doc_9432.txt"
+  ]
+}

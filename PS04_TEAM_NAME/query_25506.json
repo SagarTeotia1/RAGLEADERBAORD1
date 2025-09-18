@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Battle of Columbus, also known as the “Last Battle of the Civil War,” fought?",
+  "response": [
+    "doc_16063.txt",
+    "doc_16062.txt",
+    "doc_206.txt",
+    "doc_16061.txt",
+    "doc_22444.txt"
+  ]
+}

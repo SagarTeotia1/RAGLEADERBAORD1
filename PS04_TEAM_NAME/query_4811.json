@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided information, who was introduced to Phil Spector in 1962?",
+  "response": [
+    "doc_2795.txt",
+    "doc_2788.txt",
+    "doc_2783.txt",
+    "doc_2782.txt",
+    "doc_2786.txt"
+  ]
+}

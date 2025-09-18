@@ -1,0 +1,10 @@
+{
+  "query": "For which team did Arthur Bell play first-class cricket?",
+  "response": [
+    "doc_1454.txt",
+    "doc_21715.txt",
+    "doc_14667.txt",
+    "doc_1451.txt",
+    "doc_1445.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many miles separate Lampedusa from Tunisia?",
+  "response": [
+    "doc_14191.txt",
+    "doc_14199.txt",
+    "doc_14192.txt",
+    "doc_14194.txt",
+    "doc_14202.txt"
+  ]
+}

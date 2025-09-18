@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Jason Bonham play with Led Zeppelin alongside Jimmy Page, Robert Plant, and John Paul Jones?",
+  "response": [
+    "doc_2389.txt",
+    "doc_2390.txt",
+    "doc_2402.txt",
+    "doc_2403.txt",
+    "doc_2391.txt"
+  ]
+}

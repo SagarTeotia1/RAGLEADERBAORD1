@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate number of students who assembled in Tiananmen Square during the height of the protests?",
+  "response": [
+    "doc_10975.txt",
+    "doc_10979.txt",
+    "doc_10972.txt",
+    "doc_10974.txt",
+    "doc_10988.txt"
+  ]
+}

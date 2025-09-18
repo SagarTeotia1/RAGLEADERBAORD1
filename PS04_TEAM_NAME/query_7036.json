@@ -1,0 +1,10 @@
+{
+  "query": "In 1984, Michel Jazy ran the mile in 3 minutes, 53.6 ______?",
+  "response": [
+    "doc_8538.txt",
+    "doc_8534.txt",
+    "doc_13774.txt",
+    "doc_8536.txt",
+    "doc_13775.txt"
+  ]
+}

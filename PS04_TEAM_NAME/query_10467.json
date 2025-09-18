@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Pearl Polly Adler born?",
+  "response": [
+    "doc_20927.txt",
+    "doc_10351.txt",
+    "doc_4651.txt",
+    "doc_10352.txt",
+    "doc_20926.txt"
+  ]
+}

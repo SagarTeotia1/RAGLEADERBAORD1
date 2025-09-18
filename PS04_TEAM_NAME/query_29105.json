@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is Sylvester Stallone being referred to as in one of his films?",
+  "response": [
+    "doc_16951.txt",
+    "doc_16966.txt",
+    "doc_16950.txt",
+    "doc_16965.txt",
+    "doc_16958.txt"
+  ]
+}

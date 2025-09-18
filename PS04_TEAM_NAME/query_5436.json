@@ -1,0 +1,10 @@
+{
+  "query": "What bodies of water does the San Joaquin River flow into?",
+  "response": [
+    "doc_3145.txt",
+    "doc_3147.txt",
+    "doc_3149.txt",
+    "doc_3159.txt",
+    "doc_3153.txt"
+  ]
+}

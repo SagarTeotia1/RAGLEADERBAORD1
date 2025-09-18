@@ -1,0 +1,10 @@
+{
+  "query": "What was the initial reaction to Jane Austen's early work, specifically regarding *Sense and Sensibility*?",
+  "response": [
+    "doc_2322.txt",
+    "doc_2320.txt",
+    "doc_2327.txt",
+    "doc_2330.txt",
+    "doc_2323.txt"
+  ]
+}

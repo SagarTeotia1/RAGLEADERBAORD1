@@ -1,0 +1,10 @@
+{
+  "query": "What role did Hippolyta play in the Amazon nation, according to the provided text?",
+  "response": [
+    "doc_10870.txt",
+    "doc_10882.txt",
+    "doc_10867.txt",
+    "doc_10866.txt",
+    "doc_10868.txt"
+  ]
+}

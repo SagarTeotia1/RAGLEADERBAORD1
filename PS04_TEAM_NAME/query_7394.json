@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was Dr. Darrow trying to introduce into strawberries?",
+  "response": [
+    "doc_4291.txt",
+    "doc_4889.txt",
+    "doc_927.txt",
+    "doc_8226.txt",
+    "doc_919.txt"
+  ]
+}

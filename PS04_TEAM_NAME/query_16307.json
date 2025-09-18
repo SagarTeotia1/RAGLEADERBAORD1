@@ -1,0 +1,10 @@
+{
+  "query": "What was Frank Sinatra doing in 1939, according to one of the linked resources?",
+  "response": [
+    "doc_9454.txt",
+    "doc_9456.txt",
+    "doc_9453.txt",
+    "doc_9468.txt",
+    "doc_9463.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What action did the European Parliament take regarding the actions of Member States concerning core EU values?",
+  "response": [
+    "doc_3092.txt",
+    "doc_19060.txt",
+    "doc_3090.txt",
+    "doc_3208.txt",
+    "doc_9029.txt"
+  ]
+}

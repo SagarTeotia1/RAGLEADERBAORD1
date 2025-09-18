@@ -1,0 +1,10 @@
+{
+  "query": "In what film did Jim Sweeney portray the role of Joe Cabot?",
+  "response": [
+    "doc_16925.txt",
+    "doc_16924.txt",
+    "doc_18483.txt",
+    "doc_1580.txt",
+    "doc_18482.txt"
+  ]
+}

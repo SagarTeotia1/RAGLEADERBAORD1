@@ -1,0 +1,10 @@
+{
+  "query": "Which group of people were the first to inhabit the islands of Antigua and Barbuda?",
+  "response": [
+    "doc_4413.txt",
+    "doc_4411.txt",
+    "doc_4410.txt",
+    "doc_4415.txt",
+    "doc_4421.txt"
+  ]
+}

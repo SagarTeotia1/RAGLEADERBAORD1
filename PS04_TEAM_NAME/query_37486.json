@@ -1,0 +1,10 @@
+{
+  "query": "What musical elements are frequently found in the opera *Carmen*, such as specific songs?",
+  "response": [
+    "doc_21961.txt",
+    "doc_21959.txt",
+    "doc_323.txt",
+    "doc_21962.txt",
+    "doc_327.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which scholar, alongside WEB Du Bois, played a key role in the Pan-African movement?",
+  "response": [
+    "doc_7421.txt",
+    "doc_7416.txt",
+    "doc_7425.txt",
+    "doc_7429.txt",
+    "doc_7414.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to John Cushnahan, how did the per capita aid amount for Afghanistan compare to the Balkans?",
+  "response": [
+    "doc_3086.txt",
+    "doc_5135.txt",
+    "doc_18532.txt",
+    "doc_3085.txt",
+    "doc_18533.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Arnold Palmer described as in relation to his tournament performance?",
+  "response": [
+    "doc_3294.txt",
+    "doc_19629.txt",
+    "doc_3290.txt",
+    "doc_3289.txt",
+    "doc_3293.txt"
+  ]
+}

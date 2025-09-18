@@ -1,0 +1,10 @@
+{
+  "query": "Which organization’s founder is referred to as the “Moonies” founder?",
+  "response": [
+    "doc_2463.txt",
+    "doc_2466.txt",
+    "doc_2460.txt",
+    "doc_2461.txt",
+    "doc_2472.txt"
+  ]
+}

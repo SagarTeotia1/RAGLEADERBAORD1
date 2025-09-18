@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the novel that “Son of Rosemary” is a sequel to?",
+  "response": [
+    "doc_3868.txt",
+    "doc_3862.txt",
+    "doc_3863.txt",
+    "doc_3866.txt",
+    "doc_3864.txt"
+  ]
+}

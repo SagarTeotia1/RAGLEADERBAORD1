@@ -1,0 +1,10 @@
+{
+  "query": "Which countries share a landmass in the western sliver of Patagonia?",
+  "response": [
+    "doc_8839.txt",
+    "doc_8842.txt",
+    "doc_8851.txt",
+    "doc_8847.txt",
+    "doc_8846.txt"
+  ]
+}

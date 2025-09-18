@@ -1,0 +1,10 @@
+{
+  "query": "What city was Ralph Waldo Ellison born in, and what was his father’s name?",
+  "response": [
+    "doc_14074.txt",
+    "doc_14077.txt",
+    "doc_14073.txt",
+    "doc_14087.txt",
+    "doc_14076.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What significant event occurred in Mexico City in September 1847?",
+  "response": [
+    "doc_3753.txt",
+    "doc_13496.txt",
+    "doc_3764.txt",
+    "doc_13500.txt",
+    "doc_3765.txt"
+  ]
+}

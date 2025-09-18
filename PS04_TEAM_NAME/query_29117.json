@@ -1,0 +1,10 @@
+{
+  "query": "What film did Herzfeld present a theatre arts diploma to Sylvester Stallone for?",
+  "response": [
+    "doc_16961.txt",
+    "doc_16966.txt",
+    "doc_16951.txt",
+    "doc_16962.txt",
+    "doc_16953.txt"
+  ]
+}

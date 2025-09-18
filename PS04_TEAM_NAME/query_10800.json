@@ -1,0 +1,10 @@
+{
+  "query": "When was the United Federation of Planets established, and what role did Starfleet initially play?",
+  "response": [
+    "doc_6244.txt",
+    "doc_6242.txt",
+    "doc_6249.txt",
+    "doc_6247.txt",
+    "doc_6245.txt"
+  ]
+}

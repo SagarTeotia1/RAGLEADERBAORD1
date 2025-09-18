@@ -1,0 +1,10 @@
+{
+  "query": "What date was the draft budget for the year 2006 adopted by the Council?",
+  "response": [
+    "doc_10308.txt",
+    "doc_17545.txt",
+    "doc_17620.txt",
+    "doc_17470.txt",
+    "doc_17598.txt"
+  ]
+}

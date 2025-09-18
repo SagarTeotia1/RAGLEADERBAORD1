@@ -1,0 +1,10 @@
+{
+  "query": "According to one travel article, what is recommended to purchase before exploring Morocco overland?",
+  "response": [
+    "doc_10128.txt",
+    "doc_10133.txt",
+    "doc_10129.txt",
+    "doc_10132.txt",
+    "doc_10127.txt"
+  ]
+}

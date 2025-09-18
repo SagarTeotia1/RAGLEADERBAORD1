@@ -1,0 +1,10 @@
+{
+  "query": "When did Sir Edward Bullard pass away?",
+  "response": [
+    "doc_5609.txt",
+    "doc_5608.txt",
+    "doc_22257.txt",
+    "doc_21107.txt",
+    "doc_2374.txt"
+  ]
+}

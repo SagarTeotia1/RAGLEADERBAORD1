@@ -1,0 +1,10 @@
+{
+  "query": "What was the value of the Filipino peso in 1945 compared to the American dollar?",
+  "response": [
+    "doc_11636.txt",
+    "doc_11637.txt",
+    "doc_2620.txt",
+    "doc_11642.txt",
+    "doc_11633.txt"
+  ]
+}

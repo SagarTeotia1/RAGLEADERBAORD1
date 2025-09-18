@@ -1,0 +1,10 @@
+{
+  "query": "Where is Eagle Mountain Cheese available for purchase?",
+  "response": [
+    "doc_1794.txt",
+    "doc_1793.txt",
+    "doc_1808.txt",
+    "doc_1805.txt",
+    "doc_1795.txt"
+  ]
+}

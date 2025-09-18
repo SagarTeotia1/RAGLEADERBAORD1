@@ -1,0 +1,10 @@
+{
+  "query": "What historical event is referenced in the play “The Teahouse of the August Moon”?",
+  "response": [
+    "doc_8805.txt",
+    "doc_8807.txt",
+    "doc_8804.txt",
+    "doc_8799.txt",
+    "doc_8798.txt"
+  ]
+}

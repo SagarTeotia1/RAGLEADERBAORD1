@@ -1,0 +1,10 @@
+{
+  "query": "What was the original title of the song “We’ve Got Tonight” before it became the album’s title track?",
+  "response": [
+    "doc_6378.txt",
+    "doc_6377.txt",
+    "doc_6388.txt",
+    "doc_6381.txt",
+    "doc_6382.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What sounds can be heard at the beaches in Scotland?",
+  "response": [
+    "doc_22374.txt",
+    "doc_8429.txt",
+    "doc_22375.txt",
+    "doc_8432.txt",
+    "doc_22380.txt"
+  ]
+}

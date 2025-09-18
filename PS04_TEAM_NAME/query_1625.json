@@ -1,0 +1,10 @@
+{
+  "query": "What travel agency is located in Pompei, Campania?",
+  "response": [
+    "doc_21040.txt",
+    "doc_14205.txt",
+    "doc_14198.txt",
+    "doc_14202.txt",
+    "doc_14209.txt"
+  ]
+}

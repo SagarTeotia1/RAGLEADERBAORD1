@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the Agency’s 2009 budget was allocated to commitments related to 2009?",
+  "response": [
+    "doc_7813.txt",
+    "doc_63.txt",
+    "doc_17530.txt",
+    "doc_17599.txt",
+    "doc_17528.txt"
+  ]
+}

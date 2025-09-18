@@ -1,0 +1,10 @@
+{
+  "query": "Besides winning the Palme d’Or, what other significant award has Jane Campion received according to the provided texts?",
+  "response": [
+    "doc_3220.txt",
+    "doc_3226.txt",
+    "doc_3231.txt",
+    "doc_3224.txt",
+    "doc_3232.txt"
+  ]
+}

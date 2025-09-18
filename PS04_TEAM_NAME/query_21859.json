@@ -1,0 +1,10 @@
+{
+  "query": "In 1755, who drew the wall with its Military Way?",
+  "response": [
+    "doc_11581.txt",
+    "doc_11580.txt",
+    "doc_23522.txt",
+    "doc_11578.txt",
+    "doc_11577.txt"
+  ]
+}

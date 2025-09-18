@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “Main Street” published?",
+  "response": [
+    "doc_15831.txt",
+    "doc_15828.txt",
+    "doc_15829.txt",
+    "doc_3713.txt",
+    "doc_6062.txt"
+  ]
+}

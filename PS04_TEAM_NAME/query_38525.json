@@ -1,0 +1,10 @@
+{
+  "query": "What stores are mentioned alongside Bloomingdale’s?",
+  "response": [
+    "doc_22587.txt",
+    "doc_22585.txt",
+    "doc_21996.txt",
+    "doc_22592.txt",
+    "doc_21997.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the ResearchGate article related to repeat victimization?",
+  "response": [
+    "doc_23917.txt",
+    "doc_23913.txt",
+    "doc_23918.txt",
+    "doc_23912.txt",
+    "doc_23911.txt"
+  ]
+}

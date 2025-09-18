@@ -1,0 +1,10 @@
+{
+  "query": "Does the Commission know that airline websites often automatically include insurance in the price of tickets?",
+  "response": [
+    "doc_4502.txt",
+    "doc_12419.txt",
+    "doc_1269.txt",
+    "doc_3022.txt",
+    "doc_7004.txt"
+  ]
+}

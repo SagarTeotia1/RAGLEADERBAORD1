@@ -1,0 +1,10 @@
+{
+  "query": "What type of engine does the Porsche car use?",
+  "response": [
+    "doc_11182.txt",
+    "doc_9406.txt",
+    "doc_11184.txt",
+    "doc_11183.txt",
+    "doc_11192.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which two relatives were Truman’s parents attempting to honor with his middle name?",
+  "response": [
+    "doc_2638.txt",
+    "doc_2637.txt",
+    "doc_2640.txt",
+    "doc_2639.txt",
+    "doc_2636.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What kind of vehicle was Pope Francis seen using during his visit?",
+  "response": [
+    "doc_16237.txt",
+    "doc_16243.txt",
+    "doc_16236.txt",
+    "doc_16233.txt",
+    "doc_16239.txt"
+  ]
+}

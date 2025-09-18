@@ -1,0 +1,10 @@
+{
+  "query": "Which European Parliament groups submitted the joint motion regarding Mehdi Kazemi?",
+  "response": [
+    "doc_13129.txt",
+    "doc_13131.txt",
+    "doc_13130.txt",
+    "doc_3066.txt",
+    "doc_6400.txt"
+  ]
+}

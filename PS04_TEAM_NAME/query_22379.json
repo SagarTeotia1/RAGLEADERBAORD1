@@ -1,0 +1,10 @@
+{
+  "query": "Which international organization is being asked to provide recommendations for managing Kashgar’s historic landscape?",
+  "response": [
+    "doc_12897.txt",
+    "doc_12896.txt",
+    "doc_12895.txt",
+    "doc_12898.txt",
+    "doc_18125.txt"
+  ]
+}

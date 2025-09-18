@@ -1,0 +1,10 @@
+{
+  "query": "What was James Ogilvie’s role at New York University (NYU)?",
+  "response": [
+    "doc_11702.txt",
+    "doc_8980.txt",
+    "doc_8991.txt",
+    "doc_11697.txt",
+    "doc_8987.txt"
+  ]
+}

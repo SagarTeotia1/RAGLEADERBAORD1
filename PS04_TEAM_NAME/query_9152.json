@@ -1,0 +1,10 @@
+{
+  "query": "Where did the person who started out life on a small family farm near Belgrade, MN, receive his education?",
+  "response": [
+    "doc_19.txt",
+    "doc_16619.txt",
+    "doc_8290.txt",
+    "doc_16620.txt",
+    "doc_18077.txt"
+  ]
+}

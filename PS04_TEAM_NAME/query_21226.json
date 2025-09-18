@@ -1,0 +1,10 @@
+{
+  "query": "In the article from August/September 1998, what song did Michael Montgomery and Tim McGraw perform together?",
+  "response": [
+    "doc_12251.txt",
+    "doc_12252.txt",
+    "doc_12253.txt",
+    "doc_9698.txt",
+    "doc_9697.txt"
+  ]
+}

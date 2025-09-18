@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the timeframe in which “The Lord of the Rings” was primarily written?",
+  "response": [
+    "doc_15546.txt",
+    "doc_15560.txt",
+    "doc_15544.txt",
+    "doc_15548.txt",
+    "doc_15561.txt"
+  ]
+}

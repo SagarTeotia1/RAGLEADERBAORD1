@@ -1,0 +1,10 @@
+{
+  "query": "Which San Francisco street intersects with Castro Street at the Castro station?",
+  "response": [
+    "doc_6888.txt",
+    "doc_6904.txt",
+    "doc_16697.txt",
+    "doc_16691.txt",
+    "doc_16686.txt"
+  ]
+}

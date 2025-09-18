@@ -1,0 +1,10 @@
+{
+  "query": "What is one of the criticisms presented in the MintPressNews article regarding media coverage of the Israel-Palestine conflict?",
+  "response": [
+    "doc_17208.txt",
+    "doc_17974.txt",
+    "doc_5822.txt",
+    "doc_1434.txt",
+    "doc_1320.txt"
+  ]
+}

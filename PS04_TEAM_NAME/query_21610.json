@@ -1,0 +1,10 @@
+{
+  "query": "What was Daniel Chester French’s profession?",
+  "response": [
+    "doc_12452.txt",
+    "doc_12451.txt",
+    "doc_12457.txt",
+    "doc_12456.txt",
+    "doc_12453.txt"
+  ]
+}

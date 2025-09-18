@@ -1,0 +1,10 @@
+{
+  "query": "Who were the members of the Book and Snake Society of Yale?",
+  "response": [
+    "doc_7150.txt",
+    "doc_14449.txt",
+    "doc_14453.txt",
+    "doc_14450.txt",
+    "doc_21071.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is Aeschylus known for adding to his plays?",
+  "response": [
+    "doc_8266.txt",
+    "doc_20488.txt",
+    "doc_20496.txt",
+    "doc_8263.txt",
+    "doc_20493.txt"
+  ]
+}

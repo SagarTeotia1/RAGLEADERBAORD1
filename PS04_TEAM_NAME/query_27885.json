@@ -1,0 +1,10 @@
+{
+  "query": "Which institutions does the Commission financially support for operating costs?",
+  "response": [
+    "doc_16217.txt",
+    "doc_20111.txt",
+    "doc_17539.txt",
+    "doc_2171.txt",
+    "doc_3806.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, what title was given to the Egyptian goddess Isis?",
+  "response": [
+    "doc_12557.txt",
+    "doc_12551.txt",
+    "doc_12559.txt",
+    "doc_12552.txt",
+    "doc_12561.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of stone is the Sphinx made of?",
+  "response": [
+    "doc_5428.txt",
+    "doc_5425.txt",
+    "doc_8690.txt",
+    "doc_4332.txt",
+    "doc_18487.txt"
+  ]
+}

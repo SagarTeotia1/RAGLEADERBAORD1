@@ -1,0 +1,10 @@
+{
+  "query": "What group is responsible for attempting to blow up the Goodyear blimp over the Super Bowl?",
+  "response": [
+    "doc_18776.txt",
+    "doc_18775.txt",
+    "doc_18785.txt",
+    "doc_18780.txt",
+    "doc_18781.txt"
+  ]
+}

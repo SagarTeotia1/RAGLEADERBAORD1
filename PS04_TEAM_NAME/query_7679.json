@@ -1,0 +1,10 @@
+{
+  "query": "Which character, besides Seinfeld, was initially considered for the role of David in the early stages of *Seinfeld*’s development?",
+  "response": [
+    "doc_479.txt",
+    "doc_4459.txt",
+    "doc_478.txt",
+    "doc_480.txt",
+    "doc_4463.txt"
+  ]
+}

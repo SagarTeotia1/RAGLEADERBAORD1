@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a piece by Chopin, Op. 14, that is described as having “no trace of authentic cakewalk music”?",
+  "response": [
+    "doc_21523.txt",
+    "doc_21522.txt",
+    "doc_21521.txt",
+    "doc_21526.txt",
+    "doc_21524.txt"
+  ]
+}

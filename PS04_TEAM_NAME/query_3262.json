@@ -1,0 +1,10 @@
+{
+  "query": "When was the album *Roadmaster* released, and on which record label was it initially distributed?",
+  "response": [
+    "doc_1961.txt",
+    "doc_16705.txt",
+    "doc_16700.txt",
+    "doc_16702.txt",
+    "doc_16701.txt"
+  ]
+}

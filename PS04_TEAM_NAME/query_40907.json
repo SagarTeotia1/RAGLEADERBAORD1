@@ -1,0 +1,10 @@
+{
+  "query": "What type of beer is “Once Bitten Twice Shy” produced by Thwaites Brewery?",
+  "response": [
+    "doc_23916.txt",
+    "doc_23917.txt",
+    "doc_23908.txt",
+    "doc_23907.txt",
+    "doc_20916.txt"
+  ]
+}

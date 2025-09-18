@@ -1,0 +1,10 @@
+{
+  "query": "What action did Southern California take regarding the Internet?",
+  "response": [
+    "doc_11405.txt",
+    "doc_3150.txt",
+    "doc_22979.txt",
+    "doc_22976.txt",
+    "doc_9115.txt"
+  ]
+}

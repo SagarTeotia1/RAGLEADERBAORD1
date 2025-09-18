@@ -1,0 +1,10 @@
+{
+  "query": "What is Drew Sarich’s profession?",
+  "response": [
+    "doc_23208.txt",
+    "doc_8985.txt",
+    "doc_23205.txt",
+    "doc_23199.txt",
+    "doc_1920.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the rumored need of the Leafs regarding a draft pick?",
+  "response": [
+    "doc_1993.txt",
+    "doc_2003.txt",
+    "doc_2002.txt",
+    "doc_1997.txt",
+    "doc_1998.txt"
+  ]
+}

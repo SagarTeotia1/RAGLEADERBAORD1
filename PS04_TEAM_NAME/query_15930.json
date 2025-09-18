@@ -1,0 +1,10 @@
+{
+  "query": "Over what time period do the travels of Sal Paradise and Dean Moriarty take place, as described in the novel?",
+  "response": [
+    "doc_9245.txt",
+    "doc_9231.txt",
+    "doc_9229.txt",
+    "doc_9228.txt",
+    "doc_9243.txt"
+  ]
+}

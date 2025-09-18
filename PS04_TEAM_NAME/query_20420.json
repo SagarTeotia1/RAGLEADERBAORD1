@@ -1,0 +1,10 @@
+{
+  "query": "What company has shipped more than 20 billion Pokemon TCG cards worldwide?",
+  "response": [
+    "doc_11763.txt",
+    "doc_11764.txt",
+    "doc_11769.txt",
+    "doc_11762.txt",
+    "doc_11779.txt"
+  ]
+}

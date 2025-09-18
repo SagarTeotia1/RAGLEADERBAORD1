@@ -1,0 +1,10 @@
+{
+  "query": "When was the Bibb anchored in Reykjavik Harbor, Iceland?",
+  "response": [
+    "doc_13904.txt",
+    "doc_23966.txt",
+    "doc_21112.txt",
+    "doc_9642.txt",
+    "doc_9632.txt"
+  ]
+}

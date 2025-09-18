@@ -1,0 +1,10 @@
+{
+  "query": "What nationality was featured in an Ingres painting referenced as “too hot to show you”?",
+  "response": [
+    "doc_6959.txt",
+    "doc_6977.txt",
+    "doc_6976.txt",
+    "doc_6964.txt",
+    "doc_6969.txt"
+  ]
+}

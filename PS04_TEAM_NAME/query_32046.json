@@ -1,0 +1,10 @@
+{
+  "query": "What significant event occurred in Scotland in 1320, leading to a change in sovereignty?",
+  "response": [
+    "doc_16451.txt",
+    "doc_16455.txt",
+    "doc_16461.txt",
+    "doc_16452.txt",
+    "doc_16447.txt"
+  ]
+}

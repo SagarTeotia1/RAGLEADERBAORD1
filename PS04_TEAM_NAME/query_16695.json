@@ -1,0 +1,10 @@
+{
+  "query": "According to the ICTY, what element of the Prijedor events in 1992 met the “actus reus” requirement?",
+  "response": [
+    "doc_9677.txt",
+    "doc_15459.txt",
+    "doc_18921.txt",
+    "doc_22127.txt",
+    "doc_18919.txt"
+  ]
+}

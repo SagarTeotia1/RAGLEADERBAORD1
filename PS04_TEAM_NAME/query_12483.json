@@ -1,0 +1,10 @@
+{
+  "query": "What is the length of the span for the Ems powerline crossing?",
+  "response": [
+    "doc_7264.txt",
+    "doc_16486.txt",
+    "doc_8241.txt",
+    "doc_7262.txt",
+    "doc_5188.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of comedy is “The Curious Savage,” and when was it produced?",
+  "response": [
+    "doc_8802.txt",
+    "doc_8803.txt",
+    "doc_8809.txt",
+    "doc_8806.txt",
+    "doc_9710.txt"
+  ]
+}

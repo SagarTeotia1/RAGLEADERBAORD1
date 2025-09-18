@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary goal of the current review of the EU’s trade defence instruments?",
+  "response": [
+    "doc_16657.txt",
+    "doc_19532.txt",
+    "doc_19526.txt",
+    "doc_19525.txt",
+    "doc_281.txt"
+  ]
+}

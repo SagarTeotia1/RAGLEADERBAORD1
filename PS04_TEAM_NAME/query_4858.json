@@ -1,0 +1,10 @@
+{
+  "query": "What activities did the author engage in on the day of the Buick Classic golf tournament?",
+  "response": [
+    "doc_22296.txt",
+    "doc_2818.txt",
+    "doc_2812.txt",
+    "doc_2811.txt",
+    "doc_3301.txt"
+  ]
+}

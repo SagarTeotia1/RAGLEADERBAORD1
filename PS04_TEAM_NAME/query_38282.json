@@ -1,0 +1,10 @@
+{
+  "query": "Who was ordered to take nearby Big Round Top during the Battle of Gettysburg?",
+  "response": [
+    "doc_22454.txt",
+    "doc_206.txt",
+    "doc_22444.txt",
+    "doc_197.txt",
+    "doc_198.txt"
+  ]
+}

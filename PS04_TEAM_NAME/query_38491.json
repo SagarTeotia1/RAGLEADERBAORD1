@@ -1,0 +1,10 @@
+{
+  "query": "Which prize did J.M. Coetzee win in 1983?",
+  "response": [
+    "doc_22577.txt",
+    "doc_22576.txt",
+    "doc_22574.txt",
+    "doc_22569.txt",
+    "doc_22575.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did the passage describe the city in question as being “Hollywood of the late 60s”?",
+  "response": [
+    "doc_9002.txt",
+    "doc_4457.txt",
+    "doc_8999.txt",
+    "doc_9009.txt",
+    "doc_9016.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What did one woman point out, leading to the comment \"There's Herbert Hoover!\"?",
+  "response": [
+    "doc_14919.txt",
+    "doc_12533.txt",
+    "doc_12525.txt",
+    "doc_7307.txt",
+    "doc_14918.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many sports were represented by Team USA at the 2014 U.S. Olympic Team?",
+  "response": [
+    "doc_15519.txt",
+    "doc_15511.txt",
+    "doc_15508.txt",
+    "doc_15521.txt",
+    "doc_15513.txt"
+  ]
+}

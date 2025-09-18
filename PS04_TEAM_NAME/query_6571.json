@@ -1,0 +1,10 @@
+{
+  "query": "What was a key characteristic of the Little League team described in the passage?",
+  "response": [
+    "doc_3782.txt",
+    "doc_3773.txt",
+    "doc_2815.txt",
+    "doc_3786.txt",
+    "doc_3774.txt"
+  ]
+}

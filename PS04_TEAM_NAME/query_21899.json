@@ -1,0 +1,10 @@
+{
+  "query": "What is the deadline by which President Kabila requested a plan for the withdrawal of MONUC troops?",
+  "response": [
+    "doc_8113.txt",
+    "doc_8118.txt",
+    "doc_12631.txt",
+    "doc_8112.txt",
+    "doc_12630.txt"
+  ]
+}

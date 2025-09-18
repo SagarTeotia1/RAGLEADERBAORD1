@@ -1,0 +1,10 @@
+{
+  "query": "What was Frederick Law Olmsted’s role in the creation of the suburb?",
+  "response": [
+    "doc_7803.txt",
+    "doc_16117.txt",
+    "doc_10088.txt",
+    "doc_10089.txt",
+    "doc_4177.txt"
+  ]
+}

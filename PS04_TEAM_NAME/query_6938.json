@@ -1,0 +1,10 @@
+{
+  "query": "Besides Denmark, which other territories are part of the Danish Realm?",
+  "response": [
+    "doc_3973.txt",
+    "doc_3976.txt",
+    "doc_3974.txt",
+    "doc_3975.txt",
+    "doc_3977.txt"
+  ]
+}

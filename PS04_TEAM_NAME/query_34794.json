@@ -1,0 +1,10 @@
+{
+  "query": "What was Stephen Crane’s occupation?",
+  "response": [
+    "doc_20254.txt",
+    "doc_20255.txt",
+    "doc_20262.txt",
+    "doc_16129.txt",
+    "doc_16131.txt"
+  ]
+}

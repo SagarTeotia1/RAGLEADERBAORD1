@@ -1,0 +1,10 @@
+{
+  "query": "What resolutions had the European Parliament passed regarding the Democratic Republic of Congo prior to 2009?",
+  "response": [
+    "doc_20155.txt",
+    "doc_12629.txt",
+    "doc_8111.txt",
+    "doc_14581.txt",
+    "doc_14579.txt"
+  ]
+}

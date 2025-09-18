@@ -1,0 +1,10 @@
+{
+  "query": "What film is Cedric Klapisch associated with?",
+  "response": [
+    "doc_11738.txt",
+    "doc_9710.txt",
+    "doc_18753.txt",
+    "doc_1969.txt",
+    "doc_21390.txt"
+  ]
+}

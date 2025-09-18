@@ -1,0 +1,10 @@
+{
+  "query": "What sitcom did Tia and Tamera Mowry initially gain acclaim for playing?",
+  "response": [
+    "doc_1621.txt",
+    "doc_1625.txt",
+    "doc_1622.txt",
+    "doc_1624.txt",
+    "doc_1623.txt"
+  ]
+}

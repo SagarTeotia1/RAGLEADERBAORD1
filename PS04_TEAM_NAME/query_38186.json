@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, where was the city of Petra located, contrary to a previous belief?",
+  "response": [
+    "doc_5428.txt",
+    "doc_22403.txt",
+    "doc_8352.txt",
+    "doc_8351.txt",
+    "doc_23681.txt"
+  ]
+}

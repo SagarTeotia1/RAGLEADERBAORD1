@@ -1,0 +1,10 @@
+{
+  "query": "According to the USPS, what is the price of stamps in 2016?",
+  "response": [
+    "doc_7458.txt",
+    "doc_7459.txt",
+    "doc_7462.txt",
+    "doc_7473.txt",
+    "doc_7463.txt"
+  ]
+}

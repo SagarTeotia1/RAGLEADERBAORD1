@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what type of cuisine does the Globe restaurant offer?",
+  "response": [
+    "doc_6699.txt",
+    "doc_8751.txt",
+    "doc_8766.txt",
+    "doc_21929.txt",
+    "doc_8765.txt"
+  ]
+}

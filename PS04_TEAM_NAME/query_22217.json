@@ -1,0 +1,10 @@
+{
+  "query": "For what work did Milton Friedman receive the Nobel Memorial Prize in Economic Sciences?",
+  "response": [
+    "doc_12812.txt",
+    "doc_12825.txt",
+    "doc_12821.txt",
+    "doc_18251.txt",
+    "doc_18250.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When is the European Council scheduled to take place?",
+  "response": [
+    "doc_23467.txt",
+    "doc_13400.txt",
+    "doc_18908.txt",
+    "doc_18264.txt",
+    "doc_12145.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What musical activities are mentioned as a part of Clare’s life?",
+  "response": [
+    "doc_2376.txt",
+    "doc_2374.txt",
+    "doc_2373.txt",
+    "doc_2375.txt",
+    "doc_7634.txt"
+  ]
+}

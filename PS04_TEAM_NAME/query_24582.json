@@ -1,0 +1,10 @@
+{
+  "query": "What document served as the basis for the European Parliament’s report on Nanosciences and nanotechnologies?",
+  "response": [
+    "doc_14289.txt",
+    "doc_1917.txt",
+    "doc_14296.txt",
+    "doc_14288.txt",
+    "doc_14295.txt"
+  ]
+}

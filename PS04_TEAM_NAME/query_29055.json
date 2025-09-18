@@ -1,0 +1,10 @@
+{
+  "query": "When was the Oahu Interscholastic Association (OIA) founded?",
+  "response": [
+    "doc_10511.txt",
+    "doc_8056.txt",
+    "doc_21650.txt",
+    "doc_21636.txt",
+    "doc_21646.txt"
+  ]
+}

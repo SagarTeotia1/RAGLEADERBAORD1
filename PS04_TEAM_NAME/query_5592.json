@@ -1,0 +1,10 @@
+{
+  "query": "Which musician inducted Otis Redding at the 1989 Rock and Roll Hall of Fame ceremony?",
+  "response": [
+    "doc_2796.txt",
+    "doc_2797.txt",
+    "doc_2798.txt",
+    "doc_2793.txt",
+    "doc_2782.txt"
+  ]
+}

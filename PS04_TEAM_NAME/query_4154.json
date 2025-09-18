@@ -1,0 +1,10 @@
+{
+  "query": "How much revenue does a specific location on 5th and Arch Street generate each year?",
+  "response": [
+    "doc_2425.txt",
+    "doc_2427.txt",
+    "doc_2423.txt",
+    "doc_2431.txt",
+    "doc_11176.txt"
+  ]
+}

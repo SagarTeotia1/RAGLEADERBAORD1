@@ -1,0 +1,10 @@
+{
+  "query": "Who was the Chief of Naval Operations who did not pass on warnings of a potential attack to Admiral Kimmel?",
+  "response": [
+    "doc_6217.txt",
+    "doc_6218.txt",
+    "doc_6221.txt",
+    "doc_6220.txt",
+    "doc_6216.txt"
+  ]
+}

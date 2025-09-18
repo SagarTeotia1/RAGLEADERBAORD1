@@ -1,0 +1,10 @@
+{
+  "query": "When was Fairchild Semiconductor founded, and what was its initial focus?",
+  "response": [
+    "doc_8703.txt",
+    "doc_8700.txt",
+    "doc_8701.txt",
+    "doc_8702.txt",
+    "doc_8706.txt"
+  ]
+}

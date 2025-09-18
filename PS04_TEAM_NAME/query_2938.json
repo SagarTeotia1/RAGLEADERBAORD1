@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary agricultural industry associated with Mackay, Queensland?",
+  "response": [
+    "doc_1778.txt",
+    "doc_1765.txt",
+    "doc_1777.txt",
+    "doc_1774.txt",
+    "doc_1764.txt"
+  ]
+}

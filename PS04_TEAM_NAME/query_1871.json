@@ -1,0 +1,10 @@
+{
+  "query": "What specific details were noted about the bodice of traditional Mexican dresses?",
+  "response": [
+    "doc_1087.txt",
+    "doc_1073.txt",
+    "doc_1072.txt",
+    "doc_1084.txt",
+    "doc_1075.txt"
+  ]
+}

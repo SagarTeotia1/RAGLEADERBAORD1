@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the stamp and cachet featuring Kepler, Galileo, Newton, and Halley issued?",
+  "response": [
+    "doc_652.txt",
+    "doc_21067.txt",
+    "doc_21072.txt",
+    "doc_21060.txt",
+    "doc_21068.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What region of the United States is the setting for the story “Out of the Dust”?",
+  "response": [
+    "doc_21981.txt",
+    "doc_21982.txt",
+    "doc_21984.txt",
+    "doc_21983.txt",
+    "doc_21989.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What Oscar did Sean Penn win for his performance?",
+  "response": [
+    "doc_16179.txt",
+    "doc_16177.txt",
+    "doc_16178.txt",
+    "doc_16180.txt",
+    "doc_20929.txt"
+  ]
+}

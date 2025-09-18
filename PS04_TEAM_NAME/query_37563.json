@@ -1,0 +1,10 @@
+{
+  "query": "Which honor was San Leandro resident awarded in 2010?",
+  "response": [
+    "doc_22015.txt",
+    "doc_2112.txt",
+    "doc_2121.txt",
+    "doc_22023.txt",
+    "doc_5759.txt"
+  ]
+}

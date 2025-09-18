@@ -1,0 +1,10 @@
+{
+  "query": "What was John Wayne’s nickname, and when did he receive it?",
+  "response": [
+    "doc_23291.txt",
+    "doc_23288.txt",
+    "doc_23289.txt",
+    "doc_23277.txt",
+    "doc_23285.txt"
+  ]
+}

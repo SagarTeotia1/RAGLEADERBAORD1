@@ -1,0 +1,10 @@
+{
+  "query": "Which Amazon participated in the Trojan War, and what is her name?",
+  "response": [
+    "doc_10870.txt",
+    "doc_10878.txt",
+    "doc_10877.txt",
+    "doc_10871.txt",
+    "doc_10874.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is one of the city’s most iconic hotels, designated a New York City landmark?",
+  "response": [
+    "doc_565.txt",
+    "doc_564.txt",
+    "doc_563.txt",
+    "doc_572.txt",
+    "doc_573.txt"
+  ]
+}

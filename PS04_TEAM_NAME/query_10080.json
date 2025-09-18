@@ -1,0 +1,10 @@
+{
+  "query": "According to well-informed sources, what has happened to Mr. Khamphouvieng Sisaat?",
+  "response": [
+    "doc_15220.txt",
+    "doc_14630.txt",
+    "doc_15212.txt",
+    "doc_9857.txt",
+    "doc_18498.txt"
+  ]
+}

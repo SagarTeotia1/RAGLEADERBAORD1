@@ -1,0 +1,10 @@
+{
+  "query": "Where did Ashe visit in Foochow?",
+  "response": [
+    "doc_1050.txt",
+    "doc_67.txt",
+    "doc_1051.txt",
+    "doc_1046.txt",
+    "doc_12605.txt"
+  ]
+}

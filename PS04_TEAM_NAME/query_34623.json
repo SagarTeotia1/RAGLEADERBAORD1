@@ -1,0 +1,10 @@
+{
+  "query": "According to the Scribd document, what song is part of the \"Acoustic Guitar 260\" collection that includes Crosby, Still, and Nash?",
+  "response": [
+    "doc_9702.txt",
+    "doc_20903.txt",
+    "doc_20899.txt",
+    "doc_20896.txt",
+    "doc_20902.txt"
+  ]
+}

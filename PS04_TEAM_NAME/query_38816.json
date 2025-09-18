@@ -1,0 +1,10 @@
+{
+  "query": "What kind of song did Michael Nesmith mention potentially busting into?",
+  "response": [
+    "doc_9807.txt",
+    "doc_19998.txt",
+    "doc_9697.txt",
+    "doc_11422.txt",
+    "doc_11425.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "For which video game did Gustavo Santaolalla recently compose the original score?",
+  "response": [
+    "doc_16035.txt",
+    "doc_16034.txt",
+    "doc_2231.txt",
+    "doc_10864.txt",
+    "doc_7654.txt"
+  ]
+}

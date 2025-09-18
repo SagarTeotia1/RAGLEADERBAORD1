@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how much revenue did “Star Wars Episode I” generate?",
+  "response": [
+    "doc_8403.txt",
+    "doc_8410.txt",
+    "doc_8404.txt",
+    "doc_8408.txt",
+    "doc_8412.txt"
+  ]
+}

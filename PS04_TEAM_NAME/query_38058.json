@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, who plays Jack in Stephen Sondheim’s *Into the Woods*?",
+  "response": [
+    "doc_22311.txt",
+    "doc_22315.txt",
+    "doc_22322.txt",
+    "doc_22310.txt",
+    "doc_22306.txt"
+  ]
+}

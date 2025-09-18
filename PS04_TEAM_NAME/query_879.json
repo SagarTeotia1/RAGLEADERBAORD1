@@ -1,0 +1,10 @@
+{
+  "query": "What DC Universe elements were utilized in the *Smallville* series?",
+  "response": [
+    "doc_493.txt",
+    "doc_498.txt",
+    "doc_494.txt",
+    "doc_500.txt",
+    "doc_497.txt"
+  ]
+}

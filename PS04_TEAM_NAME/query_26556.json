@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Sarah Hughes win the 2001 World Figure Skating Championships?",
+  "response": [
+    "doc_15440.txt",
+    "doc_15445.txt",
+    "doc_15522.txt",
+    "doc_15513.txt",
+    "doc_15507.txt"
+  ]
+}

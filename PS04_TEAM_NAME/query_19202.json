@@ -1,0 +1,10 @@
+{
+  "query": "Which band, similar to R.E.M., was considered “the band of my childhood” by someone who later worked with Led Zeppelin?",
+  "response": [
+    "doc_11125.txt",
+    "doc_11130.txt",
+    "doc_11137.txt",
+    "doc_11132.txt",
+    "doc_11128.txt"
+  ]
+}

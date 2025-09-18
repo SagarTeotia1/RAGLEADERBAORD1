@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of Ralph Ellison’s novel?",
+  "response": [
+    "doc_14077.txt",
+    "doc_14081.txt",
+    "doc_14080.txt",
+    "doc_14076.txt",
+    "doc_14073.txt"
+  ]
+}

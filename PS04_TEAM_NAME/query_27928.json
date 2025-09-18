@@ -1,0 +1,10 @@
+{
+  "query": "What happened at a dinner for Xi’s predecessor involving a protester at the White House?",
+  "response": [
+    "doc_10973.txt",
+    "doc_1658.txt",
+    "doc_1046.txt",
+    "doc_1050.txt",
+    "doc_10972.txt"
+  ]
+}

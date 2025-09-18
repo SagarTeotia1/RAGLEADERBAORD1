@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Chock full o’Nuts restaurant opened?",
+  "response": [
+    "doc_19575.txt",
+    "doc_19576.txt",
+    "doc_16380.txt",
+    "doc_19577.txt",
+    "doc_10528.txt"
+  ]
+}

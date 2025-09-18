@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate number of letters in the English alphabet?",
+  "response": [
+    "doc_12379.txt",
+    "doc_12392.txt",
+    "doc_12381.txt",
+    "doc_8259.txt",
+    "doc_8261.txt"
+  ]
+}

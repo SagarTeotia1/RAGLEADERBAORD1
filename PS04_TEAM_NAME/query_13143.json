@@ -1,0 +1,10 @@
+{
+  "query": "In what film, directed by Ingmar Bergman, does the phrase “there was silence in heaven about the space of half an hour” appear?",
+  "response": [
+    "doc_7686.txt",
+    "doc_7677.txt",
+    "doc_7678.txt",
+    "doc_7691.txt",
+    "doc_7679.txt"
+  ]
+}

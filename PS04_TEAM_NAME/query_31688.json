@@ -1,0 +1,10 @@
+{
+  "query": "In which year was the movie *Home Alone* released?",
+  "response": [
+    "doc_18482.txt",
+    "doc_18480.txt",
+    "doc_15853.txt",
+    "doc_18478.txt",
+    "doc_15852.txt"
+  ]
+}

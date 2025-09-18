@@ -1,0 +1,10 @@
+{
+  "query": "What film series is Logan Lerman known for playing the title role in?",
+  "response": [
+    "doc_24189.txt",
+    "doc_5239.txt",
+    "doc_24188.txt",
+    "doc_5238.txt",
+    "doc_5240.txt"
+  ]
+}

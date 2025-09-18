@@ -1,0 +1,10 @@
+{
+  "query": "According to Mr. McCreevy, what key information regarding performers’ remuneration was missing from the Gowers Review?",
+  "response": [
+    "doc_19019.txt",
+    "doc_22111.txt",
+    "doc_12404.txt",
+    "doc_12401.txt",
+    "doc_22110.txt"
+  ]
+}

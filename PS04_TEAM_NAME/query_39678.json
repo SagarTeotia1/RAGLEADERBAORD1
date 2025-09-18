@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what are some of the primary areas of concern that citizens bring to the European Parliament when submitting petitions?",
+  "response": [
+    "doc_16884.txt",
+    "doc_23233.txt",
+    "doc_16882.txt",
+    "doc_23224.txt",
+    "doc_16887.txt"
+  ]
+}

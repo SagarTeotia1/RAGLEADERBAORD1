@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is “extrasensory perception” (ESP)?",
+  "response": [
+    "doc_18233.txt",
+    "doc_18237.txt",
+    "doc_18224.txt",
+    "doc_18227.txt",
+    "doc_18231.txt"
+  ]
+}

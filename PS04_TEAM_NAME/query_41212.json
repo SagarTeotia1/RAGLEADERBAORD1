@@ -1,0 +1,10 @@
+{
+  "query": "Who was selected first overall in the 2003 NBA draft?",
+  "response": [
+    "doc_24143.txt",
+    "doc_18335.txt",
+    "doc_24141.txt",
+    "doc_6713.txt",
+    "doc_6716.txt"
+  ]
+}

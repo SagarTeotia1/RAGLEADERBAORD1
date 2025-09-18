@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Inside Sports magazine launched, and by which publication did it originate?",
+  "response": [
+    "doc_19457.txt",
+    "doc_19190.txt",
+    "doc_19458.txt",
+    "doc_19203.txt",
+    "doc_19200.txt"
+  ]
+}

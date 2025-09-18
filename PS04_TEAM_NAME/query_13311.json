@@ -1,0 +1,10 @@
+{
+  "query": "Who was Margaret Truman’s father?",
+  "response": [
+    "doc_7796.txt",
+    "doc_7793.txt",
+    "doc_7791.txt",
+    "doc_2637.txt",
+    "doc_7792.txt"
+  ]
+}

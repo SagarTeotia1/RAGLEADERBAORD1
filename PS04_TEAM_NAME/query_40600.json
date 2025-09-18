@@ -1,0 +1,10 @@
+{
+  "query": "Who were Catherine’s siblings mentioned in the passage?",
+  "response": [
+    "doc_23753.txt",
+    "doc_23752.txt",
+    "doc_23748.txt",
+    "doc_23750.txt",
+    "doc_23746.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What year was the visual novel “Clannad” released for Windows PCs?",
+  "response": [
+    "doc_22674.txt",
+    "doc_22673.txt",
+    "doc_2928.txt",
+    "doc_11767.txt",
+    "doc_595.txt"
+  ]
+}

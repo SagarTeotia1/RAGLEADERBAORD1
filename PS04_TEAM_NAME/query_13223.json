@@ -1,0 +1,10 @@
+{
+  "query": "What specific event led to Ewan McGregor’s character being revealed as dead in the movie?",
+  "response": [
+    "doc_7748.txt",
+    "doc_23801.txt",
+    "doc_17076.txt",
+    "doc_23798.txt",
+    "doc_23799.txt"
+  ]
+}

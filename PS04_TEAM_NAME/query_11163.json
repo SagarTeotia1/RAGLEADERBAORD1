@@ -1,0 +1,10 @@
+{
+  "query": "What recognition did Time magazine bestow upon William Westmoreland in 1965?",
+  "response": [
+    "doc_6479.txt",
+    "doc_6477.txt",
+    "doc_6481.txt",
+    "doc_6478.txt",
+    "doc_6476.txt"
+  ]
+}

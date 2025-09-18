@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what event led to the establishment of the Second Republic?",
+  "response": [
+    "doc_10148.txt",
+    "doc_10151.txt",
+    "doc_10143.txt",
+    "doc_10146.txt",
+    "doc_10140.txt"
+  ]
+}

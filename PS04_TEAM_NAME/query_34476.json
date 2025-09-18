@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, which Pearl Jam song was taken on by Owen at a show in Pearl Jam’s native Washington?",
+  "response": [
+    "doc_20047.txt",
+    "doc_20048.txt",
+    "doc_20043.txt",
+    "doc_20042.txt",
+    "doc_20044.txt"
+  ]
+}

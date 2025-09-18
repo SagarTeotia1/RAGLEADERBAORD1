@@ -1,0 +1,10 @@
+{
+  "query": "What phrase was first used by the American writer Joseph Heller?",
+  "response": [
+    "doc_10623.txt",
+    "doc_10614.txt",
+    "doc_10628.txt",
+    "doc_10621.txt",
+    "doc_10629.txt"
+  ]
+}

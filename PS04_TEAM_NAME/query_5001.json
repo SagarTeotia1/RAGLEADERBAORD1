@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what denominations of currency were featured on US bank notes?",
+  "response": [
+    "doc_2905.txt",
+    "doc_2918.txt",
+    "doc_2906.txt",
+    "doc_2930.txt",
+    "doc_2907.txt"
+  ]
+}

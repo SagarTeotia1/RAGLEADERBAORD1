@@ -1,0 +1,10 @@
+{
+  "query": "What city waterfront is featured in Marco Rubio’s “Morning in America” ad?",
+  "response": [
+    "doc_2630.txt",
+    "doc_2114.txt",
+    "doc_2634.txt",
+    "doc_11176.txt",
+    "doc_2633.txt"
+  ]
+}

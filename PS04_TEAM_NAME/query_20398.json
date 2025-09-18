@@ -1,0 +1,10 @@
+{
+  "query": "What company is associated with producing the Lucario figure?",
+  "response": [
+    "doc_11763.txt",
+    "doc_11766.txt",
+    "doc_11774.txt",
+    "doc_11769.txt",
+    "doc_11765.txt"
+  ]
+}

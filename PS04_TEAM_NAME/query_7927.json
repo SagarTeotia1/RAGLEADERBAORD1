@@ -1,0 +1,10 @@
+{
+  "query": "What was Aretha Franklin's record label when she released “Greatest Hits: 1980–1994”?",
+  "response": [
+    "doc_4604.txt",
+    "doc_7542.txt",
+    "doc_4603.txt",
+    "doc_4605.txt",
+    "doc_7545.txt"
+  ]
+}

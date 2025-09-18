@@ -1,0 +1,10 @@
+{
+  "query": "Who attended a party with Natalie Wood and Robert Wagner?",
+  "response": [
+    "doc_20588.txt",
+    "doc_4872.txt",
+    "doc_20928.txt",
+    "doc_20587.txt",
+    "doc_16989.txt"
+  ]
+}

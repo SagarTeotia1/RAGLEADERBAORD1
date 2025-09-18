@@ -1,0 +1,10 @@
+{
+  "query": "What role did Admiral Zheng He play in exploration?",
+  "response": [
+    "doc_19233.txt",
+    "doc_19232.txt",
+    "doc_19238.txt",
+    "doc_19235.txt",
+    "doc_19237.txt"
+  ]
+}

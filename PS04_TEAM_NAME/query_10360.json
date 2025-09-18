@@ -1,0 +1,10 @@
+{
+  "query": "Which actors starred in the 1933 film “Arizona to Broadway”?",
+  "response": [
+    "doc_14394.txt",
+    "doc_16984.txt",
+    "doc_14391.txt",
+    "doc_14392.txt",
+    "doc_14390.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which band, featuring Laura Carter, is based in Athens, Georgia?",
+  "response": [
+    "doc_8696.txt",
+    "doc_8510.txt",
+    "doc_10075.txt",
+    "doc_16527.txt",
+    "doc_2414.txt"
+  ]
+}

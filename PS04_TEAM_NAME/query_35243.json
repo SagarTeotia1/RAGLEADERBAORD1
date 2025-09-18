@@ -1,0 +1,10 @@
+{
+  "query": "Which sub-genre of fiction does the chapter on “Crime Fiction” explore, citing *Oliver Twist* as an example?",
+  "response": [
+    "doc_20550.txt",
+    "doc_20538.txt",
+    "doc_20539.txt",
+    "doc_20546.txt",
+    "doc_20547.txt"
+  ]
+}

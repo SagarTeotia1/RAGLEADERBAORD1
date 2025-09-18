@@ -1,0 +1,10 @@
+{
+  "query": "In 1985, what entity operated the Alaska Railroad until it was bought by the state?",
+  "response": [
+    "doc_2990.txt",
+    "doc_16231.txt",
+    "doc_2984.txt",
+    "doc_3002.txt",
+    "doc_2986.txt"
+  ]
+}

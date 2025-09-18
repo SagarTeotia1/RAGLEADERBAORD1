@@ -1,0 +1,10 @@
+{
+  "query": "What type of assistance does the European Parliament believe a European department should offer national police forces?",
+  "response": [
+    "doc_22583.txt",
+    "doc_14254.txt",
+    "doc_17627.txt",
+    "doc_15134.txt",
+    "doc_17355.txt"
+  ]
+}

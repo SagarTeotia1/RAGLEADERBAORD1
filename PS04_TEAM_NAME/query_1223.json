@@ -1,0 +1,10 @@
+{
+  "query": "How long has Chad and Kim been doing business on eBay?",
+  "response": [
+    "doc_692.txt",
+    "doc_9072.txt",
+    "doc_9075.txt",
+    "doc_23938.txt",
+    "doc_21148.txt"
+  ]
+}

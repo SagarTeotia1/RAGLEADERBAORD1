@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was changed in the tax system in fascist Italy and Nazi Germany?",
+  "response": [
+    "doc_10770.txt",
+    "doc_7472.txt",
+    "doc_10771.txt",
+    "doc_15923.txt",
+    "doc_7728.txt"
+  ]
+}

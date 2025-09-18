@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Union’s stance on the relationship between the EU and the Russian Federation?",
+  "response": [
+    "doc_16787.txt",
+    "doc_16788.txt",
+    "doc_5889.txt",
+    "doc_5890.txt",
+    "doc_18357.txt"
+  ]
+}

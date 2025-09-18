@@ -1,0 +1,10 @@
+{
+  "query": "What is Hank Azaria’s profession, according to the message?",
+  "response": [
+    "doc_19308.txt",
+    "doc_19025.txt",
+    "doc_10029.txt",
+    "doc_19311.txt",
+    "doc_22904.txt"
+  ]
+}

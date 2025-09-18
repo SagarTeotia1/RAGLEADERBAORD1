@@ -1,0 +1,10 @@
+{
+  "query": "What are the dates of departure for Jorge Moreira da Silva and Emilia Müller?",
+  "response": [
+    "doc_17646.txt",
+    "doc_13803.txt",
+    "doc_17640.txt",
+    "doc_19960.txt",
+    "doc_656.txt"
+  ]
+}

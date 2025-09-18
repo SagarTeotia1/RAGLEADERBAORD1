@@ -1,0 +1,10 @@
+{
+  "query": "Which author wrote the poem “Jabberwocky,” and in what book was it included?",
+  "response": [
+    "doc_20309.txt",
+    "doc_15555.txt",
+    "doc_11916.txt",
+    "doc_6303.txt",
+    "doc_22261.txt"
+  ]
+}

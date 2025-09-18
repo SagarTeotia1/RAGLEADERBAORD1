@@ -1,0 +1,10 @@
+{
+  "query": "When did Charles Manson arrive in Los Angeles, and what was the climate like at the time?",
+  "response": [
+    "doc_9010.txt",
+    "doc_9011.txt",
+    "doc_8997.txt",
+    "doc_9004.txt",
+    "doc_9015.txt"
+  ]
+}

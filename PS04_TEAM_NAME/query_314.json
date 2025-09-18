@@ -1,0 +1,10 @@
+{
+  "query": "Which groups submitted motions regarding the security of energy supply in the European Union?",
+  "response": [
+    "doc_174.txt",
+    "doc_24174.txt",
+    "doc_24186.txt",
+    "doc_22336.txt",
+    "doc_19176.txt"
+  ]
+}

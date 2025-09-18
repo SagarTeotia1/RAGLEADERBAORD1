@@ -1,0 +1,10 @@
+{
+  "query": "What was the estimated speed of the water in the Whirlpool Rapids at Niagara Falls?",
+  "response": [
+    "doc_19087.txt",
+    "doc_19086.txt",
+    "doc_1639.txt",
+    "doc_1647.txt",
+    "doc_1642.txt"
+  ]
+}

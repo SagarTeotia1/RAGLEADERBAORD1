@@ -1,0 +1,10 @@
+{
+  "query": "How many applications for a certificate of specific character have been sent to the Commission?",
+  "response": [
+    "doc_14768.txt",
+    "doc_9272.txt",
+    "doc_3606.txt",
+    "doc_996.txt",
+    "doc_19919.txt"
+  ]
+}

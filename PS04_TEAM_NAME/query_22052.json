@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Schrader achieve the Guinness World Record for his beard?",
+  "response": [
+    "doc_3928.txt",
+    "doc_22837.txt",
+    "doc_15118.txt",
+    "doc_15010.txt",
+    "doc_22838.txt"
+  ]
+}

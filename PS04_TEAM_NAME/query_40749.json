@@ -1,0 +1,10 @@
+{
+  "query": "What is the most striking landmark from the Jaffa Gate side of the city?",
+  "response": [
+    "doc_23815.txt",
+    "doc_23826.txt",
+    "doc_23822.txt",
+    "doc_23820.txt",
+    "doc_23818.txt"
+  ]
+}

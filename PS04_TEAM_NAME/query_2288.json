@@ -1,0 +1,10 @@
+{
+  "query": "What is the state flower of Kansas, and where does it grow abundantly?",
+  "response": [
+    "doc_1349.txt",
+    "doc_1360.txt",
+    "doc_1356.txt",
+    "doc_1361.txt",
+    "doc_1362.txt"
+  ]
+}

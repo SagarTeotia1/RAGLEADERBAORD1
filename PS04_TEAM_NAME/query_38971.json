@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the church that houses the oldest bells in North America, and where was it located?",
+  "response": [
+    "doc_22821.txt",
+    "doc_22826.txt",
+    "doc_22815.txt",
+    "doc_22828.txt",
+    "doc_22813.txt"
+  ]
+}

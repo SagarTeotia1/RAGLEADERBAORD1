@@ -1,0 +1,10 @@
+{
+  "query": "What artistic movement is associated with composers like Pietro Mascagni and Ruggero Leoncavallo, as described in the passage?",
+  "response": [
+    "doc_331.txt",
+    "doc_328.txt",
+    "doc_321.txt",
+    "doc_327.txt",
+    "doc_325.txt"
+  ]
+}

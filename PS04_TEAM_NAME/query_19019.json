@@ -1,0 +1,10 @@
+{
+  "query": "According to a 2017 study, what ranking did Sale achieve in terms of desirable towns in England?",
+  "response": [
+    "doc_11021.txt",
+    "doc_3611.txt",
+    "doc_3617.txt",
+    "doc_23148.txt",
+    "doc_3615.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What football clubs did Emlyn Hughes play for?",
+  "response": [
+    "doc_5956.txt",
+    "doc_5959.txt",
+    "doc_5957.txt",
+    "doc_24241.txt",
+    "doc_5954.txt"
+  ]
+}

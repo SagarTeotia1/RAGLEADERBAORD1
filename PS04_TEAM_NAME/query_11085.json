@@ -1,0 +1,10 @@
+{
+  "query": "Which committee was responsible for the draft Commission regulation implementing Directive 2007/2/EC?",
+  "response": [
+    "doc_20799.txt",
+    "doc_10308.txt",
+    "doc_20795.txt",
+    "doc_20800.txt",
+    "doc_20822.txt"
+  ]
+}

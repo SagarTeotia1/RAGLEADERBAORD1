@@ -1,0 +1,10 @@
+{
+  "query": "When did the Vegas Golden Knights join the National Hockey League as an expansion team?",
+  "response": [
+    "doc_2616.txt",
+    "doc_1994.txt",
+    "doc_2615.txt",
+    "doc_1993.txt",
+    "doc_21628.txt"
+  ]
+}

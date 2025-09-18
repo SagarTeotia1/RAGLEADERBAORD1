@@ -1,0 +1,10 @@
+{
+  "query": "Which astronomer is associated with the discovery of both Stephan’s Quintet and the galaxy named after him?",
+  "response": [
+    "doc_23604.txt",
+    "doc_23603.txt",
+    "doc_23602.txt",
+    "doc_23605.txt",
+    "doc_16073.txt"
+  ]
+}

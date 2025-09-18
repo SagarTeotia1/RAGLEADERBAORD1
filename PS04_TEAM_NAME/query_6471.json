@@ -1,0 +1,10 @@
+{
+  "query": "Which countries participated in the transnational initiative IRMA, focused on flood prevention and protection?",
+  "response": [
+    "doc_3734.txt",
+    "doc_3735.txt",
+    "doc_3733.txt",
+    "doc_2923.txt",
+    "doc_4339.txt"
+  ]
+}

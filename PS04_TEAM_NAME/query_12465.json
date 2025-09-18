@@ -1,0 +1,10 @@
+{
+  "query": "Which French scholar is referred to as the \"father of Gandhara studies\"?",
+  "response": [
+    "doc_19741.txt",
+    "doc_1198.txt",
+    "doc_1197.txt",
+    "doc_1199.txt",
+    "doc_20387.txt"
+  ]
+}

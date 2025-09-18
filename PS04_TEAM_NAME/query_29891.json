@@ -1,0 +1,10 @@
+{
+  "query": "What consensus was reached regarding new features added to the Constitution?",
+  "response": [
+    "doc_4203.txt",
+    "doc_4204.txt",
+    "doc_4201.txt",
+    "doc_19852.txt",
+    "doc_4214.txt"
+  ]
+}

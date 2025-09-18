@@ -1,0 +1,10 @@
+{
+  "query": "When was “The Gamma People” released in the U.S.?",
+  "response": [
+    "doc_22120.txt",
+    "doc_22105.txt",
+    "doc_9969.txt",
+    "doc_22121.txt",
+    "doc_7557.txt"
+  ]
+}

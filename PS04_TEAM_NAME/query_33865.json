@@ -1,0 +1,10 @@
+{
+  "query": "What action should the Commission take regarding the Environmental Impact Assessment?",
+  "response": [
+    "doc_10823.txt",
+    "doc_312.txt",
+    "doc_1564.txt",
+    "doc_133.txt",
+    "doc_9671.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What applications are part of the Microsoft system named for this place?",
+  "response": [
+    "doc_21477.txt",
+    "doc_21476.txt",
+    "doc_21469.txt",
+    "doc_21473.txt",
+    "doc_21471.txt"
+  ]
+}

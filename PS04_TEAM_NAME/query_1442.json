@@ -1,0 +1,10 @@
+{
+  "query": "When will the Vernon nuclear power plant close?",
+  "response": [
+    "doc_23352.txt",
+    "doc_11470.txt",
+    "doc_23346.txt",
+    "doc_23351.txt",
+    "doc_23350.txt"
+  ]
+}

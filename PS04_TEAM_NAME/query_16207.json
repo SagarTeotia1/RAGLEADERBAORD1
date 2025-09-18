@@ -1,0 +1,10 @@
+{
+  "query": "According to the article, what was Matthew Bannister's previous role in the BBC?",
+  "response": [
+    "doc_9388.txt",
+    "doc_11700.txt",
+    "doc_19191.txt",
+    "doc_19025.txt",
+    "doc_9387.txt"
+  ]
+}

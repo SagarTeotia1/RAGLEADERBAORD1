@@ -1,0 +1,10 @@
+{
+  "query": "What organization is mentioned in one of the linked articles as utilizing Ussher’s calculations regarding the date of creation?",
+  "response": [
+    "doc_18611.txt",
+    "doc_18612.txt",
+    "doc_18613.txt",
+    "doc_18619.txt",
+    "doc_18610.txt"
+  ]
+}

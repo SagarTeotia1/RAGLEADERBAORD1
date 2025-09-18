@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate arm span of a Pacific octopus?",
+  "response": [
+    "doc_7276.txt",
+    "doc_7267.txt",
+    "doc_7268.txt",
+    "doc_7275.txt",
+    "doc_7270.txt"
+  ]
+}

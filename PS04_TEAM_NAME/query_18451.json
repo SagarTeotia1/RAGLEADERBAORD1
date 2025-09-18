@@ -1,0 +1,10 @@
+{
+  "query": "Besides being the national motto, which other U.S. state also uses the motto “In God We Trust”?",
+  "response": [
+    "doc_10699.txt",
+    "doc_10701.txt",
+    "doc_10718.txt",
+    "doc_10702.txt",
+    "doc_8285.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which actors starred in “Miami Vice”?",
+  "response": [
+    "doc_5213.txt",
+    "doc_5204.txt",
+    "doc_5203.txt",
+    "doc_5211.txt",
+    "doc_5209.txt"
+  ]
+}

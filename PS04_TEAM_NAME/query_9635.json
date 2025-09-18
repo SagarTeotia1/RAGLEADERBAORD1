@@ -1,0 +1,10 @@
+{
+  "query": "Which magazine recognized Paul Simon’s “Back in the U.S.” tour as “Tour of the Year” in 2002?",
+  "response": [
+    "doc_5568.txt",
+    "doc_5567.txt",
+    "doc_5570.txt",
+    "doc_19187.txt",
+    "doc_5569.txt"
+  ]
+}

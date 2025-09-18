@@ -1,0 +1,10 @@
+{
+  "query": "From what language is the word “Urdu” derived?",
+  "response": [
+    "doc_23861.txt",
+    "doc_23847.txt",
+    "doc_23846.txt",
+    "doc_23850.txt",
+    "doc_23856.txt"
+  ]
+}

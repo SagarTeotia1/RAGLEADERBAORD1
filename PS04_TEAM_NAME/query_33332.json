@@ -1,0 +1,10 @@
+{
+  "query": "Which play is believed to be one of Shakespeare’s earliest works, preceding only another play mentioned in the provided links?",
+  "response": [
+    "doc_19425.txt",
+    "doc_19420.txt",
+    "doc_19419.txt",
+    "doc_19421.txt",
+    "doc_19424.txt"
+  ]
+}

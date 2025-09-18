@@ -1,0 +1,10 @@
+{
+  "query": "What style of architecture is the 70 Pine Street building?",
+  "response": [
+    "doc_30.txt",
+    "doc_10093.txt",
+    "doc_10091.txt",
+    "doc_10092.txt",
+    "doc_10090.txt"
+  ]
+}

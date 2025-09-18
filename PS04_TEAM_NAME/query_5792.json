@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate thickness of the atmosphere surrounding the Earth?",
+  "response": [
+    "doc_12688.txt",
+    "doc_12697.txt",
+    "doc_12690.txt",
+    "doc_12693.txt",
+    "doc_12692.txt"
+  ]
+}

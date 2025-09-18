@@ -1,0 +1,10 @@
+{
+  "query": "What is Superman’s origin story according to the provided text?",
+  "response": [
+    "doc_21363.txt",
+    "doc_21366.txt",
+    "doc_21362.txt",
+    "doc_21364.txt",
+    "doc_21373.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the International Covenant on Civil and Political Rights, what articles are relevant to the issue of sexual orientation?",
+  "response": [
+    "doc_23220.txt",
+    "doc_21150.txt",
+    "doc_19352.txt",
+    "doc_9157.txt",
+    "doc_2473.txt"
+  ]
+}

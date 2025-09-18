@@ -1,0 +1,10 @@
+{
+  "query": "Does the passage suggest that Saudi Arabia meets all eight criteria required for arms export authorisation, and if not, what is the consequence for Spain if the contract proceeds?",
+  "response": [
+    "doc_31.txt",
+    "doc_20091.txt",
+    "doc_2233.txt",
+    "doc_12048.txt",
+    "doc_14518.txt"
+  ]
+}

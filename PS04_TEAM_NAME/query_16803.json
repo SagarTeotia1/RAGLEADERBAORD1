@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of Bulgarian zoos are currently in bad or very bad condition?",
+  "response": [
+    "doc_9740.txt",
+    "doc_889.txt",
+    "doc_1720.txt",
+    "doc_19039.txt",
+    "doc_23314.txt"
+  ]
+}

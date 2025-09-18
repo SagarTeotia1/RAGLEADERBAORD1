@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a characteristic of P. J. O’Rourke’s writing?",
+  "response": [
+    "doc_1725.txt",
+    "doc_1728.txt",
+    "doc_1727.txt",
+    "doc_3821.txt",
+    "doc_20548.txt"
+  ]
+}

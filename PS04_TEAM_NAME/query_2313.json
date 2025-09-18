@@ -1,0 +1,10 @@
+{
+  "query": "What types of animals are mentioned as being photographed in Africa?",
+  "response": [
+    "doc_10166.txt",
+    "doc_1371.txt",
+    "doc_1370.txt",
+    "doc_10172.txt",
+    "doc_1373.txt"
+  ]
+}

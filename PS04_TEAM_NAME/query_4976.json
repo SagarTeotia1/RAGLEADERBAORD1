@@ -1,0 +1,10 @@
+{
+  "query": "What denomination of savings bond would the Romans have given a “D” to?",
+  "response": [
+    "doc_24219.txt",
+    "doc_24220.txt",
+    "doc_12746.txt",
+    "doc_2907.txt",
+    "doc_2904.txt"
+  ]
+}

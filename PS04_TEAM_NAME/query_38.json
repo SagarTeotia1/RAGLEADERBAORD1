@@ -1,0 +1,10 @@
+{
+  "query": "According to Richard Wolff, what kind of economic organizing is being suggested?",
+  "response": [
+    "doc_115.txt",
+    "doc_125.txt",
+    "doc_122.txt",
+    "doc_11401.txt",
+    "doc_116.txt"
+  ]
+}

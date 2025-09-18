@@ -1,0 +1,10 @@
+{
+  "query": "What geographical feature does Bangladesh share a coastline with, and how long is that coastline?",
+  "response": [
+    "doc_15953.txt",
+    "doc_15954.txt",
+    "doc_15952.txt",
+    "doc_15956.txt",
+    "doc_22172.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Samuel Furgason’s living situation near Montgomery Creek?",
+  "response": [
+    "doc_20731.txt",
+    "doc_20730.txt",
+    "doc_1753.txt",
+    "doc_19675.txt",
+    "doc_1752.txt"
+  ]
+}

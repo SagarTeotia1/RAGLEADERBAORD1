@@ -1,0 +1,10 @@
+{
+  "query": "Who did Nicolas Poussin adopt as his son?",
+  "response": [
+    "doc_16316.txt",
+    "doc_16318.txt",
+    "doc_16321.txt",
+    "doc_16320.txt",
+    "doc_16319.txt"
+  ]
+}

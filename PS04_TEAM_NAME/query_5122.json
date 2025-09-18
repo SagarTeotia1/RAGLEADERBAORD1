@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the airfield Jonathan Cox visited?",
+  "response": [
+    "doc_15717.txt",
+    "doc_15716.txt",
+    "doc_24012.txt",
+    "doc_24010.txt",
+    "doc_2993.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What honors did both the Greeks and Romans bestow upon the deity referenced in the passage?",
+  "response": [
+    "doc_6048.txt",
+    "doc_21300.txt",
+    "doc_6052.txt",
+    "doc_14774.txt",
+    "doc_6047.txt"
+  ]
+}

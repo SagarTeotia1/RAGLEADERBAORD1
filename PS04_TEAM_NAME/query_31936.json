@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Nevada gubernatorial election occur?",
+  "response": [
+    "doc_20227.txt",
+    "doc_5982.txt",
+    "doc_20234.txt",
+    "doc_20228.txt",
+    "doc_20226.txt"
+  ]
+}

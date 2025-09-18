@@ -1,0 +1,10 @@
+{
+  "query": "What specific event served as an example of Chinese expertise highlighted internationally?",
+  "response": [
+    "doc_1046.txt",
+    "doc_18118.txt",
+    "doc_15835.txt",
+    "doc_10983.txt",
+    "doc_18117.txt"
+  ]
+}

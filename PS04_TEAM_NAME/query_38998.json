@@ -1,0 +1,10 @@
+{
+  "query": "What historic district was King William zoned as?",
+  "response": [
+    "doc_458.txt",
+    "doc_9763.txt",
+    "doc_23363.txt",
+    "doc_17294.txt",
+    "doc_9759.txt"
+  ]
+}

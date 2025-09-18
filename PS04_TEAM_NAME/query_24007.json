@@ -1,0 +1,10 @@
+{
+  "query": "What is the Midwest Young Artists (MYA) renowned for, besides its youth ensembles?",
+  "response": [
+    "doc_13923.txt",
+    "doc_4451.txt",
+    "doc_4449.txt",
+    "doc_4448.txt",
+    "doc_16775.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the score of San Jose State’s season-opening win?",
+  "response": [
+    "doc_24240.txt",
+    "doc_18568.txt",
+    "doc_20074.txt",
+    "doc_24251.txt",
+    "doc_24239.txt"
+  ]
+}

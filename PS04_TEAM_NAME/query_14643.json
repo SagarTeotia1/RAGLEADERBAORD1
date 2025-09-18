@@ -1,0 +1,10 @@
+{
+  "query": "How many songs from “Ghost Stories” were featured in the “Ghost Stories” and the NBC special?",
+  "response": [
+    "doc_19012.txt",
+    "doc_18972.txt",
+    "doc_18969.txt",
+    "doc_18970.txt",
+    "doc_9697.txt"
+  ]
+}

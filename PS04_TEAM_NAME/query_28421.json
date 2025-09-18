@@ -1,0 +1,10 @@
+{
+  "query": "What is mentioned about the animals found in the rainforest described in the Montclair State University document?",
+  "response": [
+    "doc_6640.txt",
+    "doc_21590.txt",
+    "doc_16562.txt",
+    "doc_6631.txt",
+    "doc_12305.txt"
+  ]
+}

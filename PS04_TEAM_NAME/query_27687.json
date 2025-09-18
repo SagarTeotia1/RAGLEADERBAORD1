@@ -1,0 +1,10 @@
+{
+  "query": "What role launched Mel Gibson’s career?",
+  "response": [
+    "doc_16102.txt",
+    "doc_16103.txt",
+    "doc_22108.txt",
+    "doc_16094.txt",
+    "doc_16093.txt"
+  ]
+}

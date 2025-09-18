@@ -1,0 +1,10 @@
+{
+  "query": "In which city is Madison Square Garden located?",
+  "response": [
+    "doc_2423.txt",
+    "doc_22436.txt",
+    "doc_575.txt",
+    "doc_22431.txt",
+    "doc_574.txt"
+  ]
+}

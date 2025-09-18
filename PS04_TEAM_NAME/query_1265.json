@@ -1,0 +1,10 @@
+{
+  "query": "Who co-authored an early biography of Judy Garland, and when was it published?",
+  "response": [
+    "doc_21089.txt",
+    "doc_743.txt",
+    "doc_10351.txt",
+    "doc_10352.txt",
+    "doc_9458.txt"
+  ]
+}

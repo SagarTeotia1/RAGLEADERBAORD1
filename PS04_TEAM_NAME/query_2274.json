@@ -1,0 +1,10 @@
+{
+  "query": "How many people did Wiley Post accompany during his travels?",
+  "response": [
+    "doc_1326.txt",
+    "doc_1325.txt",
+    "doc_1334.txt",
+    "doc_1327.txt",
+    "doc_1335.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the movie released in both Taiwan and Hong Kong?",
+  "response": [
+    "doc_1561.txt",
+    "doc_1562.txt",
+    "doc_13736.txt",
+    "doc_13735.txt",
+    "doc_2963.txt"
+  ]
+}

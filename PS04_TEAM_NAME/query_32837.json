@@ -1,0 +1,10 @@
+{
+  "query": "According to the Court of Auditors, does the Foundation’s annual accounts accurately reflect its financial position as of December 31, 2008?",
+  "response": [
+    "doc_19131.txt",
+    "doc_19132.txt",
+    "doc_19134.txt",
+    "doc_19133.txt",
+    "doc_19130.txt"
+  ]
+}

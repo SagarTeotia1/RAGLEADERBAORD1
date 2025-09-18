@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate number of subscribers to the Warsaw weekly?",
+  "response": [
+    "doc_10773.txt",
+    "doc_10776.txt",
+    "doc_10771.txt",
+    "doc_8193.txt",
+    "doc_10777.txt"
+  ]
+}

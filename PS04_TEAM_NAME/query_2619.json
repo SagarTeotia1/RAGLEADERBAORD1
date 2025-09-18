@@ -1,0 +1,10 @@
+{
+  "query": "What film features Captain Willard, played by Martin Sheen, on a secret upriver mission?",
+  "response": [
+    "doc_1571.txt",
+    "doc_1575.txt",
+    "doc_4871.txt",
+    "doc_1577.txt",
+    "doc_15122.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which fictional city in Maine is referenced in several of the linked resources?",
+  "response": [
+    "doc_3711.txt",
+    "doc_3723.txt",
+    "doc_3710.txt",
+    "doc_3725.txt",
+    "doc_3713.txt"
+  ]
+}

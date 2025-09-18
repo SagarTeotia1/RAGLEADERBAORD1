@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, who invented Trinitrotoluene (TNT)?",
+  "response": [
+    "doc_9419.txt",
+    "doc_9417.txt",
+    "doc_9412.txt",
+    "doc_9409.txt",
+    "doc_9413.txt"
+  ]
+}

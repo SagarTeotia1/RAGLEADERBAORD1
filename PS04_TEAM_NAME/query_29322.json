@@ -1,0 +1,10 @@
+{
+  "query": "What is the central conflict in the movie *Tomorrow Never Dies*, as described on MI6-HQ?",
+  "response": [
+    "doc_17068.txt",
+    "doc_17075.txt",
+    "doc_17074.txt",
+    "doc_17076.txt",
+    "doc_17070.txt"
+  ]
+}

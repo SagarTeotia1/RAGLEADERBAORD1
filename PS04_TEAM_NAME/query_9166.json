@@ -1,0 +1,10 @@
+{
+  "query": "Name three members of the European Parliament listed as representing different interests or parties.",
+  "response": [
+    "doc_17270.txt",
+    "doc_23708.txt",
+    "doc_13173.txt",
+    "doc_12163.txt",
+    "doc_3578.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was King Minos’s relationship to Daedalus?",
+  "response": [
+    "doc_18207.txt",
+    "doc_18208.txt",
+    "doc_18193.txt",
+    "doc_18204.txt",
+    "doc_18199.txt"
+  ]
+}

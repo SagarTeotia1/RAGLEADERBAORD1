@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what recurring theme is present in many science fiction films after “Brazil”?",
+  "response": [
+    "doc_15312.txt",
+    "doc_21457.txt",
+    "doc_7684.txt",
+    "doc_14266.txt",
+    "doc_21461.txt"
+  ]
+}

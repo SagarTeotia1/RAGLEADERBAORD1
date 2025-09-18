@@ -1,0 +1,10 @@
+{
+  "query": "How many sleeping rooms does the Quadrangle Club in Chicago have?",
+  "response": [
+    "doc_575.txt",
+    "doc_574.txt",
+    "doc_565.txt",
+    "doc_566.txt",
+    "doc_563.txt"
+  ]
+}

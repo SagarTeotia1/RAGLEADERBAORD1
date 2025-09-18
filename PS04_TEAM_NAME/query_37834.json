@@ -1,0 +1,10 @@
+{
+  "query": "Which country is home to the University of Chittagong?",
+  "response": [
+    "doc_22177.txt",
+    "doc_22173.txt",
+    "doc_22174.txt",
+    "doc_22172.txt",
+    "doc_22175.txt"
+  ]
+}

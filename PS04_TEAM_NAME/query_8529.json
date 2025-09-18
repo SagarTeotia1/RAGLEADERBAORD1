@@ -1,0 +1,10 @@
+{
+  "query": "Who directed “I Am Michael”?",
+  "response": [
+    "doc_1969.txt",
+    "doc_14339.txt",
+    "doc_17850.txt",
+    "doc_19883.txt",
+    "doc_22111.txt"
+  ]
+}

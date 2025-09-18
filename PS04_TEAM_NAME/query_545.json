@@ -1,0 +1,10 @@
+{
+  "query": "What operas were composed by Pietro Mascagni and Ruggero Leoncavallo?",
+  "response": [
+    "doc_326.txt",
+    "doc_333.txt",
+    "doc_322.txt",
+    "doc_325.txt",
+    "doc_327.txt"
+  ]
+}

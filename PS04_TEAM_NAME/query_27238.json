@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, who received the Silver Buffalo Award in 1929?",
+  "response": [
+    "doc_15823.txt",
+    "doc_15826.txt",
+    "doc_15821.txt",
+    "doc_15825.txt",
+    "doc_15822.txt"
+  ]
+}

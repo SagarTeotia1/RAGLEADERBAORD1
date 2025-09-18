@@ -1,0 +1,10 @@
+{
+  "query": "In what year did he fight in West Virginia?",
+  "response": [
+    "doc_4020.txt",
+    "doc_4021.txt",
+    "doc_20726.txt",
+    "doc_7518.txt",
+    "doc_206.txt"
+  ]
+}

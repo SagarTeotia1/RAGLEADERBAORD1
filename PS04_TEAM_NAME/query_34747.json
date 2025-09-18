@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the electorate in Nevada is comprised of Latino voters and members of the Mormon church?",
+  "response": [
+    "doc_20227.txt",
+    "doc_20228.txt",
+    "doc_20226.txt",
+    "doc_8777.txt",
+    "doc_20229.txt"
+  ]
+}

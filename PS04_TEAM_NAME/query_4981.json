@@ -1,0 +1,10 @@
+{
+  "query": "How did Julius Caesar feature his portrait?",
+  "response": [
+    "doc_11652.txt",
+    "doc_16731.txt",
+    "doc_11650.txt",
+    "doc_16732.txt",
+    "doc_11648.txt"
+  ]
+}

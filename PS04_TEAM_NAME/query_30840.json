@@ -1,0 +1,10 @@
+{
+  "query": "What was Dzhokhar Dudayev’s role before his death, as indicated in the passages?",
+  "response": [
+    "doc_17971.txt",
+    "doc_17970.txt",
+    "doc_17972.txt",
+    "doc_17965.txt",
+    "doc_17967.txt"
+  ]
+}

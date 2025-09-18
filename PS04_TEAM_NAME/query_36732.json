@@ -1,0 +1,10 @@
+{
+  "query": "What type of procedure is being used for this European Parliament resolution?",
+  "response": [
+    "doc_19820.txt",
+    "doc_21466.txt",
+    "doc_1677.txt",
+    "doc_14211.txt",
+    "doc_11789.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What historical event influenced Tolkien’s writing of *The Two Towers*, as mentioned in the passage?",
+  "response": [
+    "doc_15544.txt",
+    "doc_15560.txt",
+    "doc_15545.txt",
+    "doc_15552.txt",
+    "doc_15546.txt"
+  ]
+}

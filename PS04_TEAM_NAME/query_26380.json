@@ -1,0 +1,10 @@
+{
+  "query": "Who was the mayor of Seattle in 1936, according to The Seattle Times?",
+  "response": [
+    "doc_15346.txt",
+    "doc_671.txt",
+    "doc_3328.txt",
+    "doc_10898.txt",
+    "doc_16679.txt"
+  ]
+}

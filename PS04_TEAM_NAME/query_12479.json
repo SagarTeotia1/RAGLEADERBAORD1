@@ -1,0 +1,10 @@
+{
+  "query": "How many years did Susan J. M. Bauman serve as Mayor of Madison, Wisconsin?",
+  "response": [
+    "doc_7256.txt",
+    "doc_10038.txt",
+    "doc_19315.txt",
+    "doc_19318.txt",
+    "doc_19313.txt"
+  ]
+}

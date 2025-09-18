@@ -1,0 +1,10 @@
+{
+  "query": "Which actor received an Academy Award for his role in the film *Marty*?",
+  "response": [
+    "doc_4871.txt",
+    "doc_4873.txt",
+    "doc_1488.txt",
+    "doc_4924.txt",
+    "doc_10357.txt"
+  ]
+}

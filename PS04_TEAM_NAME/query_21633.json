@@ -1,0 +1,10 @@
+{
+  "query": "Who created the Lincoln Memorial?",
+  "response": [
+    "doc_12450.txt",
+    "doc_12453.txt",
+    "doc_12455.txt",
+    "doc_12452.txt",
+    "doc_12461.txt"
+  ]
+}

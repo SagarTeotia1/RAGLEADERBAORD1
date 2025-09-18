@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of the ongoing legal dispute between Marisa Tomei’s parents and Sean Lennon?",
+  "response": [
+    "doc_5125.txt",
+    "doc_5126.txt",
+    "doc_5127.txt",
+    "doc_733.txt",
+    "doc_744.txt"
+  ]
+}

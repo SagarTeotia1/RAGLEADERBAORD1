@@ -1,0 +1,10 @@
+{
+  "query": "What was the best-selling album in Indonesia, as achieved by Nike Ardilla?",
+  "response": [
+    "doc_12044.txt",
+    "doc_909.txt",
+    "doc_6772.txt",
+    "doc_22560.txt",
+    "doc_6767.txt"
+  ]
+}

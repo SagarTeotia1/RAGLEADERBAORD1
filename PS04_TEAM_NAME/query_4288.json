@@ -1,0 +1,10 @@
+{
+  "query": "Can you find any references to a park called \"Monster Park\" located outside of Arizona?",
+  "response": [
+    "doc_2496.txt",
+    "doc_2500.txt",
+    "doc_2501.txt",
+    "doc_2499.txt",
+    "doc_2498.txt"
+  ]
+}

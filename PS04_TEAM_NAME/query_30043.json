@@ -1,0 +1,10 @@
+{
+  "query": "What does the European Parliament suggest is necessary to protect EU citizens against misuse of their data?",
+  "response": [
+    "doc_17468.txt",
+    "doc_17467.txt",
+    "doc_5639.txt",
+    "doc_10125.txt",
+    "doc_9114.txt"
+  ]
+}

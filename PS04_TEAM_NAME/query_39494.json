@@ -1,0 +1,10 @@
+{
+  "query": "Which six pilot countries were involved in discussions related to the EU’s response to situations of fragility?",
+  "response": [
+    "doc_23113.txt",
+    "doc_17514.txt",
+    "doc_17517.txt",
+    "doc_17516.txt",
+    "doc_23112.txt"
+  ]
+}

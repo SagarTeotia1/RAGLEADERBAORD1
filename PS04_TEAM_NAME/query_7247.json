@@ -1,0 +1,10 @@
+{
+  "query": "What is mentioned in the text as a memorable line from the movie *Hannibal*?",
+  "response": [
+    "doc_4193.txt",
+    "doc_4194.txt",
+    "doc_4198.txt",
+    "doc_4195.txt",
+    "doc_4196.txt"
+  ]
+}

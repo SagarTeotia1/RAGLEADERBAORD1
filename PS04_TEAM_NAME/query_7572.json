@@ -1,0 +1,10 @@
+{
+  "query": "What is the capital of Antigua?",
+  "response": [
+    "doc_4415.txt",
+    "doc_4421.txt",
+    "doc_4414.txt",
+    "doc_4413.txt",
+    "doc_4411.txt"
+  ]
+}

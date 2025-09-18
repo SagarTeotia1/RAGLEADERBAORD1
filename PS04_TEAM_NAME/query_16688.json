@@ -1,0 +1,10 @@
+{
+  "query": "What Natura 2000 network areas, specifically identified by SCI codes, were affected by the installation of the wind farms in Castellón?",
+  "response": [
+    "doc_9671.txt",
+    "doc_9670.txt",
+    "doc_12802.txt",
+    "doc_8910.txt",
+    "doc_10822.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate purchase price of the rights to “Needful Things” by Stephen King, as indicated in one of the linked articles?",
+  "response": [
+    "doc_3712.txt",
+    "doc_3728.txt",
+    "doc_3713.txt",
+    "doc_3718.txt",
+    "doc_3729.txt"
+  ]
+}

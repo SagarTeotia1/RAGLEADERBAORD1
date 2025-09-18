@@ -1,0 +1,10 @@
+{
+  "query": "What did Ray Bradbury’s book, *Fahrenheit 451*, envision regarding visual displays in the future?",
+  "response": [
+    "doc_21222.txt",
+    "doc_21229.txt",
+    "doc_14261.txt",
+    "doc_14268.txt",
+    "doc_5400.txt"
+  ]
+}

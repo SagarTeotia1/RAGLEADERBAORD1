@@ -1,0 +1,10 @@
+{
+  "query": "When was the Treaty of Paris ratified?",
+  "response": [
+    "doc_19845.txt",
+    "doc_10145.txt",
+    "doc_19847.txt",
+    "doc_19853.txt",
+    "doc_19852.txt"
+  ]
+}

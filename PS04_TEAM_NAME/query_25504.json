@@ -1,0 +1,10 @@
+{
+  "query": "When was the film “Lost for Words” originally released on ITV?",
+  "response": [
+    "doc_14779.txt",
+    "doc_12870.txt",
+    "doc_1486.txt",
+    "doc_19019.txt",
+    "doc_21659.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What proportion of public procurement contracts in Hungary are won by Hungarian small and medium-sized enterprises (SMEs)?",
+  "response": [
+    "doc_9782.txt",
+    "doc_11730.txt",
+    "doc_1620.txt",
+    "doc_3966.txt",
+    "doc_4907.txt"
+  ]
+}

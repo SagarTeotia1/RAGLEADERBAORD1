@@ -1,0 +1,10 @@
+{
+  "query": "Who called Frasier to inform him about Carlos?",
+  "response": [
+    "doc_16903.txt",
+    "doc_16904.txt",
+    "doc_16898.txt",
+    "doc_16902.txt",
+    "doc_16901.txt"
+  ]
+}

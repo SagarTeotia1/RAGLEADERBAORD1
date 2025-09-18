@@ -1,0 +1,10 @@
+{
+  "query": "According to the Mercola article, what is a key point about bones that is often not communicated?",
+  "response": [
+    "doc_15269.txt",
+    "doc_15266.txt",
+    "doc_15267.txt",
+    "doc_15268.txt",
+    "doc_15270.txt"
+  ]
+}

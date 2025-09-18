@@ -1,0 +1,10 @@
+{
+  "query": "What role did Ahmad Tibi hold in the Israeli Parliament?",
+  "response": [
+    "doc_1922.txt",
+    "doc_5823.txt",
+    "doc_4825.txt",
+    "doc_1923.txt",
+    "doc_8680.txt"
+  ]
+}

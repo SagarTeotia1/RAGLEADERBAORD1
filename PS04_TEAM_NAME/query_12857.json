@@ -1,0 +1,10 @@
+{
+  "query": "What news is Columbia Records announcing on October 17, 2016?",
+  "response": [
+    "doc_12401.txt",
+    "doc_22556.txt",
+    "doc_12402.txt",
+    "doc_12399.txt",
+    "doc_23606.txt"
+  ]
+}

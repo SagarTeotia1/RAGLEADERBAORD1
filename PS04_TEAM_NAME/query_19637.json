@@ -1,0 +1,10 @@
+{
+  "query": "When was the game between the USA and the USSR played?",
+  "response": [
+    "doc_11358.txt",
+    "doc_11347.txt",
+    "doc_11351.txt",
+    "doc_11349.txt",
+    "doc_11342.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who passed Ray Bourque’s career goals during Coffey’s last NHL season?",
+  "response": [
+    "doc_2000.txt",
+    "doc_2001.txt",
+    "doc_1996.txt",
+    "doc_2006.txt",
+    "doc_15537.txt"
+  ]
+}

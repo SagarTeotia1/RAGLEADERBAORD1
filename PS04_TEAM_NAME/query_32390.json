@@ -1,0 +1,10 @@
+{
+  "query": "How many tracks did the studio Stefan Marti worked in have?",
+  "response": [
+    "doc_18888.txt",
+    "doc_1421.txt",
+    "doc_1424.txt",
+    "doc_1423.txt",
+    "doc_2795.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific areas of support is the Commission considering for the use and production of nuclear energy?",
+  "response": [
+    "doc_15006.txt",
+    "doc_14332.txt",
+    "doc_16104.txt",
+    "doc_5133.txt",
+    "doc_180.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Big Brother and the Holding Company release their breakthrough album featuring Joplin’s vocals?",
+  "response": [
+    "doc_8026.txt",
+    "doc_8019.txt",
+    "doc_8013.txt",
+    "doc_8010.txt",
+    "doc_8011.txt"
+  ]
+}

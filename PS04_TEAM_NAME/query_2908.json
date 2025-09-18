@@ -1,0 +1,10 @@
+{
+  "query": "Kit Carson died in 1868, and the following year his remains were moved to a...?",
+  "response": [
+    "doc_1758.txt",
+    "doc_7524.txt",
+    "doc_1750.txt",
+    "doc_1752.txt",
+    "doc_20370.txt"
+  ]
+}

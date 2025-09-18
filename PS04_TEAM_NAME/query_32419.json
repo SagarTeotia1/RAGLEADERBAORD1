@@ -1,0 +1,10 @@
+{
+  "query": "What specific procedure does the Council call for if it plans to deviate from Parliament’s approved text?",
+  "response": [
+    "doc_13213.txt",
+    "doc_18908.txt",
+    "doc_13402.txt",
+    "doc_13212.txt",
+    "doc_13400.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What qualifications should members of the Administrative Board possess, as outlined in the text?",
+  "response": [
+    "doc_23635.txt",
+    "doc_23655.txt",
+    "doc_12417.txt",
+    "doc_23670.txt",
+    "doc_23658.txt"
+  ]
+}

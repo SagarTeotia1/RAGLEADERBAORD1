@@ -1,0 +1,10 @@
+{
+  "query": "When was Super Bowl XXXII played?",
+  "response": [
+    "doc_6195.txt",
+    "doc_6197.txt",
+    "doc_6196.txt",
+    "doc_6194.txt",
+    "doc_6206.txt"
+  ]
+}

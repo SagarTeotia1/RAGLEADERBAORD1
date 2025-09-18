@@ -1,0 +1,10 @@
+{
+  "query": "What was prohibited for Turkish men regarding headwear, according to the text?",
+  "response": [
+    "doc_15048.txt",
+    "doc_15042.txt",
+    "doc_15045.txt",
+    "doc_15054.txt",
+    "doc_15040.txt"
+  ]
+}

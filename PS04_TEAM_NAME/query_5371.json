@@ -1,0 +1,10 @@
+{
+  "query": "Which musical ensembles was Malcolm Sargent associated with?",
+  "response": [
+    "doc_2374.txt",
+    "doc_2375.txt",
+    "doc_21911.txt",
+    "doc_2376.txt",
+    "doc_14187.txt"
+  ]
+}

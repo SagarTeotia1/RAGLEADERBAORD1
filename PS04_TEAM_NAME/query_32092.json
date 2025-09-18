@@ -1,0 +1,10 @@
+{
+  "query": "What color is the third jersey of the Belgium national soccer team?",
+  "response": [
+    "doc_14622.txt",
+    "doc_16877.txt",
+    "doc_16879.txt",
+    "doc_11042.txt",
+    "doc_14623.txt"
+  ]
+}

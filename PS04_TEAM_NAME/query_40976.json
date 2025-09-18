@@ -1,0 +1,10 @@
+{
+  "query": "Besides Argentina, which U.S. state ranks second in popcorn production?",
+  "response": [
+    "doc_23978.txt",
+    "doc_23979.txt",
+    "doc_23981.txt",
+    "doc_23984.txt",
+    "doc_23985.txt"
+  ]
+}

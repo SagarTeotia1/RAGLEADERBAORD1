@@ -1,0 +1,10 @@
+{
+  "query": "Which show featured Philip Michael Thomas in an episode titled “Wild Card” in 1997?",
+  "response": [
+    "doc_5204.txt",
+    "doc_5209.txt",
+    "doc_5201.txt",
+    "doc_5205.txt",
+    "doc_5202.txt"
+  ]
+}

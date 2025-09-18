@@ -1,0 +1,10 @@
+{
+  "query": "What type of events are held at the Empire State Plaza’s landmark performing arts center?",
+  "response": [
+    "doc_22433.txt",
+    "doc_22425.txt",
+    "doc_22424.txt",
+    "doc_22430.txt",
+    "doc_22434.txt"
+  ]
+}

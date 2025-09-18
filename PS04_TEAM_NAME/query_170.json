@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which countries are listed as being among the “Power Full List” by US News Best Countries?",
+  "response": [
+    "doc_6438.txt",
+    "doc_546.txt",
+    "doc_541.txt",
+    "doc_8033.txt",
+    "doc_81.txt"
+  ]
+}

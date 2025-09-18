@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Mikhail Gorbachev receive the Nobel Peace Prize?",
+  "response": [
+    "doc_11477.txt",
+    "doc_23348.txt",
+    "doc_23352.txt",
+    "doc_619.txt",
+    "doc_618.txt"
+  ]
+}

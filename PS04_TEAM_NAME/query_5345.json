@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is Gustavus confronting?",
+  "response": [
+    "doc_12353.txt",
+    "doc_2690.txt",
+    "doc_7053.txt",
+    "doc_7521.txt",
+    "doc_18410.txt"
+  ]
+}

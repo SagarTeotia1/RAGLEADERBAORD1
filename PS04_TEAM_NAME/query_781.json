@@ -1,0 +1,10 @@
+{
+  "query": "How many people has the Betty Ford Center assisted?",
+  "response": [
+    "doc_438.txt",
+    "doc_435.txt",
+    "doc_437.txt",
+    "doc_444.txt",
+    "doc_446.txt"
+  ]
+}

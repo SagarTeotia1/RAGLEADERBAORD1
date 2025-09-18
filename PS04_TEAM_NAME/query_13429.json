@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, who purchased an electric guitar upon hearing T-Bone Walker?",
+  "response": [
+    "doc_20903.txt",
+    "doc_20902.txt",
+    "doc_20895.txt",
+    "doc_20900.txt",
+    "doc_20898.txt"
+  ]
+}

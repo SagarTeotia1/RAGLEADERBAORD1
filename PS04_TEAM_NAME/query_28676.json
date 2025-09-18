@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is the title of one of the songs on the “Animal Boy” album?",
+  "response": [
+    "doc_16703.txt",
+    "doc_16705.txt",
+    "doc_16701.txt",
+    "doc_16704.txt",
+    "doc_16700.txt"
+  ]
+}

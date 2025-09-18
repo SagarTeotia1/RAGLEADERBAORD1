@@ -1,0 +1,10 @@
+{
+  "query": "What television shows were influenced by *Hill Street Blues*?",
+  "response": [
+    "doc_5596.txt",
+    "doc_5593.txt",
+    "doc_5598.txt",
+    "doc_5603.txt",
+    "doc_5605.txt"
+  ]
+}

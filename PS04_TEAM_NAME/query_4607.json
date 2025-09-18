@@ -1,0 +1,10 @@
+{
+  "query": "How much did it cost to build Expedition Everest?",
+  "response": [
+    "doc_18166.txt",
+    "doc_23740.txt",
+    "doc_21106.txt",
+    "doc_21099.txt",
+    "doc_21111.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the university founded by Oral Roberts?",
+  "response": [
+    "doc_4607.txt",
+    "doc_4608.txt",
+    "doc_4609.txt",
+    "doc_4610.txt",
+    "doc_4623.txt"
+  ]
+}

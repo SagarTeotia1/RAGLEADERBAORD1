@@ -1,0 +1,10 @@
+{
+  "query": "What product was introduced by Schlitz in 1954 alongside the famous M&M’s slogan?",
+  "response": [
+    "doc_12196.txt",
+    "doc_12189.txt",
+    "doc_12194.txt",
+    "doc_12193.txt",
+    "doc_12195.txt"
+  ]
+}

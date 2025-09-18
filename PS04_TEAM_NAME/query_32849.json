@@ -1,0 +1,10 @@
+{
+  "query": "When was the novel “Sleeping Beauties” released?",
+  "response": [
+    "doc_21535.txt",
+    "doc_21533.txt",
+    "doc_14275.txt",
+    "doc_3927.txt",
+    "doc_21539.txt"
+  ]
+}

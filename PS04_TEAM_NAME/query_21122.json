@@ -1,0 +1,10 @@
+{
+  "query": "In what year were M&M Peanut Chocolate Candies introduced?",
+  "response": [
+    "doc_12196.txt",
+    "doc_12195.txt",
+    "doc_12193.txt",
+    "doc_12191.txt",
+    "doc_12198.txt"
+  ]
+}

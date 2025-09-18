@@ -1,0 +1,10 @@
+{
+  "query": "What body of water does the Golden Gate Bridge span?",
+  "response": [
+    "doc_19671.txt",
+    "doc_19678.txt",
+    "doc_19672.txt",
+    "doc_3149.txt",
+    "doc_3145.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to Article 3, what specific information is included in each annex detailing the accounts to be compiled?",
+  "response": [
+    "doc_6171.txt",
+    "doc_13372.txt",
+    "doc_5476.txt",
+    "doc_9678.txt",
+    "doc_6174.txt"
+  ]
+}

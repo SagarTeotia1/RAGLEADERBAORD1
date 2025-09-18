@@ -1,0 +1,10 @@
+{
+  "query": "What was the Pickle Family Circus celebrating in 1984?",
+  "response": [
+    "doc_7557.txt",
+    "doc_18842.txt",
+    "doc_12019.txt",
+    "doc_12018.txt",
+    "doc_12014.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the connection between Halloween and the Christian feast of All Saints, as described in the text?",
+  "response": [
+    "doc_95.txt",
+    "doc_106.txt",
+    "doc_104.txt",
+    "doc_107.txt",
+    "doc_103.txt"
+  ]
+}

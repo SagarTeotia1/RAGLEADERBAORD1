@@ -1,0 +1,10 @@
+{
+  "query": "Where was Cress Williams born?",
+  "response": [
+    "doc_5958.txt",
+    "doc_5959.txt",
+    "doc_5956.txt",
+    "doc_5955.txt",
+    "doc_5951.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How much does the Fraunhofer Society’s annual research budget amount to?",
+  "response": [
+    "doc_12547.txt",
+    "doc_15614.txt",
+    "doc_14291.txt",
+    "doc_14969.txt",
+    "doc_14292.txt"
+  ]
+}

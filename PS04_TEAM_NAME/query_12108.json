@@ -1,0 +1,10 @@
+{
+  "query": "What type of car was the 1960 Corvette?",
+  "response": [
+    "doc_9878.txt",
+    "doc_17163.txt",
+    "doc_17154.txt",
+    "doc_17161.txt",
+    "doc_9876.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Why is Phoebe described as having “golden hair”?",
+  "response": [
+    "doc_23041.txt",
+    "doc_23040.txt",
+    "doc_19944.txt",
+    "doc_11047.txt",
+    "doc_775.txt"
+  ]
+}

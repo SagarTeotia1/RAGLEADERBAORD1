@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is the title of a DVD featuring an interview with Dr. Sue Owen?",
+  "response": [
+    "doc_7034.txt",
+    "doc_7033.txt",
+    "doc_7037.txt",
+    "doc_9.txt",
+    "doc_7039.txt"
+  ]
+}

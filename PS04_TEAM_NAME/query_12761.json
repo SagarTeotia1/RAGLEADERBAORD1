@@ -1,0 +1,10 @@
+{
+  "query": "Which African leaders are specifically mentioned in the provided links as being involved in Pan-African movements (e.g., Kwame Nkrumah, Leopold Senghor)?",
+  "response": [
+    "doc_7421.txt",
+    "doc_7419.txt",
+    "doc_7417.txt",
+    "doc_7416.txt",
+    "doc_7414.txt"
+  ]
+}

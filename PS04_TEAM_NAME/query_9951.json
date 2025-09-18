@@ -1,0 +1,10 @@
+{
+  "query": "What were Amelia Earhart’s beliefs regarding marriage?",
+  "response": [
+    "doc_5789.txt",
+    "doc_5778.txt",
+    "doc_5783.txt",
+    "doc_5782.txt",
+    "doc_5785.txt"
+  ]
+}

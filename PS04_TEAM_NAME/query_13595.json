@@ -1,0 +1,10 @@
+{
+  "query": "What date did John Wilkes Booth assassinate Abraham Lincoln?",
+  "response": [
+    "doc_6110.txt",
+    "doc_6109.txt",
+    "doc_7926.txt",
+    "doc_7930.txt",
+    "doc_7931.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "For what achievement did Danny Thomas share a Nobel Prize in Physiology or Medicine?",
+  "response": [
+    "doc_3744.txt",
+    "doc_3739.txt",
+    "doc_3738.txt",
+    "doc_3745.txt",
+    "doc_3743.txt"
+  ]
+}

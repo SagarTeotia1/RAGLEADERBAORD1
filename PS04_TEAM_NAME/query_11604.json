@@ -1,0 +1,10 @@
+{
+  "query": "What television series did “Aquaman” originally originate from?",
+  "response": [
+    "doc_6752.txt",
+    "doc_15400.txt",
+    "doc_15403.txt",
+    "doc_1982.txt",
+    "doc_21362.txt"
+  ]
+}

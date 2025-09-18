@@ -1,0 +1,10 @@
+{
+  "query": "Where did Bubba Yarfkowitz first see Janis Joplin perform?",
+  "response": [
+    "doc_8019.txt",
+    "doc_8020.txt",
+    "doc_8013.txt",
+    "doc_1128.txt",
+    "doc_8016.txt"
+  ]
+}

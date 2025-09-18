@@ -1,0 +1,10 @@
+{
+  "query": "What action is being urged regarding the European Police Office (Europol)?",
+  "response": [
+    "doc_15134.txt",
+    "doc_17627.txt",
+    "doc_15133.txt",
+    "doc_7295.txt",
+    "doc_22583.txt"
+  ]
+}

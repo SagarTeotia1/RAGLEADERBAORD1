@@ -1,0 +1,10 @@
+{
+  "query": "Where did the French move their forces after entering the war in 1915?",
+  "response": [
+    "doc_23521.txt",
+    "doc_23519.txt",
+    "doc_23516.txt",
+    "doc_10774.txt",
+    "doc_23517.txt"
+  ]
+}

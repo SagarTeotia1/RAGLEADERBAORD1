@@ -1,0 +1,10 @@
+{
+  "query": "What agreement are the DRC signatories to?",
+  "response": [
+    "doc_24070.txt",
+    "doc_12631.txt",
+    "doc_8116.txt",
+    "doc_8115.txt",
+    "doc_12630.txt"
+  ]
+}

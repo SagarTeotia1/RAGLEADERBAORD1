@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of Jeremy Morris’s first album?",
+  "response": [
+    "doc_20053.txt",
+    "doc_20050.txt",
+    "doc_20046.txt",
+    "doc_20054.txt",
+    "doc_20051.txt"
+  ]
+}

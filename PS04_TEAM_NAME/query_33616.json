@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the film “Deathwatch” released?",
+  "response": [
+    "doc_15015.txt",
+    "doc_185.txt",
+    "doc_184.txt",
+    "doc_23807.txt",
+    "doc_4581.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who sold the Treasure Island Hotel & Casino?",
+  "response": [
+    "doc_16832.txt",
+    "doc_16836.txt",
+    "doc_16833.txt",
+    "doc_16831.txt",
+    "doc_16827.txt"
+  ]
+}

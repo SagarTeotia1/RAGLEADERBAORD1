@@ -1,0 +1,10 @@
+{
+  "query": "When was the Hollywood Sign originally erected?",
+  "response": [
+    "doc_11751.txt",
+    "doc_11752.txt",
+    "doc_11747.txt",
+    "doc_11746.txt",
+    "doc_11749.txt"
+  ]
+}

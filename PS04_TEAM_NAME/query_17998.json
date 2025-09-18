@@ -1,0 +1,10 @@
+{
+  "query": "Who was Colonel William Ledyard, and what was his role in the events at Fort Griswold?",
+  "response": [
+    "doc_10411.txt",
+    "doc_10409.txt",
+    "doc_10416.txt",
+    "doc_10419.txt",
+    "doc_10415.txt"
+  ]
+}

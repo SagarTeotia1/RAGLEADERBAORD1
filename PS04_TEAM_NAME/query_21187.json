@@ -1,0 +1,10 @@
+{
+  "query": "Who took out Johnny Torrio and Al Capone, leading to Capone’s downfall?",
+  "response": [
+    "doc_12236.txt",
+    "doc_12234.txt",
+    "doc_12237.txt",
+    "doc_12242.txt",
+    "doc_12249.txt"
+  ]
+}

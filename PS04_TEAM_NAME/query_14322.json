@@ -1,0 +1,10 @@
+{
+  "query": "What musical artists did James Talley receive comparisons to?",
+  "response": [
+    "doc_11130.txt",
+    "doc_8310.txt",
+    "doc_9471.txt",
+    "doc_8300.txt",
+    "doc_8014.txt"
+  ]
+}

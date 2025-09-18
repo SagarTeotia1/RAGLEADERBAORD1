@@ -1,0 +1,10 @@
+{
+  "query": "What was Kit Carson’s birthdate and location?",
+  "response": [
+    "doc_1750.txt",
+    "doc_7524.txt",
+    "doc_1758.txt",
+    "doc_1749.txt",
+    "doc_1752.txt"
+  ]
+}

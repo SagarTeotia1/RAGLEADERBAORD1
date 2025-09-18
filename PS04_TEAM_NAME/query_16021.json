@@ -1,0 +1,10 @@
+{
+  "query": "Which television shows has the comedian who is a writer for “Real Husbands of Hollywood” performed on?",
+  "response": [
+    "doc_9274.txt",
+    "doc_484.txt",
+    "doc_14673.txt",
+    "doc_14675.txt",
+    "doc_9273.txt"
+  ]
+}

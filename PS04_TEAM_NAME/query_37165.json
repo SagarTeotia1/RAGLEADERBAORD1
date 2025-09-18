@@ -1,0 +1,10 @@
+{
+  "query": "What political course did Chancellor Willy Brandt pursue, as indicated by his famous words?",
+  "response": [
+    "doc_21744.txt",
+    "doc_21739.txt",
+    "doc_21742.txt",
+    "doc_21745.txt",
+    "doc_21731.txt"
+  ]
+}

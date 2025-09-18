@@ -1,0 +1,10 @@
+{
+  "query": "What university did William Faulkner attend and serve as?",
+  "response": [
+    "doc_12820.txt",
+    "doc_12818.txt",
+    "doc_14767.txt",
+    "doc_19367.txt",
+    "doc_8991.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What did Denise remember about her weekends?",
+  "response": [
+    "doc_13613.txt",
+    "doc_8394.txt",
+    "doc_5060.txt",
+    "doc_23840.txt",
+    "doc_1376.txt"
+  ]
+}

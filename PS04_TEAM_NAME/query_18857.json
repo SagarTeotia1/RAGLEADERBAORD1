@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what type of magazine is *The New Yorker*?",
+  "response": [
+    "doc_10942.txt",
+    "doc_23494.txt",
+    "doc_3936.txt",
+    "doc_11703.txt",
+    "doc_10943.txt"
+  ]
+}

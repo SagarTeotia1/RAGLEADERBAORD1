@@ -1,0 +1,10 @@
+{
+  "query": "What other works of literature does the passage mention that share similar themes with *Robinson Crusoe*?",
+  "response": [
+    "doc_18455.txt",
+    "doc_18457.txt",
+    "doc_18454.txt",
+    "doc_18448.txt",
+    "doc_18460.txt"
+  ]
+}

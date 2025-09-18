@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what kind of music can be found in Nashville?",
+  "response": [
+    "doc_16529.txt",
+    "doc_13446.txt",
+    "doc_13445.txt",
+    "doc_1910.txt",
+    "doc_4454.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Timuel Black’s role during World War II?",
+  "response": [
+    "doc_14761.txt",
+    "doc_12524.txt",
+    "doc_12523.txt",
+    "doc_12530.txt",
+    "doc_12532.txt"
+  ]
+}

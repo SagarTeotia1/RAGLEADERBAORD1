@@ -1,0 +1,10 @@
+{
+  "query": "When did the Commission release a press release regarding HIV/AIDS research and condom effectiveness?",
+  "response": [
+    "doc_1721.txt",
+    "doc_9587.txt",
+    "doc_19817.txt",
+    "doc_2614.txt",
+    "doc_22712.txt"
+  ]
+}

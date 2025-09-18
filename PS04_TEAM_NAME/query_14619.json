@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the sources, what famous bandit is part of the new Dynamic Duo?",
+  "response": [
+    "doc_8454.txt",
+    "doc_8452.txt",
+    "doc_8453.txt",
+    "doc_8459.txt",
+    "doc_8455.txt"
+  ]
+}

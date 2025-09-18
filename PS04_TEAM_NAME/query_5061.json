@@ -1,0 +1,10 @@
+{
+  "query": "What types of pants are mentioned as being part of a fashionable outfit (“Get Your Fash-On”)?",
+  "response": [
+    "doc_1091.txt",
+    "doc_1090.txt",
+    "doc_1089.txt",
+    "doc_2961.txt",
+    "doc_2958.txt"
+  ]
+}

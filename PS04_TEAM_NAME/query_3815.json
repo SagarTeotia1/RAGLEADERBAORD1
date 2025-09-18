@@ -1,0 +1,10 @@
+{
+  "query": "Where were the Moai stone statues hewn and dragged, according to one of the linked documents?",
+  "response": [
+    "doc_2244.txt",
+    "doc_2246.txt",
+    "doc_2241.txt",
+    "doc_2243.txt",
+    "doc_2250.txt"
+  ]
+}

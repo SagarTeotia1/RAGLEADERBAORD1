@@ -1,0 +1,10 @@
+{
+  "query": "How many points did Utah score in its season-opener against the opponent?",
+  "response": [
+    "doc_18567.txt",
+    "doc_20081.txt",
+    "doc_18566.txt",
+    "doc_8632.txt",
+    "doc_24252.txt"
+  ]
+}

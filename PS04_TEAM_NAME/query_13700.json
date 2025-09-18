@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what novel received praise from Sir Walter Scott in 1816?",
+  "response": [
+    "doc_7976.txt",
+    "doc_7980.txt",
+    "doc_7975.txt",
+    "doc_17767.txt",
+    "doc_17762.txt"
+  ]
+}

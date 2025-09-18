@@ -1,0 +1,10 @@
+{
+  "query": "When was the Battle of Gonzales fought, and between whom?",
+  "response": [
+    "doc_3762.txt",
+    "doc_3753.txt",
+    "doc_23516.txt",
+    "doc_3752.txt",
+    "doc_206.txt"
+  ]
+}

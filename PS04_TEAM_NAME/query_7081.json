@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Emile, a Frenchman, carve the statue in the Peace Monuments in Russia?",
+  "response": [
+    "doc_4051.txt",
+    "doc_19157.txt",
+    "doc_2540.txt",
+    "doc_12454.txt",
+    "doc_2539.txt"
+  ]
+}

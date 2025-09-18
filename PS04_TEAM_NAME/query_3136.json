@@ -1,0 +1,10 @@
+{
+  "query": "During what period did Beale Street fall into disuse and decay?",
+  "response": [
+    "doc_1911.txt",
+    "doc_1910.txt",
+    "doc_1907.txt",
+    "doc_1908.txt",
+    "doc_1913.txt"
+  ]
+}

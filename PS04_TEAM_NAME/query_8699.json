@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was a significant aspect of Columbus’s voyages that he initially boasted about?",
+  "response": [
+    "doc_5026.txt",
+    "doc_5028.txt",
+    "doc_5025.txt",
+    "doc_5024.txt",
+    "doc_5027.txt"
+  ]
+}

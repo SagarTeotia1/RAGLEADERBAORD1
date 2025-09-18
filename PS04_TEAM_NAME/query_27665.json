@@ -1,0 +1,10 @@
+{
+  "query": "In which film did Mel Gibson first portray the character Max?",
+  "response": [
+    "doc_16102.txt",
+    "doc_16095.txt",
+    "doc_16094.txt",
+    "doc_16093.txt",
+    "doc_16096.txt"
+  ]
+}

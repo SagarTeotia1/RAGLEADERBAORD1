@@ -1,0 +1,10 @@
+{
+  "query": "What two-letter words can be formed from the letters in “xydcohzerpnamplertaisuwm”?",
+  "response": [
+    "doc_16368.txt",
+    "doc_12396.txt",
+    "doc_12129.txt",
+    "doc_12381.txt",
+    "doc_1585.txt"
+  ]
+}

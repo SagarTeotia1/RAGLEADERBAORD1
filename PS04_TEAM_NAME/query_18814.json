@@ -1,0 +1,10 @@
+{
+  "query": "What was Francis Ford Coppola’s experience directing *The Godfather* like?",
+  "response": [
+    "doc_10930.txt",
+    "doc_10926.txt",
+    "doc_10924.txt",
+    "doc_10925.txt",
+    "doc_10929.txt"
+  ]
+}

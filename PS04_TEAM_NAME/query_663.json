@@ -1,0 +1,10 @@
+{
+  "query": "What caused the snow to be too deep for the body to be carried to Lochow?",
+  "response": [
+    "doc_381.txt",
+    "doc_377.txt",
+    "doc_380.txt",
+    "doc_373.txt",
+    "doc_375.txt"
+  ]
+}

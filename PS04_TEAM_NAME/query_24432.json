@@ -1,0 +1,10 @@
+{
+  "query": "What was one of Salieri’s greatest triumphs called?",
+  "response": [
+    "doc_14189.txt",
+    "doc_14184.txt",
+    "doc_14187.txt",
+    "doc_14183.txt",
+    "doc_14182.txt"
+  ]
+}

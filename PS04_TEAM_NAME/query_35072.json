@@ -1,0 +1,10 @@
+{
+  "query": "What does Pope Francis suggest people should *not* give up during Lent, according to one of the articles?",
+  "response": [
+    "doc_14469.txt",
+    "doc_16241.txt",
+    "doc_16243.txt",
+    "doc_16239.txt",
+    "doc_16240.txt"
+  ]
+}

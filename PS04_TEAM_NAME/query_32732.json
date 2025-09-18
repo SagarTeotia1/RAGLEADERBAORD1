@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred on March 3, 1939, involving a Harvard freshman?",
+  "response": [
+    "doc_21972.txt",
+    "doc_7729.txt",
+    "doc_7731.txt",
+    "doc_7730.txt",
+    "doc_7728.txt"
+  ]
+}

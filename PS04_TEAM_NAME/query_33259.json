@@ -1,0 +1,10 @@
+{
+  "query": "What year did Ohio University open for students?",
+  "response": [
+    "doc_19359.txt",
+    "doc_19366.txt",
+    "doc_19360.txt",
+    "doc_19362.txt",
+    "doc_19361.txt"
+  ]
+}

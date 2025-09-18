@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a book containing some of Robert Frost’s best work, as mentioned in the provided links?",
+  "response": [
+    "doc_6549.txt",
+    "doc_6548.txt",
+    "doc_6553.txt",
+    "doc_6552.txt",
+    "doc_6547.txt"
+  ]
+}

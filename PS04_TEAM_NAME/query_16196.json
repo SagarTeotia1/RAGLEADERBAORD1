@@ -1,0 +1,10 @@
+{
+  "query": "What type of material was used for the Olympic Rings?",
+  "response": [
+    "doc_15861.txt",
+    "doc_24224.txt",
+    "doc_24221.txt",
+    "doc_24223.txt",
+    "doc_10786.txt"
+  ]
+}

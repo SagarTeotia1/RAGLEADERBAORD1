@@ -1,0 +1,10 @@
+{
+  "query": "What type of film is \"A Man Named Pearl\"?",
+  "response": [
+    "doc_23570.txt",
+    "doc_19883.txt",
+    "doc_8714.txt",
+    "doc_11737.txt",
+    "doc_8799.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did Ethiopian Airlines resume Dreamliner flights?",
+  "response": [
+    "doc_16855.txt",
+    "doc_4941.txt",
+    "doc_16564.txt",
+    "doc_16853.txt",
+    "doc_16839.txt"
+  ]
+}

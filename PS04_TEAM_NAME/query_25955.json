@@ -1,0 +1,10 @@
+{
+  "query": "According to the article about the 1985 Porsche 911, what was the maximum speed achieved during its test?",
+  "response": [
+    "doc_15100.txt",
+    "doc_23490.txt",
+    "doc_17160.txt",
+    "doc_3047.txt",
+    "doc_11182.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of the 1995 Barcelona Conference?",
+  "response": [
+    "doc_15182.txt",
+    "doc_15940.txt",
+    "doc_1988.txt",
+    "doc_15939.txt",
+    "doc_1989.txt"
+  ]
+}

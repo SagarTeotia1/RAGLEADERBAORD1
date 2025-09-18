@@ -1,0 +1,10 @@
+{
+  "query": "What groups of people are mentioned as enjoying the John Wayne Pioneer Trail?",
+  "response": [
+    "doc_20376.txt",
+    "doc_20370.txt",
+    "doc_23287.txt",
+    "doc_23288.txt",
+    "doc_664.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of glass is used to serve the Midwestern Mule?",
+  "response": [
+    "doc_16606.txt",
+    "doc_3194.txt",
+    "doc_16605.txt",
+    "doc_16602.txt",
+    "doc_16604.txt"
+  ]
+}

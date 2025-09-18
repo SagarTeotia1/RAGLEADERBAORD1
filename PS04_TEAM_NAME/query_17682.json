@@ -1,0 +1,10 @@
+{
+  "query": "What is the delivery area for Debonairs Pizza stores?",
+  "response": [
+    "doc_10229.txt",
+    "doc_10227.txt",
+    "doc_10232.txt",
+    "doc_10235.txt",
+    "doc_10228.txt"
+  ]
+}

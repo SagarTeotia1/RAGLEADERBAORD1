@@ -1,0 +1,10 @@
+{
+  "query": "What is a “Champignon” in French?",
+  "response": [
+    "doc_21917.txt",
+    "doc_21919.txt",
+    "doc_21923.txt",
+    "doc_21921.txt",
+    "doc_21924.txt"
+  ]
+}

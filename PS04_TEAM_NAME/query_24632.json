@@ -1,0 +1,10 @@
+{
+  "query": "The passage mentions different versions of the letter “L.” Can you describe the difference between the “light L” and the “dark L”?",
+  "response": [
+    "doc_12394.txt",
+    "doc_12381.txt",
+    "doc_12379.txt",
+    "doc_14309.txt",
+    "doc_18317.txt"
+  ]
+}

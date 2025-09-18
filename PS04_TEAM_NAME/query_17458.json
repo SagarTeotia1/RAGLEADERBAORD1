@@ -1,0 +1,10 @@
+{
+  "query": "How did James Joyce describe the beginning of a particular line in his book, “On the little green grave”?",
+  "response": [
+    "doc_956.txt",
+    "doc_6543.txt",
+    "doc_3821.txt",
+    "doc_6541.txt",
+    "doc_6545.txt"
+  ]
+}

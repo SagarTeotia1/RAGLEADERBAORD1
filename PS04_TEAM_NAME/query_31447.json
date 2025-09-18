@@ -1,0 +1,10 @@
+{
+  "query": "Where is the headquarters of Scheels All Sports located?",
+  "response": [
+    "doc_18131.txt",
+    "doc_24009.txt",
+    "doc_24250.txt",
+    "doc_24249.txt",
+    "doc_14039.txt"
+  ]
+}

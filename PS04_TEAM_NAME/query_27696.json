@@ -1,0 +1,10 @@
+{
+  "query": "What action is the Commission planning to take regarding the discussions on minimum training duration for oncology, given the current impasse?",
+  "response": [
+    "doc_16105.txt",
+    "doc_21528.txt",
+    "doc_18301.txt",
+    "doc_15460.txt",
+    "doc_5630.txt"
+  ]
+}

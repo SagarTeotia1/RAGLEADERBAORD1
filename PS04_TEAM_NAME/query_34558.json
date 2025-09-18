@@ -1,0 +1,10 @@
+{
+  "query": "What charges were Mr. Dupuis and twenty other militants and leaders arraigned for?",
+  "response": [
+    "doc_23440.txt",
+    "doc_7420.txt",
+    "doc_7414.txt",
+    "doc_7421.txt",
+    "doc_7428.txt"
+  ]
+}

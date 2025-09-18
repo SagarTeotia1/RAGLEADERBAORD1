@@ -1,0 +1,10 @@
+{
+  "query": "Who was Nicholas Hilliard working for in the chamber?",
+  "response": [
+    "doc_24107.txt",
+    "doc_24102.txt",
+    "doc_24106.txt",
+    "doc_24101.txt",
+    "doc_52.txt"
+  ]
+}

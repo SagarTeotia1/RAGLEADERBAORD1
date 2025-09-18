@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of Betty Edwards’s book that has become widely used for fostering creativity?",
+  "response": [
+    "doc_7048.txt",
+    "doc_7044.txt",
+    "doc_7047.txt",
+    "doc_7045.txt",
+    "doc_7042.txt"
+  ]
+}

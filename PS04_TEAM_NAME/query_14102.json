@@ -1,0 +1,10 @@
+{
+  "query": "What range of musical styles is mentioned as being included in the opera repertory (e.g., Mozart to Philip Glass)?",
+  "response": [
+    "doc_8172.txt",
+    "doc_21961.txt",
+    "doc_8176.txt",
+    "doc_327.txt",
+    "doc_332.txt"
+  ]
+}

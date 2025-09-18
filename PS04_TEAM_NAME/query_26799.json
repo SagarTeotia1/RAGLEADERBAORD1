@@ -1,0 +1,10 @@
+{
+  "query": "By what year did Tolkien and his publishers begin looking into a sequel to *The Lord of the Rings*?",
+  "response": [
+    "doc_15548.txt",
+    "doc_15545.txt",
+    "doc_15546.txt",
+    "doc_15550.txt",
+    "doc_15555.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What Fleetwood Mac album produced four U.S. Top 10 singles, including the song “Dreams”?",
+  "response": [
+    "doc_3473.txt",
+    "doc_3472.txt",
+    "doc_3470.txt",
+    "doc_3476.txt",
+    "doc_3479.txt"
+  ]
+}

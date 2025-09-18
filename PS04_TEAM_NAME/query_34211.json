@@ -1,0 +1,10 @@
+{
+  "query": "What type of theater or film is mentioned as being on the fringes of the University of Iowa?",
+  "response": [
+    "doc_20079.txt",
+    "doc_17102.txt",
+    "doc_11697.txt",
+    "doc_3532.txt",
+    "doc_213.txt"
+  ]
+}

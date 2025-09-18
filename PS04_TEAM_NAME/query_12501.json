@@ -1,0 +1,10 @@
+{
+  "query": "What is mentioned in the second URL about crabs?",
+  "response": [
+    "doc_7282.txt",
+    "doc_7273.txt",
+    "doc_7268.txt",
+    "doc_7267.txt",
+    "doc_7266.txt"
+  ]
+}

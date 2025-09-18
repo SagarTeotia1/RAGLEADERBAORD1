@@ -1,0 +1,10 @@
+{
+  "query": "Which film did Sergei Parajanov dedicate to Andrei Tarkovsky?",
+  "response": [
+    "doc_9908.txt",
+    "doc_18765.txt",
+    "doc_18766.txt",
+    "doc_8515.txt",
+    "doc_8514.txt"
+  ]
+}

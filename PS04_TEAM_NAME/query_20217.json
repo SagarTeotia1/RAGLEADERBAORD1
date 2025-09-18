@@ -1,0 +1,10 @@
+{
+  "query": "Besides Theodore Roosevelt, which other historical figure was also awarded the Nobel Peace Prize for mediating a major war?",
+  "response": [
+    "doc_11665.txt",
+    "doc_11664.txt",
+    "doc_11671.txt",
+    "doc_11667.txt",
+    "doc_11669.txt"
+  ]
+}

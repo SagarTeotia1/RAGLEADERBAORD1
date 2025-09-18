@@ -1,0 +1,10 @@
+{
+  "query": "Who is Dean Moriarty, and what role does he play in the novel *On the Road*?",
+  "response": [
+    "doc_9235.txt",
+    "doc_9239.txt",
+    "doc_9229.txt",
+    "doc_9231.txt",
+    "doc_9245.txt"
+  ]
+}

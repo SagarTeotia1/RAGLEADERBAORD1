@@ -1,0 +1,10 @@
+{
+  "query": "Who is Dale Gizmo McCracken?",
+  "response": [
+    "doc_17792.txt",
+    "doc_17186.txt",
+    "doc_17173.txt",
+    "doc_10355.txt",
+    "doc_7854.txt"
+  ]
+}

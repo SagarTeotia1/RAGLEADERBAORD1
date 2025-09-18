@@ -1,0 +1,10 @@
+{
+  "query": "What type of buildings are mentioned as being found in a French colonial town?",
+  "response": [
+    "doc_5112.txt",
+    "doc_4685.txt",
+    "doc_4686.txt",
+    "doc_4680.txt",
+    "doc_4684.txt"
+  ]
+}

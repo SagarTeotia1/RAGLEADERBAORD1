@@ -1,0 +1,10 @@
+{
+  "query": "On what date was David Beatty surveyed and found?",
+  "response": [
+    "doc_9634.txt",
+    "doc_9630.txt",
+    "doc_9628.txt",
+    "doc_9640.txt",
+    "doc_9633.txt"
+  ]
+}

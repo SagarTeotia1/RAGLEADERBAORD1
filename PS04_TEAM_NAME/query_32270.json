@@ -1,0 +1,10 @@
+{
+  "query": "What did Rachel Carson’s book, *Silent Spring*, warn about?",
+  "response": [
+    "doc_18818.txt",
+    "doc_18814.txt",
+    "doc_18816.txt",
+    "doc_18819.txt",
+    "doc_18812.txt"
+  ]
+}

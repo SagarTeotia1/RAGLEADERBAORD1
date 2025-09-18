@@ -1,0 +1,10 @@
+{
+  "query": "Who voiced the fictional musician Noodle in the band Gorillaz?",
+  "response": [
+    "doc_20219.txt",
+    "doc_20218.txt",
+    "doc_19014.txt",
+    "doc_11177.txt",
+    "doc_17730.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did Homer meet Wally Kogen?",
+  "response": [
+    "doc_12732.txt",
+    "doc_12733.txt",
+    "doc_12734.txt",
+    "doc_17776.txt",
+    "doc_19704.txt"
+  ]
+}

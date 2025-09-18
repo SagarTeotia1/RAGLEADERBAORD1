@@ -1,0 +1,10 @@
+{
+  "query": "What film does Kate Winslet wear the \"Heart of the Ocean\" necklace in?",
+  "response": [
+    "doc_8486.txt",
+    "doc_8482.txt",
+    "doc_8480.txt",
+    "doc_8479.txt",
+    "doc_8481.txt"
+  ]
+}

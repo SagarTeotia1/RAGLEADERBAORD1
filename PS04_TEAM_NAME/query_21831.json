@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which guitarist collaborated with Stevie Wonder on the recording of “Superstition”?",
+  "response": [
+    "doc_12572.txt",
+    "doc_12578.txt",
+    "doc_12571.txt",
+    "doc_12577.txt",
+    "doc_12573.txt"
+  ]
+}

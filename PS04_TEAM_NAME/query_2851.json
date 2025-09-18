@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the book written by Dr. Patrick Walsh that discusses prostate cancer?",
+  "response": [
+    "doc_1726.txt",
+    "doc_10.txt",
+    "doc_7032.txt",
+    "doc_7035.txt",
+    "doc_6937.txt"
+  ]
+}

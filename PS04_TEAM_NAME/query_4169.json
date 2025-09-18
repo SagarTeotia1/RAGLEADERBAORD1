@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is one consequence of gentrification in Philadelphia?",
+  "response": [
+    "doc_18250.txt",
+    "doc_18249.txt",
+    "doc_2429.txt",
+    "doc_17691.txt",
+    "doc_2422.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In which decade were books like “Andromeda Strain” popular?",
+  "response": [
+    "doc_17844.txt",
+    "doc_8772.txt",
+    "doc_6935.txt",
+    "doc_8321.txt",
+    "doc_14263.txt"
+  ]
+}

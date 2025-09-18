@@ -1,0 +1,10 @@
+{
+  "query": "According to the Unfair Commercial Practices Directive, what factors are considered when determining if a commercial practice is aggressive?",
+  "response": [
+    "doc_2835.txt",
+    "doc_2846.txt",
+    "doc_2833.txt",
+    "doc_2829.txt",
+    "doc_2838.txt"
+  ]
+}

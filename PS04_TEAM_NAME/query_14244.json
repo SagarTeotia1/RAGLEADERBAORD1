@@ -1,0 +1,10 @@
+{
+  "query": "Which Greek playwrights are mentioned in the passage?",
+  "response": [
+    "doc_8263.txt",
+    "doc_8268.txt",
+    "doc_8267.txt",
+    "doc_8266.txt",
+    "doc_8262.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of Brazil’s capital city?",
+  "response": [
+    "doc_16291.txt",
+    "doc_16284.txt",
+    "doc_16286.txt",
+    "doc_16293.txt",
+    "doc_16288.txt"
+  ]
+}

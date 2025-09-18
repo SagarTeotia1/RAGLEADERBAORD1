@@ -1,0 +1,10 @@
+{
+  "query": "What color is the flag that Ted is envious of?",
+  "response": [
+    "doc_3904.txt",
+    "doc_3898.txt",
+    "doc_3910.txt",
+    "doc_3908.txt",
+    "doc_18703.txt"
+  ]
+}

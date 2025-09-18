@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what action should Avery have taken?",
+  "response": [
+    "doc_295.txt",
+    "doc_9997.txt",
+    "doc_297.txt",
+    "doc_9998.txt",
+    "doc_146.txt"
+  ]
+}

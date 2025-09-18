@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Joseph leave Madrid and arrive in Paris?",
+  "response": [
+    "doc_10146.txt",
+    "doc_8367.txt",
+    "doc_8366.txt",
+    "doc_8375.txt",
+    "doc_10145.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is a notable characteristic of the album *Year of the Tiger* compared to *Goldregen*?",
+  "response": [
+    "doc_22028.txt",
+    "doc_9786.txt",
+    "doc_684.txt",
+    "doc_8600.txt",
+    "doc_9789.txt"
+  ]
+}

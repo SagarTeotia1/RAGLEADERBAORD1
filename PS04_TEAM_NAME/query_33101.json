@@ -1,0 +1,10 @@
+{
+  "query": "What was the initial charge that led to Pratt’s trial in 1964?",
+  "response": [
+    "doc_19261.txt",
+    "doc_19266.txt",
+    "doc_19265.txt",
+    "doc_19260.txt",
+    "doc_19263.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What term did H.L. Mencken use to describe President Harding’s English?",
+  "response": [
+    "doc_11684.txt",
+    "doc_11682.txt",
+    "doc_11685.txt",
+    "doc_11683.txt",
+    "doc_2886.txt"
+  ]
+}

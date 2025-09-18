@@ -1,0 +1,10 @@
+{
+  "query": "In what year did “Beauty and the Geek (UK TV series)” first air on E4?",
+  "response": [
+    "doc_11326.txt",
+    "doc_17118.txt",
+    "doc_17119.txt",
+    "doc_10569.txt",
+    "doc_17117.txt"
+  ]
+}

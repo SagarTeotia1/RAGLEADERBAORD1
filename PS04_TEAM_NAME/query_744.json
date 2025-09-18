@@ -1,0 +1,10 @@
+{
+  "query": "What role did Betty Ford play in helping others overcome addiction?",
+  "response": [
+    "doc_435.txt",
+    "doc_437.txt",
+    "doc_436.txt",
+    "doc_444.txt",
+    "doc_433.txt"
+  ]
+}

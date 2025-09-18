@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is John Steinbeck’s primary frustration when speaking for others?",
+  "response": [
+    "doc_19433.txt",
+    "doc_19429.txt",
+    "doc_19431.txt",
+    "doc_19430.txt",
+    "doc_19423.txt"
+  ]
+}

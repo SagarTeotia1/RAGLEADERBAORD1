@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the MPAA film number 2754, as listed in the provided text?",
+  "response": [
+    "doc_23565.txt",
+    "doc_11736.txt",
+    "doc_11148.txt",
+    "doc_11147.txt",
+    "doc_22753.txt"
+  ]
+}

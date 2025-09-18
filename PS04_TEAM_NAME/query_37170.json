@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Willy Brandt resign from his position?",
+  "response": [
+    "doc_21735.txt",
+    "doc_21741.txt",
+    "doc_21729.txt",
+    "doc_21733.txt",
+    "doc_21739.txt"
+  ]
+}

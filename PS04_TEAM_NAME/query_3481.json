@@ -1,0 +1,10 @@
+{
+  "query": "What is the focus of the citizen's forum being held in Stockholm?",
+  "response": [
+    "doc_17400.txt",
+    "doc_2057.txt",
+    "doc_17351.txt",
+    "doc_23236.txt",
+    "doc_17346.txt"
+  ]
+}

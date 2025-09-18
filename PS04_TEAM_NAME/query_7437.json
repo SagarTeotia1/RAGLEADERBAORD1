@@ -1,0 +1,10 @@
+{
+  "query": "Who led the American forces that captured Fort Ticonderoga in May 1775?",
+  "response": [
+    "doc_4310.txt",
+    "doc_4302.txt",
+    "doc_4300.txt",
+    "doc_4307.txt",
+    "doc_4301.txt"
+  ]
+}

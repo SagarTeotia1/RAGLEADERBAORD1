@@ -1,0 +1,10 @@
+{
+  "query": "How is Stromboli animated, as described in the CineNation Medium article?",
+  "response": [
+    "doc_20618.txt",
+    "doc_20620.txt",
+    "doc_20622.txt",
+    "doc_20621.txt",
+    "doc_20619.txt"
+  ]
+}

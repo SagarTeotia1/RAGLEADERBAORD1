@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the article Susan Schorn wrote about NFL players?",
+  "response": [
+    "doc_6210.txt",
+    "doc_23056.txt",
+    "doc_12999.txt",
+    "doc_7703.txt",
+    "doc_22648.txt"
+  ]
+}

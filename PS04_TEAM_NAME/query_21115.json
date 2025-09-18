@@ -1,0 +1,10 @@
+{
+  "query": "What anniversary celebration is Beckett hosting on April 22nd?",
+  "response": [
+    "doc_12188.txt",
+    "doc_21142.txt",
+    "doc_12182.txt",
+    "doc_12179.txt",
+    "doc_21143.txt"
+  ]
+}

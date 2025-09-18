@@ -1,0 +1,10 @@
+{
+  "query": "Who was the Lakers coach mentioned in the passage?",
+  "response": [
+    "doc_5579.txt",
+    "doc_20203.txt",
+    "doc_5573.txt",
+    "doc_5575.txt",
+    "doc_10511.txt"
+  ]
+}

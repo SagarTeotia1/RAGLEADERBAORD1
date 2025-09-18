@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of Egypt’s total area is covered by the Sahara Desert, according to one of the sources?",
+  "response": [
+    "doc_3270.txt",
+    "doc_3276.txt",
+    "doc_22696.txt",
+    "doc_3283.txt",
+    "doc_3280.txt"
+  ]
+}

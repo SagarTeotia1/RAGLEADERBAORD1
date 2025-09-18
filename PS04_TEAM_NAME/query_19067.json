@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did the ancient Greeks believe they could consult?",
+  "response": [
+    "doc_16940.txt",
+    "doc_1307.txt",
+    "doc_6047.txt",
+    "doc_16941.txt",
+    "doc_8686.txt"
+  ]
+}

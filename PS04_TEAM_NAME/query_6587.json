@@ -1,0 +1,10 @@
+{
+  "query": "Who is the girl hoping for Matthau to be her father?",
+  "response": [
+    "doc_18098.txt",
+    "doc_18097.txt",
+    "doc_18099.txt",
+    "doc_3780.txt",
+    "doc_18104.txt"
+  ]
+}

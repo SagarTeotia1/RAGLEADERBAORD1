@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many miles is the distance between the tar sands in western Canada and refineries in the Midwest?",
+  "response": [
+    "doc_1643.txt",
+    "doc_16486.txt",
+    "doc_1646.txt",
+    "doc_1647.txt",
+    "doc_18425.txt"
+  ]
+}

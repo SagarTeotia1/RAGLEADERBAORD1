@@ -1,0 +1,10 @@
+{
+  "query": "What region was the author intimately familiar with, relating to the setting of *Lady Chatterley’s Lover*?",
+  "response": [
+    "doc_14656.txt",
+    "doc_14655.txt",
+    "doc_14657.txt",
+    "doc_14663.txt",
+    "doc_14669.txt"
+  ]
+}

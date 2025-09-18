@@ -1,0 +1,10 @@
+{
+  "query": "What was Sgt. Tom Sharky’s previous role before being demoted to vice?",
+  "response": [
+    "doc_4583.txt",
+    "doc_4578.txt",
+    "doc_4581.txt",
+    "doc_4577.txt",
+    "doc_4585.txt"
+  ]
+}

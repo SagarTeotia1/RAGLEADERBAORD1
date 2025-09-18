@@ -1,0 +1,10 @@
+{
+  "query": "What specific dessert was mentioned as being “okay” at Mrs. Knott’s Chicken Dinner Restaurant?",
+  "response": [
+    "doc_16377.txt",
+    "doc_16375.txt",
+    "doc_16374.txt",
+    "doc_16380.txt",
+    "doc_16376.txt"
+  ]
+}

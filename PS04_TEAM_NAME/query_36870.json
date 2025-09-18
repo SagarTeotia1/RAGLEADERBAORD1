@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was a characteristic of the opening paragraph of *The Big Sleep*?",
+  "response": [
+    "doc_21531.txt",
+    "doc_21534.txt",
+    "doc_21532.txt",
+    "doc_21530.txt",
+    "doc_21529.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the death of the Duchess Blanche occur?",
+  "response": [
+    "doc_9489.txt",
+    "doc_9480.txt",
+    "doc_22253.txt",
+    "doc_9475.txt",
+    "doc_13884.txt"
+  ]
+}

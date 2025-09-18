@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the LA Dream Team’s debut album?",
+  "response": [
+    "doc_10513.txt",
+    "doc_8058.txt",
+    "doc_10511.txt",
+    "doc_8056.txt",
+    "doc_10507.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What award did Natalie Portman win for the film “Misery”?",
+  "response": [
+    "doc_22749.txt",
+    "doc_22744.txt",
+    "doc_22747.txt",
+    "doc_22745.txt",
+    "doc_3224.txt"
+  ]
+}

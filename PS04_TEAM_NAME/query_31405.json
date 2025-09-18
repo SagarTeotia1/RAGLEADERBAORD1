@@ -1,0 +1,10 @@
+{
+  "query": "What specific legislative revisions are being called for by the resolution, related to telecommunications and ICT?",
+  "response": [
+    "doc_18351.txt",
+    "doc_22991.txt",
+    "doc_22994.txt",
+    "doc_22989.txt",
+    "doc_23000.txt"
+  ]
+}

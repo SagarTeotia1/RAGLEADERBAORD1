@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of the Commission’s proposed legislation on cross-border care?",
+  "response": [
+    "doc_15460.txt",
+    "doc_22502.txt",
+    "doc_8125.txt",
+    "doc_12150.txt",
+    "doc_3597.txt"
+  ]
+}

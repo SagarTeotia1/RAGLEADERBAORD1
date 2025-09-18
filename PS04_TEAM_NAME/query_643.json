@@ -1,0 +1,10 @@
+{
+  "query": "Where is Loch Ness located geographically?",
+  "response": [
+    "doc_370.txt",
+    "doc_373.txt",
+    "doc_8435.txt",
+    "doc_376.txt",
+    "doc_377.txt"
+  ]
+}

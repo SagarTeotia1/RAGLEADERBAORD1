@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Brooke Shields debut on Broadway?",
+  "response": [
+    "doc_17922.txt",
+    "doc_17919.txt",
+    "doc_17923.txt",
+    "doc_17920.txt",
+    "doc_17921.txt"
+  ]
+}

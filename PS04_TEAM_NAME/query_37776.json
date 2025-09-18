@@ -1,0 +1,10 @@
+{
+  "query": "What geological feature significantly shaped the landscape of the Overland Track in Australia?",
+  "response": [
+    "doc_8621.txt",
+    "doc_9334.txt",
+    "doc_8612.txt",
+    "doc_11010.txt",
+    "doc_3326.txt"
+  ]
+}

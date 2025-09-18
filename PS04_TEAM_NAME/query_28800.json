@@ -1,0 +1,10 @@
+{
+  "query": "Who authored the poster titled \"Fisheries in Iceland in the context of EU accession negotiations\"?",
+  "response": [
+    "doc_16795.txt",
+    "doc_3829.txt",
+    "doc_15818.txt",
+    "doc_9189.txt",
+    "doc_24114.txt"
+  ]
+}

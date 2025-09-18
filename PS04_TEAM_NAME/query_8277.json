@@ -1,0 +1,10 @@
+{
+  "query": "What decision did the British prime minister, Mr. Harold Wilson, discuss regarding Malaysian defense?",
+  "response": [
+    "doc_4784.txt",
+    "doc_4782.txt",
+    "doc_4773.txt",
+    "doc_4772.txt",
+    "doc_4777.txt"
+  ]
+}

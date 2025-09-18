@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what qualities did Walt Disney possess that contributed to his success?",
+  "response": [
+    "doc_17206.txt",
+    "doc_17194.txt",
+    "doc_17191.txt",
+    "doc_17200.txt",
+    "doc_17197.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "The passage mentions a technique used in Madden NFL 2007 to move a linebacker – what is it?",
+  "response": [
+    "doc_11293.txt",
+    "doc_11273.txt",
+    "doc_11292.txt",
+    "doc_7592.txt",
+    "doc_11274.txt"
+  ]
+}

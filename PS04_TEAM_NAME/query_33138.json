@@ -1,0 +1,10 @@
+{
+  "query": "What movies has Leonardo DiCaprio starred in, such as \"Titanic\" and \"The Wolf of Wall Street\"?",
+  "response": [
+    "doc_8480.txt",
+    "doc_8482.txt",
+    "doc_8476.txt",
+    "doc_8484.txt",
+    "doc_8481.txt"
+  ]
+}

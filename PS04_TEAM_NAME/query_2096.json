@@ -1,0 +1,10 @@
+{
+  "query": "What was Kish, Saul’s father, known for?",
+  "response": [
+    "doc_1241.txt",
+    "doc_1237.txt",
+    "doc_1249.txt",
+    "doc_1246.txt",
+    "doc_1248.txt"
+  ]
+}

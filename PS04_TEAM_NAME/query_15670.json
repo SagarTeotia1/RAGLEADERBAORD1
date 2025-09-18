@@ -1,0 +1,10 @@
+{
+  "query": "Who was the Republican nominee for North Carolina Secretary of State in 1996?",
+  "response": [
+    "doc_9082.txt",
+    "doc_9084.txt",
+    "doc_9089.txt",
+    "doc_9095.txt",
+    "doc_9083.txt"
+  ]
+}

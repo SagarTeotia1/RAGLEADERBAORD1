@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, how much money did David Milch earn from *NYPD Blue*?",
+  "response": [
+    "doc_5593.txt",
+    "doc_5601.txt",
+    "doc_5599.txt",
+    "doc_5595.txt",
+    "doc_5600.txt"
+  ]
+}

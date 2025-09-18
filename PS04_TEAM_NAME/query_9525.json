@@ -1,0 +1,10 @@
+{
+  "query": "What types of art does artist Duvall employ in her projects?",
+  "response": [
+    "doc_11786.txt",
+    "doc_11784.txt",
+    "doc_9063.txt",
+    "doc_9069.txt",
+    "doc_11782.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the actress who plays Anna Scott?",
+  "response": [
+    "doc_19286.txt",
+    "doc_19278.txt",
+    "doc_19281.txt",
+    "doc_19287.txt",
+    "doc_19280.txt"
+  ]
+}

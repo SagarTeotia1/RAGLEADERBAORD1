@@ -1,0 +1,10 @@
+{
+  "query": "Which state did not ratify the 18th Amendment (Prohibition)?",
+  "response": [
+    "doc_4200.txt",
+    "doc_4210.txt",
+    "doc_4201.txt",
+    "doc_4202.txt",
+    "doc_8287.txt"
+  ]
+}

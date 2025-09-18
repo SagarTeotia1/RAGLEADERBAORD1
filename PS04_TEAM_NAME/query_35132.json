@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was a key characteristic of the Renaissance period?",
+  "response": [
+    "doc_10761.txt",
+    "doc_20396.txt",
+    "doc_3687.txt",
+    "doc_3690.txt",
+    "doc_3691.txt"
+  ]
+}

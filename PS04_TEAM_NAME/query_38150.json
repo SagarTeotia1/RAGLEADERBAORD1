@@ -1,0 +1,10 @@
+{
+  "query": "What did Ruth write about her recovery?",
+  "response": [
+    "doc_21089.txt",
+    "doc_21092.txt",
+    "doc_21091.txt",
+    "doc_21087.txt",
+    "doc_21086.txt"
+  ]
+}

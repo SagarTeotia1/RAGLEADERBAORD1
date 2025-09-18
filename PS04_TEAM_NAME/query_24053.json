@@ -1,0 +1,10 @@
+{
+  "query": "Which actor starred in a 1999 sitcom alongside Bob Saget and Artie Lange?",
+  "response": [
+    "doc_18636.txt",
+    "doc_5205.txt",
+    "doc_4459.txt",
+    "doc_4469.txt",
+    "doc_4471.txt"
+  ]
+}

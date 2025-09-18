@@ -1,0 +1,10 @@
+{
+  "query": "Which artist collaborated with Kesha on the “Crazy Kids” remix?",
+  "response": [
+    "doc_11677.txt",
+    "doc_14724.txt",
+    "doc_1425.txt",
+    "doc_17731.txt",
+    "doc_4270.txt"
+  ]
+}

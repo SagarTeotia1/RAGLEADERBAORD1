@@ -1,0 +1,10 @@
+{
+  "query": "What year did the Rainbow 1 DVD featuring San Antonio footage release?",
+  "response": [
+    "doc_6195.txt",
+    "doc_2111.txt",
+    "doc_20001.txt",
+    "doc_3501.txt",
+    "doc_9516.txt"
+  ]
+}

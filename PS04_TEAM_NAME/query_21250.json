@@ -1,0 +1,10 @@
+{
+  "query": "What is Martin looking at?",
+  "response": [
+    "doc_17232.txt",
+    "doc_17231.txt",
+    "doc_7681.txt",
+    "doc_16641.txt",
+    "doc_16537.txt"
+  ]
+}

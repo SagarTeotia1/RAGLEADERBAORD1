@@ -1,0 +1,10 @@
+{
+  "query": "Which writer received a Mademoiselle fiction award for “In the Old World”?",
+  "response": [
+    "doc_19914.txt",
+    "doc_19909.txt",
+    "doc_22574.txt",
+    "doc_19911.txt",
+    "doc_19913.txt"
+  ]
+}

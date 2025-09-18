@@ -1,0 +1,10 @@
+{
+  "query": "What is the Council’s stance regarding the use of the death penalty as proposed by the bill?",
+  "response": [
+    "doc_19353.txt",
+    "doc_6343.txt",
+    "doc_22233.txt",
+    "doc_18908.txt",
+    "doc_4666.txt"
+  ]
+}

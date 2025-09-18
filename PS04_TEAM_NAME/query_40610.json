@@ -1,0 +1,10 @@
+{
+  "query": "In what city did the construction of Santa Maria del Fiore Cathedral begin?",
+  "response": [
+    "doc_20237.txt",
+    "doc_20253.txt",
+    "doc_20240.txt",
+    "doc_20239.txt",
+    "doc_10760.txt"
+  ]
+}

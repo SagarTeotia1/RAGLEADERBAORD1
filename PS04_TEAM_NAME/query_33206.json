@@ -1,0 +1,10 @@
+{
+  "query": "What was Barbara Mikulski’s historical achievement regarding being elected to the Senate?",
+  "response": [
+    "doc_19318.txt",
+    "doc_19316.txt",
+    "doc_19314.txt",
+    "doc_19319.txt",
+    "doc_19315.txt"
+  ]
+}

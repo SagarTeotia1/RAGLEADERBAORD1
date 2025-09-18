@@ -1,0 +1,10 @@
+{
+  "query": "Who narrates the story of *Treasure Island*, and what is their initial role?",
+  "response": [
+    "doc_20012.txt",
+    "doc_20010.txt",
+    "doc_20014.txt",
+    "doc_20013.txt",
+    "doc_20006.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did Patrick Henry sign the Declaration of Independence?",
+  "response": [
+    "doc_10066.txt",
+    "doc_19845.txt",
+    "doc_10065.txt",
+    "doc_10067.txt",
+    "doc_10062.txt"
+  ]
+}

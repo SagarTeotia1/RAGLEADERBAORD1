@@ -1,0 +1,10 @@
+{
+  "query": "On what radio program did Commissioner Wallström’s comment appear?",
+  "response": [
+    "doc_9874.txt",
+    "doc_10858.txt",
+    "doc_2929.txt",
+    "doc_14226.txt",
+    "doc_10473.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission considering taking action on, besides staffing, related to Greece’s systems?",
+  "response": [
+    "doc_19241.txt",
+    "doc_17771.txt",
+    "doc_5466.txt",
+    "doc_11948.txt",
+    "doc_8979.txt"
+  ]
+}

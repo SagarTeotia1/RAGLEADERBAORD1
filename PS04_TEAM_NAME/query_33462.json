@@ -1,0 +1,10 @@
+{
+  "query": "What specific aspect of Council proposals is the question focused on regarding impact assessments?",
+  "response": [
+    "doc_19507.txt",
+    "doc_3330.txt",
+    "doc_1564.txt",
+    "doc_19417.txt",
+    "doc_9770.txt"
+  ]
+}

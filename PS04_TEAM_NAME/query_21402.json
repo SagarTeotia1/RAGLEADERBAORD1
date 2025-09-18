@@ -1,0 +1,10 @@
+{
+  "query": "What was the last occasion Congress declared war on any country?",
+  "response": [
+    "doc_12345.txt",
+    "doc_3753.txt",
+    "doc_3758.txt",
+    "doc_3764.txt",
+    "doc_3762.txt"
+  ]
+}

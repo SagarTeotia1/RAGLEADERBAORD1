@@ -1,0 +1,10 @@
+{
+  "query": "What type of music did Joe Goddard DJ in Berlin?",
+  "response": [
+    "doc_24149.txt",
+    "doc_1423.txt",
+    "doc_1421.txt",
+    "doc_1422.txt",
+    "doc_17720.txt"
+  ]
+}

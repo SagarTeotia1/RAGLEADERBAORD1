@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of the corrugated card used in the Serpentine Gallery exhibition?",
+  "response": [
+    "doc_16641.txt",
+    "doc_16638.txt",
+    "doc_16639.txt",
+    "doc_16636.txt",
+    "doc_21238.txt"
+  ]
+}

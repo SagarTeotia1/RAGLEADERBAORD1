@@ -1,0 +1,10 @@
+{
+  "query": "What is Janet Shamlian’s profession and which news outlets does she report for?",
+  "response": [
+    "doc_10448.txt",
+    "doc_19190.txt",
+    "doc_19191.txt",
+    "doc_19188.txt",
+    "doc_11161.txt"
+  ]
+}

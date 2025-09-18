@@ -1,0 +1,10 @@
+{
+  "query": "What role did Tamara Karsavina play in the Moscow Art Theatre production of “The Blue Bird”?",
+  "response": [
+    "doc_18765.txt",
+    "doc_18770.txt",
+    "doc_18764.txt",
+    "doc_18772.txt",
+    "doc_18768.txt"
+  ]
+}

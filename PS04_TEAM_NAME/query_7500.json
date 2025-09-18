@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of the air-raid shelters being built in Berlin?",
+  "response": [
+    "doc_872.txt",
+    "doc_883.txt",
+    "doc_876.txt",
+    "doc_4346.txt",
+    "doc_875.txt"
+  ]
+}

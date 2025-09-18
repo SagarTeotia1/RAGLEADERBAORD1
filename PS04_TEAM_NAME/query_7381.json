@@ -1,0 +1,10 @@
+{
+  "query": "What was Jean-François Millet famous for painting, and when was his most well-known painting, “The Gleaners,” created?",
+  "response": [
+    "doc_4276.txt",
+    "doc_4284.txt",
+    "doc_4280.txt",
+    "doc_4277.txt",
+    "doc_4278.txt"
+  ]
+}

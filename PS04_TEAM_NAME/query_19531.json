@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is Mr. Bingley’s initial impression of the Bennet sisters?",
+  "response": [
+    "doc_11295.txt",
+    "doc_11301.txt",
+    "doc_11294.txt",
+    "doc_11297.txt",
+    "doc_11300.txt"
+  ]
+}

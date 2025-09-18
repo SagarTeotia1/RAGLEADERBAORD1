@@ -1,0 +1,10 @@
+{
+  "query": "Which formalwear franchise is based in Cleveland?",
+  "response": [
+    "doc_8824.txt",
+    "doc_8825.txt",
+    "doc_697.txt",
+    "doc_8823.txt",
+    "doc_8828.txt"
+  ]
+}

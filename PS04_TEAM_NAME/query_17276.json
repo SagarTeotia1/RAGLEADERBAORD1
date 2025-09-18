@@ -1,0 +1,10 @@
+{
+  "query": "According to the Chicago PD’s Black Site investigation, what methods were used to resolve disputes beyond the formal legal system?",
+  "response": [
+    "doc_10003.txt",
+    "doc_10006.txt",
+    "doc_19264.txt",
+    "doc_4719.txt",
+    "doc_15947.txt"
+  ]
+}

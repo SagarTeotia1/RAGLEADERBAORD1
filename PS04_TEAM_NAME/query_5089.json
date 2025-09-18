@@ -1,0 +1,10 @@
+{
+  "query": "In what year were German war criminals charged?",
+  "response": [
+    "doc_10773.txt",
+    "doc_10774.txt",
+    "doc_10775.txt",
+    "doc_10777.txt",
+    "doc_10771.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate velocity required to escape Earth’s atmosphere, referencing the V-2 rocket?",
+  "response": [
+    "doc_23950.txt",
+    "doc_23951.txt",
+    "doc_23952.txt",
+    "doc_23954.txt",
+    "doc_23955.txt"
+  ]
+}

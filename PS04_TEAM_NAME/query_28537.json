@@ -1,0 +1,10 @@
+{
+  "query": "Which Norwegian band does I.C.S. Vortex also perform with?",
+  "response": [
+    "doc_16632.txt",
+    "doc_16631.txt",
+    "doc_16633.txt",
+    "doc_10404.txt",
+    "doc_12714.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the duration of the festival of lights, Chanukah?",
+  "response": [
+    "doc_19769.txt",
+    "doc_19762.txt",
+    "doc_19766.txt",
+    "doc_19774.txt",
+    "doc_19768.txt"
+  ]
+}

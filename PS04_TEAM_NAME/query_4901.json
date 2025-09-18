@@ -1,0 +1,10 @@
+{
+  "query": "Which European directives reference Article 19?",
+  "response": [
+    "doc_21823.txt",
+    "doc_16441.txt",
+    "doc_3021.txt",
+    "doc_3019.txt",
+    "doc_20831.txt"
+  ]
+}

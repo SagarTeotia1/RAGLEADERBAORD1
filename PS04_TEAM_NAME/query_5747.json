@@ -1,0 +1,10 @@
+{
+  "query": "In what city did President Kennedy deliver the “Ich bin ein Berliner” speech?",
+  "response": [
+    "doc_3332.txt",
+    "doc_3334.txt",
+    "doc_3337.txt",
+    "doc_3333.txt",
+    "doc_3336.txt"
+  ]
+}

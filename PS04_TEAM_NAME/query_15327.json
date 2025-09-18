@@ -1,0 +1,10 @@
+{
+  "query": "Which European funds are listed as potential sources of funding for environmental protection initiatives?",
+  "response": [
+    "doc_8875.txt",
+    "doc_15929.txt",
+    "doc_20295.txt",
+    "doc_9028.txt",
+    "doc_8889.txt"
+  ]
+}

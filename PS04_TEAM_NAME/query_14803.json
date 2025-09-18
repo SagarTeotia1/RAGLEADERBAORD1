@@ -1,0 +1,10 @@
+{
+  "query": "What genres of writing did Gore Vidal explore?",
+  "response": [
+    "doc_5771.txt",
+    "doc_9240.txt",
+    "doc_5772.txt",
+    "doc_9245.txt",
+    "doc_3925.txt"
+  ]
+}

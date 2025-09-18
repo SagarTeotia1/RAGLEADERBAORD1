@@ -1,0 +1,10 @@
+{
+  "query": "What award did David Suchet receive for his performance as Augustus Melmotte?",
+  "response": [
+    "doc_2851.txt",
+    "doc_14342.txt",
+    "doc_781.txt",
+    "doc_1488.txt",
+    "doc_22577.txt"
+  ]
+}

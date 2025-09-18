@@ -1,0 +1,10 @@
+{
+  "query": "What is the capital of Minnesota?",
+  "response": [
+    "doc_8287.txt",
+    "doc_8286.txt",
+    "doc_8285.txt",
+    "doc_8278.txt",
+    "doc_8279.txt"
+  ]
+}

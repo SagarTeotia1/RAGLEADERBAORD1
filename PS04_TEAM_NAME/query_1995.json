@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the estimated timeframe for the existence of Magars of Nepal?",
+  "response": [
+    "doc_1207.txt",
+    "doc_1206.txt",
+    "doc_23791.txt",
+    "doc_7202.txt",
+    "doc_7206.txt"
+  ]
+}

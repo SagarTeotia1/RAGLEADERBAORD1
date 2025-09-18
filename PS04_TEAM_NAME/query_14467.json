@@ -1,0 +1,10 @@
+{
+  "query": "During which war did Britain capture the island of Martinique?",
+  "response": [
+    "doc_13471.txt",
+    "doc_8373.txt",
+    "doc_13481.txt",
+    "doc_8375.txt",
+    "doc_8368.txt"
+  ]
+}

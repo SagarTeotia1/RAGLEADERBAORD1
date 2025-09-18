@@ -1,0 +1,10 @@
+{
+  "query": "What company initially wanted to sign Michael Jordan to a contract before Nike?",
+  "response": [
+    "doc_20189.txt",
+    "doc_20203.txt",
+    "doc_20201.txt",
+    "doc_20198.txt",
+    "doc_20200.txt"
+  ]
+}

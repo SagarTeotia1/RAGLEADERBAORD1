@@ -1,0 +1,10 @@
+{
+  "query": "What European Parliament resolutions were adopted concerning human rights in Guatemala?",
+  "response": [
+    "doc_5386.txt",
+    "doc_5387.txt",
+    "doc_4666.txt",
+    "doc_15280.txt",
+    "doc_9397.txt"
+  ]
+}

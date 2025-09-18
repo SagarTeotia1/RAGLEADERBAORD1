@@ -1,0 +1,10 @@
+{
+  "query": "What is the Loch Ness Monster considered to be?",
+  "response": [
+    "doc_370.txt",
+    "doc_385.txt",
+    "doc_373.txt",
+    "doc_368.txt",
+    "doc_384.txt"
+  ]
+}

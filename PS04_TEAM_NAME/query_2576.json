@@ -1,0 +1,10 @@
+{
+  "query": "What is mentioned as a potential trigger for someone with hemophobia when viewing Robert F’s profile?",
+  "response": [
+    "doc_1551.txt",
+    "doc_1536.txt",
+    "doc_1537.txt",
+    "doc_1538.txt",
+    "doc_1539.txt"
+  ]
+}

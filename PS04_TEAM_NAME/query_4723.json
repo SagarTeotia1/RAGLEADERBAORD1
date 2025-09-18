@@ -1,0 +1,10 @@
+{
+  "query": "What specific action does the passage suggest the Commission should consider to address the border crossing issues?",
+  "response": [
+    "doc_3094.txt",
+    "doc_2739.txt",
+    "doc_19530.txt",
+    "doc_14255.txt",
+    "doc_7450.txt"
+  ]
+}

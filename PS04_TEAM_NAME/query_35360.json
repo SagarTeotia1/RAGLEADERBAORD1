@@ -1,0 +1,10 @@
+{
+  "query": "Who are some of the characters featured in the Disney film *Pinocchio*?",
+  "response": [
+    "doc_20611.txt",
+    "doc_20619.txt",
+    "doc_20622.txt",
+    "doc_20614.txt",
+    "doc_20616.txt"
+  ]
+}

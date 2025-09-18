@@ -1,0 +1,10 @@
+{
+  "query": "According to the Times of India article, what characteristic allows TNT to be handled relatively roughly?",
+  "response": [
+    "doc_9409.txt",
+    "doc_9412.txt",
+    "doc_9425.txt",
+    "doc_9413.txt",
+    "doc_9426.txt"
+  ]
+}

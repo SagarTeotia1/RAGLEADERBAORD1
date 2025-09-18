@@ -1,0 +1,10 @@
+{
+  "query": "What type of establishment is Hangar B located at the Chatham airport?",
+  "response": [
+    "doc_4959.txt",
+    "doc_4958.txt",
+    "doc_16586.txt",
+    "doc_11380.txt",
+    "doc_16585.txt"
+  ]
+}

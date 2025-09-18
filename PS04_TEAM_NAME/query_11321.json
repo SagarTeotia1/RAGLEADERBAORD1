@@ -1,0 +1,10 @@
+{
+  "query": "What was Bette Davis’ age when she described a period in her life?",
+  "response": [
+    "doc_23564.txt",
+    "doc_23563.txt",
+    "doc_23558.txt",
+    "doc_14391.txt",
+    "doc_23567.txt"
+  ]
+}

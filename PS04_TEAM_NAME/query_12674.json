@@ -1,0 +1,10 @@
+{
+  "query": "What was Archibald Marshall exploring in his work, *Upsidonia*?",
+  "response": [
+    "doc_1015.txt",
+    "doc_15999.txt",
+    "doc_950.txt",
+    "doc_16001.txt",
+    "doc_11786.txt"
+  ]
+}

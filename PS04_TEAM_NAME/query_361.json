@@ -1,0 +1,10 @@
+{
+  "query": "What nickname did the South give to the Battle of Antietam?",
+  "response": [
+    "doc_194.txt",
+    "doc_200.txt",
+    "doc_195.txt",
+    "doc_198.txt",
+    "doc_197.txt"
+  ]
+}

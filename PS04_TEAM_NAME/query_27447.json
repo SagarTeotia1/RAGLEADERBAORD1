@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the Israeli official position regarding the West Bank and Gaza?",
+  "response": [
+    "doc_5822.txt",
+    "doc_16748.txt",
+    "doc_1212.txt",
+    "doc_22676.txt",
+    "doc_5823.txt"
+  ]
+}

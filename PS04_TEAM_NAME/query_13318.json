@@ -1,0 +1,10 @@
+{
+  "query": "What is Dana Point known for?",
+  "response": [
+    "doc_7801.txt",
+    "doc_7800.txt",
+    "doc_7798.txt",
+    "doc_7805.txt",
+    "doc_16375.txt"
+  ]
+}

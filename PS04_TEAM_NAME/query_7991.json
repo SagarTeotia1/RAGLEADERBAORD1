@@ -1,0 +1,10 @@
+{
+  "query": "What is the author’s background before moving to Idaho?",
+  "response": [
+    "doc_12785.txt",
+    "doc_896.txt",
+    "doc_670.txt",
+    "doc_12783.txt",
+    "doc_664.txt"
+  ]
+}

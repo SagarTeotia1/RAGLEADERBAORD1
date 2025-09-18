@@ -1,0 +1,10 @@
+{
+  "query": "What geographical region in Scotland is Fife located within, and what bodies of water border it?",
+  "response": [
+    "doc_8429.txt",
+    "doc_8430.txt",
+    "doc_8432.txt",
+    "doc_8434.txt",
+    "doc_4245.txt"
+  ]
+}

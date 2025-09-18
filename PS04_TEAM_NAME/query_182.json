@@ -1,0 +1,10 @@
+{
+  "query": "Which film festivals did Janusz Nasfeter receive awards at?",
+  "response": [
+    "doc_3224.txt",
+    "doc_3227.txt",
+    "doc_3228.txt",
+    "doc_3230.txt",
+    "doc_3219.txt"
+  ]
+}

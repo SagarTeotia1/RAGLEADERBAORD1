@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what investment choices do Ontario teachers outsource?",
+  "response": [
+    "doc_275.txt",
+    "doc_24191.txt",
+    "doc_21435.txt",
+    "doc_21436.txt",
+    "doc_11405.txt"
+  ]
+}

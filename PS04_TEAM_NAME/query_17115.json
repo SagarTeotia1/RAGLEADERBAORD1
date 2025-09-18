@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Nureyev find inspiration from a new way of moving?",
+  "response": [
+    "doc_9900.txt",
+    "doc_9899.txt",
+    "doc_9898.txt",
+    "doc_9903.txt",
+    "doc_9901.txt"
+  ]
+}

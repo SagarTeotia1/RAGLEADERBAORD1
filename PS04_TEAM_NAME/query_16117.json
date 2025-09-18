@@ -1,0 +1,10 @@
+{
+  "query": "What geographical feature extends into the northern part of Petrified Forest National Park?",
+  "response": [
+    "doc_9325.txt",
+    "doc_9326.txt",
+    "doc_9331.txt",
+    "doc_9333.txt",
+    "doc_9335.txt"
+  ]
+}

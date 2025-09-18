@@ -1,0 +1,10 @@
+{
+  "query": "What did Ben Robinson say about his birth year?",
+  "response": [
+    "doc_7856.txt",
+    "doc_23046.txt",
+    "doc_14585.txt",
+    "doc_23064.txt",
+    "doc_23061.txt"
+  ]
+}

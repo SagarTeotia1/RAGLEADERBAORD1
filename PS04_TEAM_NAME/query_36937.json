@@ -1,0 +1,10 @@
+{
+  "query": "What significant event occurred on June 19th related to Barack Obama?",
+  "response": [
+    "doc_3335.txt",
+    "doc_3334.txt",
+    "doc_3332.txt",
+    "doc_2645.txt",
+    "doc_4098.txt"
+  ]
+}

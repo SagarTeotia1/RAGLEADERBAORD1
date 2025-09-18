@@ -1,0 +1,10 @@
+{
+  "query": "What two episodes featured William Shatner’s performance?",
+  "response": [
+    "doc_15122.txt",
+    "doc_15111.txt",
+    "doc_15115.txt",
+    "doc_15112.txt",
+    "doc_15113.txt"
+  ]
+}

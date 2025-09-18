@@ -1,0 +1,10 @@
+{
+  "query": "What specific action can the Commission take in cases of urgency related to agricultural regulations?",
+  "response": [
+    "doc_20780.txt",
+    "doc_20750.txt",
+    "doc_20820.txt",
+    "doc_12495.txt",
+    "doc_20775.txt"
+  ]
+}

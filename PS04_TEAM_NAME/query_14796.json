@@ -1,0 +1,10 @@
+{
+  "query": "What did D’Angelo do to avoid recognition during a period of isolation, as described in the GQ article?",
+  "response": [
+    "doc_8589.txt",
+    "doc_903.txt",
+    "doc_7552.txt",
+    "doc_21306.txt",
+    "doc_13644.txt"
+  ]
+}

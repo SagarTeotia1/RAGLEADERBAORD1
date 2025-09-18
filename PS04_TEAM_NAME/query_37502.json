@@ -1,0 +1,10 @@
+{
+  "query": "What efforts did the White Man’s Union undertake in Texas?",
+  "response": [
+    "doc_3762.txt",
+    "doc_21977.txt",
+    "doc_21978.txt",
+    "doc_4508.txt",
+    "doc_4978.txt"
+  ]
+}

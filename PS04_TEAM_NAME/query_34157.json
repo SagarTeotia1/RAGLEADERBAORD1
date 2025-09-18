@@ -1,0 +1,10 @@
+{
+  "query": "In what country was Dian Fossey killed?",
+  "response": [
+    "doc_19867.txt",
+    "doc_19868.txt",
+    "doc_19870.txt",
+    "doc_19863.txt",
+    "doc_19865.txt"
+  ]
+}

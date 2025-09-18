@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Daniel Boone explore Kentucky?",
+  "response": [
+    "doc_1745.txt",
+    "doc_1744.txt",
+    "doc_1750.txt",
+    "doc_1740.txt",
+    "doc_1751.txt"
+  ]
+}

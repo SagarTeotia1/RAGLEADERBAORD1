@@ -1,0 +1,10 @@
+{
+  "query": "Which Prime Ministers are specifically referenced in relation to Britain’s international competitiveness?",
+  "response": [
+    "doc_4773.txt",
+    "doc_4771.txt",
+    "doc_4781.txt",
+    "doc_4772.txt",
+    "doc_4770.txt"
+  ]
+}

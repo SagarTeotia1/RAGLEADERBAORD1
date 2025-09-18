@@ -1,0 +1,10 @@
+{
+  "query": "Who was considering a bid to replace Dick Armey as House Majority Leader before deciding against it?",
+  "response": [
+    "doc_1930.txt",
+    "doc_1925.txt",
+    "doc_1926.txt",
+    "doc_1931.txt",
+    "doc_1923.txt"
+  ]
+}

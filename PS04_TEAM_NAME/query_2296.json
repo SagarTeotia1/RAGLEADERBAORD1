@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the largest lake in south-central Florida?",
+  "response": [
+    "doc_1353.txt",
+    "doc_23216.txt",
+    "doc_1352.txt",
+    "doc_3833.txt",
+    "doc_5268.txt"
+  ]
+}

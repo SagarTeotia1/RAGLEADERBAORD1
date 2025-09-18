@@ -1,0 +1,10 @@
+{
+  "query": "What film did Ingmar Bergman create titled “The Seventh Seal”?",
+  "response": [
+    "doc_7686.txt",
+    "doc_7677.txt",
+    "doc_7687.txt",
+    "doc_7679.txt",
+    "doc_7691.txt"
+  ]
+}

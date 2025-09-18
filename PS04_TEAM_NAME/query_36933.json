@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what did Casanova use to dazzle women?",
+  "response": [
+    "doc_624.txt",
+    "doc_21602.txt",
+    "doc_20242.txt",
+    "doc_629.txt",
+    "doc_627.txt"
+  ]
+}

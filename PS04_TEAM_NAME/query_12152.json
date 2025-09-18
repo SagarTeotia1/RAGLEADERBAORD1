@@ -1,0 +1,10 @@
+{
+  "query": "Who is Laertes’s father, and what is his relationship to the King of Denmark?",
+  "response": [
+    "doc_7107.txt",
+    "doc_7104.txt",
+    "doc_7109.txt",
+    "doc_7102.txt",
+    "doc_7115.txt"
+  ]
+}

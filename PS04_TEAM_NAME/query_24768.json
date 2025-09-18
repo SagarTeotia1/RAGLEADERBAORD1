@@ -1,0 +1,10 @@
+{
+  "query": "Which classic film featured W.C. Fields alongside Mae West?",
+  "response": [
+    "doc_14390.txt",
+    "doc_14394.txt",
+    "doc_14393.txt",
+    "doc_14395.txt",
+    "doc_14386.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the Kress Foundation document, what was a role of a picture restorer in New York City?",
+  "response": [
+    "doc_16324.txt",
+    "doc_20383.txt",
+    "doc_14738.txt",
+    "doc_20249.txt",
+    "doc_14741.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "On what television series did Max Adler play the role of Dave Karofsky?",
+  "response": [
+    "doc_3738.txt",
+    "doc_3741.txt",
+    "doc_5596.txt",
+    "doc_5593.txt",
+    "doc_4822.txt"
+  ]
+}

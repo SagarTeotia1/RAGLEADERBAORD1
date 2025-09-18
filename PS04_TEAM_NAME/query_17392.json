@@ -1,0 +1,10 @@
+{
+  "query": "What roles did Patrick Henry hold besides being governor of Virginia?",
+  "response": [
+    "doc_10066.txt",
+    "doc_10062.txt",
+    "doc_10063.txt",
+    "doc_10067.txt",
+    "doc_10065.txt"
+  ]
+}

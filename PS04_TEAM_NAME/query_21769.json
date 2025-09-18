@@ -1,0 +1,10 @@
+{
+  "query": "What is mentioned as a core value at Dixie State University related to students?",
+  "response": [
+    "doc_12545.txt",
+    "doc_12544.txt",
+    "doc_8871.txt",
+    "doc_4619.txt",
+    "doc_12543.txt"
+  ]
+}

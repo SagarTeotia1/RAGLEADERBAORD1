@@ -1,0 +1,10 @@
+{
+  "query": "Where was the city of Tenochtitlan built?",
+  "response": [
+    "doc_20369.txt",
+    "doc_22414.txt",
+    "doc_22397.txt",
+    "doc_22398.txt",
+    "doc_22399.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In *Kings Row*, what is the profession of Drake McHugh, played by Ronald Reagan?",
+  "response": [
+    "doc_18598.txt",
+    "doc_18594.txt",
+    "doc_18597.txt",
+    "doc_18596.txt",
+    "doc_18595.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Through which European funds does the EU provide financial assistance for childcare development?",
+  "response": [
+    "doc_15899.txt",
+    "doc_15900.txt",
+    "doc_10364.txt",
+    "doc_14627.txt",
+    "doc_20312.txt"
+  ]
+}

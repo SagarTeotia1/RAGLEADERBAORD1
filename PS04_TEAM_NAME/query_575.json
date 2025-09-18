@@ -1,0 +1,10 @@
+{
+  "query": "What question did Patrick Henry pose regarding the preparations being made, suggesting a potential consequence?",
+  "response": [
+    "doc_345.txt",
+    "doc_339.txt",
+    "doc_338.txt",
+    "doc_340.txt",
+    "doc_341.txt"
+  ]
+}

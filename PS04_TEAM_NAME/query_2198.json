@@ -1,0 +1,10 @@
+{
+  "query": "What names are associated with the Egyptian god Ra?",
+  "response": [
+    "doc_1302.txt",
+    "doc_1298.txt",
+    "doc_1305.txt",
+    "doc_1294.txt",
+    "doc_1301.txt"
+  ]
+}

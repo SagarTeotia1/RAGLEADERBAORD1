@@ -1,0 +1,10 @@
+{
+  "query": "What was Jill Oppenheim’s original name?",
+  "response": [
+    "doc_20594.txt",
+    "doc_20601.txt",
+    "doc_20598.txt",
+    "doc_20587.txt",
+    "doc_20586.txt"
+  ]
+}

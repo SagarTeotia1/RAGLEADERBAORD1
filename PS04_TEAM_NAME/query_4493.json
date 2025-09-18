@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Vegas Golden Knights founded?",
+  "response": [
+    "doc_2616.txt",
+    "doc_1994.txt",
+    "doc_1993.txt",
+    "doc_1996.txt",
+    "doc_2615.txt"
+  ]
+}

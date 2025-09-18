@@ -1,0 +1,10 @@
+{
+  "query": "For which Australian state did Brad Knowles play, and what were his bowling figures in a match for that state?",
+  "response": [
+    "doc_15162.txt",
+    "doc_1780.txt",
+    "doc_8325.txt",
+    "doc_8720.txt",
+    "doc_1781.txt"
+  ]
+}

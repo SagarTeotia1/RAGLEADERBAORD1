@@ -1,0 +1,10 @@
+{
+  "query": "What Oscar did David Seidler win?",
+  "response": [
+    "doc_4918.txt",
+    "doc_4917.txt",
+    "doc_1486.txt",
+    "doc_14342.txt",
+    "doc_4921.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which actor did Francis Ford Coppola initially envision for the role of Michael Corleone?",
+  "response": [
+    "doc_10923.txt",
+    "doc_10926.txt",
+    "doc_10930.txt",
+    "doc_10925.txt",
+    "doc_10929.txt"
+  ]
+}

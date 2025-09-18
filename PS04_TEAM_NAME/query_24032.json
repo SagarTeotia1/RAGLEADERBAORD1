@@ -1,0 +1,10 @@
+{
+  "query": "What film features Clint Eastwood?",
+  "response": [
+    "doc_19693.txt",
+    "doc_19691.txt",
+    "doc_19689.txt",
+    "doc_19690.txt",
+    "doc_19694.txt"
+  ]
+}

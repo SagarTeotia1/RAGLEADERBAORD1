@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate number of copies of the *Encyclopdie* set that were published in English during the mid-18th century?",
+  "response": [
+    "doc_20271.txt",
+    "doc_20265.txt",
+    "doc_20266.txt",
+    "doc_20267.txt",
+    "doc_20264.txt"
+  ]
+}

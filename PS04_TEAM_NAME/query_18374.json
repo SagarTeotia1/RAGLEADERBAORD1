@@ -1,0 +1,10 @@
+{
+  "query": "Why was the title of the novel “Catch-22” changed?",
+  "response": [
+    "doc_10629.txt",
+    "doc_10623.txt",
+    "doc_10615.txt",
+    "doc_10616.txt",
+    "doc_10622.txt"
+  ]
+}

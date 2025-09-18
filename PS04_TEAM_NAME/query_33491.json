@@ -1,0 +1,10 @@
+{
+  "query": "Which Member States are currently facing infringement proceedings from the Commission regarding the transposition of Directive 92/100/EEC?",
+  "response": [
+    "doc_16441.txt",
+    "doc_17820.txt",
+    "doc_14226.txt",
+    "doc_3123.txt",
+    "doc_9977.txt"
+  ]
+}

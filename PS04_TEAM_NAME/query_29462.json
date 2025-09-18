@@ -1,0 +1,10 @@
+{
+  "query": "What year was \"Crows Zero\" released in Japan?",
+  "response": [
+    "doc_17141.txt",
+    "doc_17072.txt",
+    "doc_12054.txt",
+    "doc_595.txt",
+    "doc_16933.txt"
+  ]
+}

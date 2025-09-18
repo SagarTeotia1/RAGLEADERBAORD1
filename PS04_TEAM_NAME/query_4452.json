@@ -1,0 +1,10 @@
+{
+  "query": "What geographical feature is described as the “Roof of the World”?",
+  "response": [
+    "doc_2590.txt",
+    "doc_2591.txt",
+    "doc_2589.txt",
+    "doc_2579.txt",
+    "doc_2592.txt"
+  ]
+}

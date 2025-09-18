@@ -1,0 +1,10 @@
+{
+  "query": "Which country is the resolution asking to continue its efforts to assist Iraqi refugees by keeping its border open?",
+  "response": [
+    "doc_5078.txt",
+    "doc_4628.txt",
+    "doc_5073.txt",
+    "doc_4627.txt",
+    "doc_5075.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Union’s stance on the need for exceptional legal instruments or institutions to combat the terrorist threat?",
+  "response": [
+    "doc_15133.txt",
+    "doc_22581.txt",
+    "doc_22583.txt",
+    "doc_22582.txt",
+    "doc_15134.txt"
+  ]
+}

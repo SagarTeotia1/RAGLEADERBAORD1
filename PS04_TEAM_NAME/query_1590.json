@@ -1,0 +1,10 @@
+{
+  "query": "What geological features are located near Medford, Oregon, including the Table Rocks and Rogue River?",
+  "response": [
+    "doc_892.txt",
+    "doc_895.txt",
+    "doc_893.txt",
+    "doc_891.txt",
+    "doc_890.txt"
+  ]
+}

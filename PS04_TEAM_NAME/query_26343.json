@@ -1,0 +1,10 @@
+{
+  "query": "When did the Whitchurch Brass Band change its name?",
+  "response": [
+    "doc_15320.txt",
+    "doc_21907.txt",
+    "doc_21913.txt",
+    "doc_21912.txt",
+    "doc_15321.txt"
+  ]
+}

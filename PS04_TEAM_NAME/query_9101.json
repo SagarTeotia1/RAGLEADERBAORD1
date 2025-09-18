@@ -1,0 +1,10 @@
+{
+  "query": "What year was “The Outsiders” film released?",
+  "response": [
+    "doc_3518.txt",
+    "doc_3519.txt",
+    "doc_3520.txt",
+    "doc_3521.txt",
+    "doc_3522.txt"
+  ]
+}

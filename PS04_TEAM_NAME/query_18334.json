@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what issue led to the change of the initial title for *Catch-22*?",
+  "response": [
+    "doc_10623.txt",
+    "doc_10629.txt",
+    "doc_10615.txt",
+    "doc_10622.txt",
+    "doc_10616.txt"
+  ]
+}

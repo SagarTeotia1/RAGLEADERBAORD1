@@ -1,0 +1,10 @@
+{
+  "query": "Which country will be sending four new MEPs to Brussels and Strasbourg?",
+  "response": [
+    "doc_19062.txt",
+    "doc_3580.txt",
+    "doc_4599.txt",
+    "doc_5648.txt",
+    "doc_3581.txt"
+  ]
+}

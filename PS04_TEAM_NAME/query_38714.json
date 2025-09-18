@@ -1,0 +1,10 @@
+{
+  "query": "What role did Dennis Weaver play in the series “Stone”?",
+  "response": [
+    "doc_15111.txt",
+    "doc_15112.txt",
+    "doc_4871.txt",
+    "doc_10357.txt",
+    "doc_23570.txt"
+  ]
+}

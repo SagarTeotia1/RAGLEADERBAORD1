@@ -1,0 +1,10 @@
+{
+  "query": "How old was Mary Harrison when she married Benjamin Harrison?",
+  "response": [
+    "doc_19537.txt",
+    "doc_16058.txt",
+    "doc_19536.txt",
+    "doc_1749.txt",
+    "doc_17292.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the administration’s intervention stop challenging containment in Vietnam?",
+  "response": [
+    "doc_6483.txt",
+    "doc_6482.txt",
+    "doc_9954.txt",
+    "doc_9957.txt",
+    "doc_11842.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Agnes Peabody’s age?",
+  "response": [
+    "doc_19546.txt",
+    "doc_2320.txt",
+    "doc_19536.txt",
+    "doc_2319.txt",
+    "doc_19537.txt"
+  ]
+}

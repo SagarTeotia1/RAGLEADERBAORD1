@@ -1,0 +1,10 @@
+{
+  "query": "Who collaborated with Stephen Flaherty on the musical “Ragtime”?",
+  "response": [
+    "doc_244.txt",
+    "doc_17912.txt",
+    "doc_12359.txt",
+    "doc_248.txt",
+    "doc_12360.txt"
+  ]
+}

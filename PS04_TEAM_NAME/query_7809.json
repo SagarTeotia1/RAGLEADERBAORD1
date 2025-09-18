@@ -1,0 +1,10 @@
+{
+  "query": "What are some of the prominent business and shopping areas located in Shanghai?",
+  "response": [
+    "doc_1051.txt",
+    "doc_1047.txt",
+    "doc_67.txt",
+    "doc_4542.txt",
+    "doc_66.txt"
+  ]
+}

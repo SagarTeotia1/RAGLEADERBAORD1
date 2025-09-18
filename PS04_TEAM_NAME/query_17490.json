@@ -1,0 +1,10 @@
+{
+  "query": "Which countries border Tunisia, according to the provided text?",
+  "response": [
+    "doc_3269.txt",
+    "doc_3268.txt",
+    "doc_8788.txt",
+    "doc_8786.txt",
+    "doc_3280.txt"
+  ]
+}

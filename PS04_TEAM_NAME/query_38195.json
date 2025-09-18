@@ -1,0 +1,10 @@
+{
+  "query": "How many city planners participated in the Tokyo talks?",
+  "response": [
+    "doc_22410.txt",
+    "doc_16288.txt",
+    "doc_2054.txt",
+    "doc_16292.txt",
+    "doc_17239.txt"
+  ]
+}

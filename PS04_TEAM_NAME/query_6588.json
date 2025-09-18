@@ -1,0 +1,10 @@
+{
+  "query": "What type of film is described as “foul-mouthed, Walter Matthau-headlined”?",
+  "response": [
+    "doc_18101.txt",
+    "doc_18097.txt",
+    "doc_18099.txt",
+    "doc_18100.txt",
+    "doc_18098.txt"
+  ]
+}

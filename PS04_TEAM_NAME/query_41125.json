@@ -1,0 +1,10 @@
+{
+  "query": "Which court’s judgments are cited in relation to this European Parliament decision?",
+  "response": [
+    "doc_9874.txt",
+    "doc_14226.txt",
+    "doc_14624.txt",
+    "doc_9885.txt",
+    "doc_8324.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the height of Mount Cardigan’s summit?",
+  "response": [
+    "doc_3187.txt",
+    "doc_23525.txt",
+    "doc_23526.txt",
+    "doc_23531.txt",
+    "doc_23528.txt"
+  ]
+}

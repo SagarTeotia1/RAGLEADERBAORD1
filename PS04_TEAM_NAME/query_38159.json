@@ -1,0 +1,10 @@
+{
+  "query": "Who was the head coach at UNLV before becoming the special teams coordinator for San Diego State?",
+  "response": [
+    "doc_22388.txt",
+    "doc_22387.txt",
+    "doc_12998.txt",
+    "doc_6195.txt",
+    "doc_12993.txt"
+  ]
+}

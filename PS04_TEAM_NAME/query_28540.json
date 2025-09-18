@@ -1,0 +1,10 @@
+{
+  "query": "What company does Gustafson yodel the name of during commercials?",
+  "response": [
+    "doc_0.txt",
+    "doc_1.txt",
+    "doc_7178.txt",
+    "doc_22900.txt",
+    "doc_19108.txt"
+  ]
+}

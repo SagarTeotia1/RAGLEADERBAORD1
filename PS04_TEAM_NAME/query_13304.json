@@ -1,0 +1,10 @@
+{
+  "query": "What series of novels has Margaret Truman written, and what is one of the titles within that series?",
+  "response": [
+    "doc_7792.txt",
+    "doc_7791.txt",
+    "doc_7796.txt",
+    "doc_7793.txt",
+    "doc_7795.txt"
+  ]
+}

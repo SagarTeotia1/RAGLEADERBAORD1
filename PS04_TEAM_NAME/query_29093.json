@@ -1,0 +1,10 @@
+{
+  "query": "Which film series is Sylvester Stallone most known for, and what is a notable aspect of those films?",
+  "response": [
+    "doc_16966.txt",
+    "doc_16951.txt",
+    "doc_16961.txt",
+    "doc_16963.txt",
+    "doc_16957.txt"
+  ]
+}

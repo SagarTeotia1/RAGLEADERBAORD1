@@ -1,0 +1,10 @@
+{
+  "query": "How much more horsepower does the 2015 Suburban’s engine have compared to the 1935 Suburban’s engine?",
+  "response": [
+    "doc_17152.txt",
+    "doc_17160.txt",
+    "doc_17148.txt",
+    "doc_17149.txt",
+    "doc_17151.txt"
+  ]
+}

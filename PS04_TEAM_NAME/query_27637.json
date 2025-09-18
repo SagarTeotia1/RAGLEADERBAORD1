@@ -1,0 +1,10 @@
+{
+  "query": "Which army was General George H. Thomas leading when he crossed a creek?",
+  "response": [
+    "doc_206.txt",
+    "doc_198.txt",
+    "doc_16063.txt",
+    "doc_200.txt",
+    "doc_195.txt"
+  ]
+}

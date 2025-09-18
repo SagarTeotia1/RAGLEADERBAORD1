@@ -1,0 +1,10 @@
+{
+  "query": "Who won the Tony Award that Crawford received?",
+  "response": [
+    "doc_1972.txt",
+    "doc_1965.txt",
+    "doc_1966.txt",
+    "doc_1967.txt",
+    "doc_1964.txt"
+  ]
+}

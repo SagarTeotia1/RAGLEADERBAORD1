@@ -1,0 +1,10 @@
+{
+  "query": "According to a press secretary, how did Reagan and his wife treat each other?",
+  "response": [
+    "doc_20676.txt",
+    "doc_20675.txt",
+    "doc_3571.txt",
+    "doc_3570.txt",
+    "doc_20671.txt"
+  ]
+}

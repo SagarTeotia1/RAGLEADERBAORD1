@@ -1,0 +1,10 @@
+{
+  "query": "Who directed *The Lord of the Rings: The Two Towers*?",
+  "response": [
+    "doc_4433.txt",
+    "doc_4432.txt",
+    "doc_4431.txt",
+    "doc_4434.txt",
+    "doc_4436.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to a UN report from 2002, what potential link was identified between European companies and arms trafficking?",
+  "response": [
+    "doc_12048.txt",
+    "doc_7717.txt",
+    "doc_12049.txt",
+    "doc_20091.txt",
+    "doc_2234.txt"
+  ]
+}

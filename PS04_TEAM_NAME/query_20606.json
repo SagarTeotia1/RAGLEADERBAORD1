@@ -1,0 +1,10 @@
+{
+  "query": "By what age did Richard Feynman master differential and integral calculus?",
+  "response": [
+    "doc_11884.txt",
+    "doc_11883.txt",
+    "doc_11877.txt",
+    "doc_11876.txt",
+    "doc_11878.txt"
+  ]
+}

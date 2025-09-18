@@ -1,0 +1,10 @@
+{
+  "query": "When was the last U.S. note to feature a woman’s portrait printed?",
+  "response": [
+    "doc_2905.txt",
+    "doc_5920.txt",
+    "doc_5925.txt",
+    "doc_5916.txt",
+    "doc_5914.txt"
+  ]
+}

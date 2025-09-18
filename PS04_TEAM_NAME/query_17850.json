@@ -1,0 +1,10 @@
+{
+  "query": "What was the initial proposed acquisition that the Federal Trade Commission (FTC) sought to block?",
+  "response": [
+    "doc_10346.txt",
+    "doc_10345.txt",
+    "doc_10343.txt",
+    "doc_10344.txt",
+    "doc_10347.txt"
+  ]
+}

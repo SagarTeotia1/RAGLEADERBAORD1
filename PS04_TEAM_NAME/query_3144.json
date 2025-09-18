@@ -1,0 +1,10 @@
+{
+  "query": "Who led the last march of his life down Beale Street, according to one of the provided sources?",
+  "response": [
+    "doc_1911.txt",
+    "doc_1907.txt",
+    "doc_20256.txt",
+    "doc_1910.txt",
+    "doc_1913.txt"
+  ]
+}

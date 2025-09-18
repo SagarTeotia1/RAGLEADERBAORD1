@@ -1,0 +1,10 @@
+{
+  "query": "According to the article about Alan Kurdi, what did The Independent do that stood apart when publishing a photograph?",
+  "response": [
+    "doc_5704.txt",
+    "doc_5699.txt",
+    "doc_5703.txt",
+    "doc_5701.txt",
+    "doc_5700.txt"
+  ]
+}

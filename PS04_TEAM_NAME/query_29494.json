@@ -1,0 +1,10 @@
+{
+  "query": "What type of vehicle was the Atlantic Tank Truck designed to resemble?",
+  "response": [
+    "doc_17157.txt",
+    "doc_17154.txt",
+    "doc_17162.txt",
+    "doc_17164.txt",
+    "doc_17153.txt"
+  ]
+}

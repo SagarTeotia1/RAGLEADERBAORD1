@@ -1,0 +1,10 @@
+{
+  "query": "Where is Brasilia located in relation to Sao Paulo?",
+  "response": [
+    "doc_16291.txt",
+    "doc_23425.txt",
+    "doc_16290.txt",
+    "doc_16286.txt",
+    "doc_16284.txt"
+  ]
+}

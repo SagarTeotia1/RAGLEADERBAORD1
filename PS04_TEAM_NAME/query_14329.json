@@ -1,0 +1,10 @@
+{
+  "query": "Who was influenced by Bob Dylan, according to the text?",
+  "response": [
+    "doc_8310.txt",
+    "doc_10107.txt",
+    "doc_8304.txt",
+    "doc_8300.txt",
+    "doc_9235.txt"
+  ]
+}

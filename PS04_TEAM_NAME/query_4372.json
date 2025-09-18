@@ -1,0 +1,10 @@
+{
+  "query": "What style is the Kazan Cathedral an example of?",
+  "response": [
+    "doc_2532.txt",
+    "doc_2546.txt",
+    "doc_2533.txt",
+    "doc_2531.txt",
+    "doc_2537.txt"
+  ]
+}

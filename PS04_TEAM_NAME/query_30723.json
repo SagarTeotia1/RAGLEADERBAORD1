@@ -1,0 +1,10 @@
+{
+  "query": "What does the Oxford Dictionary define a “manservant” to mean?",
+  "response": [
+    "doc_17881.txt",
+    "doc_17882.txt",
+    "doc_17880.txt",
+    "doc_17883.txt",
+    "doc_17885.txt"
+  ]
+}

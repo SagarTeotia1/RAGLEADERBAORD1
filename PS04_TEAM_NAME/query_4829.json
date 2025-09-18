@@ -1,0 +1,10 @@
+{
+  "query": "What production technique is associated with Phil Spector, and what was its characteristic sound?",
+  "response": [
+    "doc_2783.txt",
+    "doc_2795.txt",
+    "doc_2788.txt",
+    "doc_2784.txt",
+    "doc_2785.txt"
+  ]
+}

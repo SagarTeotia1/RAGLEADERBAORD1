@@ -1,0 +1,10 @@
+{
+  "query": "What characteristic does the passage describe the settings of the Gear Fit 2 as?",
+  "response": [
+    "doc_4370.txt",
+    "doc_4369.txt",
+    "doc_12667.txt",
+    "doc_2383.txt",
+    "doc_7586.txt"
+  ]
+}

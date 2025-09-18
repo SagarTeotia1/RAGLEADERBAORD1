@@ -1,0 +1,10 @@
+{
+  "query": "How many Commission departments (other than delegations) are located outside Brussels and Luxembourg?",
+  "response": [
+    "doc_3806.txt",
+    "doc_996.txt",
+    "doc_2655.txt",
+    "doc_9276.txt",
+    "doc_13309.txt"
+  ]
+}

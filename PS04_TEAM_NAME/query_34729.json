@@ -1,0 +1,10 @@
+{
+  "query": "What is John R. Bush’s profession and which bands was he associated with?",
+  "response": [
+    "doc_20220.txt",
+    "doc_20219.txt",
+    "doc_2398.txt",
+    "doc_21912.txt",
+    "doc_8020.txt"
+  ]
+}

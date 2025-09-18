@@ -1,0 +1,10 @@
+{
+  "query": "Which Brazilian football team is supported by Gustavo Kuerten?",
+  "response": [
+    "doc_1829.txt",
+    "doc_1830.txt",
+    "doc_16291.txt",
+    "doc_23426.txt",
+    "doc_23425.txt"
+  ]
+}

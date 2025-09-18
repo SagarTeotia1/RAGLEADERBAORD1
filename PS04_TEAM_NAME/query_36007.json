@@ -1,0 +1,10 @@
+{
+  "query": "When did Ozan Ceyhun take on the role of rapporteur for this document?",
+  "response": [
+    "doc_21000.txt",
+    "doc_21001.txt",
+    "doc_19135.txt",
+    "doc_17402.txt",
+    "doc_22232.txt"
+  ]
+}

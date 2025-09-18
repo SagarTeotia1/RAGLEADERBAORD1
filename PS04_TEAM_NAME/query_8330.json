@@ -1,0 +1,10 @@
+{
+  "query": "What UN Security Council resolution does the passage highlight the importance of implementing, and what does it specifically call for regarding Syria?",
+  "response": [
+    "doc_15264.txt",
+    "doc_15263.txt",
+    "doc_15257.txt",
+    "doc_15256.txt",
+    "doc_987.txt"
+  ]
+}

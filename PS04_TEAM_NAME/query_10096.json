@@ -1,0 +1,10 @@
+{
+  "query": "What design feature is described as being found in some 18th-century French bows?",
+  "response": [
+    "doc_5860.txt",
+    "doc_5859.txt",
+    "doc_5854.txt",
+    "doc_5852.txt",
+    "doc_5855.txt"
+  ]
+}

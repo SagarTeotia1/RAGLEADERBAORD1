@@ -1,0 +1,10 @@
+{
+  "query": "What was the length of the New York City newspaper strike in 1962?",
+  "response": [
+    "doc_4590.txt",
+    "doc_21645.txt",
+    "doc_3336.txt",
+    "doc_12270.txt",
+    "doc_3333.txt"
+  ]
+}

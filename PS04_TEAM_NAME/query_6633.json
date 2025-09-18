@@ -1,0 +1,10 @@
+{
+  "query": "How many electoral votes did George W. Bush receive in his re-election in 2004?",
+  "response": [
+    "doc_3811.txt",
+    "doc_3814.txt",
+    "doc_3815.txt",
+    "doc_3813.txt",
+    "doc_23348.txt"
+  ]
+}

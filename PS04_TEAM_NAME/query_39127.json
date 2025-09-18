@@ -1,0 +1,10 @@
+{
+  "query": "What is George Costanza’s last name according to the text?",
+  "response": [
+    "doc_478.txt",
+    "doc_479.txt",
+    "doc_480.txt",
+    "doc_22894.txt",
+    "doc_22902.txt"
+  ]
+}

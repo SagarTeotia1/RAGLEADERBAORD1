@@ -1,0 +1,10 @@
+{
+  "query": "What type of natural feature is prominently located along the coastlines of several Arab countries mentioned in the documents?",
+  "response": [
+    "doc_22943.txt",
+    "doc_3272.txt",
+    "doc_22941.txt",
+    "doc_3278.txt",
+    "doc_3271.txt"
+  ]
+}

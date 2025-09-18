@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the Palazzo Villino Wenner identified as?",
+  "response": [
+    "doc_20249.txt",
+    "doc_20240.txt",
+    "doc_20397.txt",
+    "doc_20245.txt",
+    "doc_20239.txt"
+  ]
+}

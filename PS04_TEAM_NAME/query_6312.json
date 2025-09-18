@@ -1,0 +1,10 @@
+{
+  "query": "When was Chef Paul Prudhomme’s Louisiana Kitchen cookbook originally published?",
+  "response": [
+    "doc_3665.txt",
+    "doc_3663.txt",
+    "doc_3664.txt",
+    "doc_11265.txt",
+    "doc_11255.txt"
+  ]
+}

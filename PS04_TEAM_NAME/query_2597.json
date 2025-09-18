@@ -1,0 +1,10 @@
+{
+  "query": "What is the original Taiwanese title of the movie, and what does it translate to?",
+  "response": [
+    "doc_5330.txt",
+    "doc_11148.txt",
+    "doc_1050.txt",
+    "doc_8797.txt",
+    "doc_23571.txt"
+  ]
+}

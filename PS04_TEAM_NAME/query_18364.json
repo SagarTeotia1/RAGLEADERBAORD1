@@ -1,0 +1,10 @@
+{
+  "query": "What was the original title of Joseph Heller’s novel before it was changed?",
+  "response": [
+    "doc_10630.txt",
+    "doc_10629.txt",
+    "doc_10626.txt",
+    "doc_10621.txt",
+    "doc_10613.txt"
+  ]
+}

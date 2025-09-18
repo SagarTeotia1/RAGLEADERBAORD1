@@ -1,0 +1,10 @@
+{
+  "query": "What items were sold along with the Capri villa?",
+  "response": [
+    "doc_23938.txt",
+    "doc_9075.txt",
+    "doc_3686.txt",
+    "doc_15712.txt",
+    "doc_11564.txt"
+  ]
+}

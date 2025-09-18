@@ -1,0 +1,10 @@
+{
+  "query": "What was Adolphus Busch’s significant contribution to the brewing industry?",
+  "response": [
+    "doc_7173.txt",
+    "doc_7171.txt",
+    "doc_7172.txt",
+    "doc_7174.txt",
+    "doc_7177.txt"
+  ]
+}

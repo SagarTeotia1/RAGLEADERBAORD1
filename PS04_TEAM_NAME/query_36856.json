@@ -1,0 +1,10 @@
+{
+  "query": "What type of novel is “The Big Sleep” by Raymond Chandler?",
+  "response": [
+    "doc_21534.txt",
+    "doc_21529.txt",
+    "doc_21531.txt",
+    "doc_21533.txt",
+    "doc_21532.txt"
+  ]
+}

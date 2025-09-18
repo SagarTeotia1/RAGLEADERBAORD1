@@ -1,0 +1,10 @@
+{
+  "query": "What films were released before *The Terminator* (1984)?",
+  "response": [
+    "doc_4984.txt",
+    "doc_4993.txt",
+    "doc_6592.txt",
+    "doc_4994.txt",
+    "doc_4987.txt"
+  ]
+}

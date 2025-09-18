@@ -1,0 +1,10 @@
+{
+  "query": "Who starred alongside Anthony Perkins in a Universal picture mentioned in the passage?",
+  "response": [
+    "doc_23561.txt",
+    "doc_21389.txt",
+    "doc_21390.txt",
+    "doc_21395.txt",
+    "doc_1968.txt"
+  ]
+}

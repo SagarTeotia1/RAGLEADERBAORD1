@@ -1,0 +1,10 @@
+{
+  "query": "What is the stated reason for the European Council’s failure to adopt the Common Position since 2005, as suggested by the passage?",
+  "response": [
+    "doc_8324.txt",
+    "doc_6425.txt",
+    "doc_17342.txt",
+    "doc_12047.txt",
+    "doc_18908.txt"
+  ]
+}

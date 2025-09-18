@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Pratt finally released?",
+  "response": [
+    "doc_19265.txt",
+    "doc_19266.txt",
+    "doc_19260.txt",
+    "doc_19263.txt",
+    "doc_19261.txt"
+  ]
+}

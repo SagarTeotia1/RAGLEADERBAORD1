@@ -1,0 +1,10 @@
+{
+  "query": "Which newspaper is cited as having reported on the decriminalization of sodomy in Chile?",
+  "response": [
+    "doc_21189.txt",
+    "doc_21186.txt",
+    "doc_8847.txt",
+    "doc_21769.txt",
+    "doc_8846.txt"
+  ]
+}

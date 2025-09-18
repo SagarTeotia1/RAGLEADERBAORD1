@@ -1,0 +1,10 @@
+{
+  "query": "When was Stephen Foster's ballad “Beautiful Dreamer” finally published after his death?",
+  "response": [
+    "doc_10202.txt",
+    "doc_10200.txt",
+    "doc_10194.txt",
+    "doc_10197.txt",
+    "doc_10198.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which band released the album “Return to Paradise,” and when was it released?",
+  "response": [
+    "doc_19993.txt",
+    "doc_16312.txt",
+    "doc_19987.txt",
+    "doc_20566.txt",
+    "doc_19992.txt"
+  ]
+}

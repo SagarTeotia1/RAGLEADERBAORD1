@@ -1,0 +1,10 @@
+{
+  "query": "Does the European Commission have a policy requiring its officials to use only English or French?",
+  "response": [
+    "doc_11065.txt",
+    "doc_3315.txt",
+    "doc_22871.txt",
+    "doc_14460.txt",
+    "doc_2201.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the joint resolution concerning the peace agreement in Liberia?",
+  "response": [
+    "doc_9180.txt",
+    "doc_3081.txt",
+    "doc_13215.txt",
+    "doc_14403.txt",
+    "doc_17134.txt"
+  ]
+}

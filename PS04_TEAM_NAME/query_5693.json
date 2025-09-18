@@ -1,0 +1,10 @@
+{
+  "query": "What was Anton Chekhov’s profession, as described in one of the linked sources?",
+  "response": [
+    "doc_3308.txt",
+    "doc_3307.txt",
+    "doc_3309.txt",
+    "doc_3306.txt",
+    "doc_3305.txt"
+  ]
+}

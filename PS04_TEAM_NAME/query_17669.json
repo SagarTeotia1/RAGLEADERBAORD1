@@ -1,0 +1,10 @@
+{
+  "query": "In what city was Jorge born and raised?",
+  "response": [
+    "doc_22789.txt",
+    "doc_14308.txt",
+    "doc_15624.txt",
+    "doc_14306.txt",
+    "doc_14305.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what years were *From Main Street* (a collection of letters) and *The Man from Main Street* (a collection of essays) published?",
+  "response": [
+    "doc_15828.txt",
+    "doc_15829.txt",
+    "doc_15831.txt",
+    "doc_15830.txt",
+    "doc_15832.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What artist performed the song \"Losers\"?",
+  "response": [
+    "doc_20152.txt",
+    "doc_20151.txt",
+    "doc_20150.txt",
+    "doc_20145.txt",
+    "doc_20146.txt"
+  ]
+}

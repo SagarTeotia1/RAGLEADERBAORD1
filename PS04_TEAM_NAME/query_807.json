@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was occurring in places during the activities of the Knights Templar?",
+  "response": [
+    "doc_22254.txt",
+    "doc_1850.txt",
+    "doc_20210.txt",
+    "doc_20211.txt",
+    "doc_1839.txt"
+  ]
+}

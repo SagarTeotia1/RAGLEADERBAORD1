@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the Commission currently doing to support the implementation of the Habitats Directive?",
+  "response": [
+    "doc_8882.txt",
+    "doc_23428.txt",
+    "doc_12223.txt",
+    "doc_8883.txt",
+    "doc_8878.txt"
+  ]
+}

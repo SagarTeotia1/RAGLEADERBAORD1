@@ -1,0 +1,10 @@
+{
+  "query": "What year was the song “Crimson and Clover” originally released?",
+  "response": [
+    "doc_22557.txt",
+    "doc_22560.txt",
+    "doc_22562.txt",
+    "doc_22551.txt",
+    "doc_22548.txt"
+  ]
+}

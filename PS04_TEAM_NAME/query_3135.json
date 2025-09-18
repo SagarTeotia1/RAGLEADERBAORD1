@@ -1,0 +1,10 @@
+{
+  "query": "In what city did W.C. Handy write “Memphis Blues”?",
+  "response": [
+    "doc_1913.txt",
+    "doc_1908.txt",
+    "doc_1911.txt",
+    "doc_1907.txt",
+    "doc_1910.txt"
+  ]
+}

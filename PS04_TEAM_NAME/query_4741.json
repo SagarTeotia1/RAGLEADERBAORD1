@@ -1,0 +1,10 @@
+{
+  "query": "What is a lifespan range for two Otter species living along the Northwest Coast, according to the passage?",
+  "response": [
+    "doc_2743.txt",
+    "doc_2756.txt",
+    "doc_2754.txt",
+    "doc_2741.txt",
+    "doc_5990.txt"
+  ]
+}

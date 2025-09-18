@@ -1,0 +1,10 @@
+{
+  "query": "How long has it been since the last formal declaration of war by Congress?",
+  "response": [
+    "doc_12345.txt",
+    "doc_3758.txt",
+    "doc_3753.txt",
+    "doc_3764.txt",
+    "doc_3759.txt"
+  ]
+}

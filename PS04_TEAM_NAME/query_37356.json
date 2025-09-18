@@ -1,0 +1,10 @@
+{
+  "query": "What comparison is made regarding the moon’s nature in relation to the Earth?",
+  "response": [
+    "doc_21846.txt",
+    "doc_21840.txt",
+    "doc_21841.txt",
+    "doc_21845.txt",
+    "doc_12277.txt"
+  ]
+}

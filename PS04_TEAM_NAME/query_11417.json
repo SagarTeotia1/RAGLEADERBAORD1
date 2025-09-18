@@ -1,0 +1,10 @@
+{
+  "query": "What is the typical maturation time for varieties at the National Tropical Botanical Garden?",
+  "response": [
+    "doc_19931.txt",
+    "doc_8223.txt",
+    "doc_19930.txt",
+    "doc_4891.txt",
+    "doc_4889.txt"
+  ]
+}

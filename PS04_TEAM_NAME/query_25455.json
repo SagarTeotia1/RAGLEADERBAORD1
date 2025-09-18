@@ -1,0 +1,10 @@
+{
+  "query": "At what age did Patton receive his first formal education in art?",
+  "response": [
+    "doc_14754.txt",
+    "doc_14755.txt",
+    "doc_14753.txt",
+    "doc_14752.txt",
+    "doc_14751.txt"
+  ]
+}

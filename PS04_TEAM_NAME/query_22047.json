@@ -1,0 +1,10 @@
+{
+  "query": "What is the Guinness World Record for the largest public fountains complex?",
+  "response": [
+    "doc_12723.txt",
+    "doc_12728.txt",
+    "doc_12726.txt",
+    "doc_12727.txt",
+    "doc_14046.txt"
+  ]
+}

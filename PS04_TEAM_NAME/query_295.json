@@ -1,0 +1,10 @@
+{
+  "query": "What musical works are specifically mentioned as being created by Sergei Prokofiev?",
+  "response": [
+    "doc_3846.txt",
+    "doc_166.txt",
+    "doc_21524.txt",
+    "doc_21522.txt",
+    "doc_20430.txt"
+  ]
+}

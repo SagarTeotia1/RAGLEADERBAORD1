@@ -1,0 +1,10 @@
+{
+  "query": "What was the original goal of the Apollo program?",
+  "response": [
+    "doc_23955.txt",
+    "doc_5923.txt",
+    "doc_23948.txt",
+    "doc_23950.txt",
+    "doc_23954.txt"
+  ]
+}

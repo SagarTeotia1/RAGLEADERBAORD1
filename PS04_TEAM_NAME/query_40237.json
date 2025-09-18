@@ -1,0 +1,10 @@
+{
+  "query": "Which composer’s music was extensively used in Reinhardt’s production?",
+  "response": [
+    "doc_3846.txt",
+    "doc_19617.txt",
+    "doc_19619.txt",
+    "doc_20430.txt",
+    "doc_19618.txt"
+  ]
+}

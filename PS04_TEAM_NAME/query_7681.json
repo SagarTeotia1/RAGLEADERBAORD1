@@ -1,0 +1,10 @@
+{
+  "query": "Which television show featured Jason Alexander playing the character George Costanza, and what other actors were involved in the production?",
+  "response": [
+    "doc_4459.txt",
+    "doc_22894.txt",
+    "doc_4464.txt",
+    "doc_479.txt",
+    "doc_4473.txt"
+  ]
+}

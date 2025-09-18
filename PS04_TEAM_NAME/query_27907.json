@@ -1,0 +1,10 @@
+{
+  "query": "Are products generally of lower quality in some areas, particularly in eastern Europe?",
+  "response": [
+    "doc_16227.txt",
+    "doc_939.txt",
+    "doc_5724.txt",
+    "doc_280.txt",
+    "doc_11221.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When is the customer change-over for the WiMAX deployment scheduled to begin?",
+  "response": [
+    "doc_2019.txt",
+    "doc_2018.txt",
+    "doc_10842.txt",
+    "doc_2991.txt",
+    "doc_272.txt"
+  ]
+}

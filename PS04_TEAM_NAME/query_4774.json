@@ -1,0 +1,10 @@
+{
+  "query": "Which party was founded in New York City in 1849, and what was its initial purpose?",
+  "response": [
+    "doc_2764.txt",
+    "doc_2763.txt",
+    "doc_23151.txt",
+    "doc_2765.txt",
+    "doc_23153.txt"
+  ]
+}

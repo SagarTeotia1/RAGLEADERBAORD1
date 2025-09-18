@@ -1,0 +1,10 @@
+{
+  "query": "What is Donald Trump reportedly considering doing if he wins an election, as mentioned in one of the linked articles?",
+  "response": [
+    "doc_3896.txt",
+    "doc_7064.txt",
+    "doc_17415.txt",
+    "doc_8070.txt",
+    "doc_5730.txt"
+  ]
+}

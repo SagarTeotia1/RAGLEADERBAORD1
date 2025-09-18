@@ -1,0 +1,10 @@
+{
+  "query": "What specific budgetary measures is the committee demanding to ensure full utilization of the EU farm budget?",
+  "response": [
+    "doc_10803.txt",
+    "doc_10802.txt",
+    "doc_12316.txt",
+    "doc_12033.txt",
+    "doc_17614.txt"
+  ]
+}

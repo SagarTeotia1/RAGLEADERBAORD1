@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate length of the Vigo estuary?",
+  "response": [
+    "doc_17647.txt",
+    "doc_15788.txt",
+    "doc_15789.txt",
+    "doc_14194.txt",
+    "doc_10367.txt"
+  ]
+}

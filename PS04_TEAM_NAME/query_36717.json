@@ -1,0 +1,10 @@
+{
+  "query": "What year was the movie *Men in Black* released?",
+  "response": [
+    "doc_21453.txt",
+    "doc_21447.txt",
+    "doc_21446.txt",
+    "doc_21444.txt",
+    "doc_21462.txt"
+  ]
+}

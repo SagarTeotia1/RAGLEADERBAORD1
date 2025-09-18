@@ -1,0 +1,10 @@
+{
+  "query": "Who commissioned the Taj Mahal, and in what year did construction begin?",
+  "response": [
+    "doc_3991.txt",
+    "doc_3996.txt",
+    "doc_3994.txt",
+    "doc_4001.txt",
+    "doc_3992.txt"
+  ]
+}

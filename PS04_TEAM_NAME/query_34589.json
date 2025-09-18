@@ -1,0 +1,10 @@
+{
+  "query": "At what age did Charles Dickens receive his famous name?",
+  "response": [
+    "doc_20538.txt",
+    "doc_11915.txt",
+    "doc_20544.txt",
+    "doc_20540.txt",
+    "doc_20130.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the reported financial loss associated with Donald Trump’s 1995 income tax return, and how did advisors characterize this loss?",
+  "response": [
+    "doc_19306.txt",
+    "doc_19303.txt",
+    "doc_270.txt",
+    "doc_22478.txt",
+    "doc_21434.txt"
+  ]
+}

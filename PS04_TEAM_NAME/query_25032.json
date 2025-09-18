@@ -1,0 +1,10 @@
+{
+  "query": "Which film was “Carol” based on, and who starred in it?",
+  "response": [
+    "doc_14549.txt",
+    "doc_14548.txt",
+    "doc_14546.txt",
+    "doc_23558.txt",
+    "doc_18829.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, who ran on the American Party ticket for the Presidency in 1856?",
+  "response": [
+    "doc_2777.txt",
+    "doc_2776.txt",
+    "doc_2761.txt",
+    "doc_16805.txt",
+    "doc_16806.txt"
+  ]
+}

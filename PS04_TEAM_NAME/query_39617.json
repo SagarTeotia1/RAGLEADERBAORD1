@@ -1,0 +1,10 @@
+{
+  "query": "Who is Roman Coppola related to?",
+  "response": [
+    "doc_10923.txt",
+    "doc_10925.txt",
+    "doc_10926.txt",
+    "doc_10922.txt",
+    "doc_10924.txt"
+  ]
+}

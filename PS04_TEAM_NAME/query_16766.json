@@ -1,0 +1,10 @@
+{
+  "query": "Which film starred Gene Wilder and is a remake of the 1977 French farce “Pardon Mon Affaire”?",
+  "response": [
+    "doc_9709.txt",
+    "doc_9705.txt",
+    "doc_9708.txt",
+    "doc_9711.txt",
+    "doc_9706.txt"
+  ]
+}

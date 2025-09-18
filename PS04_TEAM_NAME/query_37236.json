@@ -1,0 +1,10 @@
+{
+  "query": "How is the head and neck of the Steller’s sea cow described in terms of its structure?",
+  "response": [
+    "doc_21784.txt",
+    "doc_5085.txt",
+    "doc_5090.txt",
+    "doc_5084.txt",
+    "doc_5088.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate television viewership of the Super Bowl LI halftime show with Lady Gaga?",
+  "response": [
+    "doc_12010.txt",
+    "doc_12024.txt",
+    "doc_12020.txt",
+    "doc_12011.txt",
+    "doc_6195.txt"
+  ]
+}

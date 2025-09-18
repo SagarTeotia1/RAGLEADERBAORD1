@@ -1,0 +1,10 @@
+{
+  "query": "What was the University of Virginia’s reputation regarding its basketball programs before 2013?",
+  "response": [
+    "doc_5576.txt",
+    "doc_20190.txt",
+    "doc_20189.txt",
+    "doc_20200.txt",
+    "doc_24247.txt"
+  ]
+}

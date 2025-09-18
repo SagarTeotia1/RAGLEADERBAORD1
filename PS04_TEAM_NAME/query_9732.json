@@ -1,0 +1,10 @@
+{
+  "query": "As of what date did airlines that fail to meet safety requirements appear on an EU-wide blacklist?",
+  "response": [
+    "doc_5616.txt",
+    "doc_5618.txt",
+    "doc_5617.txt",
+    "doc_9429.txt",
+    "doc_7000.txt"
+  ]
+}

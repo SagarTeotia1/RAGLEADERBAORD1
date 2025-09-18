@@ -1,0 +1,10 @@
+{
+  "query": "What type of literary work is “Up from the Bottomless Pit and Other Stories”?",
+  "response": [
+    "doc_9402.txt",
+    "doc_9401.txt",
+    "doc_16144.txt",
+    "doc_8180.txt",
+    "doc_16131.txt"
+  ]
+}

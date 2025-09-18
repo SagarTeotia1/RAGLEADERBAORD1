@@ -1,0 +1,10 @@
+{
+  "query": "What military campaign is mentioned as part of Stonewall Jackson’s career?",
+  "response": [
+    "doc_7052.txt",
+    "doc_197.txt",
+    "doc_198.txt",
+    "doc_206.txt",
+    "doc_196.txt"
+  ]
+}

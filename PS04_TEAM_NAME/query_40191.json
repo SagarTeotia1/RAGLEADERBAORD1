@@ -1,0 +1,10 @@
+{
+  "query": "What is the highest peak within the Pyrenees mountain range, and what is its elevation?",
+  "response": [
+    "doc_23525.txt",
+    "doc_23528.txt",
+    "doc_23531.txt",
+    "doc_23526.txt",
+    "doc_23529.txt"
+  ]
+}

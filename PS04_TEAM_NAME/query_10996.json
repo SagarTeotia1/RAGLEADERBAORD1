@@ -1,0 +1,10 @@
+{
+  "query": "What data did VOSA examine to reach its conclusions regarding the Renault Clio Mark II vehicles?",
+  "response": [
+    "doc_6372.txt",
+    "doc_6371.txt",
+    "doc_21796.txt",
+    "doc_19679.txt",
+    "doc_21795.txt"
+  ]
+}

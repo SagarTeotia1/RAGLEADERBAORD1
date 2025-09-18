@@ -1,0 +1,10 @@
+{
+  "query": "What is the EU urging the US to do regarding the Kyoto Protocol?",
+  "response": [
+    "doc_19905.txt",
+    "doc_5985.txt",
+    "doc_19904.txt",
+    "doc_19902.txt",
+    "doc_10597.txt"
+  ]
+}

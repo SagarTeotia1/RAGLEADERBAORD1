@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked recipes, what is a key component of Shrikhand?",
+  "response": [
+    "doc_21699.txt",
+    "doc_21701.txt",
+    "doc_21687.txt",
+    "doc_21686.txt",
+    "doc_21689.txt"
+  ]
+}

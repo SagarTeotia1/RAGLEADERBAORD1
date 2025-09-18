@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Obama’s progressive achievements focused on in 2010?",
+  "response": [
+    "doc_16272.txt",
+    "doc_9947.txt",
+    "doc_11658.txt",
+    "doc_11663.txt",
+    "doc_9952.txt"
+  ]
+}

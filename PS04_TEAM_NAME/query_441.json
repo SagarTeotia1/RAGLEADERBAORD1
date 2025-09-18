@@ -1,0 +1,10 @@
+{
+  "query": "What film, directed by Ettore Scola, served as the basis for the musical *Passion*?",
+  "response": [
+    "doc_245.txt",
+    "doc_243.txt",
+    "doc_244.txt",
+    "doc_247.txt",
+    "doc_246.txt"
+  ]
+}

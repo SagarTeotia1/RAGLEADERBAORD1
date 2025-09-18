@@ -1,0 +1,10 @@
+{
+  "query": "From which country does a large proportion of consumer products, including toys and hair-dryers, imported into the European Union?",
+  "response": [
+    "doc_11221.txt",
+    "doc_21426.txt",
+    "doc_23718.txt",
+    "doc_9986.txt",
+    "doc_19524.txt"
+  ]
+}

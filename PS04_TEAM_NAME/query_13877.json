@@ -1,0 +1,10 @@
+{
+  "query": "According to one document, what was a key element of Georgia’s actions leading up to the Cherokee removal?",
+  "response": [
+    "doc_970.txt",
+    "doc_971.txt",
+    "doc_981.txt",
+    "doc_973.txt",
+    "doc_980.txt"
+  ]
+}

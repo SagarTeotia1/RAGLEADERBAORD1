@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary goal of the funding sought by the municipality of Fano?",
+  "response": [
+    "doc_21442.txt",
+    "doc_9752.txt",
+    "doc_3791.txt",
+    "doc_20869.txt",
+    "doc_8208.txt"
+  ]
+}

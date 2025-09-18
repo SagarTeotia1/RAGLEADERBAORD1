@@ -1,0 +1,10 @@
+{
+  "query": "What was the price of the sale of Fuhu’s assets?",
+  "response": [
+    "doc_3674.txt",
+    "doc_3673.txt",
+    "doc_5020.txt",
+    "doc_5014.txt",
+    "doc_23589.txt"
+  ]
+}

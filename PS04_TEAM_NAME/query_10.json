@@ -1,0 +1,10 @@
+{
+  "query": "In what year was 111 Huntington Avenue completed?",
+  "response": [
+    "doc_4.txt",
+    "doc_10093.txt",
+    "doc_10090.txt",
+    "doc_22433.txt",
+    "doc_10088.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is Jack Frost’s role in relation to cold weather?",
+  "response": [
+    "doc_699.txt",
+    "doc_700.txt",
+    "doc_702.txt",
+    "doc_703.txt",
+    "doc_698.txt"
+  ]
+}

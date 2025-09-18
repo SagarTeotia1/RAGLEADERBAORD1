@@ -1,0 +1,10 @@
+{
+  "query": "Which region of the world contains most of its people, according to the Britannica article?",
+  "response": [
+    "doc_540.txt",
+    "doc_543.txt",
+    "doc_23421.txt",
+    "doc_8841.txt",
+    "doc_2582.txt"
+  ]
+}

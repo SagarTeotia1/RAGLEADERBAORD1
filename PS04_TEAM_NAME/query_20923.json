@@ -1,0 +1,10 @@
+{
+  "query": "Which island is the largest province in the Philippines in terms of total area of jurisdiction?",
+  "response": [
+    "doc_12063.txt",
+    "doc_12061.txt",
+    "doc_12062.txt",
+    "doc_12057.txt",
+    "doc_12059.txt"
+  ]
+}

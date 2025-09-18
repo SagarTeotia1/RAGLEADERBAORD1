@@ -1,0 +1,10 @@
+{
+  "query": "What song is mentioned as being “one of the best known” from *Into the Woods*?",
+  "response": [
+    "doc_22310.txt",
+    "doc_22307.txt",
+    "doc_22322.txt",
+    "doc_22309.txt",
+    "doc_22311.txt"
+  ]
+}

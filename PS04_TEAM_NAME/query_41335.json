@@ -1,0 +1,10 @@
+{
+  "query": "What was the common spelling of the Broncho coins chosen by the UCO coach?",
+  "response": [
+    "doc_24219.txt",
+    "doc_24240.txt",
+    "doc_5924.txt",
+    "doc_5912.txt",
+    "doc_24207.txt"
+  ]
+}

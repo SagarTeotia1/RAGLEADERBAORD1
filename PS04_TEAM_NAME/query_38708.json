@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the saloon that Amanda Blake owned during her time on *Gunsmoke*?",
+  "response": [
+    "doc_22677.txt",
+    "doc_22679.txt",
+    "doc_22682.txt",
+    "doc_22678.txt",
+    "doc_22684.txt"
+  ]
+}

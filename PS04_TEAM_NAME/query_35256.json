@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Dickens write *Oliver Twist*?",
+  "response": [
+    "doc_20538.txt",
+    "doc_20546.txt",
+    "doc_20550.txt",
+    "doc_20544.txt",
+    "doc_20542.txt"
+  ]
+}

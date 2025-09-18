@@ -1,0 +1,10 @@
+{
+  "query": "What regulation is the Council considering to ensure it aligns with CAP objectives?",
+  "response": [
+    "doc_4864.txt",
+    "doc_17363.txt",
+    "doc_12316.txt",
+    "doc_8947.txt",
+    "doc_7995.txt"
+  ]
+}

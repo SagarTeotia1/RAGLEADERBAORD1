@@ -1,0 +1,10 @@
+{
+  "query": "What evidence of cannibalism has been found on Easter Island?",
+  "response": [
+    "doc_2241.txt",
+    "doc_2244.txt",
+    "doc_2245.txt",
+    "doc_2249.txt",
+    "doc_2238.txt"
+  ]
+}

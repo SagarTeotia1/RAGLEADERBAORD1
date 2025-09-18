@@ -1,0 +1,10 @@
+{
+  "query": "For what role did Henry Fonda receive a Golden Globe and an Emmy Award in 1981?",
+  "response": [
+    "doc_20929.txt",
+    "doc_19256.txt",
+    "doc_20927.txt",
+    "doc_20925.txt",
+    "doc_20926.txt"
+  ]
+}

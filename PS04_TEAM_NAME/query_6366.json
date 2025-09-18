@@ -1,0 +1,10 @@
+{
+  "query": "What type of art was Benvenuto Cellini known for creating?",
+  "response": [
+    "doc_3691.txt",
+    "doc_3688.txt",
+    "doc_3687.txt",
+    "doc_3685.txt",
+    "doc_3692.txt"
+  ]
+}

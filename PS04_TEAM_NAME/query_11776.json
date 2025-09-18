@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many days did Chase spend in New Orleans after the event described?",
+  "response": [
+    "doc_6856.txt",
+    "doc_6844.txt",
+    "doc_6843.txt",
+    "doc_6841.txt",
+    "doc_6859.txt"
+  ]
+}

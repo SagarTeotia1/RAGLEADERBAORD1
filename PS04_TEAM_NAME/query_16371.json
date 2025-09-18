@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Cornelius paint “Dancing Girls (Blacks)”?",
+  "response": [
+    "doc_9492.txt",
+    "doc_21508.txt",
+    "doc_21507.txt",
+    "doc_9068.txt",
+    "doc_21502.txt"
+  ]
+}

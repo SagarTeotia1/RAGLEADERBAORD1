@@ -1,0 +1,10 @@
+{
+  "query": "Which actress was reportedly considered for the role of Lolita in Stanley Kubrick’s film?",
+  "response": [
+    "doc_13628.txt",
+    "doc_20928.txt",
+    "doc_20927.txt",
+    "doc_22749.txt",
+    "doc_18829.txt"
+  ]
+}

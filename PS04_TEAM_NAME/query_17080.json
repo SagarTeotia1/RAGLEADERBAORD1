@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Matthew Bourne’s “Swan Lake” first staged?",
+  "response": [
+    "doc_20850.txt",
+    "doc_9888.txt",
+    "doc_9889.txt",
+    "doc_18766.txt",
+    "doc_19810.txt"
+  ]
+}

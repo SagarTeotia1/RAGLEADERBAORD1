@@ -1,0 +1,10 @@
+{
+  "query": "Which schools are mentioned as being “besting the likes of Dana Hall, Exeter, Brooks…”?",
+  "response": [
+    "doc_7802.txt",
+    "doc_6613.txt",
+    "doc_5313.txt",
+    "doc_6612.txt",
+    "doc_7801.txt"
+  ]
+}

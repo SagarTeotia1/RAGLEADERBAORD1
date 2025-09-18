@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Appomattox Manor built?",
+  "response": [
+    "doc_20725.txt",
+    "doc_20726.txt",
+    "doc_20716.txt",
+    "doc_7934.txt",
+    "doc_20715.txt"
+  ]
+}

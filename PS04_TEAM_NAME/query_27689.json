@@ -1,0 +1,10 @@
+{
+  "query": "Who gave Mel Gibson his first big acting break?",
+  "response": [
+    "doc_16102.txt",
+    "doc_22108.txt",
+    "doc_16103.txt",
+    "doc_22112.txt",
+    "doc_22121.txt"
+  ]
+}

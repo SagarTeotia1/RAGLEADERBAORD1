@@ -1,0 +1,10 @@
+{
+  "query": "What happened to the passenger ship that rested on the floor of the Atlantic Ocean since 1912?",
+  "response": [
+    "doc_21097.txt",
+    "doc_21107.txt",
+    "doc_21100.txt",
+    "doc_21098.txt",
+    "doc_21102.txt"
+  ]
+}

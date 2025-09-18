@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, which celebrities are often associated with the Aquarius sign?",
+  "response": [
+    "doc_4083.txt",
+    "doc_4084.txt",
+    "doc_4085.txt",
+    "doc_4092.txt",
+    "doc_4101.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Pope Francis claim to have experienced a vision while visiting Rome?",
+  "response": [
+    "doc_16248.txt",
+    "doc_16245.txt",
+    "doc_16233.txt",
+    "doc_16243.txt",
+    "doc_9310.txt"
+  ]
+}

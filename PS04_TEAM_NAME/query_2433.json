@@ -1,0 +1,10 @@
+{
+  "query": "What action did GCHQ take regarding Amnesty International, according to one news report?",
+  "response": [
+    "doc_1439.txt",
+    "doc_1431.txt",
+    "doc_1438.txt",
+    "doc_1437.txt",
+    "doc_1436.txt"
+  ]
+}

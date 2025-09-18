@@ -1,0 +1,10 @@
+{
+  "query": "Who created the Cabbage Patch dolls?",
+  "response": [
+    "doc_11554.txt",
+    "doc_11561.txt",
+    "doc_11547.txt",
+    "doc_11551.txt",
+    "doc_11559.txt"
+  ]
+}

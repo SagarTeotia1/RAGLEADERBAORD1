@@ -1,0 +1,10 @@
+{
+  "query": "What video game is DreamWorks adapting?",
+  "response": [
+    "doc_11773.txt",
+    "doc_17075.txt",
+    "doc_2850.txt",
+    "doc_2926.txt",
+    "doc_2849.txt"
+  ]
+}

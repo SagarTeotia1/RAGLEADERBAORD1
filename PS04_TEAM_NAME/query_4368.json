@@ -1,0 +1,10 @@
+{
+  "query": "What is the color of St. Basil’s Cathedral domes?",
+  "response": [
+    "doc_2537.txt",
+    "doc_2535.txt",
+    "doc_2534.txt",
+    "doc_2533.txt",
+    "doc_2539.txt"
+  ]
+}

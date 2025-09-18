@@ -1,0 +1,10 @@
+{
+  "query": "Who was the German engineer known for his research into the development of the rotary engine?",
+  "response": [
+    "doc_11182.txt",
+    "doc_11186.txt",
+    "doc_11181.txt",
+    "doc_11183.txt",
+    "doc_11193.txt"
+  ]
+}

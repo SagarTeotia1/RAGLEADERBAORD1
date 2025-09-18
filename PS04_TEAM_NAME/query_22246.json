@@ -1,0 +1,10 @@
+{
+  "query": "Over what time period did the Pinellas Plant operate?",
+  "response": [
+    "doc_17157.txt",
+    "doc_7301.txt",
+    "doc_7316.txt",
+    "doc_11380.txt",
+    "doc_21861.txt"
+  ]
+}

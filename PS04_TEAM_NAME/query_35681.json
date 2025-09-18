@@ -1,0 +1,10 @@
+{
+  "query": "What agreements or documents, besides the Interim Agreement and SAA, can trigger the adoption of measures as described in Article 5?",
+  "response": [
+    "doc_20780.txt",
+    "doc_20775.txt",
+    "doc_20776.txt",
+    "doc_20793.txt",
+    "doc_20811.txt"
+  ]
+}

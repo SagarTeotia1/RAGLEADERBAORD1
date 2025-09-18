@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the performing arts center in Buffalo, New York, that is a national historic site?",
+  "response": [
+    "doc_11304.txt",
+    "doc_11306.txt",
+    "doc_11303.txt",
+    "doc_11307.txt",
+    "doc_22433.txt"
+  ]
+}

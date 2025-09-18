@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what is Habermas’ key concept valuable for?",
+  "response": [
+    "doc_5942.txt",
+    "doc_5941.txt",
+    "doc_15527.txt",
+    "doc_15528.txt",
+    "doc_20306.txt"
+  ]
+}

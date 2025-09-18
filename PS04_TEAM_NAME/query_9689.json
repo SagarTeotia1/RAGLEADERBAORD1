@@ -1,0 +1,10 @@
+{
+  "query": "Who co-created “Hill Street Blues” and “NYPD Blue”?",
+  "response": [
+    "doc_5605.txt",
+    "doc_5598.txt",
+    "doc_5596.txt",
+    "doc_5603.txt",
+    "doc_5606.txt"
+  ]
+}

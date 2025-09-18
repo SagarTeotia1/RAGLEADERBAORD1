@@ -1,0 +1,10 @@
+{
+  "query": "In what year was a statue found on a Greek island?",
+  "response": [
+    "doc_9930.txt",
+    "doc_9929.txt",
+    "doc_9933.txt",
+    "doc_3874.txt",
+    "doc_9928.txt"
+  ]
+}

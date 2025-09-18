@@ -1,0 +1,10 @@
+{
+  "query": "What was the YMCA associated with in the context of a music group from the 1970s?",
+  "response": [
+    "doc_15422.txt",
+    "doc_15423.txt",
+    "doc_15420.txt",
+    "doc_15425.txt",
+    "doc_15421.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What musical instruments and styles were blended in Texas?",
+  "response": [
+    "doc_5860.txt",
+    "doc_5862.txt",
+    "doc_23305.txt",
+    "doc_23303.txt",
+    "doc_21962.txt"
+  ]
+}

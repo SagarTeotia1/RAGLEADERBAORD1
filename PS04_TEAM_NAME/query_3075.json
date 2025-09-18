@@ -1,0 +1,10 @@
+{
+  "query": "Who replaced José Mourinho as manager of Chelsea Football Club in 2007?",
+  "response": [
+    "doc_1882.txt",
+    "doc_1884.txt",
+    "doc_1883.txt",
+    "doc_10378.txt",
+    "doc_15128.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the seating capacity of the Superdome in New Orleans?",
+  "response": [
+    "doc_11270.txt",
+    "doc_11256.txt",
+    "doc_11265.txt",
+    "doc_11260.txt",
+    "doc_11262.txt"
+  ]
+}

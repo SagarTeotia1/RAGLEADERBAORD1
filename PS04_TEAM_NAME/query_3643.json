@@ -1,0 +1,10 @@
+{
+  "query": "Who was Mr. Kurtz, and what was his position within the Belgian trading company?",
+  "response": [
+    "doc_2138.txt",
+    "doc_2129.txt",
+    "doc_2126.txt",
+    "doc_2128.txt",
+    "doc_2130.txt"
+  ]
+}

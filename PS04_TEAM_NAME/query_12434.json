@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how many fans attended the 1926 fight between Dempsey and Tunney?",
+  "response": [
+    "doc_7221.txt",
+    "doc_7222.txt",
+    "doc_7228.txt",
+    "doc_7231.txt",
+    "doc_7227.txt"
+  ]
+}

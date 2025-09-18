@@ -1,0 +1,10 @@
+{
+  "query": "What role did Alexander Hamilton play in a particular administration, as described in the text?",
+  "response": [
+    "doc_53.txt",
+    "doc_44.txt",
+    "doc_40.txt",
+    "doc_41.txt",
+    "doc_50.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of vehicles did Altman initially employ before experimenting with electric trucks?",
+  "response": [
+    "doc_17154.txt",
+    "doc_17153.txt",
+    "doc_17157.txt",
+    "doc_23486.txt",
+    "doc_17151.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the news article about a New Balance Celtic jersey?",
+  "response": [
+    "doc_9073.txt",
+    "doc_5574.txt",
+    "doc_17305.txt",
+    "doc_16018.txt",
+    "doc_5577.txt"
+  ]
+}

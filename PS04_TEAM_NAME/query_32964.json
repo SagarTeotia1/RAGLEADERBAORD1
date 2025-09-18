@@ -1,0 +1,10 @@
+{
+  "query": "According to the ScholarWorks article, what event is Phillip R. Shriver's book \"The Years of Youth\" about?",
+  "response": [
+    "doc_20261.txt",
+    "doc_22419.txt",
+    "doc_19951.txt",
+    "doc_12785.txt",
+    "doc_21974.txt"
+  ]
+}

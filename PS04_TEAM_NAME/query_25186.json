@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how long does it take to travel by boat from Amsterdam to Paris?",
+  "response": [
+    "doc_14619.txt",
+    "doc_14618.txt",
+    "doc_14616.txt",
+    "doc_14620.txt",
+    "doc_14617.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which organization, Seaview, supports vulnerable people in Hastings and St Leonards?",
+  "response": [
+    "doc_9735.txt",
+    "doc_17044.txt",
+    "doc_11013.txt",
+    "doc_9254.txt",
+    "doc_23104.txt"
+  ]
+}

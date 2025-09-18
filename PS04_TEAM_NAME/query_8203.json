@@ -1,0 +1,10 @@
+{
+  "query": "What is the passage’s stance on the United Nations Conference on climate change?",
+  "response": [
+    "doc_15879.txt",
+    "doc_15939.txt",
+    "doc_2757.txt",
+    "doc_16282.txt",
+    "doc_8465.txt"
+  ]
+}

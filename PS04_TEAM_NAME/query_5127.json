@@ -1,0 +1,10 @@
+{
+  "query": "For how many years have “the biggest names in bowling” been arriving in Houston?",
+  "response": [
+    "doc_8075.txt",
+    "doc_15973.txt",
+    "doc_23056.txt",
+    "doc_11264.txt",
+    "doc_8073.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What were the goals of the forum discussing the reform of EU chemicals legislation known as REACH?",
+  "response": [
+    "doc_310.txt",
+    "doc_311.txt",
+    "doc_315.txt",
+    "doc_312.txt",
+    "doc_313.txt"
+  ]
+}

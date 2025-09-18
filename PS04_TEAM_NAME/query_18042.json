@@ -1,0 +1,10 @@
+{
+  "query": "What is the Southern gravy made from according to the passage?",
+  "response": [
+    "doc_10427.txt",
+    "doc_10430.txt",
+    "doc_10426.txt",
+    "doc_10434.txt",
+    "doc_10435.txt"
+  ]
+}

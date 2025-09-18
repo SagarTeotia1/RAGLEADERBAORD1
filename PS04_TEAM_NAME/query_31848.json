@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many minutes did the LMU player play during the game?",
+  "response": [
+    "doc_20081.txt",
+    "doc_18568.txt",
+    "doc_6715.txt",
+    "doc_18566.txt",
+    "doc_6713.txt"
+  ]
+}

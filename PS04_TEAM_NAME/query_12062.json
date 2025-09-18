@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was the initial intention regarding the military that Barack Obama sought to achieve?",
+  "response": [
+    "doc_7062.txt",
+    "doc_23351.txt",
+    "doc_23352.txt",
+    "doc_11846.txt",
+    "doc_13491.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is the United States' ranking in wheat production globally?",
+  "response": [
+    "doc_9290.txt",
+    "doc_9291.txt",
+    "doc_9279.txt",
+    "doc_9286.txt",
+    "doc_9282.txt"
+  ]
+}

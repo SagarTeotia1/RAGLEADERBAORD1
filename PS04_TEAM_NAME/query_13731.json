@@ -1,0 +1,10 @@
+{
+  "query": "What products does Bean sell besides tofu and bean sprouts?",
+  "response": [
+    "doc_7999.txt",
+    "doc_16767.txt",
+    "doc_7998.txt",
+    "doc_7996.txt",
+    "doc_8001.txt"
+  ]
+}

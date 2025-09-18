@@ -1,0 +1,10 @@
+{
+  "query": "Who is primarily responsible for ensuring the application of national laws related to consumer rights, including those implementing EU directives?",
+  "response": [
+    "doc_3007.txt",
+    "doc_3009.txt",
+    "doc_3018.txt",
+    "doc_3008.txt",
+    "doc_16600.txt"
+  ]
+}

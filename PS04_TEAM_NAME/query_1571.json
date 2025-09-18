@@ -1,0 +1,10 @@
+{
+  "query": "In 1948, what amount of supplies was airlifted into West Berlin?",
+  "response": [
+    "doc_872.txt",
+    "doc_886.txt",
+    "doc_881.txt",
+    "doc_876.txt",
+    "doc_883.txt"
+  ]
+}

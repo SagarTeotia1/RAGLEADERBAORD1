@@ -1,0 +1,10 @@
+{
+  "query": "What was Nebraska’s record in the 1996 Fiesta Bowl?",
+  "response": [
+    "doc_24250.txt",
+    "doc_24234.txt",
+    "doc_24243.txt",
+    "doc_24242.txt",
+    "doc_24239.txt"
+  ]
+}

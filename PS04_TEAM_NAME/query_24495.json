@@ -1,0 +1,10 @@
+{
+  "query": "What events prompted a need for a European energy policy, as highlighted in the passage?",
+  "response": [
+    "doc_24175.txt",
+    "doc_6655.txt",
+    "doc_24174.txt",
+    "doc_14448.txt",
+    "doc_19176.txt"
+  ]
+}

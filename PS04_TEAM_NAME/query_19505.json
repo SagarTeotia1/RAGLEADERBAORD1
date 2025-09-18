@@ -1,0 +1,10 @@
+{
+  "query": "In the NY Daily News article, what did Justin Tuck say about Eli Manning’s performance after the win in New England?",
+  "response": [
+    "doc_11283.txt",
+    "doc_11279.txt",
+    "doc_13639.txt",
+    "doc_13641.txt",
+    "doc_6194.txt"
+  ]
+}

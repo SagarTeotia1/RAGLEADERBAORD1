@@ -1,0 +1,10 @@
+{
+  "query": "What did a Russian speaker likely say to indicate a woman was occupied or busy?",
+  "response": [
+    "doc_1733.txt",
+    "doc_20879.txt",
+    "doc_20447.txt",
+    "doc_1083.txt",
+    "doc_1732.txt"
+  ]
+}

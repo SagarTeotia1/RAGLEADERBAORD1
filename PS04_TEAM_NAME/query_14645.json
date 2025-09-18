@@ -1,0 +1,10 @@
+{
+  "query": "When was the “Reel Music” album released in the United States?",
+  "response": [
+    "doc_15242.txt",
+    "doc_20561.txt",
+    "doc_5568.txt",
+    "doc_6391.txt",
+    "doc_8468.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to some sources, what was the year one of the Byzantine calendar?",
+  "response": [
+    "doc_18626.txt",
+    "doc_18614.txt",
+    "doc_18616.txt",
+    "doc_513.txt",
+    "doc_16354.txt"
+  ]
+}

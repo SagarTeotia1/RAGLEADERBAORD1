@@ -1,0 +1,10 @@
+{
+  "query": "Which band did Robert Pollard lead after the dissolution of Guided by Voices’ “classic” lineup?",
+  "response": [
+    "doc_7719.txt",
+    "doc_7718.txt",
+    "doc_24149.txt",
+    "doc_24150.txt",
+    "doc_24151.txt"
+  ]
+}

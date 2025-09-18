@@ -1,0 +1,10 @@
+{
+  "query": "What is mentioned as a characteristic of William Shakespeare, according to one of the provided links?",
+  "response": [
+    "doc_19425.txt",
+    "doc_9988.txt",
+    "doc_19427.txt",
+    "doc_2893.txt",
+    "doc_16731.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did *Southland* premiere on NBC?",
+  "response": [
+    "doc_5593.txt",
+    "doc_5596.txt",
+    "doc_5598.txt",
+    "doc_5605.txt",
+    "doc_8982.txt"
+  ]
+}

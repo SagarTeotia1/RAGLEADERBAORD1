@@ -1,0 +1,10 @@
+{
+  "query": "How did Team USA win their game against the other team?",
+  "response": [
+    "doc_11351.txt",
+    "doc_11353.txt",
+    "doc_11342.txt",
+    "doc_11339.txt",
+    "doc_11358.txt"
+  ]
+}

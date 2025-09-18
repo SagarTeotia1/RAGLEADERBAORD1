@@ -1,0 +1,10 @@
+{
+  "query": "What did Grandmother do to her face?",
+  "response": [
+    "doc_1077.txt",
+    "doc_17173.txt",
+    "doc_17180.txt",
+    "doc_17181.txt",
+    "doc_17172.txt"
+  ]
+}

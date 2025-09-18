@@ -1,0 +1,10 @@
+{
+  "query": "Who was selected as Millard Fillmore’s Vice President?",
+  "response": [
+    "doc_2776.txt",
+    "doc_2779.txt",
+    "doc_2775.txt",
+    "doc_2774.txt",
+    "doc_2777.txt"
+  ]
+}

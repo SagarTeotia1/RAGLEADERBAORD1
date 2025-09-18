@@ -1,0 +1,10 @@
+{
+  "query": "Which actor won an Academy Award for his role as Javier Rodriguez in the film “Traffic”?",
+  "response": [
+    "doc_21158.txt",
+    "doc_20160.txt",
+    "doc_16188.txt",
+    "doc_4914.txt",
+    "doc_16186.txt"
+  ]
+}

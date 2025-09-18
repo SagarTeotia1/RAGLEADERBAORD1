@@ -1,0 +1,10 @@
+{
+  "query": "In 1965, what was the limited range of Teri Pall’s cordless phone invention?",
+  "response": [
+    "doc_2013.txt",
+    "doc_2014.txt",
+    "doc_2022.txt",
+    "doc_2015.txt",
+    "doc_8706.txt"
+  ]
+}

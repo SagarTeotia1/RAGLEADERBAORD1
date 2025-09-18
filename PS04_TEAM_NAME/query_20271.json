@@ -1,0 +1,10 @@
+{
+  "query": "What was the middle name of U.S. President Warren G. Harding, as mentioned in the text?",
+  "response": [
+    "doc_11685.txt",
+    "doc_11835.txt",
+    "doc_11834.txt",
+    "doc_2640.txt",
+    "doc_11684.txt"
+  ]
+}

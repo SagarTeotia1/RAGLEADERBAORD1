@@ -1,0 +1,10 @@
+{
+  "query": "What type of artifacts are mentioned as being found in the Kelsey Museum of Archaeology?",
+  "response": [
+    "doc_18680.txt",
+    "doc_22823.txt",
+    "doc_18679.txt",
+    "doc_15354.txt",
+    "doc_9931.txt"
+  ]
+}

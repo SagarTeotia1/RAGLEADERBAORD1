@@ -1,0 +1,10 @@
+{
+  "query": "Who is Richard Henry Dana associated with, according to the passage?",
+  "response": [
+    "doc_7803.txt",
+    "doc_7800.txt",
+    "doc_7802.txt",
+    "doc_7805.txt",
+    "doc_7799.txt"
+  ]
+}

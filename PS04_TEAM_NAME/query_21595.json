@@ -1,0 +1,10 @@
+{
+  "query": "What was the first statement made about Patrick Roy’s readiness to coach?",
+  "response": [
+    "doc_2006.txt",
+    "doc_1998.txt",
+    "doc_2001.txt",
+    "doc_1992.txt",
+    "doc_2000.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a key element of Russian political humor?",
+  "response": [
+    "doc_3310.txt",
+    "doc_2536.txt",
+    "doc_18359.txt",
+    "doc_3309.txt",
+    "doc_3306.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was observed about the fuzzy object detected in Coma Berenices?",
+  "response": [
+    "doc_16077.txt",
+    "doc_16073.txt",
+    "doc_16090.txt",
+    "doc_16084.txt",
+    "doc_16087.txt"
+  ]
+}

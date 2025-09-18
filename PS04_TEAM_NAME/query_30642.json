@@ -1,0 +1,10 @@
+{
+  "query": "Besides Fisherman’s Wharf, what other nearby locations are the Nob Hill Hotel close to?",
+  "response": [
+    "doc_17818.txt",
+    "doc_17813.txt",
+    "doc_17805.txt",
+    "doc_17806.txt",
+    "doc_17816.txt"
+  ]
+}

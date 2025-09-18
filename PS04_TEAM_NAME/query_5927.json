@@ -1,0 +1,10 @@
+{
+  "query": "Besides Fleetwood Mac, with which other band did Stevie Nicks begin her career?",
+  "response": [
+    "doc_3476.txt",
+    "doc_3470.txt",
+    "doc_3477.txt",
+    "doc_3475.txt",
+    "doc_3479.txt"
+  ]
+}

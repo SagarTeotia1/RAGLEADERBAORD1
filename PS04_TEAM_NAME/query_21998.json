@@ -1,0 +1,10 @@
+{
+  "query": "According to Ms. Vassiliou, what specific changes are the Commission currently working on regarding animal transport regulations?",
+  "response": [
+    "doc_12683.txt",
+    "doc_1619.txt",
+    "doc_20004.txt",
+    "doc_19241.txt",
+    "doc_721.txt"
+  ]
+}

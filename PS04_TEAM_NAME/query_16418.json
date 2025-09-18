@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what Latin phrase relates to the concept of a jury’s decision?",
+  "response": [
+    "doc_9544.txt",
+    "doc_9542.txt",
+    "doc_9538.txt",
+    "doc_9545.txt",
+    "doc_9543.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the proposed goal of a new UN Convention against the use of mercenaries, as outlined in the text?",
+  "response": [
+    "doc_1603.txt",
+    "doc_23108.txt",
+    "doc_8112.txt",
+    "doc_19185.txt",
+    "doc_14403.txt"
+  ]
+}

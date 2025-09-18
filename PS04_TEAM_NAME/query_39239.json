@@ -1,0 +1,10 @@
+{
+  "query": "What was Sarah doing when the narrator saw her name tag?",
+  "response": [
+    "doc_1732.txt",
+    "doc_1077.txt",
+    "doc_18149.txt",
+    "doc_5509.txt",
+    "doc_12950.txt"
+  ]
+}

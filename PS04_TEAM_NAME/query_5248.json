@@ -1,0 +1,10 @@
+{
+  "query": "Which critics listed \"Universal Soldier: Regeneration\" as one of the top ten films of 2007?",
+  "response": [
+    "doc_3060.txt",
+    "doc_17068.txt",
+    "doc_3059.txt",
+    "doc_22117.txt",
+    "doc_23570.txt"
+  ]
+}

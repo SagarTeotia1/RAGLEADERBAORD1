@@ -1,0 +1,10 @@
+{
+  "query": "In what county in Ireland did Brosnan spend his childhood?",
+  "response": [
+    "doc_23808.txt",
+    "doc_23799.txt",
+    "doc_23810.txt",
+    "doc_23802.txt",
+    "doc_23809.txt"
+  ]
+}

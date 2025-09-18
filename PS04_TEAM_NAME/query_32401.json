@@ -1,0 +1,10 @@
+{
+  "query": "How many Medal of Honor recipients does the 503rd Infantry Regiment claim?",
+  "response": [
+    "doc_18899.txt",
+    "doc_14752.txt",
+    "doc_18900.txt",
+    "doc_2683.txt",
+    "doc_14750.txt"
+  ]
+}

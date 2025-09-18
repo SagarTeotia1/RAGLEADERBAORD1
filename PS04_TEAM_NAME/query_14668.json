@@ -1,0 +1,10 @@
+{
+  "query": "Which actors star in the 1997 film *Titanic*, and what is one notable item Rose DeWitt Bukater wears?",
+  "response": [
+    "doc_8481.txt",
+    "doc_8482.txt",
+    "doc_8477.txt",
+    "doc_8487.txt",
+    "doc_8473.txt"
+  ]
+}

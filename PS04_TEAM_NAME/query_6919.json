@@ -1,0 +1,10 @@
+{
+  "query": "How many bankruptcy proceedings have been initiated in respect of small enterprises in the Czech Republic since 2007?",
+  "response": [
+    "doc_3966.txt",
+    "doc_14322.txt",
+    "doc_14323.txt",
+    "doc_1620.txt",
+    "doc_11710.txt"
+  ]
+}

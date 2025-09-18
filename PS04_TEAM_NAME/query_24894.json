@@ -1,0 +1,10 @@
+{
+  "query": "What types of events are mentioned in the Stonehill College document (e.g., athletic banquets, theater events)?",
+  "response": [
+    "doc_14483.txt",
+    "doc_14486.txt",
+    "doc_14492.txt",
+    "doc_12174.txt",
+    "doc_14484.txt"
+  ]
+}

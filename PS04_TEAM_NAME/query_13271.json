@@ -1,0 +1,10 @@
+{
+  "query": "Which specific products are covered by the tariff quota agreement between the EU and New Zealand?",
+  "response": [
+    "doc_7774.txt",
+    "doc_7775.txt",
+    "doc_7773.txt",
+    "doc_8716.txt",
+    "doc_7865.txt"
+  ]
+}

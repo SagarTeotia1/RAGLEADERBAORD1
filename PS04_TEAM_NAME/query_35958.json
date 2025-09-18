@@ -1,0 +1,10 @@
+{
+  "query": "In what region of Belgium is the Hageland located?",
+  "response": [
+    "doc_14622.txt",
+    "doc_21380.txt",
+    "doc_14623.txt",
+    "doc_9624.txt",
+    "doc_14616.txt"
+  ]
+}

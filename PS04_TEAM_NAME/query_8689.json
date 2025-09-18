@@ -1,0 +1,10 @@
+{
+  "query": "What are the common names for the Federal National Mortgage Association and Federal Home Loan Mortgage Corporation?",
+  "response": [
+    "doc_5010.txt",
+    "doc_5016.txt",
+    "doc_5009.txt",
+    "doc_5020.txt",
+    "doc_5008.txt"
+  ]
+}

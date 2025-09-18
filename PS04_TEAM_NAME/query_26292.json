@@ -1,0 +1,10 @@
+{
+  "query": "According to the European Parliament, what are the four key issues crucial for the UN’s endorsement of the tribunal?",
+  "response": [
+    "doc_3092.txt",
+    "doc_14902.txt",
+    "doc_4663.txt",
+    "doc_15133.txt",
+    "doc_11113.txt"
+  ]
+}

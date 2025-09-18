@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the Mexican beer referenced in the text, and what does it mean in Spanish?",
+  "response": [
+    "doc_10211.txt",
+    "doc_10215.txt",
+    "doc_10219.txt",
+    "doc_10209.txt",
+    "doc_10214.txt"
+  ]
+}

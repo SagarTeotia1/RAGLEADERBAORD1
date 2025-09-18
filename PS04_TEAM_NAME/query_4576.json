@@ -1,0 +1,10 @@
+{
+  "query": "What was Alexander Graham Bell’s mother’s name?",
+  "response": [
+    "doc_2649.txt",
+    "doc_15405.txt",
+    "doc_15410.txt",
+    "doc_762.txt",
+    "doc_15404.txt"
+  ]
+}

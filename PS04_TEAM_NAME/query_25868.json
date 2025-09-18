@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Turkey hold its first openly contested elections, and what event marked the beginning of modern Turkey?",
+  "response": [
+    "doc_15051.txt",
+    "doc_15041.txt",
+    "doc_15043.txt",
+    "doc_15044.txt",
+    "doc_15045.txt"
+  ]
+}

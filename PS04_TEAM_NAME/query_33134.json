@@ -1,0 +1,10 @@
+{
+  "query": "Which television shows have Julianne Hough appeared in, according to the text?",
+  "response": [
+    "doc_19282.txt",
+    "doc_1624.txt",
+    "doc_17216.txt",
+    "doc_23434.txt",
+    "doc_6072.txt"
+  ]
+}

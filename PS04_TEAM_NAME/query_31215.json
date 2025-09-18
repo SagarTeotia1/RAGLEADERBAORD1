@@ -1,0 +1,10 @@
+{
+  "query": "What is Daedalus known for, and who was his son?",
+  "response": [
+    "doc_18207.txt",
+    "doc_18195.txt",
+    "doc_18204.txt",
+    "doc_18200.txt",
+    "doc_18209.txt"
+  ]
+}

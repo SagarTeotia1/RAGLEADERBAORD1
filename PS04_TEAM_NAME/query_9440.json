@@ -1,0 +1,10 @@
+{
+  "query": "What European Parliament and Council regulation is being amended in the proposal referenced as “COM(2003) 566”?",
+  "response": [
+    "doc_14226.txt",
+    "doc_9874.txt",
+    "doc_24096.txt",
+    "doc_20791.txt",
+    "doc_14624.txt"
+  ]
+}

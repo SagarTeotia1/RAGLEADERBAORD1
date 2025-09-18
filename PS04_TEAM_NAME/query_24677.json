@@ -1,0 +1,10 @@
+{
+  "query": "Which film won the Golden Bear at the 1957 Cannes Film Festival?",
+  "response": [
+    "doc_7680.txt",
+    "doc_4924.txt",
+    "doc_7687.txt",
+    "doc_16171.txt",
+    "doc_20927.txt"
+  ]
+}

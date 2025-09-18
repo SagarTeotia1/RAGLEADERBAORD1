@@ -1,0 +1,10 @@
+{
+  "query": "Does the passage mention any specific locations, such as Moscow?",
+  "response": [
+    "doc_7302.txt",
+    "doc_20861.txt",
+    "doc_2538.txt",
+    "doc_2545.txt",
+    "doc_2536.txt"
+  ]
+}

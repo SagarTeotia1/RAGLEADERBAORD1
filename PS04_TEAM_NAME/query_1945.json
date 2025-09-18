@@ -1,0 +1,10 @@
+{
+  "query": "What legal consequence did a man face in Arizona for owning a wolf?",
+  "response": [
+    "doc_1173.txt",
+    "doc_19333.txt",
+    "doc_19334.txt",
+    "doc_23388.txt",
+    "doc_19332.txt"
+  ]
+}

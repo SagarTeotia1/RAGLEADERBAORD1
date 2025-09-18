@@ -1,0 +1,10 @@
+{
+  "query": "What gift did Will buy the speaker for her 10th birthday?",
+  "response": [
+    "doc_4640.txt",
+    "doc_4631.txt",
+    "doc_20593.txt",
+    "doc_3345.txt",
+    "doc_3352.txt"
+  ]
+}

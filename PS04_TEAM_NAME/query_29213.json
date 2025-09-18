@@ -1,0 +1,10 @@
+{
+  "query": "Which dog breed became World Champion at the World Dog Show in 2005?",
+  "response": [
+    "doc_17019.txt",
+    "doc_17018.txt",
+    "doc_17015.txt",
+    "doc_22055.txt",
+    "doc_17013.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which tribe did Saul belong to?",
+  "response": [
+    "doc_1246.txt",
+    "doc_1241.txt",
+    "doc_1243.txt",
+    "doc_1242.txt",
+    "doc_1247.txt"
+  ]
+}

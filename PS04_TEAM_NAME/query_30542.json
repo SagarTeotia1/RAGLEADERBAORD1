@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of one of Daniel Defoe’s novels referenced in the passage?",
+  "response": [
+    "doc_17762.txt",
+    "doc_17764.txt",
+    "doc_17757.txt",
+    "doc_17756.txt",
+    "doc_17763.txt"
+  ]
+}

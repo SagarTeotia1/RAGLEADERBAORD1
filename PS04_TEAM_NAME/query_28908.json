@@ -1,0 +1,10 @@
+{
+  "query": "What event led to the grounding of a Boeing 777 aircraft?",
+  "response": [
+    "doc_16839.txt",
+    "doc_16847.txt",
+    "doc_16842.txt",
+    "doc_16852.txt",
+    "doc_16844.txt"
+  ]
+}

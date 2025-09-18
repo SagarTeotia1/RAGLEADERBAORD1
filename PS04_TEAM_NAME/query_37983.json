@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of the guyed towers, according to the Coast Guard manual?",
+  "response": [
+    "doc_22270.txt",
+    "doc_22275.txt",
+    "doc_22264.txt",
+    "doc_22266.txt",
+    "doc_22274.txt"
+  ]
+}

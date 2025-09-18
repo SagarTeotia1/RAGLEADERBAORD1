@@ -1,0 +1,10 @@
+{
+  "query": "Which actor was nominated for Best Actor in 2007 for *Lost in Translation*?",
+  "response": [
+    "doc_20160.txt",
+    "doc_10901.txt",
+    "doc_2548.txt",
+    "doc_18372.txt",
+    "doc_14342.txt"
+  ]
+}

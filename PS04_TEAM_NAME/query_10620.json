@@ -1,0 +1,10 @@
+{
+  "query": "Who published “The Interpretation of Dreams”?",
+  "response": [
+    "doc_6147.txt",
+    "doc_6142.txt",
+    "doc_6141.txt",
+    "doc_6145.txt",
+    "doc_6146.txt"
+  ]
+}

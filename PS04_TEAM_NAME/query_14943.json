@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Commission currently exploring to accelerate pandemic influenza vaccine development?",
+  "response": [
+    "doc_16280.txt",
+    "doc_8674.txt",
+    "doc_23024.txt",
+    "doc_23025.txt",
+    "doc_9080.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What document accompanied the Communication from the Commission regarding economic reforms and competitiveness?",
+  "response": [
+    "doc_21035.txt",
+    "doc_15184.txt",
+    "doc_9269.txt",
+    "doc_9986.txt",
+    "doc_15185.txt"
+  ]
+}

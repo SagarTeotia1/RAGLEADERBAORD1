@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate time period when corn was introduced to the present-day U.S.?",
+  "response": [
+    "doc_14451.txt",
+    "doc_23984.txt",
+    "doc_23980.txt",
+    "doc_23985.txt",
+    "doc_23988.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Walter Matthau’s final film role?",
+  "response": [
+    "doc_18100.txt",
+    "doc_18098.txt",
+    "doc_18099.txt",
+    "doc_18097.txt",
+    "doc_18103.txt"
+  ]
+}

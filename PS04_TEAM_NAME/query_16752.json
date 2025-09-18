@@ -1,0 +1,10 @@
+{
+  "query": "Who directed the original 1976 French film, “Pardon Mon Affaire,” which “The Woman in Red” is based on?",
+  "response": [
+    "doc_9708.txt",
+    "doc_9707.txt",
+    "doc_9706.txt",
+    "doc_9711.txt",
+    "doc_9705.txt"
+  ]
+}

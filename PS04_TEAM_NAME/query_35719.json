@@ -1,0 +1,10 @@
+{
+  "query": "According to Recital 24, what actions can the Commission undertake regarding Annex I?",
+  "response": [
+    "doc_21624.txt",
+    "doc_20834.txt",
+    "doc_20796.txt",
+    "doc_20832.txt",
+    "doc_20830.txt"
+  ]
+}

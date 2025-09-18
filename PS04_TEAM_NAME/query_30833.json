@@ -1,0 +1,10 @@
+{
+  "query": "What event led to Dzhokhar Dudayev’s death in April 1996?",
+  "response": [
+    "doc_17966.txt",
+    "doc_17969.txt",
+    "doc_17967.txt",
+    "doc_17972.txt",
+    "doc_17971.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was the original *Mad Max* film released?",
+  "response": [
+    "doc_16102.txt",
+    "doc_16095.txt",
+    "doc_16096.txt",
+    "doc_16093.txt",
+    "doc_16101.txt"
+  ]
+}

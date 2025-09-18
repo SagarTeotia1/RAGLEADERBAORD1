@@ -1,0 +1,10 @@
+{
+  "query": "What is the setting of the film *Sling Blade*, as described in the Wikipedia entry?",
+  "response": [
+    "doc_23163.txt",
+    "doc_8999.txt",
+    "doc_20375.txt",
+    "doc_23160.txt",
+    "doc_9002.txt"
+  ]
+}

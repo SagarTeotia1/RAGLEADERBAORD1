@@ -1,0 +1,10 @@
+{
+  "query": "Which R&B song had eight consecutive weeks at number one in 1994?",
+  "response": [
+    "doc_7542.txt",
+    "doc_7541.txt",
+    "doc_7540.txt",
+    "doc_7536.txt",
+    "doc_7543.txt"
+  ]
+}

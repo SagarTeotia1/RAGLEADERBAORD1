@@ -1,0 +1,10 @@
+{
+  "query": "What was the premise of the film *Green Card*?",
+  "response": [
+    "doc_18826.txt",
+    "doc_5204.txt",
+    "doc_22842.txt",
+    "doc_18827.txt",
+    "doc_18824.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Through which strait does the Persian Gulf connect to the open ocean?",
+  "response": [
+    "doc_22938.txt",
+    "doc_22940.txt",
+    "doc_22941.txt",
+    "doc_22945.txt",
+    "doc_22937.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which baseball team had Felix Hernandez signed a seven-year contract with?",
+  "response": [
+    "doc_23058.txt",
+    "doc_22501.txt",
+    "doc_22500.txt",
+    "doc_2363.txt",
+    "doc_23057.txt"
+  ]
+}

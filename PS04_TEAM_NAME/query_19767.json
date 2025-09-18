@@ -1,0 +1,10 @@
+{
+  "query": "Who wrote the song \"Up On The Roof,\" and with whom did Carole King collaborate on that song?",
+  "response": [
+    "doc_11428.txt",
+    "doc_11430.txt",
+    "doc_11418.txt",
+    "doc_11431.txt",
+    "doc_11417.txt"
+  ]
+}

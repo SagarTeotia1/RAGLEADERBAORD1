@@ -1,0 +1,10 @@
+{
+  "query": "Which NHL team did Marc-André Fleury play for when he won three Stanley Cup championships?",
+  "response": [
+    "doc_2615.txt",
+    "doc_21625.txt",
+    "doc_2001.txt",
+    "doc_2006.txt",
+    "doc_1993.txt"
+  ]
+}

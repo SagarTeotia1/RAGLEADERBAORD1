@@ -1,0 +1,10 @@
+{
+  "query": "Who sent the individual to Tashkent?",
+  "response": [
+    "doc_19737.txt",
+    "doc_19739.txt",
+    "doc_19735.txt",
+    "doc_17969.txt",
+    "doc_19740.txt"
+  ]
+}

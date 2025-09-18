@@ -1,0 +1,10 @@
+{
+  "query": "What is the Council’s position regarding the situation in Cyprus?",
+  "response": [
+    "doc_3796.txt",
+    "doc_4752.txt",
+    "doc_4751.txt",
+    "doc_7786.txt",
+    "doc_5453.txt"
+  ]
+}

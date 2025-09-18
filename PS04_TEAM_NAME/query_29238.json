@@ -1,0 +1,10 @@
+{
+  "query": "What role does Althea (Love) play in the film *The People vs. Larry Flynt*?",
+  "response": [
+    "doc_17031.txt",
+    "doc_17028.txt",
+    "doc_17027.txt",
+    "doc_17030.txt",
+    "doc_17024.txt"
+  ]
+}

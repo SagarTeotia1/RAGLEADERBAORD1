@@ -1,0 +1,10 @@
+{
+  "query": "Which film earned the actress a Citra Award for Best Actress?",
+  "response": [
+    "doc_23512.txt",
+    "doc_23508.txt",
+    "doc_23513.txt",
+    "doc_20925.txt",
+    "doc_23507.txt"
+  ]
+}

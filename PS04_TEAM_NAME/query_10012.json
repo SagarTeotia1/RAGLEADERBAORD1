@@ -1,0 +1,10 @@
+{
+  "query": "Where do the speaker’s Portuguese-speaking family members live?",
+  "response": [
+    "doc_17652.txt",
+    "doc_17653.txt",
+    "doc_17640.txt",
+    "doc_17644.txt",
+    "doc_17039.txt"
+  ]
+}

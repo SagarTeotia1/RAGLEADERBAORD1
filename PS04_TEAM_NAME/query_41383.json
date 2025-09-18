@@ -1,0 +1,10 @@
+{
+  "query": "What is the total number of teams across the four divisions of NCAA College Football, as mentioned in one of the articles?",
+  "response": [
+    "doc_15564.txt",
+    "doc_20078.txt",
+    "doc_24240.txt",
+    "doc_14818.txt",
+    "doc_20074.txt"
+  ]
+}

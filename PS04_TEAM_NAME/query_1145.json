@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the first line of Jane Eyre?",
+  "response": [
+    "doc_644.txt",
+    "doc_645.txt",
+    "doc_642.txt",
+    "doc_632.txt",
+    "doc_635.txt"
+  ]
+}

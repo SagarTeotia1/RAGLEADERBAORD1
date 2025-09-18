@@ -1,0 +1,10 @@
+{
+  "query": "What significant event occurred in the 13th century that led to the Kyrgyz migrating south?",
+  "response": [
+    "doc_19729.txt",
+    "doc_19727.txt",
+    "doc_19726.txt",
+    "doc_19732.txt",
+    "doc_19738.txt"
+  ]
+}

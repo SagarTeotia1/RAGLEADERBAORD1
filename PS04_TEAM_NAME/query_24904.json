@@ -1,0 +1,10 @@
+{
+  "query": "Are there any words that appear to be derived from Latin or French, as indicated in the text?",
+  "response": [
+    "doc_11721.txt",
+    "doc_2888.txt",
+    "doc_23169.txt",
+    "doc_11043.txt",
+    "doc_21325.txt"
+  ]
+}

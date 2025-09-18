@@ -1,0 +1,10 @@
+{
+  "query": "On what island was Sappho born and raised?",
+  "response": [
+    "doc_20478.txt",
+    "doc_20483.txt",
+    "doc_20471.txt",
+    "doc_20469.txt",
+    "doc_20476.txt"
+  ]
+}

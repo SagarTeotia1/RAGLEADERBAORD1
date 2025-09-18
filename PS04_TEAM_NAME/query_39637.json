@@ -1,0 +1,10 @@
+{
+  "query": "What action is the European Police College facing regarding potential misuse of funds, according to the passage?",
+  "response": [
+    "doc_23214.txt",
+    "doc_23213.txt",
+    "doc_16217.txt",
+    "doc_16654.txt",
+    "doc_17557.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is considered “true” in Python?",
+  "response": [
+    "doc_21664.txt",
+    "doc_21665.txt",
+    "doc_21680.txt",
+    "doc_21679.txt",
+    "doc_21672.txt"
+  ]
+}

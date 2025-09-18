@@ -1,0 +1,10 @@
+{
+  "query": "Besides Mt. Elbert, what is another mountain mentioned in the text?",
+  "response": [
+    "doc_18535.txt",
+    "doc_18536.txt",
+    "doc_18551.txt",
+    "doc_18538.txt",
+    "doc_18543.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate number of individuals employed by Asscher and Cohen at one point?",
+  "response": [
+    "doc_8985.txt",
+    "doc_23484.txt",
+    "doc_10528.txt",
+    "doc_275.txt",
+    "doc_21496.txt"
+  ]
+}

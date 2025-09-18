@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred in London on November 29th, prompting people to take to the streets?",
+  "response": [
+    "doc_18249.txt",
+    "doc_3111.txt",
+    "doc_18260.txt",
+    "doc_211.txt",
+    "doc_18255.txt"
+  ]
+}

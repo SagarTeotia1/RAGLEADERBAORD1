@@ -1,0 +1,10 @@
+{
+  "query": "According to Kett (1994) and Bode (1956), who established the first lyceum?",
+  "response": [
+    "doc_503.txt",
+    "doc_506.txt",
+    "doc_507.txt",
+    "doc_515.txt",
+    "doc_7142.txt"
+  ]
+}

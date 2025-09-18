@@ -1,0 +1,10 @@
+{
+  "query": "What architectural style is referenced in relation to buildings along the Hudson River?",
+  "response": [
+    "doc_18341.txt",
+    "doc_18345.txt",
+    "doc_18339.txt",
+    "doc_12981.txt",
+    "doc_18344.txt"
+  ]
+}

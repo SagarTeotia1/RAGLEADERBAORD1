@@ -1,0 +1,10 @@
+{
+  "query": "When was King Richard I crowned?",
+  "response": [
+    "doc_462.txt",
+    "doc_461.txt",
+    "doc_460.txt",
+    "doc_464.txt",
+    "doc_458.txt"
+  ]
+}

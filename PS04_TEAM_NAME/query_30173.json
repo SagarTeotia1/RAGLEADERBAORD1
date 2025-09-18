@@ -1,0 +1,10 @@
+{
+  "query": "Which specific programmes experienced reductions in the PDB, and what were the corresponding amounts?",
+  "response": [
+    "doc_17552.txt",
+    "doc_17562.txt",
+    "doc_17550.txt",
+    "doc_17549.txt",
+    "doc_17624.txt"
+  ]
+}

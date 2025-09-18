@@ -1,0 +1,10 @@
+{
+  "query": "How much aid did Israel receive from the United States in 2013?",
+  "response": [
+    "doc_5896.txt",
+    "doc_3594.txt",
+    "doc_23085.txt",
+    "doc_23086.txt",
+    "doc_3814.txt"
+  ]
+}

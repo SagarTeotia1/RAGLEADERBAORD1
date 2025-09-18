@@ -1,0 +1,10 @@
+{
+  "query": "What types of foods are associated with increased risk of obesity, as indicated in the “The Obesity Epidemic” link?",
+  "response": [
+    "doc_7030.txt",
+    "doc_7033.txt",
+    "doc_929.txt",
+    "doc_8528.txt",
+    "doc_1800.txt"
+  ]
+}

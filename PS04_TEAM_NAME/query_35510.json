@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is described as the biblical God’s moral character?",
+  "response": [
+    "doc_7918.txt",
+    "doc_9566.txt",
+    "doc_21768.txt",
+    "doc_7915.txt",
+    "doc_7916.txt"
+  ]
+}

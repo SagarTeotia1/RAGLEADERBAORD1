@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the economic event announced by the U.S. on a particular day?",
+  "response": [
+    "doc_22953.txt",
+    "doc_22952.txt",
+    "doc_5914.txt",
+    "doc_21726.txt",
+    "doc_5925.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific phrase, added by Congress in 1988, is mentioned in relation to jury instructions and potential corruption?",
+  "response": [
+    "doc_10004.txt",
+    "doc_9993.txt",
+    "doc_10008.txt",
+    "doc_9994.txt",
+    "doc_10000.txt"
+  ]
+}

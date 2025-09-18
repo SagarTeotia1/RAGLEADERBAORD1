@@ -1,0 +1,10 @@
+{
+  "query": "In 1930, what specific protest did Mahatma Gandhi lead, involving a march to the sea?",
+  "response": [
+    "doc_1410.txt",
+    "doc_1414.txt",
+    "doc_1402.txt",
+    "doc_1418.txt",
+    "doc_1403.txt"
+  ]
+}

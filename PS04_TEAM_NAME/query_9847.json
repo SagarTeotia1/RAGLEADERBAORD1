@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is King Dasaratha’s role in the story?",
+  "response": [
+    "doc_5711.txt",
+    "doc_5713.txt",
+    "doc_5716.txt",
+    "doc_2519.txt",
+    "doc_5710.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Can you list some words that begin with the letters “Co”?",
+  "response": [
+    "doc_21319.txt",
+    "doc_16086.txt",
+    "doc_21318.txt",
+    "doc_16368.txt",
+    "doc_21321.txt"
+  ]
+}

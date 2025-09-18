@@ -1,0 +1,10 @@
+{
+  "query": "According to Article 14b, what power is granted to the Commission?",
+  "response": [
+    "doc_20760.txt",
+    "doc_20809.txt",
+    "doc_23623.txt",
+    "doc_23655.txt",
+    "doc_20761.txt"
+  ]
+}

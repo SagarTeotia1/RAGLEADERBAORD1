@@ -1,0 +1,10 @@
+{
+  "query": "Which regions, beyond Europe, have Al Qaeda branches located in?",
+  "response": [
+    "doc_7833.txt",
+    "doc_22691.txt",
+    "doc_22694.txt",
+    "doc_6728.txt",
+    "doc_3271.txt"
+  ]
+}

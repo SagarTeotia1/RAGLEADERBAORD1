@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the criminal known as “The Claw” in the movie *Dick Tracys Dilemma*?",
+  "response": [
+    "doc_4876.txt",
+    "doc_4877.txt",
+    "doc_4871.txt",
+    "doc_4878.txt",
+    "doc_18482.txt"
+  ]
+}

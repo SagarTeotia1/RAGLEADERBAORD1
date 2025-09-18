@@ -1,0 +1,10 @@
+{
+  "query": "What kind of films are shown in cinemas in Marseille?",
+  "response": [
+    "doc_3227.txt",
+    "doc_3225.txt",
+    "doc_3224.txt",
+    "doc_3226.txt",
+    "doc_5462.txt"
+  ]
+}

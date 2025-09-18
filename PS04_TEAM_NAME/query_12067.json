@@ -1,0 +1,10 @@
+{
+  "query": "What was McClellan’s statement regarding the captured orders?",
+  "response": [
+    "doc_18394.txt",
+    "doc_22452.txt",
+    "doc_7058.txt",
+    "doc_22449.txt",
+    "doc_22451.txt"
+  ]
+}

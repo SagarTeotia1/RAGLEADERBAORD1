@@ -1,0 +1,10 @@
+{
+  "query": "What is the price range for tickets to the “Bye Bye Birdie” event?",
+  "response": [
+    "doc_23841.txt",
+    "doc_23840.txt",
+    "doc_23837.txt",
+    "doc_9828.txt",
+    "doc_23834.txt"
+  ]
+}

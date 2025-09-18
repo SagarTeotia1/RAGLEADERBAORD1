@@ -1,0 +1,10 @@
+{
+  "query": "During which event did the trailer for the 21st Century Fox miniseries air?",
+  "response": [
+    "doc_2121.txt",
+    "doc_1982.txt",
+    "doc_19605.txt",
+    "doc_19059.txt",
+    "doc_21370.txt"
+  ]
+}

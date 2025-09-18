@@ -1,0 +1,10 @@
+{
+  "query": "When did R.E.M. form, and in what city?",
+  "response": [
+    "doc_8696.txt",
+    "doc_20314.txt",
+    "doc_8695.txt",
+    "doc_11128.txt",
+    "doc_11132.txt"
+  ]
+}

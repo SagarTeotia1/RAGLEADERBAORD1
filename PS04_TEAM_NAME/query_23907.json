@@ -1,0 +1,10 @@
+{
+  "query": "Where did Gavroche live according to “Les Misérables”?",
+  "response": [
+    "doc_5459.txt",
+    "doc_5460.txt",
+    "doc_5465.txt",
+    "doc_5462.txt",
+    "doc_10145.txt"
+  ]
+}

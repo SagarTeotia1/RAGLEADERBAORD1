@@ -1,0 +1,10 @@
+{
+  "query": "What type of fabric was mentioned in connection with an Oscar de la Renta gown?",
+  "response": [
+    "doc_8833.txt",
+    "doc_8832.txt",
+    "doc_8821.txt",
+    "doc_8830.txt",
+    "doc_8834.txt"
+  ]
+}

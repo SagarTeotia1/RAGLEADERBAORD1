@@ -1,0 +1,10 @@
+{
+  "query": "Who is the author specifically mentioning alongside Stephen King and Miranda Hart?",
+  "response": [
+    "doc_3716.txt",
+    "doc_3719.txt",
+    "doc_3715.txt",
+    "doc_3925.txt",
+    "doc_3927.txt"
+  ]
+}

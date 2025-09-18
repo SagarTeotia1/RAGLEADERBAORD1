@@ -1,0 +1,10 @@
+{
+  "query": "What battle involved the Union Army of the Potomac and Lieutenant General James Hill?",
+  "response": [
+    "doc_197.txt",
+    "doc_196.txt",
+    "doc_198.txt",
+    "doc_194.txt",
+    "doc_193.txt"
+  ]
+}

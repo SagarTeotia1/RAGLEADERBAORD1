@@ -1,0 +1,10 @@
+{
+  "query": "What historical events or processes are described in the document related to Quebec City and Montral?",
+  "response": [
+    "doc_10051.txt",
+    "doc_10052.txt",
+    "doc_5988.txt",
+    "doc_10050.txt",
+    "doc_8373.txt"
+  ]
+}

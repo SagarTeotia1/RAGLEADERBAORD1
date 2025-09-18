@@ -1,0 +1,10 @@
+{
+  "query": "When was Politician Sir Thomas Moyle born and died?",
+  "response": [
+    "doc_22260.txt",
+    "doc_22257.txt",
+    "doc_16009.txt",
+    "doc_22250.txt",
+    "doc_16003.txt"
+  ]
+}

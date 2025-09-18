@@ -1,0 +1,10 @@
+{
+  "query": "What is the recommendation of the Customs Cooperation Council regarding tax-free shops on land frontiers?",
+  "response": [
+    "doc_10247.txt",
+    "doc_15035.txt",
+    "doc_15037.txt",
+    "doc_15034.txt",
+    "doc_15030.txt"
+  ]
+}

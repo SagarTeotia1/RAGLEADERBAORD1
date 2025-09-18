@@ -1,0 +1,10 @@
+{
+  "query": "What type of recreational area does Valley of the Rogue State Park offer?",
+  "response": [
+    "doc_893.txt",
+    "doc_892.txt",
+    "doc_890.txt",
+    "doc_895.txt",
+    "doc_894.txt"
+  ]
+}

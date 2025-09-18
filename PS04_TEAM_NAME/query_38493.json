@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of the satire mentioned in relation to the Man Booker Prize?",
+  "response": [
+    "doc_22570.txt",
+    "doc_22574.txt",
+    "doc_22573.txt",
+    "doc_22575.txt",
+    "doc_22571.txt"
+  ]
+}

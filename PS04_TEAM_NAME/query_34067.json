@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary reason cited for the need to create a European system, as described in the introductory section?",
+  "response": [
+    "doc_5473.txt",
+    "doc_22514.txt",
+    "doc_5475.txt",
+    "doc_19829.txt",
+    "doc_9742.txt"
+  ]
+}

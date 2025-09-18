@@ -1,0 +1,10 @@
+{
+  "query": "What was Price’s activity in Missouri during 1864-65?",
+  "response": [
+    "doc_20733.txt",
+    "doc_22455.txt",
+    "doc_22454.txt",
+    "doc_22460.txt",
+    "doc_3849.txt"
+  ]
+}

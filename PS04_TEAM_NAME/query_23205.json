@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of revenue do major American ballet companies generate from “The Nutcracker”?",
+  "response": [
+    "doc_6020.txt",
+    "doc_20850.txt",
+    "doc_6022.txt",
+    "doc_6019.txt",
+    "doc_13437.txt"
+  ]
+}

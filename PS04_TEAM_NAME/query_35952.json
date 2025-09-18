@@ -1,0 +1,10 @@
+{
+  "query": "What was the main event of Starrcade (1994)?",
+  "response": [
+    "doc_13630.txt",
+    "doc_10539.txt",
+    "doc_7225.txt",
+    "doc_5215.txt",
+    "doc_22419.txt"
+  ]
+}

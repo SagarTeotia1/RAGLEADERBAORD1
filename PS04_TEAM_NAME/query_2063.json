@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what qualities did Samuel describe a “mighty man of power” as possessing?",
+  "response": [
+    "doc_1245.txt",
+    "doc_1251.txt",
+    "doc_1235.txt",
+    "doc_1253.txt",
+    "doc_1247.txt"
+  ]
+}

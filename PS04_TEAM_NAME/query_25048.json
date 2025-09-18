@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, when did Beethoven first consider adding a choral ending to a symphony?",
+  "response": [
+    "doc_14554.txt",
+    "doc_14552.txt",
+    "doc_19617.txt",
+    "doc_14563.txt",
+    "doc_14555.txt"
+  ]
+}

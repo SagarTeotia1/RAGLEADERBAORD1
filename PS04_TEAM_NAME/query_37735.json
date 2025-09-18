@@ -1,0 +1,10 @@
+{
+  "query": "Besides Christopher Reeve, who else starred in *The Bostonians* (1984)?",
+  "response": [
+    "doc_22116.txt",
+    "doc_22120.txt",
+    "doc_22111.txt",
+    "doc_22119.txt",
+    "doc_22106.txt"
+  ]
+}

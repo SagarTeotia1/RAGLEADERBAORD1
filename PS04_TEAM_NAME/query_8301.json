@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what did Geronimo say to Anderson regarding a Hollywood treasure hunt?",
+  "response": [
+    "doc_4793.txt",
+    "doc_18952.txt",
+    "doc_22833.txt",
+    "doc_22838.txt",
+    "doc_9000.txt"
+  ]
+}

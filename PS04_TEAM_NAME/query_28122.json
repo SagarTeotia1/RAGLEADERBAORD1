@@ -1,0 +1,10 @@
+{
+  "query": "What is Geraldo Rivera’s opinion of the NRA’s interpretation of the Second Amendment?",
+  "response": [
+    "doc_16331.txt",
+    "doc_16330.txt",
+    "doc_16335.txt",
+    "doc_16337.txt",
+    "doc_16329.txt"
+  ]
+}

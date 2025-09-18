@@ -1,0 +1,10 @@
+{
+  "query": "In 1990, what was Brian Mulroney attempting to achieve through his call to the First Minister’s conference?",
+  "response": [
+    "doc_11473.txt",
+    "doc_11479.txt",
+    "doc_11478.txt",
+    "doc_11470.txt",
+    "doc_11468.txt"
+  ]
+}

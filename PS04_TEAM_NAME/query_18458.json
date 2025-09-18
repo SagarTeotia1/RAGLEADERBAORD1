@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was the original text of the Pledge of Allegiance before the addition of “Under God”?",
+  "response": [
+    "doc_23876.txt",
+    "doc_23873.txt",
+    "doc_19854.txt",
+    "doc_10702.txt",
+    "doc_23874.txt"
+  ]
+}

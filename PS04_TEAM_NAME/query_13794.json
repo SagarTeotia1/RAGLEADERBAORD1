@@ -1,0 +1,10 @@
+{
+  "query": "Which delegation members are traveling to South Korea and Israel?",
+  "response": [
+    "doc_8029.txt",
+    "doc_8032.txt",
+    "doc_8031.txt",
+    "doc_8028.txt",
+    "doc_22332.txt"
+  ]
+}

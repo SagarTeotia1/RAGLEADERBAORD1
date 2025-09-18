@@ -1,0 +1,10 @@
+{
+  "query": "What was the date of the parliamentary debate and vote regarding Afghanistan?",
+  "response": [
+    "doc_3082.txt",
+    "doc_3081.txt",
+    "doc_21155.txt",
+    "doc_3080.txt",
+    "doc_3085.txt"
+  ]
+}

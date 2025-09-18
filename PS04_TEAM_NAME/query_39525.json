@@ -1,0 +1,10 @@
+{
+  "query": "In what year was North Caldwell named the 11th best suburb in the United States?",
+  "response": [
+    "doc_23148.txt",
+    "doc_13058.txt",
+    "doc_13052.txt",
+    "doc_8036.txt",
+    "doc_13055.txt"
+  ]
+}

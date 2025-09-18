@@ -1,0 +1,10 @@
+{
+  "query": "What is being compared to a high-power microwave (HPM) weapon?",
+  "response": [
+    "doc_2017.txt",
+    "doc_16039.txt",
+    "doc_2016.txt",
+    "doc_3412.txt",
+    "doc_13901.txt"
+  ]
+}

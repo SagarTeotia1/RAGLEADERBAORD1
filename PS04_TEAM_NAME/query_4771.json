@@ -1,0 +1,10 @@
+{
+  "query": "What political parties were active during the 1856 presidential election, and who was the last Whig president?",
+  "response": [
+    "doc_2764.txt",
+    "doc_2761.txt",
+    "doc_2776.txt",
+    "doc_2777.txt",
+    "doc_2762.txt"
+  ]
+}

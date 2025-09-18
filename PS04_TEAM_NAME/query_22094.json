@@ -1,0 +1,10 @@
+{
+  "query": "When was the film “The Perfect Storm” released?",
+  "response": [
+    "doc_2412.txt",
+    "doc_2411.txt",
+    "doc_12761.txt",
+    "doc_12760.txt",
+    "doc_2413.txt"
+  ]
+}

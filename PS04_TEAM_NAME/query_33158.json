@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what is Jonah Hill doing instead of giving autographs?",
+  "response": [
+    "doc_484.txt",
+    "doc_20443.txt",
+    "doc_2806.txt",
+    "doc_7622.txt",
+    "doc_19282.txt"
+  ]
+}

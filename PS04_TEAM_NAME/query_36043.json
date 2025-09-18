@@ -1,0 +1,10 @@
+{
+  "query": "What is Middlesbrough Borough Council’s administrative region?",
+  "response": [
+    "doc_21027.txt",
+    "doc_21028.txt",
+    "doc_21029.txt",
+    "doc_1003.txt",
+    "doc_8440.txt"
+  ]
+}

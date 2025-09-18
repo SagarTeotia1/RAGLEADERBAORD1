@@ -1,0 +1,10 @@
+{
+  "query": "Who directed and co-wrote the film adaptation of *A Chorus Line*, and what other notable film did he work on?",
+  "response": [
+    "doc_9819.txt",
+    "doc_9820.txt",
+    "doc_9821.txt",
+    "doc_9827.txt",
+    "doc_9824.txt"
+  ]
+}

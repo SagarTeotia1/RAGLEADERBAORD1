@@ -1,0 +1,10 @@
+{
+  "query": "When was Tony Hatch born?",
+  "response": [
+    "doc_9470.txt",
+    "doc_9469.txt",
+    "doc_5215.txt",
+    "doc_5202.txt",
+    "doc_5214.txt"
+  ]
+}

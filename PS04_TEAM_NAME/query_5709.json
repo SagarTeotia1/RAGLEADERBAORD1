@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of translating official documents in all official languages of the EU?",
+  "response": [
+    "doc_3316.txt",
+    "doc_3315.txt",
+    "doc_9204.txt",
+    "doc_2201.txt",
+    "doc_13376.txt"
+  ]
+}

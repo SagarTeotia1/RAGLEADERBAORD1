@@ -1,0 +1,10 @@
+{
+  "query": "What action is being recommended by the Ministers of Foreign Affairs of France and the United Kingdom regarding MONUC?",
+  "response": [
+    "doc_8118.txt",
+    "doc_8113.txt",
+    "doc_8117.txt",
+    "doc_12631.txt",
+    "doc_8112.txt"
+  ]
+}

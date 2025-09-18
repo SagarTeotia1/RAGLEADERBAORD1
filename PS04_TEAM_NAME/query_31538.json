@@ -1,0 +1,10 @@
+{
+  "query": "How many of the composer’s theological books were related to Luther or the reformer?",
+  "response": [
+    "doc_18408.txt",
+    "doc_18406.txt",
+    "doc_18405.txt",
+    "doc_18413.txt",
+    "doc_18404.txt"
+  ]
+}

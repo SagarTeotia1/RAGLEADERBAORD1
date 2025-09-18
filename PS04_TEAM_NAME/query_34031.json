@@ -1,0 +1,10 @@
+{
+  "query": "Who was Duke Andrei Vladimirovich?",
+  "response": [
+    "doc_19810.txt",
+    "doc_17970.txt",
+    "doc_19811.txt",
+    "doc_2533.txt",
+    "doc_17969.txt"
+  ]
+}

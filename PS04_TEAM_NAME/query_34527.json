@@ -1,0 +1,10 @@
+{
+  "query": "In 1993, which college football team played against Notre Dame in an All-Star Game?",
+  "response": [
+    "doc_20063.txt",
+    "doc_20064.txt",
+    "doc_20067.txt",
+    "doc_20068.txt",
+    "doc_20073.txt"
+  ]
+}

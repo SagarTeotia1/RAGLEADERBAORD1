@@ -1,0 +1,10 @@
+{
+  "query": "When did Mattel buy Fuhu’s assets?",
+  "response": [
+    "doc_3674.txt",
+    "doc_3673.txt",
+    "doc_3681.txt",
+    "doc_3676.txt",
+    "doc_3682.txt"
+  ]
+}

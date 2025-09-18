@@ -1,0 +1,10 @@
+{
+  "query": "According to Wikipedia, what is the historical reason Hollywood became known as Tinseltown?",
+  "response": [
+    "doc_4457.txt",
+    "doc_4454.txt",
+    "doc_22836.txt",
+    "doc_22835.txt",
+    "doc_16984.txt"
+  ]
+}

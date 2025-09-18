@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did the man speak of regarding the Earth?",
+  "response": [
+    "doc_20641.txt",
+    "doc_12290.txt",
+    "doc_21765.txt",
+    "doc_21846.txt",
+    "doc_7531.txt"
+  ]
+}

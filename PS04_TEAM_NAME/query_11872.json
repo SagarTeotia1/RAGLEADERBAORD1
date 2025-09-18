@@ -1,0 +1,10 @@
+{
+  "query": "What action did the House of Commons recently approve?",
+  "response": [
+    "doc_10308.txt",
+    "doc_9668.txt",
+    "doc_6907.txt",
+    "doc_5611.txt",
+    "doc_18908.txt"
+  ]
+}

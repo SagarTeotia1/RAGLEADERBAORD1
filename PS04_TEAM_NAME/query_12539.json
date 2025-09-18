@@ -1,0 +1,10 @@
+{
+  "query": "What was the origin of the name of the city on the Neva River, as suggested by one of the texts?",
+  "response": [
+    "doc_22398.txt",
+    "doc_5420.txt",
+    "doc_22399.txt",
+    "doc_5413.txt",
+    "doc_7302.txt"
+  ]
+}

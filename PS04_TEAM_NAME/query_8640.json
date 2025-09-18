@@ -1,0 +1,10 @@
+{
+  "query": "What was one of the disappointments James Cameron experienced with *The Abyss*?",
+  "response": [
+    "doc_4990.txt",
+    "doc_4985.txt",
+    "doc_4991.txt",
+    "doc_4992.txt",
+    "doc_4989.txt"
+  ]
+}

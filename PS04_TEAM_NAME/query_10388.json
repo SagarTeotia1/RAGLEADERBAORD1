@@ -1,0 +1,10 @@
+{
+  "query": "What is the current primary use of the Triboro Hospital for Tuberculosis building?",
+  "response": [
+    "doc_22434.txt",
+    "doc_22433.txt",
+    "doc_22429.txt",
+    "doc_22425.txt",
+    "doc_22426.txt"
+  ]
+}

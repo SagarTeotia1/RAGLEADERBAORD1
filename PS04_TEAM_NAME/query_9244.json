@@ -1,0 +1,10 @@
+{
+  "query": "What was the reason for renaming the stage play based on Agatha Christie’s story?",
+  "response": [
+    "doc_21087.txt",
+    "doc_1967.txt",
+    "doc_248.txt",
+    "doc_3308.txt",
+    "doc_245.txt"
+  ]
+}

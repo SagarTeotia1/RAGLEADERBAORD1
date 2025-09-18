@@ -1,0 +1,10 @@
+{
+  "query": "According to one link, what vitamins are found in a Caesar salad?",
+  "response": [
+    "doc_9718.txt",
+    "doc_9724.txt",
+    "doc_9728.txt",
+    "doc_9722.txt",
+    "doc_9720.txt"
+  ]
+}

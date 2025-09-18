@@ -1,0 +1,10 @@
+{
+  "query": "Which Boston hotel is located in the heart of Boston’s fashionable Back Bay?",
+  "response": [
+    "doc_1605.txt",
+    "doc_1610.txt",
+    "doc_1611.txt",
+    "doc_1606.txt",
+    "doc_1607.txt"
+  ]
+}

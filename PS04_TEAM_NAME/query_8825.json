@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what restriction was placed on inhabitants of Eldorado?",
+  "response": [
+    "doc_5102.txt",
+    "doc_5106.txt",
+    "doc_5099.txt",
+    "doc_5101.txt",
+    "doc_5100.txt"
+  ]
+}

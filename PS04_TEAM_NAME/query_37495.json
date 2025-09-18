@@ -1,0 +1,10 @@
+{
+  "query": "What did the European Parliament describe the Holodomor famine of 1932-1933 as?",
+  "response": [
+    "doc_17868.txt",
+    "doc_21971.txt",
+    "doc_13722.txt",
+    "doc_3599.txt",
+    "doc_1627.txt"
+  ]
+}

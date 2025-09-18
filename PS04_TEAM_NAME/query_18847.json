@@ -1,0 +1,10 @@
+{
+  "query": "In what year was \"Acoustic Dance Party\" released?",
+  "response": [
+    "doc_10937.txt",
+    "doc_1421.txt",
+    "doc_1425.txt",
+    "doc_19993.txt",
+    "doc_18214.txt"
+  ]
+}

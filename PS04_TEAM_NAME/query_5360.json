@@ -1,0 +1,10 @@
+{
+  "query": "Who is the \"Survivor\" host mentioned in the passage?",
+  "response": [
+    "doc_3122.txt",
+    "doc_3103.txt",
+    "doc_22419.txt",
+    "doc_469.txt",
+    "doc_18239.txt"
+  ]
+}

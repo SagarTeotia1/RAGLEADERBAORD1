@@ -1,0 +1,10 @@
+{
+  "query": "Which woman traveled to Bethlehem with Naomi?",
+  "response": [
+    "doc_9133.txt",
+    "doc_9130.txt",
+    "doc_9127.txt",
+    "doc_9125.txt",
+    "doc_9129.txt"
+  ]
+}

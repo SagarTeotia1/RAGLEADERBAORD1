@@ -1,0 +1,10 @@
+{
+  "query": "Which film released in 1944 featured Ann Carter in the role of Amy Reed?",
+  "response": [
+    "doc_13940.txt",
+    "doc_8519.txt",
+    "doc_23562.txt",
+    "doc_4587.txt",
+    "doc_21395.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What action did the European Parliament conclude its first reading on regarding driving time regulations?",
+  "response": [
+    "doc_5619.txt",
+    "doc_19662.txt",
+    "doc_5617.txt",
+    "doc_10911.txt",
+    "doc_19839.txt"
+  ]
+}

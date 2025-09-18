@@ -1,0 +1,10 @@
+{
+  "query": "For which band did John Barbata play during the 1970s?",
+  "response": [
+    "doc_720.txt",
+    "doc_11128.txt",
+    "doc_20899.txt",
+    "doc_2398.txt",
+    "doc_11139.txt"
+  ]
+}

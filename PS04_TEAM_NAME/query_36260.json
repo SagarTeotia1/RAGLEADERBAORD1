@@ -1,0 +1,10 @@
+{
+  "query": "What is Mick Jagger planning for the Rolling Stones' 50th anniversary?",
+  "response": [
+    "doc_21136.txt",
+    "doc_21135.txt",
+    "doc_19188.txt",
+    "doc_16531.txt",
+    "doc_2390.txt"
+  ]
+}

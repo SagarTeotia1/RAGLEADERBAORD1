@@ -1,0 +1,10 @@
+{
+  "query": "Which artists performed at the Mann venue, according to the passage?",
+  "response": [
+    "doc_12399.txt",
+    "doc_9889.txt",
+    "doc_3264.txt",
+    "doc_9888.txt",
+    "doc_2797.txt"
+  ]
+}

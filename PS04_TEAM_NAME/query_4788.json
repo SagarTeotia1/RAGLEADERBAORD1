@@ -1,0 +1,10 @@
+{
+  "query": "Who ran for president in 2012 on the Republican ticket?",
+  "response": [
+    "doc_2777.txt",
+    "doc_16812.txt",
+    "doc_5968.txt",
+    "doc_5982.txt",
+    "doc_2561.txt"
+  ]
+}

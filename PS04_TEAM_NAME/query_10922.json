@@ -1,0 +1,10 @@
+{
+  "query": "According to the Catechism of the Catholic Church, what is Jesus’ gesture a manifestation of?",
+  "response": [
+    "doc_6321.txt",
+    "doc_6325.txt",
+    "doc_6318.txt",
+    "doc_6322.txt",
+    "doc_6327.txt"
+  ]
+}

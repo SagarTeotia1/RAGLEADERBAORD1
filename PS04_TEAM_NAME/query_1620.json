@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the building where Warhol's Factory was located?",
+  "response": [
+    "doc_22000.txt",
+    "doc_21992.txt",
+    "doc_21999.txt",
+    "doc_22433.txt",
+    "doc_22428.txt"
+  ]
+}

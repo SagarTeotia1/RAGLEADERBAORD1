@@ -1,0 +1,10 @@
+{
+  "query": "Who died as a result of Magician Emery Thane's actions?",
+  "response": [
+    "doc_22255.txt",
+    "doc_20127.txt",
+    "doc_22260.txt",
+    "doc_22248.txt",
+    "doc_22256.txt"
+  ]
+}

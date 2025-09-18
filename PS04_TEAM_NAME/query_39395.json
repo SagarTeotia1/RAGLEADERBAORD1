@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Major League Baseball ban steroids?",
+  "response": [
+    "doc_23048.txt",
+    "doc_23056.txt",
+    "doc_23050.txt",
+    "doc_10959.txt",
+    "doc_12447.txt"
+  ]
+}

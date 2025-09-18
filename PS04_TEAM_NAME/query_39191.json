@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how long is the Persian Gulf (in kilometers)?",
+  "response": [
+    "doc_22938.txt",
+    "doc_22942.txt",
+    "doc_22945.txt",
+    "doc_22941.txt",
+    "doc_22937.txt"
+  ]
+}

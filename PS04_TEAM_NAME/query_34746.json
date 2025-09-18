@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how much had the prison population in Nevada grown since 1999?",
+  "response": [
+    "doc_20227.txt",
+    "doc_20234.txt",
+    "doc_20229.txt",
+    "doc_20226.txt",
+    "doc_20228.txt"
+  ]
+}

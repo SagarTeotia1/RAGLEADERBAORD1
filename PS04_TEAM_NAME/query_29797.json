@@ -1,0 +1,10 @@
+{
+  "query": "What was the proposed cost of a basketball court with meeting rooms in Mountain Home?",
+  "response": [
+    "doc_18573.txt",
+    "doc_18567.txt",
+    "doc_18564.txt",
+    "doc_18554.txt",
+    "doc_17308.txt"
+  ]
+}

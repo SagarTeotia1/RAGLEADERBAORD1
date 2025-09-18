@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary purpose of a Retriever Hunt Test?",
+  "response": [
+    "doc_17014.txt",
+    "doc_17013.txt",
+    "doc_17019.txt",
+    "doc_21154.txt",
+    "doc_17015.txt"
+  ]
+}

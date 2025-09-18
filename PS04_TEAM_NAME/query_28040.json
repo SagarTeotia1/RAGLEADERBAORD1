@@ -1,0 +1,10 @@
+{
+  "query": "What is the legal reference for the question regarding Irish patients and narcotic substances?",
+  "response": [
+    "doc_16281.txt",
+    "doc_9188.txt",
+    "doc_22511.txt",
+    "doc_12649.txt",
+    "doc_9340.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the Little League World Series scheduled to begin around?",
+  "response": [
+    "doc_11264.txt",
+    "doc_2447.txt",
+    "doc_11265.txt",
+    "doc_2442.txt",
+    "doc_2443.txt"
+  ]
+}

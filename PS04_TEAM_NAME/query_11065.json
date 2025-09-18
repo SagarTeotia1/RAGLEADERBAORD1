@@ -1,0 +1,10 @@
+{
+  "query": "What topics were debated during the “Special ECOFIN Council meeting of 7 September”?",
+  "response": [
+    "doc_6401.txt",
+    "doc_15389.txt",
+    "doc_18309.txt",
+    "doc_20669.txt",
+    "doc_22798.txt"
+  ]
+}

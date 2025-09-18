@@ -1,0 +1,10 @@
+{
+  "query": "What is Hans Pfitzner’s most well-known work?",
+  "response": [
+    "doc_168.txt",
+    "doc_14556.txt",
+    "doc_19613.txt",
+    "doc_19619.txt",
+    "doc_14564.txt"
+  ]
+}

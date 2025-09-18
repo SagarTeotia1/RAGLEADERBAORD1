@@ -1,0 +1,10 @@
+{
+  "query": "When did Jack Dempsey become the world heavyweight boxing champion?",
+  "response": [
+    "doc_7233.txt",
+    "doc_7234.txt",
+    "doc_7236.txt",
+    "doc_7222.txt",
+    "doc_7221.txt"
+  ]
+}

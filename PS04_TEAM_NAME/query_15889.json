@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the article titled \"Fun with Pig Latin - Michael Hanscom\"?",
+  "response": [
+    "doc_9198.txt",
+    "doc_9200.txt",
+    "doc_9196.txt",
+    "doc_9197.txt",
+    "doc_9201.txt"
+  ]
+}

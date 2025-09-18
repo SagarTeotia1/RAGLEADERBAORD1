@@ -1,0 +1,10 @@
+{
+  "query": "Which players did the Kings acquire to win the Stanley Cup?",
+  "response": [
+    "doc_1995.txt",
+    "doc_15542.txt",
+    "doc_1994.txt",
+    "doc_2001.txt",
+    "doc_1996.txt"
+  ]
+}

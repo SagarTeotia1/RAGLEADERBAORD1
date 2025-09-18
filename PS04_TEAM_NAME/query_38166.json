@@ -1,0 +1,10 @@
+{
+  "query": "When was the ASEAN summit held that the Commission is commenting on?",
+  "response": [
+    "doc_22390.txt",
+    "doc_8324.txt",
+    "doc_14794.txt",
+    "doc_4035.txt",
+    "doc_17239.txt"
+  ]
+}

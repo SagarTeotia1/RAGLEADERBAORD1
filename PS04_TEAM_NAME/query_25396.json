@@ -1,0 +1,10 @@
+{
+  "query": "What type of art and architecture are featured at The Cloisters museum and gardens?",
+  "response": [
+    "doc_20382.txt",
+    "doc_20379.txt",
+    "doc_14728.txt",
+    "doc_14730.txt",
+    "doc_14747.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What year was “I Will Survive” by Gloria Gaynor released?",
+  "response": [
+    "doc_901.txt",
+    "doc_905.txt",
+    "doc_903.txt",
+    "doc_900.txt",
+    "doc_918.txt"
+  ]
+}

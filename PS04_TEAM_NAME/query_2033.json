@@ -1,0 +1,10 @@
+{
+  "query": "What NFL team does Hunter Henry currently play for?",
+  "response": [
+    "doc_1223.txt",
+    "doc_1222.txt",
+    "doc_1221.txt",
+    "doc_11281.txt",
+    "doc_12997.txt"
+  ]
+}

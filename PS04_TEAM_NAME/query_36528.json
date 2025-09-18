@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked documents, what is the title of a study examining R.S. Thomas’s poetry?",
+  "response": [
+    "doc_15530.txt",
+    "doc_15531.txt",
+    "doc_21316.txt",
+    "doc_6543.txt",
+    "doc_6547.txt"
+  ]
+}

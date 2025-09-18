@@ -1,0 +1,10 @@
+{
+  "query": "Which state represented Mitchell during his time in Congress?",
+  "response": [
+    "doc_19331.txt",
+    "doc_5982.txt",
+    "doc_1926.txt",
+    "doc_10899.txt",
+    "doc_5966.txt"
+  ]
+}

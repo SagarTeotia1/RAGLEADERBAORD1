@@ -1,0 +1,10 @@
+{
+  "query": "What is the origin of the Earl of Arundel and when was it created?",
+  "response": [
+    "doc_458.txt",
+    "doc_460.txt",
+    "doc_7335.txt",
+    "doc_22251.txt",
+    "doc_7334.txt"
+  ]
+}

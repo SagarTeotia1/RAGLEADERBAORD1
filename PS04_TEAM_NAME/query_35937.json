@@ -1,0 +1,10 @@
+{
+  "query": "What natural features are mentioned as being larger than Niagara Falls?",
+  "response": [
+    "doc_373.txt",
+    "doc_23421.txt",
+    "doc_14052.txt",
+    "doc_14051.txt",
+    "doc_14046.txt"
+  ]
+}

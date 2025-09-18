@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Jean Chrétien appointed Minister of Justice and Attorney General?",
+  "response": [
+    "doc_11484.txt",
+    "doc_11480.txt",
+    "doc_11471.txt",
+    "doc_11483.txt",
+    "doc_11479.txt"
+  ]
+}

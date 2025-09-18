@@ -1,0 +1,10 @@
+{
+  "query": "What epic is “Troy” by Adele Geras based on?",
+  "response": [
+    "doc_23997.txt",
+    "doc_23999.txt",
+    "doc_23998.txt",
+    "doc_24000.txt",
+    "doc_10878.txt"
+  ]
+}

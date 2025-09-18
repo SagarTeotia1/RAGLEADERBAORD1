@@ -1,0 +1,10 @@
+{
+  "query": "When did “The First Domino” premiere?",
+  "response": [
+    "doc_5209.txt",
+    "doc_5214.txt",
+    "doc_5210.txt",
+    "doc_13934.txt",
+    "doc_5205.txt"
+  ]
+}

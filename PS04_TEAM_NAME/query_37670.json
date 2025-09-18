@@ -1,0 +1,10 @@
+{
+  "query": "When did Jenny Lind sail to America to begin her tour?",
+  "response": [
+    "doc_22083.txt",
+    "doc_22078.txt",
+    "doc_22085.txt",
+    "doc_22084.txt",
+    "doc_22080.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which European countries are included in the list of nations covered by the Council conclusions on the Middle East Peace Process?",
+  "response": [
+    "doc_13165.txt",
+    "doc_4825.txt",
+    "doc_15138.txt",
+    "doc_8324.txt",
+    "doc_1989.txt"
+  ]
+}

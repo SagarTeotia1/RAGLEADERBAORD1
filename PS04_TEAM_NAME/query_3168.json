@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Representative Armey first elected to the position he held?",
+  "response": [
+    "doc_1924.txt",
+    "doc_1930.txt",
+    "doc_1937.txt",
+    "doc_1928.txt",
+    "doc_1920.txt"
+  ]
+}

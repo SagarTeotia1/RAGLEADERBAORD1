@@ -1,0 +1,10 @@
+{
+  "query": "In 1892, which state was James B. Weaver from?",
+  "response": [
+    "doc_23150.txt",
+    "doc_23151.txt",
+    "doc_23155.txt",
+    "doc_23152.txt",
+    "doc_23153.txt"
+  ]
+}

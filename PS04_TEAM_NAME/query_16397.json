@@ -1,0 +1,10 @@
+{
+  "query": "According to the Reddit thread, what other attractions were at Busch Gardens Williamsburg in 2017 besides the Big Bad Wolf?",
+  "response": [
+    "doc_9528.txt",
+    "doc_9524.txt",
+    "doc_9523.txt",
+    "doc_9527.txt",
+    "doc_9519.txt"
+  ]
+}

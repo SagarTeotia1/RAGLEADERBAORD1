@@ -1,0 +1,10 @@
+{
+  "query": "What was a common experience mentioned in several of the linked articles related to the 1980s, such as walking down Queen Street or watching a show with a mother?",
+  "response": [
+    "doc_9389.txt",
+    "doc_9383.txt",
+    "doc_9385.txt",
+    "doc_9390.txt",
+    "doc_9382.txt"
+  ]
+}

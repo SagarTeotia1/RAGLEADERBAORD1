@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Kristian Krekovic, a Croatian artist, born?",
+  "response": [
+    "doc_4045.txt",
+    "doc_21752.txt",
+    "doc_21511.txt",
+    "doc_21751.txt",
+    "doc_21750.txt"
+  ]
+}

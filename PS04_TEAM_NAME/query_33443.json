@@ -1,0 +1,10 @@
+{
+  "query": "What kind of paper products does the publication “Native” print?",
+  "response": [
+    "doc_695.txt",
+    "doc_696.txt",
+    "doc_22038.txt",
+    "doc_22041.txt",
+    "doc_4673.txt"
+  ]
+}

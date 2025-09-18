@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the 1961 Italian film based on the life of a camorra criminal?",
+  "response": [
+    "doc_12237.txt",
+    "doc_12247.txt",
+    "doc_12236.txt",
+    "doc_12242.txt",
+    "doc_12249.txt"
+  ]
+}

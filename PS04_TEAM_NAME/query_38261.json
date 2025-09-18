@@ -1,0 +1,10 @@
+{
+  "query": "What action did citizens in Vicksburg take to ensure their safety?",
+  "response": [
+    "doc_22446.txt",
+    "doc_3850.txt",
+    "doc_3854.txt",
+    "doc_3849.txt",
+    "doc_3852.txt"
+  ]
+}

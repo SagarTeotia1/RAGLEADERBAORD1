@@ -1,0 +1,10 @@
+{
+  "query": "Which imperial palace was home to the Habsburgs for six centuries?",
+  "response": [
+    "doc_8645.txt",
+    "doc_8634.txt",
+    "doc_8635.txt",
+    "doc_8638.txt",
+    "doc_8640.txt"
+  ]
+}

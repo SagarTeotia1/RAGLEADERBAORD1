@@ -1,0 +1,10 @@
+{
+  "query": "Besides *The Lord of the Rings*, what other trilogy is mentioned in the linked resources?",
+  "response": [
+    "doc_15546.txt",
+    "doc_15555.txt",
+    "doc_15559.txt",
+    "doc_15556.txt",
+    "doc_15560.txt"
+  ]
+}

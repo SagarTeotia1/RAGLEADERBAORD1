@@ -1,0 +1,10 @@
+{
+  "query": "Which bands are mentioned as having songs with a similar guitar tone to The Kinks' \"I Can't Explain\"?",
+  "response": [
+    "doc_11131.txt",
+    "doc_11125.txt",
+    "doc_11126.txt",
+    "doc_11122.txt",
+    "doc_11127.txt"
+  ]
+}

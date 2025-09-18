@@ -1,0 +1,10 @@
+{
+  "query": "The text mentions a novel by Lynne where a Republican VP’s heart gives out; what is the title of this novel?",
+  "response": [
+    "doc_19949.txt",
+    "doc_19967.txt",
+    "doc_17413.txt",
+    "doc_19562.txt",
+    "doc_18593.txt"
+  ]
+}

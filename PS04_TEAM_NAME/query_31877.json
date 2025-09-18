@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what action should Arnold Schwarzenegger advocate for to protect the climate?",
+  "response": [
+    "doc_9298.txt",
+    "doc_16282.txt",
+    "doc_7491.txt",
+    "doc_19796.txt",
+    "doc_10597.txt"
+  ]
+}

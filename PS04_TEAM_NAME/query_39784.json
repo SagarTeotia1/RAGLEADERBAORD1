@@ -1,0 +1,10 @@
+{
+  "query": "In which film did John Wayne play the character Rooster Cogburn?",
+  "response": [
+    "doc_23279.txt",
+    "doc_23282.txt",
+    "doc_23280.txt",
+    "doc_23283.txt",
+    "doc_23289.txt"
+  ]
+}

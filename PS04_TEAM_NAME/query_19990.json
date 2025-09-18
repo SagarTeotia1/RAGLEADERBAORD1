@@ -1,0 +1,10 @@
+{
+  "query": "When are internal combustion engine cars expected to be banned in Germany?",
+  "response": [
+    "doc_11533.txt",
+    "doc_11528.txt",
+    "doc_7946.txt",
+    "doc_367.txt",
+    "doc_5614.txt"
+  ]
+}

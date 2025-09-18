@@ -1,0 +1,10 @@
+{
+  "query": "What is the proposed task of a “European council representing Islamic communities” as outlined in the resolution?",
+  "response": [
+    "doc_21170.txt",
+    "doc_22885.txt",
+    "doc_5078.txt",
+    "doc_21001.txt",
+    "doc_22584.txt"
+  ]
+}

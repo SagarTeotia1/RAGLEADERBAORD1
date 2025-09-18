@@ -1,0 +1,10 @@
+{
+  "query": "What role did Sudhir play in the film “Satte Pe Satta”?",
+  "response": [
+    "doc_12933.txt",
+    "doc_12935.txt",
+    "doc_12934.txt",
+    "doc_5434.txt",
+    "doc_4748.txt"
+  ]
+}

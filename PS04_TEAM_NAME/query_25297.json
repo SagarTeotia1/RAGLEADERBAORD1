@@ -1,0 +1,10 @@
+{
+  "query": "According to Paragraph 12 of the Euro Summit statement, how much will Eurozone Member States contribute to the PSI package?",
+  "response": [
+    "doc_14680.txt",
+    "doc_4866.txt",
+    "doc_1271.txt",
+    "doc_2494.txt",
+    "doc_17257.txt"
+  ]
+}

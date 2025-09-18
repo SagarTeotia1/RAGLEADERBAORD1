@@ -1,0 +1,10 @@
+{
+  "query": "What was the main project of Animal People, Inc. from 1992 to 2014?",
+  "response": [
+    "doc_6036.txt",
+    "doc_6033.txt",
+    "doc_19333.txt",
+    "doc_19332.txt",
+    "doc_6034.txt"
+  ]
+}

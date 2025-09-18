@@ -1,0 +1,10 @@
+{
+  "query": "In what year was a Zevon “best-of” compilation released?",
+  "response": [
+    "doc_16702.txt",
+    "doc_3475.txt",
+    "doc_14682.txt",
+    "doc_6393.txt",
+    "doc_20897.txt"
+  ]
+}

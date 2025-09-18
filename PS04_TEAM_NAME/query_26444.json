@@ -1,0 +1,10 @@
+{
+  "query": "In what city-state was the Attic dialect spoken?",
+  "response": [
+    "doc_15374.txt",
+    "doc_15377.txt",
+    "doc_15378.txt",
+    "doc_15373.txt",
+    "doc_15382.txt"
+  ]
+}

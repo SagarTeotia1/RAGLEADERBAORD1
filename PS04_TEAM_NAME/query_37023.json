@@ -1,0 +1,10 @@
+{
+  "query": "Which actor appeared in both “The 400 Blows” and “Psycho Killer”?",
+  "response": [
+    "doc_21654.txt",
+    "doc_21655.txt",
+    "doc_21659.txt",
+    "doc_18481.txt",
+    "doc_1968.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What Major League Baseball team did James Durham play for?",
+  "response": [
+    "doc_23059.txt",
+    "doc_361.txt",
+    "doc_362.txt",
+    "doc_22499.txt",
+    "doc_23054.txt"
+  ]
+}

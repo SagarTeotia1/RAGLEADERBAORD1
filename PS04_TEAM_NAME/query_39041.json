@@ -1,0 +1,10 @@
+{
+  "query": "What was the 1990 film starring Julia Roberts and Richard Gere about?",
+  "response": [
+    "doc_22841.txt",
+    "doc_22840.txt",
+    "doc_22849.txt",
+    "doc_22839.txt",
+    "doc_22856.txt"
+  ]
+}

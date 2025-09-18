@@ -1,0 +1,10 @@
+{
+  "query": "The passage mentions that Adam Smith promoted what economic system in his book *The Wealth of Nations*?",
+  "response": [
+    "doc_23005.txt",
+    "doc_23014.txt",
+    "doc_20856.txt",
+    "doc_23012.txt",
+    "doc_23006.txt"
+  ]
+}

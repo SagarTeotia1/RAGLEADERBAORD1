@@ -1,0 +1,10 @@
+{
+  "query": "Who did Laertes kill to avenge the deaths of his father and sister?",
+  "response": [
+    "doc_7107.txt",
+    "doc_7113.txt",
+    "doc_7115.txt",
+    "doc_7105.txt",
+    "doc_7109.txt"
+  ]
+}

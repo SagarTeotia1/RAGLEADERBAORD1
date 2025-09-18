@@ -1,0 +1,10 @@
+{
+  "query": "Which television show featured Lana Turner from 1964 to 1968?",
+  "response": [
+    "doc_744.txt",
+    "doc_730.txt",
+    "doc_731.txt",
+    "doc_22682.txt",
+    "doc_732.txt"
+  ]
+}

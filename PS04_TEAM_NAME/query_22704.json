@@ -1,0 +1,10 @@
+{
+  "query": "What areas of U.S. cities are Manhattan cultural museums named for?",
+  "response": [
+    "doc_13067.txt",
+    "doc_13051.txt",
+    "doc_13050.txt",
+    "doc_13054.txt",
+    "doc_13064.txt"
+  ]
+}

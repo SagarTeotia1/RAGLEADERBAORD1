@@ -1,0 +1,10 @@
+{
+  "query": "Which islands protect the western entrance to the Vigo estuary?",
+  "response": [
+    "doc_14192.txt",
+    "doc_8682.txt",
+    "doc_15792.txt",
+    "doc_14207.txt",
+    "doc_14209.txt"
+  ]
+}

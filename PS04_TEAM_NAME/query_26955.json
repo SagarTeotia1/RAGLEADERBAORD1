@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, which three Muses visited and instructed Apollo?",
+  "response": [
+    "doc_15655.txt",
+    "doc_15662.txt",
+    "doc_15661.txt",
+    "doc_15651.txt",
+    "doc_15656.txt"
+  ]
+}

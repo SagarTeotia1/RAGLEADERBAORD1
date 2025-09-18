@@ -1,0 +1,10 @@
+{
+  "query": "What region of Tibet is described as a “high mountain region”?",
+  "response": [
+    "doc_8860.txt",
+    "doc_2593.txt",
+    "doc_2582.txt",
+    "doc_8859.txt",
+    "doc_2579.txt"
+  ]
+}

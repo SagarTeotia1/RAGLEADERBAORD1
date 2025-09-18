@@ -1,0 +1,10 @@
+{
+  "query": "What preferred clothing item did Birdie generally wear, according to the passage?",
+  "response": [
+    "doc_21604.txt",
+    "doc_21616.txt",
+    "doc_1084.txt",
+    "doc_21609.txt",
+    "doc_1085.txt"
+  ]
+}

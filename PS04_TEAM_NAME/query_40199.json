@@ -1,0 +1,10 @@
+{
+  "query": "What geographical region contains Monte Perdido National Park?",
+  "response": [
+    "doc_23533.txt",
+    "doc_8841.txt",
+    "doc_9337.txt",
+    "doc_9333.txt",
+    "doc_8844.txt"
+  ]
+}

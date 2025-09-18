@@ -1,0 +1,10 @@
+{
+  "query": "What is the birthdate range associated with the Matsuzaka Generation?",
+  "response": [
+    "doc_18714.txt",
+    "doc_18715.txt",
+    "doc_21302.txt",
+    "doc_6880.txt",
+    "doc_22023.txt"
+  ]
+}

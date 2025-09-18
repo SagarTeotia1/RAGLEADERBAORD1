@@ -1,0 +1,10 @@
+{
+  "query": "What is the total amount proposed for heading 8 (Compensation) in the PDB for this financial year?",
+  "response": [
+    "doc_17551.txt",
+    "doc_17565.txt",
+    "doc_22201.txt",
+    "doc_17550.txt",
+    "doc_22203.txt"
+  ]
+}

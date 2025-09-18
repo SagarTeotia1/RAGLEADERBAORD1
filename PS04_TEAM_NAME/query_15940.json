@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a book by Jack Kerouac that features Sal Paradise and Dean Moriarty?",
+  "response": [
+    "doc_9245.txt",
+    "doc_9231.txt",
+    "doc_9239.txt",
+    "doc_9229.txt",
+    "doc_9243.txt"
+  ]
+}

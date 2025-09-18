@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what astrological correspondence does the Fleur-de-Lys have?",
+  "response": [
+    "doc_7902.txt",
+    "doc_7900.txt",
+    "doc_7899.txt",
+    "doc_7907.txt",
+    "doc_7891.txt"
+  ]
+}

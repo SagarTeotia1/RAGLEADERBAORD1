@@ -1,0 +1,10 @@
+{
+  "query": "Which song inspired Taylor Swift to title her second studio album, “Fearless”?",
+  "response": [
+    "doc_2347.txt",
+    "doc_2346.txt",
+    "doc_23908.txt",
+    "doc_9702.txt",
+    "doc_9704.txt"
+  ]
+}

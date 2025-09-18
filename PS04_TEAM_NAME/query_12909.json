@@ -1,0 +1,10 @@
+{
+  "query": "What is the significance of the Jordan River in the context of the passage?",
+  "response": [
+    "doc_7528.txt",
+    "doc_7532.txt",
+    "doc_7534.txt",
+    "doc_7531.txt",
+    "doc_7526.txt"
+  ]
+}

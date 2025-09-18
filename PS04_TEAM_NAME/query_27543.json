@@ -1,0 +1,10 @@
+{
+  "query": "What city does Morris live in, according to the passage?",
+  "response": [
+    "doc_24012.txt",
+    "doc_20249.txt",
+    "doc_18343.txt",
+    "doc_773.txt",
+    "doc_15625.txt"
+  ]
+}

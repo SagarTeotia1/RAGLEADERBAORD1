@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of James Bennet’s article in The New York Times on March 15, 1997, regarding Clinton’s knee injury?",
+  "response": [
+    "doc_22278.txt",
+    "doc_22297.txt",
+    "doc_10671.txt",
+    "doc_17412.txt",
+    "doc_10676.txt"
+  ]
+}

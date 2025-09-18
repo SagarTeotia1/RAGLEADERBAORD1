@@ -1,0 +1,10 @@
+{
+  "query": "In 2010, what was the total amount of fines issued by the Commission related to cartel enforcement?",
+  "response": [
+    "doc_21034.txt",
+    "doc_19919.txt",
+    "doc_21035.txt",
+    "doc_23355.txt",
+    "doc_16485.txt"
+  ]
+}

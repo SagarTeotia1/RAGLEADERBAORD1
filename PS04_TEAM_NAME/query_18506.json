@@ -1,0 +1,10 @@
+{
+  "query": "Monica Ryan hired him to handle her divorce.",
+  "response": [
+    "doc_10725.txt",
+    "doc_10730.txt",
+    "doc_10729.txt",
+    "doc_10727.txt",
+    "doc_4715.txt"
+  ]
+}

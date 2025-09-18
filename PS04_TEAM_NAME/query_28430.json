@@ -1,0 +1,10 @@
+{
+  "query": "What is a Geiger counter?",
+  "response": [
+    "doc_16569.txt",
+    "doc_16567.txt",
+    "doc_2613.txt",
+    "doc_9417.txt",
+    "doc_9426.txt"
+  ]
+}

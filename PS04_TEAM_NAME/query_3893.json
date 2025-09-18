@@ -1,0 +1,10 @@
+{
+  "query": "Where will MEPs be attending the UN climate change conference?",
+  "response": [
+    "doc_10905.txt",
+    "doc_2292.txt",
+    "doc_3920.txt",
+    "doc_14117.txt",
+    "doc_15879.txt"
+  ]
+}

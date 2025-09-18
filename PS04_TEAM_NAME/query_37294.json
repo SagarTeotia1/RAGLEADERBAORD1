@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary objective of the European school system, according to the Commission?",
+  "response": [
+    "doc_19150.txt",
+    "doc_21825.txt",
+    "doc_21824.txt",
+    "doc_10364.txt",
+    "doc_4535.txt"
+  ]
+}

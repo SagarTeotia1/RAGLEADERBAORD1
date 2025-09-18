@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the operating schedule of the customs offices at the Italian-Swiss border at Chiasso/Brogeda?",
+  "response": [
+    "doc_18713.txt",
+    "doc_2739.txt",
+    "doc_10247.txt",
+    "doc_21468.txt",
+    "doc_6616.txt"
+  ]
+}

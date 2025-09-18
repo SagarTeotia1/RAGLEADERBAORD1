@@ -1,0 +1,10 @@
+{
+  "query": "What role did Captain Ross play in naval service, as described in the Hansard document?",
+  "response": [
+    "doc_9638.txt",
+    "doc_9255.txt",
+    "doc_9639.txt",
+    "doc_9632.txt",
+    "doc_21261.txt"
+  ]
+}

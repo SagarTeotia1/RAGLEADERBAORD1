@@ -1,0 +1,10 @@
+{
+  "query": "What type of books does the person at PENCELAND.com enjoy?",
+  "response": [
+    "doc_19891.txt",
+    "doc_19890.txt",
+    "doc_19886.txt",
+    "doc_14982.txt",
+    "doc_19892.txt"
+  ]
+}

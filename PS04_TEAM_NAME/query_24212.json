@@ -1,0 +1,10 @@
+{
+  "query": "What specific action did the European Parliament recommend to the Council regarding the future development of Europol?",
+  "response": [
+    "doc_22583.txt",
+    "doc_17627.txt",
+    "doc_15134.txt",
+    "doc_17371.txt",
+    "doc_19831.txt"
+  ]
+}

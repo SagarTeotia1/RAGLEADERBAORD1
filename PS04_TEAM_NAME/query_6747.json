@@ -1,0 +1,10 @@
+{
+  "query": "Who authored “Son of Rosemary,” the sequel mentioned in the passage?",
+  "response": [
+    "doc_3868.txt",
+    "doc_3862.txt",
+    "doc_3864.txt",
+    "doc_3866.txt",
+    "doc_3863.txt"
+  ]
+}

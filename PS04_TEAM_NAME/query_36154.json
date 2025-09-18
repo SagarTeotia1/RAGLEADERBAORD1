@@ -1,0 +1,10 @@
+{
+  "query": "What principle will the Commission apply to determine the need for regulation related to airline insolvency?",
+  "response": [
+    "doc_21083.txt",
+    "doc_14323.txt",
+    "doc_7006.txt",
+    "doc_7004.txt",
+    "doc_9429.txt"
+  ]
+}

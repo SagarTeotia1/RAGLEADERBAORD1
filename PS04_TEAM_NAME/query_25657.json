@@ -1,0 +1,10 @@
+{
+  "query": "What did Pinocchio do in the movie compared to his actions in the original source material, as described in one of the linked texts?",
+  "response": [
+    "doc_20622.txt",
+    "doc_20615.txt",
+    "doc_20624.txt",
+    "doc_20623.txt",
+    "doc_20619.txt"
+  ]
+}

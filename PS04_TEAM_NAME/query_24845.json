@@ -1,0 +1,10 @@
+{
+  "query": "When was “Ralph Breaks the Internet: Wreck-It Ralph 2” scheduled to be released?",
+  "response": [
+    "doc_14445.txt",
+    "doc_12870.txt",
+    "doc_12871.txt",
+    "doc_8390.txt",
+    "doc_12878.txt"
+  ]
+}

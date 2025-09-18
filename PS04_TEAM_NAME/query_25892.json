@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, who conquered Sudan, Syria, and western Arabia?",
+  "response": [
+    "doc_8790.txt",
+    "doc_7211.txt",
+    "doc_8792.txt",
+    "doc_8786.txt",
+    "doc_8352.txt"
+  ]
+}

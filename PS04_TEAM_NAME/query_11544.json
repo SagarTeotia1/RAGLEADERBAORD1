@@ -1,0 +1,10 @@
+{
+  "query": "Who will be taking home the award this year in the NBA?",
+  "response": [
+    "doc_6720.txt",
+    "doc_20190.txt",
+    "doc_6719.txt",
+    "doc_6721.txt",
+    "doc_6714.txt"
+  ]
+}

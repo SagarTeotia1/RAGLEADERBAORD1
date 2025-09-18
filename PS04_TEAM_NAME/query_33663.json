@@ -1,0 +1,10 @@
+{
+  "query": "Which river is the third longest in Africa, as mentioned in one of the linked documents?",
+  "response": [
+    "doc_3283.txt",
+    "doc_3271.txt",
+    "doc_3268.txt",
+    "doc_3269.txt",
+    "doc_4339.txt"
+  ]
+}

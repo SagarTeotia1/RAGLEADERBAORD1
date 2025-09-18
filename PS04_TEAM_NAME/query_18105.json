@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the document being considered by the European Parliament?",
+  "response": [
+    "doc_21624.txt",
+    "doc_9874.txt",
+    "doc_14226.txt",
+    "doc_19662.txt",
+    "doc_12150.txt"
+  ]
+}

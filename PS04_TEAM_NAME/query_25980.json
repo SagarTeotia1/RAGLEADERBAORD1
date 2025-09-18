@@ -1,0 +1,10 @@
+{
+  "query": "Besides ‘Star Trek’ and ‘Boston Legal’, what other television series did William Shatner appear in?",
+  "response": [
+    "doc_15111.txt",
+    "doc_15118.txt",
+    "doc_15112.txt",
+    "doc_15116.txt",
+    "doc_15115.txt"
+  ]
+}

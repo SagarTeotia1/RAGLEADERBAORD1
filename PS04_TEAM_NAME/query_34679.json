@@ -1,0 +1,10 @@
+{
+  "query": "What is Dean Smith remembered for, based on the article about him?",
+  "response": [
+    "doc_20189.txt",
+    "doc_20203.txt",
+    "doc_20190.txt",
+    "doc_20188.txt",
+    "doc_24241.txt"
+  ]
+}

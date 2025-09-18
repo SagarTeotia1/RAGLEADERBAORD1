@@ -1,0 +1,10 @@
+{
+  "query": "Which city served as the initial capital of Brazil before Brasilia was established?",
+  "response": [
+    "doc_14306.txt",
+    "doc_16286.txt",
+    "doc_16284.txt",
+    "doc_16293.txt",
+    "doc_16291.txt"
+  ]
+}

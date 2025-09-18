@@ -1,0 +1,10 @@
+{
+  "query": "Which team consistently beat the Dodgers during the 1950s?",
+  "response": [
+    "doc_22500.txt",
+    "doc_22499.txt",
+    "doc_2355.txt",
+    "doc_22501.txt",
+    "doc_2363.txt"
+  ]
+}

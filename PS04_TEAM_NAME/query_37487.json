@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, what time periods are represented in the music collections at the Winchester Public Library?",
+  "response": [
+    "doc_21963.txt",
+    "doc_21966.txt",
+    "doc_5860.txt",
+    "doc_21967.txt",
+    "doc_5859.txt"
+  ]
+}

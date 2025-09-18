@@ -1,0 +1,10 @@
+{
+  "query": "How much did Harlow Aircraft Company purchase the airport from Western for?",
+  "response": [
+    "doc_11381.txt",
+    "doc_2986.txt",
+    "doc_2990.txt",
+    "doc_19229.txt",
+    "doc_2984.txt"
+  ]
+}

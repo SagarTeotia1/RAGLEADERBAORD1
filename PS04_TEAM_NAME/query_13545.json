@@ -1,0 +1,10 @@
+{
+  "query": "What imagery is associated with the fleur-de-lys design found in some of the referenced items (e.g., brooch, shield)?",
+  "response": [
+    "doc_7905.txt",
+    "doc_7899.txt",
+    "doc_7895.txt",
+    "doc_7893.txt",
+    "doc_7897.txt"
+  ]
+}

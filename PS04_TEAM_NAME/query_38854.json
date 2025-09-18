@@ -1,0 +1,10 @@
+{
+  "query": "What happened during the 1960 presidential campaign regarding support for African nationalism?",
+  "response": [
+    "doc_22756.txt",
+    "doc_22760.txt",
+    "doc_22758.txt",
+    "doc_22762.txt",
+    "doc_22755.txt"
+  ]
+}

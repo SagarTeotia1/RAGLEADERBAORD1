@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate length and width of the area in the Atlantic Ocean where Pan Am Flight 103 occurred?",
+  "response": [
+    "doc_4931.txt",
+    "doc_16842.txt",
+    "doc_16843.txt",
+    "doc_4930.txt",
+    "doc_6533.txt"
+  ]
+}

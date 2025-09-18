@@ -1,0 +1,10 @@
+{
+  "query": "What type of humor is Franklin described as?",
+  "response": [
+    "doc_2886.txt",
+    "doc_20436.txt",
+    "doc_20444.txt",
+    "doc_20439.txt",
+    "doc_20437.txt"
+  ]
+}

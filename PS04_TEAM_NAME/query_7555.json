@@ -1,0 +1,10 @@
+{
+  "query": "What is Greg Proops known for, according to the provided text?",
+  "response": [
+    "doc_4406.txt",
+    "doc_5443.txt",
+    "doc_9273.txt",
+    "doc_18854.txt",
+    "doc_22900.txt"
+  ]
+}

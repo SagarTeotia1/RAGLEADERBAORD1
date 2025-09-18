@@ -1,0 +1,10 @@
+{
+  "query": "What is the “Senator, you’re no Jack Kennedy” response referring to?",
+  "response": [
+    "doc_17411.txt",
+    "doc_17417.txt",
+    "doc_17410.txt",
+    "doc_17416.txt",
+    "doc_17412.txt"
+  ]
+}

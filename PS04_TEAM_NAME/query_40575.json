@@ -1,0 +1,10 @@
+{
+  "query": "What year was the movie *Jurassic Park* released?",
+  "response": [
+    "doc_23741.txt",
+    "doc_23740.txt",
+    "doc_23742.txt",
+    "doc_12870.txt",
+    "doc_12879.txt"
+  ]
+}

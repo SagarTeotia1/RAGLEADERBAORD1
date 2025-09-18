@@ -1,0 +1,10 @@
+{
+  "query": "What action did the European Parliament announce as a mark of respect for those killed?",
+  "response": [
+    "doc_10032.txt",
+    "doc_4809.txt",
+    "doc_4810.txt",
+    "doc_15131.txt",
+    "doc_3092.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What military experience did Representative Grimm have?",
+  "response": [
+    "doc_1921.txt",
+    "doc_1934.txt",
+    "doc_1925.txt",
+    "doc_6483.txt",
+    "doc_1933.txt"
+  ]
+}

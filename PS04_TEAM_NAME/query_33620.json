@@ -1,0 +1,10 @@
+{
+  "query": "What awards did “Black Journal” receive?",
+  "response": [
+    "doc_5774.txt",
+    "doc_5767.txt",
+    "doc_22574.txt",
+    "doc_5770.txt",
+    "doc_22575.txt"
+  ]
+}

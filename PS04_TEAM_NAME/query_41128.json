@@ -1,0 +1,10 @@
+{
+  "query": "What event is specifically cited as having contributed to the ongoing violence in Iraq?",
+  "response": [
+    "doc_24082.txt",
+    "doc_5872.txt",
+    "doc_4626.txt",
+    "doc_17567.txt",
+    "doc_4628.txt"
+  ]
+}

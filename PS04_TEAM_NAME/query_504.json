@@ -1,0 +1,10 @@
+{
+  "query": "Who was Ross Geller marrying in the season finale?",
+  "response": [
+    "doc_309.txt",
+    "doc_479.txt",
+    "doc_308.txt",
+    "doc_8390.txt",
+    "doc_21489.txt"
+  ]
+}

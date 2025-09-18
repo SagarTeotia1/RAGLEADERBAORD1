@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Archer join Noel Gallagher’s High Flying Birds?",
+  "response": [
+    "doc_16352.txt",
+    "doc_22331.txt",
+    "doc_16351.txt",
+    "doc_17723.txt",
+    "doc_17719.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What role does a policeman have in “The Godfather Part III”?",
+  "response": [
+    "doc_21312.txt",
+    "doc_21310.txt",
+    "doc_21311.txt",
+    "doc_10925.txt",
+    "doc_10930.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Chase & Sanborn established?",
+  "response": [
+    "doc_10528.txt",
+    "doc_10529.txt",
+    "doc_10527.txt",
+    "doc_10533.txt",
+    "doc_10531.txt"
+  ]
+}

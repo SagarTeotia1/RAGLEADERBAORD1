@@ -1,0 +1,10 @@
+{
+  "query": "How many All-Star Games did Hank Aaron participate in?",
+  "response": [
+    "doc_23050.txt",
+    "doc_23045.txt",
+    "doc_23046.txt",
+    "doc_23052.txt",
+    "doc_23048.txt"
+  ]
+}

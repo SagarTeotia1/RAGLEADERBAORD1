@@ -1,0 +1,10 @@
+{
+  "query": "Where did the Milwaukee-based company fly the couple to?",
+  "response": [
+    "doc_2997.txt",
+    "doc_16018.txt",
+    "doc_2993.txt",
+    "doc_2991.txt",
+    "doc_16017.txt"
+  ]
+}

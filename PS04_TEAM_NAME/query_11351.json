@@ -1,0 +1,10 @@
+{
+  "query": "What is Tony Manero's profession in \"Saturday Night Fever\"?",
+  "response": [
+    "doc_9470.txt",
+    "doc_12236.txt",
+    "doc_23508.txt",
+    "doc_18483.txt",
+    "doc_9469.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Baldr’s relationship to Odin and Frigg?",
+  "response": [
+    "doc_6082.txt",
+    "doc_6081.txt",
+    "doc_6077.txt",
+    "doc_6089.txt",
+    "doc_6083.txt"
+  ]
+}

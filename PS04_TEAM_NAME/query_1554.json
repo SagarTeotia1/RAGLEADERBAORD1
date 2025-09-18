@@ -1,0 +1,10 @@
+{
+  "query": "What was the duration of the Berlin Airlift?",
+  "response": [
+    "doc_883.txt",
+    "doc_875.txt",
+    "doc_876.txt",
+    "doc_886.txt",
+    "doc_881.txt"
+  ]
+}

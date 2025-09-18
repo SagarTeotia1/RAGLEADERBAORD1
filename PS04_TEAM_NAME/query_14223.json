@@ -1,0 +1,10 @@
+{
+  "query": "Can you identify at least one letter that was introduced as a new concept within the Greek alphabet?",
+  "response": [
+    "doc_8260.txt",
+    "doc_8259.txt",
+    "doc_8268.txt",
+    "doc_8258.txt",
+    "doc_8262.txt"
+  ]
+}

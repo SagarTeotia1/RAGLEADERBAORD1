@@ -1,0 +1,10 @@
+{
+  "query": "When did Zheng He die, and in what location?",
+  "response": [
+    "doc_19233.txt",
+    "doc_19232.txt",
+    "doc_19234.txt",
+    "doc_19238.txt",
+    "doc_19237.txt"
+  ]
+}

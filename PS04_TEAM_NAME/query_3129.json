@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Wubbo Ockels participate in a flight on the space shuttle Challenger?",
+  "response": [
+    "doc_1905.txt",
+    "doc_23947.txt",
+    "doc_23948.txt",
+    "doc_1904.txt",
+    "doc_1566.txt"
+  ]
+}

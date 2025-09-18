@@ -1,0 +1,10 @@
+{
+  "query": "How much money did the Commission contribute to UNFPA in 2002?",
+  "response": [
+    "doc_22712.txt",
+    "doc_23845.txt",
+    "doc_16992.txt",
+    "doc_19621.txt",
+    "doc_23029.txt"
+  ]
+}

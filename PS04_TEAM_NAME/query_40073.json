@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Siouxsie and the Banshees formed?",
+  "response": [
+    "doc_23463.txt",
+    "doc_23466.txt",
+    "doc_23464.txt",
+    "doc_10070.txt",
+    "doc_23465.txt"
+  ]
+}

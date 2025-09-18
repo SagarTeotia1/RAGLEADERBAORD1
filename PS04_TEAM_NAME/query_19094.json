@@ -1,0 +1,10 @@
+{
+  "query": "According to the articles, what actions did school officials take regarding incidents involving KKK costumes at an Ohio high school?",
+  "response": [
+    "doc_4509.txt",
+    "doc_19362.txt",
+    "doc_19371.txt",
+    "doc_10703.txt",
+    "doc_19363.txt"
+  ]
+}

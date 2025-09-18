@@ -1,0 +1,10 @@
+{
+  "query": "Which band’s music was featured on the soundtracks for *The Fast and the Furious* and *Into the Sun*?",
+  "response": [
+    "doc_14260.txt",
+    "doc_18431.txt",
+    "doc_17720.txt",
+    "doc_2415.txt",
+    "doc_17719.txt"
+  ]
+}

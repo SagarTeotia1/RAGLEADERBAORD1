@@ -1,0 +1,10 @@
+{
+  "query": "What character did Sylvester Stallone initially build his name around?",
+  "response": [
+    "doc_16966.txt",
+    "doc_16949.txt",
+    "doc_16965.txt",
+    "doc_16951.txt",
+    "doc_16961.txt"
+  ]
+}

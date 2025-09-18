@@ -1,0 +1,10 @@
+{
+  "query": "When was Betty Edwards’ bestseller on creativity first published?",
+  "response": [
+    "doc_7044.txt",
+    "doc_7045.txt",
+    "doc_7048.txt",
+    "doc_7043.txt",
+    "doc_7042.txt"
+  ]
+}

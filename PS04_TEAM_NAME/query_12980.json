@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary purpose of the Romanian government established after the 1977 earthquake, as described in the Encyclopedia.com article?",
+  "response": [
+    "doc_11331.txt",
+    "doc_4660.txt",
+    "doc_4658.txt",
+    "doc_3588.txt",
+    "doc_17867.txt"
+  ]
+}

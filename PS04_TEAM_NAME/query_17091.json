@@ -1,0 +1,10 @@
+{
+  "query": "Which Disney films followed “Make Mine Music” and “Fun and Fancy Free”?",
+  "response": [
+    "doc_9892.txt",
+    "doc_20609.txt",
+    "doc_17197.txt",
+    "doc_9893.txt",
+    "doc_20610.txt"
+  ]
+}

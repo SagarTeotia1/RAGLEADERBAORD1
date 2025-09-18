@@ -1,0 +1,10 @@
+{
+  "query": "Where did the author camp on Day 7?",
+  "response": [
+    "doc_13691.txt",
+    "doc_14043.txt",
+    "doc_18538.txt",
+    "doc_18130.txt",
+    "doc_18137.txt"
+  ]
+}

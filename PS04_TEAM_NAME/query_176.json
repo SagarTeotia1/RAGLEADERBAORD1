@@ -1,0 +1,10 @@
+{
+  "query": "What prompted the Commission to investigate allegations of undue influence?",
+  "response": [
+    "doc_5815.txt",
+    "doc_10402.txt",
+    "doc_16654.txt",
+    "doc_23845.txt",
+    "doc_23355.txt"
+  ]
+}

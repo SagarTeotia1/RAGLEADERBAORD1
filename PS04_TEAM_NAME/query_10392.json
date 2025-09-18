@@ -1,0 +1,10 @@
+{
+  "query": "According to U.S. News & World Report, how does Children’s National Medical Center rank among children’s hospitals?",
+  "response": [
+    "doc_6026.txt",
+    "doc_6025.txt",
+    "doc_8039.txt",
+    "doc_10309.txt",
+    "doc_11161.txt"
+  ]
+}

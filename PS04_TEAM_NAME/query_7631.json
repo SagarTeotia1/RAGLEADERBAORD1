@@ -1,0 +1,10 @@
+{
+  "query": "What is Chris McKay’s primary profession, as indicated by the passage?",
+  "response": [
+    "doc_8990.txt",
+    "doc_3825.txt",
+    "doc_8991.txt",
+    "doc_19893.txt",
+    "doc_1457.txt"
+  ]
+}

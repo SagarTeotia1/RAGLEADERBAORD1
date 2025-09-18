@@ -1,0 +1,10 @@
+{
+  "query": "What specific measures are supported by an appropriation of EUR 5,000, according to the Financial Regulation?",
+  "response": [
+    "doc_18905.txt",
+    "doc_9150.txt",
+    "doc_22223.txt",
+    "doc_22229.txt",
+    "doc_22228.txt"
+  ]
+}

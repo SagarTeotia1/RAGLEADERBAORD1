@@ -1,0 +1,10 @@
+{
+  "query": "What specific attraction in Philadelphia features a replica of the Liberty Bell?",
+  "response": [
+    "doc_2710.txt",
+    "doc_2711.txt",
+    "doc_2706.txt",
+    "doc_2709.txt",
+    "doc_7407.txt"
+  ]
+}

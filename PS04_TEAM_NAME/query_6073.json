@@ -1,0 +1,10 @@
+{
+  "query": "What action has the Commission proposed regarding the situation of Mr. Ksor Krok?",
+  "response": [
+    "doc_3541.txt",
+    "doc_11948.txt",
+    "doc_16654.txt",
+    "doc_23576.txt",
+    "doc_16441.txt"
+  ]
+}

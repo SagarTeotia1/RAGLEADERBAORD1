@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what happened when Laertes attacked Hamlet?",
+  "response": [
+    "doc_7113.txt",
+    "doc_7116.txt",
+    "doc_7109.txt",
+    "doc_7107.txt",
+    "doc_7115.txt"
+  ]
+}

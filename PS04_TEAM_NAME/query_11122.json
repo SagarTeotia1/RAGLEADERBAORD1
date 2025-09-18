@@ -1,0 +1,10 @@
+{
+  "query": "What is the former name of the city Blue City?",
+  "response": [
+    "doc_13600.txt",
+    "doc_13601.txt",
+    "doc_13597.txt",
+    "doc_6431.txt",
+    "doc_17057.txt"
+  ]
+}

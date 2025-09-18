@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the company formed in 1912 by DeMille, Lasky, and another individual?",
+  "response": [
+    "doc_22835.txt",
+    "doc_22832.txt",
+    "doc_22834.txt",
+    "doc_22833.txt",
+    "doc_22830.txt"
+  ]
+}

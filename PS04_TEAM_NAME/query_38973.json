@@ -1,0 +1,10 @@
+{
+  "query": "What happened to the original church in Boston?",
+  "response": [
+    "doc_22813.txt",
+    "doc_22817.txt",
+    "doc_22818.txt",
+    "doc_22814.txt",
+    "doc_22815.txt"
+  ]
+}

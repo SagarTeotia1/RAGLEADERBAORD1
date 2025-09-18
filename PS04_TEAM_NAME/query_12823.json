@@ -1,0 +1,10 @@
+{
+  "query": "On what date did “Toy Story of Terror!” premiere on ABC?",
+  "response": [
+    "doc_7454.txt",
+    "doc_7455.txt",
+    "doc_8276.txt",
+    "doc_15013.txt",
+    "doc_10358.txt"
+  ]
+}

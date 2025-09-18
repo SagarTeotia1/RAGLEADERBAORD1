@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what does Patrick Henry ask about the value of life and peace?",
+  "response": [
+    "doc_339.txt",
+    "doc_338.txt",
+    "doc_336.txt",
+    "doc_341.txt",
+    "doc_345.txt"
+  ]
+}

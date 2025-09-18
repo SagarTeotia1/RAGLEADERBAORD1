@@ -1,0 +1,10 @@
+{
+  "query": "Which actor played the character Cosmo Kramer on *Seinfeld*?",
+  "response": [
+    "doc_478.txt",
+    "doc_4459.txt",
+    "doc_4474.txt",
+    "doc_4463.txt",
+    "doc_4458.txt"
+  ]
+}

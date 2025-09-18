@@ -1,0 +1,10 @@
+{
+  "query": "Where did the 1995 Nebraska Cornhuskers play their home games?",
+  "response": [
+    "doc_24247.txt",
+    "doc_24250.txt",
+    "doc_24244.txt",
+    "doc_24240.txt",
+    "doc_24238.txt"
+  ]
+}

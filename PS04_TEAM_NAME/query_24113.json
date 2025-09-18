@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did Poe write about in his article for Graham’s Magazine in 1840?",
+  "response": [
+    "doc_14005.txt",
+    "doc_4150.txt",
+    "doc_4149.txt",
+    "doc_14007.txt",
+    "doc_4148.txt"
+  ]
+}

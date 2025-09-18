@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what aesthetic trend was revitalized by Saint-Gaudens and Daniel Chester French?",
+  "response": [
+    "doc_12456.txt",
+    "doc_12452.txt",
+    "doc_12461.txt",
+    "doc_12451.txt",
+    "doc_12454.txt"
+  ]
+}

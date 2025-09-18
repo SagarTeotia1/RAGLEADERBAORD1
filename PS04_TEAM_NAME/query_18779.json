@@ -1,0 +1,10 @@
+{
+  "query": "What is the voice of Steve Buscemi in the “Monsters, Inc.” franchise?",
+  "response": [
+    "doc_10904.txt",
+    "doc_10903.txt",
+    "doc_10902.txt",
+    "doc_7455.txt",
+    "doc_10901.txt"
+  ]
+}

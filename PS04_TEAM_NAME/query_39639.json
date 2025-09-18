@@ -1,0 +1,10 @@
+{
+  "query": "Which EU agencies, besides the Police College, were granted discharge?",
+  "response": [
+    "doc_23214.txt",
+    "doc_23213.txt",
+    "doc_17534.txt",
+    "doc_23212.txt",
+    "doc_17533.txt"
+  ]
+}

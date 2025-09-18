@@ -1,0 +1,10 @@
+{
+  "query": "What is the maximum production rate of the ultra-deep wells in the Gulf of Mexico?",
+  "response": [
+    "doc_2750.txt",
+    "doc_16382.txt",
+    "doc_2749.txt",
+    "doc_2742.txt",
+    "doc_16492.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to Nelson Mandela, what is a “formidable combination”?",
+  "response": [
+    "doc_7418.txt",
+    "doc_21715.txt",
+    "doc_7420.txt",
+    "doc_7423.txt",
+    "doc_7426.txt"
+  ]
+}

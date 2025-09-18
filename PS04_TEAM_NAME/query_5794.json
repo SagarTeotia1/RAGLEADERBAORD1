@@ -1,0 +1,10 @@
+{
+  "query": "What is located at 124 Liberty Street, directly across from Ground Zero?",
+  "response": [
+    "doc_14179.txt",
+    "doc_14164.txt",
+    "doc_14166.txt",
+    "doc_22433.txt",
+    "doc_14178.txt"
+  ]
+}

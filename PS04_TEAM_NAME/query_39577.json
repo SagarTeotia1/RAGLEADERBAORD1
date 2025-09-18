@@ -1,0 +1,10 @@
+{
+  "query": "What is the relationship between the Channel Islands and France, as described in the passage?",
+  "response": [
+    "doc_23172.txt",
+    "doc_23169.txt",
+    "doc_23167.txt",
+    "doc_23173.txt",
+    "doc_23170.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the X-15 rock band formed, and where was it based?",
+  "response": [
+    "doc_17720.txt",
+    "doc_685.txt",
+    "doc_10078.txt",
+    "doc_15743.txt",
+    "doc_17723.txt"
+  ]
+}

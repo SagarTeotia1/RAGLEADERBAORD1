@@ -1,0 +1,10 @@
+{
+  "query": "Who adapted Richard Wright’s novel *Native Son* for the stage, collaborating with Paul Green?",
+  "response": [
+    "doc_5298.txt",
+    "doc_5301.txt",
+    "doc_5294.txt",
+    "doc_5299.txt",
+    "doc_5293.txt"
+  ]
+}

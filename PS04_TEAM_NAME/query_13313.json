@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the city in Southern California that was named after Richard Henry Dana?",
+  "response": [
+    "doc_7800.txt",
+    "doc_7801.txt",
+    "doc_7798.txt",
+    "doc_7802.txt",
+    "doc_7805.txt"
+  ]
+}

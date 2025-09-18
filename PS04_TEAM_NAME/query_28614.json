@@ -1,0 +1,10 @@
+{
+  "query": "What geological publication series did Andrew Lawson contribute to at Berkeley?",
+  "response": [
+    "doc_16673.txt",
+    "doc_16678.txt",
+    "doc_16676.txt",
+    "doc_16674.txt",
+    "doc_16679.txt"
+  ]
+}

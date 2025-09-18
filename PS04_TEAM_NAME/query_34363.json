@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, in what year was the song “Little Deuce Coupe” recorded and released?",
+  "response": [
+    "doc_19988.txt",
+    "doc_19989.txt",
+    "doc_19993.txt",
+    "doc_19991.txt",
+    "doc_8025.txt"
+  ]
+}

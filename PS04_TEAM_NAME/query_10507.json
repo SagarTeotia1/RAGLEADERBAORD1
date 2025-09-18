@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, what was a specific event that Baldr experienced repeatedly?",
+  "response": [
+    "doc_6082.txt",
+    "doc_6080.txt",
+    "doc_6089.txt",
+    "doc_6083.txt",
+    "doc_6077.txt"
+  ]
+}

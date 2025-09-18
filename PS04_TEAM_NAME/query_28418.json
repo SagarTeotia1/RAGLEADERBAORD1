@@ -1,0 +1,10 @@
+{
+  "query": "Where is Corey located?",
+  "response": [
+    "doc_8986.txt",
+    "doc_8985.txt",
+    "doc_23082.txt",
+    "doc_16900.txt",
+    "doc_24009.txt"
+  ]
+}

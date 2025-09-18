@@ -1,0 +1,10 @@
+{
+  "query": "Which novel by J.M. Coetzee was longlisted for the Man Booker Prize in 1999?",
+  "response": [
+    "doc_22576.txt",
+    "doc_22575.txt",
+    "doc_22572.txt",
+    "doc_22569.txt",
+    "doc_22570.txt"
+  ]
+}

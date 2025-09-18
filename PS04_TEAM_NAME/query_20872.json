@@ -1,0 +1,10 @@
+{
+  "query": "When did the Budgets Committee begin working on the 2013 budget?",
+  "response": [
+    "doc_1925.txt",
+    "doc_1936.txt",
+    "doc_1926.txt",
+    "doc_10674.txt",
+    "doc_5269.txt"
+  ]
+}

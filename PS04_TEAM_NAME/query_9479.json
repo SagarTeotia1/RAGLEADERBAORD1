@@ -1,0 +1,10 @@
+{
+  "query": "What limitations does the Commission acknowledge in its research regarding identifying organizations receiving EU funding?",
+  "response": [
+    "doc_1915.txt",
+    "doc_10656.txt",
+    "doc_5468.txt",
+    "doc_12809.txt",
+    "doc_22544.txt"
+  ]
+}

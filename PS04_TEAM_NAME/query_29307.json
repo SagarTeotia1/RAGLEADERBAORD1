@@ -1,0 +1,10 @@
+{
+  "query": "What sports team is associated with Kansas City?",
+  "response": [
+    "doc_17063.txt",
+    "doc_17062.txt",
+    "doc_17057.txt",
+    "doc_24251.txt",
+    "doc_17060.txt"
+  ]
+}

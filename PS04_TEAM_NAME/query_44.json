@@ -1,0 +1,10 @@
+{
+  "query": "Why did the Commission request a special complementary environmental study?",
+  "response": [
+    "doc_27.txt",
+    "doc_10823.txt",
+    "doc_1564.txt",
+    "doc_16441.txt",
+    "doc_23845.txt"
+  ]
+}

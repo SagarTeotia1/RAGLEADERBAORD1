@@ -1,0 +1,10 @@
+{
+  "query": "For which country did Murray Burdan compete at the 1996 Summer Olympics?",
+  "response": [
+    "doc_8678.txt",
+    "doc_15522.txt",
+    "doc_13775.txt",
+    "doc_15514.txt",
+    "doc_15511.txt"
+  ]
+}

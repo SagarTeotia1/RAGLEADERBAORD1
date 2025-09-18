@@ -1,0 +1,10 @@
+{
+  "query": "What happened to the residents of Los Angeles during the 20th anniversary of the riots?",
+  "response": [
+    "doc_9002.txt",
+    "doc_9003.txt",
+    "doc_15016.txt",
+    "doc_8999.txt",
+    "doc_8780.txt"
+  ]
+}

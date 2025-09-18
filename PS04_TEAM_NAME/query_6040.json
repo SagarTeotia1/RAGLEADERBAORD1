@@ -1,0 +1,10 @@
+{
+  "query": "Which actor is listed as “Leif Garrett” in the cast?",
+  "response": [
+    "doc_3521.txt",
+    "doc_3520.txt",
+    "doc_3535.txt",
+    "doc_3519.txt",
+    "doc_3518.txt"
+  ]
+}

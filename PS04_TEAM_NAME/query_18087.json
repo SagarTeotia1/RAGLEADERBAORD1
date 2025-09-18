@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what year was “Amahl and the Night Visitors” created?",
+  "response": [
+    "doc_10455.txt",
+    "doc_10465.txt",
+    "doc_10467.txt",
+    "doc_10471.txt",
+    "doc_10466.txt"
+  ]
+}

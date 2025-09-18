@@ -1,0 +1,10 @@
+{
+  "query": "Besides “Nightmare at 20,000 Feet,” what other role is William Shatner famously known for?",
+  "response": [
+    "doc_15110.txt",
+    "doc_15116.txt",
+    "doc_15114.txt",
+    "doc_15122.txt",
+    "doc_15119.txt"
+  ]
+}

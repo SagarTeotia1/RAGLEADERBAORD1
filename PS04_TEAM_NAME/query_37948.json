@@ -1,0 +1,10 @@
+{
+  "query": "Which king’s reign was the period in which Malory completed his book?",
+  "response": [
+    "doc_22249.txt",
+    "doc_22251.txt",
+    "doc_22248.txt",
+    "doc_22255.txt",
+    "doc_22246.txt"
+  ]
+}

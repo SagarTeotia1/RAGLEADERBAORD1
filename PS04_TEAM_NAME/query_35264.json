@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, how does “Do That to Me One More Time” resemble another song’s melody?",
+  "response": [
+    "doc_20559.txt",
+    "doc_20558.txt",
+    "doc_20560.txt",
+    "doc_20561.txt",
+    "doc_20563.txt"
+  ]
+}

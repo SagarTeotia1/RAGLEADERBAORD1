@@ -1,0 +1,10 @@
+{
+  "query": "What role did Figaro play in the events leading up to Count Almaviva and Rosina’s relationship?",
+  "response": [
+    "doc_7942.txt",
+    "doc_7943.txt",
+    "doc_7941.txt",
+    "doc_7945.txt",
+    "doc_7940.txt"
+  ]
+}

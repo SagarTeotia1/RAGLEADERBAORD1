@@ -1,0 +1,10 @@
+{
+  "query": "What penalties are imposed on companies or countries illegally supplying arms to Syria?",
+  "response": [
+    "doc_20091.txt",
+    "doc_15259.txt",
+    "doc_15257.txt",
+    "doc_15263.txt",
+    "doc_987.txt"
+  ]
+}

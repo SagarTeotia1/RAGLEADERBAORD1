@@ -1,0 +1,10 @@
+{
+  "query": "What damage did the Southbridge Municipal Airport sustain in 2011?",
+  "response": [
+    "doc_4959.txt",
+    "doc_4958.txt",
+    "doc_16847.txt",
+    "doc_16839.txt",
+    "doc_16841.txt"
+  ]
+}

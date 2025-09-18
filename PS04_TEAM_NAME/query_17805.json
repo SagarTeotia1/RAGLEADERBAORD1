@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate mean thickness of the Antarctic ice sheet?",
+  "response": [
+    "doc_10332.txt",
+    "doc_10324.txt",
+    "doc_10326.txt",
+    "doc_10329.txt",
+    "doc_10325.txt"
+  ]
+}

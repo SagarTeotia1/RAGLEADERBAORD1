@@ -1,0 +1,10 @@
+{
+  "query": "What year did Clemson University’s football team choose a mascot?",
+  "response": [
+    "doc_20069.txt",
+    "doc_22651.txt",
+    "doc_6776.txt",
+    "doc_20073.txt",
+    "doc_24250.txt"
+  ]
+}

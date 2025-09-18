@@ -1,0 +1,10 @@
+{
+  "query": "What was Hank Aaron's annual salary when he signed with the Atlanta Braves?",
+  "response": [
+    "doc_23050.txt",
+    "doc_23045.txt",
+    "doc_23048.txt",
+    "doc_23047.txt",
+    "doc_23052.txt"
+  ]
+}

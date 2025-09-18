@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the regional assembly that follows the ACP-EU meeting?",
+  "response": [
+    "doc_14117.txt",
+    "doc_4058.txt",
+    "doc_17675.txt",
+    "doc_3746.txt",
+    "doc_4033.txt"
+  ]
+}

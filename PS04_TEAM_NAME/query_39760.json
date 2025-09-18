@@ -1,0 +1,10 @@
+{
+  "query": "Which Russian leader oversaw the initial invasion of Chechnya in 1994?",
+  "response": [
+    "doc_23268.txt",
+    "doc_23270.txt",
+    "doc_23267.txt",
+    "doc_23269.txt",
+    "doc_23265.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the speed limit described in the NHRA blog post?",
+  "response": [
+    "doc_9098.txt",
+    "doc_10488.txt",
+    "doc_9099.txt",
+    "doc_9088.txt",
+    "doc_22282.txt"
+  ]
+}

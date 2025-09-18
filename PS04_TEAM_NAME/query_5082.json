@@ -1,0 +1,10 @@
+{
+  "query": "What was a reported consequence of Japanese soldiers’ actions in Nanking, as described in one of the linked articles?",
+  "response": [
+    "doc_2972.txt",
+    "doc_2980.txt",
+    "doc_803.txt",
+    "doc_2975.txt",
+    "doc_12608.txt"
+  ]
+}

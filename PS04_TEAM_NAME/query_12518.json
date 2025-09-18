@@ -1,0 +1,10 @@
+{
+  "query": "What specific reason does France cite for maintaining its right to control the border with Belgium?",
+  "response": [
+    "doc_10820.txt",
+    "doc_3279.txt",
+    "doc_14622.txt",
+    "doc_7291.txt",
+    "doc_14617.txt"
+  ]
+}

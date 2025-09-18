@@ -1,0 +1,10 @@
+{
+  "query": "What action is being called for regarding the visa regime for EU citizens applying for entry visas to the US?",
+  "response": [
+    "doc_19898.txt",
+    "doc_19900.txt",
+    "doc_23429.txt",
+    "doc_22332.txt",
+    "doc_19901.txt"
+  ]
+}

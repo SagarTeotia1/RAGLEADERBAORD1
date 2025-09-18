@@ -1,0 +1,10 @@
+{
+  "query": "What year was the film *The Crow* released?",
+  "response": [
+    "doc_11148.txt",
+    "doc_1968.txt",
+    "doc_1969.txt",
+    "doc_7546.txt",
+    "doc_1967.txt"
+  ]
+}

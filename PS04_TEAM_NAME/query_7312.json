@@ -1,0 +1,10 @@
+{
+  "query": "What year was Mark Twain born?",
+  "response": [
+    "doc_20258.txt",
+    "doc_20262.txt",
+    "doc_4238.txt",
+    "doc_5165.txt",
+    "doc_8206.txt"
+  ]
+}

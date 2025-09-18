@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of the letter addressed by Frieda Brepoels and other MEPs to the President of the European Council, the President of the European Commission, and the Prime Minister of Spain?",
+  "response": [
+    "doc_2028.txt",
+    "doc_15776.txt",
+    "doc_14096.txt",
+    "doc_13164.txt",
+    "doc_723.txt"
+  ]
+}

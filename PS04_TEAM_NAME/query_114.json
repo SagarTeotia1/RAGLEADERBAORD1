@@ -1,0 +1,10 @@
+{
+  "query": "What was Henry Knox’s role in the American government?",
+  "response": [
+    "doc_51.txt",
+    "doc_55.txt",
+    "doc_44.txt",
+    "doc_50.txt",
+    "doc_40.txt"
+  ]
+}

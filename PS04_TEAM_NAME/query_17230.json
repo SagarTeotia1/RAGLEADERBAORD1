@@ -1,0 +1,10 @@
+{
+  "query": "What is the estimated total number of jobs lost in 2008 due to restructuring, according to the European Restructuring Monitor (ERM)?",
+  "response": [
+    "doc_9963.txt",
+    "doc_13915.txt",
+    "doc_9293.txt",
+    "doc_14322.txt",
+    "doc_5633.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What year did Garth Brooks release the album “Wind”?",
+  "response": [
+    "doc_9704.txt",
+    "doc_9697.txt",
+    "doc_9701.txt",
+    "doc_9700.txt",
+    "doc_9699.txt"
+  ]
+}

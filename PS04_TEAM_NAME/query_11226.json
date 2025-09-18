@@ -1,0 +1,10 @@
+{
+  "query": "What type of plant did the explorers find in Vinland?",
+  "response": [
+    "doc_6502.txt",
+    "doc_6501.txt",
+    "doc_6495.txt",
+    "doc_6497.txt",
+    "doc_6496.txt"
+  ]
+}

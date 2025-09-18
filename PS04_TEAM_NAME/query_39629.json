@@ -1,0 +1,10 @@
+{
+  "query": "What film did Omar Sharif and Lawrence make together?",
+  "response": [
+    "doc_23209.txt",
+    "doc_14656.txt",
+    "doc_16188.txt",
+    "doc_16175.txt",
+    "doc_14657.txt"
+  ]
+}

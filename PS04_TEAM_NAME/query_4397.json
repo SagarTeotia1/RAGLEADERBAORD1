@@ -1,0 +1,10 @@
+{
+  "query": "What was Dick Cheney’s primary place of upbringing?",
+  "response": [
+    "doc_2561.txt",
+    "doc_2562.txt",
+    "doc_2560.txt",
+    "doc_2564.txt",
+    "doc_2559.txt"
+  ]
+}

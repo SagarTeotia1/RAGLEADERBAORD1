@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the sculpture “Mademoiselle Pogany” created?",
+  "response": [
+    "doc_21748.txt",
+    "doc_21747.txt",
+    "doc_21751.txt",
+    "doc_21753.txt",
+    "doc_21750.txt"
+  ]
+}

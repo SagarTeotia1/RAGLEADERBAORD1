@@ -1,0 +1,10 @@
+{
+  "query": "Where did Gerhard Schwedes attend college and what notable game did his college team win?",
+  "response": [
+    "doc_20937.txt",
+    "doc_24240.txt",
+    "doc_20081.txt",
+    "doc_20067.txt",
+    "doc_20073.txt"
+  ]
+}

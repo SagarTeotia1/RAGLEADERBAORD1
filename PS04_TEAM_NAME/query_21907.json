@@ -1,0 +1,10 @@
+{
+  "query": "To whom is the President of the Council instructed to forward this resolution?",
+  "response": [
+    "doc_22885.txt",
+    "doc_8324.txt",
+    "doc_10308.txt",
+    "doc_19907.txt",
+    "doc_18367.txt"
+  ]
+}

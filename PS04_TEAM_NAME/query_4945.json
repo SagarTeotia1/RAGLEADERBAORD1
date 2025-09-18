@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what is a common error in English usage related to the phrase “a la”?",
+  "response": [
+    "doc_23904.txt",
+    "doc_9053.txt",
+    "doc_2884.txt",
+    "doc_17734.txt",
+    "doc_5805.txt"
+  ]
+}

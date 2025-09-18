@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, who was the musician who played ‘Tutti Frutti’ on the piano during a session?",
+  "response": [
+    "doc_13091.txt",
+    "doc_13095.txt",
+    "doc_13105.txt",
+    "doc_13100.txt",
+    "doc_9471.txt"
+  ]
+}

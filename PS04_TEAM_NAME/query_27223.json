@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate percentage of oil production in Saudi Arabia coming from its giant oil fields?",
+  "response": [
+    "doc_15722.txt",
+    "doc_15731.txt",
+    "doc_15732.txt",
+    "doc_15728.txt",
+    "doc_22946.txt"
+  ]
+}

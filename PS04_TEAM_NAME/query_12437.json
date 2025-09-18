@@ -1,0 +1,10 @@
+{
+  "query": "What was Gene Tunney’s professional boxing record, including the number of fights he went 151 with?",
+  "response": [
+    "doc_7230.txt",
+    "doc_7232.txt",
+    "doc_7220.txt",
+    "doc_7231.txt",
+    "doc_7223.txt"
+  ]
+}

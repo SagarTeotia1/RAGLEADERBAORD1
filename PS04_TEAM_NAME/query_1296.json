@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Anne Francis nominated for an Emmy for *Honey West*?",
+  "response": [
+    "doc_742.txt",
+    "doc_10357.txt",
+    "doc_1486.txt",
+    "doc_20925.txt",
+    "doc_14400.txt"
+  ]
+}

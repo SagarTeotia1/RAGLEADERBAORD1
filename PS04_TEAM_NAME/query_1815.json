@@ -1,0 +1,10 @@
+{
+  "query": "Who was the President-in-Office of the Council during the time period covered by this document?",
+  "response": [
+    "doc_8324.txt",
+    "doc_10308.txt",
+    "doc_13387.txt",
+    "doc_4133.txt",
+    "doc_13386.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Besides humans, what other animals can be affected by Bordetella pertussis infections?",
+  "response": [
+    "doc_11385.txt",
+    "doc_11387.txt",
+    "doc_11391.txt",
+    "doc_11394.txt",
+    "doc_11386.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Jessica Alba researching for her character?",
+  "response": [
+    "doc_14605.txt",
+    "doc_14601.txt",
+    "doc_4589.txt",
+    "doc_7560.txt",
+    "doc_7513.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the Sacramento River’s ultimate destination?",
+  "response": [
+    "doc_3147.txt",
+    "doc_3153.txt",
+    "doc_3152.txt",
+    "doc_3144.txt",
+    "doc_3154.txt"
+  ]
+}

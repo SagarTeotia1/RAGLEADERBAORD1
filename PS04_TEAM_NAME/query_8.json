@@ -1,0 +1,10 @@
+{
+  "query": "Where is the Georgia State University Library located?",
+  "response": [
+    "doc_17314.txt",
+    "doc_17316.txt",
+    "doc_973.txt",
+    "doc_17313.txt",
+    "doc_3.txt"
+  ]
+}

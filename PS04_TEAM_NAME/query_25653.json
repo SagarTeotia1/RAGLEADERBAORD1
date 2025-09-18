@@ -1,0 +1,10 @@
+{
+  "query": "In 1624, who wrote “The Generall Historie of Virginia, New-England, and the Summer Isles”?",
+  "response": [
+    "doc_14862.txt",
+    "doc_14858.txt",
+    "doc_14859.txt",
+    "doc_14861.txt",
+    "doc_14863.txt"
+  ]
+}

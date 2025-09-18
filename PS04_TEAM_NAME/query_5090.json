@@ -1,0 +1,10 @@
+{
+  "query": "What type of music was used in Japanese propaganda during World War II?",
+  "response": [
+    "doc_797.txt",
+    "doc_803.txt",
+    "doc_2980.txt",
+    "doc_802.txt",
+    "doc_787.txt"
+  ]
+}

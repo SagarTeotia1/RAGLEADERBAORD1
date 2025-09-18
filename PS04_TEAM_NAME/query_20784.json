@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is Terpsichore associated with?",
+  "response": [
+    "doc_11998.txt",
+    "doc_12000.txt",
+    "doc_12002.txt",
+    "doc_11999.txt",
+    "doc_12001.txt"
+  ]
+}

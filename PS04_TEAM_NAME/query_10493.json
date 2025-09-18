@@ -1,0 +1,10 @@
+{
+  "query": "What role did Skadi play in the mythology, as described in the passage?",
+  "response": [
+    "doc_6077.txt",
+    "doc_6090.txt",
+    "doc_6091.txt",
+    "doc_6094.txt",
+    "doc_6089.txt"
+  ]
+}

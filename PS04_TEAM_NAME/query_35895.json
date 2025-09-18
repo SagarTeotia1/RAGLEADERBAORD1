@@ -1,0 +1,10 @@
+{
+  "query": "Which films received multiple nominations at the 54th Academy Awards?",
+  "response": [
+    "doc_21160.txt",
+    "doc_4924.txt",
+    "doc_20924.txt",
+    "doc_16189.txt",
+    "doc_16188.txt"
+  ]
+}

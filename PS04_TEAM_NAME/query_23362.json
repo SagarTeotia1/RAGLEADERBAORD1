@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what is a Christian response to the superstition surrounding Halloween?",
+  "response": [
+    "doc_103.txt",
+    "doc_95.txt",
+    "doc_101.txt",
+    "doc_106.txt",
+    "doc_105.txt"
+  ]
+}

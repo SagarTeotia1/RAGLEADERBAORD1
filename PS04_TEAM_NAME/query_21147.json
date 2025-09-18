@@ -1,0 +1,10 @@
+{
+  "query": "What type of chocolate is suggested in the \"Melissa Clark\" article for a specific recipe?",
+  "response": [
+    "doc_12221.txt",
+    "doc_12207.txt",
+    "doc_12219.txt",
+    "doc_12203.txt",
+    "doc_23455.txt"
+  ]
+}

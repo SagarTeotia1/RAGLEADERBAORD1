@@ -1,0 +1,10 @@
+{
+  "query": "What word is the longest commonly used word in the English language?",
+  "response": [
+    "doc_8261.txt",
+    "doc_14030.txt",
+    "doc_16497.txt",
+    "doc_20893.txt",
+    "doc_12379.txt"
+  ]
+}

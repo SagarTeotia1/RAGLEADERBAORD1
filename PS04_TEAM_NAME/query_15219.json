@@ -1,0 +1,10 @@
+{
+  "query": "Which designer created a custom bridal gown for Hillary Clinton?",
+  "response": [
+    "doc_8833.txt",
+    "doc_8821.txt",
+    "doc_6735.txt",
+    "doc_8832.txt",
+    "doc_6731.txt"
+  ]
+}

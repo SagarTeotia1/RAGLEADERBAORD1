@@ -1,0 +1,10 @@
+{
+  "query": "Which kingdom emerged from the Frankish tribes, and what was its approximate timeframe of rule?",
+  "response": [
+    "doc_7207.txt",
+    "doc_7216.txt",
+    "doc_7210.txt",
+    "doc_7206.txt",
+    "doc_10151.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the occupation of the actor who played the red superhero in Power Rangers?",
+  "response": [
+    "doc_15400.txt",
+    "doc_13787.txt",
+    "doc_15399.txt",
+    "doc_15402.txt",
+    "doc_18942.txt"
+  ]
+}

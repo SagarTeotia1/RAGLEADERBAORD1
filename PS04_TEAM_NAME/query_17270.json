@@ -1,0 +1,10 @@
+{
+  "query": "In the case of Ronald L. Anderson, what was the judge’s reaction to the suggestion that he and another defendant pray together?",
+  "response": [
+    "doc_10000.txt",
+    "doc_9541.txt",
+    "doc_9539.txt",
+    "doc_8578.txt",
+    "doc_9542.txt"
+  ]
+}

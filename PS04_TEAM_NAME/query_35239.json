@@ -1,0 +1,10 @@
+{
+  "query": "What type of novel did Charles Dickens draw upon when writing *Oliver Twist*?",
+  "response": [
+    "doc_20546.txt",
+    "doc_20538.txt",
+    "doc_20539.txt",
+    "doc_20550.txt",
+    "doc_20548.txt"
+  ]
+}

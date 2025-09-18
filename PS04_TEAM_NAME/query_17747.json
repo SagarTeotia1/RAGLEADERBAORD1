@@ -1,0 +1,10 @@
+{
+  "query": "Which MLB player was featured as the cover athlete for MLB 08: The Show?",
+  "response": [
+    "doc_10293.txt",
+    "doc_10292.txt",
+    "doc_10294.txt",
+    "doc_2369.txt",
+    "doc_2368.txt"
+  ]
+}

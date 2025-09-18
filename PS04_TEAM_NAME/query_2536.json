@@ -1,0 +1,10 @@
+{
+  "query": "What are some examples of British words used to describe feeling unwell?",
+  "response": [
+    "doc_1501.txt",
+    "doc_11729.txt",
+    "doc_1496.txt",
+    "doc_11713.txt",
+    "doc_2888.txt"
+  ]
+}

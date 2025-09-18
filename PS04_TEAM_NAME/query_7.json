@@ -1,0 +1,10 @@
+{
+  "query": "What is the height of the Prudential Tower?",
+  "response": [
+    "doc_17318.txt",
+    "doc_17315.txt",
+    "doc_4.txt",
+    "doc_17316.txt",
+    "doc_14169.txt"
+  ]
+}

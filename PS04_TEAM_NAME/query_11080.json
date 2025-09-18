@@ -1,0 +1,10 @@
+{
+  "query": "Which political groups were represented in the debate regarding free movement of workers for Romanian and Bulgarian citizens?",
+  "response": [
+    "doc_6410.txt",
+    "doc_8934.txt",
+    "doc_3589.txt",
+    "doc_2409.txt",
+    "doc_20518.txt"
+  ]
+}

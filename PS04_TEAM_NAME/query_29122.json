@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what did Sylvester Stallone initially do with copies of films?",
+  "response": [
+    "doc_16966.txt",
+    "doc_16951.txt",
+    "doc_16950.txt",
+    "doc_16961.txt",
+    "doc_16957.txt"
+  ]
+}

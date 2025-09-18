@@ -1,0 +1,10 @@
+{
+  "query": "What is Gallaudet University’s primary focus regarding its undergraduate students?",
+  "response": [
+    "doc_10309.txt",
+    "doc_10310.txt",
+    "doc_10312.txt",
+    "doc_10311.txt",
+    "doc_10313.txt"
+  ]
+}

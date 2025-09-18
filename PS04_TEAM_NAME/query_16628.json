@@ -1,0 +1,10 @@
+{
+  "query": "Which admiral, alongside William Goodenough, is faulted for tactical errors during the Battle of Heligoland Bight?",
+  "response": [
+    "doc_9642.txt",
+    "doc_9643.txt",
+    "doc_9627.txt",
+    "doc_9626.txt",
+    "doc_9638.txt"
+  ]
+}

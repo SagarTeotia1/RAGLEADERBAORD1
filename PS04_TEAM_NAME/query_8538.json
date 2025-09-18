@@ -1,0 +1,10 @@
+{
+  "query": "According to the D Magazine article, what spirits were featured in a cocktail pairing dinner?",
+  "response": [
+    "doc_4947.txt",
+    "doc_21551.txt",
+    "doc_4944.txt",
+    "doc_4946.txt",
+    "doc_4948.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of spaces are described as being present at Concordia University?",
+  "response": [
+    "doc_18078.txt",
+    "doc_18077.txt",
+    "doc_4177.txt",
+    "doc_18086.txt",
+    "doc_18088.txt"
+  ]
+}

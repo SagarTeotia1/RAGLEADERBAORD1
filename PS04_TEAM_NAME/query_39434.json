@@ -1,0 +1,10 @@
+{
+  "query": "What war games are South Korea and the US currently planning?",
+  "response": [
+    "doc_18396.txt",
+    "doc_16200.txt",
+    "doc_16206.txt",
+    "doc_16041.txt",
+    "doc_18399.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was Leopold II of Belgium?",
+  "response": [
+    "doc_14617.txt",
+    "doc_10141.txt",
+    "doc_10143.txt",
+    "doc_10146.txt",
+    "doc_14621.txt"
+  ]
+}

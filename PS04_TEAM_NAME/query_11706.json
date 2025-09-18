@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the book E.G. Waterhouse wrote with the author?",
+  "response": [
+    "doc_1445.txt",
+    "doc_748.txt",
+    "doc_14661.txt",
+    "doc_752.txt",
+    "doc_1444.txt"
+  ]
+}

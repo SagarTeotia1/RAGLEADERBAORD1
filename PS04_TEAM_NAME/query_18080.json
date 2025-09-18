@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what type of performance did Viva Bianca participate in as a child?",
+  "response": [
+    "doc_10462.txt",
+    "doc_17096.txt",
+    "doc_22630.txt",
+    "doc_22622.txt",
+    "doc_22624.txt"
+  ]
+}

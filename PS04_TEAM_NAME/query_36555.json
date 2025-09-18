@@ -1,0 +1,10 @@
+{
+  "query": "What is the Dynamic Plaque, and what organization created it?",
+  "response": [
+    "doc_14120.txt",
+    "doc_7149.txt",
+    "doc_7148.txt",
+    "doc_9369.txt",
+    "doc_9364.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What role did Molotov play in World War Two?",
+  "response": [
+    "doc_10775.txt",
+    "doc_10776.txt",
+    "doc_15923.txt",
+    "doc_15917.txt",
+    "doc_10771.txt"
+  ]
+}

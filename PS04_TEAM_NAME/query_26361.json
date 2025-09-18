@@ -1,0 +1,10 @@
+{
+  "query": "What was a notable challenge faced by Joe Louis after his defeat by Max Schmeling?",
+  "response": [
+    "doc_15329.txt",
+    "doc_15330.txt",
+    "doc_7237.txt",
+    "doc_15332.txt",
+    "doc_15343.txt"
+  ]
+}

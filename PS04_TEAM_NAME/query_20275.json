@@ -1,0 +1,10 @@
+{
+  "query": "In 1930, who did H.L. Mencken marry?",
+  "response": [
+    "doc_11684.txt",
+    "doc_11682.txt",
+    "doc_11683.txt",
+    "doc_19547.txt",
+    "doc_19551.txt"
+  ]
+}

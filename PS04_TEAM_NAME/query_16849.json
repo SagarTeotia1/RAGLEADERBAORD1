@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the King’s College where Alan Turing worked on codebreaking efforts?",
+  "response": [
+    "doc_9766.txt",
+    "doc_9761.txt",
+    "doc_5308.txt",
+    "doc_5316.txt",
+    "doc_9755.txt"
+  ]
+}

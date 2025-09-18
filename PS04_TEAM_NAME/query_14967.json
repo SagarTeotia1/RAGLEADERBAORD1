@@ -1,0 +1,10 @@
+{
+  "query": "What coast of Iberia did the animals swim to?",
+  "response": [
+    "doc_8684.txt",
+    "doc_23169.txt",
+    "doc_10367.txt",
+    "doc_8685.txt",
+    "doc_15798.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many species are currently included within the genus “Lophodermium”?",
+  "response": [
+    "doc_20057.txt",
+    "doc_2950.txt",
+    "doc_19031.txt",
+    "doc_20056.txt",
+    "doc_2951.txt"
+  ]
+}

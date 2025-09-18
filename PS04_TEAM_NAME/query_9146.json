@@ -1,0 +1,10 @@
+{
+  "query": "What states were included in the cake mentioned in the July 2007 Glasgow, Kentucky website?",
+  "response": [
+    "doc_21638.txt",
+    "doc_1357.txt",
+    "doc_21647.txt",
+    "doc_1352.txt",
+    "doc_21636.txt"
+  ]
+}

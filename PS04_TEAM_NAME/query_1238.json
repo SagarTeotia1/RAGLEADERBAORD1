@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what specific action is causing offense to visitors in Boothbay Harbor?",
+  "response": [
+    "doc_15354.txt",
+    "doc_15355.txt",
+    "doc_15795.txt",
+    "doc_15356.txt",
+    "doc_15360.txt"
+  ]
+}

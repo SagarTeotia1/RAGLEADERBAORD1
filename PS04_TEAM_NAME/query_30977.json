@@ -1,0 +1,10 @@
+{
+  "query": "What event did Ferguson attend, and when did it take place?",
+  "response": [
+    "doc_22758.txt",
+    "doc_22762.txt",
+    "doc_17275.txt",
+    "doc_4966.txt",
+    "doc_8981.txt"
+  ]
+}

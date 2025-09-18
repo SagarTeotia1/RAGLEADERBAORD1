@@ -1,0 +1,10 @@
+{
+  "query": "On which television network did the first episode of “Lady for a Day” air?",
+  "response": [
+    "doc_12270.txt",
+    "doc_22854.txt",
+    "doc_15013.txt",
+    "doc_3741.txt",
+    "doc_1622.txt"
+  ]
+}

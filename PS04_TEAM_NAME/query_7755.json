@@ -1,0 +1,10 @@
+{
+  "query": "In what city and state was the AFT originally founded?",
+  "response": [
+    "doc_4504.txt",
+    "doc_4521.txt",
+    "doc_4503.txt",
+    "doc_4508.txt",
+    "doc_6608.txt"
+  ]
+}

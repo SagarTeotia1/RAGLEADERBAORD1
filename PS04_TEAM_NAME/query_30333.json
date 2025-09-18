@@ -1,0 +1,10 @@
+{
+  "query": "What was the release format for “Tooth Fairy” after its initial theatrical release?",
+  "response": [
+    "doc_23509.txt",
+    "doc_23511.txt",
+    "doc_23510.txt",
+    "doc_10199.txt",
+    "doc_9710.txt"
+  ]
+}

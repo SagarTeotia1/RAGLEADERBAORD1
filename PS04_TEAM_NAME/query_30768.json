@@ -1,0 +1,10 @@
+{
+  "query": "What was John le Carré’s profession before becoming a full-time author?",
+  "response": [
+    "doc_19892.txt",
+    "doc_19891.txt",
+    "doc_210.txt",
+    "doc_23809.txt",
+    "doc_23799.txt"
+  ]
+}

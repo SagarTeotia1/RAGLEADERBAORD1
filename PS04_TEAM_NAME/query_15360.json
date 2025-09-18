@@ -1,0 +1,10 @@
+{
+  "query": "According to the rapporteur, what should European funding for the environment *not* be used for?",
+  "response": [
+    "doc_8890.txt",
+    "doc_8875.txt",
+    "doc_8889.txt",
+    "doc_9175.txt",
+    "doc_17588.txt"
+  ]
+}

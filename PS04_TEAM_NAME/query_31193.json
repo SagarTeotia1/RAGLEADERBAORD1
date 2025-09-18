@@ -1,0 +1,10 @@
+{
+  "query": "What was the cheapest passage option on passenger ships like the Titanic?",
+  "response": [
+    "doc_18157.txt",
+    "doc_21099.txt",
+    "doc_21097.txt",
+    "doc_21106.txt",
+    "doc_21102.txt"
+  ]
+}

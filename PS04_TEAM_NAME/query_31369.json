@@ -1,0 +1,10 @@
+{
+  "query": "What specific word appears 145 times in the “Brown Corpus list”?",
+  "response": [
+    "doc_16497.txt",
+    "doc_16498.txt",
+    "doc_14031.txt",
+    "doc_6427.txt",
+    "doc_21331.txt"
+  ]
+}

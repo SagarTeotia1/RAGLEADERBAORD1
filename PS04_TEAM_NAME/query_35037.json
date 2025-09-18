@@ -1,0 +1,10 @@
+{
+  "query": "When was the magazine *Dance and Dancers* founded?",
+  "response": [
+    "doc_19811.txt",
+    "doc_18766.txt",
+    "doc_20851.txt",
+    "doc_15658.txt",
+    "doc_15663.txt"
+  ]
+}

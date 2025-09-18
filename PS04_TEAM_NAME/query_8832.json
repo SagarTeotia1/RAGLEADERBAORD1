@@ -1,0 +1,10 @@
+{
+  "query": "Besides Europe and South America, what other regions are mentioned as places where the legend of El Dorado was sought?",
+  "response": [
+    "doc_5099.txt",
+    "doc_5109.txt",
+    "doc_5100.txt",
+    "doc_5110.txt",
+    "doc_5098.txt"
+  ]
+}

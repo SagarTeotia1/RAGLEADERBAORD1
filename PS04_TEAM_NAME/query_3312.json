@@ -1,0 +1,10 @@
+{
+  "query": "What themes does the video “Watchmen” playfully critique?",
+  "response": [
+    "doc_11155.txt",
+    "doc_10107.txt",
+    "doc_10106.txt",
+    "doc_17870.txt",
+    "doc_21371.txt"
+  ]
+}

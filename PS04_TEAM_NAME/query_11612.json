@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the 2011 Tikrit assault?",
+  "response": [
+    "doc_13491.txt",
+    "doc_13132.txt",
+    "doc_13133.txt",
+    "doc_24082.txt",
+    "doc_13134.txt"
+  ]
+}

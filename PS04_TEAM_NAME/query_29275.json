@@ -1,0 +1,10 @@
+{
+  "query": "What is the family of five from Austria visiting in France?",
+  "response": [
+    "doc_8646.txt",
+    "doc_8647.txt",
+    "doc_8638.txt",
+    "doc_8640.txt",
+    "doc_8648.txt"
+  ]
+}

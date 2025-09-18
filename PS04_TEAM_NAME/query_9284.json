@@ -1,0 +1,10 @@
+{
+  "query": "Which television series was adapted from Terry Pratchett’s book “Soul Music”?",
+  "response": [
+    "doc_19019.txt",
+    "doc_19014.txt",
+    "doc_14984.txt",
+    "doc_19013.txt",
+    "doc_222.txt"
+  ]
+}

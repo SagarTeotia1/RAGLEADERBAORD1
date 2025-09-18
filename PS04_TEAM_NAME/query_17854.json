@@ -1,0 +1,10 @@
+{
+  "query": "What concessions has Staples already made in negotiations with the FTC?",
+  "response": [
+    "doc_10342.txt",
+    "doc_10346.txt",
+    "doc_10339.txt",
+    "doc_10340.txt",
+    "doc_10344.txt"
+  ]
+}

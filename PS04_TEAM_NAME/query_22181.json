@@ -1,0 +1,10 @@
+{
+  "query": "In what state is *The Ox-Bow Incident* set?",
+  "response": [
+    "doc_12794.txt",
+    "doc_12792.txt",
+    "doc_12800.txt",
+    "doc_12795.txt",
+    "doc_12796.txt"
+  ]
+}

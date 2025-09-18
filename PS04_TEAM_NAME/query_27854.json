@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate area covered by the two Koreas following the division of the peninsula?",
+  "response": [
+    "doc_16200.txt",
+    "doc_16205.txt",
+    "doc_16201.txt",
+    "doc_16206.txt",
+    "doc_16199.txt"
+  ]
+}

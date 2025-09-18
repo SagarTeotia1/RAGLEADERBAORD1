@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a characteristic that distinguishes British English from other English variations?",
+  "response": [
+    "doc_2883.txt",
+    "doc_2885.txt",
+    "doc_2888.txt",
+    "doc_2889.txt",
+    "doc_14713.txt"
+  ]
+}

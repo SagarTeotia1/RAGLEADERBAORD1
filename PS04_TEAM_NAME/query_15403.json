@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the reason the lion did not kill Samson in the womb?",
+  "response": [
+    "doc_8907.txt",
+    "doc_8902.txt",
+    "doc_8906.txt",
+    "doc_8901.txt",
+    "doc_8905.txt"
+  ]
+}

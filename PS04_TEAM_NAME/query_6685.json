@@ -1,0 +1,10 @@
+{
+  "query": "At what age did Samuel Barber die?",
+  "response": [
+    "doc_3841.txt",
+    "doc_3840.txt",
+    "doc_3843.txt",
+    "doc_3558.txt",
+    "doc_15242.txt"
+  ]
+}

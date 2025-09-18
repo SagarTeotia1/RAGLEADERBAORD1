@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s role in the discussions regarding ship recycling facilities?",
+  "response": [
+    "doc_12226.txt",
+    "doc_12225.txt",
+    "doc_9588.txt",
+    "doc_23628.txt",
+    "doc_23629.txt"
+  ]
+}

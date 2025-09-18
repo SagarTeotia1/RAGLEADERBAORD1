@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the outcome of the Ponta Delgada court’s decision regarding the interim injunction?",
+  "response": [
+    "doc_6370.txt",
+    "doc_21498.txt",
+    "doc_12031.txt",
+    "doc_12804.txt",
+    "doc_10822.txt"
+  ]
+}

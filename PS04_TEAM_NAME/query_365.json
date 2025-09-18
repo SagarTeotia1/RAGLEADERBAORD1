@@ -1,0 +1,10 @@
+{
+  "query": "Where did the first major battle of the American Civil War take place on Northern soil?",
+  "response": [
+    "doc_200.txt",
+    "doc_198.txt",
+    "doc_206.txt",
+    "doc_194.txt",
+    "doc_190.txt"
+  ]
+}

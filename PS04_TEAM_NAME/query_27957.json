@@ -1,0 +1,10 @@
+{
+  "query": "What is Pope Francis doing to promote better relations between Christians and Muslims?",
+  "response": [
+    "doc_16245.txt",
+    "doc_16233.txt",
+    "doc_16239.txt",
+    "doc_16241.txt",
+    "doc_16243.txt"
+  ]
+}

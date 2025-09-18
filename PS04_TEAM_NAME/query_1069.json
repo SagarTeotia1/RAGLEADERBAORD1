@@ -1,0 +1,10 @@
+{
+  "query": "Which film series was written, directed, and produced by Ram Gopal Varma and based on the Indian mafia organization D-Company?",
+  "response": [
+    "doc_597.txt",
+    "doc_4748.txt",
+    "doc_4746.txt",
+    "doc_5434.txt",
+    "doc_5433.txt"
+  ]
+}

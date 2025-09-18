@@ -1,0 +1,10 @@
+{
+  "query": "Which country put a man in orbit before the United States?",
+  "response": [
+    "doc_619.txt",
+    "doc_607.txt",
+    "doc_618.txt",
+    "doc_614.txt",
+    "doc_605.txt"
+  ]
+}

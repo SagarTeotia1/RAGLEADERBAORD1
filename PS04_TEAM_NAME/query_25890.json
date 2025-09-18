@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was a key goal of Reza Shah?",
+  "response": [
+    "doc_15055.txt",
+    "doc_9575.txt",
+    "doc_9574.txt",
+    "doc_9578.txt",
+    "doc_9583.txt"
+  ]
+}

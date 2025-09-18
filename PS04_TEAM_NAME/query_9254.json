@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a key characteristic of Scotland that contributes to its appeal?",
+  "response": [
+    "doc_8430.txt",
+    "doc_8429.txt",
+    "doc_8432.txt",
+    "doc_5341.txt",
+    "doc_386.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what is the common association with the letter ‘X’ in the word Xmas?",
+  "response": [
+    "doc_12128.txt",
+    "doc_12129.txt",
+    "doc_12132.txt",
+    "doc_9655.txt",
+    "doc_9652.txt"
+  ]
+}

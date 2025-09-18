@@ -1,0 +1,10 @@
+{
+  "query": "According to data from Member States, what are the approximate recreational catches of sea bass and cod?",
+  "response": [
+    "doc_12086.txt",
+    "doc_10572.txt",
+    "doc_12106.txt",
+    "doc_20099.txt",
+    "doc_12110.txt"
+  ]
+}

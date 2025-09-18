@@ -1,0 +1,10 @@
+{
+  "query": "What is the largest ice cap in the Arctic, and where is it located?",
+  "response": [
+    "doc_10317.txt",
+    "doc_10320.txt",
+    "doc_10319.txt",
+    "doc_10326.txt",
+    "doc_10335.txt"
+  ]
+}

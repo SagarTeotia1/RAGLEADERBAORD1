@@ -1,0 +1,10 @@
+{
+  "query": "Besides “Sleeping Muse,” what other sculpture did Brancusi make “many versions” of in the following years?",
+  "response": [
+    "doc_21751.txt",
+    "doc_21749.txt",
+    "doc_21748.txt",
+    "doc_21750.txt",
+    "doc_21747.txt"
+  ]
+}

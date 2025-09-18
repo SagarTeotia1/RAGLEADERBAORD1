@@ -1,0 +1,10 @@
+{
+  "query": "Which cities are served by U.S. Route 63 in Missouri?",
+  "response": [
+    "doc_21167.txt",
+    "doc_21166.txt",
+    "doc_21164.txt",
+    "doc_21161.txt",
+    "doc_21168.txt"
+  ]
+}

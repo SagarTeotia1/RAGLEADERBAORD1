@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the vote did Thomas receive in Cleveland?",
+  "response": [
+    "doc_23156.txt",
+    "doc_5211.txt",
+    "doc_3813.txt",
+    "doc_3812.txt",
+    "doc_5966.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What architectural style is Trinity’s Church in New Haven?",
+  "response": [
+    "doc_22826.txt",
+    "doc_22813.txt",
+    "doc_11197.txt",
+    "doc_22827.txt",
+    "doc_22824.txt"
+  ]
+}

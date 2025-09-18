@@ -1,0 +1,10 @@
+{
+  "query": "Which village is now the county seat of Grafton County, New Hampshire?",
+  "response": [
+    "doc_3187.txt",
+    "doc_3186.txt",
+    "doc_3185.txt",
+    "doc_4307.txt",
+    "doc_4310.txt"
+  ]
+}

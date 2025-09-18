@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of EU oil consumption is attributed to the transport sector, and what portion of that is handled by cars?",
+  "response": [
+    "doc_175.txt",
+    "doc_19180.txt",
+    "doc_19177.txt",
+    "doc_19176.txt",
+    "doc_14448.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the atmosphere like in the United States during 2016, as indicated by the passage?",
+  "response": [
+    "doc_16473.txt",
+    "doc_16472.txt",
+    "doc_7697.txt",
+    "doc_16471.txt",
+    "doc_2475.txt"
+  ]
+}

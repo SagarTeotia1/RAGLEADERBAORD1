@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what specific international conventions does Turkmenistan have obligations under?",
+  "response": [
+    "doc_19522.txt",
+    "doc_488.txt",
+    "doc_489.txt",
+    "doc_490.txt",
+    "doc_7120.txt"
+  ]
+}

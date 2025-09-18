@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of Catherine de Medici’s father?",
+  "response": [
+    "doc_23746.txt",
+    "doc_23753.txt",
+    "doc_23748.txt",
+    "doc_23747.txt",
+    "doc_23754.txt"
+  ]
+}

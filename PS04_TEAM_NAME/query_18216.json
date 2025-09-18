@@ -1,0 +1,10 @@
+{
+  "query": "What does “G” stand for in the passage?",
+  "response": [
+    "doc_18332.txt",
+    "doc_3652.txt",
+    "doc_12393.txt",
+    "doc_2660.txt",
+    "doc_12132.txt"
+  ]
+}

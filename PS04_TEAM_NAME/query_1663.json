@@ -1,0 +1,10 @@
+{
+  "query": "What century did an American chess prodigy cross the Atlantic?",
+  "response": [
+    "doc_953.txt",
+    "doc_762.txt",
+    "doc_748.txt",
+    "doc_749.txt",
+    "doc_8207.txt"
+  ]
+}

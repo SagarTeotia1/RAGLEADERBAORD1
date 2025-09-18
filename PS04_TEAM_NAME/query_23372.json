@@ -1,0 +1,10 @@
+{
+  "query": "What two cities are identified as centers of Christianity – one from the East and one from the West?",
+  "response": [
+    "doc_5419.txt",
+    "doc_14745.txt",
+    "doc_18503.txt",
+    "doc_22401.txt",
+    "doc_12142.txt"
+  ]
+}

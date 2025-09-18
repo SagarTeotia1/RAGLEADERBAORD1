@@ -1,0 +1,10 @@
+{
+  "query": "What architectural movement is associated with the design seen in the movie “Goldfinger”?",
+  "response": [
+    "doc_9790.txt",
+    "doc_9789.txt",
+    "doc_9788.txt",
+    "doc_9792.txt",
+    "doc_9786.txt"
+  ]
+}

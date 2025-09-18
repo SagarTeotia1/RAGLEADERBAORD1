@@ -1,0 +1,10 @@
+{
+  "query": "According to Scheinman, what is the benefit of these changes?",
+  "response": [
+    "doc_24038.txt",
+    "doc_7003.txt",
+    "doc_20806.txt",
+    "doc_20818.txt",
+    "doc_20841.txt"
+  ]
+}

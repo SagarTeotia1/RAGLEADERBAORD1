@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a benefit of having a Yankees pack?",
+  "response": [
+    "doc_12437.txt",
+    "doc_12436.txt",
+    "doc_12446.txt",
+    "doc_1094.txt",
+    "doc_12438.txt"
+  ]
+}

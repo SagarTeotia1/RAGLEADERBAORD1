@@ -1,0 +1,10 @@
+{
+  "query": "What is Dr. Mae-Wan Ho’s primary concern regarding atmospheric changes?",
+  "response": [
+    "doc_12697.txt",
+    "doc_19799.txt",
+    "doc_19798.txt",
+    "doc_12696.txt",
+    "doc_12692.txt"
+  ]
+}

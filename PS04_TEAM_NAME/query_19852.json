@@ -1,0 +1,10 @@
+{
+  "query": "What is the origin of the name “Santa Claus”?",
+  "response": [
+    "doc_11446.txt",
+    "doc_11461.txt",
+    "doc_11455.txt",
+    "doc_11442.txt",
+    "doc_11450.txt"
+  ]
+}

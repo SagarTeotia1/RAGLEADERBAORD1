@@ -1,0 +1,10 @@
+{
+  "query": "Who else died in the 1991 plane crash along with Heinz?",
+  "response": [
+    "doc_2031.txt",
+    "doc_2045.txt",
+    "doc_2034.txt",
+    "doc_2035.txt",
+    "doc_2033.txt"
+  ]
+}

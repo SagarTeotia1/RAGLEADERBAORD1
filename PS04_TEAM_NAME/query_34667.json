@@ -1,0 +1,10 @@
+{
+  "query": "According to the article titled \"The Frugal Magic of the \\\"Five Ingredient Crock Pot Meal\\\"\", what type of liquid is recommended to cover ingredients in a crock pot?",
+  "response": [
+    "doc_10427.txt",
+    "doc_10430.txt",
+    "doc_21702.txt",
+    "doc_21694.txt",
+    "doc_21695.txt"
+  ]
+}

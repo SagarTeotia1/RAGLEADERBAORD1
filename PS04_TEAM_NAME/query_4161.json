@@ -1,0 +1,10 @@
+{
+  "query": "How much money has been spent rehabilitating buildings in Virginia?",
+  "response": [
+    "doc_2424.txt",
+    "doc_20719.txt",
+    "doc_20722.txt",
+    "doc_2423.txt",
+    "doc_2430.txt"
+  ]
+}

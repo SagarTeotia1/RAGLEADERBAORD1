@@ -1,0 +1,10 @@
+{
+  "query": "Besides the fisheries sector regulations, what other policy areas did the European Parliament issue resolutions on (e.g., oil supply, weapons conventions)?",
+  "response": [
+    "doc_13460.txt",
+    "doc_17615.txt",
+    "doc_15419.txt",
+    "doc_20092.txt",
+    "doc_20102.txt"
+  ]
+}

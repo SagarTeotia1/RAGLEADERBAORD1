@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how old is the Greek shipwreck mentioned in the passage?",
+  "response": [
+    "doc_20207.txt",
+    "doc_20213.txt",
+    "doc_9931.txt",
+    "doc_3876.txt",
+    "doc_20208.txt"
+  ]
+}

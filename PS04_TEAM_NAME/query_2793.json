@@ -1,0 +1,10 @@
+{
+  "query": "In 1927, what did Rita do for the first time?",
+  "response": [
+    "doc_10830.txt",
+    "doc_5165.txt",
+    "doc_12672.txt",
+    "doc_22854.txt",
+    "doc_1334.txt"
+  ]
+}

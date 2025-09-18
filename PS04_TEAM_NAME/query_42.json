@@ -1,0 +1,10 @@
+{
+  "query": "Which environmental directives were considered by the Commission in assessing the project’s compliance?",
+  "response": [
+    "doc_9770.txt",
+    "doc_27.txt",
+    "doc_4870.txt",
+    "doc_5494.txt",
+    "doc_26.txt"
+  ]
+}

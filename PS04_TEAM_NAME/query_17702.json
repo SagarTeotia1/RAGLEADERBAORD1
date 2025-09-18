@@ -1,0 +1,10 @@
+{
+  "query": "Where does Fairfax matriculate to the university?",
+  "response": [
+    "doc_10309.txt",
+    "doc_19365.txt",
+    "doc_17284.txt",
+    "doc_10310.txt",
+    "doc_17288.txt"
+  ]
+}

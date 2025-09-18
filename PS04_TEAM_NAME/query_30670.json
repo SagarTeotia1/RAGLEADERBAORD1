@@ -1,0 +1,10 @@
+{
+  "query": "What is the Holmenkollen Ski Museum’s significance in terms of skiing history?",
+  "response": [
+    "doc_17855.txt",
+    "doc_17851.txt",
+    "doc_17858.txt",
+    "doc_17863.txt",
+    "doc_17856.txt"
+  ]
+}

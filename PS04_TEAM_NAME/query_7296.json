@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided documents, what are some specific pine species mentioned (e.g., Jack Pine, Ponderosa Pine)?",
+  "response": [
+    "doc_4224.txt",
+    "doc_4220.txt",
+    "doc_4227.txt",
+    "doc_4221.txt",
+    "doc_4226.txt"
+  ]
+}

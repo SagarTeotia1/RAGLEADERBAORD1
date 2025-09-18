@@ -1,0 +1,10 @@
+{
+  "query": "Who composed most of The Who's songs, according to the provided text?",
+  "response": [
+    "doc_11128.txt",
+    "doc_11131.txt",
+    "doc_11127.txt",
+    "doc_11124.txt",
+    "doc_11125.txt"
+  ]
+}

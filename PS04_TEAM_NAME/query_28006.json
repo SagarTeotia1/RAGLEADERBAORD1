@@ -1,0 +1,10 @@
+{
+  "query": "How large is the area of the U.S. compared to Yellowstone National Park?",
+  "response": [
+    "doc_18142.txt",
+    "doc_18133.txt",
+    "doc_18132.txt",
+    "doc_18134.txt",
+    "doc_18141.txt"
+  ]
+}

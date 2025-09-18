@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary goal of the Commission’s recent communication on better regulation?",
+  "response": [
+    "doc_16655.txt",
+    "doc_19507.txt",
+    "doc_18300.txt",
+    "doc_21035.txt",
+    "doc_20842.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When were the Venice canals filled in?",
+  "response": [
+    "doc_20236.txt",
+    "doc_20240.txt",
+    "doc_20253.txt",
+    "doc_23365.txt",
+    "doc_23364.txt"
+  ]
+}

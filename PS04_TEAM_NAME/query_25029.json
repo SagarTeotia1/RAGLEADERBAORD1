@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the romance novel “Ondine” first published?",
+  "response": [
+    "doc_14546.txt",
+    "doc_19914.txt",
+    "doc_2325.txt",
+    "doc_2322.txt",
+    "doc_19911.txt"
+  ]
+}

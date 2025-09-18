@@ -1,0 +1,10 @@
+{
+  "query": "Which band did Anthony Rossomando previously tour with alongside Pete Doherty?",
+  "response": [
+    "doc_5897.txt",
+    "doc_5898.txt",
+    "doc_17730.txt",
+    "doc_11136.txt",
+    "doc_17723.txt"
+  ]
+}

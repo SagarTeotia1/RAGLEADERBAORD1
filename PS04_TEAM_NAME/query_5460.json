@@ -1,0 +1,10 @@
+{
+  "query": "When was the Swedish Floorball Federation founded, and in what location?",
+  "response": [
+    "doc_15517.txt",
+    "doc_15495.txt",
+    "doc_15494.txt",
+    "doc_22771.txt",
+    "doc_15502.txt"
+  ]
+}

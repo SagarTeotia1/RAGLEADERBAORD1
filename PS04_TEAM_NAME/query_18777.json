@@ -1,0 +1,10 @@
+{
+  "query": "In what television show did Tom Degnan play the role of Joey Buchanan?",
+  "response": [
+    "doc_10903.txt",
+    "doc_3743.txt",
+    "doc_3738.txt",
+    "doc_18482.txt",
+    "doc_16652.txt"
+  ]
+}

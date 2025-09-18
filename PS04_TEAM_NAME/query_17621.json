@@ -1,0 +1,10 @@
+{
+  "query": "Which song, written after Foster’s death, was not discovered until many years later?",
+  "response": [
+    "doc_10194.txt",
+    "doc_10202.txt",
+    "doc_10200.txt",
+    "doc_10201.txt",
+    "doc_10198.txt"
+  ]
+}

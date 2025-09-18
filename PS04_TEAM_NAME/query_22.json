@@ -1,0 +1,10 @@
+{
+  "query": "When did Dr. Kirkham Wood begin the complex spine procedure?",
+  "response": [
+    "doc_10.txt",
+    "doc_9.txt",
+    "doc_11096.txt",
+    "doc_11095.txt",
+    "doc_11087.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what does the last line of *Casablanca* solidify?",
+  "response": [
+    "doc_18761.txt",
+    "doc_18756.txt",
+    "doc_18749.txt",
+    "doc_18753.txt",
+    "doc_18748.txt"
+  ]
+}

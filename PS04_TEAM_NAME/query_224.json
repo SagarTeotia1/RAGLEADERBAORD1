@@ -1,0 +1,10 @@
+{
+  "query": "What slogan did Karl Marx famously advocate for, referencing the 1848 revolutions?",
+  "response": [
+    "doc_111.txt",
+    "doc_116.txt",
+    "doc_109.txt",
+    "doc_112.txt",
+    "doc_124.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What words are associated with “beef” in the Latin Dictionary?",
+  "response": [
+    "doc_852.txt",
+    "doc_21322.txt",
+    "doc_15271.txt",
+    "doc_18266.txt",
+    "doc_18270.txt"
+  ]
+}

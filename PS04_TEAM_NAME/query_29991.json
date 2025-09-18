@@ -1,0 +1,10 @@
+{
+  "query": "When and where was the 1930 Invercargill by-election held?",
+  "response": [
+    "doc_21276.txt",
+    "doc_4784.txt",
+    "doc_11016.txt",
+    "doc_16651.txt",
+    "doc_16643.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What action did the Commission take regarding the initial proposal in 2004?",
+  "response": [
+    "doc_2635.txt",
+    "doc_23845.txt",
+    "doc_867.txt",
+    "doc_3796.txt",
+    "doc_11959.txt"
+  ]
+}

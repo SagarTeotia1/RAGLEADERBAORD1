@@ -1,0 +1,10 @@
+{
+  "query": "According to the Daily Mail articles, what was Michael Bubl's album cover featuring?",
+  "response": [
+    "doc_5701.txt",
+    "doc_23835.txt",
+    "doc_7603.txt",
+    "doc_7604.txt",
+    "doc_7608.txt"
+  ]
+}

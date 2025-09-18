@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what were the \"tail probe\" and \"coma probe\" referred to in the Skylab mission?",
+  "response": [
+    "doc_16088.txt",
+    "doc_16078.txt",
+    "doc_16076.txt",
+    "doc_16090.txt",
+    "doc_2016.txt"
+  ]
+}

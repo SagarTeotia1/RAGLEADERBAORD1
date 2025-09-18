@@ -1,0 +1,10 @@
+{
+  "query": "What specific constitutional clause did the Court cite when striking down the New York State statute?",
+  "response": [
+    "doc_4208.txt",
+    "doc_4216.txt",
+    "doc_4211.txt",
+    "doc_22700.txt",
+    "doc_4207.txt"
+  ]
+}

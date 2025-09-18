@@ -1,0 +1,10 @@
+{
+  "query": "What is the Black Mamba’s scientific name?",
+  "response": [
+    "doc_830.txt",
+    "doc_835.txt",
+    "doc_831.txt",
+    "doc_832.txt",
+    "doc_833.txt"
+  ]
+}

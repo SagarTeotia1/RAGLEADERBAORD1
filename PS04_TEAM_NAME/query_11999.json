@@ -1,0 +1,10 @@
+{
+  "query": "What was Mabel Normand’s role in the story of *Mack & Mabel*?",
+  "response": [
+    "doc_7028.txt",
+    "doc_7020.txt",
+    "doc_7027.txt",
+    "doc_7024.txt",
+    "doc_7023.txt"
+  ]
+}

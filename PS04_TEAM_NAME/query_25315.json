@@ -1,0 +1,10 @@
+{
+  "query": "When were local and regional elections scheduled to take place in Ukraine, as mentioned in the passage?",
+  "response": [
+    "doc_14688.txt",
+    "doc_14689.txt",
+    "doc_14687.txt",
+    "doc_3599.txt",
+    "doc_5647.txt"
+  ]
+}

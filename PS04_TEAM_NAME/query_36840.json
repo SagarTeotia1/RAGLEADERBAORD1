@@ -1,0 +1,10 @@
+{
+  "query": "What was Hans Holbein the Younger’s role at Henry VIII’s court?",
+  "response": [
+    "doc_21505.txt",
+    "doc_21503.txt",
+    "doc_21501.txt",
+    "doc_21502.txt",
+    "doc_21516.txt"
+  ]
+}

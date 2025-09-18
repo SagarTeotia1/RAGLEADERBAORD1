@@ -1,0 +1,10 @@
+{
+  "query": "In what year was *Catch-22* concluded, and what was kept secret about it?",
+  "response": [
+    "doc_10629.txt",
+    "doc_10615.txt",
+    "doc_10623.txt",
+    "doc_10628.txt",
+    "doc_10616.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the “Nirvana Songs Ranked Worst to Best” list, what is the title of a song that appears on multiple Nirvana albums?",
+  "response": [
+    "doc_19009.txt",
+    "doc_19005.txt",
+    "doc_19007.txt",
+    "doc_19006.txt",
+    "doc_19008.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What topics will be discussed in the debates held on the 3rd floor of the European Parliament?",
+  "response": [
+    "doc_15389.txt",
+    "doc_5650.txt",
+    "doc_2057.txt",
+    "doc_13374.txt",
+    "doc_18264.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the film that Ingmar Bergman developed from his own play Wood Painting?",
+  "response": [
+    "doc_7686.txt",
+    "doc_7692.txt",
+    "doc_7681.txt",
+    "doc_7687.txt",
+    "doc_7691.txt"
+  ]
+}

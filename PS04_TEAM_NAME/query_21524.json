@@ -1,0 +1,10 @@
+{
+  "query": "What was *The Intruder* based on?",
+  "response": [
+    "doc_7690.txt",
+    "doc_3523.txt",
+    "doc_3728.txt",
+    "doc_23795.txt",
+    "doc_8178.txt"
+  ]
+}

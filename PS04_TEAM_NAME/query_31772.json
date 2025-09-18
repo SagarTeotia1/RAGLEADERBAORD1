@@ -1,0 +1,10 @@
+{
+  "query": "What specific actions has the EU taken to comply with the new Aid agenda, according to the passage?",
+  "response": [
+    "doc_18529.txt",
+    "doc_18526.txt",
+    "doc_18528.txt",
+    "doc_10364.txt",
+    "doc_18525.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the director involved in the film “AIDAN 5”?",
+  "response": [
+    "doc_4990.txt",
+    "doc_4984.txt",
+    "doc_4987.txt",
+    "doc_7551.txt",
+    "doc_4993.txt"
+  ]
+}

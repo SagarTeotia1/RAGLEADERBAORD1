@@ -1,0 +1,10 @@
+{
+  "query": "What is the defining feature of the song “Moonlight Drive” by The Doors?",
+  "response": [
+    "doc_9245.txt",
+    "doc_11131.txt",
+    "doc_18881.txt",
+    "doc_9233.txt",
+    "doc_18879.txt"
+  ]
+}

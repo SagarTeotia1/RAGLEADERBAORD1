@@ -1,0 +1,10 @@
+{
+  "query": "When was Drake’s album *Views From the 6* released?",
+  "response": [
+    "doc_9680.txt",
+    "doc_9681.txt",
+    "doc_19921.txt",
+    "doc_15009.txt",
+    "doc_9687.txt"
+  ]
+}

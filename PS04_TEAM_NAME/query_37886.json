@@ -1,0 +1,10 @@
+{
+  "query": "What is the estimated amount of assigned revenue according to Article 18(1)(e) to (j) of the Financial Regulation for the Telecommunications appropriations?",
+  "response": [
+    "doc_22218.txt",
+    "doc_22215.txt",
+    "doc_22201.txt",
+    "doc_22217.txt",
+    "doc_22207.txt"
+  ]
+}

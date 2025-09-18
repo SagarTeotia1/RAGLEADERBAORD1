@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the webpages, what is the title of Nirvana’s third studio album?",
+  "response": [
+    "doc_19009.txt",
+    "doc_19007.txt",
+    "doc_19005.txt",
+    "doc_19006.txt",
+    "doc_19008.txt"
+  ]
+}

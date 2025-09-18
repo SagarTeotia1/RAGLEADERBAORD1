@@ -1,0 +1,10 @@
+{
+  "query": "What historical event is described as one of the “unhappiest chapters in American history” within the “w9” dataset?",
+  "response": [
+    "doc_3809.txt",
+    "doc_202.txt",
+    "doc_4508.txt",
+    "doc_20230.txt",
+    "doc_206.txt"
+  ]
+}

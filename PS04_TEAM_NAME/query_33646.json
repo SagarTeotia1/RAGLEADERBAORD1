@@ -1,0 +1,10 @@
+{
+  "query": "Who did Judy double as in the TV series?",
+  "response": [
+    "doc_17174.txt",
+    "doc_3737.txt",
+    "doc_10357.txt",
+    "doc_17178.txt",
+    "doc_17179.txt"
+  ]
+}

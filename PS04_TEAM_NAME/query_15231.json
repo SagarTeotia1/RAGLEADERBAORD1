@@ -1,0 +1,10 @@
+{
+  "query": "In which two countries is the region of Patagonia located?",
+  "response": [
+    "doc_8839.txt",
+    "doc_8841.txt",
+    "doc_8842.txt",
+    "doc_8851.txt",
+    "doc_8846.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of exhibits are mentioned as being included in the Russian collection?",
+  "response": [
+    "doc_2537.txt",
+    "doc_20861.txt",
+    "doc_20395.txt",
+    "doc_2538.txt",
+    "doc_2544.txt"
+  ]
+}

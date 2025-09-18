@@ -1,0 +1,10 @@
+{
+  "query": "During which geologic period did the Sundance Sea occupy a region?",
+  "response": [
+    "doc_8607.txt",
+    "doc_8617.txt",
+    "doc_8606.txt",
+    "doc_8620.txt",
+    "doc_8612.txt"
+  ]
+}

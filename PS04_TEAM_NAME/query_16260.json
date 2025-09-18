@@ -1,0 +1,10 @@
+{
+  "query": "What type of explosive is described as a “lethal mix of high-intensity RDX and Trinitrotoluene (TNT)”?",
+  "response": [
+    "doc_9409.txt",
+    "doc_9414.txt",
+    "doc_9412.txt",
+    "doc_9410.txt",
+    "doc_9425.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What action does the resolution call for regarding the network on humanitarian assistance (NOHA)?",
+  "response": [
+    "doc_5139.txt",
+    "doc_19186.txt",
+    "doc_17134.txt",
+    "doc_14403.txt",
+    "doc_1855.txt"
+  ]
+}

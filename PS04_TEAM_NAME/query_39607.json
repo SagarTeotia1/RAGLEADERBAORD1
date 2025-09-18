@@ -1,0 +1,10 @@
+{
+  "query": "In what year did John Barrymore steal a totem pole from an Alaskan village?",
+  "response": [
+    "doc_23196.txt",
+    "doc_23195.txt",
+    "doc_23194.txt",
+    "doc_23198.txt",
+    "doc_23203.txt"
+  ]
+}

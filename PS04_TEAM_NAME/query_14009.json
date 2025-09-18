@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what specific tasks can be more efficiently undertaken at the European level?",
+  "response": [
+    "doc_17473.txt",
+    "doc_17588.txt",
+    "doc_19529.txt",
+    "doc_18526.txt",
+    "doc_19531.txt"
+  ]
+}

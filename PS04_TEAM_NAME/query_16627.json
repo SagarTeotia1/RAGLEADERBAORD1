@@ -1,0 +1,10 @@
+{
+  "query": "Who, besides Admiral David Beatty, commanded five battlecruisers during the Battle of Heligoland Bight?",
+  "response": [
+    "doc_9642.txt",
+    "doc_9628.txt",
+    "doc_9643.txt",
+    "doc_9626.txt",
+    "doc_9627.txt"
+  ]
+}

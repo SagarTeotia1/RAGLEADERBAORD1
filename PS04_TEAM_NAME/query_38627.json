@@ -1,0 +1,10 @@
+{
+  "query": "What was the nickname of the Minnesota Vikings defensive line mentioned in the text?",
+  "response": [
+    "doc_22642.txt",
+    "doc_22641.txt",
+    "doc_22639.txt",
+    "doc_22635.txt",
+    "doc_22633.txt"
+  ]
+}

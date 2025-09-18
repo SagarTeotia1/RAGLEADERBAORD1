@@ -1,0 +1,10 @@
+{
+  "query": "In July 1775, what percentage of the British redcoats were killed or wounded?",
+  "response": [
+    "doc_4310.txt",
+    "doc_4307.txt",
+    "doc_4303.txt",
+    "doc_4308.txt",
+    "doc_4300.txt"
+  ]
+}

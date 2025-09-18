@@ -1,0 +1,10 @@
+{
+  "query": "What characteristics of flowers are important for identifying plants within the Rosaceae family?",
+  "response": [
+    "doc_21542.txt",
+    "doc_21544.txt",
+    "doc_21545.txt",
+    "doc_13975.txt",
+    "doc_13976.txt"
+  ]
+}

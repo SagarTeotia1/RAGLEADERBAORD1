@@ -1,0 +1,10 @@
+{
+  "query": "What color was used as the emergency color for the Titanic, despite its reputation?",
+  "response": [
+    "doc_21096.txt",
+    "doc_8475.txt",
+    "doc_8488.txt",
+    "doc_21097.txt",
+    "doc_8485.txt"
+  ]
+}

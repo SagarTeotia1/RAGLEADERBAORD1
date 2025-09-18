@@ -1,0 +1,10 @@
+{
+  "query": "For what television series is Alycia Debnam-Carey best known?",
+  "response": [
+    "doc_17034.txt",
+    "doc_7193.txt",
+    "doc_7194.txt",
+    "doc_7195.txt",
+    "doc_5320.txt"
+  ]
+}

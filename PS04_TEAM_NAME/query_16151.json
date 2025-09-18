@@ -1,0 +1,10 @@
+{
+  "query": "What national park is located in Arizona’s resort community of Pinetop-Lakeside?",
+  "response": [
+    "doc_9337.txt",
+    "doc_9331.txt",
+    "doc_9330.txt",
+    "doc_9338.txt",
+    "doc_9328.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Before Mickey, one of Walt’s successful creations was this “Lucky Rabbit”.",
+  "response": [
+    "doc_17207.txt",
+    "doc_17200.txt",
+    "doc_17192.txt",
+    "doc_17196.txt",
+    "doc_17206.txt"
+  ]
+}

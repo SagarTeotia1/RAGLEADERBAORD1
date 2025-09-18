@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the Los Angeles recreational women’s basketball team that gained online attention?",
+  "response": [
+    "doc_10508.txt",
+    "doc_8053.txt",
+    "doc_10509.txt",
+    "doc_8054.txt",
+    "doc_10510.txt"
+  ]
+}

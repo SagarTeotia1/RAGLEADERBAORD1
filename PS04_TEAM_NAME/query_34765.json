@@ -1,0 +1,10 @@
+{
+  "query": "What area of Milan is described as “one of the coolest places” according to MilanoZine?",
+  "response": [
+    "doc_20244.txt",
+    "doc_20236.txt",
+    "doc_20242.txt",
+    "doc_20245.txt",
+    "doc_20243.txt"
+  ]
+}

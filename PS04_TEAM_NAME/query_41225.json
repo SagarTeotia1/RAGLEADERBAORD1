@@ -1,0 +1,10 @@
+{
+  "query": "What band did Billy Corgan form before The Smashing Pumpkins?",
+  "response": [
+    "doc_24147.txt",
+    "doc_24149.txt",
+    "doc_24150.txt",
+    "doc_24157.txt",
+    "doc_24156.txt"
+  ]
+}

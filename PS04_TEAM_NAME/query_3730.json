@@ -1,0 +1,10 @@
+{
+  "query": "Who previously owned the building that housed the Viper Room?",
+  "response": [
+    "doc_2193.txt",
+    "doc_2195.txt",
+    "doc_2198.txt",
+    "doc_2197.txt",
+    "doc_2194.txt"
+  ]
+}

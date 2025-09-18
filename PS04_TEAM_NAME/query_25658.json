@@ -1,0 +1,10 @@
+{
+  "query": "Which author’s fables are referenced alongside Aesop’s, and when did Aesop live approximately?",
+  "response": [
+    "doc_14867.txt",
+    "doc_14871.txt",
+    "doc_14870.txt",
+    "doc_17764.txt",
+    "doc_8262.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the Wikipedia article about “Get Smart,” what is a key characteristic of the show’s humor?",
+  "response": [
+    "doc_154.txt",
+    "doc_3742.txt",
+    "doc_153.txt",
+    "doc_22914.txt",
+    "doc_1602.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the size of Japan’s 2016 stimulus package in yen?",
+  "response": [
+    "doc_22955.txt",
+    "doc_22953.txt",
+    "doc_24205.txt",
+    "doc_22954.txt",
+    "doc_22010.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of Pete Rose’s autobiography in which he confessed to betting on baseball?",
+  "response": [
+    "doc_10960.txt",
+    "doc_10955.txt",
+    "doc_10951.txt",
+    "doc_10954.txt",
+    "doc_10961.txt"
+  ]
+}

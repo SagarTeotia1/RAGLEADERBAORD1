@@ -1,0 +1,10 @@
+{
+  "query": "What initiatives is the European Council currently pursuing?",
+  "response": [
+    "doc_9694.txt",
+    "doc_19782.txt",
+    "doc_6625.txt",
+    "doc_18908.txt",
+    "doc_10364.txt"
+  ]
+}

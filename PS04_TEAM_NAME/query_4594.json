@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the ship featured in the Wikipedia article on ru.cyclopaedia.net?",
+  "response": [
+    "doc_15292.txt",
+    "doc_21112.txt",
+    "doc_23409.txt",
+    "doc_23411.txt",
+    "doc_23412.txt"
+  ]
+}

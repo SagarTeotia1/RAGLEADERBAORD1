@@ -1,0 +1,10 @@
+{
+  "query": "What type of sandwich was ordered, featuring a GF bun and Dijon?",
+  "response": [
+    "doc_14363.txt",
+    "doc_14362.txt",
+    "doc_14354.txt",
+    "doc_7093.txt",
+    "doc_10436.txt"
+  ]
+}

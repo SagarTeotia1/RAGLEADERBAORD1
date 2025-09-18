@@ -1,0 +1,10 @@
+{
+  "query": "What accomplishment did Lance achieve after battling life-threatening cancer?",
+  "response": [
+    "doc_19170.txt",
+    "doc_19164.txt",
+    "doc_19163.txt",
+    "doc_19167.txt",
+    "doc_19169.txt"
+  ]
+}

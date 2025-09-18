@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what is the origin of the name “Canada”?",
+  "response": [
+    "doc_9250.txt",
+    "doc_9251.txt",
+    "doc_9249.txt",
+    "doc_9253.txt",
+    "doc_9252.txt"
+  ]
+}

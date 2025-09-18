@@ -1,0 +1,10 @@
+{
+  "query": "What was the bandmaster of the Titanic reportedly playing as the ocean liner sank?",
+  "response": [
+    "doc_21911.txt",
+    "doc_21906.txt",
+    "doc_21912.txt",
+    "doc_19620.txt",
+    "doc_21909.txt"
+  ]
+}

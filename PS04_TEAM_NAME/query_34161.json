@@ -1,0 +1,10 @@
+{
+  "query": "What resolutions did the European Parliament pass on March 15, 2012?",
+  "response": [
+    "doc_9874.txt",
+    "doc_14226.txt",
+    "doc_19872.txt",
+    "doc_19504.txt",
+    "doc_22885.txt"
+  ]
+}

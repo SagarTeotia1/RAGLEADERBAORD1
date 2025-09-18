@@ -1,0 +1,10 @@
+{
+  "query": "What is Helen of Troy also known as?",
+  "response": [
+    "doc_16666.txt",
+    "doc_10878.txt",
+    "doc_10870.txt",
+    "doc_10871.txt",
+    "doc_10881.txt"
+  ]
+}

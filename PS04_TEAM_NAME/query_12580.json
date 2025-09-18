@@ -1,0 +1,10 @@
+{
+  "query": "What year was William the Conqueror crowned king of England?",
+  "response": [
+    "doc_7331.txt",
+    "doc_7335.txt",
+    "doc_7324.txt",
+    "doc_7323.txt",
+    "doc_7336.txt"
+  ]
+}

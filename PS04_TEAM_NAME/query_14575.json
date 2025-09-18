@@ -1,0 +1,10 @@
+{
+  "query": "What is the largest freshwater island in the British Isles, and in which lake is it located?",
+  "response": [
+    "doc_8434.txt",
+    "doc_8428.txt",
+    "doc_8427.txt",
+    "doc_8429.txt",
+    "doc_8433.txt"
+  ]
+}

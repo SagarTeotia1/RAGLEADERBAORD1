@@ -1,0 +1,10 @@
+{
+  "query": "In what city does Loretta Castorini live?",
+  "response": [
+    "doc_23512.txt",
+    "doc_23513.txt",
+    "doc_23507.txt",
+    "doc_23514.txt",
+    "doc_23510.txt"
+  ]
+}

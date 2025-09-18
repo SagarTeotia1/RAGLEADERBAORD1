@@ -1,0 +1,10 @@
+{
+  "query": "What was Ronald Reagan’s initial political affiliation?",
+  "response": [
+    "doc_3564.txt",
+    "doc_20675.txt",
+    "doc_3571.txt",
+    "doc_3568.txt",
+    "doc_3569.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the Information Clearing House, what evidence does Russia claim to have regarding the use of sarin?",
+  "response": [
+    "doc_11851.txt",
+    "doc_11852.txt",
+    "doc_23270.txt",
+    "doc_19046.txt",
+    "doc_11853.txt"
+  ]
+}

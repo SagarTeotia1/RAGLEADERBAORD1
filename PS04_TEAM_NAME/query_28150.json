@@ -1,0 +1,10 @@
+{
+  "query": "In what constellation is the galaxy M64, known as the “Black Eye” galaxy, located?",
+  "response": [
+    "doc_16073.txt",
+    "doc_16078.txt",
+    "doc_23603.txt",
+    "doc_23604.txt",
+    "doc_16350.txt"
+  ]
+}

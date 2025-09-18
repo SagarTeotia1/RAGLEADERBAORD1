@@ -1,0 +1,10 @@
+{
+  "query": "What NFL team did Brett Favre play for, and for how many Super Bowl wins did they receive a ring?",
+  "response": [
+    "doc_6201.txt",
+    "doc_6203.txt",
+    "doc_6205.txt",
+    "doc_6202.txt",
+    "doc_6198.txt"
+  ]
+}

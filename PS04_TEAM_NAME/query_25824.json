@@ -1,0 +1,10 @@
+{
+  "query": "In what year did an award winner complete 112 episodes of the show *Grace Under Fire*?",
+  "response": [
+    "doc_15014.txt",
+    "doc_18826.txt",
+    "doc_1487.txt",
+    "doc_14342.txt",
+    "doc_10727.txt"
+  ]
+}

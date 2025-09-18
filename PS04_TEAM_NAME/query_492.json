@@ -1,0 +1,10 @@
+{
+  "query": "What did Savannah’s mother send her to do during the summer?",
+  "response": [
+    "doc_2504.txt",
+    "doc_2502.txt",
+    "doc_9603.txt",
+    "doc_2507.txt",
+    "doc_2503.txt"
+  ]
+}

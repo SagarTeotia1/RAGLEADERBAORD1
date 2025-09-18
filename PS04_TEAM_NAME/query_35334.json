@@ -1,0 +1,10 @@
+{
+  "query": "What was Jill Cypher known for creating?",
+  "response": [
+    "doc_20595.txt",
+    "doc_20604.txt",
+    "doc_20589.txt",
+    "doc_20594.txt",
+    "doc_20586.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific articles of the EC Treaty were referenced in the Parliament’s proceedings?",
+  "response": [
+    "doc_10858.txt",
+    "doc_19662.txt",
+    "doc_13675.txt",
+    "doc_12807.txt",
+    "doc_18908.txt"
+  ]
+}

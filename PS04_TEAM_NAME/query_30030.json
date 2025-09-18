@@ -1,0 +1,10 @@
+{
+  "query": "Can a blood test be necessary during certain imaging procedures, such as an MRI, to assess kidney function?",
+  "response": [
+    "doc_17452.txt",
+    "doc_17457.txt",
+    "doc_17446.txt",
+    "doc_17455.txt",
+    "doc_17447.txt"
+  ]
+}

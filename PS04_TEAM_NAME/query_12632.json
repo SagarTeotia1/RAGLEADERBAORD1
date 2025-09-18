@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how old are the earliest Stone Age artifacts found in Namibia?",
+  "response": [
+    "doc_7353.txt",
+    "doc_7349.txt",
+    "doc_10159.txt",
+    "doc_7354.txt",
+    "doc_8610.txt"
+  ]
+}

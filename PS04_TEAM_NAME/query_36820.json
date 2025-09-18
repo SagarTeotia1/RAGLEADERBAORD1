@@ -1,0 +1,10 @@
+{
+  "query": "What was Hans Holbein the Younger’s birthplace?",
+  "response": [
+    "doc_21503.txt",
+    "doc_21505.txt",
+    "doc_21504.txt",
+    "doc_21508.txt",
+    "doc_21502.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the scheduled launch date for NASA’s SLS rocket?",
+  "response": [
+    "doc_23950.txt",
+    "doc_23947.txt",
+    "doc_23948.txt",
+    "doc_23951.txt",
+    "doc_23949.txt"
+  ]
+}

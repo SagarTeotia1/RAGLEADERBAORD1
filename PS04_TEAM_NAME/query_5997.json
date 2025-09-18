@@ -1,0 +1,10 @@
+{
+  "query": "What types of materials are associated with preparing for the annual Carnival ball in New Orleans?",
+  "response": [
+    "doc_3514.txt",
+    "doc_3509.txt",
+    "doc_3500.txt",
+    "doc_3501.txt",
+    "doc_3510.txt"
+  ]
+}

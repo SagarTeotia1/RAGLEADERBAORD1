@@ -1,0 +1,10 @@
+{
+  "query": "How many films are explicitly mentioned as being part of the Batman series in the passage?",
+  "response": [
+    "doc_21617.txt",
+    "doc_21619.txt",
+    "doc_21622.txt",
+    "doc_21618.txt",
+    "doc_21621.txt"
+  ]
+}

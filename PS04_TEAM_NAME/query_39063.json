@@ -1,0 +1,10 @@
+{
+  "query": "Which businessman is featured in the passage alongside Julia Roberts?",
+  "response": [
+    "doc_22856.txt",
+    "doc_22844.txt",
+    "doc_22849.txt",
+    "doc_22855.txt",
+    "doc_22854.txt"
+  ]
+}

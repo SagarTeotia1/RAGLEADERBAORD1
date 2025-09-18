@@ -1,0 +1,10 @@
+{
+  "query": "On which platforms was *The Intruder* originally released?",
+  "response": [
+    "doc_5329.txt",
+    "doc_9705.txt",
+    "doc_3728.txt",
+    "doc_3924.txt",
+    "doc_4984.txt"
+  ]
+}

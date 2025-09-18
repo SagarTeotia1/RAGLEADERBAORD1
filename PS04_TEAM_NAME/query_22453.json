@@ -1,0 +1,10 @@
+{
+  "query": "What is the main message conveyed in the advertisement regarding EU funding for Germany, as stated in the full text of the communication?",
+  "response": [
+    "doc_12942.txt",
+    "doc_12943.txt",
+    "doc_1782.txt",
+    "doc_3248.txt",
+    "doc_22544.txt"
+  ]
+}

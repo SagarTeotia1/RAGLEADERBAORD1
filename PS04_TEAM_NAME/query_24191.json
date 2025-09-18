@@ -1,0 +1,10 @@
+{
+  "query": "What is the height of the Oahe Dam?",
+  "response": [
+    "doc_14046.txt",
+    "doc_14051.txt",
+    "doc_14039.txt",
+    "doc_14034.txt",
+    "doc_14040.txt"
+  ]
+}

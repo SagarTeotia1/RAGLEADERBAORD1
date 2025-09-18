@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, where was the movie “It’s a Bird, It’s a Plane, It’s Superman” premiered?",
+  "response": [
+    "doc_21358.txt",
+    "doc_21364.txt",
+    "doc_21373.txt",
+    "doc_21369.txt",
+    "doc_21365.txt"
+  ]
+}

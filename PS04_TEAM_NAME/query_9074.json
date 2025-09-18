@@ -1,0 +1,10 @@
+{
+  "query": "How much emergency savings do American families likely need?",
+  "response": [
+    "doc_5224.txt",
+    "doc_5220.txt",
+    "doc_7471.txt",
+    "doc_24198.txt",
+    "doc_5225.txt"
+  ]
+}

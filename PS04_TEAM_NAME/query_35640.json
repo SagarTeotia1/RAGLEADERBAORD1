@@ -1,0 +1,10 @@
+{
+  "query": "If exceptional and critical circumstances arise, what procedures can the Commission utilize to take immediate measures, as detailed in the text?",
+  "response": [
+    "doc_20780.txt",
+    "doc_20775.txt",
+    "doc_20750.txt",
+    "doc_20820.txt",
+    "doc_18907.txt"
+  ]
+}

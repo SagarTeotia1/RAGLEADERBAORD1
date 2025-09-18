@@ -1,0 +1,10 @@
+{
+  "query": "When and where was Emory University originally founded?",
+  "response": [
+    "doc_973.txt",
+    "doc_969.txt",
+    "doc_974.txt",
+    "doc_971.txt",
+    "doc_970.txt"
+  ]
+}

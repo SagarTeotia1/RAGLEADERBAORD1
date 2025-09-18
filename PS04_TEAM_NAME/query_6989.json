@@ -1,0 +1,10 @@
+{
+  "query": "What was Napoleon attempting to do?",
+  "response": [
+    "doc_10146.txt",
+    "doc_10154.txt",
+    "doc_10148.txt",
+    "doc_10141.txt",
+    "doc_10144.txt"
+  ]
+}

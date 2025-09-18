@@ -1,0 +1,10 @@
+{
+  "query": "What television special featured Joan Cusack reprising her role as Jessie?",
+  "response": [
+    "doc_7454.txt",
+    "doc_7453.txt",
+    "doc_1624.txt",
+    "doc_7194.txt",
+    "doc_7193.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Kurt Warner’s previous job before coaching the Arizona Cardinals?",
+  "response": [
+    "doc_12994.txt",
+    "doc_12992.txt",
+    "doc_15808.txt",
+    "doc_12989.txt",
+    "doc_13002.txt"
+  ]
+}

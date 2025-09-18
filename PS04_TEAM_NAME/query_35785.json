@@ -1,0 +1,10 @@
+{
+  "query": "What types of actors and actresses can be seen at the West End theatres?",
+  "response": [
+    "doc_215.txt",
+    "doc_20412.txt",
+    "doc_17098.txt",
+    "doc_17094.txt",
+    "doc_7876.txt"
+  ]
+}

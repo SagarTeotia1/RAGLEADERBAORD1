@@ -1,0 +1,10 @@
+{
+  "query": "How does the description of a “dirndl” relate to the depiction of women’s clothing in Dutch paintings?",
+  "response": [
+    "doc_1074.txt",
+    "doc_1070.txt",
+    "doc_1076.txt",
+    "doc_1075.txt",
+    "doc_1079.txt"
+  ]
+}

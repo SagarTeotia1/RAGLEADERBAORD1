@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what does the word “opera” mean in Latin?",
+  "response": [
+    "doc_331.txt",
+    "doc_13806.txt",
+    "doc_20498.txt",
+    "doc_330.txt",
+    "doc_957.txt"
+  ]
+}

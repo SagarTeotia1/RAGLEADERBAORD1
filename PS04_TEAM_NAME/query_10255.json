@@ -1,0 +1,10 @@
+{
+  "query": "What examination must applicants pass to obtain a license to practice law in Tennessee?",
+  "response": [
+    "doc_5953.txt",
+    "doc_15990.txt",
+    "doc_1184.txt",
+    "doc_12845.txt",
+    "doc_21972.txt"
+  ]
+}

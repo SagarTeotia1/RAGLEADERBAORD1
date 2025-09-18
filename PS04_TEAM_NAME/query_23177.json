@@ -1,0 +1,10 @@
+{
+  "query": "According to the European Parliament Rapporteur, what is the basis for comparison of the proposed EU PNR scheme with a scheme in the US?",
+  "response": [
+    "doc_13419.txt",
+    "doc_19900.txt",
+    "doc_22333.txt",
+    "doc_23429.txt",
+    "doc_14894.txt"
+  ]
+}

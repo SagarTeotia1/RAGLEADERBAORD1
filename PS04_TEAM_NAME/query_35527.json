@@ -1,0 +1,10 @@
+{
+  "query": "Which countries are scheduled to graduate from the Generalized System of Preferences (GSP) in 2006?",
+  "response": [
+    "doc_20692.txt",
+    "doc_20693.txt",
+    "doc_7865.txt",
+    "doc_281.txt",
+    "doc_6425.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who played the role of Ben in the television series *Gentle Ben*?",
+  "response": [
+    "doc_3797.txt",
+    "doc_19585.txt",
+    "doc_10357.txt",
+    "doc_10362.txt",
+    "doc_3741.txt"
+  ]
+}

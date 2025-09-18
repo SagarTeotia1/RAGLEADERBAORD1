@@ -1,0 +1,10 @@
+{
+  "query": "Which organizations were invited as observers to the Madrid Conference and Oslo Accords?",
+  "response": [
+    "doc_15946.txt",
+    "doc_15936.txt",
+    "doc_15937.txt",
+    "doc_15935.txt",
+    "doc_15944.txt"
+  ]
+}

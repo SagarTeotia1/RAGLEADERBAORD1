@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is the literal meaning of the surname “Zimmermann”?",
+  "response": [
+    "doc_8296.txt",
+    "doc_8299.txt",
+    "doc_14373.txt",
+    "doc_8314.txt",
+    "doc_8297.txt"
+  ]
+}

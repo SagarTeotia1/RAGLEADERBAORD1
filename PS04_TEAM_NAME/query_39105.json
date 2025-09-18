@@ -1,0 +1,10 @@
+{
+  "query": "Which groups submitted motions for a resolution regarding democracy-building in the EU’s external relations?",
+  "response": [
+    "doc_22877.txt",
+    "doc_22881.txt",
+    "doc_22882.txt",
+    "doc_20040.txt",
+    "doc_22883.txt"
+  ]
+}

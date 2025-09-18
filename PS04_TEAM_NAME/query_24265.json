@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of one of Ralph Ellison’s notable works mentioned in the passage?",
+  "response": [
+    "doc_14077.txt",
+    "doc_14081.txt",
+    "doc_14076.txt",
+    "doc_14075.txt",
+    "doc_14080.txt"
+  ]
+}

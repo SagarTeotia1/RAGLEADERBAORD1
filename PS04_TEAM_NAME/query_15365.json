@@ -1,0 +1,10 @@
+{
+  "query": "When was the large thermal power plant in Porto Tolle built?",
+  "response": [
+    "doc_8893.txt",
+    "doc_7964.txt",
+    "doc_14206.txt",
+    "doc_14207.txt",
+    "doc_9021.txt"
+  ]
+}

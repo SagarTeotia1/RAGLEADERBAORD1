@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the setting of the movie *Cold Mountain*?",
+  "response": [
+    "doc_7762.txt",
+    "doc_7763.txt",
+    "doc_4068.txt",
+    "doc_4067.txt",
+    "doc_198.txt"
+  ]
+}

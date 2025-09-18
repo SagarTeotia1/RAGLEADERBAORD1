@@ -1,0 +1,10 @@
+{
+  "query": "What was Marco Polo’s nationality, and what were his father and uncle’s professions?",
+  "response": [
+    "doc_2308.txt",
+    "doc_2302.txt",
+    "doc_2300.txt",
+    "doc_2298.txt",
+    "doc_2309.txt"
+  ]
+}

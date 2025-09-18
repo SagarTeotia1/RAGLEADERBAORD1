@@ -1,0 +1,10 @@
+{
+  "query": "In what state and region of the United States was Helen Keller born?",
+  "response": [
+    "doc_8211.txt",
+    "doc_8210.txt",
+    "doc_8212.txt",
+    "doc_8214.txt",
+    "doc_8217.txt"
+  ]
+}

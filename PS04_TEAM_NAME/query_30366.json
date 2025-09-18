@@ -1,0 +1,10 @@
+{
+  "query": "What type of personal flotation device is *not* approved for children under 16, according to the Oregon boating regulations referenced?",
+  "response": [
+    "doc_17660.txt",
+    "doc_17665.txt",
+    "doc_17664.txt",
+    "doc_17671.txt",
+    "doc_17673.txt"
+  ]
+}

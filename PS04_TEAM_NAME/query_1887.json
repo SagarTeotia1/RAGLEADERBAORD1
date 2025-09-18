@@ -1,0 +1,10 @@
+{
+  "query": "What annual event does Port Arthur hold to celebrate Janis Joplin’s birthday?",
+  "response": [
+    "doc_1128.txt",
+    "doc_1142.txt",
+    "doc_1129.txt",
+    "doc_8014.txt",
+    "doc_1140.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the Council’s initial decision regarding the Commission’s proposal to include a suspension mechanism in the Dublin II regulation?",
+  "response": [
+    "doc_24002.txt",
+    "doc_18908.txt",
+    "doc_20771.txt",
+    "doc_20816.txt",
+    "doc_23467.txt"
+  ]
+}

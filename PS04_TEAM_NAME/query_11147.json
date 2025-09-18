@@ -1,0 +1,10 @@
+{
+  "query": "What materials were used to create the Imeteri’s Fish figurine?",
+  "response": [
+    "doc_6453.txt",
+    "doc_6441.txt",
+    "doc_3876.txt",
+    "doc_3686.txt",
+    "doc_3875.txt"
+  ]
+}

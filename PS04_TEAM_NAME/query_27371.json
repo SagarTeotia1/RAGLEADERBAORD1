@@ -1,0 +1,10 @@
+{
+  "query": "What happened to aircraft from the entire country in relation to the Stalingrad region?",
+  "response": [
+    "doc_15914.txt",
+    "doc_15908.txt",
+    "doc_15910.txt",
+    "doc_15913.txt",
+    "doc_15918.txt"
+  ]
+}

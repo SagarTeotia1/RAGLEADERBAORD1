@@ -1,0 +1,10 @@
+{
+  "query": "According to the Minyanville article, what method did Domino’s initially use for baking pizzas?",
+  "response": [
+    "doc_10246.txt",
+    "doc_10228.txt",
+    "doc_10229.txt",
+    "doc_10227.txt",
+    "doc_10235.txt"
+  ]
+}

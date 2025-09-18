@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was General Grant doing after returning from the army in the West?",
+  "response": [
+    "doc_11822.txt",
+    "doc_11824.txt",
+    "doc_11837.txt",
+    "doc_11832.txt",
+    "doc_11831.txt"
+  ]
+}

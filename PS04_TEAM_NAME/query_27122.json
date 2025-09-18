@@ -1,0 +1,10 @@
+{
+  "query": "For what year did Big Country receive Grammy Award nominations?",
+  "response": [
+    "doc_15741.txt",
+    "doc_15739.txt",
+    "doc_15744.txt",
+    "doc_15742.txt",
+    "doc_15745.txt"
+  ]
+}

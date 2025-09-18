@@ -1,0 +1,10 @@
+{
+  "query": "Who replaced Mel Gibson as the new “Road Warrior” in the *Mad Max: Fury Road* sequel?",
+  "response": [
+    "doc_16102.txt",
+    "doc_16097.txt",
+    "doc_16098.txt",
+    "doc_16099.txt",
+    "doc_16094.txt"
+  ]
+}

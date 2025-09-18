@@ -1,0 +1,10 @@
+{
+  "query": "According to the Partnership Agreement between the EU and Turkey, what commitment does the Turkish Government have regarding religious freedom?",
+  "response": [
+    "doc_6797.txt",
+    "doc_19522.txt",
+    "doc_11485.txt",
+    "doc_7761.txt",
+    "doc_14543.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many major titles did Arnold Palmer win between 1958 and 1964?",
+  "response": [
+    "doc_3294.txt",
+    "doc_19629.txt",
+    "doc_3287.txt",
+    "doc_3299.txt",
+    "doc_3298.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What role do the Reports mentioned in the passage play in Parliament’s oversight of the executive?",
+  "response": [
+    "doc_13202.txt",
+    "doc_13231.txt",
+    "doc_13391.txt",
+    "doc_13305.txt",
+    "doc_13237.txt"
+  ]
+}

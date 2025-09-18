@@ -1,0 +1,10 @@
+{
+  "query": "Where was Daniel Chester French's studio located?",
+  "response": [
+    "doc_12451.txt",
+    "doc_12452.txt",
+    "doc_12461.txt",
+    "doc_12456.txt",
+    "doc_12454.txt"
+  ]
+}

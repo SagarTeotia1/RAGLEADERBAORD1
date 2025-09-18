@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a key characteristic of colorless Topaz?",
+  "response": [
+    "doc_1112.txt",
+    "doc_1117.txt",
+    "doc_10637.txt",
+    "doc_10643.txt",
+    "doc_10641.txt"
+  ]
+}

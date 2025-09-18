@@ -1,0 +1,10 @@
+{
+  "query": "How many Emmy Awards did Johnny Carson receive?",
+  "response": [
+    "doc_23291.txt",
+    "doc_12271.txt",
+    "doc_3742.txt",
+    "doc_3745.txt",
+    "doc_12267.txt"
+  ]
+}

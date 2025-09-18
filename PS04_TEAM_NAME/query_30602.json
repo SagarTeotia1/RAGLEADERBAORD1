@@ -1,0 +1,10 @@
+{
+  "query": "On what date was Bobby Darin born?",
+  "response": [
+    "doc_17789.txt",
+    "doc_17784.txt",
+    "doc_12271.txt",
+    "doc_17794.txt",
+    "doc_17797.txt"
+  ]
+}

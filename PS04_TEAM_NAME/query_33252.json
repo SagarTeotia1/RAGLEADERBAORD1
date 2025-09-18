@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of Hans-Peter Martin’s question to the Commission?",
+  "response": [
+    "doc_14226.txt",
+    "doc_23845.txt",
+    "doc_9874.txt",
+    "doc_2635.txt",
+    "doc_14624.txt"
+  ]
+}

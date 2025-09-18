@@ -1,0 +1,10 @@
+{
+  "query": "How far is Heathrow Airport from Bath?",
+  "response": [
+    "doc_2210.txt",
+    "doc_8672.txt",
+    "doc_1556.txt",
+    "doc_2218.txt",
+    "doc_3617.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What did Will Smith state about his attendance at the Oscars?",
+  "response": [
+    "doc_7611.txt",
+    "doc_4918.txt",
+    "doc_4924.txt",
+    "doc_21447.txt",
+    "doc_21450.txt"
+  ]
+}

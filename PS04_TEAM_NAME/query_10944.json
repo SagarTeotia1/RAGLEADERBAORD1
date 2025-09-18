@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the album “Rock ‘n’ Roll” by John Lennon released?",
+  "response": [
+    "doc_6337.txt",
+    "doc_5568.txt",
+    "doc_12827.txt",
+    "doc_6335.txt",
+    "doc_12826.txt"
+  ]
+}

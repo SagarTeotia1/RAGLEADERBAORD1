@@ -1,0 +1,10 @@
+{
+  "query": "Besides starring in *Edward Scissorhands*, what other recognition did Johnny Depp receive in 2003 (according to one of the provided links)?",
+  "response": [
+    "doc_2191.txt",
+    "doc_2190.txt",
+    "doc_2193.txt",
+    "doc_2196.txt",
+    "doc_2192.txt"
+  ]
+}

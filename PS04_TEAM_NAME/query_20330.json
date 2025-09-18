@@ -1,0 +1,10 @@
+{
+  "query": "What crime was Rodney Ambrosius charged with, according to the Newcastle Herald article?",
+  "response": [
+    "doc_11736.txt",
+    "doc_5363.txt",
+    "doc_11739.txt",
+    "doc_17044.txt",
+    "doc_1779.txt"
+  ]
+}

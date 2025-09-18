@@ -1,0 +1,10 @@
+{
+  "query": "Which film featured Broderick Crawford winning three Oscars?",
+  "response": [
+    "doc_16171.txt",
+    "doc_16186.txt",
+    "doc_16182.txt",
+    "doc_16189.txt",
+    "doc_16172.txt"
+  ]
+}

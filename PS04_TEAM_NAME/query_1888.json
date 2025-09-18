@@ -1,0 +1,10 @@
+{
+  "query": "When did Janis Joplin leave Texas?",
+  "response": [
+    "doc_1128.txt",
+    "doc_8019.txt",
+    "doc_8012.txt",
+    "doc_8013.txt",
+    "doc_8014.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who dethroned Erving?",
+  "response": [
+    "doc_20190.txt",
+    "doc_20201.txt",
+    "doc_20189.txt",
+    "doc_20188.txt",
+    "doc_20202.txt"
+  ]
+}

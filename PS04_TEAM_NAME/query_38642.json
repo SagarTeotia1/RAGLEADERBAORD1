@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what should visitors bring to help them during their climb to the Acropolis?",
+  "response": [
+    "doc_22652.txt",
+    "doc_22655.txt",
+    "doc_22653.txt",
+    "doc_22657.txt",
+    "doc_22654.txt"
+  ]
+}

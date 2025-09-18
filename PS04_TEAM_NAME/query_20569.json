@@ -1,0 +1,10 @@
+{
+  "query": "In what industry did Wallis Franken Montana work before her death?",
+  "response": [
+    "doc_11861.txt",
+    "doc_18940.txt",
+    "doc_22681.txt",
+    "doc_732.txt",
+    "doc_1129.txt"
+  ]
+}

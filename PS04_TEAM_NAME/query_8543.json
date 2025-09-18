@@ -1,0 +1,10 @@
+{
+  "query": "When was Company C first mustered as the Cambridge Light Infantry?",
+  "response": [
+    "doc_4308.txt",
+    "doc_4310.txt",
+    "doc_4303.txt",
+    "doc_4300.txt",
+    "doc_4955.txt"
+  ]
+}

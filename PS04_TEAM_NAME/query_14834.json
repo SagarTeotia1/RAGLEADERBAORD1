@@ -1,0 +1,10 @@
+{
+  "query": "What type of rock formation is associated with the Cretaceous period, and how was it created?",
+  "response": [
+    "doc_8612.txt",
+    "doc_8617.txt",
+    "doc_8621.txt",
+    "doc_8616.txt",
+    "doc_8613.txt"
+  ]
+}

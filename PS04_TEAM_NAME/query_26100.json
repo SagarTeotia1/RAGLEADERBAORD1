@@ -1,0 +1,10 @@
+{
+  "query": "In what city does a portion of the footage used in Marco Rubio’s campaign ad originate from?",
+  "response": [
+    "doc_15171.txt",
+    "doc_15172.txt",
+    "doc_15170.txt",
+    "doc_15169.txt",
+    "doc_15168.txt"
+  ]
+}

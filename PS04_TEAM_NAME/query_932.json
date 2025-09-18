@@ -1,0 +1,10 @@
+{
+  "query": "Where did George Carver finish high school?",
+  "response": [
+    "doc_522.txt",
+    "doc_528.txt",
+    "doc_521.txt",
+    "doc_524.txt",
+    "doc_529.txt"
+  ]
+}

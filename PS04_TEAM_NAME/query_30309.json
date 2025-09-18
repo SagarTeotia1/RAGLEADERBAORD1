@@ -1,0 +1,10 @@
+{
+  "query": "What percentage decrease has there been in the real value of Erasmus student mobility grants since 1993?",
+  "response": [
+    "doc_17625.txt",
+    "doc_17622.txt",
+    "doc_17489.txt",
+    "doc_17491.txt",
+    "doc_17621.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which musical did Marvin Hamlisch choreograph that won a Tony Award?",
+  "response": [
+    "doc_9821.txt",
+    "doc_9827.txt",
+    "doc_9819.txt",
+    "doc_9822.txt",
+    "doc_9830.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Brosnan appear for his fourth time as James Bond?",
+  "response": [
+    "doc_23809.txt",
+    "doc_23806.txt",
+    "doc_23810.txt",
+    "doc_23808.txt",
+    "doc_23802.txt"
+  ]
+}

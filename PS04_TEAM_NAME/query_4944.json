@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is the Yankee character described as in terms of his skills and knowledge?",
+  "response": [
+    "doc_7518.txt",
+    "doc_1953.txt",
+    "doc_2886.txt",
+    "doc_7122.txt",
+    "doc_10943.txt"
+  ]
+}

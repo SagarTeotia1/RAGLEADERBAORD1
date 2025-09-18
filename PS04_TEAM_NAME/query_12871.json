@@ -1,0 +1,10 @@
+{
+  "query": "What bands are listed alongside Joanna Newsom, The Everly Brothers, Saint Etienne, Silverchair, and The Thrills?",
+  "response": [
+    "doc_8026.txt",
+    "doc_10070.txt",
+    "doc_8022.txt",
+    "doc_22556.txt",
+    "doc_8010.txt"
+  ]
+}

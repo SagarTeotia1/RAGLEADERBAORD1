@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, who was Aurora’s brother and what was his responsibility?",
+  "response": [
+    "doc_10140.txt",
+    "doc_10141.txt",
+    "doc_7118.txt",
+    "doc_49.txt",
+    "doc_9486.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which choir is known for performing Handel's \"Messiah\" and Bach's \"St John Passion\"?",
+  "response": [
+    "doc_7781.txt",
+    "doc_7780.txt",
+    "doc_10464.txt",
+    "doc_7782.txt",
+    "doc_7783.txt"
+  ]
+}

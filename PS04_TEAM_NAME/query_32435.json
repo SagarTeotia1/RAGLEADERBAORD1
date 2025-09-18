@@ -1,0 +1,10 @@
+{
+  "query": "What two categories of offenses does the California law differentiate based on the use of specific words?",
+  "response": [
+    "doc_18919.txt",
+    "doc_18915.txt",
+    "doc_18927.txt",
+    "doc_18920.txt",
+    "doc_18932.txt"
+  ]
+}

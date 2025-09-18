@@ -1,0 +1,10 @@
+{
+  "query": "Which author wrote “Death to the French,” a novel set during the Napoleonic Wars?",
+  "response": [
+    "doc_17770.txt",
+    "doc_762.txt",
+    "doc_17757.txt",
+    "doc_763.txt",
+    "doc_1459.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Bonnie Tyler's birth name according to the provided text?",
+  "response": [
+    "doc_916.txt",
+    "doc_3476.txt",
+    "doc_2797.txt",
+    "doc_11421.txt",
+    "doc_3470.txt"
+  ]
+}

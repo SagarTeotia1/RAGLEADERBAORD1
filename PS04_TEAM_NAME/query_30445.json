@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary job of the actor Massimo Troisi’s character, Mario, in the film *Il Postino*?",
+  "response": [
+    "doc_17705.txt",
+    "doc_17704.txt",
+    "doc_17706.txt",
+    "doc_17713.txt",
+    "doc_17698.txt"
+  ]
+}

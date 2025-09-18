@@ -1,0 +1,10 @@
+{
+  "query": "When did the World Rally Championship split into two separate competitions?",
+  "response": [
+    "doc_8855.txt",
+    "doc_8854.txt",
+    "doc_8853.txt",
+    "doc_12601.txt",
+    "doc_23477.txt"
+  ]
+}

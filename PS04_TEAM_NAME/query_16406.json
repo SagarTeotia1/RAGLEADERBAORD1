@@ -1,0 +1,10 @@
+{
+  "query": "What movie is described as playing like an extended tribute to other films, specifically mentioning \"Beauty and the Beast\"?",
+  "response": [
+    "doc_22307.txt",
+    "doc_22309.txt",
+    "doc_22314.txt",
+    "doc_22312.txt",
+    "doc_9521.txt"
+  ]
+}

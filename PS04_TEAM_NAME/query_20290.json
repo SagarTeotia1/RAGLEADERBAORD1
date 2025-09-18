@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of a production featured in the George Mason University repository?",
+  "response": [
+    "doc_11697.txt",
+    "doc_8805.txt",
+    "doc_759.txt",
+    "doc_329.txt",
+    "doc_3556.txt"
+  ]
+}

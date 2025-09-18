@@ -1,0 +1,10 @@
+{
+  "query": "What gate was located around the Acropolis?",
+  "response": [
+    "doc_22657.txt",
+    "doc_22656.txt",
+    "doc_22654.txt",
+    "doc_22658.txt",
+    "doc_22653.txt"
+  ]
+}

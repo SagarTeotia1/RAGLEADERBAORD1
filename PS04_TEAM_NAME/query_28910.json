@@ -1,0 +1,10 @@
+{
+  "query": "What happened to the Asiana Airlines flight 214, and when did this event occur?",
+  "response": [
+    "doc_16847.txt",
+    "doc_16856.txt",
+    "doc_16850.txt",
+    "doc_16854.txt",
+    "doc_2987.txt"
+  ]
+}

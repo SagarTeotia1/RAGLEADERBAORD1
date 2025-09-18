@@ -1,0 +1,10 @@
+{
+  "query": "In what time period did Batman and Robin initially become a well-known superhero team?",
+  "response": [
+    "doc_8452.txt",
+    "doc_8453.txt",
+    "doc_8456.txt",
+    "doc_8455.txt",
+    "doc_8454.txt"
+  ]
+}

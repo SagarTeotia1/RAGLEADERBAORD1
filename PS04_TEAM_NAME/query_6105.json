@@ -1,0 +1,10 @@
+{
+  "query": "What types of materials are listed as being available at the William Reese Company?",
+  "response": [
+    "doc_3375.txt",
+    "doc_695.txt",
+    "doc_11234.txt",
+    "doc_3370.txt",
+    "doc_3373.txt"
+  ]
+}

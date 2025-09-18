@@ -1,0 +1,10 @@
+{
+  "query": "What genre did The Prodigy initially emerge as a part of?",
+  "response": [
+    "doc_17718.txt",
+    "doc_17722.txt",
+    "doc_17721.txt",
+    "doc_17719.txt",
+    "doc_17726.txt"
+  ]
+}

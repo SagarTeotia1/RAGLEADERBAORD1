@@ -1,0 +1,10 @@
+{
+  "query": "Which historical figure is associated with the construction of the St. Wenceslas Chapel, as noted in the “Welcome To Prague Summer 2015” document?",
+  "response": [
+    "doc_16210.txt",
+    "doc_16211.txt",
+    "doc_16208.txt",
+    "doc_16212.txt",
+    "doc_16213.txt"
+  ]
+}

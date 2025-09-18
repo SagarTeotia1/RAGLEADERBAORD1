@@ -1,0 +1,10 @@
+{
+  "query": "Which award is named after Ted Whitten, also known as “Mr. Football”?",
+  "response": [
+    "doc_15808.txt",
+    "doc_12990.txt",
+    "doc_12999.txt",
+    "doc_24242.txt",
+    "doc_12998.txt"
+  ]
+}

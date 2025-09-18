@@ -1,0 +1,10 @@
+{
+  "query": "How many films and TV series has Bentley Mitchum appeared in?",
+  "response": [
+    "doc_9275.txt",
+    "doc_3777.txt",
+    "doc_4875.txt",
+    "doc_4873.txt",
+    "doc_4871.txt"
+  ]
+}

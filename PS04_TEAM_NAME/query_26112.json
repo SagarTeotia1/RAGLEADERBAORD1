@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the articles, how many men and women were working in America at the time of the “It’s Morning Again in America” campaign?",
+  "response": [
+    "doc_15177.txt",
+    "doc_15167.txt",
+    "doc_15169.txt",
+    "doc_15173.txt",
+    "doc_15171.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What song did Clyde Otis recommend while there?",
+  "response": [
+    "doc_22730.txt",
+    "doc_9807.txt",
+    "doc_9731.txt",
+    "doc_18865.txt",
+    "doc_11434.txt"
+  ]
+}

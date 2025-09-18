@@ -1,0 +1,10 @@
+{
+  "query": "According to Amendment 6, what action is the Commission required to take regarding safety measures, and when should the report be submitted?",
+  "response": [
+    "doc_23644.txt",
+    "doc_20766.txt",
+    "doc_19658.txt",
+    "doc_20829.txt",
+    "doc_8147.txt"
+  ]
+}

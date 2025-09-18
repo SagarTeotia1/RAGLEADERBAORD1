@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the Shakespeare play being discussed?",
+  "response": [
+    "doc_14830.txt",
+    "doc_19425.txt",
+    "doc_19420.txt",
+    "doc_14826.txt",
+    "doc_19423.txt"
+  ]
+}

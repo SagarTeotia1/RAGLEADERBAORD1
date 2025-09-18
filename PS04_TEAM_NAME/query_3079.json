@@ -1,0 +1,10 @@
+{
+  "query": "Which club did Jørgen Skjelvik play for before joining Rosenborg?",
+  "response": [
+    "doc_1883.txt",
+    "doc_10404.txt",
+    "doc_1882.txt",
+    "doc_10403.txt",
+    "doc_10381.txt"
+  ]
+}

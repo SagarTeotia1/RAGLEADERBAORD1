@@ -1,0 +1,10 @@
+{
+  "query": "What was the age range of participants in a study examining eye movement patterns on Chinese Yellow Pages advertising?",
+  "response": [
+    "doc_5394.txt",
+    "doc_5396.txt",
+    "doc_5405.txt",
+    "doc_5409.txt",
+    "doc_5403.txt"
+  ]
+}

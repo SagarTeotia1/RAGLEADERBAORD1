@@ -1,0 +1,10 @@
+{
+  "query": "Against which teams did the U.S. win, scoring 4 goals?",
+  "response": [
+    "doc_11358.txt",
+    "doc_11351.txt",
+    "doc_15521.txt",
+    "doc_11353.txt",
+    "doc_11347.txt"
+  ]
+}

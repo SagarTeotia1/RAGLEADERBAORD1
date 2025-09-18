@@ -1,0 +1,10 @@
+{
+  "query": "Where did Stephen die?",
+  "response": [
+    "doc_1396.txt",
+    "doc_10197.txt",
+    "doc_20255.txt",
+    "doc_10202.txt",
+    "doc_3924.txt"
+  ]
+}

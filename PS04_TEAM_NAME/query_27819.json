@@ -1,0 +1,10 @@
+{
+  "query": "Which actor received an Oscar award for his role as Willie Stark?",
+  "response": [
+    "doc_16182.txt",
+    "doc_16183.txt",
+    "doc_16176.txt",
+    "doc_16172.txt",
+    "doc_16189.txt"
+  ]
+}

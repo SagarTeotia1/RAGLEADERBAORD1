@@ -1,0 +1,10 @@
+{
+  "query": "When did Emperor Shah Jahan die?",
+  "response": [
+    "doc_3994.txt",
+    "doc_3996.txt",
+    "doc_3991.txt",
+    "doc_4000.txt",
+    "doc_3999.txt"
+  ]
+}

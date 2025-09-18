@@ -1,0 +1,10 @@
+{
+  "query": "What type of animal is Gretchen, as described in the City of Mansfield, Texas website?",
+  "response": [
+    "doc_4127.txt",
+    "doc_4129.txt",
+    "doc_23392.txt",
+    "doc_19332.txt",
+    "doc_23395.txt"
+  ]
+}

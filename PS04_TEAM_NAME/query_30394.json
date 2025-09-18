@@ -1,0 +1,10 @@
+{
+  "query": "What is Pittsburgh known for in terms of industry?",
+  "response": [
+    "doc_17680.txt",
+    "doc_7407.txt",
+    "doc_17682.txt",
+    "doc_17685.txt",
+    "doc_17681.txt"
+  ]
+}

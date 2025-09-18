@@ -1,0 +1,10 @@
+{
+  "query": "What is the theme for the 2014 Rose Parade?",
+  "response": [
+    "doc_16378.txt",
+    "doc_9369.txt",
+    "doc_9370.txt",
+    "doc_5120.txt",
+    "doc_5439.txt"
+  ]
+}

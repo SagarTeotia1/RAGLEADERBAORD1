@@ -1,0 +1,10 @@
+{
+  "query": "What sports are considered popular spectator sports in Namibia?",
+  "response": [
+    "doc_24243.txt",
+    "doc_24232.txt",
+    "doc_24237.txt",
+    "doc_22130.txt",
+    "doc_24244.txt"
+  ]
+}

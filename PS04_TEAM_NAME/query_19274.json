@@ -1,0 +1,10 @@
+{
+  "query": "According to the Nebraska Legislature website, what is the phone number for the Lobbyist Registration office?",
+  "response": [
+    "doc_11167.txt",
+    "doc_11168.txt",
+    "doc_11163.txt",
+    "doc_11166.txt",
+    "doc_11171.txt"
+  ]
+}

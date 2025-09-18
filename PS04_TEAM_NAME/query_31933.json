@@ -1,0 +1,10 @@
+{
+  "query": "In what year did William L. Scott win the United States Senate election in Virginia?",
+  "response": [
+    "doc_17300.txt",
+    "doc_3815.txt",
+    "doc_16811.txt",
+    "doc_17294.txt",
+    "doc_17283.txt"
+  ]
+}

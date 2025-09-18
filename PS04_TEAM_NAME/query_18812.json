@@ -1,0 +1,10 @@
+{
+  "query": "What is the birthplace of Francis Ford Coppola, and in what town was the film *The Godfather* set?",
+  "response": [
+    "doc_10926.txt",
+    "doc_10925.txt",
+    "doc_10923.txt",
+    "doc_10924.txt",
+    "doc_10929.txt"
+  ]
+}

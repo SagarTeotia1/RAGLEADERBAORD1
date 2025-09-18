@@ -1,0 +1,10 @@
+{
+  "query": "What types of works did Beethoven create?",
+  "response": [
+    "doc_14554.txt",
+    "doc_14563.txt",
+    "doc_14561.txt",
+    "doc_14555.txt",
+    "doc_19936.txt"
+  ]
+}

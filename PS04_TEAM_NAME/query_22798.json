@@ -1,0 +1,10 @@
+{
+  "query": "What types of performances does Jimmy engage in (e.g., magic tricks, acting)?",
+  "response": [
+    "doc_18947.txt",
+    "doc_10719.txt",
+    "doc_10362.txt",
+    "doc_9965.txt",
+    "doc_15399.txt"
+  ]
+}

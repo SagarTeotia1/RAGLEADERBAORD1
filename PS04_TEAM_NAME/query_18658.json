@@ -1,0 +1,10 @@
+{
+  "query": "According to the FAASafety.gov article, what is the relationship between pilot skills and the rise of glass cockpit avionics?",
+  "response": [
+    "doc_10841.txt",
+    "doc_10852.txt",
+    "doc_10849.txt",
+    "doc_10840.txt",
+    "doc_10842.txt"
+  ]
+}

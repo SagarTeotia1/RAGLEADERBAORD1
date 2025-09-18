@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary composition of gas giant planets like Jupiter?",
+  "response": [
+    "doc_12276.txt",
+    "doc_12280.txt",
+    "doc_12282.txt",
+    "doc_12279.txt",
+    "doc_12285.txt"
+  ]
+}

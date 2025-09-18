@@ -1,0 +1,10 @@
+{
+  "query": "Who was the German actor whose lie resulted in him losing his voice?",
+  "response": [
+    "doc_21740.txt",
+    "doc_21732.txt",
+    "doc_21739.txt",
+    "doc_21746.txt",
+    "doc_21733.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which actress played Rose DeWitt Bukater in the *Titanic* movie?",
+  "response": [
+    "doc_8482.txt",
+    "doc_8481.txt",
+    "doc_8488.txt",
+    "doc_8487.txt",
+    "doc_8483.txt"
+  ]
+}

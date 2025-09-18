@@ -1,0 +1,10 @@
+{
+  "query": "What types of expenses are covered by the appropriation for “insurance not specifically provided for in another Item”?",
+  "response": [
+    "doc_22201.txt",
+    "doc_22203.txt",
+    "doc_22218.txt",
+    "doc_22219.txt",
+    "doc_22217.txt"
+  ]
+}

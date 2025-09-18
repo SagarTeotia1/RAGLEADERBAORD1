@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the population in towns like Thompson and Pomfret are Red Sox fans?",
+  "response": [
+    "doc_16798.txt",
+    "doc_16799.txt",
+    "doc_363.txt",
+    "doc_2445.txt",
+    "doc_362.txt"
+  ]
+}

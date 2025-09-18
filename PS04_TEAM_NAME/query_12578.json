@@ -1,0 +1,10 @@
+{
+  "query": "Who succeeded Edward in 1066 as king?",
+  "response": [
+    "doc_7335.txt",
+    "doc_7324.txt",
+    "doc_7323.txt",
+    "doc_7336.txt",
+    "doc_7333.txt"
+  ]
+}

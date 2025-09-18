@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what was the largest animal called by the Indians?",
+  "response": [
+    "doc_23391.txt",
+    "doc_23386.txt",
+    "doc_23383.txt",
+    "doc_23387.txt",
+    "doc_23385.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What alphabet did the Phoenicians use, and which alphabet did they subsequently innovate by introducing vowels?",
+  "response": [
+    "doc_8356.txt",
+    "doc_8259.txt",
+    "doc_8344.txt",
+    "doc_8351.txt",
+    "doc_8359.txt"
+  ]
+}

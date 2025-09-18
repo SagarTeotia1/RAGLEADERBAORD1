@@ -1,0 +1,10 @@
+{
+  "query": "What is Major Strasser’s description of Rick in the film?",
+  "response": [
+    "doc_18747.txt",
+    "doc_13433.txt",
+    "doc_18760.txt",
+    "doc_18755.txt",
+    "doc_18748.txt"
+  ]
+}

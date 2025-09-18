@@ -1,0 +1,10 @@
+{
+  "query": "What is Dustin’s role in the productions mentioned in the second URL?",
+  "response": [
+    "doc_7757.txt",
+    "doc_18951.txt",
+    "doc_17098.txt",
+    "doc_11697.txt",
+    "doc_12362.txt"
+  ]
+}

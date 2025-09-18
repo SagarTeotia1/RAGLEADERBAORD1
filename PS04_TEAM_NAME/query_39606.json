@@ -1,0 +1,10 @@
+{
+  "query": "What was Drew Barrymore’s great-grandfather’s real name?",
+  "response": [
+    "doc_23196.txt",
+    "doc_23198.txt",
+    "doc_23194.txt",
+    "doc_23195.txt",
+    "doc_23200.txt"
+  ]
+}

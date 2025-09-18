@@ -1,0 +1,10 @@
+{
+  "query": "What specific literature related to northwest Alaska is mentioned in the document?",
+  "response": [
+    "doc_23969.txt",
+    "doc_9609.txt",
+    "doc_2743.txt",
+    "doc_9608.txt",
+    "doc_3404.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What potential consequences for Barcelona’s cultural heritage were identified in the Environmental Impact Assessment?",
+  "response": [
+    "doc_19707.txt",
+    "doc_19706.txt",
+    "doc_10823.txt",
+    "doc_9671.txt",
+    "doc_10377.txt"
+  ]
+}

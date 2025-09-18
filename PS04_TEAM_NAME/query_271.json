@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what should you avoid doing when digging in Minecraft?",
+  "response": [
+    "doc_16124.txt",
+    "doc_13997.txt",
+    "doc_16382.txt",
+    "doc_6360.txt",
+    "doc_16192.txt"
+  ]
+}

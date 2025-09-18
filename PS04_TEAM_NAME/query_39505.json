@@ -1,0 +1,10 @@
+{
+  "query": "What rock is low in silica content and developed by two Dutch growers in 1997?",
+  "response": [
+    "doc_23128.txt",
+    "doc_23136.txt",
+    "doc_8618.txt",
+    "doc_8612.txt",
+    "doc_23134.txt"
+  ]
+}

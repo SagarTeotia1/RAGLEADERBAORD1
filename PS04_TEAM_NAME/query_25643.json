@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what geographical regions does “The Generall Historie” cover?",
+  "response": [
+    "doc_14858.txt",
+    "doc_14859.txt",
+    "doc_14862.txt",
+    "doc_14857.txt",
+    "doc_14860.txt"
+  ]
+}

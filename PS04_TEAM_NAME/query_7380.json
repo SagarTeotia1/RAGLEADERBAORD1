@@ -1,0 +1,10 @@
+{
+  "query": "What was Jean-François Millet’s first painting accepted at the Salon of 1840?",
+  "response": [
+    "doc_4281.txt",
+    "doc_4284.txt",
+    "doc_4280.txt",
+    "doc_4276.txt",
+    "doc_4279.txt"
+  ]
+}

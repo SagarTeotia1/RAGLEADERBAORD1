@@ -1,0 +1,10 @@
+{
+  "query": "What specific actions have Syrian authorities taken in response to demonstrations, according to the passage?",
+  "response": [
+    "doc_9921.txt",
+    "doc_987.txt",
+    "doc_15258.txt",
+    "doc_9922.txt",
+    "doc_15257.txt"
+  ]
+}

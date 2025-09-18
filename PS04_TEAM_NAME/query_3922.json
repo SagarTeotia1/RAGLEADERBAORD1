@@ -1,0 +1,10 @@
+{
+  "query": "Which empire did the founder, Kublai Khan, establish?",
+  "response": [
+    "doc_2297.txt",
+    "doc_22152.txt",
+    "doc_2310.txt",
+    "doc_2311.txt",
+    "doc_2303.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many albums has Melanie C sold worldwide?",
+  "response": [
+    "doc_12046.txt",
+    "doc_6772.txt",
+    "doc_6766.txt",
+    "doc_6767.txt",
+    "doc_20562.txt"
+  ]
+}

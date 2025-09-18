@@ -1,0 +1,10 @@
+{
+  "query": "Is the River Sperchios experiencing rising levels of pollution?",
+  "response": [
+    "doc_7373.txt",
+    "doc_17441.txt",
+    "doc_1722.txt",
+    "doc_22422.txt",
+    "doc_24253.txt"
+  ]
+}

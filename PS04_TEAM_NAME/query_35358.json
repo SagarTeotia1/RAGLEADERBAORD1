@@ -1,0 +1,10 @@
+{
+  "query": "What kind of animal is Figaro, and what is his role in the film *Pinocchio*?",
+  "response": [
+    "doc_20614.txt",
+    "doc_20609.txt",
+    "doc_20622.txt",
+    "doc_20618.txt",
+    "doc_20619.txt"
+  ]
+}

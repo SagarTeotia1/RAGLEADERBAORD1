@@ -1,0 +1,10 @@
+{
+  "query": "From which book does the opening line of the passage, “And when the Lamb had opened the seventh seal,” originate?",
+  "response": [
+    "doc_7677.txt",
+    "doc_7692.txt",
+    "doc_7676.txt",
+    "doc_7693.txt",
+    "doc_7679.txt"
+  ]
+}

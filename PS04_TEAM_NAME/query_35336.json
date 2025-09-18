@@ -1,0 +1,10 @@
+{
+  "query": "What was Miss Norman's estate bequeathed to Somerville College?",
+  "response": [
+    "doc_5309.txt",
+    "doc_5312.txt",
+    "doc_5308.txt",
+    "doc_5310.txt",
+    "doc_5307.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was “The Table” first broadcast on British television?",
+  "response": [
+    "doc_3742.txt",
+    "doc_3738.txt",
+    "doc_19019.txt",
+    "doc_12271.txt",
+    "doc_17844.txt"
+  ]
+}

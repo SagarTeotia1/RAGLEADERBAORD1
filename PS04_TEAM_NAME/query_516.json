@@ -1,0 +1,10 @@
+{
+  "query": "According to Professor Belpomme, what is the nature of risk assessment?",
+  "response": [
+    "doc_315.txt",
+    "doc_314.txt",
+    "doc_4677.txt",
+    "doc_12108.txt",
+    "doc_4676.txt"
+  ]
+}

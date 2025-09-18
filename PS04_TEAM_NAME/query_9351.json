@@ -1,0 +1,10 @@
+{
+  "query": "What was George Amundson’s draft position and which team selected him?",
+  "response": [
+    "doc_24142.txt",
+    "doc_21629.txt",
+    "doc_1995.txt",
+    "doc_22634.txt",
+    "doc_24141.txt"
+  ]
+}

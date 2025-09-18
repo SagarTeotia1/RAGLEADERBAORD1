@@ -1,0 +1,10 @@
+{
+  "query": "What year was *Robinson Crusoe* released?",
+  "response": [
+    "doc_18444.txt",
+    "doc_17770.txt",
+    "doc_18448.txt",
+    "doc_18454.txt",
+    "doc_18457.txt"
+  ]
+}

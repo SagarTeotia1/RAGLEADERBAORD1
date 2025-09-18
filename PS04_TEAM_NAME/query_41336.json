@@ -1,0 +1,10 @@
+{
+  "query": "What was the denomination of coins issued in the Roman Empire that were alloyed with copper?",
+  "response": [
+    "doc_24219.txt",
+    "doc_24220.txt",
+    "doc_24221.txt",
+    "doc_24213.txt",
+    "doc_24215.txt"
+  ]
+}

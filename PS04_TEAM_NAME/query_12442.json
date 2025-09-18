@@ -1,0 +1,10 @@
+{
+  "query": "Who did Gene Tunney defeat to become the heavyweight champion of the world?",
+  "response": [
+    "doc_7230.txt",
+    "doc_7232.txt",
+    "doc_7220.txt",
+    "doc_7224.txt",
+    "doc_7234.txt"
+  ]
+}

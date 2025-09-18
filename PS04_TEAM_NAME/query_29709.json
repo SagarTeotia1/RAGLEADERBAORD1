@@ -1,0 +1,10 @@
+{
+  "query": "What was the specific role being advertised by the European Commission in November 1999?",
+  "response": [
+    "doc_6425.txt",
+    "doc_24096.txt",
+    "doc_1916.txt",
+    "doc_16258.txt",
+    "doc_3806.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How did Pope Boniface IV influence the celebration of All Saints’ Day?",
+  "response": [
+    "doc_101.txt",
+    "doc_93.txt",
+    "doc_95.txt",
+    "doc_105.txt",
+    "doc_107.txt"
+  ]
+}

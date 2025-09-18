@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate value of Louis Vuitton handbags today?",
+  "response": [
+    "doc_20932.txt",
+    "doc_15871.txt",
+    "doc_11563.txt",
+    "doc_7470.txt",
+    "doc_15874.txt"
+  ]
+}

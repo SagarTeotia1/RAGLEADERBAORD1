@@ -1,0 +1,10 @@
+{
+  "query": "What instrument sections are mentioned in the Vancouver Symphony Orchestra’s musician profiles?",
+  "response": [
+    "doc_16780.txt",
+    "doc_16779.txt",
+    "doc_16781.txt",
+    "doc_16772.txt",
+    "doc_16782.txt"
+  ]
+}

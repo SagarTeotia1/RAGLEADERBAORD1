@@ -1,0 +1,10 @@
+{
+  "query": "Which actor won the Best Actor Oscar for the film “Elmer Gantry”?",
+  "response": [
+    "doc_8521.txt",
+    "doc_8518.txt",
+    "doc_8517.txt",
+    "doc_8519.txt",
+    "doc_4922.txt"
+  ]
+}

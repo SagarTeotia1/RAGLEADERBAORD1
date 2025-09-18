@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, who was the longest-serving president or prime minister at the time of Diefenbaker’s visit to Washington?",
+  "response": [
+    "doc_11483.txt",
+    "doc_21249.txt",
+    "doc_11471.txt",
+    "doc_11468.txt",
+    "doc_21266.txt"
+  ]
+}

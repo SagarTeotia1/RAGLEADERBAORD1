@@ -1,0 +1,10 @@
+{
+  "query": "What type of mail was sent into Paris in large metal balls?",
+  "response": [
+    "doc_4668.txt",
+    "doc_4669.txt",
+    "doc_21299.txt",
+    "doc_4675.txt",
+    "doc_4670.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What are the top five chapters representing EU exports of agricultural (agri)-food products to developing countries, and what proportion of total EU agricultural exports to these countries do they account for?",
+  "response": [
+    "doc_7865.txt",
+    "doc_7867.txt",
+    "doc_9177.txt",
+    "doc_9178.txt",
+    "doc_8716.txt"
+  ]
+}

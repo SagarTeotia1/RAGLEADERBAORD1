@@ -1,0 +1,10 @@
+{
+  "query": "What specific regulation is cited as a potential source of information for gathering data related to European interest projects (as mentioned in Amendment 2)?",
+  "response": [
+    "doc_13379.txt",
+    "doc_20832.txt",
+    "doc_20802.txt",
+    "doc_14215.txt",
+    "doc_14214.txt"
+  ]
+}

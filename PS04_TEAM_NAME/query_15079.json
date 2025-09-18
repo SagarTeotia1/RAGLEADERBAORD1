@@ -1,0 +1,10 @@
+{
+  "query": "What was the Council’s directive regarding the European Defence Agency’s work on June 15th?",
+  "response": [
+    "doc_8745.txt",
+    "doc_10308.txt",
+    "doc_17355.txt",
+    "doc_18908.txt",
+    "doc_4697.txt"
+  ]
+}

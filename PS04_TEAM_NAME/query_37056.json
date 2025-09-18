@@ -1,0 +1,10 @@
+{
+  "query": "According to a 2011 article, how did journalist Evan Thomas describe John Donovan’s actions?",
+  "response": [
+    "doc_20076.txt",
+    "doc_20064.txt",
+    "doc_10538.txt",
+    "doc_10028.txt",
+    "doc_10898.txt"
+  ]
+}

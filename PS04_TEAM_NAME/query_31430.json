@@ -1,0 +1,10 @@
+{
+  "query": "What action is the EU urging Russia to take concerning climate change?",
+  "response": [
+    "doc_18362.txt",
+    "doc_5892.txt",
+    "doc_16791.txt",
+    "doc_24184.txt",
+    "doc_5891.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was designed a garment that looked both Scottish and medieval?",
+  "response": [
+    "doc_1071.txt",
+    "doc_1084.txt",
+    "doc_1085.txt",
+    "doc_1086.txt",
+    "doc_16455.txt"
+  ]
+}

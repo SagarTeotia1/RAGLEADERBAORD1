@@ -1,0 +1,10 @@
+{
+  "query": "Who wrote “The Elements,” a book associated with geometry?",
+  "response": [
+    "doc_16942.txt",
+    "doc_16940.txt",
+    "doc_16943.txt",
+    "doc_16941.txt",
+    "doc_16939.txt"
+  ]
+}

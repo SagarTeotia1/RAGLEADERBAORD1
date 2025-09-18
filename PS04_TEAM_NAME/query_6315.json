@@ -1,0 +1,10 @@
+{
+  "query": "According to the article, when was Paul Prudhomme’s “Louisiana Kitchen” Cookbook published?",
+  "response": [
+    "doc_3665.txt",
+    "doc_3663.txt",
+    "doc_3664.txt",
+    "doc_7094.txt",
+    "doc_7827.txt"
+  ]
+}

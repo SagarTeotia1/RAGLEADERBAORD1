@@ -1,0 +1,10 @@
+{
+  "query": "Which video game was developed by Snowblind Studios and published by Warner Bros.?",
+  "response": [
+    "doc_17075.txt",
+    "doc_2850.txt",
+    "doc_8404.txt",
+    "doc_10863.txt",
+    "doc_17076.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What medal did Albert receive?",
+  "response": [
+    "doc_15825.txt",
+    "doc_15824.txt",
+    "doc_15820.txt",
+    "doc_15823.txt",
+    "doc_15827.txt"
+  ]
+}

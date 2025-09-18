@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s stance regarding the Vaxholm judgment, and does it consider it to be lawful?",
+  "response": [
+    "doc_2182.txt",
+    "doc_23845.txt",
+    "doc_10501.txt",
+    "doc_9874.txt",
+    "doc_7430.txt"
+  ]
+}

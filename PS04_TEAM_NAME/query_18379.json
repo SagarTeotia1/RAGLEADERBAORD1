@@ -1,0 +1,10 @@
+{
+  "query": "What prompted the Commission to produce a report on pharmaceutical pollution?",
+  "response": [
+    "doc_10632.txt",
+    "doc_17841.txt",
+    "doc_10698.txt",
+    "doc_24003.txt",
+    "doc_316.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the International Criminal Court’s action regarding LRA leaders?",
+  "response": [
+    "doc_10801.txt",
+    "doc_22129.txt",
+    "doc_17824.txt",
+    "doc_22127.txt",
+    "doc_8116.txt"
+  ]
+}

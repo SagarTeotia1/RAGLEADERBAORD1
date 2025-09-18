@@ -1,0 +1,10 @@
+{
+  "query": "What is Jon Sopel’s current role at BBC World News?",
+  "response": [
+    "doc_3903.txt",
+    "doc_15238.txt",
+    "doc_15229.txt",
+    "doc_19189.txt",
+    "doc_15234.txt"
+  ]
+}

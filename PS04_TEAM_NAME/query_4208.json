@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what practice is central to the Unification Church?",
+  "response": [
+    "doc_2460.txt",
+    "doc_2471.txt",
+    "doc_2467.txt",
+    "doc_2468.txt",
+    "doc_2470.txt"
+  ]
+}

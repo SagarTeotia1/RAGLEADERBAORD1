@@ -1,0 +1,10 @@
+{
+  "query": "What genre is Robin Cook best known for combining in his writing?",
+  "response": [
+    "doc_17842.txt",
+    "doc_17845.txt",
+    "doc_17846.txt",
+    "doc_17850.txt",
+    "doc_17843.txt"
+  ]
+}

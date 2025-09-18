@@ -1,0 +1,10 @@
+{
+  "query": "How much revenue has the Star Wars franchise generated in merchandising sales overall?",
+  "response": [
+    "doc_8404.txt",
+    "doc_8403.txt",
+    "doc_8408.txt",
+    "doc_8410.txt",
+    "doc_8409.txt"
+  ]
+}

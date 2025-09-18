@@ -1,0 +1,10 @@
+{
+  "query": "Who represented Madonna professionally, according to the text?",
+  "response": [
+    "doc_21314.txt",
+    "doc_21307.txt",
+    "doc_23255.txt",
+    "doc_21306.txt",
+    "doc_8415.txt"
+  ]
+}

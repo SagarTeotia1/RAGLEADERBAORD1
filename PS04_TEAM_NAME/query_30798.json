@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the single species of Salmonella involved in the spread of disease?",
+  "response": [
+    "doc_17940.txt",
+    "doc_17946.txt",
+    "doc_17941.txt",
+    "doc_17947.txt",
+    "doc_17939.txt"
+  ]
+}

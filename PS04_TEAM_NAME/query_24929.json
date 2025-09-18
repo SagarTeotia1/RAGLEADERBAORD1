@@ -1,0 +1,10 @@
+{
+  "query": "What is the current state of the lake near Managua, Nicaragua?",
+  "response": [
+    "doc_14505.txt",
+    "doc_14503.txt",
+    "doc_14504.txt",
+    "doc_14508.txt",
+    "doc_14502.txt"
+  ]
+}

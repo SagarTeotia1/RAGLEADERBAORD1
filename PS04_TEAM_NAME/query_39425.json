@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate size of the land trust purchased by the Bush family near Chaco, Paraguay?",
+  "response": [
+    "doc_23074.txt",
+    "doc_8851.txt",
+    "doc_8841.txt",
+    "doc_8840.txt",
+    "doc_14329.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of The Montauk Project’s debut album?",
+  "response": [
+    "doc_9531.txt",
+    "doc_17716.txt",
+    "doc_17727.txt",
+    "doc_5126.txt",
+    "doc_1425.txt"
+  ]
+}

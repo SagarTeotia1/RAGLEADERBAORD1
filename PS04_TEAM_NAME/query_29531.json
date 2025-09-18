@@ -1,0 +1,10 @@
+{
+  "query": "In *The Beverly Hillbillies*, what did Granny use instead of anesthesia?",
+  "response": [
+    "doc_17173.txt",
+    "doc_17177.txt",
+    "doc_17176.txt",
+    "doc_17187.txt",
+    "doc_17181.txt"
+  ]
+}

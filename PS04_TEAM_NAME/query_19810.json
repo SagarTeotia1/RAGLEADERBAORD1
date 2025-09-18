@@ -1,0 +1,10 @@
+{
+  "query": "What was Lukáš Dlouhý’s highest career-high ranking?",
+  "response": [
+    "doc_3292.txt",
+    "doc_16209.txt",
+    "doc_16208.txt",
+    "doc_16216.txt",
+    "doc_8207.txt"
+  ]
+}

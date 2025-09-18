@@ -1,0 +1,10 @@
+{
+  "query": "Which river is described as having enabled the Continental Army to prevent British ships from accessing a historic site?",
+  "response": [
+    "doc_12981.txt",
+    "doc_12982.txt",
+    "doc_12980.txt",
+    "doc_12984.txt",
+    "doc_4303.txt"
+  ]
+}

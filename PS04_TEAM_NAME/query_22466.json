@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did Karl announce as the answer to a question related to Rockbusters?",
+  "response": [
+    "doc_7577.txt",
+    "doc_10187.txt",
+    "doc_8691.txt",
+    "doc_7580.txt",
+    "doc_9426.txt"
+  ]
+}

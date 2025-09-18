@@ -1,0 +1,10 @@
+{
+  "query": "Which party held the largest number of seats in the Legislative Council?",
+  "response": [
+    "doc_1563.txt",
+    "doc_21276.txt",
+    "doc_19735.txt",
+    "doc_23094.txt",
+    "doc_23101.txt"
+  ]
+}

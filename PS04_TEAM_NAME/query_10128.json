@@ -1,0 +1,10 @@
+{
+  "query": "What happened on Saturday involving Stonewall Jackson?",
+  "response": [
+    "doc_22459.txt",
+    "doc_7052.txt",
+    "doc_22454.txt",
+    "doc_20727.txt",
+    "doc_20730.txt"
+  ]
+}

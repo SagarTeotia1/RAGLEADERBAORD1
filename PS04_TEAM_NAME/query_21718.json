@@ -1,0 +1,10 @@
+{
+  "query": "What significant event occurred on January 11, 1943, involving President Roosevelt?",
+  "response": [
+    "doc_12523.txt",
+    "doc_12522.txt",
+    "doc_12518.txt",
+    "doc_12519.txt",
+    "doc_12535.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Does the passage suggest that the euro’s appreciation is causing a problem for European industry?",
+  "response": [
+    "doc_19815.txt",
+    "doc_2929.txt",
+    "doc_22796.txt",
+    "doc_19526.txt",
+    "doc_13918.txt"
+  ]
+}

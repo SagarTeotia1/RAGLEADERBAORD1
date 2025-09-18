@@ -1,0 +1,10 @@
+{
+  "query": "Who is Professor of International Economic at KU Leuven?",
+  "response": [
+    "doc_2929.txt",
+    "doc_23715.txt",
+    "doc_1146.txt",
+    "doc_2458.txt",
+    "doc_1145.txt"
+  ]
+}

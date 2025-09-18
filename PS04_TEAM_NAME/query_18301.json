@@ -1,0 +1,10 @@
+{
+  "query": "For what cause was Lisa Stansfield’s recording of “Down in the Depths” created?",
+  "response": [
+    "doc_10596.txt",
+    "doc_12007.txt",
+    "doc_12021.txt",
+    "doc_12014.txt",
+    "doc_12022.txt"
+  ]
+}

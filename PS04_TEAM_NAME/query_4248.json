@@ -1,0 +1,10 @@
+{
+  "query": "Who ran against Grover Cleveland in the 1892 presidential election?",
+  "response": [
+    "doc_2776.txt",
+    "doc_23155.txt",
+    "doc_23151.txt",
+    "doc_2777.txt",
+    "doc_23154.txt"
+  ]
+}

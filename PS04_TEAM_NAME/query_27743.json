@@ -1,0 +1,10 @@
+{
+  "query": "Which novel by L’Engle is described as having elements that characterize her young adult novels?",
+  "response": [
+    "doc_14987.txt",
+    "doc_14981.txt",
+    "doc_14982.txt",
+    "doc_14978.txt",
+    "doc_14979.txt"
+  ]
+}

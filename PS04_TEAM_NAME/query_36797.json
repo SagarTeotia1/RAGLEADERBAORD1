@@ -1,0 +1,10 @@
+{
+  "query": "In what period was “The Ambassadors” (Holbein) created?",
+  "response": [
+    "doc_21517.txt",
+    "doc_21505.txt",
+    "doc_21518.txt",
+    "doc_21500.txt",
+    "doc_4692.txt"
+  ]
+}

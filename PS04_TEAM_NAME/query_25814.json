@@ -1,0 +1,10 @@
+{
+  "query": "What years did Luke Perry appear on the television series *Beverly Hills, 90210*?",
+  "response": [
+    "doc_15007.txt",
+    "doc_15020.txt",
+    "doc_15025.txt",
+    "doc_15013.txt",
+    "doc_7185.txt"
+  ]
+}

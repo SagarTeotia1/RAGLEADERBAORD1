@@ -1,0 +1,10 @@
+{
+  "query": "In what Indian state is the largest concentration of memorial stones found?",
+  "response": [
+    "doc_3996.txt",
+    "doc_5419.txt",
+    "doc_4003.txt",
+    "doc_1203.txt",
+    "doc_15955.txt"
+  ]
+}

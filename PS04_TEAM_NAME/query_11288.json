@@ -1,0 +1,10 @@
+{
+  "query": "What happened to a cable in Kansas City on February 6, 2016?",
+  "response": [
+    "doc_17060.txt",
+    "doc_17058.txt",
+    "doc_17062.txt",
+    "doc_6890.txt",
+    "doc_17061.txt"
+  ]
+}

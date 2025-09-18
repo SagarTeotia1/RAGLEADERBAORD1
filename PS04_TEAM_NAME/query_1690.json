@@ -1,0 +1,10 @@
+{
+  "query": "What year did Jones arrive in Georgia with his family?",
+  "response": [
+    "doc_972.txt",
+    "doc_971.txt",
+    "doc_973.txt",
+    "doc_981.txt",
+    "doc_982.txt"
+  ]
+}

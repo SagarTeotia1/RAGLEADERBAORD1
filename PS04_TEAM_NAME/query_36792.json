@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s awareness of the importance of business travel?",
+  "response": [
+    "doc_21499.txt",
+    "doc_23706.txt",
+    "doc_19356.txt",
+    "doc_3536.txt",
+    "doc_7004.txt"
+  ]
+}

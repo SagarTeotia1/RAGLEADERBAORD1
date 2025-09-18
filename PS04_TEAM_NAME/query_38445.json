@@ -1,0 +1,10 @@
+{
+  "query": "What year did “Crimson and Clover” become a cover hit?",
+  "response": [
+    "doc_22552.txt",
+    "doc_22557.txt",
+    "doc_22562.txt",
+    "doc_22560.txt",
+    "doc_22551.txt"
+  ]
+}

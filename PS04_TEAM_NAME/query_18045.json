@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the cinematographer who received rave reviews for the movie *Arjun Reddy*?",
+  "response": [
+    "doc_10447.txt",
+    "doc_10446.txt",
+    "doc_10060.txt",
+    "doc_2680.txt",
+    "doc_4747.txt"
+  ]
+}

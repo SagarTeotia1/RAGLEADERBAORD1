@@ -1,0 +1,10 @@
+{
+  "query": "What did the DHS visit on the author’s site relate to?",
+  "response": [
+    "doc_12537.txt",
+    "doc_12538.txt",
+    "doc_18690.txt",
+    "doc_22921.txt",
+    "doc_18694.txt"
+  ]
+}

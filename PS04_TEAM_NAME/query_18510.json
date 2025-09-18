@@ -1,0 +1,10 @@
+{
+  "query": "What types of businesses are mentioned in the Seattle business news article?",
+  "response": [
+    "doc_695.txt",
+    "doc_20231.txt",
+    "doc_8418.txt",
+    "doc_11169.txt",
+    "doc_4183.txt"
+  ]
+}

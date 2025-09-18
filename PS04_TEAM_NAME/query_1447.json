@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of the e-book titled “Bulger On Trial: Boston’s Most Notorious Gangster and the Pursuit of Justice”?",
+  "response": [
+    "doc_12239.txt",
+    "doc_12245.txt",
+    "doc_12238.txt",
+    "doc_12241.txt",
+    "doc_821.txt"
+  ]
+}

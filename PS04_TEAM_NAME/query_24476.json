@@ -1,0 +1,10 @@
+{
+  "query": "What body of water does Menton lie on?",
+  "response": [
+    "doc_14202.txt",
+    "doc_14209.txt",
+    "doc_14201.txt",
+    "doc_14208.txt",
+    "doc_14205.txt"
+  ]
+}

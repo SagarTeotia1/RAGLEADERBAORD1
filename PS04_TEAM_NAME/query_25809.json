@@ -1,0 +1,10 @@
+{
+  "query": "What is the method of preparing hamburger meat at Whole Foods Market?",
+  "response": [
+    "doc_15000.txt",
+    "doc_14361.txt",
+    "doc_14362.txt",
+    "doc_1808.txt",
+    "doc_15782.txt"
+  ]
+}

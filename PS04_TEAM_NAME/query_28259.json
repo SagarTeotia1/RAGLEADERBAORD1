@@ -1,0 +1,10 @@
+{
+  "query": "Who was made the patron saint of Scotland after the king’s death?",
+  "response": [
+    "doc_16447.txt",
+    "doc_16448.txt",
+    "doc_16461.txt",
+    "doc_16463.txt",
+    "doc_16460.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In 1996, which string theory version was constructed by Ishibashi, Kawai, Kitazawa, and Tsuchiya?",
+  "response": [
+    "doc_578.txt",
+    "doc_579.txt",
+    "doc_22602.txt",
+    "doc_22618.txt",
+    "doc_22603.txt"
+  ]
+}

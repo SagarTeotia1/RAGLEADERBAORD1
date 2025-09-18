@@ -1,0 +1,10 @@
+{
+  "query": "Which European Parliament resolution addressed “EU’s Aid for Trade”?",
+  "response": [
+    "doc_19532.txt",
+    "doc_17572.txt",
+    "doc_6763.txt",
+    "doc_17575.txt",
+    "doc_4028.txt"
+  ]
+}

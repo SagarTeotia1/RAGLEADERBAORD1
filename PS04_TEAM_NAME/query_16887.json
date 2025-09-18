@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s stance on generating advertising revenue from its web pages?",
+  "response": [
+    "doc_9785.txt",
+    "doc_12419.txt",
+    "doc_23845.txt",
+    "doc_2232.txt",
+    "doc_2826.txt"
+  ]
+}

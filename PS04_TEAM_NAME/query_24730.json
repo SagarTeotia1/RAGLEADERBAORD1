@@ -1,0 +1,10 @@
+{
+  "query": "What was the price of Gaesong after it was reduced to USD 50?",
+  "response": [
+    "doc_12344.txt",
+    "doc_5247.txt",
+    "doc_12610.txt",
+    "doc_5914.txt",
+    "doc_21141.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which film, released in 1973, was originally intended to star The Beatles?",
+  "response": [
+    "doc_12826.txt",
+    "doc_18864.txt",
+    "doc_1894.txt",
+    "doc_9709.txt",
+    "doc_13100.txt"
+  ]
+}

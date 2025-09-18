@@ -1,0 +1,10 @@
+{
+  "query": "When was the Triboro Hospital for Tuberculosis completed?",
+  "response": [
+    "doc_10091.txt",
+    "doc_10088.txt",
+    "doc_14407.txt",
+    "doc_1013.txt",
+    "doc_10090.txt"
+  ]
+}

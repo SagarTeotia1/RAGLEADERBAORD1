@@ -1,0 +1,10 @@
+{
+  "query": "When did M. Warburg retire from his position?",
+  "response": [
+    "doc_21730.txt",
+    "doc_21741.txt",
+    "doc_12822.txt",
+    "doc_12819.txt",
+    "doc_21736.txt"
+  ]
+}

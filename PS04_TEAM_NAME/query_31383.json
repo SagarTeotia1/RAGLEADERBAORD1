@@ -1,0 +1,10 @@
+{
+  "query": "What significant event occurred during the Mavericks’ series against the Los Angeles Lakers?",
+  "response": [
+    "doc_18337.txt",
+    "doc_18336.txt",
+    "doc_6719.txt",
+    "doc_10513.txt",
+    "doc_8058.txt"
+  ]
+}

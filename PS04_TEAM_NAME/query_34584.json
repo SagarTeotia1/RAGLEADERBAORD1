@@ -1,0 +1,10 @@
+{
+  "query": "Based on the *Tools of Characterization in Great Expectations* article, what is a notable characteristic attributed to Pip?",
+  "response": [
+    "doc_20538.txt",
+    "doc_20539.txt",
+    "doc_20552.txt",
+    "doc_20554.txt",
+    "doc_20541.txt"
+  ]
+}

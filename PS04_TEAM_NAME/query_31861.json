@@ -1,0 +1,10 @@
+{
+  "query": "In what city and state is Northern Maine Community College located?",
+  "response": [
+    "doc_18578.txt",
+    "doc_18577.txt",
+    "doc_9249.txt",
+    "doc_3710.txt",
+    "doc_3186.txt"
+  ]
+}

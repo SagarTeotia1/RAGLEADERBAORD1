@@ -1,0 +1,10 @@
+{
+  "query": "On which Caribbean island was Josephine born, and what was her father’s profession?",
+  "response": [
+    "doc_8367.txt",
+    "doc_8372.txt",
+    "doc_8370.txt",
+    "doc_8366.txt",
+    "doc_8375.txt"
+  ]
+}

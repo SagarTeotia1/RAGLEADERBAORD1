@@ -1,0 +1,10 @@
+{
+  "query": "Who is credited with the common name “Book of the Dead,” and what was their profession?",
+  "response": [
+    "doc_1295.txt",
+    "doc_1294.txt",
+    "doc_1299.txt",
+    "doc_1302.txt",
+    "doc_1301.txt"
+  ]
+}

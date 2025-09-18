@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Beretta Model 12 submachine gun first produced?",
+  "response": [
+    "doc_3604.txt",
+    "doc_23162.txt",
+    "doc_19561.txt",
+    "doc_7724.txt",
+    "doc_14203.txt"
+  ]
+}

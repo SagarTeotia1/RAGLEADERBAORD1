@@ -1,0 +1,10 @@
+{
+  "query": "According to the “BCHPA EIA Assessment (2006)” document, how does a paraglider pilot control the glider’s speed?",
+  "response": [
+    "doc_22275.txt",
+    "doc_22267.txt",
+    "doc_22266.txt",
+    "doc_22264.txt",
+    "doc_22271.txt"
+  ]
+}

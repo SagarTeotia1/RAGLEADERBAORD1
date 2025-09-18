@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Thomas Boteler become the sole heir to the Baron Sudeley title?",
+  "response": [
+    "doc_3618.txt",
+    "doc_22251.txt",
+    "doc_22257.txt",
+    "doc_22255.txt",
+    "doc_22253.txt"
+  ]
+}

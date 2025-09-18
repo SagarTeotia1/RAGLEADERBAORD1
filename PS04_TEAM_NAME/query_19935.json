@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Rubén graduate from Loyola High School of Los Angeles?",
+  "response": [
+    "doc_8775.txt",
+    "doc_8776.txt",
+    "doc_8774.txt",
+    "doc_8781.txt",
+    "doc_8986.txt"
+  ]
+}

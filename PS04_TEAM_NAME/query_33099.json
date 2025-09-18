@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred at the Munich Summer Olympics involving Black September terrorists?",
+  "response": [
+    "doc_18773.txt",
+    "doc_18776.txt",
+    "doc_19265.txt",
+    "doc_18774.txt",
+    "doc_18775.txt"
+  ]
+}

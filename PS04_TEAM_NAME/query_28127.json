@@ -1,0 +1,10 @@
+{
+  "query": "What is Jerry Reinsdorf’s title?",
+  "response": [
+    "doc_16333.txt",
+    "doc_12438.txt",
+    "doc_12445.txt",
+    "doc_12437.txt",
+    "doc_12435.txt"
+  ]
+}

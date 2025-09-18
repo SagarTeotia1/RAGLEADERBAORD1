@@ -1,0 +1,10 @@
+{
+  "query": "What two lakes are connected by the St. Marys River?",
+  "response": [
+    "doc_1645.txt",
+    "doc_1646.txt",
+    "doc_1636.txt",
+    "doc_1647.txt",
+    "doc_1634.txt"
+  ]
+}

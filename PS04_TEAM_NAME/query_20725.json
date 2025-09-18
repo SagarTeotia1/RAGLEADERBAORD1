@@ -1,0 +1,10 @@
+{
+  "query": "Which groups were represented by speakers during the debate on Euro-Mediterranean relations?",
+  "response": [
+    "doc_2486.txt",
+    "doc_11104.txt",
+    "doc_11105.txt",
+    "doc_2492.txt",
+    "doc_11968.txt"
+  ]
+}

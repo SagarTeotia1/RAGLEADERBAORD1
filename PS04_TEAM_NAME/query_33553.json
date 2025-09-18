@@ -1,0 +1,10 @@
+{
+  "query": "When did Weir marry Susan Martha?",
+  "response": [
+    "doc_19552.txt",
+    "doc_19551.txt",
+    "doc_13614.txt",
+    "doc_756.txt",
+    "doc_6236.txt"
+  ]
+}

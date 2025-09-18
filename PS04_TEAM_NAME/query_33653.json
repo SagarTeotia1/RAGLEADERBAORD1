@@ -1,0 +1,10 @@
+{
+  "query": "In which movement of the symphony does Mahler represent “unrhythmical games”?",
+  "response": [
+    "doc_19619.txt",
+    "doc_19613.txt",
+    "doc_19612.txt",
+    "doc_19620.txt",
+    "doc_19617.txt"
+  ]
+}

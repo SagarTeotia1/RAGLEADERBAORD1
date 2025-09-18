@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the article from The Austin Chronicle?",
+  "response": [
+    "doc_11705.txt",
+    "doc_13965.txt",
+    "doc_20374.txt",
+    "doc_6859.txt",
+    "doc_9073.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Besides Syria, Bahrain, and Yemen, which other countries in the MENA region are referenced as experiencing protests?",
+  "response": [
+    "doc_9921.txt",
+    "doc_9922.txt",
+    "doc_9920.txt",
+    "doc_9923.txt",
+    "doc_9926.txt"
+  ]
+}

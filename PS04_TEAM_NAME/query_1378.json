@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what kind of music plays in Town Hall when Phyllis is working?",
+  "response": [
+    "doc_23305.txt",
+    "doc_7668.txt",
+    "doc_21423.txt",
+    "doc_5860.txt",
+    "doc_17101.txt"
+  ]
+}

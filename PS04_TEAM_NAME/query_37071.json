@@ -1,0 +1,10 @@
+{
+  "query": "What is a common ingredient used in Indian cuisine, particularly in the dish called dal?",
+  "response": [
+    "doc_21692.txt",
+    "doc_4885.txt",
+    "doc_16763.txt",
+    "doc_11726.txt",
+    "doc_16767.txt"
+  ]
+}

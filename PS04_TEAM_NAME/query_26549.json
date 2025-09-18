@@ -1,0 +1,10 @@
+{
+  "query": "What event caused traffic disruptions in Launceston, according to one of the articles?",
+  "response": [
+    "doc_12915.txt",
+    "doc_1773.txt",
+    "doc_7575.txt",
+    "doc_1775.txt",
+    "doc_1774.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the German student’s invention that gathered “free electricity from thin air”?",
+  "response": [
+    "doc_11544.txt",
+    "doc_11539.txt",
+    "doc_11540.txt",
+    "doc_11541.txt",
+    "doc_11542.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Why does the Commission state that it has no information regarding the Lazio Region’s radon reduction plan?",
+  "response": [
+    "doc_12936.txt",
+    "doc_16161.txt",
+    "doc_14513.txt",
+    "doc_19288.txt",
+    "doc_18505.txt"
+  ]
+}

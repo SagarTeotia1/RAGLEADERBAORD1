@@ -1,0 +1,10 @@
+{
+  "query": "What steps is the Polish government taking to address concerns raised by MEPs regarding corruption?",
+  "response": [
+    "doc_3585.txt",
+    "doc_3584.txt",
+    "doc_23213.txt",
+    "doc_10189.txt",
+    "doc_17147.txt"
+  ]
+}

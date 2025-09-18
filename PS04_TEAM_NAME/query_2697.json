@@ -1,0 +1,10 @@
+{
+  "query": "For the period 2008-09, how much did the EIB allocate in total to credits for SMEs as part of a larger funding package?",
+  "response": [
+    "doc_1620.txt",
+    "doc_17481.txt",
+    "doc_17606.txt",
+    "doc_12810.txt",
+    "doc_3266.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is John Steinbeck known for, according to the provided links?",
+  "response": [
+    "doc_19429.txt",
+    "doc_19430.txt",
+    "doc_12793.txt",
+    "doc_19422.txt",
+    "doc_19431.txt"
+  ]
+}

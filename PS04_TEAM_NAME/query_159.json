@@ -1,0 +1,10 @@
+{
+  "query": "What major river rises in the Krkonoe Mountains of the northern Czech Republic?",
+  "response": [
+    "doc_77.txt",
+    "doc_85.txt",
+    "doc_82.txt",
+    "doc_79.txt",
+    "doc_81.txt"
+  ]
+}

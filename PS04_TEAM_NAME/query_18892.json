@@ -1,0 +1,10 @@
+{
+  "query": "When did Pete Rose admit to betting on baseball games?",
+  "response": [
+    "doc_10960.txt",
+    "doc_10955.txt",
+    "doc_10961.txt",
+    "doc_10958.txt",
+    "doc_10956.txt"
+  ]
+}

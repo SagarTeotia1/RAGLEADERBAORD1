@@ -1,0 +1,10 @@
+{
+  "query": "What was Scott Wolf’s initial audition for?",
+  "response": [
+    "doc_19278.txt",
+    "doc_19280.txt",
+    "doc_19271.txt",
+    "doc_19276.txt",
+    "doc_19283.txt"
+  ]
+}

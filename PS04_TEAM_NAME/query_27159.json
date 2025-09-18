@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the sources, what was a notable feature of the Khazar people?",
+  "response": [
+    "doc_15771.txt",
+    "doc_15765.txt",
+    "doc_7205.txt",
+    "doc_7212.txt",
+    "doc_11989.txt"
+  ]
+}

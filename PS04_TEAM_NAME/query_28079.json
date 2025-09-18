@@ -1,0 +1,10 @@
+{
+  "query": "Which international organizations monitored the 2003 Azerbaijani presidential elections and the 2006 parliamentary repeat elections?",
+  "response": [
+    "doc_16298.txt",
+    "doc_3746.txt",
+    "doc_8770.txt",
+    "doc_8769.txt",
+    "doc_4903.txt"
+  ]
+}

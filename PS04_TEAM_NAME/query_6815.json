@@ -1,0 +1,10 @@
+{
+  "query": "With whom did Philly Joe Jones perform?",
+  "response": [
+    "doc_9464.txt",
+    "doc_2396.txt",
+    "doc_11129.txt",
+    "doc_8025.txt",
+    "doc_9460.txt"
+  ]
+}

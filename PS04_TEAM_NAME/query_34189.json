@@ -1,0 +1,10 @@
+{
+  "query": "Which actor starred as Rudy Baylor in the movie adaptation of “The Rainmaker”?",
+  "response": [
+    "doc_19881.txt",
+    "doc_19878.txt",
+    "doc_19882.txt",
+    "doc_19884.txt",
+    "doc_19877.txt"
+  ]
+}

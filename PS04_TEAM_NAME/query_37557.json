@@ -1,0 +1,10 @@
+{
+  "query": "Which Japanese Emperor presented Manmohan Singh with ‘The Grand Cordon of the Order of the Paulownia Flowers’?",
+  "response": [
+    "doc_22013.txt",
+    "doc_22011.txt",
+    "doc_22014.txt",
+    "doc_22015.txt",
+    "doc_22012.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did the U.S. Senate censure Joseph McCarthy?",
+  "response": [
+    "doc_2101.txt",
+    "doc_2095.txt",
+    "doc_2093.txt",
+    "doc_2088.txt",
+    "doc_2089.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What cities are featured in the “Central Europe: Budapest, Vienna & Prague (2016)” tour?",
+  "response": [
+    "doc_12331.txt",
+    "doc_12333.txt",
+    "doc_12335.txt",
+    "doc_12334.txt",
+    "doc_12332.txt"
+  ]
+}

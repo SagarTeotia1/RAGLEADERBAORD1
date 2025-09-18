@@ -1,0 +1,10 @@
+{
+  "query": "What is the main criticism of the European Commission’s action plan, as expressed by Frédérique RIES?",
+  "response": [
+    "doc_316.txt",
+    "doc_312.txt",
+    "doc_942.txt",
+    "doc_943.txt",
+    "doc_314.txt"
+  ]
+}

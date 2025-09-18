@@ -1,0 +1,10 @@
+{
+  "query": "When was Johns Hopkins University founded?",
+  "response": [
+    "doc_9024.txt",
+    "doc_6610.txt",
+    "doc_6609.txt",
+    "doc_13863.txt",
+    "doc_19365.txt"
+  ]
+}

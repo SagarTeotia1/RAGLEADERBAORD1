@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what specific problem was causing concerns at the Temelin nuclear power station?",
+  "response": [
+    "doc_5740.txt",
+    "doc_5739.txt",
+    "doc_19789.txt",
+    "doc_19791.txt",
+    "doc_19786.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who is Dana Gioia?",
+  "response": [
+    "doc_7805.txt",
+    "doc_7806.txt",
+    "doc_7802.txt",
+    "doc_7801.txt",
+    "doc_7798.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In 1962, what Las Vegas hotel presented “Bye, Bye, Birdie”?",
+  "response": [
+    "doc_23833.txt",
+    "doc_23837.txt",
+    "doc_23842.txt",
+    "doc_23834.txt",
+    "doc_734.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many countries and denominations are represented among the students at Gordon-Conwell Theological Seminary?",
+  "response": [
+    "doc_18088.txt",
+    "doc_4612.txt",
+    "doc_4615.txt",
+    "doc_4613.txt",
+    "doc_18078.txt"
+  ]
+}

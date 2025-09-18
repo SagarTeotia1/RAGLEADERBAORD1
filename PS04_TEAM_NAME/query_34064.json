@@ -1,0 +1,10 @@
+{
+  "query": "According to Article 14, what grounds can an action relate to in the executing state?",
+  "response": [
+    "doc_19828.txt",
+    "doc_19825.txt",
+    "doc_3436.txt",
+    "doc_3438.txt",
+    "doc_21024.txt"
+  ]
+}

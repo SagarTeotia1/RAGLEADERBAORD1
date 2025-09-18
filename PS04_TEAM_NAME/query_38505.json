@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, which South African novel influenced J.M. Coetzee’s *Life*?",
+  "response": [
+    "doc_22576.txt",
+    "doc_22569.txt",
+    "doc_22575.txt",
+    "doc_22572.txt",
+    "doc_22577.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What Billboard reached #2 in 2004?",
+  "response": [
+    "doc_6690.txt",
+    "doc_5567.txt",
+    "doc_5568.txt",
+    "doc_6767.txt",
+    "doc_5570.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the current status of the equivalence exercise between the EU and the United States regarding mollusc production systems?",
+  "response": [
+    "doc_17301.txt",
+    "doc_12805.txt",
+    "doc_20138.txt",
+    "doc_12804.txt",
+    "doc_19904.txt"
+  ]
+}

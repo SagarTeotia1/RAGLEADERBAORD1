@@ -1,0 +1,10 @@
+{
+  "query": "According to the sources, what relationship existed between Alyattes, Croesus’s father, and the kingdom of Lydia?",
+  "response": [
+    "doc_503.txt",
+    "doc_507.txt",
+    "doc_504.txt",
+    "doc_505.txt",
+    "doc_509.txt"
+  ]
+}

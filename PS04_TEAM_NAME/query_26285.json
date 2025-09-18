@@ -1,0 +1,10 @@
+{
+  "query": "In “Dial M for Murder,” who played the role of Chief Inspector Hubbard?",
+  "response": [
+    "doc_15277.txt",
+    "doc_15278.txt",
+    "doc_18823.txt",
+    "doc_18954.txt",
+    "doc_18829.txt"
+  ]
+}

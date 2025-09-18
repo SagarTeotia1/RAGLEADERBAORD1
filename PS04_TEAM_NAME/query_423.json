@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred involving tenor Fabio Armiliato during the performance of *Tosca*?",
+  "response": [
+    "doc_228.txt",
+    "doc_227.txt",
+    "doc_229.txt",
+    "doc_14187.txt",
+    "doc_14184.txt"
+  ]
+}

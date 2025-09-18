@@ -1,0 +1,10 @@
+{
+  "query": "What was the record at Maine football in 2016?",
+  "response": [
+    "doc_11268.txt",
+    "doc_20065.txt",
+    "doc_20066.txt",
+    "doc_24239.txt",
+    "doc_13775.txt"
+  ]
+}

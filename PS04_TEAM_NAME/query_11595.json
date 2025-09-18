@@ -1,0 +1,10 @@
+{
+  "query": "Which Eastern European countries were granted permission to practice cabotage since May 2009?",
+  "response": [
+    "doc_6749.txt",
+    "doc_23219.txt",
+    "doc_15473.txt",
+    "doc_10336.txt",
+    "doc_5844.txt"
+  ]
+}

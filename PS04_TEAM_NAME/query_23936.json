@@ -1,0 +1,10 @@
+{
+  "query": "What method did Willie and Vaccaro use to commit the crime?",
+  "response": [
+    "doc_13883.txt",
+    "doc_12239.txt",
+    "doc_12235.txt",
+    "doc_12236.txt",
+    "doc_18780.txt"
+  ]
+}

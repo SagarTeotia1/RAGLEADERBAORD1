@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the tallest LEED Certified building owned by Comcast?",
+  "response": [
+    "doc_272.txt",
+    "doc_17316.txt",
+    "doc_17313.txt",
+    "doc_17315.txt",
+    "doc_17319.txt"
+  ]
+}

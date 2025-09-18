@@ -1,0 +1,10 @@
+{
+  "query": "In what year were the Pittsburgh Penguins founded?",
+  "response": [
+    "doc_21628.txt",
+    "doc_1994.txt",
+    "doc_1997.txt",
+    "doc_1993.txt",
+    "doc_17687.txt"
+  ]
+}

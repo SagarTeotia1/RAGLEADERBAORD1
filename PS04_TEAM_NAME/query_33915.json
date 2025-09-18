@@ -1,0 +1,10 @@
+{
+  "query": "What was established as a Soviet Socialist Republic in December 1936?",
+  "response": [
+    "doc_19732.txt",
+    "doc_3942.txt",
+    "doc_19731.txt",
+    "doc_10772.txt",
+    "doc_10771.txt"
+  ]
+}

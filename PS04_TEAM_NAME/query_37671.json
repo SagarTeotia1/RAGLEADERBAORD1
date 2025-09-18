@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was Jenny Lind’s profession before her American tour?",
+  "response": [
+    "doc_22080.txt",
+    "doc_22078.txt",
+    "doc_22079.txt",
+    "doc_22083.txt",
+    "doc_22082.txt"
+  ]
+}

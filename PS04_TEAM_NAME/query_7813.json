@@ -1,0 +1,10 @@
+{
+  "query": "What is the literacy rate in Narlıdere district, according to the passage?",
+  "response": [
+    "doc_15057.txt",
+    "doc_1939.txt",
+    "doc_19146.txt",
+    "doc_19147.txt",
+    "doc_20652.txt"
+  ]
+}

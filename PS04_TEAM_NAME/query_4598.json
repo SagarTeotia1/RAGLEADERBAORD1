@@ -1,0 +1,10 @@
+{
+  "query": "What was the ‘British rebate’ amount as negotiated by Margaret Thatcher at Fontainebleau?",
+  "response": [
+    "doc_11483.txt",
+    "doc_1270.txt",
+    "doc_8324.txt",
+    "doc_1271.txt",
+    "doc_16649.txt"
+  ]
+}

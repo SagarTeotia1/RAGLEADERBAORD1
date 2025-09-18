@@ -1,0 +1,10 @@
+{
+  "query": "What is the Food Task Force currently doing, and when will a progress report be available?",
+  "response": [
+    "doc_18721.txt",
+    "doc_5272.txt",
+    "doc_5263.txt",
+    "doc_5262.txt",
+    "doc_5261.txt"
+  ]
+}

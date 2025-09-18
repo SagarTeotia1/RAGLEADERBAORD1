@@ -1,0 +1,10 @@
+{
+  "query": "In 2011, what was Canada’s third most valuable crop?",
+  "response": [
+    "doc_9286.txt",
+    "doc_9285.txt",
+    "doc_9284.txt",
+    "doc_9283.txt",
+    "doc_9291.txt"
+  ]
+}

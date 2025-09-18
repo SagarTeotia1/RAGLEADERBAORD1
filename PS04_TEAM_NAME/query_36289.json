@@ -1,0 +1,10 @@
+{
+  "query": "For what film did Guy Dyas receive a BAFTA Award for Best Production Design?",
+  "response": [
+    "doc_21156.txt",
+    "doc_215.txt",
+    "doc_184.txt",
+    "doc_9793.txt",
+    "doc_21157.txt"
+  ]
+}

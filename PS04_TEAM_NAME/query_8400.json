@@ -1,0 +1,10 @@
+{
+  "query": "What type of information was being transferred to Google’s servers in the clear, according to one document?",
+  "response": [
+    "doc_4862.txt",
+    "doc_18809.txt",
+    "doc_18793.txt",
+    "doc_18802.txt",
+    "doc_22141.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which artist did Technotronic open for, according to the provided text?",
+  "response": [
+    "doc_1421.txt",
+    "doc_1422.txt",
+    "doc_1426.txt",
+    "doc_1425.txt",
+    "doc_1424.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the institute associated with Col. George S. Patton?",
+  "response": [
+    "doc_14758.txt",
+    "doc_14752.txt",
+    "doc_14754.txt",
+    "doc_14753.txt",
+    "doc_14757.txt"
+  ]
+}

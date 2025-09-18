@@ -1,0 +1,10 @@
+{
+  "query": "What is the Council’s plan, if any, for addressing serious technical defects in nuclear power stations?",
+  "response": [
+    "doc_11680.txt",
+    "doc_11885.txt",
+    "doc_6764.txt",
+    "doc_9668.txt",
+    "doc_16104.txt"
+  ]
+}

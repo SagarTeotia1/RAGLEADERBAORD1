@@ -1,0 +1,10 @@
+{
+  "query": "Which actress played Elle in the Coralville City Circle Acting Company’s production of *Legally Blonde*?",
+  "response": [
+    "doc_7755.txt",
+    "doc_7741.txt",
+    "doc_7752.txt",
+    "doc_7754.txt",
+    "doc_7750.txt"
+  ]
+}

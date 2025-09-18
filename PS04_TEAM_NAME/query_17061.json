@@ -1,0 +1,10 @@
+{
+  "query": "What was Alfred Sloan's strategy regarding the Chevrolet brand within the General Motors family?",
+  "response": [
+    "doc_17158.txt",
+    "doc_17153.txt",
+    "doc_17163.txt",
+    "doc_17154.txt",
+    "doc_17164.txt"
+  ]
+}

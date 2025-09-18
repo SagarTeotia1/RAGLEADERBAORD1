@@ -1,0 +1,10 @@
+{
+  "query": "Which publications did World Publications acquire in 2000?",
+  "response": [
+    "doc_23500.txt",
+    "doc_19198.txt",
+    "doc_19192.txt",
+    "doc_23494.txt",
+    "doc_23503.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate percentage of Senators (30%) who had more than 2 years of House experience?",
+  "response": [
+    "doc_19315.txt",
+    "doc_19325.txt",
+    "doc_5966.txt",
+    "doc_9117.txt",
+    "doc_16623.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What song was released about the Mersey River featuring Gerry & the Pacemakers?",
+  "response": [
+    "doc_3489.txt",
+    "doc_3486.txt",
+    "doc_3492.txt",
+    "doc_3481.txt",
+    "doc_3493.txt"
+  ]
+}

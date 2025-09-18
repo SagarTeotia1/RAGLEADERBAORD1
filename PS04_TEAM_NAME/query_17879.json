@@ -1,0 +1,10 @@
+{
+  "query": "Who played Regan in *The Return*?",
+  "response": [
+    "doc_22117.txt",
+    "doc_22115.txt",
+    "doc_18599.txt",
+    "doc_15018.txt",
+    "doc_20928.txt"
+  ]
+}

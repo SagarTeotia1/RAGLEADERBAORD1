@@ -1,0 +1,10 @@
+{
+  "query": "What position did Robert S. McNamara hold before becoming a faculty member at Harvard Business School?",
+  "response": [
+    "doc_21941.txt",
+    "doc_12835.txt",
+    "doc_10035.txt",
+    "doc_10541.txt",
+    "doc_8993.txt"
+  ]
+}

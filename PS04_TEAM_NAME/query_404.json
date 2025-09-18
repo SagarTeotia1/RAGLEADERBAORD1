@@ -1,0 +1,10 @@
+{
+  "query": "What feeling did the author try to convey on screen regarding Harry Potter?",
+  "response": [
+    "doc_16994.txt",
+    "doc_222.txt",
+    "doc_217.txt",
+    "doc_2329.txt",
+    "doc_7124.txt"
+  ]
+}

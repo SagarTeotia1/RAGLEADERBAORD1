@@ -1,0 +1,10 @@
+{
+  "query": "How many races did Richard Petty win at NASCAR's highest level?",
+  "response": [
+    "doc_9084.txt",
+    "doc_9085.txt",
+    "doc_9101.txt",
+    "doc_9091.txt",
+    "doc_9094.txt"
+  ]
+}

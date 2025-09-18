@@ -1,0 +1,10 @@
+{
+  "query": "What action is the passage urging Member States to take regarding the transposition of Directive 2000/78/EC?",
+  "response": [
+    "doc_16441.txt",
+    "doc_21822.txt",
+    "doc_21823.txt",
+    "doc_13932.txt",
+    "doc_3243.txt"
+  ]
+}

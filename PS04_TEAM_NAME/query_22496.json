@@ -1,0 +1,10 @@
+{
+  "query": "What does the word “Guru” mean according to the text?",
+  "response": [
+    "doc_12976.txt",
+    "doc_12959.txt",
+    "doc_12975.txt",
+    "doc_12964.txt",
+    "doc_12974.txt"
+  ]
+}

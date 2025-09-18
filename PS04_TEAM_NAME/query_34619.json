@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what were the opening lyrics of the song “Loser”?",
+  "response": [
+    "doc_20152.txt",
+    "doc_20151.txt",
+    "doc_20150.txt",
+    "doc_20146.txt",
+    "doc_20145.txt"
+  ]
+}

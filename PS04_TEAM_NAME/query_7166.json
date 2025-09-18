@@ -1,0 +1,10 @@
+{
+  "query": "In the “Band of Brothers” recap, what action does Captain Sobel take that is viewed negatively?",
+  "response": [
+    "doc_2968.txt",
+    "doc_4141.txt",
+    "doc_2969.txt",
+    "doc_2978.txt",
+    "doc_2981.txt"
+  ]
+}

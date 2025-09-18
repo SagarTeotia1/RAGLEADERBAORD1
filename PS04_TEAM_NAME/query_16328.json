@@ -1,0 +1,10 @@
+{
+  "query": "What action is the passage suggesting the Commission consider regarding market intervention in Greece?",
+  "response": [
+    "doc_9473.txt",
+    "doc_17771.txt",
+    "doc_19241.txt",
+    "doc_8979.txt",
+    "doc_11948.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In the JEOPARDY! game, what refers to Frances Perkins, head of this?",
+  "response": [
+    "doc_14331.txt",
+    "doc_20139.txt",
+    "doc_9124.txt",
+    "doc_4762.txt",
+    "doc_11761.txt"
+  ]
+}

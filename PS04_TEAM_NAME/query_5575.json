@@ -1,0 +1,10 @@
+{
+  "query": "What is the total amount of funding requested from the EGF reserve, and how much funding remains available until the end of 2011?",
+  "response": [
+    "doc_3250.txt",
+    "doc_3251.txt",
+    "doc_3249.txt",
+    "doc_3247.txt",
+    "doc_3248.txt"
+  ]
+}

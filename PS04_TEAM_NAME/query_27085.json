@@ -1,0 +1,10 @@
+{
+  "query": "What specific airport is being targeted in Jeddah?",
+  "response": [
+    "doc_15716.txt",
+    "doc_15722.txt",
+    "doc_15723.txt",
+    "doc_15717.txt",
+    "doc_15718.txt"
+  ]
+}

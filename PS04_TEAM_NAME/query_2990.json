@@ -1,0 +1,10 @@
+{
+  "query": "In 1 Samuel 4, these people captured the Ark of the Covenant after defeating Israel in battle.",
+  "response": [
+    "doc_1822.txt",
+    "doc_1814.txt",
+    "doc_1820.txt",
+    "doc_1816.txt",
+    "doc_1815.txt"
+  ]
+}

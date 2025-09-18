@@ -1,0 +1,10 @@
+{
+  "query": "Which European city is known for its attractive streets and squares, and was the site of a major project financed in 1905?",
+  "response": [
+    "doc_20250.txt",
+    "doc_20251.txt",
+    "doc_20236.txt",
+    "doc_20239.txt",
+    "doc_80.txt"
+  ]
+}

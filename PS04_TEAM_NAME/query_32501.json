@@ -1,0 +1,10 @@
+{
+  "query": "In what television show did Vonda Shepard appear, and what role did she play?",
+  "response": [
+    "doc_18966.txt",
+    "doc_18969.txt",
+    "doc_18967.txt",
+    "doc_18972.txt",
+    "doc_18968.txt"
+  ]
+}

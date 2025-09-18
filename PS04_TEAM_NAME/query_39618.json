@@ -1,0 +1,10 @@
+{
+  "query": "Who is Nicky Henson related to?",
+  "response": [
+    "doc_23200.txt",
+    "doc_23201.txt",
+    "doc_6567.txt",
+    "doc_757.txt",
+    "doc_2404.txt"
+  ]
+}

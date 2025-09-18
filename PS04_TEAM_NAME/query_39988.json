@@ -1,0 +1,10 @@
+{
+  "query": "Which chef returned as the maître d’ in Season 16 of “Hell’s Kitchen”?",
+  "response": [
+    "doc_18219.txt",
+    "doc_7830.txt",
+    "doc_3665.txt",
+    "doc_7821.txt",
+    "doc_22904.txt"
+  ]
+}

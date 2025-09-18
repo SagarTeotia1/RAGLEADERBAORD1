@@ -1,0 +1,10 @@
+{
+  "query": "According to the resolution, what key issues are being addressed in the current negotiations between Israel and Syria?",
+  "response": [
+    "doc_13165.txt",
+    "doc_15264.txt",
+    "doc_1987.txt",
+    "doc_5824.txt",
+    "doc_1989.txt"
+  ]
+}

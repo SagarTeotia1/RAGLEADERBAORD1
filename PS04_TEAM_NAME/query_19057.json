@@ -1,0 +1,10 @@
+{
+  "query": "What phrase does Socrates use to describe young people?",
+  "response": [
+    "doc_11050.txt",
+    "doc_11055.txt",
+    "doc_11049.txt",
+    "doc_8267.txt",
+    "doc_8263.txt"
+  ]
+}

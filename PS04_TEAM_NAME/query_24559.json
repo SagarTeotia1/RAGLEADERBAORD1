@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, how many years have passed since Henry Ford’s advent when *Brave New World* is set?",
+  "response": [
+    "doc_14262.txt",
+    "doc_14264.txt",
+    "doc_14267.txt",
+    "doc_14274.txt",
+    "doc_14263.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What does the Protocol on Animal Welfare recognize regarding animals?",
+  "response": [
+    "doc_721.txt",
+    "doc_12867.txt",
+    "doc_393.txt",
+    "doc_722.txt",
+    "doc_9623.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What books won the National Book Critics Circle annual awards for Fiction and General Nonfiction, according to the passage?",
+  "response": [
+    "doc_22574.txt",
+    "doc_5774.txt",
+    "doc_22577.txt",
+    "doc_22573.txt",
+    "doc_22570.txt"
+  ]
+}

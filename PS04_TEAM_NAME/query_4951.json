@@ -1,0 +1,10 @@
+{
+  "query": "What is Mr. Churchill’s sense of humor like, according to the passage?",
+  "response": [
+    "doc_14098.txt",
+    "doc_2886.txt",
+    "doc_14102.txt",
+    "doc_15072.txt",
+    "doc_15073.txt"
+  ]
+}

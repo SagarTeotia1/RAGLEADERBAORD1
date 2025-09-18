@@ -1,0 +1,10 @@
+{
+  "query": "For what television series did Michael Richards wear the same shoes as on *Curb Your Enthusiasm*?",
+  "response": [
+    "doc_4459.txt",
+    "doc_4469.txt",
+    "doc_4468.txt",
+    "doc_4460.txt",
+    "doc_4458.txt"
+  ]
+}

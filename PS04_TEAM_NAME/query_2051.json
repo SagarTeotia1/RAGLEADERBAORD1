@@ -1,0 +1,10 @@
+{
+  "query": "Which director directed “Swiss Family Robinson”?",
+  "response": [
+    "doc_1231.txt",
+    "doc_1230.txt",
+    "doc_17846.txt",
+    "doc_22121.txt",
+    "doc_21247.txt"
+  ]
+}

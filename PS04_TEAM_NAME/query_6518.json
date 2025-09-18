@@ -1,0 +1,10 @@
+{
+  "query": "What was the vote count in the House of Representatives regarding the declaration of war on Mexico?",
+  "response": [
+    "doc_3764.txt",
+    "doc_3760.txt",
+    "doc_3753.txt",
+    "doc_3762.txt",
+    "doc_3758.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many copies of the Spirit of St. Louis’s engine lubrication report are there?",
+  "response": [
+    "doc_24005.txt",
+    "doc_1342.txt",
+    "doc_21166.txt",
+    "doc_24004.txt",
+    "doc_24006.txt"
+  ]
+}

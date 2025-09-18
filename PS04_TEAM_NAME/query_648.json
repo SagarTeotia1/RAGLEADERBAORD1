@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the largest freshwater lake in Britain?",
+  "response": [
+    "doc_8428.txt",
+    "doc_8429.txt",
+    "doc_8427.txt",
+    "doc_8435.txt",
+    "doc_8433.txt"
+  ]
+}

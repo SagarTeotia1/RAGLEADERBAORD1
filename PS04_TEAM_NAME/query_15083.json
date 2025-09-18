@@ -1,0 +1,10 @@
+{
+  "query": "What does the Commission believe should have been a necessary condition for the rules on driving hours and rest periods?",
+  "response": [
+    "doc_8747.txt",
+    "doc_5541.txt",
+    "doc_19839.txt",
+    "doc_5122.txt",
+    "doc_5619.txt"
+  ]
+}

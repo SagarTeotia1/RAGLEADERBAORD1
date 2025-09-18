@@ -1,0 +1,10 @@
+{
+  "query": "Where were fossil leaves of *F. malloryi* found, and what geological formation did they come from?",
+  "response": [
+    "doc_2270.txt",
+    "doc_8612.txt",
+    "doc_8621.txt",
+    "doc_8616.txt",
+    "doc_8607.txt"
+  ]
+}

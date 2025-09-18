@@ -1,0 +1,10 @@
+{
+  "query": "What is Gilead filing for approval of?",
+  "response": [
+    "doc_1171.txt",
+    "doc_7.txt",
+    "doc_8.txt",
+    "doc_21869.txt",
+    "doc_17.txt"
+  ]
+}

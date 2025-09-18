@@ -1,0 +1,10 @@
+{
+  "query": "Besides the Narragansett people, which other Native American tribes are mentioned in the provided text?",
+  "response": [
+    "doc_15358.txt",
+    "doc_15366.txt",
+    "doc_15364.txt",
+    "doc_15354.txt",
+    "doc_15355.txt"
+  ]
+}

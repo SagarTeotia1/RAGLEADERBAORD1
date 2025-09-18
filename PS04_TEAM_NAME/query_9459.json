@@ -1,0 +1,10 @@
+{
+  "query": "One of the ships, the Sunneshine and another, sailed towards the West.",
+  "response": [
+    "doc_5457.txt",
+    "doc_5456.txt",
+    "doc_15804.txt",
+    "doc_15793.txt",
+    "doc_15802.txt"
+  ]
+}

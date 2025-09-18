@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what was a significant part of Emily Dickinson’s poetry around the time of the Civil War?",
+  "response": [
+    "doc_5511.txt",
+    "doc_5508.txt",
+    "doc_5514.txt",
+    "doc_5513.txt",
+    "doc_5510.txt"
+  ]
+}

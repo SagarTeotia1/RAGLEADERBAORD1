@@ -1,0 +1,10 @@
+{
+  "query": "At which firms did Roberts work, and in what order?",
+  "response": [
+    "doc_12836.txt",
+    "doc_21496.txt",
+    "doc_12835.txt",
+    "doc_12841.txt",
+    "doc_12845.txt"
+  ]
+}

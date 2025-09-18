@@ -1,0 +1,10 @@
+{
+  "query": "Which honor did Howard Baker receive from Japan in 2013?",
+  "response": [
+    "doc_22018.txt",
+    "doc_22011.txt",
+    "doc_22015.txt",
+    "doc_22012.txt",
+    "doc_22014.txt"
+  ]
+}

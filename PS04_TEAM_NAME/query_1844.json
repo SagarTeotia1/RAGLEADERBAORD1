@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, how many times was a stop sign downed in Texas in a short period?",
+  "response": [
+    "doc_1056.txt",
+    "doc_20375.txt",
+    "doc_20374.txt",
+    "doc_20373.txt",
+    "doc_8072.txt"
+  ]
+}

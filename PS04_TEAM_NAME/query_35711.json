@@ -1,0 +1,10 @@
+{
+  "query": "Which article of the Interim Agreement does the Commission adopt detailed rules for in Article 2?",
+  "response": [
+    "doc_20780.txt",
+    "doc_20775.txt",
+    "doc_20811.txt",
+    "doc_20819.txt",
+    "doc_20776.txt"
+  ]
+}

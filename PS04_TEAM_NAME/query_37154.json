@@ -1,0 +1,10 @@
+{
+  "query": "When did Willy Brandt resign as Chancellor of West Germany?",
+  "response": [
+    "doc_21735.txt",
+    "doc_21739.txt",
+    "doc_21741.txt",
+    "doc_21733.txt",
+    "doc_21746.txt"
+  ]
+}

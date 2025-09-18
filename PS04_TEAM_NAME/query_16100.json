@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the relic that usually takes pride of place in the Pope’s exhibition?",
+  "response": [
+    "doc_9310.txt",
+    "doc_9305.txt",
+    "doc_9314.txt",
+    "doc_9317.txt",
+    "doc_9320.txt"
+  ]
+}

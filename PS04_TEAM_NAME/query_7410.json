@@ -1,0 +1,10 @@
+{
+  "query": "Who is the European Parliament inviting to appear before Community institutions?",
+  "response": [
+    "doc_2057.txt",
+    "doc_12327.txt",
+    "doc_3517.txt",
+    "doc_20526.txt",
+    "doc_18264.txt"
+  ]
+}

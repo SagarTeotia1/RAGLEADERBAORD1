@@ -1,0 +1,10 @@
+{
+  "query": "Which Canadian football game featured Suzie McNeil performing alongside Theory of a Deadman?",
+  "response": [
+    "doc_1900.txt",
+    "doc_1899.txt",
+    "doc_1902.txt",
+    "doc_11268.txt",
+    "doc_1901.txt"
+  ]
+}

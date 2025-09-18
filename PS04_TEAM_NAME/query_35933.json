@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the area in Kentucky that includes Mammoth Cave?",
+  "response": [
+    "doc_20938.txt",
+    "doc_20939.txt",
+    "doc_2882.txt",
+    "doc_20948.txt",
+    "doc_20954.txt"
+  ]
+}

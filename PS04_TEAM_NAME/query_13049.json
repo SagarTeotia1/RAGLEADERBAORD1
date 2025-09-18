@@ -1,0 +1,10 @@
+{
+  "query": "Can you name one player from the Winter Garden team who was also an alumnus of the Western Pennsylvania Hockey League (WPHL)?",
+  "response": [
+    "doc_2003.txt",
+    "doc_7630.txt",
+    "doc_1994.txt",
+    "doc_1998.txt",
+    "doc_2002.txt"
+  ]
+}

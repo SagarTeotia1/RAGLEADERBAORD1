@@ -1,0 +1,10 @@
+{
+  "query": "What is the retention period for cross-checks between Vessel Monitoring System data and logbook records?",
+  "response": [
+    "doc_12080.txt",
+    "doc_12074.txt",
+    "doc_12079.txt",
+    "doc_12081.txt",
+    "doc_12084.txt"
+  ]
+}

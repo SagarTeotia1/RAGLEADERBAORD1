@@ -1,0 +1,10 @@
+{
+  "query": "What did adults vote “The Lord of the Rings” trilogy as in a major British poll?",
+  "response": [
+    "doc_15561.txt",
+    "doc_15560.txt",
+    "doc_15549.txt",
+    "doc_15553.txt",
+    "doc_15554.txt"
+  ]
+}

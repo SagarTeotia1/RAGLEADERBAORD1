@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided documents, which government agencies were part of the Department of Homeland Security in 2003?",
+  "response": [
+    "doc_12537.txt",
+    "doc_12538.txt",
+    "doc_12539.txt",
+    "doc_12540.txt",
+    "doc_12543.txt"
+  ]
+}

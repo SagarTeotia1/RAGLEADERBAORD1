@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred in 1968, marked by NASA’s tenth anniversary?",
+  "response": [
+    "doc_5923.txt",
+    "doc_5921.txt",
+    "doc_5915.txt",
+    "doc_5922.txt",
+    "doc_5919.txt"
+  ]
+}

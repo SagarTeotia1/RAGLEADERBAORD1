@@ -1,0 +1,10 @@
+{
+  "query": "What was the artist formerly named Mr. Scarface’s first full-length album called?",
+  "response": [
+    "doc_12250.txt",
+    "doc_12240.txt",
+    "doc_12249.txt",
+    "doc_12242.txt",
+    "doc_12243.txt"
+  ]
+}

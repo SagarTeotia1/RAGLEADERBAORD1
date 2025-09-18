@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is one reason cited for why some minorities don’t support Republican candidates?",
+  "response": [
+    "doc_5933.txt",
+    "doc_3809.txt",
+    "doc_12887.txt",
+    "doc_16474.txt",
+    "doc_14925.txt"
+  ]
+}

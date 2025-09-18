@@ -1,0 +1,10 @@
+{
+  "query": "Which European Directives does the Commission believe may be infringed by the situation described in the passage, and what measures does the Commission intend to take regarding safety?",
+  "response": [
+    "doc_16441.txt",
+    "doc_12683.txt",
+    "doc_14226.txt",
+    "doc_14566.txt",
+    "doc_5722.txt"
+  ]
+}

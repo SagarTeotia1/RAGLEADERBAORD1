@@ -1,0 +1,10 @@
+{
+  "query": "What musician is mentioned in the Dirty Dog Jazz Cafe blog post alongside Nina Simone performing “I Put a Spell on You”?",
+  "response": [
+    "doc_7860.txt",
+    "doc_9464.txt",
+    "doc_7858.txt",
+    "doc_7852.txt",
+    "doc_7857.txt"
+  ]
+}

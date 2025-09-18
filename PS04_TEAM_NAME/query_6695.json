@@ -1,0 +1,10 @@
+{
+  "query": "Which opera did Giacomo Puccini compose that was left unfinished at his death?",
+  "response": [
+    "doc_14189.txt",
+    "doc_327.txt",
+    "doc_322.txt",
+    "doc_326.txt",
+    "doc_323.txt"
+  ]
+}

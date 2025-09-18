@@ -1,0 +1,10 @@
+{
+  "query": "In what year did George McGovern return to Dakota Wesleyan University?",
+  "response": [
+    "doc_22762.txt",
+    "doc_22761.txt",
+    "doc_16620.txt",
+    "doc_16619.txt",
+    "doc_2566.txt"
+  ]
+}

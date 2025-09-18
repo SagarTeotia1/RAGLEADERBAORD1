@@ -1,0 +1,10 @@
+{
+  "query": "In 1959, who escaped into India with the help of the CIA?",
+  "response": [
+    "doc_20674.txt",
+    "doc_17089.txt",
+    "doc_9907.txt",
+    "doc_9867.txt",
+    "doc_19256.txt"
+  ]
+}

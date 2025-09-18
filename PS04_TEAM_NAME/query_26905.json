@@ -1,0 +1,10 @@
+{
+  "query": "Which saints are mentioned in relation to mercy and apostles Peter, Paul, and John?",
+  "response": [
+    "doc_13529.txt",
+    "doc_15618.txt",
+    "doc_9315.txt",
+    "doc_15617.txt",
+    "doc_9312.txt"
+  ]
+}

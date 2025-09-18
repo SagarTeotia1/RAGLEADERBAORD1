@@ -1,0 +1,10 @@
+{
+  "query": "Who married Teddy Roosevelt’s daughter, Alice?",
+  "response": [
+    "doc_19536.txt",
+    "doc_19538.txt",
+    "doc_19537.txt",
+    "doc_19554.txt",
+    "doc_19543.txt"
+  ]
+}

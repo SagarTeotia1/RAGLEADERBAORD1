@@ -1,0 +1,10 @@
+{
+  "query": "Who played lead guitar on The Who’s song “I Can’t Explain”?",
+  "response": [
+    "doc_11126.txt",
+    "doc_11128.txt",
+    "doc_11125.txt",
+    "doc_11136.txt",
+    "doc_11131.txt"
+  ]
+}

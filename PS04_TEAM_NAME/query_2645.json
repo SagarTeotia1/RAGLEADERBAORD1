@@ -1,0 +1,10 @@
+{
+  "query": "What does the acronym RUNUM stand for, according to the passage?",
+  "response": [
+    "doc_12133.txt",
+    "doc_12139.txt",
+    "doc_12130.txt",
+    "doc_2252.txt",
+    "doc_12137.txt"
+  ]
+}

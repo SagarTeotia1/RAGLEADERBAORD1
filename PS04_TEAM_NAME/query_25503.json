@@ -1,0 +1,10 @@
+{
+  "query": "Where was “The Lost Choices” filmed?",
+  "response": [
+    "doc_3725.txt",
+    "doc_3729.txt",
+    "doc_2121.txt",
+    "doc_3523.txt",
+    "doc_22115.txt"
+  ]
+}

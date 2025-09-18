@@ -1,0 +1,10 @@
+{
+  "query": "According to some historians, what potential mental health condition has been hypothesized regarding Jackson Pollock?",
+  "response": [
+    "doc_9067.txt",
+    "doc_9066.txt",
+    "doc_9061.txt",
+    "doc_9064.txt",
+    "doc_9063.txt"
+  ]
+}

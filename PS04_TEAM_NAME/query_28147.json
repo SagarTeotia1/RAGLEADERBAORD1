@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the first hit song by the band CAPT, as mentioned in the Miles Williams Mathis article?",
+  "response": [
+    "doc_20562.txt",
+    "doc_20565.txt",
+    "doc_20564.txt",
+    "doc_20559.txt",
+    "doc_20558.txt"
+  ]
+}

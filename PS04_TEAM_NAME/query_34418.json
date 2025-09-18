@@ -1,0 +1,10 @@
+{
+  "query": "In what century was *Treasure Island* written by Robert Louis Stevenson?",
+  "response": [
+    "doc_20023.txt",
+    "doc_20015.txt",
+    "doc_20009.txt",
+    "doc_20011.txt",
+    "doc_20016.txt"
+  ]
+}

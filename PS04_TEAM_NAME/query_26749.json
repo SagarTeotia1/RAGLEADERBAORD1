@@ -1,0 +1,10 @@
+{
+  "query": "What is Luc Robitaille’s record for goals?",
+  "response": [
+    "doc_15539.txt",
+    "doc_15537.txt",
+    "doc_15538.txt",
+    "doc_15540.txt",
+    "doc_15543.txt"
+  ]
+}

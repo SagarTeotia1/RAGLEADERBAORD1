@@ -1,0 +1,10 @@
+{
+  "query": "What French film did “The Woman in Red” (1984) remake?",
+  "response": [
+    "doc_9707.txt",
+    "doc_9706.txt",
+    "doc_9711.txt",
+    "doc_9705.txt",
+    "doc_9708.txt"
+  ]
+}

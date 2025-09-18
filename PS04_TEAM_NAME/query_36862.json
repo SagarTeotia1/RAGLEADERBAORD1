@@ -1,0 +1,10 @@
+{
+  "query": "What is the location of one of “The Big Sleep” hotels?",
+  "response": [
+    "doc_21536.txt",
+    "doc_21531.txt",
+    "doc_21535.txt",
+    "doc_21534.txt",
+    "doc_21532.txt"
+  ]
+}

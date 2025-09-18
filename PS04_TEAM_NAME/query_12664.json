@@ -1,0 +1,10 @@
+{
+  "query": "Who was the namesake of the W. W. Orr Building, and what was their role?",
+  "response": [
+    "doc_10090.txt",
+    "doc_10088.txt",
+    "doc_1013.txt",
+    "doc_4608.txt",
+    "doc_4621.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the total amount allocated to Pilot Projects in 2006?",
+  "response": [
+    "doc_17517.txt",
+    "doc_17516.txt",
+    "doc_17518.txt",
+    "doc_17512.txt",
+    "doc_17514.txt"
+  ]
+}

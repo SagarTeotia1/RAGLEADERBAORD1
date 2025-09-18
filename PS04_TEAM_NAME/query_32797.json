@@ -1,0 +1,10 @@
+{
+  "query": "Where is Barry Manilow giving a presentation?",
+  "response": [
+    "doc_9971.txt",
+    "doc_19115.txt",
+    "doc_12362.txt",
+    "doc_19114.txt",
+    "doc_21414.txt"
+  ]
+}

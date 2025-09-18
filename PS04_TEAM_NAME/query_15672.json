@@ -1,0 +1,10 @@
+{
+  "query": "In 1996, Richard Petty failed in what political campaign?",
+  "response": [
+    "doc_9091.txt",
+    "doc_9084.txt",
+    "doc_9101.txt",
+    "doc_9083.txt",
+    "doc_9082.txt"
+  ]
+}

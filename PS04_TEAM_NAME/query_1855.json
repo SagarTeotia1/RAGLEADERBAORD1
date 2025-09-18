@@ -1,0 +1,10 @@
+{
+  "query": "From what German word does the name “dirndl” originate, and what does it originally mean?",
+  "response": [
+    "doc_1070.txt",
+    "doc_1079.txt",
+    "doc_1088.txt",
+    "doc_1080.txt",
+    "doc_1084.txt"
+  ]
+}

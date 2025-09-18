@@ -1,0 +1,10 @@
+{
+  "query": "How many games did sophomore Malone play in during the 2014 season?",
+  "response": [
+    "doc_20067.txt",
+    "doc_20066.txt",
+    "doc_18566.txt",
+    "doc_6720.txt",
+    "doc_6716.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What resolutions has the European Parliament previously adopted regarding Kyrgyzstan?",
+  "response": [
+    "doc_23676.txt",
+    "doc_23673.txt",
+    "doc_23674.txt",
+    "doc_23675.txt",
+    "doc_5129.txt"
+  ]
+}

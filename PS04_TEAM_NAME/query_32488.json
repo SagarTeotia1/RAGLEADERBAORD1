@@ -1,0 +1,10 @@
+{
+  "query": "What was the nature of the Hardy film series?",
+  "response": [
+    "doc_18934.txt",
+    "doc_18935.txt",
+    "doc_16099.txt",
+    "doc_22120.txt",
+    "doc_8454.txt"
+  ]
+}

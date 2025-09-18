@@ -1,0 +1,10 @@
+{
+  "query": "How many conference titles did Bobby Hauck lead the Montana Grizzlies to?",
+  "response": [
+    "doc_22387.txt",
+    "doc_22388.txt",
+    "doc_24240.txt",
+    "doc_24234.txt",
+    "doc_3292.txt"
+  ]
+}

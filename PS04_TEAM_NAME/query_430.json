@@ -1,0 +1,10 @@
+{
+  "query": "How long was the Romanian victim hospitalised due to injuries sustained?",
+  "response": [
+    "doc_242.txt",
+    "doc_11331.txt",
+    "doc_3588.txt",
+    "doc_1143.txt",
+    "doc_4131.txt"
+  ]
+}

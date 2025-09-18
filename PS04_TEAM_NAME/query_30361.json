@@ -1,0 +1,10 @@
+{
+  "query": "Which regions in Portugal experienced a 1% gain in economic gains?",
+  "response": [
+    "doc_6316.txt",
+    "doc_8933.txt",
+    "doc_22063.txt",
+    "doc_17641.txt",
+    "doc_17640.txt"
+  ]
+}

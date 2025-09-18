@@ -1,0 +1,10 @@
+{
+  "query": "What family does *Balsamorhiza incana* belong to?",
+  "response": [
+    "doc_10499.txt",
+    "doc_10498.txt",
+    "doc_17773.txt",
+    "doc_18179.txt",
+    "doc_18185.txt"
+  ]
+}

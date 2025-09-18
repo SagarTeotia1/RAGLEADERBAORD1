@@ -1,0 +1,10 @@
+{
+  "query": "What action is the resolution urging Russia to take concerning the Transnistrian conflict?",
+  "response": [
+    "doc_16794.txt",
+    "doc_4132.txt",
+    "doc_6800.txt",
+    "doc_4130.txt",
+    "doc_18367.txt"
+  ]
+}

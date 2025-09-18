@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of \"Cartoonists Remember 9/11\"?",
+  "response": [
+    "doc_2079.txt",
+    "doc_4620.txt",
+    "doc_5442.txt",
+    "doc_18778.txt",
+    "doc_18775.txt"
+  ]
+}

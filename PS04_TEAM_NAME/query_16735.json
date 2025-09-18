@@ -1,0 +1,10 @@
+{
+  "query": "Which song, released in 1991, is mentioned as a hit for John Mellencamp?",
+  "response": [
+    "doc_9697.txt",
+    "doc_9702.txt",
+    "doc_9698.txt",
+    "doc_6767.txt",
+    "doc_6388.txt"
+  ]
+}

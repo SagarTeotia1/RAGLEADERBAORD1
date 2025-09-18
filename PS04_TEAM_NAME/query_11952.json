@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of Mary Cassatt’s painting, “The Bath”?",
+  "response": [
+    "doc_6966.txt",
+    "doc_6969.txt",
+    "doc_6964.txt",
+    "doc_6972.txt",
+    "doc_6970.txt"
+  ]
+}

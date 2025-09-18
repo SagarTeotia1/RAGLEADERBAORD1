@@ -1,0 +1,10 @@
+{
+  "query": "Who plays the role of Amanda in *The Bad News Bears*?",
+  "response": [
+    "doc_3777.txt",
+    "doc_3781.txt",
+    "doc_3780.txt",
+    "doc_3776.txt",
+    "doc_3771.txt"
+  ]
+}

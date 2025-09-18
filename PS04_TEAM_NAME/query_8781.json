@@ -1,0 +1,10 @@
+{
+  "query": "When is the event at the Fairbanks Ranch Clubhouse?",
+  "response": [
+    "doc_16987.txt",
+    "doc_12177.txt",
+    "doc_16985.txt",
+    "doc_16986.txt",
+    "doc_5267.txt"
+  ]
+}

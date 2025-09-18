@@ -1,0 +1,10 @@
+{
+  "query": "What are the two geometries based on axioms that fall under the category of “non-Euclidean” geometry?",
+  "response": [
+    "doc_16943.txt",
+    "doc_16940.txt",
+    "doc_16938.txt",
+    "doc_4319.txt",
+    "doc_4328.txt"
+  ]
+}

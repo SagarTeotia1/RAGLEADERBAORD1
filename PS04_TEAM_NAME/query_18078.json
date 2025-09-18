@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Gian Carlo Menotti honored by the Kennedy Center?",
+  "response": [
+    "doc_10464.txt",
+    "doc_10459.txt",
+    "doc_10460.txt",
+    "doc_10463.txt",
+    "doc_10457.txt"
+  ]
+}

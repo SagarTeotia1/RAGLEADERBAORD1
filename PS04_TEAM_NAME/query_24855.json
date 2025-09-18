@@ -1,0 +1,10 @@
+{
+  "query": "What types of goods were displayed during events in Belchertown?",
+  "response": [
+    "doc_14450.txt",
+    "doc_22824.txt",
+    "doc_22819.txt",
+    "doc_7958.txt",
+    "doc_12369.txt"
+  ]
+}

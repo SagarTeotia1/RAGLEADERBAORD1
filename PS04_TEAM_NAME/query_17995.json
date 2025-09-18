@@ -1,0 +1,10 @@
+{
+  "query": "In what year did British troops massacre the American militia at Fort Griswold?",
+  "response": [
+    "doc_10409.txt",
+    "doc_10412.txt",
+    "doc_10420.txt",
+    "doc_10424.txt",
+    "doc_10410.txt"
+  ]
+}

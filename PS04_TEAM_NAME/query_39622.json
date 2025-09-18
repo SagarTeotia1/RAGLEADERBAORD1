@@ -1,0 +1,10 @@
+{
+  "query": "What famous character did John Barrymore portray in a play?",
+  "response": [
+    "doc_23198.txt",
+    "doc_23194.txt",
+    "doc_23195.txt",
+    "doc_23196.txt",
+    "doc_19420.txt"
+  ]
+}

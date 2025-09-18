@@ -1,0 +1,10 @@
+{
+  "query": "Which former U.S. president utilized the “Morning in America” theme in a previous campaign?",
+  "response": [
+    "doc_15167.txt",
+    "doc_15169.txt",
+    "doc_15173.txt",
+    "doc_15168.txt",
+    "doc_15171.txt"
+  ]
+}

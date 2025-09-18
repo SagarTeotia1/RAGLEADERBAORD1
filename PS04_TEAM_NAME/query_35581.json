@@ -1,0 +1,10 @@
+{
+  "query": "What phrase does Elvis Presley sing about a lack of address?",
+  "response": [
+    "doc_20742.txt",
+    "doc_20738.txt",
+    "doc_20739.txt",
+    "doc_20745.txt",
+    "doc_20741.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific diseases is the European Union continuing to fund prevention efforts for?",
+  "response": [
+    "doc_5124.txt",
+    "doc_5630.txt",
+    "doc_9587.txt",
+    "doc_2262.txt",
+    "doc_14347.txt"
+  ]
+}

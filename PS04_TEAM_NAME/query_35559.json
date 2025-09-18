@@ -1,0 +1,10 @@
+{
+  "query": "Who directed Lockwood to do something related to Brigadier General?",
+  "response": [
+    "doc_20723.txt",
+    "doc_22457.txt",
+    "doc_20724.txt",
+    "doc_22447.txt",
+    "doc_6481.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What literary awards has J.M. Coetzee received?",
+  "response": [
+    "doc_22577.txt",
+    "doc_22570.txt",
+    "doc_22574.txt",
+    "doc_22569.txt",
+    "doc_22576.txt"
+  ]
+}

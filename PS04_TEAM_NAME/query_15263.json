@@ -1,0 +1,10 @@
+{
+  "query": "Which country is the second largest in South America, and what is its approximate land area?",
+  "response": [
+    "doc_23423.txt",
+    "doc_23426.txt",
+    "doc_8841.txt",
+    "doc_8851.txt",
+    "doc_8849.txt"
+  ]
+}

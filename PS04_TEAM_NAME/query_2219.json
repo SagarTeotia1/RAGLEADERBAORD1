@@ -1,0 +1,10 @@
+{
+  "query": "What action is the Rotterdam City Council taking regarding the “Stichting Jeruzalem” office?",
+  "response": [
+    "doc_1314.txt",
+    "doc_3066.txt",
+    "doc_21011.txt",
+    "doc_13153.txt",
+    "doc_8443.txt"
+  ]
+}

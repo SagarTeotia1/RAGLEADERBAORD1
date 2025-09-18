@@ -1,0 +1,10 @@
+{
+  "query": "What impact did this victory have on the United States?",
+  "response": [
+    "doc_15912.txt",
+    "doc_15911.txt",
+    "doc_17954.txt",
+    "doc_17961.txt",
+    "doc_4015.txt"
+  ]
+}

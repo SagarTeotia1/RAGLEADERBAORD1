@@ -1,0 +1,10 @@
+{
+  "query": "Which band, originating from Philadelphia, Pennsylvania, was initially approached by Ryko and Girlie Action for distribution?",
+  "response": [
+    "doc_16700.txt",
+    "doc_19996.txt",
+    "doc_2788.txt",
+    "doc_8025.txt",
+    "doc_16705.txt"
+  ]
+}

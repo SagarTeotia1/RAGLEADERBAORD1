@@ -1,0 +1,10 @@
+{
+  "query": "When did Woodruff attend Trinity as a graduate student?",
+  "response": [
+    "doc_8981.txt",
+    "doc_10544.txt",
+    "doc_10543.txt",
+    "doc_4612.txt",
+    "doc_8990.txt"
+  ]
+}

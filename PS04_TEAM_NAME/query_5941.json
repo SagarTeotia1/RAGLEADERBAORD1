@@ -1,0 +1,10 @@
+{
+  "query": "Which band, besides Fleetwood Mac, is mentioned as having a song reach the top 10 in the UK?",
+  "response": [
+    "doc_3476.txt",
+    "doc_3475.txt",
+    "doc_3473.txt",
+    "doc_3478.txt",
+    "doc_3472.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the date and time of the public hearing on EU agriculture and climate change?",
+  "response": [
+    "doc_3920.txt",
+    "doc_241.txt",
+    "doc_9784.txt",
+    "doc_21037.txt",
+    "doc_1038.txt"
+  ]
+}

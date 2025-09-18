@@ -1,0 +1,10 @@
+{
+  "query": "What accolades did *Mad Max: Fury Road* receive?",
+  "response": [
+    "doc_16099.txt",
+    "doc_16098.txt",
+    "doc_16097.txt",
+    "doc_16101.txt",
+    "doc_16102.txt"
+  ]
+}

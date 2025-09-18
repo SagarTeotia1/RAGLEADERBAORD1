@@ -1,0 +1,10 @@
+{
+  "query": "Who holds the majority stake in the Panthers of Pittsburgh?",
+  "response": [
+    "doc_17682.txt",
+    "doc_17687.txt",
+    "doc_17690.txt",
+    "doc_17689.txt",
+    "doc_17680.txt"
+  ]
+}

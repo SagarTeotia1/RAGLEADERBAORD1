@@ -1,0 +1,10 @@
+{
+  "query": "Who was elected as Labour leader and became Prime Minister?",
+  "response": [
+    "doc_4773.txt",
+    "doc_4780.txt",
+    "doc_4774.txt",
+    "doc_4772.txt",
+    "doc_4768.txt"
+  ]
+}

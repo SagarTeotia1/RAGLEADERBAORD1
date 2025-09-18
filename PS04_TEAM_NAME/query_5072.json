@@ -1,0 +1,10 @@
+{
+  "query": "Which term, often following “head,” originates from the Japanese for “squad leader”?",
+  "response": [
+    "doc_2966.txt",
+    "doc_2983.txt",
+    "doc_2965.txt",
+    "doc_2968.txt",
+    "doc_2978.txt"
+  ]
+}

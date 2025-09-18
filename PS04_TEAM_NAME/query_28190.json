@@ -1,0 +1,10 @@
+{
+  "query": "What is one attraction located in Buena Park, California, mentioned in the provided links?",
+  "response": [
+    "doc_16374.txt",
+    "doc_16375.txt",
+    "doc_16377.txt",
+    "doc_16379.txt",
+    "doc_16376.txt"
+  ]
+}

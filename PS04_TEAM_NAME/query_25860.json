@@ -1,0 +1,10 @@
+{
+  "query": "What are the primary goals of the European Community as outlined in the passage?",
+  "response": [
+    "doc_19150.txt",
+    "doc_9694.txt",
+    "doc_17365.txt",
+    "doc_15184.txt",
+    "doc_17364.txt"
+  ]
+}

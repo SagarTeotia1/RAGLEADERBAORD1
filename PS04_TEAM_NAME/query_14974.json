@@ -1,0 +1,10 @@
+{
+  "query": "What geographical area did ships travel between the Pillars of Hercules and the river Phasis?",
+  "response": [
+    "doc_8686.txt",
+    "doc_8684.txt",
+    "doc_8685.txt",
+    "doc_8354.txt",
+    "doc_8356.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what conference did the Nebraska men's basketball team compete?",
+  "response": [
+    "doc_24252.txt",
+    "doc_24251.txt",
+    "doc_24234.txt",
+    "doc_24232.txt",
+    "doc_24233.txt"
+  ]
+}

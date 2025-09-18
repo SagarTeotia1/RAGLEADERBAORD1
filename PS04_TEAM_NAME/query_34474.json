@@ -1,0 +1,10 @@
+{
+  "query": "What is the BPM of the \"Alive By Kim Walker-Smith\" album?",
+  "response": [
+    "doc_20047.txt",
+    "doc_20050.txt",
+    "doc_20046.txt",
+    "doc_20054.txt",
+    "doc_20049.txt"
+  ]
+}

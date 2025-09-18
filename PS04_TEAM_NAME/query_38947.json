@@ -1,0 +1,10 @@
+{
+  "query": "What action is the passage requesting the ECB to take regarding supervision of SWIFT?",
+  "response": [
+    "doc_22799.txt",
+    "doc_17212.txt",
+    "doc_15737.txt",
+    "doc_18309.txt",
+    "doc_22793.txt"
+  ]
+}

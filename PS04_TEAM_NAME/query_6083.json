@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of Janet Schaw’s writing, as described in the text?",
+  "response": [
+    "doc_7979.txt",
+    "doc_20580.txt",
+    "doc_20576.txt",
+    "doc_647.txt",
+    "doc_641.txt"
+  ]
+}

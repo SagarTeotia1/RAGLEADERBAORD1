@@ -1,0 +1,10 @@
+{
+  "query": "Does the Commission believe the development of this new cooling system and associated research are justified?",
+  "response": [
+    "doc_12648.txt",
+    "doc_14678.txt",
+    "doc_23845.txt",
+    "doc_10666.txt",
+    "doc_20830.txt"
+  ]
+}

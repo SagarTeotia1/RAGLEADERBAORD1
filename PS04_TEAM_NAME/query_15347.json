@@ -1,0 +1,10 @@
+{
+  "query": "Which Community financial instruments are explicitly excluded from providing assistance for the same purpose as this Regulation?",
+  "response": [
+    "doc_6763.txt",
+    "doc_18905.txt",
+    "doc_1632.txt",
+    "doc_18903.txt",
+    "doc_19723.txt"
+  ]
+}

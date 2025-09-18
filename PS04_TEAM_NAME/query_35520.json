@@ -1,0 +1,10 @@
+{
+  "query": "Which Catholic nations were primarily associated with the majority of individuals involved in attempts to assassinate Pope John Paul II?",
+  "response": [
+    "doc_20674.txt",
+    "doc_20671.txt",
+    "doc_20686.txt",
+    "doc_20687.txt",
+    "doc_20688.txt"
+  ]
+}

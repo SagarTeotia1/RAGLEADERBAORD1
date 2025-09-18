@@ -1,0 +1,10 @@
+{
+  "query": "Which Philippine president is Roxas Boulevard now named after?",
+  "response": [
+    "doc_2619.txt",
+    "doc_2620.txt",
+    "doc_2630.txt",
+    "doc_2629.txt",
+    "doc_2618.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the French and Indian War?",
+  "response": [
+    "doc_4015.txt",
+    "doc_4021.txt",
+    "doc_4014.txt",
+    "doc_4020.txt",
+    "doc_4022.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What region of South America was potentially touched by Columbus?",
+  "response": [
+    "doc_5028.txt",
+    "doc_5027.txt",
+    "doc_5025.txt",
+    "doc_5026.txt",
+    "doc_8851.txt"
+  ]
+}

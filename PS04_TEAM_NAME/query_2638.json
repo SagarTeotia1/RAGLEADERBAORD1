@@ -1,0 +1,10 @@
+{
+  "query": "What was James Franco awarded?",
+  "response": [
+    "doc_1581.txt",
+    "doc_1488.txt",
+    "doc_1489.txt",
+    "doc_4918.txt",
+    "doc_22716.txt"
+  ]
+}

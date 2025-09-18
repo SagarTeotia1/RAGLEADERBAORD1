@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what was the purpose of the “martial array” that Patrick Henry questioned?",
+  "response": [
+    "doc_342.txt",
+    "doc_345.txt",
+    "doc_340.txt",
+    "doc_341.txt",
+    "doc_336.txt"
+  ]
+}

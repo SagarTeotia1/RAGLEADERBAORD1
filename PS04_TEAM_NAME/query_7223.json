@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the collection that includes *Drum-Taps*?",
+  "response": [
+    "doc_4169.txt",
+    "doc_4171.txt",
+    "doc_4166.txt",
+    "doc_4165.txt",
+    "doc_4168.txt"
+  ]
+}

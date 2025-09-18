@@ -1,0 +1,10 @@
+{
+  "query": "According to the Supreme Court of Georgia, how many lawyers were convicted in 2008, 2009, and the first 10 months of 2010?",
+  "response": [
+    "doc_985.txt",
+    "doc_19075.txt",
+    "doc_973.txt",
+    "doc_974.txt",
+    "doc_12837.txt"
+  ]
+}

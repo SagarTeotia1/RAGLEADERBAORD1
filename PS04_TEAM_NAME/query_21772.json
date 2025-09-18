@@ -1,0 +1,10 @@
+{
+  "query": "Which consortium was selected by the Commission to carry out the feasibility study on university rankings?",
+  "response": [
+    "doc_12546.txt",
+    "doc_12547.txt",
+    "doc_2293.txt",
+    "doc_5376.txt",
+    "doc_5379.txt"
+  ]
+}

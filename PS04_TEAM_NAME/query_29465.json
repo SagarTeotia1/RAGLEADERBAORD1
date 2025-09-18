@@ -1,0 +1,10 @@
+{
+  "query": "When was the novel *Inferno* published?",
+  "response": [
+    "doc_17757.txt",
+    "doc_17767.txt",
+    "doc_17758.txt",
+    "doc_14275.txt",
+    "doc_14274.txt"
+  ]
+}

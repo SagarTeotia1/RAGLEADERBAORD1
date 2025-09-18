@@ -1,0 +1,10 @@
+{
+  "query": "What international event did the European Parliament’s resolution specifically address regarding Internet Governance?",
+  "response": [
+    "doc_18349.txt",
+    "doc_18351.txt",
+    "doc_18350.txt",
+    "doc_23028.txt",
+    "doc_22976.txt"
+  ]
+}

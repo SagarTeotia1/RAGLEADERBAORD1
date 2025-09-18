@@ -1,0 +1,10 @@
+{
+  "query": "What is the proposed action regarding ERDF contributions according to the Commission?",
+  "response": [
+    "doc_17997.txt",
+    "doc_17996.txt",
+    "doc_945.txt",
+    "doc_3250.txt",
+    "doc_3249.txt"
+  ]
+}

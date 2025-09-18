@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is one characteristic associated with Larry Brown’s approach to basketball?",
+  "response": [
+    "doc_20191.txt",
+    "doc_20205.txt",
+    "doc_16338.txt",
+    "doc_5575.txt",
+    "doc_20202.txt"
+  ]
+}

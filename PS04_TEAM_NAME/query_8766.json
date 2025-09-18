@@ -1,0 +1,10 @@
+{
+  "query": "What action is the Commission planning to take regarding the directive in the future, as outlined in a specific communication?",
+  "response": [
+    "doc_16441.txt",
+    "doc_20830.txt",
+    "doc_20824.txt",
+    "doc_14226.txt",
+    "doc_20832.txt"
+  ]
+}

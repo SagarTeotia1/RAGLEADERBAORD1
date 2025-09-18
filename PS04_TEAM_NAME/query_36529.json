@@ -1,0 +1,10 @@
+{
+  "query": "What words or phrases are associated with Keats?",
+  "response": [
+    "doc_21315.txt",
+    "doc_21326.txt",
+    "doc_21316.txt",
+    "doc_21332.txt",
+    "doc_21318.txt"
+  ]
+}

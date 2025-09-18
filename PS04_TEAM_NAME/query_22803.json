@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of the letter sent by the European Parliament President to the UK Prime Minister in 2007?",
+  "response": [
+    "doc_5649.txt",
+    "doc_6425.txt",
+    "doc_8324.txt",
+    "doc_5644.txt",
+    "doc_24096.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the value of the Champion Plate awarded at the 1876 Field Club Show?",
+  "response": [
+    "doc_21213.txt",
+    "doc_1460.txt",
+    "doc_7904.txt",
+    "doc_17019.txt",
+    "doc_15827.txt"
+  ]
+}

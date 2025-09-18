@@ -1,0 +1,10 @@
+{
+  "query": "Who taught history at Mt. Allison University in Sackville, N.B.?",
+  "response": [
+    "doc_21264.txt",
+    "doc_21262.txt",
+    "doc_9249.txt",
+    "doc_9256.txt",
+    "doc_5988.txt"
+  ]
+}

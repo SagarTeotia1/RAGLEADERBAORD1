@@ -1,0 +1,10 @@
+{
+  "query": "Who was the first Senate speaker in 1992?",
+  "response": [
+    "doc_19325.txt",
+    "doc_16623.txt",
+    "doc_19315.txt",
+    "doc_5982.txt",
+    "doc_1925.txt"
+  ]
+}

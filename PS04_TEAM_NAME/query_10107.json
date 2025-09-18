@@ -1,0 +1,10 @@
+{
+  "query": "What was the final performance date of “Magdalena” in New York City?",
+  "response": [
+    "doc_22626.txt",
+    "doc_22630.txt",
+    "doc_17095.txt",
+    "doc_22628.txt",
+    "doc_249.txt"
+  ]
+}

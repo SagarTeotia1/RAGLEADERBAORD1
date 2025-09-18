@@ -1,0 +1,10 @@
+{
+  "query": "What astrological sign is represented by \"the Water-Carrier\"?",
+  "response": [
+    "doc_4085.txt",
+    "doc_4084.txt",
+    "doc_4096.txt",
+    "doc_4083.txt",
+    "doc_4097.txt"
+  ]
+}

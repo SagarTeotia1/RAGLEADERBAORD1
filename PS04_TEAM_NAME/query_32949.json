@@ -1,0 +1,10 @@
+{
+  "query": "Which organization was Rollie Hall a member of, as mentioned in the text?",
+  "response": [
+    "doc_19192.txt",
+    "doc_7523.txt",
+    "doc_8025.txt",
+    "doc_23163.txt",
+    "doc_2796.txt"
+  ]
+}

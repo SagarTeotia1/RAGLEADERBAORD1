@@ -1,0 +1,10 @@
+{
+  "query": "What film features a character named Jim Lovell, referencing the Apollo 13 mission?",
+  "response": [
+    "doc_1566.txt",
+    "doc_1568.txt",
+    "doc_1567.txt",
+    "doc_1576.txt",
+    "doc_1578.txt"
+  ]
+}

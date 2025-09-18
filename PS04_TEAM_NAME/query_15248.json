@@ -1,0 +1,10 @@
+{
+  "query": "What type of land is primarily found in Argentinian Patagonia according to the map?",
+  "response": [
+    "doc_8842.txt",
+    "doc_8849.txt",
+    "doc_8843.txt",
+    "doc_8838.txt",
+    "doc_8851.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of housing projects is the Commission currently funding in Madagascar?",
+  "response": [
+    "doc_9890.txt",
+    "doc_3747.txt",
+    "doc_24079.txt",
+    "doc_1787.txt",
+    "doc_6366.txt"
+  ]
+}

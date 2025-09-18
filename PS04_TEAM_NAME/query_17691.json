@@ -1,0 +1,10 @@
+{
+  "query": "What was one employee’s experience regarding a malfunctioning air conditioner at Pizza Hut?",
+  "response": [
+    "doc_10242.txt",
+    "doc_10241.txt",
+    "doc_10230.txt",
+    "doc_10236.txt",
+    "doc_10235.txt"
+  ]
+}

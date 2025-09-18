@@ -1,0 +1,10 @@
+{
+  "query": "What instrument did Gene Victor Parsons invent alongside Clarence White?",
+  "response": [
+    "doc_1962.txt",
+    "doc_12776.txt",
+    "doc_12771.txt",
+    "doc_12773.txt",
+    "doc_12774.txt"
+  ]
+}

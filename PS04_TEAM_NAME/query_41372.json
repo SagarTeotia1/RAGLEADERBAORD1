@@ -1,0 +1,10 @@
+{
+  "query": "In what sports does the Nebraska team compete that are not part of the Big Eight Conference?",
+  "response": [
+    "doc_24251.txt",
+    "doc_24250.txt",
+    "doc_24240.txt",
+    "doc_24233.txt",
+    "doc_24238.txt"
+  ]
+}

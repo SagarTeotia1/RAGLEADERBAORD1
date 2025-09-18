@@ -1,0 +1,10 @@
+{
+  "query": "Who was one of Dr. Christiaan Barnard’s most talented students?",
+  "response": [
+    "doc_11083.txt",
+    "doc_11084.txt",
+    "doc_11099.txt",
+    "doc_11094.txt",
+    "doc_11095.txt"
+  ]
+}

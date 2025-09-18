@@ -1,0 +1,10 @@
+{
+  "query": "In April 1814, what event led to the freeing of approximately 14,000 British soldiers?",
+  "response": [
+    "doc_10053.txt",
+    "doc_10057.txt",
+    "doc_10052.txt",
+    "doc_10054.txt",
+    "doc_10051.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was introduced to the U.S. in 1947?",
+  "response": [
+    "doc_8706.txt",
+    "doc_21646.txt",
+    "doc_886.txt",
+    "doc_4292.txt",
+    "doc_9945.txt"
+  ]
+}

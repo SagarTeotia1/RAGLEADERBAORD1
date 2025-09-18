@@ -1,0 +1,10 @@
+{
+  "query": "According to the “zxcvbn/frequency_lists.coffee” file, what are some common English words?",
+  "response": [
+    "doc_6427.txt",
+    "doc_12854.txt",
+    "doc_16497.txt",
+    "doc_21603.txt",
+    "doc_17330.txt"
+  ]
+}

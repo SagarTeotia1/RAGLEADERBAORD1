@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s reaction to the report regarding poverty monitoring?",
+  "response": [
+    "doc_16896.txt",
+    "doc_3215.txt",
+    "doc_18746.txt",
+    "doc_16895.txt",
+    "doc_23493.txt"
+  ]
+}

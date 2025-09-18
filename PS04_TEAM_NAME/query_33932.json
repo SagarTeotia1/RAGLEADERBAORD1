@@ -1,0 +1,10 @@
+{
+  "query": "What historical figure is associated with the oppression of the Jews mentioned in the provided texts?",
+  "response": [
+    "doc_11989.txt",
+    "doc_11984.txt",
+    "doc_11991.txt",
+    "doc_11992.txt",
+    "doc_11996.txt"
+  ]
+}

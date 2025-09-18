@@ -1,0 +1,10 @@
+{
+  "query": "What subjects does Coach Wyatt cover in his coaching materials?",
+  "response": [
+    "doc_20195.txt",
+    "doc_20194.txt",
+    "doc_426.txt",
+    "doc_15430.txt",
+    "doc_4365.txt"
+  ]
+}

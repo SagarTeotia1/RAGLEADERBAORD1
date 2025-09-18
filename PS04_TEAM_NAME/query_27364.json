@@ -1,0 +1,10 @@
+{
+  "query": "According to Martin Gilbert, what facilitated an entry into the country to repel the Russians?",
+  "response": [
+    "doc_15911.txt",
+    "doc_23269.txt",
+    "doc_23267.txt",
+    "doc_23270.txt",
+    "doc_23268.txt"
+  ]
+}

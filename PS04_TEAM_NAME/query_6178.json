@@ -1,0 +1,10 @@
+{
+  "query": "What specific issues related to minorities did the MEPs raise, and what actions did they propose regarding these concerns?",
+  "response": [
+    "doc_3092.txt",
+    "doc_3581.txt",
+    "doc_9172.txt",
+    "doc_3580.txt",
+    "doc_3090.txt"
+  ]
+}

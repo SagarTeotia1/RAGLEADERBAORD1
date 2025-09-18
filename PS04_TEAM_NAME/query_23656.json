@@ -1,0 +1,10 @@
+{
+  "query": "What was offered to Ukraine at the EU-Ukraine summit in Copenhagen?",
+  "response": [
+    "doc_1272.txt",
+    "doc_17263.txt",
+    "doc_17238.txt",
+    "doc_13722.txt",
+    "doc_3599.txt"
+  ]
+}

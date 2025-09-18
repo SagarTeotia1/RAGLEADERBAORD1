@@ -1,0 +1,10 @@
+{
+  "query": "What is the overall tone or philosophy expressed by Voltaire in *Candide*, as indicated by the text?",
+  "response": [
+    "doc_5098.txt",
+    "doc_5106.txt",
+    "doc_5099.txt",
+    "doc_5102.txt",
+    "doc_5107.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What war is the subject of the books “A Station in the Delta,” “Gardens of Stone,” and “In Country”?",
+  "response": [
+    "doc_4733.txt",
+    "doc_5132.txt",
+    "doc_4732.txt",
+    "doc_5131.txt",
+    "doc_6482.txt"
+  ]
+}

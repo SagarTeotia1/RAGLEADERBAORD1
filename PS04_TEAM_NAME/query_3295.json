@@ -1,0 +1,10 @@
+{
+  "query": "Which college did Chandler Parsons attend?",
+  "response": [
+    "doc_1975.txt",
+    "doc_8982.txt",
+    "doc_8990.txt",
+    "doc_20192.txt",
+    "doc_5576.txt"
+  ]
+}

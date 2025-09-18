@@ -1,0 +1,10 @@
+{
+  "query": "What year was “The Musketeer” released?",
+  "response": [
+    "doc_24188.txt",
+    "doc_24187.txt",
+    "doc_8453.txt",
+    "doc_21967.txt",
+    "doc_21247.txt"
+  ]
+}

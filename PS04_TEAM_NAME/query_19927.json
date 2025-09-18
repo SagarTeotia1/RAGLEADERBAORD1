@@ -1,0 +1,10 @@
+{
+  "query": "What IATA code is associated with the airport metrocode YTO?",
+  "response": [
+    "doc_15725.txt",
+    "doc_1559.txt",
+    "doc_1554.txt",
+    "doc_1558.txt",
+    "doc_15716.txt"
+  ]
+}

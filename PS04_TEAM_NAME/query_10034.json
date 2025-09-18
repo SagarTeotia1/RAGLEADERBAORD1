@@ -1,0 +1,10 @@
+{
+  "query": "When was the album “Holding Onto Strings Better Left to Fray” released, and what was its initial ranking on the Billboard 200?",
+  "response": [
+    "doc_9699.txt",
+    "doc_3477.txt",
+    "doc_12045.txt",
+    "doc_9701.txt",
+    "doc_9700.txt"
+  ]
+}

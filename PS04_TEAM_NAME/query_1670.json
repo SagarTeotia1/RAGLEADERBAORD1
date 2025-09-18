@@ -1,0 +1,10 @@
+{
+  "query": "During which century did urbanizing take place in America, according to the provided text?",
+  "response": [
+    "doc_2716.txt",
+    "doc_14451.txt",
+    "doc_2707.txt",
+    "doc_2714.txt",
+    "doc_2713.txt"
+  ]
+}

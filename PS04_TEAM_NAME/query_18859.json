@@ -1,0 +1,10 @@
+{
+  "query": "Since what year has a country other than the United States or the United Kingdom hosted a major event?",
+  "response": [
+    "doc_15520.txt",
+    "doc_15513.txt",
+    "doc_16290.txt",
+    "doc_15509.txt",
+    "doc_19243.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific actions did the European Parliament call for the US Administration to take regarding the detainees at Guantánamo Bay?",
+  "response": [
+    "doc_1762.txt",
+    "doc_1763.txt",
+    "doc_2799.txt",
+    "doc_19901.txt",
+    "doc_22395.txt"
+  ]
+}

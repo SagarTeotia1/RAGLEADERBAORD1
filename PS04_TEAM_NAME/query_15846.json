@@ -1,0 +1,10 @@
+{
+  "query": "What action is Parliament calling for the Intergovernmental Conference to take regarding EU culture policy?",
+  "response": [
+    "doc_19149.txt",
+    "doc_19148.txt",
+    "doc_22873.txt",
+    "doc_19155.txt",
+    "doc_9174.txt"
+  ]
+}

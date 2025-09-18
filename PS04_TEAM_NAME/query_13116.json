@@ -1,0 +1,10 @@
+{
+  "query": "What film directed by Ingmar Bergman was referenced in one of the provided links?",
+  "response": [
+    "doc_7686.txt",
+    "doc_7687.txt",
+    "doc_7681.txt",
+    "doc_7678.txt",
+    "doc_7677.txt"
+  ]
+}

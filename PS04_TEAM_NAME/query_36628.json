@@ -1,0 +1,10 @@
+{
+  "query": "What film directed by Frank Capra is included in the \"Premiere Frank Capra Collection\"?",
+  "response": [
+    "doc_21387.txt",
+    "doc_21386.txt",
+    "doc_21394.txt",
+    "doc_21388.txt",
+    "doc_21385.txt"
+  ]
+}

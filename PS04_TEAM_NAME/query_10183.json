@@ -1,0 +1,10 @@
+{
+  "query": "What is Tepco battling to contain?",
+  "response": [
+    "doc_19791.txt",
+    "doc_9412.txt",
+    "doc_5733.txt",
+    "doc_19790.txt",
+    "doc_19789.txt"
+  ]
+}

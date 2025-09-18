@@ -1,0 +1,10 @@
+{
+  "query": "On what date was the European Parliament’s position adopted?",
+  "response": [
+    "doc_8445.txt",
+    "doc_5827.txt",
+    "doc_10858.txt",
+    "doc_8324.txt",
+    "doc_6425.txt"
+  ]
+}

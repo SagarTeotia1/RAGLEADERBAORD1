@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what kind of novel did Dickens’s *Oliver Twist* appeal to its contemporaries’ sense of?",
+  "response": [
+    "doc_20546.txt",
+    "doc_20542.txt",
+    "doc_20545.txt",
+    "doc_20539.txt",
+    "doc_20550.txt"
+  ]
+}

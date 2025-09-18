@@ -1,0 +1,10 @@
+{
+  "query": "In what region of Central America did the Maya population reach its highest point?",
+  "response": [
+    "doc_540.txt",
+    "doc_543.txt",
+    "doc_539.txt",
+    "doc_551.txt",
+    "doc_537.txt"
+  ]
+}

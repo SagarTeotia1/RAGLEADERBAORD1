@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of Jack Kerouac’s novel that is referenced in several of the linked articles?",
+  "response": [
+    "doc_9246.txt",
+    "doc_9241.txt",
+    "doc_9233.txt",
+    "doc_9244.txt",
+    "doc_9237.txt"
+  ]
+}

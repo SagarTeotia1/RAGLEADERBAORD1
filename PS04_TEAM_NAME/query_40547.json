@@ -1,0 +1,10 @@
+{
+  "query": "Which political group includes the British Conservatives?",
+  "response": [
+    "doc_17270.txt",
+    "doc_23708.txt",
+    "doc_9774.txt",
+    "doc_15076.txt",
+    "doc_15073.txt"
+  ]
+}

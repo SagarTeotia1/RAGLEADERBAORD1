@@ -1,0 +1,10 @@
+{
+  "query": "What musical training did James Dooley receive after graduating from New York University?",
+  "response": [
+    "doc_15242.txt",
+    "doc_9467.txt",
+    "doc_9471.txt",
+    "doc_9455.txt",
+    "doc_9456.txt"
+  ]
+}

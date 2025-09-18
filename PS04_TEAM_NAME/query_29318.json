@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary conflict in the plot of *Tomorrow Never Dies*?",
+  "response": [
+    "doc_17068.txt",
+    "doc_17075.txt",
+    "doc_17074.txt",
+    "doc_17076.txt",
+    "doc_17070.txt"
+  ]
+}

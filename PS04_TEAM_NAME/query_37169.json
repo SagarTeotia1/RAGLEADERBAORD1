@@ -1,0 +1,10 @@
+{
+  "query": "Who succeeded Willy Brandt as Chancellor of West Germany?",
+  "response": [
+    "doc_21731.txt",
+    "doc_21739.txt",
+    "doc_21742.txt",
+    "doc_21735.txt",
+    "doc_21734.txt"
+  ]
+}

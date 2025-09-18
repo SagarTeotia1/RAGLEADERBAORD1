@@ -1,0 +1,10 @@
+{
+  "query": "What unusual animal parts are mentioned as being used in traditional dishes, such as the Norman dish described?",
+  "response": [
+    "doc_19449.txt",
+    "doc_18269.txt",
+    "doc_8751.txt",
+    "doc_8749.txt",
+    "doc_14351.txt"
+  ]
+}

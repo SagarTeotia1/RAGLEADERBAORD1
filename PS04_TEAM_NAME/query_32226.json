@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary plot of the film \"Black Sunday\" as described in the passage?",
+  "response": [
+    "doc_18776.txt",
+    "doc_18773.txt",
+    "doc_18781.txt",
+    "doc_18774.txt",
+    "doc_18775.txt"
+  ]
+}

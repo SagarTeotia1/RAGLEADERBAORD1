@@ -1,0 +1,10 @@
+{
+  "query": "Where is Beaverton, Oregon located?",
+  "response": [
+    "doc_8364.txt",
+    "doc_898.txt",
+    "doc_890.txt",
+    "doc_891.txt",
+    "doc_3329.txt"
+  ]
+}

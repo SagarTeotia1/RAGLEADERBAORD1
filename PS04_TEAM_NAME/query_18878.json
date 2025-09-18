@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of Pete Rose’s autobiography, and when was it published?",
+  "response": [
+    "doc_10955.txt",
+    "doc_10954.txt",
+    "doc_10956.txt",
+    "doc_10960.txt",
+    "doc_10951.txt"
+  ]
+}

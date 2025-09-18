@@ -1,0 +1,10 @@
+{
+  "query": "Where can one celebrate World Wildlife Day?",
+  "response": [
+    "doc_6029.txt",
+    "doc_6030.txt",
+    "doc_6032.txt",
+    "doc_6033.txt",
+    "doc_6031.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who did Robert McKee cast as Tom and Mae Garvey in *Quartet*?",
+  "response": [
+    "doc_22121.txt",
+    "doc_7556.txt",
+    "doc_19012.txt",
+    "doc_18824.txt",
+    "doc_22108.txt"
+  ]
+}

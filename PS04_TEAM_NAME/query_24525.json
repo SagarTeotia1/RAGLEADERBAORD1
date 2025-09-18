@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “Trailer Park Boys: The Movie” released in Canada?",
+  "response": [
+    "doc_14257.txt",
+    "doc_5212.txt",
+    "doc_11178.txt",
+    "doc_15009.txt",
+    "doc_2557.txt"
+  ]
+}

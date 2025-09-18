@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the fight between Harry Greb and Gene Tunney on May 23rd?",
+  "response": [
+    "doc_7230.txt",
+    "doc_7228.txt",
+    "doc_7220.txt",
+    "doc_7234.txt",
+    "doc_7226.txt"
+  ]
+}

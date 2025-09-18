@@ -1,0 +1,10 @@
+{
+  "query": "For how many years did Egypt dominate the cities mentioned in the passage?",
+  "response": [
+    "doc_22400.txt",
+    "doc_8352.txt",
+    "doc_5424.txt",
+    "doc_22403.txt",
+    "doc_8351.txt"
+  ]
+}

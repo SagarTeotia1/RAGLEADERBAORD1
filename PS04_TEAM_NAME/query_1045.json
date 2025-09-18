@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary reason for the restrictions on liquids, aerosols, and gels in hand luggage on flights departing from Community airports?",
+  "response": [
+    "doc_584.txt",
+    "doc_585.txt",
+    "doc_14894.txt",
+    "doc_7007.txt",
+    "doc_189.txt"
+  ]
+}

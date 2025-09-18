@@ -1,0 +1,10 @@
+{
+  "query": "In what city and state did Geno Arce and Ron Keel form the band IronHorse?",
+  "response": [
+    "doc_685.txt",
+    "doc_23163.txt",
+    "doc_23162.txt",
+    "doc_23161.txt",
+    "doc_14644.txt"
+  ]
+}

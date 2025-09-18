@@ -1,0 +1,10 @@
+{
+  "query": "What was the total amount available for allocation in 2006, in EUR?",
+  "response": [
+    "doc_17541.txt",
+    "doc_17564.txt",
+    "doc_17540.txt",
+    "doc_17604.txt",
+    "doc_17563.txt"
+  ]
+}

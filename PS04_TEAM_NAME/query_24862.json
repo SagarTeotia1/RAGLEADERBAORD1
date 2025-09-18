@@ -1,0 +1,10 @@
+{
+  "query": "What happened to the public school system and Harvard College due to the described event?",
+  "response": [
+    "doc_6611.txt",
+    "doc_6608.txt",
+    "doc_6609.txt",
+    "doc_6613.txt",
+    "doc_6607.txt"
+  ]
+}

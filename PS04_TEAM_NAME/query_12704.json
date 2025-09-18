@@ -1,0 +1,10 @@
+{
+  "query": "In which two counties is the city of Bethlehem located?",
+  "response": [
+    "doc_7400.txt",
+    "doc_7398.txt",
+    "doc_7406.txt",
+    "doc_7402.txt",
+    "doc_7404.txt"
+  ]
+}

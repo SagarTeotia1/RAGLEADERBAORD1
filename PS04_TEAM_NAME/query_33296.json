@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what happened to the French village in 1752?",
+  "response": [
+    "doc_7342.txt",
+    "doc_4015.txt",
+    "doc_10145.txt",
+    "doc_7575.txt",
+    "doc_5106.txt"
+  ]
+}

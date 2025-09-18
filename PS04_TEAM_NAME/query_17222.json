@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many passengers did the Eugene Airport handle in 2015?",
+  "response": [
+    "doc_893.txt",
+    "doc_2987.txt",
+    "doc_897.txt",
+    "doc_2997.txt",
+    "doc_891.txt"
+  ]
+}

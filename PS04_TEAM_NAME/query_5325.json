@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the vote on the plan for managing the EU's borders, as detailed in the report?",
+  "response": [
+    "doc_3094.txt",
+    "doc_24202.txt",
+    "doc_17627.txt",
+    "doc_855.txt",
+    "doc_5635.txt"
+  ]
+}

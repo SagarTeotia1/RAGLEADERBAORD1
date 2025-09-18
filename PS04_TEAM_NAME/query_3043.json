@@ -1,0 +1,10 @@
+{
+  "query": "What is the French word for horse, which is also related to the concept of knighthood?",
+  "response": [
+    "doc_1833.txt",
+    "doc_1835.txt",
+    "doc_1848.txt",
+    "doc_23169.txt",
+    "doc_1834.txt"
+  ]
+}

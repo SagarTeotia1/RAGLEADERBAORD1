@@ -1,0 +1,10 @@
+{
+  "query": "According to Herodotus, what significant trade route did the Tigris River facilitate?",
+  "response": [
+    "doc_4335.txt",
+    "doc_4337.txt",
+    "doc_8354.txt",
+    "doc_4336.txt",
+    "doc_4341.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the Dutch word for “father,” as mentioned in relation to a famous movie?",
+  "response": [
+    "doc_2167.txt",
+    "doc_11149.txt",
+    "doc_7107.txt",
+    "doc_11456.txt",
+    "doc_21310.txt"
+  ]
+}

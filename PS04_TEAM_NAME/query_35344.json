@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is the difference between “Kingdom Now” and “The Bible teaches ‘Kingdom Come’”?",
+  "response": [
+    "doc_5036.txt",
+    "doc_5035.txt",
+    "doc_5050.txt",
+    "doc_5034.txt",
+    "doc_14469.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of food are sold at Costco, according to the Kirkland Cat Food review?",
+  "response": [
+    "doc_5801.txt",
+    "doc_7274.txt",
+    "doc_5797.txt",
+    "doc_1798.txt",
+    "doc_1796.txt"
+  ]
+}

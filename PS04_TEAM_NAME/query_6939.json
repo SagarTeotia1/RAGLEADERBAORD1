@@ -1,0 +1,10 @@
+{
+  "query": "What is a notable feature of Copenhagen’s cultural institutions, as mentioned in the text?",
+  "response": [
+    "doc_3975.txt",
+    "doc_3973.txt",
+    "doc_3976.txt",
+    "doc_3971.txt",
+    "doc_3974.txt"
+  ]
+}

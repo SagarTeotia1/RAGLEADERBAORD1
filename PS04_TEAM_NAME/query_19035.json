@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of the European Court of Auditors’ Special Report 12/2009?",
+  "response": [
+    "doc_829.txt",
+    "doc_24096.txt",
+    "doc_9874.txt",
+    "doc_14226.txt",
+    "doc_12810.txt"
+  ]
+}

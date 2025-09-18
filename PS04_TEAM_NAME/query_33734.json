@@ -1,0 +1,10 @@
+{
+  "query": "What type of policy did the Turkish authorities replace in 2009, and what was the nature of the new policy?",
+  "response": [
+    "doc_2314.txt",
+    "doc_12231.txt",
+    "doc_11485.txt",
+    "doc_19644.txt",
+    "doc_19701.txt"
+  ]
+}

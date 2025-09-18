@@ -1,0 +1,10 @@
+{
+  "query": "What role did Jane Darwell portray in *The Grapes of Wrath*?",
+  "response": [
+    "doc_20582.txt",
+    "doc_20581.txt",
+    "doc_20576.txt",
+    "doc_20578.txt",
+    "doc_20583.txt"
+  ]
+}

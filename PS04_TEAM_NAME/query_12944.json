@@ -1,0 +1,10 @@
+{
+  "query": "Who recorded the song “Endless Love” alongside Luther Vandross and Mariah Carey?",
+  "response": [
+    "doc_7544.txt",
+    "doc_7542.txt",
+    "doc_7536.txt",
+    "doc_7541.txt",
+    "doc_7537.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who designed the Crystal Palace, and what was its original purpose?",
+  "response": [
+    "doc_14407.txt",
+    "doc_14408.txt",
+    "doc_10094.txt",
+    "doc_3693.txt",
+    "doc_10091.txt"
+  ]
+}

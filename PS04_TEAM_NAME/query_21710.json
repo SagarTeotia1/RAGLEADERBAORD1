@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate timeframe of the “8th Founding” mentioned in one of the linked documents?",
+  "response": [
+    "doc_19842.txt",
+    "doc_19849.txt",
+    "doc_19850.txt",
+    "doc_19854.txt",
+    "doc_19852.txt"
+  ]
+}

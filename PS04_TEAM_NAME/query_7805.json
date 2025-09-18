@@ -1,0 +1,10 @@
+{
+  "query": "What is Yuehu District’s administrative relationship?",
+  "response": [
+    "doc_1050.txt",
+    "doc_18293.txt",
+    "doc_19735.txt",
+    "doc_18291.txt",
+    "doc_18294.txt"
+  ]
+}

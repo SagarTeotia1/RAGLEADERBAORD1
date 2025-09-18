@@ -1,0 +1,10 @@
+{
+  "query": "How was Saul initially chosen as king of Israel?",
+  "response": [
+    "doc_1243.txt",
+    "doc_1247.txt",
+    "doc_1246.txt",
+    "doc_1253.txt",
+    "doc_1241.txt"
+  ]
+}

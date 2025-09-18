@@ -1,0 +1,10 @@
+{
+  "query": "When was Mozart's Bastien and Bastienne written?",
+  "response": [
+    "doc_14183.txt",
+    "doc_14184.txt",
+    "doc_14186.txt",
+    "doc_15663.txt",
+    "doc_14187.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which words appear in the Word List 24?",
+  "response": [
+    "doc_16497.txt",
+    "doc_18323.txt",
+    "doc_3643.txt",
+    "doc_12593.txt",
+    "doc_18328.txt"
+  ]
+}

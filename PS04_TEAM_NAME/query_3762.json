@@ -1,0 +1,10 @@
+{
+  "query": "What is the price of a Big Corona and Red Stripe at the Rock Bottom Nashville brewery?",
+  "response": [
+    "doc_2216.txt",
+    "doc_2207.txt",
+    "doc_2217.txt",
+    "doc_2214.txt",
+    "doc_2226.txt"
+  ]
+}

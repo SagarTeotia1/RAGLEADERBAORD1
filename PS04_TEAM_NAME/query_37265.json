@@ -1,0 +1,10 @@
+{
+  "query": "What regulation governs the financial aspects of the Commission’s operations related to the platform, as referenced in the text?",
+  "response": [
+    "doc_21819.txt",
+    "doc_21818.txt",
+    "doc_21820.txt",
+    "doc_21810.txt",
+    "doc_21811.txt"
+  ]
+}

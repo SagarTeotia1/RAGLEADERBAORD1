@@ -1,0 +1,10 @@
+{
+  "query": "Where did Vanya Milanova study music, and with whom did she study at those institutions?",
+  "response": [
+    "doc_19811.txt",
+    "doc_19808.txt",
+    "doc_19809.txt",
+    "doc_10450.txt",
+    "doc_19807.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What dynamic duo is associated with Sherwood Forest?",
+  "response": [
+    "doc_8454.txt",
+    "doc_8453.txt",
+    "doc_8456.txt",
+    "doc_8452.txt",
+    "doc_8460.txt"
+  ]
+}

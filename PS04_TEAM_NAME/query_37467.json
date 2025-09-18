@@ -1,0 +1,10 @@
+{
+  "query": "Which Major League Baseball teams has the individual who attended Stanford University played for?",
+  "response": [
+    "doc_2363.txt",
+    "doc_2356.txt",
+    "doc_2368.txt",
+    "doc_2350.txt",
+    "doc_2349.txt"
+  ]
+}

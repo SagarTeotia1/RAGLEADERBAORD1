@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject matter of the final legislative act (Decision No 234/2008/EC)?",
+  "response": [
+    "doc_23885.txt",
+    "doc_14226.txt",
+    "doc_24075.txt",
+    "doc_9874.txt",
+    "doc_14624.txt"
+  ]
+}

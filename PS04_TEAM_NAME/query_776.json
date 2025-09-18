@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of Nancy Reagan’s efforts according to one of the linked articles?",
+  "response": [
+    "doc_443.txt",
+    "doc_20676.txt",
+    "doc_20675.txt",
+    "doc_442.txt",
+    "doc_448.txt"
+  ]
+}

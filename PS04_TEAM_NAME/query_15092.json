@@ -1,0 +1,10 @@
+{
+  "query": "Can you identify any restaurants mentioned that are located in Pennsylvania and specialize in Chinese cuisine?",
+  "response": [
+    "doc_8753.txt",
+    "doc_8761.txt",
+    "doc_5806.txt",
+    "doc_66.txt",
+    "doc_8756.txt"
+  ]
+}

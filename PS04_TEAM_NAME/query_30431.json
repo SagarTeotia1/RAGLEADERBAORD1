@@ -1,0 +1,10 @@
+{
+  "query": "To whom did Massimo Troisi deliver mail as “The Postman”?",
+  "response": [
+    "doc_17714.txt",
+    "doc_17704.txt",
+    "doc_17705.txt",
+    "doc_17708.txt",
+    "doc_17713.txt"
+  ]
+}

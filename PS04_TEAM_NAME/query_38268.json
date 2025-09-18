@@ -1,0 +1,10 @@
+{
+  "query": "What was Ambrose Burnside’s role in the Army of the Potomac?",
+  "response": [
+    "doc_22449.txt",
+    "doc_22457.txt",
+    "doc_22453.txt",
+    "doc_22448.txt",
+    "doc_22447.txt"
+  ]
+}

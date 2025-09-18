@@ -1,0 +1,10 @@
+{
+  "query": "What year was the film “Goldfinger” released?",
+  "response": [
+    "doc_9786.txt",
+    "doc_9788.txt",
+    "doc_9791.txt",
+    "doc_9787.txt",
+    "doc_9789.txt"
+  ]
+}

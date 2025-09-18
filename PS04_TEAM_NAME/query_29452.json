@@ -1,0 +1,10 @@
+{
+  "query": "What is the significance of the phrase “Han shot first”?",
+  "response": [
+    "doc_2966.txt",
+    "doc_2979.txt",
+    "doc_2967.txt",
+    "doc_9855.txt",
+    "doc_2972.txt"
+  ]
+}

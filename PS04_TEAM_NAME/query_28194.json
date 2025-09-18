@@ -1,0 +1,10 @@
+{
+  "query": "What types of pancakes are offered at the Park Pantry?",
+  "response": [
+    "doc_16377.txt",
+    "doc_8927.txt",
+    "doc_10438.txt",
+    "doc_16379.txt",
+    "doc_8918.txt"
+  ]
+}

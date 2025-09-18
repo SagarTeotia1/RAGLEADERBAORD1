@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the autobiography by George Foreman?",
+  "response": [
+    "doc_22046.txt",
+    "doc_22045.txt",
+    "doc_22047.txt",
+    "doc_22052.txt",
+    "doc_22051.txt"
+  ]
+}

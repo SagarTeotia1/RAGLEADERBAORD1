@@ -1,0 +1,10 @@
+{
+  "query": "“The Late Shift” depicted these 2 real-life hosts jockeying for the late-night crown?",
+  "response": [
+    "doc_12267.txt",
+    "doc_12261.txt",
+    "doc_12266.txt",
+    "doc_12265.txt",
+    "doc_12262.txt"
+  ]
+}

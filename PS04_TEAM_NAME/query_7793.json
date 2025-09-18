@@ -1,0 +1,10 @@
+{
+  "query": "Which Commission Communication, released on 12 November 2007, did this resolution reference?",
+  "response": [
+    "doc_10308.txt",
+    "doc_22885.txt",
+    "doc_8324.txt",
+    "doc_10048.txt",
+    "doc_9874.txt"
+  ]
+}

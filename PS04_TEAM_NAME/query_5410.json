@@ -1,0 +1,10 @@
+{
+  "query": "Approximately what percentage of freshwater from the Sacramento and San Joaquin Rivers flows into the San Francisco Bay?",
+  "response": [
+    "doc_3149.txt",
+    "doc_3145.txt",
+    "doc_3146.txt",
+    "doc_3153.txt",
+    "doc_3159.txt"
+  ]
+}

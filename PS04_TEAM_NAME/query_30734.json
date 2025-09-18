@@ -1,0 +1,10 @@
+{
+  "query": "What is *The Lady in the Van* based on?",
+  "response": [
+    "doc_17887.txt",
+    "doc_9707.txt",
+    "doc_20927.txt",
+    "doc_9708.txt",
+    "doc_9706.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which U.S. station aired “Gata Salvaje” after its initial broadcast in Venezuela?",
+  "response": [
+    "doc_22789.txt",
+    "doc_4027.txt",
+    "doc_4026.txt",
+    "doc_12928.txt",
+    "doc_12271.txt"
+  ]
+}

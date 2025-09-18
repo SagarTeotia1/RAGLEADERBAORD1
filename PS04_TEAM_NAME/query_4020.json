@@ -1,0 +1,10 @@
+{
+  "query": "What MLB teams has Brian Wilson played for?",
+  "response": [
+    "doc_2349.txt",
+    "doc_22500.txt",
+    "doc_22499.txt",
+    "doc_2367.txt",
+    "doc_19991.txt"
+  ]
+}

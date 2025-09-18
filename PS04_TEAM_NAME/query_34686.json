@@ -1,0 +1,10 @@
+{
+  "query": "What award did Oberlander receive at the annual ASEE meeting in San Antonio, Texas?",
+  "response": [
+    "doc_16677.txt",
+    "doc_8991.txt",
+    "doc_11542.txt",
+    "doc_23484.txt",
+    "doc_11702.txt"
+  ]
+}

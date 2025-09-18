@@ -1,0 +1,10 @@
+{
+  "query": "What roles did Fred Thompson take on in films like “No Way Out”?",
+  "response": [
+    "doc_19249.txt",
+    "doc_19247.txt",
+    "doc_19256.txt",
+    "doc_19254.txt",
+    "doc_19250.txt"
+  ]
+}

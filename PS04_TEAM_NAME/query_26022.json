@@ -1,0 +1,10 @@
+{
+  "query": "When was Manchester United founded?",
+  "response": [
+    "doc_12373.txt",
+    "doc_21280.txt",
+    "doc_21275.txt",
+    "doc_21281.txt",
+    "doc_21276.txt"
+  ]
+}

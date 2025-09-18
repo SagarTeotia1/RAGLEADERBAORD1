@@ -1,0 +1,10 @@
+{
+  "query": "What legal problem has the Commission identified regarding the extension of directors’ terms of office?",
+  "response": [
+    "doc_4528.txt",
+    "doc_4527.txt",
+    "doc_23635.txt",
+    "doc_23659.txt",
+    "doc_4526.txt"
+  ]
+}

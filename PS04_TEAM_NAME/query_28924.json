@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of Coco Chanel’s famous fragrance?",
+  "response": [
+    "doc_16862.txt",
+    "doc_16861.txt",
+    "doc_16867.txt",
+    "doc_16864.txt",
+    "doc_16865.txt"
+  ]
+}

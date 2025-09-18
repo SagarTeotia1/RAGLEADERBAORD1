@@ -1,0 +1,10 @@
+{
+  "query": "What was Stevie Nicks’ role in Fleetwood Mac?",
+  "response": [
+    "doc_3476.txt",
+    "doc_3470.txt",
+    "doc_3473.txt",
+    "doc_3479.txt",
+    "doc_3472.txt"
+  ]
+}

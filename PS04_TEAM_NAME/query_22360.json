@@ -1,0 +1,10 @@
+{
+  "query": "What was the Nazi ideology’s belief regarding the survival of a race?",
+  "response": [
+    "doc_12886.txt",
+    "doc_12885.txt",
+    "doc_11984.txt",
+    "doc_10771.txt",
+    "doc_15911.txt"
+  ]
+}

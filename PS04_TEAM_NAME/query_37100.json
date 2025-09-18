@@ -1,0 +1,10 @@
+{
+  "query": "In which county is the village of Riverside located, and how is it situated relative to Española?",
+  "response": [
+    "doc_8782.txt",
+    "doc_20369.txt",
+    "doc_8873.txt",
+    "doc_8872.txt",
+    "doc_8871.txt"
+  ]
+}

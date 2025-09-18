@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission currently discussing with Norway, Iceland, and Liechtenstein?",
+  "response": [
+    "doc_23845.txt",
+    "doc_24114.txt",
+    "doc_10590.txt",
+    "doc_10858.txt",
+    "doc_12151.txt"
+  ]
+}

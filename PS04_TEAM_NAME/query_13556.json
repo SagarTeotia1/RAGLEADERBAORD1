@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was Pharaoh’s perceived status in those times?",
+  "response": [
+    "doc_18487.txt",
+    "doc_12653.txt",
+    "doc_12657.txt",
+    "doc_7915.txt",
+    "doc_7914.txt"
+  ]
+}

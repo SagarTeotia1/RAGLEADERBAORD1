@@ -1,0 +1,10 @@
+{
+  "query": "Who answered the oral question regarding the Jordan River?",
+  "response": [
+    "doc_7920.txt",
+    "doc_7528.txt",
+    "doc_7914.txt",
+    "doc_7915.txt",
+    "doc_7919.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When is the lower-house election of Somalia scheduled to take place?",
+  "response": [
+    "doc_14401.txt",
+    "doc_17133.txt",
+    "doc_21403.txt",
+    "doc_14403.txt",
+    "doc_14402.txt"
+  ]
+}

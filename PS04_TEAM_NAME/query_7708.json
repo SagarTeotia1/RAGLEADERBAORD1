@@ -1,0 +1,10 @@
+{
+  "query": "What Emmy Award did Michael Richards win for his work on “Seinfeld”?",
+  "response": [
+    "doc_4460.txt",
+    "doc_4459.txt",
+    "doc_4469.txt",
+    "doc_4474.txt",
+    "doc_4463.txt"
+  ]
+}

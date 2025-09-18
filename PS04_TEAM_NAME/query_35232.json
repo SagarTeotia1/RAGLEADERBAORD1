@@ -1,0 +1,10 @@
+{
+  "query": "What novel did Emile Zola write that was an “opposite story” of *Oliver Twist*?",
+  "response": [
+    "doc_20546.txt",
+    "doc_20538.txt",
+    "doc_20556.txt",
+    "doc_20545.txt",
+    "doc_20550.txt"
+  ]
+}

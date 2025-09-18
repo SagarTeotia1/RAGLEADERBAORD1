@@ -1,0 +1,10 @@
+{
+  "query": "What mathematical theorem is mentioned as being learned in Egypt?",
+  "response": [
+    "doc_16941.txt",
+    "doc_16942.txt",
+    "doc_16940.txt",
+    "doc_16945.txt",
+    "doc_16939.txt"
+  ]
+}

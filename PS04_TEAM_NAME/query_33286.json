@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Lincoln University, a black college, chartered?",
+  "response": [
+    "doc_19366.txt",
+    "doc_4509.txt",
+    "doc_19373.txt",
+    "doc_19371.txt",
+    "doc_3809.txt"
+  ]
+}

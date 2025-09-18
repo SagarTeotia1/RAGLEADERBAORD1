@@ -1,0 +1,10 @@
+{
+  "query": "With which countries does China trade fruit?",
+  "response": [
+    "doc_67.txt",
+    "doc_8716.txt",
+    "doc_66.txt",
+    "doc_69.txt",
+    "doc_5455.txt"
+  ]
+}

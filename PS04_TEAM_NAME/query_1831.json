@@ -1,0 +1,10 @@
+{
+  "query": "What was located near the Tiananmen Gate (Gate of Heavenly Peace)?",
+  "response": [
+    "doc_1046.txt",
+    "doc_1042.txt",
+    "doc_1047.txt",
+    "doc_1043.txt",
+    "doc_1052.txt"
+  ]
+}

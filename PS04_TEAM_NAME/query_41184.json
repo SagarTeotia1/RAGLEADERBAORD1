@@ -1,0 +1,10 @@
+{
+  "query": "What is the EU Commission currently doing to address the challenges faced by disabled people regarding public transport?",
+  "response": [
+    "doc_23706.txt",
+    "doc_24112.txt",
+    "doc_19051.txt",
+    "doc_15585.txt",
+    "doc_15586.txt"
+  ]
+}

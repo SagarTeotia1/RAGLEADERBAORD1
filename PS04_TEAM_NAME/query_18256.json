@@ -1,0 +1,10 @@
+{
+  "query": "Which boxing movie features Ray “Boom Boom” Mancini?",
+  "response": [
+    "doc_10577.txt",
+    "doc_10574.txt",
+    "doc_10575.txt",
+    "doc_10580.txt",
+    "doc_10573.txt"
+  ]
+}

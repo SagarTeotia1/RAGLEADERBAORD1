@@ -1,0 +1,10 @@
+{
+  "query": "According to the W3C document, what is the purpose of providing “metadata” to web pages?",
+  "response": [
+    "doc_149.txt",
+    "doc_4325.txt",
+    "doc_21477.txt",
+    "doc_14119.txt",
+    "doc_4322.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Buddy Ebsen’s role in *The Beverly Hillbillies*, besides playing Jed Clampett?",
+  "response": [
+    "doc_17187.txt",
+    "doc_17186.txt",
+    "doc_17176.txt",
+    "doc_17177.txt",
+    "doc_17175.txt"
+  ]
+}

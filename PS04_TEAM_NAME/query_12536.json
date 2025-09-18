@@ -1,0 +1,10 @@
+{
+  "query": "What Russian city did Peter Demens name St. Petersburg, Florida, after?",
+  "response": [
+    "doc_7301.txt",
+    "doc_7302.txt",
+    "doc_2544.txt",
+    "doc_2533.txt",
+    "doc_2539.txt"
+  ]
+}

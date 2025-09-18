@@ -1,0 +1,10 @@
+{
+  "query": "What is the main production region of tea in China?",
+  "response": [
+    "doc_66.txt",
+    "doc_65.txt",
+    "doc_15845.txt",
+    "doc_2578.txt",
+    "doc_9289.txt"
+  ]
+}

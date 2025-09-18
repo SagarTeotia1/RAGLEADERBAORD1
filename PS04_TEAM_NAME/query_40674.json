@@ -1,0 +1,10 @@
+{
+  "query": "How much did “The Rage: Carrie 2” exceed its budget?",
+  "response": [
+    "doc_23796.txt",
+    "doc_23795.txt",
+    "doc_4983.txt",
+    "doc_3717.txt",
+    "doc_4990.txt"
+  ]
+}

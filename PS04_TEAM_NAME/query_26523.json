@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, when was the “Y.M.C.A.” song released?",
+  "response": [
+    "doc_15422.txt",
+    "doc_15423.txt",
+    "doc_15425.txt",
+    "doc_15420.txt",
+    "doc_901.txt"
+  ]
+}

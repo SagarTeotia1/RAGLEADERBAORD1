@@ -1,0 +1,10 @@
+{
+  "query": "Who was the first translator of a complete Book of the Dead manuscript?",
+  "response": [
+    "doc_1294.txt",
+    "doc_1295.txt",
+    "doc_1302.txt",
+    "doc_1299.txt",
+    "doc_1301.txt"
+  ]
+}

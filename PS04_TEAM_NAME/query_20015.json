@@ -1,0 +1,10 @@
+{
+  "query": "What was the Cabbage Patch Kids toy considered to be in 1983?",
+  "response": [
+    "doc_11547.txt",
+    "doc_11554.txt",
+    "doc_11559.txt",
+    "doc_11564.txt",
+    "doc_11548.txt"
+  ]
+}

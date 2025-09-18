@@ -1,0 +1,10 @@
+{
+  "query": "Which U.S. President attended a teachers’ college before entering politics?",
+  "response": [
+    "doc_2652.txt",
+    "doc_3571.txt",
+    "doc_3567.txt",
+    "doc_3566.txt",
+    "doc_3564.txt"
+  ]
+}

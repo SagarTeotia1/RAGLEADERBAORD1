@@ -1,0 +1,10 @@
+{
+  "query": "How many Academy Awards did “The Lord of the Rings: The Two Towers” receive nominations for?",
+  "response": [
+    "doc_4436.txt",
+    "doc_4432.txt",
+    "doc_4434.txt",
+    "doc_4435.txt",
+    "doc_4437.txt"
+  ]
+}

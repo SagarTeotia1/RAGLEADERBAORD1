@@ -1,0 +1,10 @@
+{
+  "query": "When did President John F. Kennedy propose a four-month program of covert operations against North Vietnam?",
+  "response": [
+    "doc_11842.txt",
+    "doc_6483.txt",
+    "doc_11841.txt",
+    "doc_22755.txt",
+    "doc_3336.txt"
+  ]
+}

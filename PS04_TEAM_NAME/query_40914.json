@@ -1,0 +1,10 @@
+{
+  "query": "What term is used to describe a collection of “Chinese coins”?",
+  "response": [
+    "doc_23921.txt",
+    "doc_23920.txt",
+    "doc_23927.txt",
+    "doc_24219.txt",
+    "doc_23923.txt"
+  ]
+}

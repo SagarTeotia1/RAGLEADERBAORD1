@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Tiger Woods turn professional, and where did he attend college?",
+  "response": [
+    "doc_19625.txt",
+    "doc_19640.txt",
+    "doc_19635.txt",
+    "doc_19624.txt",
+    "doc_19623.txt"
+  ]
+}

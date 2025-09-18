@@ -1,0 +1,10 @@
+{
+  "query": "What action did the resolution call on countries that emerged from the Soviet Union to take regarding archives related to the Holodomor?",
+  "response": [
+    "doc_21971.txt",
+    "doc_17868.txt",
+    "doc_4132.txt",
+    "doc_1630.txt",
+    "doc_4697.txt"
+  ]
+}

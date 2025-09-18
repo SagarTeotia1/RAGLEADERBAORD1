@@ -1,0 +1,10 @@
+{
+  "query": "Who is Ophelia’s brother?",
+  "response": [
+    "doc_7104.txt",
+    "doc_7105.txt",
+    "doc_7106.txt",
+    "doc_7118.txt",
+    "doc_7103.txt"
+  ]
+}

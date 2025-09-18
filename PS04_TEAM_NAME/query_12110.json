@@ -1,0 +1,10 @@
+{
+  "query": "What is a popular Appalachian dessert that utilizes a vegetable also found in bourbon?",
+  "response": [
+    "doc_7098.txt",
+    "doc_7080.txt",
+    "doc_7081.txt",
+    "doc_7088.txt",
+    "doc_7095.txt"
+  ]
+}

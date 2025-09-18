@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many attendees were at the Live Aid concert held at Wembley Stadium in London?",
+  "response": [
+    "doc_12024.txt",
+    "doc_12010.txt",
+    "doc_12011.txt",
+    "doc_12023.txt",
+    "doc_12014.txt"
+  ]
+}

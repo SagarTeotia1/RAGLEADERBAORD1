@@ -1,0 +1,10 @@
+{
+  "query": "What was the release date of “The Hits Chapter 1” by Sammy Kershaw?",
+  "response": [
+    "doc_4604.txt",
+    "doc_4603.txt",
+    "doc_6393.txt",
+    "doc_6382.txt",
+    "doc_6383.txt"
+  ]
+}

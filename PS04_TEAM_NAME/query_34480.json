@@ -1,0 +1,10 @@
+{
+  "query": "What band performed a cover of “Mr. Brightside” at Jeremy Camp and Kate Richens’ wedding?",
+  "response": [
+    "doc_20050.txt",
+    "doc_20049.txt",
+    "doc_20052.txt",
+    "doc_20046.txt",
+    "doc_2415.txt"
+  ]
+}

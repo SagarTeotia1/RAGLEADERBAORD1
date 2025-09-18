@@ -1,0 +1,10 @@
+{
+  "query": "What year was Molde Fotballklubb founded?",
+  "response": [
+    "doc_23443.txt",
+    "doc_22639.txt",
+    "doc_3971.txt",
+    "doc_3977.txt",
+    "doc_3975.txt"
+  ]
+}

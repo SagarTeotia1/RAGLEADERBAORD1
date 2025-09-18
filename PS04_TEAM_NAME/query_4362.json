@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the cathedral that is located at the southeast end of Red Square?",
+  "response": [
+    "doc_2537.txt",
+    "doc_2541.txt",
+    "doc_2538.txt",
+    "doc_2534.txt",
+    "doc_2533.txt"
+  ]
+}

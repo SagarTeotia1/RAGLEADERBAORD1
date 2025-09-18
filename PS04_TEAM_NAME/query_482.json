@@ -1,0 +1,10 @@
+{
+  "query": "Why was Francis criticized?",
+  "response": [
+    "doc_16239.txt",
+    "doc_16243.txt",
+    "doc_16236.txt",
+    "doc_16240.txt",
+    "doc_16248.txt"
+  ]
+}

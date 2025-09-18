@@ -1,0 +1,10 @@
+{
+  "query": "What did Czechoslovakians demand in the city's main square?",
+  "response": [
+    "doc_10982.txt",
+    "doc_16216.txt",
+    "doc_16210.txt",
+    "doc_16211.txt",
+    "doc_16215.txt"
+  ]
+}

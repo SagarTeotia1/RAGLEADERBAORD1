@@ -1,0 +1,10 @@
+{
+  "query": "What types of words are listed in the first URL (U-System)?",
+  "response": [
+    "doc_12393.txt",
+    "doc_16368.txt",
+    "doc_12396.txt",
+    "doc_18330.txt",
+    "doc_3650.txt"
+  ]
+}

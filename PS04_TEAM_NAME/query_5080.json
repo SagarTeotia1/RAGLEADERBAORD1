@@ -1,0 +1,10 @@
+{
+  "query": "Who was often visiting Liu Dong in the hospital?",
+  "response": [
+    "doc_9857.txt",
+    "doc_1050.txt",
+    "doc_1658.txt",
+    "doc_1052.txt",
+    "doc_9846.txt"
+  ]
+}

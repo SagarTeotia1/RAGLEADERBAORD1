@@ -1,0 +1,10 @@
+{
+  "query": "What international agreement does Syria’s continued use of the Emergency Law violate?",
+  "response": [
+    "doc_15262.txt",
+    "doc_9921.txt",
+    "doc_15257.txt",
+    "doc_15263.txt",
+    "doc_987.txt"
+  ]
+}

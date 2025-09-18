@@ -1,0 +1,10 @@
+{
+  "query": "On what date did Congress pass the declaration for war against Mexico?",
+  "response": [
+    "doc_3764.txt",
+    "doc_3753.txt",
+    "doc_3762.txt",
+    "doc_3760.txt",
+    "doc_3758.txt"
+  ]
+}

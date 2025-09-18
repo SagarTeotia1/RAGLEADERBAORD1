@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what countries are included in the “Volcano Adventure San Jos to Antigua” tour?",
+  "response": [
+    "doc_8848.txt",
+    "doc_8847.txt",
+    "doc_8851.txt",
+    "doc_536.txt",
+    "doc_14510.txt"
+  ]
+}

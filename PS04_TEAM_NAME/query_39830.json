@@ -1,0 +1,10 @@
+{
+  "query": "What year was the album “Farm” recorded?",
+  "response": [
+    "doc_9697.txt",
+    "doc_15739.txt",
+    "doc_9699.txt",
+    "doc_15741.txt",
+    "doc_9703.txt"
+  ]
+}

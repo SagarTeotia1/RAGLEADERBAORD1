@@ -1,0 +1,10 @@
+{
+  "query": "What aid is the Commission proposing for Pakistan?",
+  "response": [
+    "doc_4294.txt",
+    "doc_3836.txt",
+    "doc_8186.txt",
+    "doc_15578.txt",
+    "doc_6763.txt"
+  ]
+}

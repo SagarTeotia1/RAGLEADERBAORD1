@@ -1,0 +1,10 @@
+{
+  "query": "Besides poetry, what other writing did Emily Dickinson produce, and what was its purpose (as indicated in the provided information)?",
+  "response": [
+    "doc_5511.txt",
+    "doc_5513.txt",
+    "doc_5514.txt",
+    "doc_5508.txt",
+    "doc_5506.txt"
+  ]
+}

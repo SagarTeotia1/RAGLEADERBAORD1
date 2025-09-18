@@ -1,0 +1,10 @@
+{
+  "query": "What was the role of samurai leaders in Japan during the tenth century?",
+  "response": [
+    "doc_800.txt",
+    "doc_788.txt",
+    "doc_798.txt",
+    "doc_795.txt",
+    "doc_7145.txt"
+  ]
+}

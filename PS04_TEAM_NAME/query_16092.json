@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, where is Veronica’s veil currently kept?",
+  "response": [
+    "doc_9312.txt",
+    "doc_9313.txt",
+    "doc_9303.txt",
+    "doc_9307.txt",
+    "doc_9308.txt"
+  ]
+}

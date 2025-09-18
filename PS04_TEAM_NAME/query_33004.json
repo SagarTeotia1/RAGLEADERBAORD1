@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of the Peace Palace Library?",
+  "response": [
+    "doc_19221.txt",
+    "doc_19223.txt",
+    "doc_11661.txt",
+    "doc_11657.txt",
+    "doc_11669.txt"
+  ]
+}

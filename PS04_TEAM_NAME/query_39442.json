@@ -1,0 +1,10 @@
+{
+  "query": "What is the estimated amount of military aid being requested for Israel?",
+  "response": [
+    "doc_3594.txt",
+    "doc_17258.txt",
+    "doc_5824.txt",
+    "doc_5896.txt",
+    "doc_16748.txt"
+  ]
+}

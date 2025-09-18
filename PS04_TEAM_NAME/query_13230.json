@@ -1,0 +1,10 @@
+{
+  "query": "What types of independent films are British actors known for?",
+  "response": [
+    "doc_21160.txt",
+    "doc_215.txt",
+    "doc_18954.txt",
+    "doc_185.txt",
+    "doc_781.txt"
+  ]
+}

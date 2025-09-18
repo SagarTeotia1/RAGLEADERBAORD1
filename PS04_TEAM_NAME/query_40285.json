@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what year did the first issue of the Austin Chronicle appear?",
+  "response": [
+    "doc_19190.txt",
+    "doc_19200.txt",
+    "doc_19199.txt",
+    "doc_19202.txt",
+    "doc_13609.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What did Felipe II of Spain acquire in total regarding Hieronymus Bosch’s paintings?",
+  "response": [
+    "doc_4564.txt",
+    "doc_4560.txt",
+    "doc_4565.txt",
+    "doc_4555.txt",
+    "doc_4558.txt"
+  ]
+}

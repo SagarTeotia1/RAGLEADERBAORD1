@@ -1,0 +1,10 @@
+{
+  "query": "According to Richard Horsey, how many people are homeless and in need of immediate assistance in the Irrawaddy River Delta?",
+  "response": [
+    "doc_15165.txt",
+    "doc_3708.txt",
+    "doc_3709.txt",
+    "doc_15166.txt",
+    "doc_16482.txt"
+  ]
+}

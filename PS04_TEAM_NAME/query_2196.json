@@ -1,0 +1,10 @@
+{
+  "query": "What types of texts, beyond religious ones, were found containing Egyptian words and names?",
+  "response": [
+    "doc_1294.txt",
+    "doc_1302.txt",
+    "doc_1295.txt",
+    "doc_1301.txt",
+    "doc_1298.txt"
+  ]
+}

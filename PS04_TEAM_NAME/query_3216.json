@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary competition John Henry was involved in?",
+  "response": [
+    "doc_1945.txt",
+    "doc_1946.txt",
+    "doc_1952.txt",
+    "doc_1954.txt",
+    "doc_1944.txt"
+  ]
+}

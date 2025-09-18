@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the President of the ICRC’s discussions with the Syrian Government?",
+  "response": [
+    "doc_15258.txt",
+    "doc_987.txt",
+    "doc_15263.txt",
+    "doc_15262.txt",
+    "doc_15257.txt"
+  ]
+}

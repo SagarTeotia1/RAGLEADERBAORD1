@@ -1,0 +1,10 @@
+{
+  "query": "What geographical feature does Portugal share with Spain?",
+  "response": [
+    "doc_10367.txt",
+    "doc_10371.txt",
+    "doc_23531.txt",
+    "doc_23532.txt",
+    "doc_10369.txt"
+  ]
+}

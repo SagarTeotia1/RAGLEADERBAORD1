@@ -1,0 +1,10 @@
+{
+  "query": "What decision did the Budapest Municipal Court reach regarding the District Court’s judgment in 2009?",
+  "response": [
+    "doc_19044.txt",
+    "doc_19043.txt",
+    "doc_16315.txt",
+    "doc_16441.txt",
+    "doc_11119.txt"
+  ]
+}

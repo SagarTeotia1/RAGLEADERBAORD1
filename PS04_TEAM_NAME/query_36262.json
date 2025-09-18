@@ -1,0 +1,10 @@
+{
+  "query": "When was Coca-Cola first sold in bottles?",
+  "response": [
+    "doc_10533.txt",
+    "doc_10527.txt",
+    "doc_10528.txt",
+    "doc_21136.txt",
+    "doc_10529.txt"
+  ]
+}

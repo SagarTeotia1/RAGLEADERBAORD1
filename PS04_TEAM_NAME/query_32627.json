@@ -1,0 +1,10 @@
+{
+  "query": "What types of performers are included in the overview mentioned in the passage (e.g., Broadway shows, comedians)?",
+  "response": [
+    "doc_17098.txt",
+    "doc_17097.txt",
+    "doc_17095.txt",
+    "doc_17094.txt",
+    "doc_18951.txt"
+  ]
+}

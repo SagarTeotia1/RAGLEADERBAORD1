@@ -1,0 +1,10 @@
+{
+  "query": "What is one notable feature of Lake Baikal?",
+  "response": [
+    "doc_8438.txt",
+    "doc_9620.txt",
+    "doc_8428.txt",
+    "doc_3323.txt",
+    "doc_23408.txt"
+  ]
+}

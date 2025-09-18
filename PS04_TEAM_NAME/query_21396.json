@@ -1,0 +1,10 @@
+{
+  "query": "Which Confucian scholar was Sungyang Hall constructed to commemorate?",
+  "response": [
+    "doc_12344.txt",
+    "doc_1193.txt",
+    "doc_9857.txt",
+    "doc_9846.txt",
+    "doc_1052.txt"
+  ]
+}

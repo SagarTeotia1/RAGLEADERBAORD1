@@ -1,0 +1,10 @@
+{
+  "query": "What is Jerry Mathers’ birthdate mentioned in the text?",
+  "response": [
+    "doc_16337.txt",
+    "doc_18858.txt",
+    "doc_16346.txt",
+    "doc_16338.txt",
+    "doc_18863.txt"
+  ]
+}

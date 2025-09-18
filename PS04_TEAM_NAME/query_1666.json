@@ -1,0 +1,10 @@
+{
+  "query": "What was Charlotte Mew’s profession, and what type of product did she produce?",
+  "response": [
+    "doc_955.txt",
+    "doc_3545.txt",
+    "doc_10533.txt",
+    "doc_7903.txt",
+    "doc_14668.txt"
+  ]
+}

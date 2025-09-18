@@ -1,0 +1,10 @@
+{
+  "query": "When did the debate featuring the remark “Senator, you’re no Jack Kennedy” take place?",
+  "response": [
+    "doc_17411.txt",
+    "doc_17410.txt",
+    "doc_17416.txt",
+    "doc_17412.txt",
+    "doc_17417.txt"
+  ]
+}

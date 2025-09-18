@@ -1,0 +1,10 @@
+{
+  "query": "Besides the Golden Bear nickname, what other titles did Jack Nicklaus receive, such as “Golfer of the Century”?",
+  "response": [
+    "doc_3286.txt",
+    "doc_3289.txt",
+    "doc_3304.txt",
+    "doc_3288.txt",
+    "doc_3291.txt"
+  ]
+}

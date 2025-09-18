@@ -1,0 +1,10 @@
+{
+  "query": "What did Henri Matisse say was the source of his color sense?",
+  "response": [
+    "doc_10096.txt",
+    "doc_10097.txt",
+    "doc_11783.txt",
+    "doc_11780.txt",
+    "doc_11788.txt"
+  ]
+}

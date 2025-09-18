@@ -1,0 +1,10 @@
+{
+  "query": "What does Bill do while moving?",
+  "response": [
+    "doc_10027.txt",
+    "doc_10018.txt",
+    "doc_10022.txt",
+    "doc_16997.txt",
+    "doc_10023.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which film, directed by Sidney Lumet, received an Academy Award for Best Screenplay in 1957?",
+  "response": [
+    "doc_14338.txt",
+    "doc_14342.txt",
+    "doc_5324.txt",
+    "doc_8521.txt",
+    "doc_16184.txt"
+  ]
+}

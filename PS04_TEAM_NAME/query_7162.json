@@ -1,0 +1,10 @@
+{
+  "query": "What is a “villain” defined as on Thesaurus.com?",
+  "response": [
+    "doc_4134.txt",
+    "doc_290.txt",
+    "doc_19208.txt",
+    "doc_1470.txt",
+    "doc_1463.txt"
+  ]
+}

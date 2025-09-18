@@ -1,0 +1,10 @@
+{
+  "query": "What regulation is referenced for the Commission’s exercise of implementing powers related to the measures discussed?",
+  "response": [
+    "doc_20832.txt",
+    "doc_20771.txt",
+    "doc_20830.txt",
+    "doc_14226.txt",
+    "doc_20826.txt"
+  ]
+}

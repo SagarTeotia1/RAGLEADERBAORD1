@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, where is the European Union’s economic presence generally stronger and weaker?",
+  "response": [
+    "doc_19526.txt",
+    "doc_19525.txt",
+    "doc_23715.txt",
+    "doc_19524.txt",
+    "doc_15135.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which university does Paolo Manasse teach at?",
+  "response": [
+    "doc_12817.txt",
+    "doc_12824.txt",
+    "doc_10459.txt",
+    "doc_10454.txt",
+    "doc_8986.txt"
+  ]
+}

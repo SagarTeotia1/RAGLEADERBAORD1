@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what type of music was prevalent in the Mississippi delta around the turn of the 19th century?",
+  "response": [
+    "doc_5860.txt",
+    "doc_5862.txt",
+    "doc_1910.txt",
+    "doc_1911.txt",
+    "doc_21962.txt"
+  ]
+}

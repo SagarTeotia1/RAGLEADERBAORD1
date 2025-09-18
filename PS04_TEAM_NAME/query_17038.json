@@ -1,0 +1,10 @@
+{
+  "query": "What honor did the Oxford university confer on her?",
+  "response": [
+    "doc_5310.txt",
+    "doc_5312.txt",
+    "doc_5311.txt",
+    "doc_5316.txt",
+    "doc_12820.txt"
+  ]
+}

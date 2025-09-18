@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of the Community Control Programme as outlined in the text?",
+  "response": [
+    "doc_12492.txt",
+    "doc_12105.txt",
+    "doc_12069.txt",
+    "doc_9745.txt",
+    "doc_12493.txt"
+  ]
+}

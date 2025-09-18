@@ -1,0 +1,10 @@
+{
+  "query": "What is one personal flourish mentioned in the passage related to Pope Francis’s visit?",
+  "response": [
+    "doc_16240.txt",
+    "doc_16239.txt",
+    "doc_16234.txt",
+    "doc_16238.txt",
+    "doc_16243.txt"
+  ]
+}

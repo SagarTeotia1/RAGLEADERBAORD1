@@ -1,0 +1,10 @@
+{
+  "query": "Which treaties were signed by Presidents Bush and Gorbachev in July 1991, and what was their significance?",
+  "response": [
+    "doc_23347.txt",
+    "doc_23346.txt",
+    "doc_23349.txt",
+    "doc_23351.txt",
+    "doc_23345.txt"
+  ]
+}

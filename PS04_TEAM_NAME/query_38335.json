@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, what did Hillary Clinton state about children’s role in society?",
+  "response": [
+    "doc_22488.txt",
+    "doc_22489.txt",
+    "doc_22092.txt",
+    "doc_16027.txt",
+    "doc_10703.txt"
+  ]
+}

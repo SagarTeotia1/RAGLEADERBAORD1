@@ -1,0 +1,10 @@
+{
+  "query": "What is Jack Kerouac’s opinion of his own writing voice?",
+  "response": [
+    "doc_9246.txt",
+    "doc_9241.txt",
+    "doc_9234.txt",
+    "doc_9236.txt",
+    "doc_9242.txt"
+  ]
+}

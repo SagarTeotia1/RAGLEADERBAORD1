@@ -1,0 +1,10 @@
+{
+  "query": "In 1983, which German news magazine published forged diaries supposedly written by Adolf Hitler?",
+  "response": [
+    "doc_4350.txt",
+    "doc_4346.txt",
+    "doc_4351.txt",
+    "doc_4348.txt",
+    "doc_4349.txt"
+  ]
+}

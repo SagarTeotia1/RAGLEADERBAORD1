@@ -1,0 +1,10 @@
+{
+  "query": "What substances were identified as being present in egg yolks and whites using Biuret’s reagent?",
+  "response": [
+    "doc_18274.txt",
+    "doc_18273.txt",
+    "doc_18288.txt",
+    "doc_18289.txt",
+    "doc_18275.txt"
+  ]
+}

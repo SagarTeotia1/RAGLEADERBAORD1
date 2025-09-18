@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the large-type edition of “The Two Towers” mentioned in the text?",
+  "response": [
+    "doc_15550.txt",
+    "doc_15552.txt",
+    "doc_15549.txt",
+    "doc_15545.txt",
+    "doc_15551.txt"
+  ]
+}

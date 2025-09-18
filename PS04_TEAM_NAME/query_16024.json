@@ -1,0 +1,10 @@
+{
+  "query": "What is Bentley Mitchum’s birthdate?",
+  "response": [
+    "doc_9275.txt",
+    "doc_3777.txt",
+    "doc_4875.txt",
+    "doc_3776.txt",
+    "doc_19096.txt"
+  ]
+}

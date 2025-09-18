@@ -1,0 +1,10 @@
+{
+  "query": "What two Commission communications does Mr. Potočnik reference regarding the effective implementation of EU law?",
+  "response": [
+    "doc_161.txt",
+    "doc_13814.txt",
+    "doc_12223.txt",
+    "doc_13355.txt",
+    "doc_16441.txt"
+  ]
+}

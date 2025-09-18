@@ -1,0 +1,10 @@
+{
+  "query": "What sounds were celebrated on the River Thames, and where was a munitions depot located nearby?",
+  "response": [
+    "doc_22368.txt",
+    "doc_18255.txt",
+    "doc_2375.txt",
+    "doc_22373.txt",
+    "doc_22370.txt"
+  ]
+}

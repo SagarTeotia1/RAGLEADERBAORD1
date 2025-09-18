@@ -1,0 +1,10 @@
+{
+  "query": "What was William’s position regarding the throne before his invasion of England?",
+  "response": [
+    "doc_7322.txt",
+    "doc_7324.txt",
+    "doc_7335.txt",
+    "doc_7332.txt",
+    "doc_7333.txt"
+  ]
+}

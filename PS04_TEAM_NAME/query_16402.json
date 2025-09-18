@@ -1,0 +1,10 @@
+{
+  "query": "Several links reference a \"Big Bad Wolf.\" What is a common narrative associated with this figure?",
+  "response": [
+    "doc_9519.txt",
+    "doc_9528.txt",
+    "doc_9520.txt",
+    "doc_9525.txt",
+    "doc_9529.txt"
+  ]
+}

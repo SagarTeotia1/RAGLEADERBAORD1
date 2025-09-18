@@ -1,0 +1,10 @@
+{
+  "query": "Which countries is the EU delegation in Kathmandu tasked with appealing to for support in negotiations?",
+  "response": [
+    "doc_14697.txt",
+    "doc_23791.txt",
+    "doc_14696.txt",
+    "doc_14692.txt",
+    "doc_14695.txt"
+  ]
+}

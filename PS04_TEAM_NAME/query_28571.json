@@ -1,0 +1,10 @@
+{
+  "query": "For which film did William Friedkin win the Academy Award for Best Director?",
+  "response": [
+    "doc_16652.txt",
+    "doc_5324.txt",
+    "doc_14339.txt",
+    "doc_4917.txt",
+    "doc_4922.txt"
+  ]
+}

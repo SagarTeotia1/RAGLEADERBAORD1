@@ -1,0 +1,10 @@
+{
+  "query": "Which San Francisco hotels are listed on the i4sanfrancisco.com site map?",
+  "response": [
+    "doc_17817.txt",
+    "doc_17818.txt",
+    "doc_17813.txt",
+    "doc_17812.txt",
+    "doc_17816.txt"
+  ]
+}

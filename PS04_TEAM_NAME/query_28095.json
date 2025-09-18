@@ -1,0 +1,10 @@
+{
+  "query": "What is Styx known for musically, based on the provided text?",
+  "response": [
+    "doc_16313.txt",
+    "doc_16311.txt",
+    "doc_15743.txt",
+    "doc_16312.txt",
+    "doc_11128.txt"
+  ]
+}

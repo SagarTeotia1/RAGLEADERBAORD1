@@ -1,0 +1,10 @@
+{
+  "query": "For what award was *Snowman* a runner-up in the UK?",
+  "response": [
+    "doc_22573.txt",
+    "doc_22570.txt",
+    "doc_22572.txt",
+    "doc_22574.txt",
+    "doc_1487.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the article from Yahoo, what is one way to make small talk less painful?",
+  "response": [
+    "doc_22138.txt",
+    "doc_22145.txt",
+    "doc_22135.txt",
+    "doc_22146.txt",
+    "doc_22140.txt"
+  ]
+}

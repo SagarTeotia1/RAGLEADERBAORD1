@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what kind of sightings have been reported at Loch Ness?",
+  "response": [
+    "doc_370.txt",
+    "doc_385.txt",
+    "doc_378.txt",
+    "doc_376.txt",
+    "doc_380.txt"
+  ]
+}

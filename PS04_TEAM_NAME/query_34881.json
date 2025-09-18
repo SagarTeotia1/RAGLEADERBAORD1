@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the deadline for Member States to implement this directive into national legislation?",
+  "response": [
+    "doc_21823.txt",
+    "doc_21822.txt",
+    "doc_5619.txt",
+    "doc_17900.txt",
+    "doc_18041.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Could the Commission clarify its position on these discrimination issues?",
+  "response": [
+    "doc_14460.txt",
+    "doc_23845.txt",
+    "doc_17376.txt",
+    "doc_10501.txt",
+    "doc_5286.txt"
+  ]
+}

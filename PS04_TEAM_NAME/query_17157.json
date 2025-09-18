@@ -1,0 +1,10 @@
+{
+  "query": "Which organizations is the resolution instructing to urgently review their migration policies in relation to the MENA region?",
+  "response": [
+    "doc_9927.txt",
+    "doc_4629.txt",
+    "doc_2492.txt",
+    "doc_11105.txt",
+    "doc_19918.txt"
+  ]
+}

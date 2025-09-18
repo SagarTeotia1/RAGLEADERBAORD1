@@ -1,0 +1,10 @@
+{
+  "query": "What album features extended solos by Wiseman?",
+  "response": [
+    "doc_20898.txt",
+    "doc_16312.txt",
+    "doc_20899.txt",
+    "doc_8713.txt",
+    "doc_20900.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "The passage mentions Wile E. Coyote. What role does he play in the description of the world?",
+  "response": [
+    "doc_19213.txt",
+    "doc_19210.txt",
+    "doc_19209.txt",
+    "doc_19205.txt",
+    "doc_19212.txt"
+  ]
+}

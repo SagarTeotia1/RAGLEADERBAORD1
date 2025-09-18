@@ -1,0 +1,10 @@
+{
+  "query": "Which universities were ranked among the top four overall by Reuters?",
+  "response": [
+    "doc_8038.txt",
+    "doc_8042.txt",
+    "doc_5316.txt",
+    "doc_5315.txt",
+    "doc_8034.txt"
+  ]
+}

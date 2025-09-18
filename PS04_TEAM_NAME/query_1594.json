@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the combined district in the Rogue River area?",
+  "response": [
+    "doc_890.txt",
+    "doc_897.txt",
+    "doc_894.txt",
+    "doc_891.txt",
+    "doc_893.txt"
+  ]
+}

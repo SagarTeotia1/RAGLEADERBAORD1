@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is the primary source of water for the Rio Vista area?",
+  "response": [
+    "doc_3145.txt",
+    "doc_3144.txt",
+    "doc_3150.txt",
+    "doc_3152.txt",
+    "doc_3153.txt"
+  ]
+}

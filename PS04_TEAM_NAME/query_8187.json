@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of graduates from Fremont High School earned an Indiana Academic Honors Diploma?",
+  "response": [
+    "doc_4738.txt",
+    "doc_4739.txt",
+    "doc_20068.txt",
+    "doc_3834.txt",
+    "doc_14767.txt"
+  ]
+}

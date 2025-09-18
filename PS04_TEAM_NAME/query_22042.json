@@ -1,0 +1,10 @@
+{
+  "query": "What type of record did a group of people from Slovenia achieve in 2016, as mentioned in one of the links?",
+  "response": [
+    "doc_12725.txt",
+    "doc_12726.txt",
+    "doc_12722.txt",
+    "doc_12728.txt",
+    "doc_12729.txt"
+  ]
+}

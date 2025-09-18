@@ -1,0 +1,10 @@
+{
+  "query": "What was Pablo Neruda doing before he retired?",
+  "response": [
+    "doc_17704.txt",
+    "doc_17699.txt",
+    "doc_17707.txt",
+    "doc_17702.txt",
+    "doc_17711.txt"
+  ]
+}

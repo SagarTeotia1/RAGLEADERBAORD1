@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, which two grandfathers did Harry S. Truman’s solution aim to honor?",
+  "response": [
+    "doc_2638.txt",
+    "doc_2640.txt",
+    "doc_9950.txt",
+    "doc_2637.txt",
+    "doc_9946.txt"
+  ]
+}

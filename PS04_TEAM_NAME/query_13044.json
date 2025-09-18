@@ -1,0 +1,10 @@
+{
+  "query": "How many league appearances did Arthur Bell make for Burnley?",
+  "response": [
+    "doc_7628.txt",
+    "doc_7630.txt",
+    "doc_7629.txt",
+    "doc_10885.txt",
+    "doc_23064.txt"
+  ]
+}

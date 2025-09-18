@@ -1,0 +1,10 @@
+{
+  "query": "Which magazine did Arlen Roth regularly contribute to between 1982 and 1992?",
+  "response": [
+    "doc_3936.txt",
+    "doc_19200.txt",
+    "doc_6661.txt",
+    "doc_19197.txt",
+    "doc_19190.txt"
+  ]
+}

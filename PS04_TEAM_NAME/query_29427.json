@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate population of Morphett Vale, South Australia?",
+  "response": [
+    "doc_1774.txt",
+    "doc_1769.txt",
+    "doc_1775.txt",
+    "doc_1781.txt",
+    "doc_1780.txt"
+  ]
+}

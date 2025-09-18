@@ -1,0 +1,10 @@
+{
+  "query": "Which groups were represented by Jean-Pierre Audy, Hannes Swoboda, and Marco Cappato?",
+  "response": [
+    "doc_10764.txt",
+    "doc_20392.txt",
+    "doc_20424.txt",
+    "doc_656.txt",
+    "doc_7205.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of publications about Greek mythology are discussed in the article?",
+  "response": [
+    "doc_8268.txt",
+    "doc_8267.txt",
+    "doc_9932.txt",
+    "doc_18199.txt",
+    "doc_8266.txt"
+  ]
+}

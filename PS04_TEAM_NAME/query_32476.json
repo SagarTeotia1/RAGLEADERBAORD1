@@ -1,0 +1,10 @@
+{
+  "query": "Where was Jimmy Buffett working when he heard “Come Monday”?",
+  "response": [
+    "doc_22733.txt",
+    "doc_18947.txt",
+    "doc_22731.txt",
+    "doc_7505.txt",
+    "doc_22732.txt"
+  ]
+}

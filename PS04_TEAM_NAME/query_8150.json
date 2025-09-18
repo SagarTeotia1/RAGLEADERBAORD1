@@ -1,0 +1,10 @@
+{
+  "query": "What was Boaz’s profession, as indicated by some of the linked articles?",
+  "response": [
+    "doc_4714.txt",
+    "doc_4713.txt",
+    "doc_4725.txt",
+    "doc_4722.txt",
+    "doc_4726.txt"
+  ]
+}

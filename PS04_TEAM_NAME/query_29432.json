@@ -1,0 +1,10 @@
+{
+  "query": "What are the subsidy amounts per hectare for hill farms in the UK?",
+  "response": [
+    "doc_17125.txt",
+    "doc_19973.txt",
+    "doc_7868.txt",
+    "doc_17064.txt",
+    "doc_19645.txt"
+  ]
+}

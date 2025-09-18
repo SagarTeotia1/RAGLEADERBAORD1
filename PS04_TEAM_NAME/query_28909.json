@@ -1,0 +1,10 @@
+{
+  "query": "According to a 1994 AutoCar road test, what technological feature of the McLaren F1 significantly improved downforce?",
+  "response": [
+    "doc_11573.txt",
+    "doc_11572.txt",
+    "doc_11570.txt",
+    "doc_10489.txt",
+    "doc_11569.txt"
+  ]
+}

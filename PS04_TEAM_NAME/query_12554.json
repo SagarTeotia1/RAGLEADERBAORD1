@@ -1,0 +1,10 @@
+{
+  "query": "What was the mission of the Russian combat engineers who arrived in Syria?",
+  "response": [
+    "doc_5892.txt",
+    "doc_7311.txt",
+    "doc_23266.txt",
+    "doc_987.txt",
+    "doc_15260.txt"
+  ]
+}

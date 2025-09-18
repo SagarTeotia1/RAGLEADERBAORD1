@@ -1,0 +1,10 @@
+{
+  "query": "What year did Mary Ann Mathews graduate?",
+  "response": [
+    "doc_8990.txt",
+    "doc_20077.txt",
+    "doc_8982.txt",
+    "doc_8993.txt",
+    "doc_8995.txt"
+  ]
+}

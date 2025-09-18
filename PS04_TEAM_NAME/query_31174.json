@@ -1,0 +1,10 @@
+{
+  "query": "What types of activities are taking place on the Long Island Sound?",
+  "response": [
+    "doc_2749.txt",
+    "doc_16493.txt",
+    "doc_14450.txt",
+    "doc_7272.txt",
+    "doc_18344.txt"
+  ]
+}

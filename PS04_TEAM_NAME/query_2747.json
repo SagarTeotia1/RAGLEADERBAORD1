@@ -1,0 +1,10 @@
+{
+  "query": "Where is the Poe Lock located?",
+  "response": [
+    "doc_1646.txt",
+    "doc_1634.txt",
+    "doc_1638.txt",
+    "doc_20245.txt",
+    "doc_1644.txt"
+  ]
+}

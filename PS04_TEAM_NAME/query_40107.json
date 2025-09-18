@@ -1,0 +1,10 @@
+{
+  "query": "When did SAAB first equip their cars with safety belts?",
+  "response": [
+    "doc_23481.txt",
+    "doc_23482.txt",
+    "doc_23475.txt",
+    "doc_23480.txt",
+    "doc_23477.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Russia refurbishing in the late 1990s?",
+  "response": [
+    "doc_23269.txt",
+    "doc_23271.txt",
+    "doc_23268.txt",
+    "doc_23270.txt",
+    "doc_2546.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was Seiichi Naruse and what was his connection to Romain Rolland?",
+  "response": [
+    "doc_13869.txt",
+    "doc_22012.txt",
+    "doc_22019.txt",
+    "doc_16318.txt",
+    "doc_9903.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Charlotte, North Carolina's estimated population in 2016?",
+  "response": [
+    "doc_9085.txt",
+    "doc_9094.txt",
+    "doc_20192.txt",
+    "doc_9095.txt",
+    "doc_9087.txt"
+  ]
+}

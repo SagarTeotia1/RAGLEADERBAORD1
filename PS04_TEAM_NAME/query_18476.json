@@ -1,0 +1,10 @@
+{
+  "query": "What court overturned New Hampshire’s motto on a license plate?",
+  "response": [
+    "doc_10708.txt",
+    "doc_10716.txt",
+    "doc_4211.txt",
+    "doc_10701.txt",
+    "doc_4206.txt"
+  ]
+}

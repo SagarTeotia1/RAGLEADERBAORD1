@@ -1,0 +1,10 @@
+{
+  "query": "What was Jackson’s point guard position like?",
+  "response": [
+    "doc_6713.txt",
+    "doc_6721.txt",
+    "doc_5578.txt",
+    "doc_20190.txt",
+    "doc_6719.txt"
+  ]
+}

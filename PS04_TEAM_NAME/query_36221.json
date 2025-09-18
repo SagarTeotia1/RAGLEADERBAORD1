@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate cost of a first-class ticket on the Titanic to New York?",
+  "response": [
+    "doc_21106.txt",
+    "doc_18157.txt",
+    "doc_21097.txt",
+    "doc_21108.txt",
+    "doc_21099.txt"
+  ]
+}

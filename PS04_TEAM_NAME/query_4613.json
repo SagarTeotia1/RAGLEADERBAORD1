@@ -1,0 +1,10 @@
+{
+  "query": "Which Texas city is named after James Kerr, a figure from the Texas Revolution?",
+  "response": [
+    "doc_20369.txt",
+    "doc_3752.txt",
+    "doc_16692.txt",
+    "doc_3757.txt",
+    "doc_16699.txt"
+  ]
+}

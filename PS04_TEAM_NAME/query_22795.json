@@ -1,0 +1,10 @@
+{
+  "query": "What was Paul Daniels’ profession, according to the article about his death?",
+  "response": [
+    "doc_3744.txt",
+    "doc_3737.txt",
+    "doc_3743.txt",
+    "doc_3736.txt",
+    "doc_3739.txt"
+  ]
+}

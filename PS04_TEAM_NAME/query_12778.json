@@ -1,0 +1,10 @@
+{
+  "query": "Which African leaders were featured on T-shirts, as referenced in one of the articles?",
+  "response": [
+    "doc_7428.txt",
+    "doc_7419.txt",
+    "doc_7420.txt",
+    "doc_7427.txt",
+    "doc_7418.txt"
+  ]
+}

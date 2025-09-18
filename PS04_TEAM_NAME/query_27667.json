@@ -1,0 +1,10 @@
+{
+  "query": "What actor achieved widespread fame in the United States as the character Max?",
+  "response": [
+    "doc_10357.txt",
+    "doc_15399.txt",
+    "doc_10351.txt",
+    "doc_18863.txt",
+    "doc_10362.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What competitions were ongoing among the mentioned knights (Yvain, Lancelot, Tristram, Orlando, and Don Quixote)?",
+  "response": [
+    "doc_1836.txt",
+    "doc_1835.txt",
+    "doc_1841.txt",
+    "doc_1848.txt",
+    "doc_1834.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did the attempt to assassinate President Reagan occur?",
+  "response": [
+    "doc_20671.txt",
+    "doc_20670.txt",
+    "doc_20675.txt",
+    "doc_20676.txt",
+    "doc_20674.txt"
+  ]
+}

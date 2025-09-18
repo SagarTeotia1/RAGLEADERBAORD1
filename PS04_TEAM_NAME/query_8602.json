@@ -1,0 +1,10 @@
+{
+  "query": "In what wars did Jackson fight?",
+  "response": [
+    "doc_22459.txt",
+    "doc_5877.txt",
+    "doc_4976.txt",
+    "doc_3761.txt",
+    "doc_4015.txt"
+  ]
+}

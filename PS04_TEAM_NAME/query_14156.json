@@ -1,0 +1,10 @@
+{
+  "query": "When was Helen Keller’s birthday, and approximately how old would she have been at the time of her death?",
+  "response": [
+    "doc_8210.txt",
+    "doc_8211.txt",
+    "doc_16667.txt",
+    "doc_8217.txt",
+    "doc_8212.txt"
+  ]
+}

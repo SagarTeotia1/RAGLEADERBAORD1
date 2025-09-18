@@ -1,0 +1,10 @@
+{
+  "query": "Who was appointed as Majority Leader before Dick Armey?",
+  "response": [
+    "doc_1937.txt",
+    "doc_1926.txt",
+    "doc_1928.txt",
+    "doc_1930.txt",
+    "doc_1925.txt"
+  ]
+}

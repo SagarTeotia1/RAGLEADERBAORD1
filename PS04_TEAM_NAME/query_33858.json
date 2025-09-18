@@ -1,0 +1,10 @@
+{
+  "query": "What is the connection between “Moe’s” bar and the character Moe Szyslak from “The Simpsons”?",
+  "response": [
+    "doc_19704.txt",
+    "doc_19703.txt",
+    "doc_19705.txt",
+    "doc_17058.txt",
+    "doc_17057.txt"
+  ]
+}

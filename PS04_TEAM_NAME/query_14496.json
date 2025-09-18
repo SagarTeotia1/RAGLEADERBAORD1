@@ -1,0 +1,10 @@
+{
+  "query": "In *Back to the Future Part II*, what year was Jennifer Parker married to Marty McFly?",
+  "response": [
+    "doc_8395.txt",
+    "doc_8386.txt",
+    "doc_8394.txt",
+    "doc_8391.txt",
+    "doc_8390.txt"
+  ]
+}

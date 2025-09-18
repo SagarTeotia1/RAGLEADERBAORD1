@@ -1,0 +1,10 @@
+{
+  "query": "In what year did events related to a failed attack on a Turkish fleet occur?",
+  "response": [
+    "doc_14202.txt",
+    "doc_23519.txt",
+    "doc_14200.txt",
+    "doc_14203.txt",
+    "doc_9632.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What proposal is the Committee on Fisheries reporting on?",
+  "response": [
+    "doc_12111.txt",
+    "doc_16982.txt",
+    "doc_12066.txt",
+    "doc_5123.txt",
+    "doc_24110.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is the St. Regis New York’s connection to the Waldorf Astoria?",
+  "response": [
+    "doc_563.txt",
+    "doc_571.txt",
+    "doc_573.txt",
+    "doc_565.txt",
+    "doc_572.txt"
+  ]
+}

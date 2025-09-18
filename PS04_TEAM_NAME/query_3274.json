@@ -1,0 +1,10 @@
+{
+  "query": "Which actress was cast as Christine in *The Phantom of the Opera*?",
+  "response": [
+    "doc_1964.txt",
+    "doc_1965.txt",
+    "doc_1966.txt",
+    "doc_1967.txt",
+    "doc_1972.txt"
+  ]
+}

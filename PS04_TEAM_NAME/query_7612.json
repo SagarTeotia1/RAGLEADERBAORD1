@@ -1,0 +1,10 @@
+{
+  "query": "Who was the Rapporteur for the IMCO vote on consumer protection?",
+  "response": [
+    "doc_4430.txt",
+    "doc_4826.txt",
+    "doc_9037.txt",
+    "doc_16480.txt",
+    "doc_4013.txt"
+  ]
+}

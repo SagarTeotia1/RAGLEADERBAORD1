@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of the “Wasp & Nest Killer” product?",
+  "response": [
+    "doc_22351.txt",
+    "doc_22345.txt",
+    "doc_22356.txt",
+    "doc_22353.txt",
+    "doc_22358.txt"
+  ]
+}

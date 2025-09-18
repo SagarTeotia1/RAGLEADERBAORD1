@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of Hamlet’s friend whom he named as heir?",
+  "response": [
+    "doc_7104.txt",
+    "doc_7111.txt",
+    "doc_7107.txt",
+    "doc_7117.txt",
+    "doc_7106.txt"
+  ]
+}

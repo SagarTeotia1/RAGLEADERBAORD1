@@ -1,0 +1,10 @@
+{
+  "query": "What specific European Union resolutions were referenced in the document?",
+  "response": [
+    "doc_4697.txt",
+    "doc_4663.txt",
+    "doc_22885.txt",
+    "doc_23108.txt",
+    "doc_4666.txt"
+  ]
+}

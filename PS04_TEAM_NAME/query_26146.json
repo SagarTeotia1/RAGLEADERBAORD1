@@ -1,0 +1,10 @@
+{
+  "query": "What township did James Hadley and Eli Hadley survey?",
+  "response": [
+    "doc_17295.txt",
+    "doc_15197.txt",
+    "doc_9254.txt",
+    "doc_15209.txt",
+    "doc_14450.txt"
+  ]
+}

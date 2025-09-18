@@ -1,0 +1,10 @@
+{
+  "query": "What was the former purpose of the site where the Queen Elizabeth University Hospital is now located?",
+  "response": [
+    "doc_14407.txt",
+    "doc_9256.txt",
+    "doc_14408.txt",
+    "doc_9251.txt",
+    "doc_19482.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was the European Parliament’s previous resolution on Hong Kong adopted?",
+  "response": [
+    "doc_1276.txt",
+    "doc_451.txt",
+    "doc_18576.txt",
+    "doc_1277.txt",
+    "doc_18117.txt"
+  ]
+}

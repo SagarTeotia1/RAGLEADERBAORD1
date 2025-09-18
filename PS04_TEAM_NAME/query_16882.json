@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of public procurement contracts are won by foreign firms in Sweden, Germany, and Ireland?",
+  "response": [
+    "doc_9782.txt",
+    "doc_3795.txt",
+    "doc_8049.txt",
+    "doc_15684.txt",
+    "doc_466.txt"
+  ]
+}

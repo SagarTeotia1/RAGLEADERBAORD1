@@ -1,0 +1,10 @@
+{
+  "query": "In what state is the fictional town of Gravity Falls located?",
+  "response": [
+    "doc_18553.txt",
+    "doc_18131.txt",
+    "doc_18133.txt",
+    "doc_18142.txt",
+    "doc_18551.txt"
+  ]
+}

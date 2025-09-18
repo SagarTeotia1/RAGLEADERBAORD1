@@ -1,0 +1,10 @@
+{
+  "query": "Which director’s son appeared in a film alongside Sofia Coppola, as noted in one of the linked articles?",
+  "response": [
+    "doc_10925.txt",
+    "doc_10929.txt",
+    "doc_10926.txt",
+    "doc_10923.txt",
+    "doc_10928.txt"
+  ]
+}

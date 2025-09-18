@@ -1,0 +1,10 @@
+{
+  "query": "What was the sound of Fleetwood Mac’s album “Mirage” compared to their previous album “Tusk”?",
+  "response": [
+    "doc_3471.txt",
+    "doc_3472.txt",
+    "doc_3476.txt",
+    "doc_3473.txt",
+    "doc_3478.txt"
+  ]
+}

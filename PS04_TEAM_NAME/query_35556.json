@@ -1,0 +1,10 @@
+{
+  "query": "During which historical event did the Virginia State Police move their offices from downtown Richmond?",
+  "response": [
+    "doc_20719.txt",
+    "doc_20722.txt",
+    "doc_20728.txt",
+    "doc_20725.txt",
+    "doc_20717.txt"
+  ]
+}

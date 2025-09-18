@@ -1,0 +1,10 @@
+{
+  "query": "In what suburb of Adelaide is Woodcroft College located?",
+  "response": [
+    "doc_5313.txt",
+    "doc_5312.txt",
+    "doc_14760.txt",
+    "doc_5308.txt",
+    "doc_1781.txt"
+  ]
+}

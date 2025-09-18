@@ -1,0 +1,10 @@
+{
+  "query": "Which city was designated as the temporary capital for a period of ten years due to the Residence Act?",
+  "response": [
+    "doc_2706.txt",
+    "doc_2705.txt",
+    "doc_2715.txt",
+    "doc_8082.txt",
+    "doc_2709.txt"
+  ]
+}

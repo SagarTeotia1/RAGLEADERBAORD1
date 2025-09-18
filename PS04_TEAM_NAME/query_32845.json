@@ -1,0 +1,10 @@
+{
+  "query": "Which Stephen King novel served as the basis for the film “Thinner”?",
+  "response": [
+    "doc_19140.txt",
+    "doc_3728.txt",
+    "doc_3924.txt",
+    "doc_3713.txt",
+    "doc_3725.txt"
+  ]
+}

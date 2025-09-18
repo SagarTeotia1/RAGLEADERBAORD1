@@ -1,0 +1,10 @@
+{
+  "query": "What subsidiary of AB Volvo is located in Malaysia?",
+  "response": [
+    "doc_23489.txt",
+    "doc_23488.txt",
+    "doc_23482.txt",
+    "doc_23484.txt",
+    "doc_23475.txt"
+  ]
+}

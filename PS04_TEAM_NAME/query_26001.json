@@ -1,0 +1,10 @@
+{
+  "query": "In which episode of *The Practice* does William Shatner play a memorable “Romeo”?",
+  "response": [
+    "doc_15121.txt",
+    "doc_15118.txt",
+    "doc_15111.txt",
+    "doc_15113.txt",
+    "doc_15112.txt"
+  ]
+}

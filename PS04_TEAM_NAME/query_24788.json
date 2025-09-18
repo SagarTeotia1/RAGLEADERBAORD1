@@ -1,0 +1,10 @@
+{
+  "query": "Which televangelist commissioned the Crystal Cathedral, and where is it located?",
+  "response": [
+    "doc_4610.txt",
+    "doc_4616.txt",
+    "doc_4621.txt",
+    "doc_4612.txt",
+    "doc_4609.txt"
+  ]
+}

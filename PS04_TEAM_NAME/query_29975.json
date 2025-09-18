@@ -1,0 +1,10 @@
+{
+  "query": "Which individuals were involved in the 1988 debate where “Senator, you’re no Jack Kennedy” was said?",
+  "response": [
+    "doc_17410.txt",
+    "doc_17411.txt",
+    "doc_17412.txt",
+    "doc_17416.txt",
+    "doc_17417.txt"
+  ]
+}

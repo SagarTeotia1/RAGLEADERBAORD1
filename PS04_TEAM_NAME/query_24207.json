@@ -1,0 +1,10 @@
+{
+  "query": "What type of dam is the Garrison Dam?",
+  "response": [
+    "doc_14052.txt",
+    "doc_14046.txt",
+    "doc_14048.txt",
+    "doc_14047.txt",
+    "doc_14051.txt"
+  ]
+}

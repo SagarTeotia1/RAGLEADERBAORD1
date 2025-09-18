@@ -1,0 +1,10 @@
+{
+  "query": "What types of publications are mentioned as featuring the work of a Kenyan poet?",
+  "response": [
+    "doc_22573.txt",
+    "doc_11707.txt",
+    "doc_16756.txt",
+    "doc_22576.txt",
+    "doc_11701.txt"
+  ]
+}

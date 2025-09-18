@@ -1,0 +1,10 @@
+{
+  "query": "In 1900, how many American women worked outside the home?",
+  "response": [
+    "doc_5175.txt",
+    "doc_9122.txt",
+    "doc_19940.txt",
+    "doc_14812.txt",
+    "doc_14804.txt"
+  ]
+}

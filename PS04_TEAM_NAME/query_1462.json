@@ -1,0 +1,10 @@
+{
+  "query": "In which continent are Black Mambas primarily found?",
+  "response": [
+    "doc_830.txt",
+    "doc_835.txt",
+    "doc_831.txt",
+    "doc_832.txt",
+    "doc_833.txt"
+  ]
+}

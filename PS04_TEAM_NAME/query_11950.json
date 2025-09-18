@@ -1,0 +1,10 @@
+{
+  "query": "According to the Art Blog By Bob article, what qualities does David’s art possess?",
+  "response": [
+    "doc_10107.txt",
+    "doc_14745.txt",
+    "doc_10108.txt",
+    "doc_11782.txt",
+    "doc_7047.txt"
+  ]
+}

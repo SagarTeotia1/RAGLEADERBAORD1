@@ -1,0 +1,10 @@
+{
+  "query": "What is the Waterton-Glacier Peace Park Loop designated as?",
+  "response": [
+    "doc_18139.txt",
+    "doc_18137.txt",
+    "doc_18132.txt",
+    "doc_18142.txt",
+    "doc_18136.txt"
+  ]
+}

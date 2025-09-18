@@ -1,0 +1,10 @@
+{
+  "query": "Which positions within the European Parliament can request information regarding developments in European security and defence policy?",
+  "response": [
+    "doc_13316.txt",
+    "doc_13318.txt",
+    "doc_13313.txt",
+    "doc_13368.txt",
+    "doc_13315.txt"
+  ]
+}

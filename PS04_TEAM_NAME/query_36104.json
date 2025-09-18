@@ -1,0 +1,10 @@
+{
+  "query": "What was Sir Isaac Newton’s death date and where was he buried?",
+  "response": [
+    "doc_21072.txt",
+    "doc_21067.txt",
+    "doc_21071.txt",
+    "doc_21068.txt",
+    "doc_21066.txt"
+  ]
+}

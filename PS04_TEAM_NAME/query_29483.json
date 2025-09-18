@@ -1,0 +1,10 @@
+{
+  "query": "How many passengers could the 1946 Suburban seat?",
+  "response": [
+    "doc_17152.txt",
+    "doc_17161.txt",
+    "doc_17162.txt",
+    "doc_17151.txt",
+    "doc_17149.txt"
+  ]
+}

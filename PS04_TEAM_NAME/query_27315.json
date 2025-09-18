@@ -1,0 +1,10 @@
+{
+  "query": "According to the 2016 census, what was the population of Fort Wayne, Indiana?",
+  "response": [
+    "doc_19368.txt",
+    "doc_4521.txt",
+    "doc_21210.txt",
+    "doc_8074.txt",
+    "doc_7410.txt"
+  ]
+}

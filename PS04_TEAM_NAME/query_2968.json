@@ -1,0 +1,10 @@
+{
+  "query": "What is a stated goal of the Franklin Community Coop, as described in one of the linked documents?",
+  "response": [
+    "doc_10034.txt",
+    "doc_10040.txt",
+    "doc_10039.txt",
+    "doc_10043.txt",
+    "doc_10042.txt"
+  ]
+}

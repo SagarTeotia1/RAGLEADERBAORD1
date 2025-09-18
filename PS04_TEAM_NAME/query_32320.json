@@ -1,0 +1,10 @@
+{
+  "query": "What did Bill Cosby star in during the late 1960s?",
+  "response": [
+    "doc_18843.txt",
+    "doc_18836.txt",
+    "doc_18854.txt",
+    "doc_18845.txt",
+    "doc_18837.txt"
+  ]
+}

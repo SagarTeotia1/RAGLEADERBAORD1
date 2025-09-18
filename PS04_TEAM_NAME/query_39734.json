@@ -1,0 +1,10 @@
+{
+  "query": "What was the average speed of cars participating in the Silver State Classic Challenge?",
+  "response": [
+    "doc_23261.txt",
+    "doc_17160.txt",
+    "doc_17163.txt",
+    "doc_23260.txt",
+    "doc_9101.txt"
+  ]
+}

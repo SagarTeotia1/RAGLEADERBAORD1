@@ -1,0 +1,10 @@
+{
+  "query": "What is considered a priority regarding the EU patent file, as stated in the passage?",
+  "response": [
+    "doc_6555.txt",
+    "doc_23793.txt",
+    "doc_14213.txt",
+    "doc_23976.txt",
+    "doc_23710.txt"
+  ]
+}

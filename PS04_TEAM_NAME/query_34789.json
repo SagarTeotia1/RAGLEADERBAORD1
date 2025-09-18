@@ -1,0 +1,10 @@
+{
+  "query": "What kind of tours are described as “quintessential” in Venice?",
+  "response": [
+    "doc_20244.txt",
+    "doc_20240.txt",
+    "doc_20237.txt",
+    "doc_20251.txt",
+    "doc_20249.txt"
+  ]
+}

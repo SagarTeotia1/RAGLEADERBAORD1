@@ -1,0 +1,10 @@
+{
+  "query": "What was Wells Fargo & Co.’s stock price on March 3, 2016?",
+  "response": [
+    "doc_3671.txt",
+    "doc_3679.txt",
+    "doc_3672.txt",
+    "doc_3680.txt",
+    "doc_3681.txt"
+  ]
+}

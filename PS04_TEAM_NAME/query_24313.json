@@ -1,0 +1,10 @@
+{
+  "query": "What saying did Winston Churchill support, referencing a Roman saying?",
+  "response": [
+    "doc_14099.txt",
+    "doc_14098.txt",
+    "doc_14106.txt",
+    "doc_14100.txt",
+    "doc_14104.txt"
+  ]
+}

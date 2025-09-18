@@ -1,0 +1,10 @@
+{
+  "query": "For which production did Hamlisch receive a Pulitzer Prize for Drama?",
+  "response": [
+    "doc_9821.txt",
+    "doc_9827.txt",
+    "doc_9823.txt",
+    "doc_9822.txt",
+    "doc_9819.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the current trend regarding daily homicides in Venezuela?",
+  "response": [
+    "doc_550.txt",
+    "doc_21183.txt",
+    "doc_21190.txt",
+    "doc_21177.txt",
+    "doc_21184.txt"
+  ]
+}

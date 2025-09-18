@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary purpose of Article 6 of the Habitats Directive?",
+  "response": [
+    "doc_10135.txt",
+    "doc_19066.txt",
+    "doc_21498.txt",
+    "doc_8881.txt",
+    "doc_10425.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Besides “Laatste Zeven Maanden van Anne Frank,” which other novel did John Kennedy Toole write?",
+  "response": [
+    "doc_23404.txt",
+    "doc_23405.txt",
+    "doc_3728.txt",
+    "doc_3924.txt",
+    "doc_23406.txt"
+  ]
+}

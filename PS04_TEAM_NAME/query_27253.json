@@ -1,0 +1,10 @@
+{
+  "query": "What collections of letters and essays were published by Sinclair Lewis, with publication dates?",
+  "response": [
+    "doc_15829.txt",
+    "doc_15828.txt",
+    "doc_15830.txt",
+    "doc_15831.txt",
+    "doc_15832.txt"
+  ]
+}

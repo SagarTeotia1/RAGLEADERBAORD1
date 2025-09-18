@@ -1,0 +1,10 @@
+{
+  "query": "Who directed “The Perfect Storm”?",
+  "response": [
+    "doc_2412.txt",
+    "doc_12761.txt",
+    "doc_2411.txt",
+    "doc_12760.txt",
+    "doc_22121.txt"
+  ]
+}

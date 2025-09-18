@@ -1,0 +1,10 @@
+{
+  "query": "What was Albert Einstein doing when he asked Weber for a letter of recommendation?",
+  "response": [
+    "doc_11535.txt",
+    "doc_9478.txt",
+    "doc_2864.txt",
+    "doc_8205.txt",
+    "doc_12814.txt"
+  ]
+}

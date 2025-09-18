@@ -1,0 +1,10 @@
+{
+  "query": "For which film was Sam Shepard nominated for the Academy Award for Best Supporting Actor?",
+  "response": [
+    "doc_20158.txt",
+    "doc_4924.txt",
+    "doc_16653.txt",
+    "doc_1488.txt",
+    "doc_2548.txt"
+  ]
+}

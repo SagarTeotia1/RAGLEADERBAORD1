@@ -1,0 +1,10 @@
+{
+  "query": "On what series did Robert Shaw battle pirates?",
+  "response": [
+    "doc_5901.txt",
+    "doc_5909.txt",
+    "doc_20023.txt",
+    "doc_20011.txt",
+    "doc_20016.txt"
+  ]
+}

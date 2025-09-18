@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of the Court of Justice of the European Union’s judgment in September 2009?",
+  "response": [
+    "doc_14624.txt",
+    "doc_14226.txt",
+    "doc_9874.txt",
+    "doc_16441.txt",
+    "doc_24096.txt"
+  ]
+}

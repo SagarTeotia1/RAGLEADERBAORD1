@@ -1,0 +1,10 @@
+{
+  "query": "Who was awarded the Charlemagne Prize according to the diary entry?",
+  "response": [
+    "doc_12814.txt",
+    "doc_12822.txt",
+    "doc_9478.txt",
+    "doc_8207.txt",
+    "doc_16355.txt"
+  ]
+}

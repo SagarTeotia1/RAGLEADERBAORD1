@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the film featuring the \"Heart of the Ocean\" necklace released?",
+  "response": [
+    "doc_8479.txt",
+    "doc_8480.txt",
+    "doc_8486.txt",
+    "doc_8476.txt",
+    "doc_8477.txt"
+  ]
+}

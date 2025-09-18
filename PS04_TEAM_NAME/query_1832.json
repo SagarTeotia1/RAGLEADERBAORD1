@@ -1,0 +1,10 @@
+{
+  "query": "What was Gordon and Carma Hinton photographing in Beijing?",
+  "response": [
+    "doc_1046.txt",
+    "doc_1052.txt",
+    "doc_1053.txt",
+    "doc_1050.txt",
+    "doc_1045.txt"
+  ]
+}

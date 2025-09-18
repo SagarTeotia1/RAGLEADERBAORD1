@@ -1,0 +1,10 @@
+{
+  "query": "From what region did a woman move to Milano with her four sons?",
+  "response": [
+    "doc_23753.txt",
+    "doc_23747.txt",
+    "doc_22780.txt",
+    "doc_23762.txt",
+    "doc_21313.txt"
+  ]
+}

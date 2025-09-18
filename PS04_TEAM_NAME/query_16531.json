@@ -1,0 +1,10 @@
+{
+  "query": "What type of maps did Ginger favor, according to the text?",
+  "response": [
+    "doc_14991.txt",
+    "doc_9604.txt",
+    "doc_6064.txt",
+    "doc_14976.txt",
+    "doc_14992.txt"
+  ]
+}

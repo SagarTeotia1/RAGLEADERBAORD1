@@ -1,0 +1,10 @@
+{
+  "query": "Where was Grant’s headquarters located?",
+  "response": [
+    "doc_20716.txt",
+    "doc_20715.txt",
+    "doc_11832.txt",
+    "doc_11837.txt",
+    "doc_11822.txt"
+  ]
+}

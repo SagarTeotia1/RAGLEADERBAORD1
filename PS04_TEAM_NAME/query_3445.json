@@ -1,0 +1,10 @@
+{
+  "query": "How did Sen. John Heinz introduce Teresa Heinz to Sen. John Kerry?",
+  "response": [
+    "doc_2040.txt",
+    "doc_2041.txt",
+    "doc_2035.txt",
+    "doc_2037.txt",
+    "doc_2036.txt"
+  ]
+}

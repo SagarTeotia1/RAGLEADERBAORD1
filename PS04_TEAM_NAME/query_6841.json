@@ -1,0 +1,10 @@
+{
+  "query": "What Nebula Award did Stephen King receive a nomination for?",
+  "response": [
+    "doc_3728.txt",
+    "doc_3924.txt",
+    "doc_3925.txt",
+    "doc_3714.txt",
+    "doc_3928.txt"
+  ]
+}

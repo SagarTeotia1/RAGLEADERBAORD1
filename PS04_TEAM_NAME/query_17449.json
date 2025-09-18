@@ -1,0 +1,10 @@
+{
+  "query": "What is ekphrasis, according to the Wikipedia article on the topic?",
+  "response": [
+    "doc_12003.txt",
+    "doc_11998.txt",
+    "doc_23177.txt",
+    "doc_10095.txt",
+    "doc_12002.txt"
+  ]
+}

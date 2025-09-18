@@ -1,0 +1,10 @@
+{
+  "query": "What specific sandwich is featured in a recipe described as the “Bourbon Street Special”?",
+  "response": [
+    "doc_7085.txt",
+    "doc_14363.txt",
+    "doc_14349.txt",
+    "doc_10435.txt",
+    "doc_10438.txt"
+  ]
+}

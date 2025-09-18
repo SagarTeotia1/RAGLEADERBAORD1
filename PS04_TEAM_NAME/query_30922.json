@@ -1,0 +1,10 @@
+{
+  "query": "What is defined as “EEE” in the passage?",
+  "response": [
+    "doc_12393.txt",
+    "doc_12132.txt",
+    "doc_12385.txt",
+    "doc_12386.txt",
+    "doc_11409.txt"
+  ]
+}

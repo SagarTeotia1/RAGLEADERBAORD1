@@ -1,0 +1,10 @@
+{
+  "query": "What kind of radio was used to market the album “Appetite for Destruction”?",
+  "response": [
+    "doc_685.txt",
+    "doc_684.txt",
+    "doc_688.txt",
+    "doc_687.txt",
+    "doc_21423.txt"
+  ]
+}

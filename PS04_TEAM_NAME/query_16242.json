@@ -1,0 +1,10 @@
+{
+  "query": "Who is Anne's \"bosom friend\"?",
+  "response": [
+    "doc_15406.txt",
+    "doc_6559.txt",
+    "doc_748.txt",
+    "doc_756.txt",
+    "doc_12672.txt"
+  ]
+}

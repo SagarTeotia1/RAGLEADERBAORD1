@@ -1,0 +1,10 @@
+{
+  "query": "Which party did Millard Fillmore run on in 1856?",
+  "response": [
+    "doc_2776.txt",
+    "doc_2779.txt",
+    "doc_2777.txt",
+    "doc_2761.txt",
+    "doc_2764.txt"
+  ]
+}

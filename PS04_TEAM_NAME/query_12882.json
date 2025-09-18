@@ -1,0 +1,10 @@
+{
+  "query": "In 1998, what two films did Jennifer Lopez star in, and how were both of them received?",
+  "response": [
+    "doc_7513.txt",
+    "doc_12875.txt",
+    "doc_12871.txt",
+    "doc_12876.txt",
+    "doc_15013.txt"
+  ]
+}

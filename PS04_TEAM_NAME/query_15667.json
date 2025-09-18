@@ -1,0 +1,10 @@
+{
+  "query": "Who was the 1964 Olympic heavyweight champion mentioned in the text?",
+  "response": [
+    "doc_7237.txt",
+    "doc_7223.txt",
+    "doc_7234.txt",
+    "doc_7222.txt",
+    "doc_7235.txt"
+  ]
+}

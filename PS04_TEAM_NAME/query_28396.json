@@ -1,0 +1,10 @@
+{
+  "query": "What was banned and condemned by the Index decree of 1616, related to Galileo’s work?",
+  "response": [
+    "doc_16511.txt",
+    "doc_16523.txt",
+    "doc_16519.txt",
+    "doc_16522.txt",
+    "doc_16513.txt"
+  ]
+}

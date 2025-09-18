@@ -1,0 +1,10 @@
+{
+  "query": "In October 2016, what was the trend in rent prices for two-bedroom apartments in New York?",
+  "response": [
+    "doc_21430.txt",
+    "doc_14164.txt",
+    "doc_14168.txt",
+    "doc_13058.txt",
+    "doc_14167.txt"
+  ]
+}

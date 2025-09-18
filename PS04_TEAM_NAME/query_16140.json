@@ -1,0 +1,10 @@
+{
+  "query": "Which national park does the Arizona Edventures program operate within?",
+  "response": [
+    "doc_9331.txt",
+    "doc_9332.txt",
+    "doc_9338.txt",
+    "doc_9337.txt",
+    "doc_9326.txt"
+  ]
+}

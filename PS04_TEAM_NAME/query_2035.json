@@ -1,0 +1,10 @@
+{
+  "query": "In what city does Hunter Henry currently reside?",
+  "response": [
+    "doc_772.txt",
+    "doc_18344.txt",
+    "doc_4454.txt",
+    "doc_18628.txt",
+    "doc_16664.txt"
+  ]
+}

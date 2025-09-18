@@ -1,0 +1,10 @@
+{
+  "query": "What factors were considered when CNBC ranked the top states for business in 2016, according to the CNBC article?",
+  "response": [
+    "doc_8037.txt",
+    "doc_8036.txt",
+    "doc_4214.txt",
+    "doc_8044.txt",
+    "doc_4202.txt"
+  ]
+}

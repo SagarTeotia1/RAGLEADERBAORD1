@@ -1,0 +1,10 @@
+{
+  "query": "Which countries’ parliaments are specifically mentioned as potential partners for IGF cooperation?",
+  "response": [
+    "doc_18349.txt",
+    "doc_18351.txt",
+    "doc_18350.txt",
+    "doc_13306.txt",
+    "doc_13356.txt"
+  ]
+}

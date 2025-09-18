@@ -1,0 +1,10 @@
+{
+  "query": "Which actors star alongside Tom Hanks in the film described as the third installment of the “Robert Langdon” film series?",
+  "response": [
+    "doc_20160.txt",
+    "doc_22121.txt",
+    "doc_12759.txt",
+    "doc_2851.txt",
+    "doc_4871.txt"
+  ]
+}

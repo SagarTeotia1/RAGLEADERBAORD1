@@ -1,0 +1,10 @@
+{
+  "query": "What television series did Rebel Wilson appear in before moving to the United States?",
+  "response": [
+    "doc_17034.txt",
+    "doc_1622.txt",
+    "doc_1621.txt",
+    "doc_1625.txt",
+    "doc_7193.txt"
+  ]
+}

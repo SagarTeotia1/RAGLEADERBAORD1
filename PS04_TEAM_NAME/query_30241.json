@@ -1,0 +1,10 @@
+{
+  "query": "Which Directorate-General (DG) has been given responsibility for the preparatory work for REACH?",
+  "response": [
+    "doc_310.txt",
+    "doc_311.txt",
+    "doc_315.txt",
+    "doc_312.txt",
+    "doc_314.txt"
+  ]
+}

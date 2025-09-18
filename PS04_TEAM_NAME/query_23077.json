@@ -1,0 +1,10 @@
+{
+  "query": "What year was the Framework Agreement concluded, and where can you find the original text of that agreement?",
+  "response": [
+    "doc_13350.txt",
+    "doc_13351.txt",
+    "doc_17214.txt",
+    "doc_13356.txt",
+    "doc_2314.txt"
+  ]
+}

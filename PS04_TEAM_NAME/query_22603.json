@@ -1,0 +1,10 @@
+{
+  "query": "Which NFL team is associated with “Mean” Joe Greene?",
+  "response": [
+    "doc_12993.txt",
+    "doc_12995.txt",
+    "doc_12988.txt",
+    "doc_13003.txt",
+    "doc_12994.txt"
+  ]
+}

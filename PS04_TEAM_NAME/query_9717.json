@@ -1,0 +1,10 @@
+{
+  "query": "What were some of the environmental topics addressed by the European Parliament during the 2004-2009 term?",
+  "response": [
+    "doc_5650.txt",
+    "doc_5610.txt",
+    "doc_5647.txt",
+    "doc_5613.txt",
+    "doc_17588.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which resolution emphasized the involvement of local and regional authorities in implementing the EU 2020 Strategy?",
+  "response": [
+    "doc_22885.txt",
+    "doc_4081.txt",
+    "doc_4082.txt",
+    "doc_17395.txt",
+    "doc_17251.txt"
+  ]
+}

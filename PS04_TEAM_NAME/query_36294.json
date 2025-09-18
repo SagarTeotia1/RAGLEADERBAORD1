@@ -1,0 +1,10 @@
+{
+  "query": "For which film did Geoffrey Rush receive an Academy Award for Best Actor?",
+  "response": [
+    "doc_21158.txt",
+    "doc_21159.txt",
+    "doc_4918.txt",
+    "doc_215.txt",
+    "doc_4924.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was happening when Nick took Mary to safety?",
+  "response": [
+    "doc_20949.txt",
+    "doc_3723.txt",
+    "doc_3523.txt",
+    "doc_22466.txt",
+    "doc_22467.txt"
+  ]
+}

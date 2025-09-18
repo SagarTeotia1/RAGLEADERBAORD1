@@ -1,0 +1,10 @@
+{
+  "query": "Who was William Thackeray’s younger writer expelled from the Garrick Club?",
+  "response": [
+    "doc_1444.txt",
+    "doc_1445.txt",
+    "doc_1456.txt",
+    "doc_1449.txt",
+    "doc_1451.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the difference in appearance between Mina and Izuko as depicted in the film?",
+  "response": [
+    "doc_12054.txt",
+    "doc_12347.txt",
+    "doc_6445.txt",
+    "doc_12053.txt",
+    "doc_16935.txt"
+  ]
+}

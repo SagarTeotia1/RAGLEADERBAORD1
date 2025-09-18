@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what are some of the effects of Monarch programming on individuals?",
+  "response": [
+    "doc_6339.txt",
+    "doc_3110.txt",
+    "doc_1161.txt",
+    "doc_4590.txt",
+    "doc_9766.txt"
+  ]
+}

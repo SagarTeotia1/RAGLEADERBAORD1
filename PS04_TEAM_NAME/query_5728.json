@@ -1,0 +1,10 @@
+{
+  "query": "What year was gold discovered on the Clearwater River in Idaho?",
+  "response": [
+    "doc_3325.txt",
+    "doc_3328.txt",
+    "doc_3324.txt",
+    "doc_3327.txt",
+    "doc_3321.txt"
+  ]
+}

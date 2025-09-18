@@ -1,0 +1,10 @@
+{
+  "query": "Who commanded the Mississippi troops?",
+  "response": [
+    "doc_3849.txt",
+    "doc_3850.txt",
+    "doc_3859.txt",
+    "doc_7052.txt",
+    "doc_7051.txt"
+  ]
+}

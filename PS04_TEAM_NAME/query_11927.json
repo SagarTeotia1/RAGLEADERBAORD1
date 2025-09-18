@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the web-based tool being developed by Commission?",
+  "response": [
+    "doc_6942.txt",
+    "doc_13373.txt",
+    "doc_23845.txt",
+    "doc_19781.txt",
+    "doc_23239.txt"
+  ]
+}

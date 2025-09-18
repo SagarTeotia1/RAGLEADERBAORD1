@@ -1,0 +1,10 @@
+{
+  "query": "Can you list some specific EU policies that the Agency is involved in developing and implementing, as mentioned in Article 2, paragraph 2?",
+  "response": [
+    "doc_8141.txt",
+    "doc_23624.txt",
+    "doc_23653.txt",
+    "doc_23666.txt",
+    "doc_8140.txt"
+  ]
+}

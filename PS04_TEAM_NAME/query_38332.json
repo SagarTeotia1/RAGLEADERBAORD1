@@ -1,0 +1,10 @@
+{
+  "query": "What did Judge Bates tell Fontenot to do?",
+  "response": [
+    "doc_18469.txt",
+    "doc_18470.txt",
+    "doc_18465.txt",
+    "doc_12846.txt",
+    "doc_22485.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What were the results of the in vitro studies conducted in REFLEX laboratories?",
+  "response": [
+    "doc_16706.txt",
+    "doc_2261.txt",
+    "doc_1721.txt",
+    "doc_392.txt",
+    "doc_6593.txt"
+  ]
+}

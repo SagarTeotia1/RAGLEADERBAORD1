@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is the author’s reaction to discussions about Sunni Islam and Khalidi?",
+  "response": [
+    "doc_12139.txt",
+    "doc_15056.txt",
+    "doc_9581.txt",
+    "doc_15054.txt",
+    "doc_406.txt"
+  ]
+}

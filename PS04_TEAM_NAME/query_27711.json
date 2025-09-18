@@ -1,0 +1,10 @@
+{
+  "query": "What role did Baron Coleridge hold from 1880 to 1894?",
+  "response": [
+    "doc_1448.txt",
+    "doc_1015.txt",
+    "doc_2374.txt",
+    "doc_7520.txt",
+    "doc_9638.txt"
+  ]
+}

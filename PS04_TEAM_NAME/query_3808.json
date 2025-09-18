@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how much does airfare cost from Santiago, Chile to Easter Island?",
+  "response": [
+    "doc_2253.txt",
+    "doc_2248.txt",
+    "doc_8840.txt",
+    "doc_2238.txt",
+    "doc_8839.txt"
+  ]
+}

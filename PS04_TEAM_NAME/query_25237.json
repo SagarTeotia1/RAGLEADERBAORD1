@@ -1,0 +1,10 @@
+{
+  "query": "What was Arthur’s name when he grew up?",
+  "response": [
+    "doc_4643.txt",
+    "doc_4651.txt",
+    "doc_4642.txt",
+    "doc_19595.txt",
+    "doc_4649.txt"
+  ]
+}

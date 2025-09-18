@@ -1,0 +1,10 @@
+{
+  "query": "In 2009, what improvements were made to Faurot Field at Memorial Stadium?",
+  "response": [
+    "doc_11267.txt",
+    "doc_11264.txt",
+    "doc_11262.txt",
+    "doc_11263.txt",
+    "doc_11261.txt"
+  ]
+}

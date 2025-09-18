@@ -1,0 +1,10 @@
+{
+  "query": "How did the incident impact the Socialist Party of America?",
+  "response": [
+    "doc_23152.txt",
+    "doc_23153.txt",
+    "doc_23155.txt",
+    "doc_2105.txt",
+    "doc_2763.txt"
+  ]
+}

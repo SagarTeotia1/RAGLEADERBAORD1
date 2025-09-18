@@ -1,0 +1,10 @@
+{
+  "query": "What was Casey Martin’s golf stance before his leg injury?",
+  "response": [
+    "doc_19636.txt",
+    "doc_2802.txt",
+    "doc_2803.txt",
+    "doc_3296.txt",
+    "doc_4360.txt"
+  ]
+}

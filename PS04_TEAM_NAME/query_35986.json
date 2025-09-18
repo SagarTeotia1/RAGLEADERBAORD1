@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the estimated number of copies published of “The Little Red Book” between 1964 and 2009?",
+  "response": [
+    "doc_20988.txt",
+    "doc_20986.txt",
+    "doc_20983.txt",
+    "doc_20982.txt",
+    "doc_20998.txt"
+  ]
+}

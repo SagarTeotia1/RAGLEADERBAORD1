@@ -1,0 +1,10 @@
+{
+  "query": "Who must be consulted by the President before making an announcement regarding the Council’s position?",
+  "response": [
+    "doc_13213.txt",
+    "doc_23467.txt",
+    "doc_13387.txt",
+    "doc_13211.txt",
+    "doc_13189.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What musical influences did Janis Joplin draw from, according to the provided text?",
+  "response": [
+    "doc_8012.txt",
+    "doc_8011.txt",
+    "doc_8019.txt",
+    "doc_8013.txt",
+    "doc_8014.txt"
+  ]
+}

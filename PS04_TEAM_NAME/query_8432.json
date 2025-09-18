@@ -1,0 +1,10 @@
+{
+  "query": "How tall can plants get in Louisiana?",
+  "response": [
+    "doc_13975.txt",
+    "doc_19931.txt",
+    "doc_20969.txt",
+    "doc_13977.txt",
+    "doc_20978.txt"
+  ]
+}

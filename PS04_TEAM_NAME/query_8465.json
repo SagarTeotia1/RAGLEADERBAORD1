@@ -1,0 +1,10 @@
+{
+  "query": "When did the Oscar for *Citizen Kane* resurface?",
+  "response": [
+    "doc_4911.txt",
+    "doc_4912.txt",
+    "doc_4919.txt",
+    "doc_4924.txt",
+    "doc_4918.txt"
+  ]
+}

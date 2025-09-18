@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Aeolian Singers established?",
+  "response": [
+    "doc_7781.txt",
+    "doc_7782.txt",
+    "doc_21911.txt",
+    "doc_20427.txt",
+    "doc_7780.txt"
+  ]
+}

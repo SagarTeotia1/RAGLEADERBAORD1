@@ -1,0 +1,10 @@
+{
+  "query": "Which film features Broderick Crawford as a politician who won an Oscar?",
+  "response": [
+    "doc_16189.txt",
+    "doc_16186.txt",
+    "doc_16172.txt",
+    "doc_16171.txt",
+    "doc_16182.txt"
+  ]
+}

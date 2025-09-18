@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the publication date of Council Directive 76/769/EEC?",
+  "response": [
+    "doc_17900.txt",
+    "doc_13932.txt",
+    "doc_21823.txt",
+    "doc_10308.txt",
+    "doc_3020.txt"
+  ]
+}

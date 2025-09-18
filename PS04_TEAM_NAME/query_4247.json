@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Donald Trump inaugurated as the 45th President of the United States?",
+  "response": [
+    "doc_14165.txt",
+    "doc_2559.txt",
+    "doc_2561.txt",
+    "doc_21642.txt",
+    "doc_601.txt"
+  ]
+}

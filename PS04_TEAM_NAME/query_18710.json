@@ -1,0 +1,10 @@
+{
+  "query": "Who is Amphitrite?",
+  "response": [
+    "doc_10875.txt",
+    "doc_10874.txt",
+    "doc_10867.txt",
+    "doc_10866.txt",
+    "doc_10870.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the supposed date of creation according to the Byzantine calendar, as mentioned in the text?",
+  "response": [
+    "doc_18616.txt",
+    "doc_18614.txt",
+    "doc_18626.txt",
+    "doc_18613.txt",
+    "doc_18612.txt"
+  ]
+}

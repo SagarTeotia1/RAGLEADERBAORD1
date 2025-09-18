@@ -1,0 +1,10 @@
+{
+  "query": "What record does Eli Bishop hold, as mentioned in a link related to Guinness World Records?",
+  "response": [
+    "doc_12726.txt",
+    "doc_12728.txt",
+    "doc_12722.txt",
+    "doc_12725.txt",
+    "doc_12727.txt"
+  ]
+}

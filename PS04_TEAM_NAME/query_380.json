@@ -1,0 +1,10 @@
+{
+  "query": "What geographical feature is referenced as “Bloody Lane” at the Antietam battlefield?",
+  "response": [
+    "doc_196.txt",
+    "doc_193.txt",
+    "doc_191.txt",
+    "doc_194.txt",
+    "doc_195.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the articles, what is a common snack in Barcelona, Spain?",
+  "response": [
+    "doc_8766.txt",
+    "doc_8764.txt",
+    "doc_21929.txt",
+    "doc_23457.txt",
+    "doc_23992.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Hiram Sibley’s position?",
+  "response": [
+    "doc_16299.txt",
+    "doc_7519.txt",
+    "doc_22454.txt",
+    "doc_16300.txt",
+    "doc_7523.txt"
+  ]
+}

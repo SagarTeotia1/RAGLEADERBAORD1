@@ -1,0 +1,10 @@
+{
+  "query": "What song is associated with Frank Sinatra and the title \"Married with Children\"?",
+  "response": [
+    "doc_735.txt",
+    "doc_19721.txt",
+    "doc_734.txt",
+    "doc_743.txt",
+    "doc_728.txt"
+  ]
+}

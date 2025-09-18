@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Jake Ballard?",
+  "response": [
+    "doc_21107.txt",
+    "doc_21094.txt",
+    "doc_21095.txt",
+    "doc_21106.txt",
+    "doc_21100.txt"
+  ]
+}

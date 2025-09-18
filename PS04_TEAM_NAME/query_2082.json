@@ -1,0 +1,10 @@
+{
+  "query": "From which region was the man Kish sent to anoint as king?",
+  "response": [
+    "doc_1241.txt",
+    "doc_1239.txt",
+    "doc_1240.txt",
+    "doc_1249.txt",
+    "doc_1252.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the University mentioned in the passage established?",
+  "response": [
+    "doc_19359.txt",
+    "doc_8868.txt",
+    "doc_19366.txt",
+    "doc_5316.txt",
+    "doc_19362.txt"
+  ]
+}

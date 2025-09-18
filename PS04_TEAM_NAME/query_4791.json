@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Millard Fillmore run as the Know-Nothing candidate for president?",
+  "response": [
+    "doc_2766.txt",
+    "doc_2779.txt",
+    "doc_2776.txt",
+    "doc_2764.txt",
+    "doc_2761.txt"
+  ]
+}

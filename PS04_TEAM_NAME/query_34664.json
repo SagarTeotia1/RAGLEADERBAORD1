@@ -1,0 +1,10 @@
+{
+  "query": "What season and episode did Mr. Show’s sketch “Rap the Musical” air?",
+  "response": [
+    "doc_20181.txt",
+    "doc_19013.txt",
+    "doc_19601.txt",
+    "doc_5212.txt",
+    "doc_17776.txt"
+  ]
+}

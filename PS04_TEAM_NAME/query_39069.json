@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “Señora Carrar’s Rifles” first produced on stage?",
+  "response": [
+    "doc_9184.txt",
+    "doc_327.txt",
+    "doc_10469.txt",
+    "doc_22624.txt",
+    "doc_22622.txt"
+  ]
+}

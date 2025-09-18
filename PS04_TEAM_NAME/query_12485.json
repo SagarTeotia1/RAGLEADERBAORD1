@@ -1,0 +1,10 @@
+{
+  "query": "What is the Pearl River system’s approximate length?",
+  "response": [
+    "doc_7263.txt",
+    "doc_3147.txt",
+    "doc_19083.txt",
+    "doc_3145.txt",
+    "doc_3148.txt"
+  ]
+}

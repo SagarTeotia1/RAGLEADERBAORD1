@@ -1,0 +1,10 @@
+{
+  "query": "What steps has the European Commission already taken regarding drinking water?",
+  "response": [
+    "doc_12955.txt",
+    "doc_12619.txt",
+    "doc_2087.txt",
+    "doc_23813.txt",
+    "doc_9176.txt"
+  ]
+}

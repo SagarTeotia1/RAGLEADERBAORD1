@@ -1,0 +1,10 @@
+{
+  "query": "What type of art is focused on at The Cloisters?",
+  "response": [
+    "doc_20382.txt",
+    "doc_20379.txt",
+    "doc_20384.txt",
+    "doc_14737.txt",
+    "doc_14734.txt"
+  ]
+}

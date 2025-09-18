@@ -1,0 +1,10 @@
+{
+  "query": "What was the Titanic considered before it sank, according to some accounts?",
+  "response": [
+    "doc_21097.txt",
+    "doc_21098.txt",
+    "doc_21110.txt",
+    "doc_21106.txt",
+    "doc_21099.txt"
+  ]
+}

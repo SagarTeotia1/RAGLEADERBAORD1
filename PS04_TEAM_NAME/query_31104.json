@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate distance from Montana State Highway 89 to the town of Babb, Montana?",
+  "response": [
+    "doc_18131.txt",
+    "doc_18136.txt",
+    "doc_18130.txt",
+    "doc_18135.txt",
+    "doc_18133.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where is the International Monetary Fund (IMF) headquartered?",
+  "response": [
+    "doc_21726.txt",
+    "doc_21728.txt",
+    "doc_4762.txt",
+    "doc_21727.txt",
+    "doc_16292.txt"
+  ]
+}

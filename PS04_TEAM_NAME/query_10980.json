@@ -1,0 +1,10 @@
+{
+  "query": "How does the European Commission support health in developing countries?",
+  "response": [
+    "doc_17841.txt",
+    "doc_12955.txt",
+    "doc_6366.txt",
+    "doc_10364.txt",
+    "doc_14093.txt"
+  ]
+}

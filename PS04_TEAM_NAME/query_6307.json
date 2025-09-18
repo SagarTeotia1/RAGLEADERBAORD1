@@ -1,0 +1,10 @@
+{
+  "query": "Has any genetically modified organism’s authorization been withdrawn in the European Union?",
+  "response": [
+    "doc_3662.txt",
+    "doc_3931.txt",
+    "doc_8188.txt",
+    "doc_12804.txt",
+    "doc_5949.txt"
+  ]
+}

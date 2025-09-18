@@ -1,0 +1,10 @@
+{
+  "query": "What role did David Mincberg play within the Memphis Grizzlies organization?",
+  "response": [
+    "doc_1974.txt",
+    "doc_10509.txt",
+    "doc_8054.txt",
+    "doc_10516.txt",
+    "doc_8061.txt"
+  ]
+}

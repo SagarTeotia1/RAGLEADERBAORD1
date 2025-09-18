@@ -1,0 +1,10 @@
+{
+  "query": "Sinatra made his 1st record in July 1939 as a vocalist for this trumpeter’s band.",
+  "response": [
+    "doc_9468.txt",
+    "doc_9455.txt",
+    "doc_9471.txt",
+    "doc_9467.txt",
+    "doc_9469.txt"
+  ]
+}

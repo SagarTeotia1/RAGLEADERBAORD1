@@ -1,0 +1,10 @@
+{
+  "query": "What television series did Lewis Black host?",
+  "response": [
+    "doc_16167.txt",
+    "doc_16168.txt",
+    "doc_5216.txt",
+    "doc_3742.txt",
+    "doc_5205.txt"
+  ]
+}

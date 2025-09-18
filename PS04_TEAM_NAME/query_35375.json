@@ -1,0 +1,10 @@
+{
+  "query": "According to the Joe Talks About Stuff blog post, what does Jiminy do while held hostage in Stromboli’s wagon?",
+  "response": [
+    "doc_20612.txt",
+    "doc_20624.txt",
+    "doc_20614.txt",
+    "doc_20625.txt",
+    "doc_20610.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What did Michael Dummett once say?",
+  "response": [
+    "doc_21420.txt",
+    "doc_9436.txt",
+    "doc_4142.txt",
+    "doc_14703.txt",
+    "doc_2860.txt"
+  ]
+}

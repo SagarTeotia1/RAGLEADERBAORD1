@@ -1,0 +1,10 @@
+{
+  "query": "What specifically did Ham do that led to Noah’s anger?",
+  "response": [
+    "doc_15670.txt",
+    "doc_15673.txt",
+    "doc_15680.txt",
+    "doc_15669.txt",
+    "doc_15677.txt"
+  ]
+}

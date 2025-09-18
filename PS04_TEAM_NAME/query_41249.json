@@ -1,0 +1,10 @@
+{
+  "query": "What was Andy Kapp’s finishing position at the 1998 Olympics?",
+  "response": [
+    "doc_24160.txt",
+    "doc_15513.txt",
+    "doc_13765.txt",
+    "doc_24159.txt",
+    "doc_13763.txt"
+  ]
+}

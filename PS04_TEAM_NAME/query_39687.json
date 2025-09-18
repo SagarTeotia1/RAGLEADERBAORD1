@@ -1,0 +1,10 @@
+{
+  "query": "What is one challenge highlighted in the passage regarding the European Commission’s publication of infringement proceedings related to petitions?",
+  "response": [
+    "doc_16883.txt",
+    "doc_16888.txt",
+    "doc_16884.txt",
+    "doc_23229.txt",
+    "doc_23224.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which actor was a fan of western films prior to the production of *The Hateful Eight*?",
+  "response": [
+    "doc_18946.txt",
+    "doc_20160.txt",
+    "doc_19693.txt",
+    "doc_19694.txt",
+    "doc_23289.txt"
+  ]
+}

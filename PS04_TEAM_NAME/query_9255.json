@@ -1,0 +1,10 @@
+{
+  "query": "What activities were featured in the Grace Church bulletin from February 6, 2011?",
+  "response": [
+    "doc_5070.txt",
+    "doc_5062.txt",
+    "doc_12180.txt",
+    "doc_12182.txt",
+    "doc_12181.txt"
+  ]
+}

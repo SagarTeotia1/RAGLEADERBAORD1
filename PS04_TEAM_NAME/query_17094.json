@@ -1,0 +1,10 @@
+{
+  "query": "What specific travel inspired “Saludos Amigos”?",
+  "response": [
+    "doc_16526.txt",
+    "doc_9243.txt",
+    "doc_9230.txt",
+    "doc_9233.txt",
+    "doc_9246.txt"
+  ]
+}

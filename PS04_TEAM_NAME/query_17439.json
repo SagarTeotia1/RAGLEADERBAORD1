@@ -1,0 +1,10 @@
+{
+  "query": "Who designed the Home Insurance Building?",
+  "response": [
+    "doc_10088.txt",
+    "doc_10087.txt",
+    "doc_10085.txt",
+    "doc_10086.txt",
+    "doc_10089.txt"
+  ]
+}

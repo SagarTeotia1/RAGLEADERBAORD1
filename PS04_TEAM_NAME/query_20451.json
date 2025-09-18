@@ -1,0 +1,10 @@
+{
+  "query": "What specific documents were considered by the European Parliament in relation to this proposal?",
+  "response": [
+    "doc_21624.txt",
+    "doc_9874.txt",
+    "doc_14226.txt",
+    "doc_19662.txt",
+    "doc_14624.txt"
+  ]
+}

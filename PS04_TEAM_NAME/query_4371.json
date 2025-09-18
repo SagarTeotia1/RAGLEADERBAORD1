@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the architect who built Saint Basil’s Cathedral?",
+  "response": [
+    "doc_2533.txt",
+    "doc_2535.txt",
+    "doc_2537.txt",
+    "doc_2539.txt",
+    "doc_2531.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which country built most of Tunisia’s lighthouses during its colonial period?",
+  "response": [
+    "doc_14192.txt",
+    "doc_14202.txt",
+    "doc_8788.txt",
+    "doc_14203.txt",
+    "doc_8789.txt"
+  ]
+}

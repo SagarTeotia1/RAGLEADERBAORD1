@@ -1,0 +1,10 @@
+{
+  "query": "When was the European Parliament's climate change package adopted?",
+  "response": [
+    "doc_5613.txt",
+    "doc_22336.txt",
+    "doc_22337.txt",
+    "doc_5615.txt",
+    "doc_5620.txt"
+  ]
+}

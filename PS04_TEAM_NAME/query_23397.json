@@ -1,0 +1,10 @@
+{
+  "query": "What is Prince known for, according to the Pinterest link about him?",
+  "response": [
+    "doc_13549.txt",
+    "doc_13541.txt",
+    "doc_13542.txt",
+    "doc_20179.txt",
+    "doc_7610.txt"
+  ]
+}

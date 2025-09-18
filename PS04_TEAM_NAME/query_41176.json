@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of the European Parliament legislative resolution outlined in the passage?",
+  "response": [
+    "doc_19662.txt",
+    "doc_5650.txt",
+    "doc_9874.txt",
+    "doc_3090.txt",
+    "doc_22546.txt"
+  ]
+}

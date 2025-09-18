@@ -1,0 +1,10 @@
+{
+  "query": "From what group did Claus evolve?",
+  "response": [
+    "doc_11455.txt",
+    "doc_11446.txt",
+    "doc_3454.txt",
+    "doc_11450.txt",
+    "doc_11458.txt"
+  ]
+}

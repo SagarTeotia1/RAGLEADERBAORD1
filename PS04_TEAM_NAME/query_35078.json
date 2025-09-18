@@ -1,0 +1,10 @@
+{
+  "query": "What Greek island is Sappho best known as being the birthplace of?",
+  "response": [
+    "doc_20478.txt",
+    "doc_20471.txt",
+    "doc_20472.txt",
+    "doc_20483.txt",
+    "doc_20469.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Steve Binder’s role in creating the Elvis 68 Comeback Special?",
+  "response": [
+    "doc_19610.txt",
+    "doc_734.txt",
+    "doc_13630.txt",
+    "doc_13629.txt",
+    "doc_2795.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Does the passage contain any names that begin with the letter \"J\"?",
+  "response": [
+    "doc_6559.txt",
+    "doc_22459.txt",
+    "doc_6562.txt",
+    "doc_4797.txt",
+    "doc_5696.txt"
+  ]
+}

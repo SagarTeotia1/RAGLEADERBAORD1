@@ -1,0 +1,10 @@
+{
+  "query": "What type of store is Costa opening, and what does it offer?",
+  "response": [
+    "doc_10231.txt",
+    "doc_11892.txt",
+    "doc_16378.txt",
+    "doc_10220.txt",
+    "doc_10232.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which New York State Senator represented New York’s 1st State Senate district from 1976 until recently?",
+  "response": [
+    "doc_2176.txt",
+    "doc_2175.txt",
+    "doc_2177.txt",
+    "doc_22431.txt",
+    "doc_8081.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What musical artists are mentioned in the provided links (e.g., Frank Sinatra, Robert Farnon)?",
+  "response": [
+    "doc_9454.txt",
+    "doc_9460.txt",
+    "doc_9466.txt",
+    "doc_9469.txt",
+    "doc_9456.txt"
+  ]
+}

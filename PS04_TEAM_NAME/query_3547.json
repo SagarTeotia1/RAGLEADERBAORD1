@@ -1,0 +1,10 @@
+{
+  "query": "Where did Joseph McCarthy serve as a senator?",
+  "response": [
+    "doc_2097.txt",
+    "doc_2088.txt",
+    "doc_2093.txt",
+    "doc_2089.txt",
+    "doc_2095.txt"
+  ]
+}

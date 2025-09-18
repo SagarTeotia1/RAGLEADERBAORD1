@@ -1,0 +1,10 @@
+{
+  "query": "What was the initial publication date of Stephen King’s novella, *Riding the Bullet*?",
+  "response": [
+    "doc_3924.txt",
+    "doc_3925.txt",
+    "doc_3923.txt",
+    "doc_3928.txt",
+    "doc_3929.txt"
+  ]
+}

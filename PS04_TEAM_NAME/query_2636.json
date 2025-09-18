@@ -1,0 +1,10 @@
+{
+  "query": "Which baseball players were elected to the Baseball Hall of Fame in 1995?",
+  "response": [
+    "doc_359.txt",
+    "doc_360.txt",
+    "doc_361.txt",
+    "doc_362.txt",
+    "doc_364.txt"
+  ]
+}

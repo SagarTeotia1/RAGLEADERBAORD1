@@ -1,0 +1,10 @@
+{
+  "query": "In what city and state did Dean Martin pass away?",
+  "response": [
+    "doc_10359.txt",
+    "doc_9460.txt",
+    "doc_9463.txt",
+    "doc_743.txt",
+    "doc_17794.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “Nostalgia for the Light” released, and who directed it?",
+  "response": [
+    "doc_244.txt",
+    "doc_247.txt",
+    "doc_17702.txt",
+    "doc_17709.txt",
+    "doc_245.txt"
+  ]
+}

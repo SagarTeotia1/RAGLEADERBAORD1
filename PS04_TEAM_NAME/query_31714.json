@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what role did women play in the early church, specifically at the crucifixion and resurrection of Jesus?",
+  "response": [
+    "doc_18494.txt",
+    "doc_22862.txt",
+    "doc_9318.txt",
+    "doc_11047.txt",
+    "doc_9322.txt"
+  ]
+}

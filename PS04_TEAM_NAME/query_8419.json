@@ -1,0 +1,10 @@
+{
+  "query": "What type of film is described as a \"Blaxploitation take on the 1975 Warren Beatty vehicle Shampoo\"?",
+  "response": [
+    "doc_4874.txt",
+    "doc_4873.txt",
+    "doc_4875.txt",
+    "doc_11735.txt",
+    "doc_7551.txt"
+  ]
+}

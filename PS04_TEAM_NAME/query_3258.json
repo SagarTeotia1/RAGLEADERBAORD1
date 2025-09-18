@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate date when steel grade iron production began in Franklin?",
+  "response": [
+    "doc_7406.txt",
+    "doc_7410.txt",
+    "doc_7398.txt",
+    "doc_7397.txt",
+    "doc_7399.txt"
+  ]
+}

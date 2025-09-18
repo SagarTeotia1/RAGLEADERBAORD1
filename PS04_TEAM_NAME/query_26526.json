@@ -1,0 +1,10 @@
+{
+  "query": "Besides “YMCA,” what other Village People songs were mentioned in the provided text?",
+  "response": [
+    "doc_15422.txt",
+    "doc_15421.txt",
+    "doc_15425.txt",
+    "doc_15423.txt",
+    "doc_15420.txt"
+  ]
+}

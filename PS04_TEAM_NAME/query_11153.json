@@ -1,0 +1,10 @@
+{
+  "query": "How did the film *Hair* influence the musical *Grease*?",
+  "response": [
+    "doc_8894.txt",
+    "doc_8895.txt",
+    "doc_19945.txt",
+    "doc_6472.txt",
+    "doc_19943.txt"
+  ]
+}

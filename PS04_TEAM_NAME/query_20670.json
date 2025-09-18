@@ -1,0 +1,10 @@
+{
+  "query": "What is Indiana’s state minimum wage currently set at?",
+  "response": [
+    "doc_11924.txt",
+    "doc_11923.txt",
+    "doc_11926.txt",
+    "doc_11920.txt",
+    "doc_11921.txt"
+  ]
+}

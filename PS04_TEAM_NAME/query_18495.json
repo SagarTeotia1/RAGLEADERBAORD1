@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the war hero played by Corey Hawkins in the film?",
+  "response": [
+    "doc_13431.txt",
+    "doc_10726.txt",
+    "doc_1578.txt",
+    "doc_1575.txt",
+    "doc_1577.txt"
+  ]
+}

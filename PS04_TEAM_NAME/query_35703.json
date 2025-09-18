@@ -1,0 +1,10 @@
+{
+  "query": "What specific products are subject to detailed rules for implementing tariff quotas, as outlined in Amendment 198?",
+  "response": [
+    "doc_20806.txt",
+    "doc_20819.txt",
+    "doc_20774.txt",
+    "doc_20807.txt",
+    "doc_20804.txt"
+  ]
+}

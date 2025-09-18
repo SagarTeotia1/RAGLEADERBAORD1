@@ -1,0 +1,10 @@
+{
+  "query": "What Chicago-based theater institution did Gregg Edelman attend prior to his performance in *Sweeney Todd*?",
+  "response": [
+    "doc_17926.txt",
+    "doc_7991.txt",
+    "doc_22627.txt",
+    "doc_249.txt",
+    "doc_9828.txt"
+  ]
+}

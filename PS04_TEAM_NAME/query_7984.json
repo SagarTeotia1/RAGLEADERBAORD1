@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of Wallace’s project, as described in “The Unfinished”?",
+  "response": [
+    "doc_20267.txt",
+    "doc_20271.txt",
+    "doc_16144.txt",
+    "doc_5590.txt",
+    "doc_14085.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did a person associated with the Marine Corps die in India?",
+  "response": [
+    "doc_13507.txt",
+    "doc_13491.txt",
+    "doc_13430.txt",
+    "doc_13506.txt",
+    "doc_13501.txt"
+  ]
+}

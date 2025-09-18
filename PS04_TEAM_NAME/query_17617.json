@@ -1,0 +1,10 @@
+{
+  "query": "What Civil War anthem was written by Stephen Foster in 1854?",
+  "response": [
+    "doc_10200.txt",
+    "doc_206.txt",
+    "doc_200.txt",
+    "doc_205.txt",
+    "doc_4970.txt"
+  ]
+}

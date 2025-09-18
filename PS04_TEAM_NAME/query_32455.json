@@ -1,0 +1,10 @@
+{
+  "query": "Besides “The Singing Cowboy,” what other film did Oliver Hardy appear in (specifically mentioning the year)?",
+  "response": [
+    "doc_18935.txt",
+    "doc_18934.txt",
+    "doc_18943.txt",
+    "doc_18939.txt",
+    "doc_18949.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What year was the draft general budget of the European Union discussed in committee?",
+  "response": [
+    "doc_12033.txt",
+    "doc_17257.txt",
+    "doc_4576.txt",
+    "doc_10900.txt",
+    "doc_17617.txt"
+  ]
+}

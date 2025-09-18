@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate size of the American buffalo compared to other animals?",
+  "response": [
+    "doc_23385.txt",
+    "doc_23386.txt",
+    "doc_23382.txt",
+    "doc_23392.txt",
+    "doc_23393.txt"
+  ]
+}

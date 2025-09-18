@@ -1,0 +1,10 @@
+{
+  "query": "What changes did the committee’s amendments make to the original Commission proposal regarding exposure limits?",
+  "response": [
+    "doc_20809.txt",
+    "doc_20830.txt",
+    "doc_20849.txt",
+    "doc_20841.txt",
+    "doc_20832.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How much non-target marine species are discarded globally each year due to unselective fishing practices, according to the FAO?",
+  "response": [
+    "doc_6765.txt",
+    "doc_16982.txt",
+    "doc_20093.txt",
+    "doc_20095.txt",
+    "doc_16981.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how many trials resulted in Cesare Battisti being declared guilty and sentenced to life imprisonment?",
+  "response": [
+    "doc_7731.txt",
+    "doc_627.txt",
+    "doc_7723.txt",
+    "doc_7724.txt",
+    "doc_7726.txt"
+  ]
+}

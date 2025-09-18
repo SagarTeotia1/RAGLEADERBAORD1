@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the whale that swallows Geppetto, Figaro, and Cleo?",
+  "response": [
+    "doc_20619.txt",
+    "doc_20625.txt",
+    "doc_20618.txt",
+    "doc_20622.txt",
+    "doc_20614.txt"
+  ]
+}

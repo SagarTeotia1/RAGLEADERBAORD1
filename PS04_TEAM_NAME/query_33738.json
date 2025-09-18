@@ -1,0 +1,10 @@
+{
+  "query": "What is Turkey’s obligation regarding aligning its national legislation with the EU acquis?",
+  "response": [
+    "doc_20222.txt",
+    "doc_2314.txt",
+    "doc_14543.txt",
+    "doc_1831.txt",
+    "doc_16163.txt"
+  ]
+}

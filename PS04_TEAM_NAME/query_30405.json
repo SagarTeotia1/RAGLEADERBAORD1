@@ -1,0 +1,10 @@
+{
+  "query": "How much money did the city's Urban Redevelopment Authority agree to pay for the new Civic Arena?",
+  "response": [
+    "doc_17687.txt",
+    "doc_17692.txt",
+    "doc_17684.txt",
+    "doc_17683.txt",
+    "doc_17694.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is Plue’s unique ability?",
+  "response": [
+    "doc_11506.txt",
+    "doc_11507.txt",
+    "doc_11501.txt",
+    "doc_11508.txt",
+    "doc_11510.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Dennis’s lifestyle described as?",
+  "response": [
+    "doc_9013.txt",
+    "doc_1466.txt",
+    "doc_9235.txt",
+    "doc_9012.txt",
+    "doc_9243.txt"
+  ]
+}

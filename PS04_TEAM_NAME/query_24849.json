@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of all energy used in the EU is currently consumed by Europe’s buildings?",
+  "response": [
+    "doc_14447.txt",
+    "doc_23444.txt",
+    "doc_14448.txt",
+    "doc_22065.txt",
+    "doc_175.txt"
+  ]
+}

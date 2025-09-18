@@ -1,0 +1,10 @@
+{
+  "query": "Besides oranges and lemons, what other sources of Vitamin C are mentioned in the text?",
+  "response": [
+    "doc_9512.txt",
+    "doc_9513.txt",
+    "doc_9511.txt",
+    "doc_9502.txt",
+    "doc_9510.txt"
+  ]
+}

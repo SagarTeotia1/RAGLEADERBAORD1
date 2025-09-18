@@ -1,0 +1,10 @@
+{
+  "query": "What musical influences did Panther Burns draw upon?",
+  "response": [
+    "doc_15245.txt",
+    "doc_9458.txt",
+    "doc_2792.txt",
+    "doc_23303.txt",
+    "doc_20901.txt"
+  ]
+}

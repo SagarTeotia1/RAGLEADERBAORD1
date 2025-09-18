@@ -1,0 +1,10 @@
+{
+  "query": "What is mentioned as a “1 1/2 hour Bill Murray classic” (though arguably not in his top)?",
+  "response": [
+    "doc_10018.txt",
+    "doc_10029.txt",
+    "doc_10015.txt",
+    "doc_10016.txt",
+    "doc_10013.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What time was the briefing on the “Situation in the Arab world and North Africa, Syria and Yemen” scheduled?",
+  "response": [
+    "doc_19293.txt",
+    "doc_9921.txt",
+    "doc_1146.txt",
+    "doc_4763.txt",
+    "doc_8030.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what film did Walter Matthau play an irascible father to Meg Ryan?",
+  "response": [
+    "doc_18097.txt",
+    "doc_18099.txt",
+    "doc_18100.txt",
+    "doc_18103.txt",
+    "doc_18104.txt"
+  ]
+}

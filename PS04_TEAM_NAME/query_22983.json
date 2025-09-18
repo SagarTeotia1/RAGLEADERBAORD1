@@ -1,0 +1,10 @@
+{
+  "query": "How many component members of Parliament are required to be present before a vote can be held regarding the Ombudsman’s dismissal?",
+  "response": [
+    "doc_13291.txt",
+    "doc_13262.txt",
+    "doc_13273.txt",
+    "doc_4009.txt",
+    "doc_13176.txt"
+  ]
+}

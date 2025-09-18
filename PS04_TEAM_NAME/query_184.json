@@ -1,0 +1,10 @@
+{
+  "query": "For which film did Michael Wilkinson receive an Academy Award nomination?",
+  "response": [
+    "doc_14339.txt",
+    "doc_4918.txt",
+    "doc_4924.txt",
+    "doc_1488.txt",
+    "doc_4919.txt"
+  ]
+}

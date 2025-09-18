@@ -1,0 +1,10 @@
+{
+  "query": "What song is listed as being performed by Little Richard?",
+  "response": [
+    "doc_3260.txt",
+    "doc_13101.txt",
+    "doc_13100.txt",
+    "doc_13091.txt",
+    "doc_3263.txt"
+  ]
+}

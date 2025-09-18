@@ -1,0 +1,10 @@
+{
+  "query": "What is the year in which Roger Daltrey appeared in the Freddie Mercury Tribute Concert?",
+  "response": [
+    "doc_19017.txt",
+    "doc_19019.txt",
+    "doc_12024.txt",
+    "doc_19016.txt",
+    "doc_12012.txt"
+  ]
+}

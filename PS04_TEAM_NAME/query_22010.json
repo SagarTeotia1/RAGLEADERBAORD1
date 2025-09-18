@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was Byron’s reaction to seeing a ballroom scene?",
+  "response": [
+    "doc_12705.txt",
+    "doc_12704.txt",
+    "doc_12708.txt",
+    "doc_5862.txt",
+    "doc_2151.txt"
+  ]
+}

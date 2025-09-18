@@ -1,0 +1,10 @@
+{
+  "query": "What is Frontex’s approximate annual budget for 2007?",
+  "response": [
+    "doc_19505.txt",
+    "doc_502.txt",
+    "doc_4653.txt",
+    "doc_9568.txt",
+    "doc_13662.txt"
+  ]
+}

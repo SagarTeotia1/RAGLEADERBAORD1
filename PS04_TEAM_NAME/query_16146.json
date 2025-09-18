@@ -1,0 +1,10 @@
+{
+  "query": "What city is described as the center of travel in northern Arizona?",
+  "response": [
+    "doc_9335.txt",
+    "doc_9331.txt",
+    "doc_9330.txt",
+    "doc_9328.txt",
+    "doc_9338.txt"
+  ]
+}

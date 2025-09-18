@@ -1,0 +1,10 @@
+{
+  "query": "What is the stated reason for al Qaeda’s increased strength according to the Reuters article?",
+  "response": [
+    "doc_7833.txt",
+    "doc_3085.txt",
+    "doc_22694.txt",
+    "doc_9581.txt",
+    "doc_20685.txt"
+  ]
+}

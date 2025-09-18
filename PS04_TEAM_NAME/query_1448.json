@@ -1,0 +1,10 @@
+{
+  "query": "What words are listed as starting with the letter “S”?",
+  "response": [
+    "doc_22041.txt",
+    "doc_14314.txt",
+    "doc_12386.txt",
+    "doc_12394.txt",
+    "doc_12385.txt"
+  ]
+}

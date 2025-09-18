@@ -1,0 +1,10 @@
+{
+  "query": "What hotels are mentioned in connection with the Super Bowl (specifically, Super Bowl 50)?",
+  "response": [
+    "doc_17810.txt",
+    "doc_17806.txt",
+    "doc_17811.txt",
+    "doc_574.txt",
+    "doc_6204.txt"
+  ]
+}

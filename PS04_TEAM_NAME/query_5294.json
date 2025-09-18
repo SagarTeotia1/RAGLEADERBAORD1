@@ -1,0 +1,10 @@
+{
+  "query": "According to the regulations cited, what is the legal deadline for completing the EU list of flavouring substances?",
+  "response": [
+    "doc_3079.txt",
+    "doc_9059.txt",
+    "doc_6416.txt",
+    "doc_12498.txt",
+    "doc_17900.txt"
+  ]
+}

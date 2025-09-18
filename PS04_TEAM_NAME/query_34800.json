@@ -1,0 +1,10 @@
+{
+  "query": "What year did Martin Luther King, Jr. die?",
+  "response": [
+    "doc_20256.txt",
+    "doc_5919.txt",
+    "doc_19268.txt",
+    "doc_9759.txt",
+    "doc_16337.txt"
+  ]
+}

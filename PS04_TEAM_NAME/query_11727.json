@@ -1,0 +1,10 @@
+{
+  "query": "When was the album \"Brewster's Rooster\" released?",
+  "response": [
+    "doc_15739.txt",
+    "doc_15742.txt",
+    "doc_8025.txt",
+    "doc_9697.txt",
+    "doc_3477.txt"
+  ]
+}

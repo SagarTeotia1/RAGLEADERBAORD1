@@ -1,0 +1,10 @@
+{
+  "query": "Which report was presented by Reimer Böge regarding the multiannual financial framework?",
+  "response": [
+    "doc_13394.txt",
+    "doc_10900.txt",
+    "doc_23975.txt",
+    "doc_13220.txt",
+    "doc_22157.txt"
+  ]
+}

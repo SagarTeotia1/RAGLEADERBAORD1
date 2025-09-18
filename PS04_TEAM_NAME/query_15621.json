@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of one of Jackson Pollock’s most famous paintings, and in what year was it created?",
+  "response": [
+    "doc_9063.txt",
+    "doc_9061.txt",
+    "doc_9067.txt",
+    "doc_9062.txt",
+    "doc_9060.txt"
+  ]
+}

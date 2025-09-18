@@ -1,0 +1,10 @@
+{
+  "query": "Besides Jiminy Cricket, which other Disney characters are animals featured in the film?",
+  "response": [
+    "doc_20611.txt",
+    "doc_20624.txt",
+    "doc_20612.txt",
+    "doc_20623.txt",
+    "doc_20610.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What annual disputes exist between the EU and Iceland?",
+  "response": [
+    "doc_3829.txt",
+    "doc_24115.txt",
+    "doc_24114.txt",
+    "doc_19534.txt",
+    "doc_15818.txt"
+  ]
+}

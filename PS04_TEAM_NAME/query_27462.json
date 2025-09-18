@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many kilometers long is the distance from north to south within India?",
+  "response": [
+    "doc_15955.txt",
+    "doc_15958.txt",
+    "doc_15956.txt",
+    "doc_15962.txt",
+    "doc_15960.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a font created in 2015 by someone in Italy?",
+  "response": [
+    "doc_20249.txt",
+    "doc_20242.txt",
+    "doc_10764.txt",
+    "doc_3691.txt",
+    "doc_20250.txt"
+  ]
+}

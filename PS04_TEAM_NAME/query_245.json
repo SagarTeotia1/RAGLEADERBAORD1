@@ -1,0 +1,10 @@
+{
+  "query": "Which artists did Jai Amore work as a vocal producer for?",
+  "response": [
+    "doc_130.txt",
+    "doc_129.txt",
+    "doc_18969.txt",
+    "doc_18972.txt",
+    "doc_18968.txt"
+  ]
+}

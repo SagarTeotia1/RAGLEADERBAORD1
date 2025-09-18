@@ -1,0 +1,10 @@
+{
+  "query": "From which country did the majority of the players recruited by Mike Eruzione come?",
+  "response": [
+    "doc_11342.txt",
+    "doc_11340.txt",
+    "doc_11353.txt",
+    "doc_11349.txt",
+    "doc_11358.txt"
+  ]
+}

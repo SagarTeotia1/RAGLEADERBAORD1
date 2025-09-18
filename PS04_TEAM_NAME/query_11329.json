@@ -1,0 +1,10 @@
+{
+  "query": "What is Agatha Christie known for using as a murder method?",
+  "response": [
+    "doc_6573.txt",
+    "doc_5329.txt",
+    "doc_5324.txt",
+    "doc_14015.txt",
+    "doc_5323.txt"
+  ]
+}

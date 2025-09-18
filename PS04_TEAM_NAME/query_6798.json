@@ -1,0 +1,10 @@
+{
+  "query": "What prediction did the author make regarding the Afghan War?",
+  "response": [
+    "doc_20656.txt",
+    "doc_20655.txt",
+    "doc_20654.txt",
+    "doc_2862.txt",
+    "doc_20653.txt"
+  ]
+}

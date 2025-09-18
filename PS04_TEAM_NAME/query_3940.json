@@ -1,0 +1,10 @@
+{
+  "query": "Where did Kublai Khan rule?",
+  "response": [
+    "doc_2310.txt",
+    "doc_2297.txt",
+    "doc_2300.txt",
+    "doc_2299.txt",
+    "doc_2298.txt"
+  ]
+}

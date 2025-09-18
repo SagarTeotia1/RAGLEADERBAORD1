@@ -1,0 +1,10 @@
+{
+  "query": "Is the Commission considering plans to educate motorists?",
+  "response": [
+    "doc_7297.txt",
+    "doc_22475.txt",
+    "doc_18313.txt",
+    "doc_21791.txt",
+    "doc_21792.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to Cabeza de Vaca, what was the only thing that would protect them from the “Evil Thing”?",
+  "response": [
+    "doc_20372.txt",
+    "doc_858.txt",
+    "doc_20369.txt",
+    "doc_20376.txt",
+    "doc_857.txt"
+  ]
+}

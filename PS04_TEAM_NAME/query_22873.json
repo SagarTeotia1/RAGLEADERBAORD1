@@ -1,0 +1,10 @@
+{
+  "query": "Who takes the chair if the outgoing President and Vice-Presidents are unavailable during the election of the President and Bureau?",
+  "response": [
+    "doc_13184.txt",
+    "doc_13187.txt",
+    "doc_13185.txt",
+    "doc_13282.txt",
+    "doc_13186.txt"
+  ]
+}

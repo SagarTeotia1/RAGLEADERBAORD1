@@ -1,0 +1,10 @@
+{
+  "query": "Scotland’s national flag displays the cross of this man, its patron saint?",
+  "response": [
+    "doc_16463.txt",
+    "doc_16448.txt",
+    "doc_16457.txt",
+    "doc_16447.txt",
+    "doc_16461.txt"
+  ]
+}

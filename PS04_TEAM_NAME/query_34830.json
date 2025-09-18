@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what did Myles’ parents do that resulted in damage?",
+  "response": [
+    "doc_6046.txt",
+    "doc_17908.txt",
+    "doc_9558.txt",
+    "doc_18205.txt",
+    "doc_22101.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In which region of Ethiopia is wheat a significant cereal crop, accounting for over 90% of national production?",
+  "response": [
+    "doc_9291.txt",
+    "doc_9281.txt",
+    "doc_9278.txt",
+    "doc_9283.txt",
+    "doc_9282.txt"
+  ]
+}

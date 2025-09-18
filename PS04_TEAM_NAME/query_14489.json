@@ -1,0 +1,10 @@
+{
+  "query": "What specific obstacle to the EU’s bargaining position was identified by many other states regarding the EU’s agricultural policies?",
+  "response": [
+    "doc_17362.txt",
+    "doc_4710.txt",
+    "doc_4705.txt",
+    "doc_24204.txt",
+    "doc_4704.txt"
+  ]
+}

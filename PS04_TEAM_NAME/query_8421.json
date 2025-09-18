@@ -1,0 +1,10 @@
+{
+  "query": "What instruments does Wilson play in the David Frost Show?",
+  "response": [
+    "doc_10196.txt",
+    "doc_10362.txt",
+    "doc_10361.txt",
+    "doc_10544.txt",
+    "doc_19018.txt"
+  ]
+}

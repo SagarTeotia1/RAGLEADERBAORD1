@@ -1,0 +1,10 @@
+{
+  "query": "Who directed the sketch of Rose wearing the Heart of the Ocean necklace?",
+  "response": [
+    "doc_8487.txt",
+    "doc_8488.txt",
+    "doc_8473.txt",
+    "doc_8479.txt",
+    "doc_8482.txt"
+  ]
+}

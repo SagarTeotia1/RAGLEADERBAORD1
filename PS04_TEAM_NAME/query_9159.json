@@ -1,0 +1,10 @@
+{
+  "query": "According to Greek mythology, what caused Narcissus to die?",
+  "response": [
+    "doc_9548.txt",
+    "doc_23034.txt",
+    "doc_23035.txt",
+    "doc_23037.txt",
+    "doc_23033.txt"
+  ]
+}

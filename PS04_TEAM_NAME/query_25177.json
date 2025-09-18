@@ -1,0 +1,10 @@
+{
+  "query": "Which Belgian capital is located on the Senne river?",
+  "response": [
+    "doc_14619.txt",
+    "doc_14621.txt",
+    "doc_14620.txt",
+    "doc_14623.txt",
+    "doc_14622.txt"
+  ]
+}

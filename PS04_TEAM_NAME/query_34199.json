@@ -1,0 +1,10 @@
+{
+  "query": "Which book, published in 1997, was listed as a bestseller according to the San Francisco Chronicle?",
+  "response": [
+    "doc_19889.txt",
+    "doc_19911.txt",
+    "doc_19880.txt",
+    "doc_19894.txt",
+    "doc_19881.txt"
+  ]
+}

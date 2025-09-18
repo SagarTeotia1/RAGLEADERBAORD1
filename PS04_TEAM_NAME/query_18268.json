@@ -1,0 +1,10 @@
+{
+  "query": "Which boxer is associated with the nickname “Ray ‘Boom Boom’ Mancini”?",
+  "response": [
+    "doc_10577.txt",
+    "doc_10583.txt",
+    "doc_10581.txt",
+    "doc_10574.txt",
+    "doc_10580.txt"
+  ]
+}

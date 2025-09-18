@@ -1,0 +1,10 @@
+{
+  "query": "What reforms did the Democratic Party of Japan implement in 1994?",
+  "response": [
+    "doc_10600.txt",
+    "doc_786.txt",
+    "doc_10601.txt",
+    "doc_10604.txt",
+    "doc_793.txt"
+  ]
+}

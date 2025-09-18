@@ -1,0 +1,10 @@
+{
+  "query": "What is the capacity of MedStar Washington Hospital Center?",
+  "response": [
+    "doc_10313.txt",
+    "doc_10311.txt",
+    "doc_10309.txt",
+    "doc_2709.txt",
+    "doc_2711.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which countries are major wheat producers and consumers in Asia?",
+  "response": [
+    "doc_9289.txt",
+    "doc_9290.txt",
+    "doc_9278.txt",
+    "doc_9283.txt",
+    "doc_9281.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "At what age was the individual taken to an AKC Obedience Class?",
+  "response": [
+    "doc_10121.txt",
+    "doc_10123.txt",
+    "doc_10115.txt",
+    "doc_10122.txt",
+    "doc_10120.txt"
+  ]
+}

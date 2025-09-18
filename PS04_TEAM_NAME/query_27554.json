@@ -1,0 +1,10 @@
+{
+  "query": "What kind of dog did Richard Nixon receive as a gift during his vice-presidential campaign?",
+  "response": [
+    "doc_16023.txt",
+    "doc_16024.txt",
+    "doc_22755.txt",
+    "doc_22759.txt",
+    "doc_16027.txt"
+  ]
+}

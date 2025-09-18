@@ -1,0 +1,10 @@
+{
+  "query": "Which country is a significant producer of copper, with Chile accounting for a third of the world’s production?",
+  "response": [
+    "doc_5146.txt",
+    "doc_5145.txt",
+    "doc_5154.txt",
+    "doc_5141.txt",
+    "doc_5149.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where did Zlatan Ibrahimovic make his first appearance?",
+  "response": [
+    "doc_13651.txt",
+    "doc_15517.txt",
+    "doc_1992.txt",
+    "doc_1994.txt",
+    "doc_15537.txt"
+  ]
+}

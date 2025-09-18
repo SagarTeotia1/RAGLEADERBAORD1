@@ -1,0 +1,10 @@
+{
+  "query": "What type of transportation system was being developed in Chicago in 1891, providing food for a story beyond its possibilities?",
+  "response": [
+    "doc_5172.txt",
+    "doc_768.txt",
+    "doc_6900.txt",
+    "doc_6890.txt",
+    "doc_6899.txt"
+  ]
+}

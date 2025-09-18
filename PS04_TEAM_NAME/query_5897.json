@@ -1,0 +1,10 @@
+{
+  "query": "Which countries have notified their intention to participate in the adoption and application of this Regulation, as stated in the passage?",
+  "response": [
+    "doc_992.txt",
+    "doc_10858.txt",
+    "doc_20788.txt",
+    "doc_18041.txt",
+    "doc_20755.txt"
+  ]
+}

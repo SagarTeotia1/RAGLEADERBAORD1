@@ -1,0 +1,10 @@
+{
+  "query": "What was the total amount of EU funding allocated for health research between 2007 and 2013?",
+  "response": [
+    "doc_5629.txt",
+    "doc_3967.txt",
+    "doc_5630.txt",
+    "doc_5642.txt",
+    "doc_12811.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Adele Geras’s previous book about?",
+  "response": [
+    "doc_24000.txt",
+    "doc_23997.txt",
+    "doc_23999.txt",
+    "doc_23998.txt",
+    "doc_19911.txt"
+  ]
+}

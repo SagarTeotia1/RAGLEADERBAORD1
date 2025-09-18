@@ -1,0 +1,10 @@
+{
+  "query": "What television show did Dick Clark and Ed McMahon host?",
+  "response": [
+    "doc_10539.txt",
+    "doc_10538.txt",
+    "doc_10553.txt",
+    "doc_10537.txt",
+    "doc_10546.txt"
+  ]
+}

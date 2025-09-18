@@ -1,0 +1,10 @@
+{
+  "query": "What specific EPA-related funding needs are being requested from the ACP?",
+  "response": [
+    "doc_4032.txt",
+    "doc_4033.txt",
+    "doc_4035.txt",
+    "doc_22712.txt",
+    "doc_4031.txt"
+  ]
+}

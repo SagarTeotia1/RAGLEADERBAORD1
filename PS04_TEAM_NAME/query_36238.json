@@ -1,0 +1,10 @@
+{
+  "query": "When was a Green paper on Public sector information published, launching a European debate on the topic?",
+  "response": [
+    "doc_21124.txt",
+    "doc_21126.txt",
+    "doc_13318.txt",
+    "doc_21127.txt",
+    "doc_6905.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred on Thursday, October 10th in Tampa?",
+  "response": [
+    "doc_12182.txt",
+    "doc_9974.txt",
+    "doc_18624.txt",
+    "doc_12184.txt",
+    "doc_9972.txt"
+  ]
+}

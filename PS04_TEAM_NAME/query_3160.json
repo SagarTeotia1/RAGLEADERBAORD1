@@ -1,0 +1,10 @@
+{
+  "query": "What organizations have condemned the arrests and murders in Colombia?",
+  "response": [
+    "doc_1919.txt",
+    "doc_14256.txt",
+    "doc_14833.txt",
+    "doc_21184.txt",
+    "doc_24069.txt"
+  ]
+}

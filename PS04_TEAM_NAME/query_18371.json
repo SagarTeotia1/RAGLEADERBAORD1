@@ -1,0 +1,10 @@
+{
+  "query": "What World War II novel did Leon Uris publish around the same time as Joseph Heller’s *Catch-22*?",
+  "response": [
+    "doc_10629.txt",
+    "doc_10627.txt",
+    "doc_10625.txt",
+    "doc_10621.txt",
+    "doc_10630.txt"
+  ]
+}

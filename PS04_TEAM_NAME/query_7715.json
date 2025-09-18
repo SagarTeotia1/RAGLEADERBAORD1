@@ -1,0 +1,10 @@
+{
+  "query": "Who was Roger Avon?",
+  "response": [
+    "doc_18938.txt",
+    "doc_4593.txt",
+    "doc_210.txt",
+    "doc_19019.txt",
+    "doc_5341.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What languages are officially recognized in India?",
+  "response": [
+    "doc_23854.txt",
+    "doc_23849.txt",
+    "doc_23857.txt",
+    "doc_23848.txt",
+    "doc_23855.txt"
+  ]
+}

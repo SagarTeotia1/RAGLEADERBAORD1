@@ -1,0 +1,10 @@
+{
+  "query": "What year did the U.S. hockey team win a gold medal?",
+  "response": [
+    "doc_11351.txt",
+    "doc_15521.txt",
+    "doc_15513.txt",
+    "doc_15518.txt",
+    "doc_11342.txt"
+  ]
+}

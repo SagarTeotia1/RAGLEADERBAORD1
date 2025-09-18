@@ -1,0 +1,10 @@
+{
+  "query": "Is this film based on a specific Tom Clancy novel?",
+  "response": [
+    "doc_784.txt",
+    "doc_17067.txt",
+    "doc_17068.txt",
+    "doc_3059.txt",
+    "doc_19881.txt"
+  ]
+}

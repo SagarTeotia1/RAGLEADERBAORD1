@@ -1,0 +1,10 @@
+{
+  "query": "According to the U.S. Olympic swimmer article, what skills did Allison Schmitt possess before becoming a swimmer?",
+  "response": [
+    "doc_15441.txt",
+    "doc_15521.txt",
+    "doc_2062.txt",
+    "doc_7597.txt",
+    "doc_13777.txt"
+  ]
+}

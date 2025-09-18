@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Terry make her last film appearance, and what was the title of that film?",
+  "response": [
+    "doc_23512.txt",
+    "doc_9710.txt",
+    "doc_13940.txt",
+    "doc_20927.txt",
+    "doc_23513.txt"
+  ]
+}

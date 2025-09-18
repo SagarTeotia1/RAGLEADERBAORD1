@@ -1,0 +1,10 @@
+{
+  "query": "What was Taran Noah Smith’s role in the television show *Home Improvement*?",
+  "response": [
+    "doc_18628.txt",
+    "doc_18632.txt",
+    "doc_18633.txt",
+    "doc_18635.txt",
+    "doc_18630.txt"
+  ]
+}

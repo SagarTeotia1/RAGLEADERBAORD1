@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked articles, what was a common practice in the Middle East regarding meat preparation?",
+  "response": [
+    "doc_14998.txt",
+    "doc_5795.txt",
+    "doc_15004.txt",
+    "doc_5796.txt",
+    "doc_14999.txt"
+  ]
+}

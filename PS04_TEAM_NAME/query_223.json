@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, what ideology did the author absorb after reading the Shakur/Davis book?",
+  "response": [
+    "doc_116.txt",
+    "doc_7418.txt",
+    "doc_17870.txt",
+    "doc_7421.txt",
+    "doc_5931.txt"
+  ]
+}

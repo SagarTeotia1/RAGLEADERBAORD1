@@ -1,0 +1,10 @@
+{
+  "query": "Which actor played Jack Hunter on “Boy Meets World” and “Girl Meets World”?",
+  "response": [
+    "doc_6073.txt",
+    "doc_6072.txt",
+    "doc_6074.txt",
+    "doc_24189.txt",
+    "doc_4822.txt"
+  ]
+}

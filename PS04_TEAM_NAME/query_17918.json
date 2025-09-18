@@ -1,0 +1,10 @@
+{
+  "query": "Approximately what portion of the Iberian Peninsula did this monarchial nation occupy?",
+  "response": [
+    "doc_10374.txt",
+    "doc_10370.txt",
+    "doc_10366.txt",
+    "doc_10367.txt",
+    "doc_10375.txt"
+  ]
+}

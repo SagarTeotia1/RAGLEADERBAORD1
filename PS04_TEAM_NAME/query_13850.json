@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of a youth-basketball program based in Los Angeles that honors middle school student-athletes?",
+  "response": [
+    "doc_10511.txt",
+    "doc_8056.txt",
+    "doc_10514.txt",
+    "doc_8059.txt",
+    "doc_10516.txt"
+  ]
+}

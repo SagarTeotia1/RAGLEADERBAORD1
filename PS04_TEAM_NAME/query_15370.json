@@ -1,0 +1,10 @@
+{
+  "query": "What are the two rival groups involved in the conflict depicted in *West Side Story*?",
+  "response": [
+    "doc_8894.txt",
+    "doc_8899.txt",
+    "doc_8895.txt",
+    "doc_8897.txt",
+    "doc_8896.txt"
+  ]
+}

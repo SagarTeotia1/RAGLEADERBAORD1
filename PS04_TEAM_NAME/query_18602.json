@@ -1,0 +1,10 @@
+{
+  "query": "According to the World Bank, how many people globally are currently facing chronic famine?",
+  "response": [
+    "doc_10802.txt",
+    "doc_16564.txt",
+    "doc_12017.txt",
+    "doc_12010.txt",
+    "doc_12008.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate surface area of Lower Peirce Reservoir?",
+  "response": [
+    "doc_14051.txt",
+    "doc_14046.txt",
+    "doc_14052.txt",
+    "doc_15975.txt",
+    "doc_14034.txt"
+  ]
+}

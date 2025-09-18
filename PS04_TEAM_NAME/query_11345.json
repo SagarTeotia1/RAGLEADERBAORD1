@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of the White Paper recently adopted by the Commission?",
+  "response": [
+    "doc_6589.txt",
+    "doc_23845.txt",
+    "doc_9874.txt",
+    "doc_14226.txt",
+    "doc_2228.txt"
+  ]
+}

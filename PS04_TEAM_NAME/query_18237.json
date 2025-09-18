@@ -1,0 +1,10 @@
+{
+  "query": "Which companies are listed as clients of CommerceHub?",
+  "response": [
+    "doc_10563.txt",
+    "doc_692.txt",
+    "doc_271.txt",
+    "doc_3671.txt",
+    "doc_3674.txt"
+  ]
+}

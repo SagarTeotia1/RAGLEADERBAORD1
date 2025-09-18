@@ -1,0 +1,10 @@
+{
+  "query": "What was the sentence given to a 19-year-old Shia woman in Saudi Arabia?",
+  "response": [
+    "doc_7433.txt",
+    "doc_15723.txt",
+    "doc_15724.txt",
+    "doc_12758.txt",
+    "doc_6490.txt"
+  ]
+}

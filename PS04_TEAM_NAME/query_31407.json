@@ -1,0 +1,10 @@
+{
+  "query": "Which band produced the album “Holland,” and in what year was it released?",
+  "response": [
+    "doc_1426.txt",
+    "doc_1425.txt",
+    "doc_1424.txt",
+    "doc_1423.txt",
+    "doc_15739.txt"
+  ]
+}

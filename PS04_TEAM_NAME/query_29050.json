@@ -1,0 +1,10 @@
+{
+  "query": "What specific area of aviation emissions is the European Parliament focusing on, according to the passage?",
+  "response": [
+    "doc_5184.txt",
+    "doc_5615.txt",
+    "doc_23542.txt",
+    "doc_23541.txt",
+    "doc_23430.txt"
+  ]
+}

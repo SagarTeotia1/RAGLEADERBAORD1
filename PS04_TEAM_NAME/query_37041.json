@@ -1,0 +1,10 @@
+{
+  "query": "What is a Haskell module defined as, according to one of the links?",
+  "response": [
+    "doc_21669.txt",
+    "doc_21663.txt",
+    "doc_21676.txt",
+    "doc_21670.txt",
+    "doc_21666.txt"
+  ]
+}

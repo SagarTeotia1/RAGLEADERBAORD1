@@ -1,0 +1,10 @@
+{
+  "query": "What challenges did Rio de Janeiro face before hosting the Olympic Games?",
+  "response": [
+    "doc_16290.txt",
+    "doc_16291.txt",
+    "doc_23425.txt",
+    "doc_23424.txt",
+    "doc_16292.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where is Holly Henry from?",
+  "response": [
+    "doc_21515.txt",
+    "doc_16666.txt",
+    "doc_16667.txt",
+    "doc_16664.txt",
+    "doc_21507.txt"
+  ]
+}

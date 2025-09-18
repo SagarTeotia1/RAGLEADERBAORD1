@@ -1,0 +1,10 @@
+{
+  "query": "What was Bob Hope’s role in the 1940s, as described in the text?",
+  "response": [
+    "doc_12534.txt",
+    "doc_12533.txt",
+    "doc_18859.txt",
+    "doc_12520.txt",
+    "doc_18858.txt"
+  ]
+}

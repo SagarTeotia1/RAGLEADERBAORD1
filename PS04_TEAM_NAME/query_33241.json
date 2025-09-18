@@ -1,0 +1,10 @@
+{
+  "query": "What was the Dow’s biggest decline since June 2012?",
+  "response": [
+    "doc_23496.txt",
+    "doc_16856.txt",
+    "doc_23501.txt",
+    "doc_16853.txt",
+    "doc_23502.txt"
+  ]
+}

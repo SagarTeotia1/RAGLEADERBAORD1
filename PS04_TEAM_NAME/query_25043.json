@@ -1,0 +1,10 @@
+{
+  "query": "When was Beethoven’s Ninth Symphony conceived?",
+  "response": [
+    "doc_14554.txt",
+    "doc_14557.txt",
+    "doc_14555.txt",
+    "doc_14552.txt",
+    "doc_14563.txt"
+  ]
+}

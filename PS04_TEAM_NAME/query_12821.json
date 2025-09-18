@@ -1,0 +1,10 @@
+{
+  "query": "For which two films did Joan Cusack receive Academy Award nominations?",
+  "response": [
+    "doc_7454.txt",
+    "doc_20928.txt",
+    "doc_7453.txt",
+    "doc_1488.txt",
+    "doc_7456.txt"
+  ]
+}

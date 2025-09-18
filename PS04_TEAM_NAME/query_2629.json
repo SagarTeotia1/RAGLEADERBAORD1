@@ -1,0 +1,10 @@
+{
+  "query": "Who is Tom Hanks portraying in the passage?",
+  "response": [
+    "doc_12759.txt",
+    "doc_1575.txt",
+    "doc_1576.txt",
+    "doc_1568.txt",
+    "doc_20262.txt"
+  ]
+}

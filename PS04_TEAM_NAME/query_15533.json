@@ -1,0 +1,10 @@
+{
+  "query": "With whom did Jim McGuinn meet in Los Angeles?",
+  "response": [
+    "doc_9004.txt",
+    "doc_9001.txt",
+    "doc_10358.txt",
+    "doc_10546.txt",
+    "doc_9003.txt"
+  ]
+}

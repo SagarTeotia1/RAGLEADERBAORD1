@@ -1,0 +1,10 @@
+{
+  "query": "What is the Loch Ness Monster affectionately called?",
+  "response": [
+    "doc_370.txt",
+    "doc_373.txt",
+    "doc_384.txt",
+    "doc_382.txt",
+    "doc_377.txt"
+  ]
+}

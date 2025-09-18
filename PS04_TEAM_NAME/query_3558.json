@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was McCarthy accused of during the 1950s?",
+  "response": [
+    "doc_2088.txt",
+    "doc_2093.txt",
+    "doc_2089.txt",
+    "doc_2095.txt",
+    "doc_2096.txt"
+  ]
+}

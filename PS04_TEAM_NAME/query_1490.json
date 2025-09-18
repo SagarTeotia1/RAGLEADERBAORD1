@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate length of Little Muddy Creek in North Dakota?",
+  "response": [
+    "doc_850.txt",
+    "doc_14043.txt",
+    "doc_16254.txt",
+    "doc_14048.txt",
+    "doc_16253.txt"
+  ]
+}

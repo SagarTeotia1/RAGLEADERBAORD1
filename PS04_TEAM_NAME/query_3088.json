@@ -1,0 +1,10 @@
+{
+  "query": "What damage did “What’s Up, Doc?” cause to San Francisco’s tourist spots?",
+  "response": [
+    "doc_1887.txt",
+    "doc_1886.txt",
+    "doc_1891.txt",
+    "doc_1890.txt",
+    "doc_1888.txt"
+  ]
+}

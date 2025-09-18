@@ -1,0 +1,10 @@
+{
+  "query": "How many conference titles did Barry Switzer earn in total?",
+  "response": [
+    "doc_24242.txt",
+    "doc_19125.txt",
+    "doc_3292.txt",
+    "doc_24248.txt",
+    "doc_24240.txt"
+  ]
+}

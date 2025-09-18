@@ -1,0 +1,10 @@
+{
+  "query": "What types of research projects is the Commission supporting to aid in the protection of vulnerable road users?",
+  "response": [
+    "doc_3921.txt",
+    "doc_21795.txt",
+    "doc_21801.txt",
+    "doc_318.txt",
+    "doc_18312.txt"
+  ]
+}

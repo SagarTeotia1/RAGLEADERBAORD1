@@ -1,0 +1,10 @@
+{
+  "query": "In 1997, how many of the fires registered were located in Mato Grosso alone?",
+  "response": [
+    "doc_16443.txt",
+    "doc_16444.txt",
+    "doc_16445.txt",
+    "doc_8841.txt",
+    "doc_23424.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which countries in the Middle East and North Africa have experienced widespread protests demanding reforms?",
+  "response": [
+    "doc_9921.txt",
+    "doc_9922.txt",
+    "doc_9920.txt",
+    "doc_10987.txt",
+    "doc_9924.txt"
+  ]
+}

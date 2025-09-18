@@ -1,0 +1,10 @@
+{
+  "query": "What is the maximum passenger capacity of the Airbus A321?",
+  "response": [
+    "doc_22504.txt",
+    "doc_22505.txt",
+    "doc_16839.txt",
+    "doc_1558.txt",
+    "doc_7002.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the vote regarding the European Union?",
+  "response": [
+    "doc_5649.txt",
+    "doc_23714.txt",
+    "doc_23242.txt",
+    "doc_24073.txt",
+    "doc_5648.txt"
+  ]
+}

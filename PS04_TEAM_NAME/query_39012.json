@@ -1,0 +1,10 @@
+{
+  "query": "Who were the partners involved in producing *The Squaw Man*?",
+  "response": [
+    "doc_22833.txt",
+    "doc_22834.txt",
+    "doc_22836.txt",
+    "doc_22832.txt",
+    "doc_22838.txt"
+  ]
+}

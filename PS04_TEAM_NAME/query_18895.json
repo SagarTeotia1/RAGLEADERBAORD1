@@ -1,0 +1,10 @@
+{
+  "query": "When was Pete Rose’s book, “My Prison Without Bars,” originally published?",
+  "response": [
+    "doc_10955.txt",
+    "doc_10954.txt",
+    "doc_10965.txt",
+    "doc_10956.txt",
+    "doc_10960.txt"
+  ]
+}

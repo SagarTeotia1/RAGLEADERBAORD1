@@ -1,0 +1,10 @@
+{
+  "query": "What type of institution was Hamilton College before its merger with Kirkland College?",
+  "response": [
+    "doc_14767.txt",
+    "doc_5315.txt",
+    "doc_18077.txt",
+    "doc_19364.txt",
+    "doc_21972.txt"
+  ]
+}

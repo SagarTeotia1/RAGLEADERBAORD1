@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what primarily contributes to Earth’s high density?",
+  "response": [
+    "doc_12280.txt",
+    "doc_12290.txt",
+    "doc_12289.txt",
+    "doc_12277.txt",
+    "doc_12274.txt"
+  ]
+}

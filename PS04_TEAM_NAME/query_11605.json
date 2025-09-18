@@ -1,0 +1,10 @@
+{
+  "query": "What is Chris Ewan best known for writing?",
+  "response": [
+    "doc_17849.txt",
+    "doc_7748.txt",
+    "doc_14979.txt",
+    "doc_19880.txt",
+    "doc_22576.txt"
+  ]
+}

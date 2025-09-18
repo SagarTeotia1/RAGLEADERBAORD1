@@ -1,0 +1,10 @@
+{
+  "query": "Who was featured in the “Wider is Better” commercial for the Pontiac Grand Prix?",
+  "response": [
+    "doc_3044.txt",
+    "doc_3045.txt",
+    "doc_3046.txt",
+    "doc_3047.txt",
+    "doc_22904.txt"
+  ]
+}

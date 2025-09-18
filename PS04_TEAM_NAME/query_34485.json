@@ -1,0 +1,10 @@
+{
+  "query": "Which band is Jeremy Riddle associated with, and what was a notable song from their album *Full Attention*?",
+  "response": [
+    "doc_20050.txt",
+    "doc_20047.txt",
+    "doc_20052.txt",
+    "doc_20041.txt",
+    "doc_20044.txt"
+  ]
+}

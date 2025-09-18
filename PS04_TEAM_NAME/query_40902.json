@@ -1,0 +1,10 @@
+{
+  "query": "What type of boss is Lana’thel in the Crimson Hall wing of Icecrown Citadel, as described in the WoWWiki article?",
+  "response": [
+    "doc_23910.txt",
+    "doc_6453.txt",
+    "doc_6442.txt",
+    "doc_11510.txt",
+    "doc_9519.txt"
+  ]
+}

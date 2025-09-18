@@ -1,0 +1,10 @@
+{
+  "query": "What was Representative Daniel Kagan’s term length representing House District 3?",
+  "response": [
+    "doc_5969.txt",
+    "doc_5966.txt",
+    "doc_19325.txt",
+    "doc_5967.txt",
+    "doc_5965.txt"
+  ]
+}

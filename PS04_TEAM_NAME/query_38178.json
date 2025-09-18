@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which city was destroyed by Nebuchadnezzar II?",
+  "response": [
+    "doc_22397.txt",
+    "doc_22414.txt",
+    "doc_22398.txt",
+    "doc_22399.txt",
+    "doc_22400.txt"
+  ]
+}

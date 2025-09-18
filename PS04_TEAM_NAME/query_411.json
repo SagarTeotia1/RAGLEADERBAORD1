@@ -1,0 +1,10 @@
+{
+  "query": "What movie features Jennifer Jones playing Jennie?",
+  "response": [
+    "doc_8386.txt",
+    "doc_8395.txt",
+    "doc_8387.txt",
+    "doc_7513.txt",
+    "doc_11737.txt"
+  ]
+}

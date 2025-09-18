@@ -1,0 +1,10 @@
+{
+  "query": "What specific location hosts a particularly busy Starbucks?",
+  "response": [
+    "doc_22586.txt",
+    "doc_22587.txt",
+    "doc_5462.txt",
+    "doc_12723.txt",
+    "doc_2423.txt"
+  ]
+}

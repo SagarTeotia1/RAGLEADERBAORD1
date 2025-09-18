@@ -1,0 +1,10 @@
+{
+  "query": "Was Bob Dylan ever a folk singer?",
+  "response": [
+    "doc_8310.txt",
+    "doc_8300.txt",
+    "doc_8304.txt",
+    "doc_8298.txt",
+    "doc_8312.txt"
+  ]
+}

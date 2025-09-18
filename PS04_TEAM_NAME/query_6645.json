@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what was the hometown of the makeup artist associated with Jim Carrey?",
+  "response": [
+    "doc_3818.txt",
+    "doc_3817.txt",
+    "doc_2197.txt",
+    "doc_7990.txt",
+    "doc_7991.txt"
+  ]
+}

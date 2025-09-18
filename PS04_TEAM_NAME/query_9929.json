@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a 2006 New York Times best-seller mentioned in the passage?",
+  "response": [
+    "doc_19963.txt",
+    "doc_19951.txt",
+    "doc_11859.txt",
+    "doc_7036.txt",
+    "doc_3714.txt"
+  ]
+}

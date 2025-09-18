@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many marchers participated in a parade related to the Civic Arena?",
+  "response": [
+    "doc_17692.txt",
+    "doc_17687.txt",
+    "doc_17688.txt",
+    "doc_17693.txt",
+    "doc_17686.txt"
+  ]
+}

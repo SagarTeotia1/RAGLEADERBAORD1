@@ -1,0 +1,10 @@
+{
+  "query": "According to the Wikipedia article on the history of fashion design, what did women do in terms of clothing during a specific historical period?",
+  "response": [
+    "doc_21598.txt",
+    "doc_6466.txt",
+    "doc_1071.txt",
+    "doc_1073.txt",
+    "doc_1070.txt"
+  ]
+}

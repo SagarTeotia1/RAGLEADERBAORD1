@@ -1,0 +1,10 @@
+{
+  "query": "What event, described as “funnest and most beloved,” involves kickball and social experiences in Los Angeles?",
+  "response": [
+    "doc_10518.txt",
+    "doc_8063.txt",
+    "doc_16529.txt",
+    "doc_16375.txt",
+    "doc_4457.txt"
+  ]
+}

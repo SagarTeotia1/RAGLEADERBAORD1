@@ -1,0 +1,10 @@
+{
+  "query": "Which jazz singer recorded 160 sides for Columbia Records accompanied by top jazz musicians?",
+  "response": [
+    "doc_9458.txt",
+    "doc_9457.txt",
+    "doc_9465.txt",
+    "doc_9462.txt",
+    "doc_9464.txt"
+  ]
+}

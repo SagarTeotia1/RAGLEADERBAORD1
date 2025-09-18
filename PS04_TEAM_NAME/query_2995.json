@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what factors contribute to violence in Nigeria?",
+  "response": [
+    "doc_1824.txt",
+    "doc_1825.txt",
+    "doc_2315.txt",
+    "doc_20649.txt",
+    "doc_3282.txt"
+  ]
+}

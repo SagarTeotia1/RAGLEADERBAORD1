@@ -1,0 +1,10 @@
+{
+  "query": "Which ABC drama series became the network’s longest-ever?",
+  "response": [
+    "doc_3738.txt",
+    "doc_5605.txt",
+    "doc_22682.txt",
+    "doc_22681.txt",
+    "doc_7197.txt"
+  ]
+}

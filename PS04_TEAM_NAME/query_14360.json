@@ -1,0 +1,10 @@
+{
+  "query": "How many strikeouts did Brandon Webb have during his time pitching for the Arizona Diamondbacks?",
+  "response": [
+    "doc_8325.txt",
+    "doc_2352.txt",
+    "doc_2363.txt",
+    "doc_8333.txt",
+    "doc_2356.txt"
+  ]
+}

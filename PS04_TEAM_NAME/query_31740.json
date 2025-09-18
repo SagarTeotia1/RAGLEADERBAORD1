@@ -1,0 +1,10 @@
+{
+  "query": "What department does Joanne Larson chair at the University of Rochester?",
+  "response": [
+    "doc_18509.txt",
+    "doc_18510.txt",
+    "doc_18077.txt",
+    "doc_8995.txt",
+    "doc_18088.txt"
+  ]
+}

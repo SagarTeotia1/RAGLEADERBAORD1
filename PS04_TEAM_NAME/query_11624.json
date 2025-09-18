@@ -1,0 +1,10 @@
+{
+  "query": "What amount has the EU budget contributed annually to research projects related to improving fishing gear selectivity and reducing discards over the past 10 years?",
+  "response": [
+    "doc_16982.txt",
+    "doc_16981.txt",
+    "doc_6765.txt",
+    "doc_4495.txt",
+    "doc_16980.txt"
+  ]
+}

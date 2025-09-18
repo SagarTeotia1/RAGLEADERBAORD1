@@ -1,0 +1,10 @@
+{
+  "query": "According to the Yale Law article, what is a generally accepted principle regarding customary international law?",
+  "response": [
+    "doc_4860.txt",
+    "doc_22128.txt",
+    "doc_22127.txt",
+    "doc_14431.txt",
+    "doc_14436.txt"
+  ]
+}

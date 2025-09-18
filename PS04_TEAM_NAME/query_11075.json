@@ -1,0 +1,10 @@
+{
+  "query": "Which groups submitted an oral question regarding the draft bill on Israeli NGOs?",
+  "response": [
+    "doc_6407.txt",
+    "doc_23220.txt",
+    "doc_6401.txt",
+    "doc_9028.txt",
+    "doc_20040.txt"
+  ]
+}

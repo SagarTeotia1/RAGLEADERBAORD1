@@ -1,0 +1,10 @@
+{
+  "query": "What was Patton’s rank when he participated in the Olympic games?",
+  "response": [
+    "doc_2681.txt",
+    "doc_2682.txt",
+    "doc_14750.txt",
+    "doc_14754.txt",
+    "doc_14753.txt"
+  ]
+}

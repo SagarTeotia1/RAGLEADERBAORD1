@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what geographical area was considered vital for the British Empire’s life-or-death situation?",
+  "response": [
+    "doc_11015.txt",
+    "doc_11016.txt",
+    "doc_11010.txt",
+    "doc_15921.txt",
+    "doc_23519.txt"
+  ]
+}

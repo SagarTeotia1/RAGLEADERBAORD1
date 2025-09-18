@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was a successful year for Bollinger in 2015?",
+  "response": [
+    "doc_21342.txt",
+    "doc_21495.txt",
+    "doc_21133.txt",
+    "doc_21142.txt",
+    "doc_16017.txt"
+  ]
+}

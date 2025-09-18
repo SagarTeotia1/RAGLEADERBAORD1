@@ -1,0 +1,10 @@
+{
+  "query": "Which country’s leaders pledged to unleash the full might of the military to combat Abu Sayyaf?",
+  "response": [
+    "doc_12064.txt",
+    "doc_23441.txt",
+    "doc_23442.txt",
+    "doc_23437.txt",
+    "doc_23439.txt"
+  ]
+}

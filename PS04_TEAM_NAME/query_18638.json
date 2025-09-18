@@ -1,0 +1,10 @@
+{
+  "query": "What word describes Sadie’s status after a legal proceeding?",
+  "response": [
+    "doc_10829.txt",
+    "doc_10837.txt",
+    "doc_10836.txt",
+    "doc_10834.txt",
+    "doc_10835.txt"
+  ]
+}

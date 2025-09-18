@@ -1,0 +1,10 @@
+{
+  "query": "Which films does Christopher Figg have credits for?",
+  "response": [
+    "doc_186.txt",
+    "doc_185.txt",
+    "doc_17846.txt",
+    "doc_22117.txt",
+    "doc_15853.txt"
+  ]
+}

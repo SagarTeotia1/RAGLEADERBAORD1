@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of all SNAP benefits do households receive?",
+  "response": [
+    "doc_14801.txt",
+    "doc_7474.txt",
+    "doc_7460.txt",
+    "doc_7473.txt",
+    "doc_7471.txt"
+  ]
+}

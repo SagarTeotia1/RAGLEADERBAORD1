@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the similar law introduced in the UK in 1988?",
+  "response": [
+    "doc_16441.txt",
+    "doc_15927.txt",
+    "doc_9874.txt",
+    "doc_14226.txt",
+    "doc_14624.txt"
+  ]
+}

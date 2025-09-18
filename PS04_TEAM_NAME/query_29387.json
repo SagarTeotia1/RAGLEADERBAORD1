@@ -1,0 +1,10 @@
+{
+  "query": "What television booth was Moore appearing in?",
+  "response": [
+    "doc_12268.txt",
+    "doc_10552.txt",
+    "doc_12270.txt",
+    "doc_3742.txt",
+    "doc_7077.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Indy Racing League form?",
+  "response": [
+    "doc_9099.txt",
+    "doc_9086.txt",
+    "doc_9098.txt",
+    "doc_9085.txt",
+    "doc_9095.txt"
+  ]
+}

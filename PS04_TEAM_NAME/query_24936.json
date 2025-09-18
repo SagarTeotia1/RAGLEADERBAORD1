@@ -1,0 +1,10 @@
+{
+  "query": "What city in Nicaragua has been home to many of Nicaragua’s most noteworthy poets, including Rubén Darío?",
+  "response": [
+    "doc_14500.txt",
+    "doc_14501.txt",
+    "doc_14504.txt",
+    "doc_14508.txt",
+    "doc_14503.txt"
+  ]
+}

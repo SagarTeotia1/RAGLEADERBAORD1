@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what do Snapchat emoji attempt to describe about relationships?",
+  "response": [
+    "doc_20460.txt",
+    "doc_6253.txt",
+    "doc_20167.txt",
+    "doc_20166.txt",
+    "doc_1588.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What did Johann say about the morning?",
+  "response": [
+    "doc_20289.txt",
+    "doc_20287.txt",
+    "doc_20277.txt",
+    "doc_20288.txt",
+    "doc_7532.txt"
+  ]
+}

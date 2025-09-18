@@ -1,0 +1,10 @@
+{
+  "query": "Who was the founding editor of Outside magazine?",
+  "response": [
+    "doc_19190.txt",
+    "doc_19196.txt",
+    "doc_19189.txt",
+    "doc_19203.txt",
+    "doc_19187.txt"
+  ]
+}

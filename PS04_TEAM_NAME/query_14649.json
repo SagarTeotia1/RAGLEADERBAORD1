@@ -1,0 +1,10 @@
+{
+  "query": "When was the British music album released in the United States?",
+  "response": [
+    "doc_8470.txt",
+    "doc_10070.txt",
+    "doc_5568.txt",
+    "doc_17720.txt",
+    "doc_10071.txt"
+  ]
+}

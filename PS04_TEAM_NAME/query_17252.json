@@ -1,0 +1,10 @@
+{
+  "query": "What is being sold at the ICA?",
+  "response": [
+    "doc_19389.txt",
+    "doc_23938.txt",
+    "doc_9073.txt",
+    "doc_23940.txt",
+    "doc_23941.txt"
+  ]
+}

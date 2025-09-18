@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the business currently located at 70 Waterloo Street in Moncton, New Brunswick?",
+  "response": [
+    "doc_18344.txt",
+    "doc_9249.txt",
+    "doc_4174.txt",
+    "doc_5988.txt",
+    "doc_4184.txt"
+  ]
+}

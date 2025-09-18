@@ -1,0 +1,10 @@
+{
+  "query": "In what novel does the character “Manservant and Maidservant” appear?",
+  "response": [
+    "doc_17881.txt",
+    "doc_17882.txt",
+    "doc_17884.txt",
+    "doc_17885.txt",
+    "doc_17883.txt"
+  ]
+}

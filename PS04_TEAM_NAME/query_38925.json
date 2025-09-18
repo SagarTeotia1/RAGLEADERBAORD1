@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the protagonist in the story, “Angelitos negros”?",
+  "response": [
+    "doc_22785.txt",
+    "doc_21173.txt",
+    "doc_16975.txt",
+    "doc_16976.txt",
+    "doc_22786.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of legal action did Kodak face, and where was it lodged?",
+  "response": [
+    "doc_10604.txt",
+    "doc_10600.txt",
+    "doc_10602.txt",
+    "doc_10601.txt",
+    "doc_10603.txt"
+  ]
+}

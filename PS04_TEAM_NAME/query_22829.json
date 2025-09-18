@@ -1,0 +1,10 @@
+{
+  "query": "What is the proposed amendment to Directive 2001/14/EC intended to achieve?",
+  "response": [
+    "doc_14226.txt",
+    "doc_9874.txt",
+    "doc_8148.txt",
+    "doc_14624.txt",
+    "doc_20791.txt"
+  ]
+}

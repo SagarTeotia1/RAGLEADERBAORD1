@@ -1,0 +1,10 @@
+{
+  "query": "Where was Marvin Hamlisch performing when he won the Oscars?",
+  "response": [
+    "doc_12363.txt",
+    "doc_9827.txt",
+    "doc_12360.txt",
+    "doc_9830.txt",
+    "doc_9821.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Margaret Hetich’s father’s name?",
+  "response": [
+    "doc_530.txt",
+    "doc_2041.txt",
+    "doc_2034.txt",
+    "doc_7793.txt",
+    "doc_12822.txt"
+  ]
+}

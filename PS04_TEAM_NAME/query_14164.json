@@ -1,0 +1,10 @@
+{
+  "query": "What event is celebrated in Tuscumbia, Alabama, during the month of June?",
+  "response": [
+    "doc_8212.txt",
+    "doc_8216.txt",
+    "doc_8214.txt",
+    "doc_8210.txt",
+    "doc_8213.txt"
+  ]
+}

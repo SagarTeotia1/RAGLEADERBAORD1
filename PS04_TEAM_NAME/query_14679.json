@@ -1,0 +1,10 @@
+{
+  "query": "What did the person wearing the Heart of the Ocean do on the day the Titanic sank?",
+  "response": [
+    "doc_8479.txt",
+    "doc_8483.txt",
+    "doc_8482.txt",
+    "doc_8477.txt",
+    "doc_8484.txt"
+  ]
+}

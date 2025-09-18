@@ -1,0 +1,10 @@
+{
+  "query": "When was the ‘Heraclitus II’ programme announced?",
+  "response": [
+    "doc_513.txt",
+    "doc_8259.txt",
+    "doc_8268.txt",
+    "doc_20264.txt",
+    "doc_20470.txt"
+  ]
+}

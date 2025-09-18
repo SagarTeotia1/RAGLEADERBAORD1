@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the Swede mentioned in the text?",
+  "response": [
+    "doc_15500.txt",
+    "doc_15497.txt",
+    "doc_15495.txt",
+    "doc_15496.txt",
+    "doc_15501.txt"
+  ]
+}

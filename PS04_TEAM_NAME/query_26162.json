@@ -1,0 +1,10 @@
+{
+  "query": "Who was Secretary Josiah Pratt related to?",
+  "response": [
+    "doc_15206.txt",
+    "doc_3390.txt",
+    "doc_2644.txt",
+    "doc_3388.txt",
+    "doc_17292.txt"
+  ]
+}

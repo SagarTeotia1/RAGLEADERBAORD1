@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what kind of speech was described by H. Head in 1926?",
+  "response": [
+    "doc_9441.txt",
+    "doc_11685.txt",
+    "doc_8272.txt",
+    "doc_18328.txt",
+    "doc_3648.txt"
+  ]
+}

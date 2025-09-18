@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how many times was Antonio Zambrano-Montes shot?",
+  "response": [
+    "doc_21183.txt",
+    "doc_20371.txt",
+    "doc_20373.txt",
+    "doc_21184.txt",
+    "doc_21177.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of David Bowie’s 1983 album that includes the song “Put on your red shoes and dance the blues”?",
+  "response": [
+    "doc_15062.txt",
+    "doc_15064.txt",
+    "doc_15063.txt",
+    "doc_15061.txt",
+    "doc_15060.txt"
+  ]
+}

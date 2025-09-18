@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s stance on the specific legal instruments (like PSC or PSO) used to provide public services?",
+  "response": [
+    "doc_3707.txt",
+    "doc_4907.txt",
+    "doc_14815.txt",
+    "doc_8049.txt",
+    "doc_7430.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What festival is celebrated in North India to mark the beginning of spring, according to the lunar calendar?",
+  "response": [
+    "doc_1206.txt",
+    "doc_1203.txt",
+    "doc_1205.txt",
+    "doc_12974.txt",
+    "doc_1204.txt"
+  ]
+}

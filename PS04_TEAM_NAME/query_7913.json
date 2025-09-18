@@ -1,0 +1,10 @@
+{
+  "query": "Which company headquartered in Santo Domingo produces the beers “Presidente” and “Bohemia”?",
+  "response": [
+    "doc_4598.txt",
+    "doc_4597.txt",
+    "doc_10214.txt",
+    "doc_4596.txt",
+    "doc_10215.txt"
+  ]
+}

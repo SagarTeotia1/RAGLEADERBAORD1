@@ -1,0 +1,10 @@
+{
+  "query": "What film featured Nicolas Coppola, also known as Cage, in 1984 and was directed by Francis Ford Coppola?",
+  "response": [
+    "doc_7546.txt",
+    "doc_10931.txt",
+    "doc_7549.txt",
+    "doc_7548.txt",
+    "doc_10923.txt"
+  ]
+}

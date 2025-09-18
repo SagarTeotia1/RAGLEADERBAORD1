@@ -1,0 +1,10 @@
+{
+  "query": "What specific budget lines are proposed for reductions in the PDB compared to budget 2005?",
+  "response": [
+    "doc_7472.txt",
+    "doc_12911.txt",
+    "doc_11924.txt",
+    "doc_22955.txt",
+    "doc_12910.txt"
+  ]
+}

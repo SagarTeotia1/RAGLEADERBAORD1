@@ -1,0 +1,10 @@
+{
+  "query": "What were the names under which Hansel and Grethel performed in the sideshow circuit?",
+  "response": [
+    "doc_22081.txt",
+    "doc_22079.txt",
+    "doc_22078.txt",
+    "doc_22085.txt",
+    "doc_22080.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, where did the alleged Tate murders take place?",
+  "response": [
+    "doc_9002.txt",
+    "doc_9015.txt",
+    "doc_8999.txt",
+    "doc_9010.txt",
+    "doc_9016.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Arnold Palmer win seven major titles?",
+  "response": [
+    "doc_3294.txt",
+    "doc_19629.txt",
+    "doc_3299.txt",
+    "doc_3298.txt",
+    "doc_3290.txt"
+  ]
+}

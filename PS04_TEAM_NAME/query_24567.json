@@ -1,0 +1,10 @@
+{
+  "query": "Which author published *The Handmaid’s Tale* and *Oryx*?",
+  "response": [
+    "doc_14275.txt",
+    "doc_14273.txt",
+    "doc_14264.txt",
+    "doc_22573.txt",
+    "doc_14274.txt"
+  ]
+}

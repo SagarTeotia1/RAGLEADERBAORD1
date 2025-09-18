@@ -1,0 +1,10 @@
+{
+  "query": "What university did Timothy earn his Ph.D. from?",
+  "response": [
+    "doc_11702.txt",
+    "doc_19102.txt",
+    "doc_15853.txt",
+    "doc_19096.txt",
+    "doc_15852.txt"
+  ]
+}

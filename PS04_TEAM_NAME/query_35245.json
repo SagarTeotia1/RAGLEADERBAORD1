@@ -1,0 +1,10 @@
+{
+  "query": "What was Dickens’s motivation for writing *Oliver Twist*?",
+  "response": [
+    "doc_20538.txt",
+    "doc_20547.txt",
+    "doc_20552.txt",
+    "doc_20546.txt",
+    "doc_20541.txt"
+  ]
+}

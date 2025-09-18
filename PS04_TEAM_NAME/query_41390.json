@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the University of Connecticut’s women’s basketball team achieve significant success?",
+  "response": [
+    "doc_18567.txt",
+    "doc_24248.txt",
+    "doc_24252.txt",
+    "doc_20201.txt",
+    "doc_24247.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the first novel in Bernard Cornwell’s “The Grail Quest” series?",
+  "response": [
+    "doc_22254.txt",
+    "doc_22248.txt",
+    "doc_22256.txt",
+    "doc_22244.txt",
+    "doc_22252.txt"
+  ]
+}

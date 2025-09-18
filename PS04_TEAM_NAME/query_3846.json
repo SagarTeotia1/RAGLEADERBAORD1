@@ -1,0 +1,10 @@
+{
+  "query": "When and where was the 65th Primetime Creative Arts Emmy Awards ceremony held?",
+  "response": [
+    "doc_12270.txt",
+    "doc_12269.txt",
+    "doc_2121.txt",
+    "doc_1489.txt",
+    "doc_3745.txt"
+  ]
+}

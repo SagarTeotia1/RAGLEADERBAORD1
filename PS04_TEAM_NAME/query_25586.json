@@ -1,0 +1,10 @@
+{
+  "query": "What type of entertainer was Bert Williams?",
+  "response": [
+    "doc_14831.txt",
+    "doc_14832.txt",
+    "doc_7026.txt",
+    "doc_9969.txt",
+    "doc_9459.txt"
+  ]
+}

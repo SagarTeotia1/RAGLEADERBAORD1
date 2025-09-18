@@ -1,0 +1,10 @@
+{
+  "query": "What was the intended vocation listed for a man in the 1940s Harvard yearbook?",
+  "response": [
+    "doc_21972.txt",
+    "doc_21980.txt",
+    "doc_21979.txt",
+    "doc_21977.txt",
+    "doc_21974.txt"
+  ]
+}

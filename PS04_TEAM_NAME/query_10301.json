@@ -1,0 +1,10 @@
+{
+  "query": "Who was the first Democrat elected Governor of Maine since 1914?",
+  "response": [
+    "doc_5968.txt",
+    "doc_19319.txt",
+    "doc_19330.txt",
+    "doc_19318.txt",
+    "doc_19317.txt"
+  ]
+}

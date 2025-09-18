@@ -1,0 +1,10 @@
+{
+  "query": "What period did Air pilots operating in the Yukon River (Yukon and Alaska) work during?",
+  "response": [
+    "doc_3418.txt",
+    "doc_10895.txt",
+    "doc_10898.txt",
+    "doc_10894.txt",
+    "doc_3417.txt"
+  ]
+}

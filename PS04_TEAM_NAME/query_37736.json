@@ -1,0 +1,10 @@
+{
+  "query": "Who directed “The Passion of the Christ”?",
+  "response": [
+    "doc_22862.txt",
+    "doc_22121.txt",
+    "doc_9320.txt",
+    "doc_9321.txt",
+    "doc_244.txt"
+  ]
+}

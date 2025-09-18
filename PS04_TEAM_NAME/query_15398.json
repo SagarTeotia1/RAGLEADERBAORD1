@@ -1,0 +1,10 @@
+{
+  "query": "What was a specific detail mentioned regarding the circumstances surrounding Samson's birth, as described in one of the linked resources?",
+  "response": [
+    "doc_8902.txt",
+    "doc_8908.txt",
+    "doc_14536.txt",
+    "doc_14535.txt",
+    "doc_8907.txt"
+  ]
+}

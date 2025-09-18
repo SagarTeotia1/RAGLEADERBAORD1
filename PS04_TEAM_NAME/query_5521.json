@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Jane Campion win the Palme d'Or for *The Piano*?",
+  "response": [
+    "doc_3226.txt",
+    "doc_3228.txt",
+    "doc_3227.txt",
+    "doc_3231.txt",
+    "doc_3223.txt"
+  ]
+}

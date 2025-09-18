@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a common misconception about living organisms regarding the Second Law of Thermodynamics?",
+  "response": [
+    "doc_13572.txt",
+    "doc_13571.txt",
+    "doc_13573.txt",
+    "doc_10258.txt",
+    "doc_18064.txt"
+  ]
+}

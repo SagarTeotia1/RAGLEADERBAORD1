@@ -1,0 +1,10 @@
+{
+  "query": "What type of crimes are mentioned in relation to BATTLE Creek, Michigan?",
+  "response": [
+    "doc_768.txt",
+    "doc_18424.txt",
+    "doc_18422.txt",
+    "doc_18425.txt",
+    "doc_18421.txt"
+  ]
+}

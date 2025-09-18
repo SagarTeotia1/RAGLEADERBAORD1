@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what are the time periods covered in a Lincoln College thesis?",
+  "response": [
+    "doc_18088.txt",
+    "doc_20260.txt",
+    "doc_18078.txt",
+    "doc_21979.txt",
+    "doc_21935.txt"
+  ]
+}

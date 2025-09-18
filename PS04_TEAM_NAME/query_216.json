@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the book in which the phrase “Workers of the World Unite” appears?",
+  "response": [
+    "doc_116.txt",
+    "doc_115.txt",
+    "doc_109.txt",
+    "doc_124.txt",
+    "doc_127.txt"
+  ]
+}

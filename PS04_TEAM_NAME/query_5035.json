@@ -1,0 +1,10 @@
+{
+  "query": "Which river drains more than 46% of Pennsylvania’s area?",
+  "response": [
+    "doc_7403.txt",
+    "doc_22542.txt",
+    "doc_22543.txt",
+    "doc_5992.txt",
+    "doc_85.txt"
+  ]
+}

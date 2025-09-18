@@ -1,0 +1,10 @@
+{
+  "query": "In what year did a person migrate to Kenya to start a business?",
+  "response": [
+    "doc_6439.txt",
+    "doc_2997.txt",
+    "doc_7424.txt",
+    "doc_22483.txt",
+    "doc_20198.txt"
+  ]
+}

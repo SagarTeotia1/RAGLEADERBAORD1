@@ -1,0 +1,10 @@
+{
+  "query": "What kind of role did George Foreman play in the film *Winner Take All*?",
+  "response": [
+    "doc_22045.txt",
+    "doc_22046.txt",
+    "doc_22047.txt",
+    "doc_22050.txt",
+    "doc_22052.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the European Union Reference Laboratory report, how quickly can dioxins and PCBs be analyzed after sampling?",
+  "response": [
+    "doc_18476.txt",
+    "doc_3480.txt",
+    "doc_16402.txt",
+    "doc_17245.txt",
+    "doc_12491.txt"
+  ]
+}

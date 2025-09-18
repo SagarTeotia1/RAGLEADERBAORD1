@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what percentage of iPhone repairs are successful?",
+  "response": [
+    "doc_1700.txt",
+    "doc_18160.txt",
+    "doc_142.txt",
+    "doc_694.txt",
+    "doc_12665.txt"
+  ]
+}

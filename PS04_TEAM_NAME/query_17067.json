@@ -1,0 +1,10 @@
+{
+  "query": "What specific obligation did Denmark fail to fulfill according to the European Court of Justice’s judgment in 2005?",
+  "response": [
+    "doc_9879.txt",
+    "doc_6425.txt",
+    "doc_8324.txt",
+    "doc_10501.txt",
+    "doc_14226.txt"
+  ]
+}

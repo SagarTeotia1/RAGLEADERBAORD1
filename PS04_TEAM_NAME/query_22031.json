@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the official premiere of “The High Fructose Adventures of Annoying Orange” take place?",
+  "response": [
+    "doc_12721.txt",
+    "doc_12719.txt",
+    "doc_12718.txt",
+    "doc_12720.txt",
+    "doc_10569.txt"
+  ]
+}

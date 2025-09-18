@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, who is Ray Mancini known as?",
+  "response": [
+    "doc_10583.txt",
+    "doc_10577.txt",
+    "doc_10579.txt",
+    "doc_10581.txt",
+    "doc_10580.txt"
+  ]
+}

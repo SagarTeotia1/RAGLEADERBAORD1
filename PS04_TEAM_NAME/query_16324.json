@@ -1,0 +1,10 @@
+{
+  "query": "With which band did Frank Sinatra release his first commercial record, “From the Bottom of My Heart”?",
+  "response": [
+    "doc_9463.txt",
+    "doc_9471.txt",
+    "doc_9468.txt",
+    "doc_9454.txt",
+    "doc_9469.txt"
+  ]
+}

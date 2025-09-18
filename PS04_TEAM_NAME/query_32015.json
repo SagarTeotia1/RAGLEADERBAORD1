@@ -1,0 +1,10 @@
+{
+  "query": "How many times did Marcus Bai win the World Club Challenge?",
+  "response": [
+    "doc_18656.txt",
+    "doc_19633.txt",
+    "doc_3302.txt",
+    "doc_3300.txt",
+    "doc_3292.txt"
+  ]
+}

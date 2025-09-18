@@ -1,0 +1,10 @@
+{
+  "query": "Which film earned Madhuri Dixit her first Filmfare Award for Best Actress?",
+  "response": [
+    "doc_5435.txt",
+    "doc_1810.txt",
+    "doc_12935.txt",
+    "doc_5434.txt",
+    "doc_12933.txt"
+  ]
+}

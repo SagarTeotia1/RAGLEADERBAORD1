@@ -1,0 +1,10 @@
+{
+  "query": "What did Hammer say she was presenting?",
+  "response": [
+    "doc_8992.txt",
+    "doc_12263.txt",
+    "doc_2077.txt",
+    "doc_18215.txt",
+    "doc_2916.txt"
+  ]
+}

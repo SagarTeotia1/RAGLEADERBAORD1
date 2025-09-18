@@ -1,0 +1,10 @@
+{
+  "query": "What action does the passage suggest the Commission should take when petitions indicate potential damage to protected areas?",
+  "response": [
+    "doc_23229.txt",
+    "doc_23225.txt",
+    "doc_16889.txt",
+    "doc_10819.txt",
+    "doc_17145.txt"
+  ]
+}

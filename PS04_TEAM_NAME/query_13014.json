@@ -1,0 +1,10 @@
+{
+  "query": "Who appeared in a cameo appearance in Michael Lewis’s bestseller “The Big Short”?",
+  "response": [
+    "doc_19515.txt",
+    "doc_19517.txt",
+    "doc_19516.txt",
+    "doc_19883.txt",
+    "doc_21495.txt"
+  ]
+}

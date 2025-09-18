@@ -1,0 +1,10 @@
+{
+  "query": "What was Ray attempting to learn from Greek plays?",
+  "response": [
+    "doc_20488.txt",
+    "doc_20496.txt",
+    "doc_20487.txt",
+    "doc_20485.txt",
+    "doc_20486.txt"
+  ]
+}

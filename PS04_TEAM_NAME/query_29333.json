@@ -1,0 +1,10 @@
+{
+  "query": "What is the plot of *Tomorrow Never Dies* according to Fandango?",
+  "response": [
+    "doc_17068.txt",
+    "doc_17074.txt",
+    "doc_17075.txt",
+    "doc_17071.txt",
+    "doc_17070.txt"
+  ]
+}

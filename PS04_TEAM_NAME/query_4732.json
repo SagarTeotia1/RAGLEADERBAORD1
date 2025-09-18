@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what was a priority for the new House Republican majority in Congress?",
+  "response": [
+    "doc_1926.txt",
+    "doc_1927.txt",
+    "doc_5972.txt",
+    "doc_1936.txt",
+    "doc_1925.txt"
+  ]
+}

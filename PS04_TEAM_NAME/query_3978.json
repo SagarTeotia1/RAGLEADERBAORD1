@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did Jane Austen remark about an artist’s work?",
+  "response": [
+    "doc_7976.txt",
+    "doc_20410.txt",
+    "doc_7975.txt",
+    "doc_2323.txt",
+    "doc_2332.txt"
+  ]
+}

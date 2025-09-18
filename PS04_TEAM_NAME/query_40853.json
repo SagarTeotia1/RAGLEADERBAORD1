@@ -1,0 +1,10 @@
+{
+  "query": "What historical periods are associated with the Chunar Fort?",
+  "response": [
+    "doc_3999.txt",
+    "doc_18997.txt",
+    "doc_18998.txt",
+    "doc_3998.txt",
+    "doc_3990.txt"
+  ]
+}

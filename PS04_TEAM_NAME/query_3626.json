@@ -1,0 +1,10 @@
+{
+  "query": "Where was Mr. Kurtz employed, and who managed the Central Trading Station there?",
+  "response": [
+    "doc_2129.txt",
+    "doc_2126.txt",
+    "doc_2130.txt",
+    "doc_2135.txt",
+    "doc_2127.txt"
+  ]
+}

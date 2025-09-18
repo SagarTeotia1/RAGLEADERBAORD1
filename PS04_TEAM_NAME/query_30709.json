@@ -1,0 +1,10 @@
+{
+  "query": "What is the EU citizenship status of Latvian citizens living in Ireland or any other EU Member State?",
+  "response": [
+    "doc_17866.txt",
+    "doc_2924.txt",
+    "doc_12806.txt",
+    "doc_12614.txt",
+    "doc_3583.txt"
+  ]
+}

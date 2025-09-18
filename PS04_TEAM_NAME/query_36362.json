@@ -1,0 +1,10 @@
+{
+  "query": "What color is Facebook, according to the article about the science of colors in marketing?",
+  "response": [
+    "doc_21218.txt",
+    "doc_5405.txt",
+    "doc_5403.txt",
+    "doc_8966.txt",
+    "doc_5401.txt"
+  ]
+}

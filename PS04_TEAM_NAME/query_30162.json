@@ -1,0 +1,10 @@
+{
+  "query": "What was the Council’s final estimate cut in the DB compared to its initial estimate?",
+  "response": [
+    "doc_16492.txt",
+    "doc_15968.txt",
+    "doc_7472.txt",
+    "doc_23346.txt",
+    "doc_2422.txt"
+  ]
+}

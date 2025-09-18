@@ -1,0 +1,10 @@
+{
+  "query": "Which album released in 1963 featured heavily echoed vocals and a “Spector-ish” sound?",
+  "response": [
+    "doc_2785.txt",
+    "doc_2782.txt",
+    "doc_2788.txt",
+    "doc_2783.txt",
+    "doc_2790.txt"
+  ]
+}

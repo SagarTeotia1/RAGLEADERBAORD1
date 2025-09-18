@@ -1,0 +1,10 @@
+{
+  "query": "What was one reason someone might seek an education in India?",
+  "response": [
+    "doc_1204.txt",
+    "doc_17088.txt",
+    "doc_12974.txt",
+    "doc_17089.txt",
+    "doc_12971.txt"
+  ]
+}

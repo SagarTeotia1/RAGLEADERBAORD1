@@ -1,0 +1,10 @@
+{
+  "query": "Since all law in the United Kingdom is enacted in the name of Her Majesty the Queen, what is the relationship between the EU and the UK?",
+  "response": [
+    "doc_10287.txt",
+    "doc_161.txt",
+    "doc_21969.txt",
+    "doc_17251.txt",
+    "doc_5649.txt"
+  ]
+}

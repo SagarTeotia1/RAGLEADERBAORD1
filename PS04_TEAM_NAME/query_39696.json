@@ -1,0 +1,10 @@
+{
+  "query": "What was Jean-Claude Juncker’s stance on the proposed “Permanent crisis resolution mechanism”?",
+  "response": [
+    "doc_23246.txt",
+    "doc_23245.txt",
+    "doc_4868.txt",
+    "doc_18309.txt",
+    "doc_22798.txt"
+  ]
+}

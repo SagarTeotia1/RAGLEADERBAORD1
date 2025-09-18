@@ -1,0 +1,10 @@
+{
+  "query": "What did an Israeli ambassador request of Palestinian leaders, as described in one of the linked articles?",
+  "response": [
+    "doc_5823.txt",
+    "doc_5822.txt",
+    "doc_5817.txt",
+    "doc_15139.txt",
+    "doc_1987.txt"
+  ]
+}

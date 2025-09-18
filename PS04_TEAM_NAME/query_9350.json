@@ -1,0 +1,10 @@
+{
+  "query": "How many Iowa State Cyclones players have been drafted into the National Football League (NFL) since 1936?",
+  "response": [
+    "doc_5390.txt",
+    "doc_21944.txt",
+    "doc_5391.txt",
+    "doc_21943.txt",
+    "doc_24240.txt"
+  ]
+}

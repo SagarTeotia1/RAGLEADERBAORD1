@@ -1,0 +1,10 @@
+{
+  "query": "By 2030, what percentage of Europe’s oil and gas imports are expected to come from outside the continent?",
+  "response": [
+    "doc_19177.txt",
+    "doc_19176.txt",
+    "doc_175.txt",
+    "doc_24182.txt",
+    "doc_6656.txt"
+  ]
+}

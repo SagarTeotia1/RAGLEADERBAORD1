@@ -1,0 +1,10 @@
+{
+  "query": "What type of tickets are expected to sell quickly for Andrew Bird’s shows?",
+  "response": [
+    "doc_10101.txt",
+    "doc_10102.txt",
+    "doc_10098.txt",
+    "doc_10104.txt",
+    "doc_10103.txt"
+  ]
+}

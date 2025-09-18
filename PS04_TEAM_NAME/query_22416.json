@@ -1,0 +1,10 @@
+{
+  "query": "What happened in Japan during the first half of the year, according to one of the snippets?",
+  "response": [
+    "doc_786.txt",
+    "doc_794.txt",
+    "doc_791.txt",
+    "doc_793.txt",
+    "doc_7139.txt"
+  ]
+}

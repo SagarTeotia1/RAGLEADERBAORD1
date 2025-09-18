@@ -1,0 +1,10 @@
+{
+  "query": "When was the public hearing on European aquaculture held?",
+  "response": [
+    "doc_241.txt",
+    "doc_22027.txt",
+    "doc_20138.txt",
+    "doc_3920.txt",
+    "doc_14541.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What are the sizes of Antigua and Barbuda, and what other island is included within the state?",
+  "response": [
+    "doc_4415.txt",
+    "doc_4411.txt",
+    "doc_4412.txt",
+    "doc_4414.txt",
+    "doc_4410.txt"
+  ]
+}

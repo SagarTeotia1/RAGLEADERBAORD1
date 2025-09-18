@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the song “Inside” by Stiltskin reach number one on the UK Singles Chart?",
+  "response": [
+    "doc_13854.txt",
+    "doc_15741.txt",
+    "doc_15738.txt",
+    "doc_17720.txt",
+    "doc_15739.txt"
+  ]
+}

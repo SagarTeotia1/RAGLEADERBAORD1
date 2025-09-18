@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate cost per year to operate the yacht owned by Donald Trump, as mentioned in a Boston Globe article?",
+  "response": [
+    "doc_7807.txt",
+    "doc_7806.txt",
+    "doc_6536.txt",
+    "doc_17668.txt",
+    "doc_14251.txt"
+  ]
+}

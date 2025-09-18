@@ -1,0 +1,10 @@
+{
+  "query": "When was Joseph Heller’s novel, “Catch-22,” published?",
+  "response": [
+    "doc_10629.txt",
+    "doc_10623.txt",
+    "doc_10628.txt",
+    "doc_10613.txt",
+    "doc_10626.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many covers has Eustace Tilley contributed to *The New Yorker* since his initial appearance?",
+  "response": [
+    "doc_10942.txt",
+    "doc_10946.txt",
+    "doc_10943.txt",
+    "doc_10944.txt",
+    "doc_10948.txt"
+  ]
+}

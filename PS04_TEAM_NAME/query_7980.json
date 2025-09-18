@@ -1,0 +1,10 @@
+{
+  "query": "What is the current situation regarding freedom of movement for EU citizens within the Schengen countries?",
+  "response": [
+    "doc_5634.txt",
+    "doc_14947.txt",
+    "doc_7290.txt",
+    "doc_7909.txt",
+    "doc_4630.txt"
+  ]
+}

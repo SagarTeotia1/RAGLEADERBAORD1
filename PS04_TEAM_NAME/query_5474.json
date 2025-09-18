@@ -1,0 +1,10 @@
+{
+  "query": "Who directed “It’s Murder!”?",
+  "response": [
+    "doc_21394.txt",
+    "doc_11732.txt",
+    "doc_5325.txt",
+    "doc_21387.txt",
+    "doc_5329.txt"
+  ]
+}

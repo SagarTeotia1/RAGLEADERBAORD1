@@ -1,0 +1,10 @@
+{
+  "query": "What is the “English rule” mentioned in the text, and who proposed it?",
+  "response": [
+    "doc_14712.txt",
+    "doc_2884.txt",
+    "doc_980.txt",
+    "doc_972.txt",
+    "doc_2888.txt"
+  ]
+}

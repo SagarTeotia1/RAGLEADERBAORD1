@@ -1,0 +1,10 @@
+{
+  "query": "Which musicians regularly perform at the Treme Brass Band?",
+  "response": [
+    "doc_9469.txt",
+    "doc_3512.txt",
+    "doc_9464.txt",
+    "doc_9471.txt",
+    "doc_15434.txt"
+  ]
+}

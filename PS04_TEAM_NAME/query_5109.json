@@ -1,0 +1,10 @@
+{
+  "query": "What airline merged with America West in 1983?",
+  "response": [
+    "doc_2990.txt",
+    "doc_2984.txt",
+    "doc_2989.txt",
+    "doc_2987.txt",
+    "doc_2988.txt"
+  ]
+}

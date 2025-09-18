@@ -1,0 +1,10 @@
+{
+  "query": "Which television channel owns FX?",
+  "response": [
+    "doc_8985.txt",
+    "doc_21379.txt",
+    "doc_23503.txt",
+    "doc_16652.txt",
+    "doc_23498.txt"
+  ]
+}

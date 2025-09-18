@@ -1,0 +1,10 @@
+{
+  "query": "What type of dwelling was built on a six-acre tract in South Florida?",
+  "response": [
+    "doc_7316.txt",
+    "doc_7309.txt",
+    "doc_7304.txt",
+    "doc_7308.txt",
+    "doc_3614.txt"
+  ]
+}

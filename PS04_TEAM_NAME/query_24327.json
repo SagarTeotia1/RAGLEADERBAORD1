@@ -1,0 +1,10 @@
+{
+  "query": "What regions are represented by the ACP-EU joint assembly?",
+  "response": [
+    "doc_14117.txt",
+    "doc_4058.txt",
+    "doc_17675.txt",
+    "doc_17676.txt",
+    "doc_4035.txt"
+  ]
+}

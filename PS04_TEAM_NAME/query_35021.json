@@ -1,0 +1,10 @@
+{
+  "query": "What century did the thirteenth-century Italian poem used by Respighi originate from?",
+  "response": [
+    "doc_20427.txt",
+    "doc_20426.txt",
+    "doc_20425.txt",
+    "doc_20424.txt",
+    "doc_20423.txt"
+  ]
+}

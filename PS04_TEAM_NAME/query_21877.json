@@ -1,0 +1,10 @@
+{
+  "query": "Which actor played Reverend Edwin Hyde Alden in “Little House on the Prairie”?",
+  "response": [
+    "doc_12612.txt",
+    "doc_15278.txt",
+    "doc_10357.txt",
+    "doc_10351.txt",
+    "doc_12613.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Battle of York occur?",
+  "response": [
+    "doc_10049.txt",
+    "doc_10053.txt",
+    "doc_10057.txt",
+    "doc_10055.txt",
+    "doc_10052.txt"
+  ]
+}

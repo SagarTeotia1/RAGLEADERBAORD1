@@ -1,0 +1,10 @@
+{
+  "query": "What was the artillery’s recent activity on Corregidor?",
+  "response": [
+    "doc_11641.txt",
+    "doc_11643.txt",
+    "doc_11630.txt",
+    "doc_11638.txt",
+    "doc_11632.txt"
+  ]
+}

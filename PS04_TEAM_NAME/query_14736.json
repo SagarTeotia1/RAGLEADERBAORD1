@@ -1,0 +1,10 @@
+{
+  "query": "Which author wrote the novel “Elmer Gantry”?",
+  "response": [
+    "doc_8521.txt",
+    "doc_8520.txt",
+    "doc_8517.txt",
+    "doc_14090.txt",
+    "doc_8519.txt"
+  ]
+}

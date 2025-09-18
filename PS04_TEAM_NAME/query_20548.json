@@ -1,0 +1,10 @@
+{
+  "query": "What was the Soviet government’s promise regarding liberation in 1959?",
+  "response": [
+    "doc_19728.txt",
+    "doc_19732.txt",
+    "doc_19737.txt",
+    "doc_16201.txt",
+    "doc_16203.txt"
+  ]
+}

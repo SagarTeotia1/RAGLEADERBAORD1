@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, what is the primary difference between Arabic and Roman number systems?",
+  "response": [
+    "doc_14582.txt",
+    "doc_14596.txt",
+    "doc_14589.txt",
+    "doc_14587.txt",
+    "doc_14597.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the person cited by the North American Review as being notable?",
+  "response": [
+    "doc_14077.txt",
+    "doc_14078.txt",
+    "doc_14085.txt",
+    "doc_7523.txt",
+    "doc_7520.txt"
+  ]
+}

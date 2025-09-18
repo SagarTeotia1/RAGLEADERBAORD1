@@ -1,0 +1,10 @@
+{
+  "query": "According to the seized evidence, what strategies did the DAS employ?",
+  "response": [
+    "doc_11988.txt",
+    "doc_18782.txt",
+    "doc_19570.txt",
+    "doc_16846.txt",
+    "doc_21174.txt"
+  ]
+}

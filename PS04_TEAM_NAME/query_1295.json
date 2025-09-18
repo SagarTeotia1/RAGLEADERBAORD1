@@ -1,0 +1,10 @@
+{
+  "query": "Which films or television shows are referenced in the text (e.g., Peyton Place, Murder She Wrote)?",
+  "response": [
+    "doc_742.txt",
+    "doc_731.txt",
+    "doc_736.txt",
+    "doc_6661.txt",
+    "doc_741.txt"
+  ]
+}

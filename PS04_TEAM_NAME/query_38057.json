@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the musical based on the Brothers Grimm and Charles Perrault fairy tales that was adapted into a Junior version?",
+  "response": [
+    "doc_22313.txt",
+    "doc_22314.txt",
+    "doc_22309.txt",
+    "doc_22308.txt",
+    "doc_22315.txt"
+  ]
+}

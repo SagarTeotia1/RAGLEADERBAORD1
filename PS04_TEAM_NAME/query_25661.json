@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the document related to Aesop's Fables?",
+  "response": [
+    "doc_14871.txt",
+    "doc_14867.txt",
+    "doc_14870.txt",
+    "doc_14869.txt",
+    "doc_14872.txt"
+  ]
+}

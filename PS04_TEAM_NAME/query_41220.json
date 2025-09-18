@@ -1,0 +1,10 @@
+{
+  "query": "What award did Hilary Mantel win for “Eight Months on Ghazzah Street”?",
+  "response": [
+    "doc_22574.txt",
+    "doc_22570.txt",
+    "doc_22577.txt",
+    "doc_22573.txt",
+    "doc_22571.txt"
+  ]
+}

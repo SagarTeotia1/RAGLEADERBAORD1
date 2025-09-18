@@ -1,0 +1,10 @@
+{
+  "query": "In what year is the movie *American Graffiti* set?",
+  "response": [
+    "doc_6619.txt",
+    "doc_1886.txt",
+    "doc_6620.txt",
+    "doc_1887.txt",
+    "doc_3518.txt"
+  ]
+}

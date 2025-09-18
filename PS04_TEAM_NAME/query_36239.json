@@ -1,0 +1,10 @@
+{
+  "query": "What specific European directives are referenced in the passage regarding data confidentiality?",
+  "response": [
+    "doc_21120.txt",
+    "doc_3015.txt",
+    "doc_24026.txt",
+    "doc_23887.txt",
+    "doc_12102.txt"
+  ]
+}

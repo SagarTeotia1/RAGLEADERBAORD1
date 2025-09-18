@@ -1,0 +1,10 @@
+{
+  "query": "How many applications for meat-based products did the Commission receive from Poland?",
+  "response": [
+    "doc_9535.txt",
+    "doc_2704.txt",
+    "doc_14768.txt",
+    "doc_16371.txt",
+    "doc_6838.txt"
+  ]
+}

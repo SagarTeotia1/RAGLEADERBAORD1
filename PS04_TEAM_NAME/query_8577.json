@@ -1,0 +1,10 @@
+{
+  "query": "How many African Americans served in Union regiments during the Civil War?",
+  "response": [
+    "doc_4967.txt",
+    "doc_4969.txt",
+    "doc_4964.txt",
+    "doc_4966.txt",
+    "doc_4972.txt"
+  ]
+}

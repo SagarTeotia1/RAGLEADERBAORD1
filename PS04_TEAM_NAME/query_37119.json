@@ -1,0 +1,10 @@
+{
+  "query": "What event in South Africa involved soldiers from various wars, including those from the Boer War?",
+  "response": [
+    "doc_21271.txt",
+    "doc_21715.txt",
+    "doc_21279.txt",
+    "doc_21714.txt",
+    "doc_21722.txt"
+  ]
+}

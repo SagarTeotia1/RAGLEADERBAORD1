@@ -1,0 +1,10 @@
+{
+  "query": "What does the French name “La Manche” for the English Channel mean?",
+  "response": [
+    "doc_23167.txt",
+    "doc_23173.txt",
+    "doc_23170.txt",
+    "doc_23175.txt",
+    "doc_23168.txt"
+  ]
+}

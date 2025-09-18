@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what are some of the names associated with the Roman god Mercury?",
+  "response": [
+    "doc_21294.txt",
+    "doc_21290.txt",
+    "doc_21288.txt",
+    "doc_21287.txt",
+    "doc_21289.txt"
+  ]
+}

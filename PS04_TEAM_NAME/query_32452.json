@@ -1,0 +1,10 @@
+{
+  "query": "Which actor starred alongside Victor Mature in the film *Escort West*?",
+  "response": [
+    "doc_18823.txt",
+    "doc_18938.txt",
+    "doc_18934.txt",
+    "doc_10357.txt",
+    "doc_18829.txt"
+  ]
+}

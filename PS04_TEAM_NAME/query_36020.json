@@ -1,0 +1,10 @@
+{
+  "query": "According to Article 15, what existing operational structures can Member States utilize for exchanging information?",
+  "response": [
+    "doc_3015.txt",
+    "doc_3011.txt",
+    "doc_3014.txt",
+    "doc_3017.txt",
+    "doc_3013.txt"
+  ]
+}

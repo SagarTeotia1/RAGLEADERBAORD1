@@ -1,0 +1,10 @@
+{
+  "query": "Who was initially considered for the lead role in *Santa Fe Trail*?",
+  "response": [
+    "doc_23287.txt",
+    "doc_18936.txt",
+    "doc_18935.txt",
+    "doc_18952.txt",
+    "doc_23285.txt"
+  ]
+}

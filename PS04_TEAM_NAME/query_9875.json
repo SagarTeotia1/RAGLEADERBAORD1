@@ -1,0 +1,10 @@
+{
+  "query": "Where will the “Town Hall” meeting take place?",
+  "response": [
+    "doc_17693.txt",
+    "doc_5269.txt",
+    "doc_11165.txt",
+    "doc_22429.txt",
+    "doc_17683.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What language was decreed to replace Latin as the empire’s official language by Count Krolyi?",
+  "response": [
+    "doc_1226.txt",
+    "doc_1227.txt",
+    "doc_7218.txt",
+    "doc_1225.txt",
+    "doc_7205.txt"
+  ]
+}

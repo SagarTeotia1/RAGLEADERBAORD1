@@ -1,0 +1,10 @@
+{
+  "query": "Which family moved from Lewis County, Kentucky, to Alexandria in the early days following the Revolutionary War?",
+  "response": [
+    "doc_40.txt",
+    "doc_20719.txt",
+    "doc_17292.txt",
+    "doc_17291.txt",
+    "doc_51.txt"
+  ]
+}

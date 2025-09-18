@@ -1,0 +1,10 @@
+{
+  "query": "What materials were used for stencils developed by the Chinese and Japanese?",
+  "response": [
+    "doc_22037.txt",
+    "doc_15845.txt",
+    "doc_15838.txt",
+    "doc_15835.txt",
+    "doc_15837.txt"
+  ]
+}

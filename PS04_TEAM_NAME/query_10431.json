@@ -1,0 +1,10 @@
+{
+  "query": "What is Hera’s role as described in the provided texts?",
+  "response": [
+    "doc_6047.txt",
+    "doc_9552.txt",
+    "doc_9550.txt",
+    "doc_10870.txt",
+    "doc_10879.txt"
+  ]
+}

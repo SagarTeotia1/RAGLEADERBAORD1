@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, which composer’s music is used in George Balanchine’s “Apollo”?",
+  "response": [
+    "doc_15663.txt",
+    "doc_15658.txt",
+    "doc_15660.txt",
+    "doc_15657.txt",
+    "doc_15659.txt"
+  ]
+}

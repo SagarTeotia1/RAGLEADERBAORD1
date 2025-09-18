@@ -1,0 +1,10 @@
+{
+  "query": "What city in Nicaragua is described as both the capital and largest city?",
+  "response": [
+    "doc_14501.txt",
+    "doc_14504.txt",
+    "doc_14503.txt",
+    "doc_14508.txt",
+    "doc_14505.txt"
+  ]
+}

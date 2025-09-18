@@ -1,0 +1,10 @@
+{
+  "query": "In what time period did *Barnaby Rudge* initially appear as part of *Master Humphrey's Clock*?",
+  "response": [
+    "doc_11915.txt",
+    "doc_11914.txt",
+    "doc_11911.txt",
+    "doc_11910.txt",
+    "doc_11913.txt"
+  ]
+}

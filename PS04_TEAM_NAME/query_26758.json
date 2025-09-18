@@ -1,0 +1,10 @@
+{
+  "query": "What is one of the final games Brett Hull scored in, according to the HockeyBuzz.com article?",
+  "response": [
+    "doc_15540.txt",
+    "doc_15542.txt",
+    "doc_15537.txt",
+    "doc_15539.txt",
+    "doc_15535.txt"
+  ]
+}

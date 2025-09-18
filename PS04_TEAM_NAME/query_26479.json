@@ -1,0 +1,10 @@
+{
+  "query": "For how many consecutive Primetime Emmy Awards did Julia Louis-Dreyfus receive recognition for her role as Selina Meyer?",
+  "response": [
+    "doc_2263.txt",
+    "doc_4470.txt",
+    "doc_485.txt",
+    "doc_4464.txt",
+    "doc_4462.txt"
+  ]
+}

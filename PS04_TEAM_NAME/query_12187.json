@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what theological doctrine does Goodman Brown’s journey reveal?",
+  "response": [
+    "doc_7122.txt",
+    "doc_7123.txt",
+    "doc_7121.txt",
+    "doc_7124.txt",
+    "doc_7125.txt"
+  ]
+}

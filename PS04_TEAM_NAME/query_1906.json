@@ -1,0 +1,10 @@
+{
+  "query": "What event was being commemorated with the screening at the House of Blues?",
+  "response": [
+    "doc_1140.txt",
+    "doc_12019.txt",
+    "doc_6882.txt",
+    "doc_12024.txt",
+    "doc_1132.txt"
+  ]
+}

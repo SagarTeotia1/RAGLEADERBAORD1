@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what types of actions have U.S. governments engaged in, such as assassination attempts or military interventions?",
+  "response": [
+    "doc_20673.txt",
+    "doc_20678.txt",
+    "doc_20682.txt",
+    "doc_20671.txt",
+    "doc_20676.txt"
+  ]
+}

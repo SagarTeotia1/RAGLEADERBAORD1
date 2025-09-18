@@ -1,0 +1,10 @@
+{
+  "query": "Which songs did Joan Jett and the Blackhearts perform at the concert reviewed in the post-gazette article?",
+  "response": [
+    "doc_22553.txt",
+    "doc_22549.txt",
+    "doc_22554.txt",
+    "doc_22555.txt",
+    "doc_22558.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which NFL teams drafted Bill Lapham?",
+  "response": [
+    "doc_20935.txt",
+    "doc_12997.txt",
+    "doc_13001.txt",
+    "doc_5389.txt",
+    "doc_12995.txt"
+  ]
+}

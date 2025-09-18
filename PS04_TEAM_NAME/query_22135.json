@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the first Major League Soccer All-Star Game take place, and which team won the match?",
+  "response": [
+    "doc_12780.txt",
+    "doc_12779.txt",
+    "doc_15521.txt",
+    "doc_12778.txt",
+    "doc_11358.txt"
+  ]
+}

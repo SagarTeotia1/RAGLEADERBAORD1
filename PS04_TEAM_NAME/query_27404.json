@@ -1,0 +1,10 @@
+{
+  "query": "What type of report is the European Commission planning to release?",
+  "response": [
+    "doc_23845.txt",
+    "doc_4677.txt",
+    "doc_21624.txt",
+    "doc_20849.txt",
+    "doc_2228.txt"
+  ]
+}

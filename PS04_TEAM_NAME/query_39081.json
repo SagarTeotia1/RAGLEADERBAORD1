@@ -1,0 +1,10 @@
+{
+  "query": "Which EU directive prohibits discrimination on the grounds of age in employment and occupation?",
+  "response": [
+    "doc_357.txt",
+    "doc_22865.txt",
+    "doc_14131.txt",
+    "doc_12004.txt",
+    "doc_12005.txt"
+  ]
+}

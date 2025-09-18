@@ -1,0 +1,10 @@
+{
+  "query": "What happened to the actors who played themselves thirty years on in the film *Back to the Future Part II*?",
+  "response": [
+    "doc_8390.txt",
+    "doc_8388.txt",
+    "doc_8389.txt",
+    "doc_8395.txt",
+    "doc_8391.txt"
+  ]
+}

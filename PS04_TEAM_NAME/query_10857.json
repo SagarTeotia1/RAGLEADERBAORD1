@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate increase in the number of unemployed individuals in the EU-27 between 2007 and 2010?",
+  "response": [
+    "doc_6292.txt",
+    "doc_16259.txt",
+    "doc_3966.txt",
+    "doc_6410.txt",
+    "doc_21334.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the initial amount of Arthur’s fortune?",
+  "response": [
+    "doc_22261.txt",
+    "doc_1840.txt",
+    "doc_22245.txt",
+    "doc_22254.txt",
+    "doc_22252.txt"
+  ]
+}

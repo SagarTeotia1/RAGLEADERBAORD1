@@ -1,0 +1,10 @@
+{
+  "query": "In what book of the Bible does the story of Samson’s life primarily take place?",
+  "response": [
+    "doc_8902.txt",
+    "doc_8908.txt",
+    "doc_14535.txt",
+    "doc_14536.txt",
+    "doc_8903.txt"
+  ]
+}

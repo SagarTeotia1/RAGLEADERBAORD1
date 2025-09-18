@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what type of art is *Beowulf*?",
+  "response": [
+    "doc_20395.txt",
+    "doc_14746.txt",
+    "doc_3691.txt",
+    "doc_3692.txt",
+    "doc_3687.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the age of Temple when he received a letter?",
+  "response": [
+    "doc_12674.txt",
+    "doc_20262.txt",
+    "doc_12673.txt",
+    "doc_12672.txt",
+    "doc_15832.txt"
+  ]
+}

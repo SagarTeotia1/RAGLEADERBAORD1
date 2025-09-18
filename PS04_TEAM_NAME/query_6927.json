@@ -1,0 +1,10 @@
+{
+  "query": "What type of vehicles does Detroit Diesel Corporation manufacture?",
+  "response": [
+    "doc_3969.txt",
+    "doc_3968.txt",
+    "doc_17158.txt",
+    "doc_17151.txt",
+    "doc_17154.txt"
+  ]
+}

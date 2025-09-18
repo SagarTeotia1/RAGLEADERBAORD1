@@ -1,0 +1,10 @@
+{
+  "query": "Who was Tsutomu Sato and what was his profession?",
+  "response": [
+    "doc_5768.txt",
+    "doc_22023.txt",
+    "doc_789.txt",
+    "doc_800.txt",
+    "doc_790.txt"
+  ]
+}

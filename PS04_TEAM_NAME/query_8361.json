@@ -1,0 +1,10 @@
+{
+  "query": "On what date did High Representative/Vice-President Ashton provide the referenced answer?",
+  "response": [
+    "doc_4825.txt",
+    "doc_6425.txt",
+    "doc_8324.txt",
+    "doc_22809.txt",
+    "doc_10858.txt"
+  ]
+}

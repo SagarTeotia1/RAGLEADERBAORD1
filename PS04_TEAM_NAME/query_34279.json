@@ -1,0 +1,10 @@
+{
+  "query": "Where did Beethoven write his Heiligenstadt Testament?",
+  "response": [
+    "doc_19938.txt",
+    "doc_19937.txt",
+    "doc_19936.txt",
+    "doc_19935.txt",
+    "doc_14557.txt"
+  ]
+}

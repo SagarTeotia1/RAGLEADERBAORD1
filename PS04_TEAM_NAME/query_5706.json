@@ -1,0 +1,10 @@
+{
+  "query": "Which publishing company released a second book related to Chicago arts and culture?",
+  "response": [
+    "doc_768.txt",
+    "doc_19198.txt",
+    "doc_10088.txt",
+    "doc_22573.txt",
+    "doc_19196.txt"
+  ]
+}

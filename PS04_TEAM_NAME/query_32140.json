@@ -1,0 +1,10 @@
+{
+  "query": "During what historical event was John Simpson Kirkpatrick a stretcher bearer?",
+  "response": [
+    "doc_22459.txt",
+    "doc_16461.txt",
+    "doc_192.txt",
+    "doc_18671.txt",
+    "doc_206.txt"
+  ]
+}

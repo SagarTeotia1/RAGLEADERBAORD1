@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is a potential consequence of the sun’s absence on Earth?",
+  "response": [
+    "doc_21841.txt",
+    "doc_21840.txt",
+    "doc_21839.txt",
+    "doc_21845.txt",
+    "doc_21843.txt"
+  ]
+}

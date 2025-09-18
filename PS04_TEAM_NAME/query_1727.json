@@ -1,0 +1,10 @@
+{
+  "query": "What actions did the EU Foreign Affairs Council take regarding the Syrian regime?",
+  "response": [
+    "doc_15264.txt",
+    "doc_987.txt",
+    "doc_15263.txt",
+    "doc_15262.txt",
+    "doc_15257.txt"
+  ]
+}

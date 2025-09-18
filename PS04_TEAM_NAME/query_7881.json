@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is Burt Reynolds’ character’s primary motivation in *Sharky’s Machine*?",
+  "response": [
+    "doc_4578.txt",
+    "doc_4582.txt",
+    "doc_4580.txt",
+    "doc_4581.txt",
+    "doc_4577.txt"
+  ]
+}

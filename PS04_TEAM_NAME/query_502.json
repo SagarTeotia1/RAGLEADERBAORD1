@@ -1,0 +1,10 @@
+{
+  "query": "Who trademarked the trade name “Señorita Mexico” in the United States, and where are their headquarters located?",
+  "response": [
+    "doc_10214.txt",
+    "doc_10213.txt",
+    "doc_10220.txt",
+    "doc_10215.txt",
+    "doc_10216.txt"
+  ]
+}

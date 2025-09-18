@@ -1,0 +1,10 @@
+{
+  "query": "When did the Betty Ford Center open?",
+  "response": [
+    "doc_438.txt",
+    "doc_435.txt",
+    "doc_444.txt",
+    "doc_437.txt",
+    "doc_450.txt"
+  ]
+}

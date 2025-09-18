@@ -1,0 +1,10 @@
+{
+  "query": "What specific pilot projects has the Council agreed to support, as outlined in the passage?",
+  "response": [
+    "doc_17518.txt",
+    "doc_17513.txt",
+    "doc_17517.txt",
+    "doc_17140.txt",
+    "doc_17509.txt"
+  ]
+}

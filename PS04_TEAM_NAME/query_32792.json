@@ -1,0 +1,10 @@
+{
+  "query": "What award was nominated for a mockup of the WWE Hall of Fame created by Rod Hunt?",
+  "response": [
+    "doc_5439.txt",
+    "doc_2785.txt",
+    "doc_2796.txt",
+    "doc_2789.txt",
+    "doc_5443.txt"
+  ]
+}

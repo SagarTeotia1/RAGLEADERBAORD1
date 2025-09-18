@@ -1,0 +1,10 @@
+{
+  "query": "Which country requested to participate in some of the provisions of the Schengen acquis in 2000?",
+  "response": [
+    "doc_7288.txt",
+    "doc_7290.txt",
+    "doc_17239.txt",
+    "doc_5634.txt",
+    "doc_7287.txt"
+  ]
+}

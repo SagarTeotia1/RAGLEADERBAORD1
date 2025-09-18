@@ -1,0 +1,10 @@
+{
+  "query": "How did Michael Jackson spend much of his adult life?",
+  "response": [
+    "doc_7603.txt",
+    "doc_7613.txt",
+    "doc_7619.txt",
+    "doc_7609.txt",
+    "doc_7608.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the Commission's Legal Service, are the fishing activities in question considered legal?",
+  "response": [
+    "doc_7434.txt",
+    "doc_20398.txt",
+    "doc_10572.txt",
+    "doc_12107.txt",
+    "doc_1420.txt"
+  ]
+}

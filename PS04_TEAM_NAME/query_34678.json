@@ -1,0 +1,10 @@
+{
+  "query": "Who was Michael Jordan associated with, according to the provided text?",
+  "response": [
+    "doc_20201.txt",
+    "doc_20189.txt",
+    "doc_20203.txt",
+    "doc_20200.txt",
+    "doc_20188.txt"
+  ]
+}

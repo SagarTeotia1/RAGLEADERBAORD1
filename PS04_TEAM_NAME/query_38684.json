@@ -1,0 +1,10 @@
+{
+  "query": "Who produced *Hot Summer Night (Oh La La La)*, and what song did it sample?",
+  "response": [
+    "doc_11426.txt",
+    "doc_19991.txt",
+    "doc_20559.txt",
+    "doc_903.txt",
+    "doc_6767.txt"
+  ]
+}

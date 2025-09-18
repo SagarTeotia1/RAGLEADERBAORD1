@@ -1,0 +1,10 @@
+{
+  "query": "What defines the “manager” of a farm holding, as per the Commission’s definition?",
+  "response": [
+    "doc_18375.txt",
+    "doc_8463.txt",
+    "doc_19973.txt",
+    "doc_17064.txt",
+    "doc_20757.txt"
+  ]
+}

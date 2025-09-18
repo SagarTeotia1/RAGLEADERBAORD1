@@ -1,0 +1,10 @@
+{
+  "query": "Which series of novels by Patrick O’Brian focuses on the friendship between a captain and his ship’s surgeon during the Napoleonic Wars?",
+  "response": [
+    "doc_9031.txt",
+    "doc_9030.txt",
+    "doc_9032.txt",
+    "doc_9033.txt",
+    "doc_9035.txt"
+  ]
+}

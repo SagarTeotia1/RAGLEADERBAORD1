@@ -1,0 +1,10 @@
+{
+  "query": "In 1914, what action did Germany take regarding a neutral country?",
+  "response": [
+    "doc_23516.txt",
+    "doc_23519.txt",
+    "doc_23521.txt",
+    "doc_10772.txt",
+    "doc_17962.txt"
+  ]
+}

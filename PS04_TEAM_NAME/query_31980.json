@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the character played by Jonathan Taylor Thomas on “Home Improvement”?",
+  "response": [
+    "doc_18636.txt",
+    "doc_18629.txt",
+    "doc_18628.txt",
+    "doc_18632.txt",
+    "doc_18634.txt"
+  ]
+}

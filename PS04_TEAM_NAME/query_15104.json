@@ -1,0 +1,10 @@
+{
+  "query": "Which restaurant in Barcelona is mentioned as serving a simple and prevalent dish?",
+  "response": [
+    "doc_8766.txt",
+    "doc_8764.txt",
+    "doc_8765.txt",
+    "doc_15003.txt",
+    "doc_1007.txt"
+  ]
+}

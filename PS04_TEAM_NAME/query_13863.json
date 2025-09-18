@@ -1,0 +1,10 @@
+{
+  "query": "What is one of the teams owned by AEG that is based in Los Angeles?",
+  "response": [
+    "doc_10517.txt",
+    "doc_8062.txt",
+    "doc_10513.txt",
+    "doc_8058.txt",
+    "doc_10516.txt"
+  ]
+}

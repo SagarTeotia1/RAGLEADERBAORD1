@@ -1,0 +1,10 @@
+{
+  "query": "What was Beale Street primarily known as before it was annexed into the City of Memphis?",
+  "response": [
+    "doc_1911.txt",
+    "doc_1910.txt",
+    "doc_1913.txt",
+    "doc_1909.txt",
+    "doc_1906.txt"
+  ]
+}

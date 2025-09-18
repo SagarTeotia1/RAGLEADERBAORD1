@@ -1,0 +1,10 @@
+{
+  "query": "Which players were inducted into the Hockey Hall of Fame in 2009?",
+  "response": [
+    "doc_15537.txt",
+    "doc_15536.txt",
+    "doc_2001.txt",
+    "doc_15542.txt",
+    "doc_1995.txt"
+  ]
+}

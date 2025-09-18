@@ -1,0 +1,10 @@
+{
+  "query": "In what year did The Prodigy perform “Breathe” at the Brixton Academy?",
+  "response": [
+    "doc_17722.txt",
+    "doc_17728.txt",
+    "doc_17725.txt",
+    "doc_17721.txt",
+    "doc_17729.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did Stephen marry Ann Amelia?",
+  "response": [
+    "doc_19552.txt",
+    "doc_5789.txt",
+    "doc_7335.txt",
+    "doc_17292.txt",
+    "doc_17291.txt"
+  ]
+}

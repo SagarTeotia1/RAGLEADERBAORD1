@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked documents, what is Elvis Presley’s connection to Graceland?",
+  "response": [
+    "doc_16336.txt",
+    "doc_6857.txt",
+    "doc_16830.txt",
+    "doc_7610.txt",
+    "doc_15341.txt"
+  ]
+}

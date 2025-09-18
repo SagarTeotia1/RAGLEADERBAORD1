@@ -1,0 +1,10 @@
+{
+  "query": "What was Benjamin Franklin’s role after the American Revolution?",
+  "response": [
+    "doc_18662.txt",
+    "doc_42.txt",
+    "doc_53.txt",
+    "doc_41.txt",
+    "doc_51.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate annual amount of funding provided to Northern Ireland for peace-building projects?",
+  "response": [
+    "doc_4146.txt",
+    "doc_1255.txt",
+    "doc_1256.txt",
+    "doc_17605.txt",
+    "doc_13165.txt"
+  ]
+}

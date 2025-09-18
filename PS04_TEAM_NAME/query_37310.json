@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary cause of the Earth and Moon's gravitational interaction?",
+  "response": [
+    "doc_21846.txt",
+    "doc_12277.txt",
+    "doc_12274.txt",
+    "doc_21840.txt",
+    "doc_12280.txt"
+  ]
+}

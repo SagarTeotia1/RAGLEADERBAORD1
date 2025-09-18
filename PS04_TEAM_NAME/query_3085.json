@@ -1,0 +1,10 @@
+{
+  "query": "To whom should a question about a contract with Scholz & Friends be directed?",
+  "response": [
+    "doc_11174.txt",
+    "doc_1181.txt",
+    "doc_1185.txt",
+    "doc_11171.txt",
+    "doc_11167.txt"
+  ]
+}

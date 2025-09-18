@@ -1,0 +1,10 @@
+{
+  "query": "What kind of music did Cornell Campbell describe as “sweet melodies”?",
+  "response": [
+    "doc_10197.txt",
+    "doc_7782.txt",
+    "doc_10198.txt",
+    "doc_10109.txt",
+    "doc_7664.txt"
+  ]
+}

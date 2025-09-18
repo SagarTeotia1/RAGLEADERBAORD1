@@ -1,0 +1,10 @@
+{
+  "query": "What film preceded “Titanic” in James Cameron’s filmography, according to the provided links?",
+  "response": [
+    "doc_4985.txt",
+    "doc_4991.txt",
+    "doc_4989.txt",
+    "doc_4990.txt",
+    "doc_4987.txt"
+  ]
+}

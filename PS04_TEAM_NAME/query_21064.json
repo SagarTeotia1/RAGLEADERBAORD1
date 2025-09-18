@@ -1,0 +1,10 @@
+{
+  "query": "What specific emissions are MEPs suggesting should be included in the European Union’s strategy to reduce atmospheric emissions from seagoing ships?",
+  "response": [
+    "doc_12158.txt",
+    "doc_319.txt",
+    "doc_5615.txt",
+    "doc_23620.txt",
+    "doc_9205.txt"
+  ]
+}

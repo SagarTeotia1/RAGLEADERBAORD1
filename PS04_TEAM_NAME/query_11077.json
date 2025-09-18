@@ -1,0 +1,10 @@
+{
+  "query": "How many individuals spoke under the 'catch-the-eye' procedure during the debate on the situation of the Jordan River?",
+  "response": [
+    "doc_6408.txt",
+    "doc_6407.txt",
+    "doc_6409.txt",
+    "doc_6401.txt",
+    "doc_10940.txt"
+  ]
+}

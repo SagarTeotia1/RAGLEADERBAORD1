@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Parliament’s concern regarding the progress of the European agenda in combating terrorism?",
+  "response": [
+    "doc_15132.txt",
+    "doc_22582.txt",
+    "doc_15134.txt",
+    "doc_22583.txt",
+    "doc_15133.txt"
+  ]
+}

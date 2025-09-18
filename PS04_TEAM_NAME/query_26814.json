@@ -1,0 +1,10 @@
+{
+  "query": "Which coach led the 1981 and 1994 Nebraska Cornhuskers football teams?",
+  "response": [
+    "doc_24240.txt",
+    "doc_24242.txt",
+    "doc_24235.txt",
+    "doc_24244.txt",
+    "doc_24234.txt"
+  ]
+}

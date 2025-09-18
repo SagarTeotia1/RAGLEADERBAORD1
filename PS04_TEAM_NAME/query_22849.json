@@ -1,0 +1,10 @@
+{
+  "query": "Where was the International Court of Justice located, as referenced in the motion?",
+  "response": [
+    "doc_15233.txt",
+    "doc_12841.txt",
+    "doc_12846.txt",
+    "doc_4217.txt",
+    "doc_12840.txt"
+  ]
+}

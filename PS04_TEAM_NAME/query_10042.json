@@ -1,0 +1,10 @@
+{
+  "query": "What specific action is the passage calling for regarding Israeli military operations in Gaza?",
+  "response": [
+    "doc_5821.txt",
+    "doc_5822.txt",
+    "doc_5823.txt",
+    "doc_20930.txt",
+    "doc_8443.txt"
+  ]
+}

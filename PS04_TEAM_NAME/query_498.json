@@ -1,0 +1,10 @@
+{
+  "query": "Which NBC sitcom featured six main cast members including Rachel Green and Joey Tribbiani?",
+  "response": [
+    "doc_306.txt",
+    "doc_1624.txt",
+    "doc_309.txt",
+    "doc_7193.txt",
+    "doc_7188.txt"
+  ]
+}

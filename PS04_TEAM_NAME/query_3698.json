@@ -1,0 +1,10 @@
+{
+  "query": "How many Republican elected officials are in Brooklyn, according to the passage?",
+  "response": [
+    "doc_5979.txt",
+    "doc_5981.txt",
+    "doc_3813.txt",
+    "doc_2177.txt",
+    "doc_3814.txt"
+  ]
+}

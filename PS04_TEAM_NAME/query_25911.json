@@ -1,0 +1,10 @@
+{
+  "query": "What specific lyric does David Bowie include in the passage?",
+  "response": [
+    "doc_15060.txt",
+    "doc_15064.txt",
+    "doc_15061.txt",
+    "doc_15065.txt",
+    "doc_15062.txt"
+  ]
+}

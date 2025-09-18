@@ -1,0 +1,10 @@
+{
+  "query": "Which record labels does Cocaine City Records now operate under?",
+  "response": [
+    "doc_4737.txt",
+    "doc_4736.txt",
+    "doc_8021.txt",
+    "doc_8025.txt",
+    "doc_2788.txt"
+  ]
+}

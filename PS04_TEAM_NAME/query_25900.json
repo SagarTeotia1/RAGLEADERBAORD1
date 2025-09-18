@@ -1,0 +1,10 @@
+{
+  "query": "Besides David Bowie, which other artist is highlighted in one of the linked articles as a significant musical figure?",
+  "response": [
+    "doc_15064.txt",
+    "doc_15061.txt",
+    "doc_15065.txt",
+    "doc_15060.txt",
+    "doc_2793.txt"
+  ]
+}

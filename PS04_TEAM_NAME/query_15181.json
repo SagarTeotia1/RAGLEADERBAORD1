@@ -1,0 +1,10 @@
+{
+  "query": "What war did Jeffrey serve in?",
+  "response": [
+    "doc_3384.txt",
+    "doc_19572.txt",
+    "doc_10775.txt",
+    "doc_2683.txt",
+    "doc_10769.txt"
+  ]
+}

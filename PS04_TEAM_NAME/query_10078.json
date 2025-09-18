@@ -1,0 +1,10 @@
+{
+  "query": "When did Mr. Rehn provide the information referenced in the passage?",
+  "response": [
+    "doc_22280.txt",
+    "doc_3000.txt",
+    "doc_2084.txt",
+    "doc_2986.txt",
+    "doc_12527.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of opera is “Amahl and the Night Visitors”?",
+  "response": [
+    "doc_10455.txt",
+    "doc_10466.txt",
+    "doc_10471.txt",
+    "doc_10464.txt",
+    "doc_10465.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the most common murder weapon used in Los Angeles after 1850?",
+  "response": [
+    "doc_5329.txt",
+    "doc_5331.txt",
+    "doc_8781.txt",
+    "doc_8782.txt",
+    "doc_9002.txt"
+  ]
+}

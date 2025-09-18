@@ -1,0 +1,10 @@
+{
+  "query": "During what period were there no lynchings of African Americans, according to the provided text?",
+  "response": [
+    "doc_3809.txt",
+    "doc_8940.txt",
+    "doc_4966.txt",
+    "doc_2778.txt",
+    "doc_4974.txt"
+  ]
+}

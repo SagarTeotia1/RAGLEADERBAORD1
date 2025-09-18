@@ -1,0 +1,10 @@
+{
+  "query": "What film, based on an Edgar Rice Burroughs story, was mentioned alongside *The Stand* and *The Last Days of Eden*?",
+  "response": [
+    "doc_3728.txt",
+    "doc_3718.txt",
+    "doc_3727.txt",
+    "doc_7692.txt",
+    "doc_3717.txt"
+  ]
+}

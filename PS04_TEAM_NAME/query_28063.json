@@ -1,0 +1,10 @@
+{
+  "query": "When was Brasilia, the capital city of Brazil, inaugurated?",
+  "response": [
+    "doc_16291.txt",
+    "doc_16284.txt",
+    "doc_16288.txt",
+    "doc_16286.txt",
+    "doc_16293.txt"
+  ]
+}

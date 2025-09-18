@@ -1,0 +1,10 @@
+{
+  "query": "Which Indian tribes ceded land in the River valley that linked South Bend and Michigan City?",
+  "response": [
+    "doc_19368.txt",
+    "doc_1641.txt",
+    "doc_1637.txt",
+    "doc_1636.txt",
+    "doc_1650.txt"
+  ]
+}

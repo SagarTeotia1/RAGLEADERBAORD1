@@ -1,0 +1,10 @@
+{
+  "query": "What was Boaz Cherotich’s role in the investigation of a man’s murder in Kenya?",
+  "response": [
+    "doc_4714.txt",
+    "doc_4715.txt",
+    "doc_4720.txt",
+    "doc_4717.txt",
+    "doc_4722.txt"
+  ]
+}

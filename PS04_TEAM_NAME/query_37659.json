@@ -1,0 +1,10 @@
+{
+  "query": "What was P.T. Barnum’s reputation during Jenny Lind’s tour, according to one of the provided sources?",
+  "response": [
+    "doc_22083.txt",
+    "doc_22082.txt",
+    "doc_22080.txt",
+    "doc_22081.txt",
+    "doc_22078.txt"
+  ]
+}

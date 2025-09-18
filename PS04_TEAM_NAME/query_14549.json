@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked documents, how much capital investment was generated in Ontario?",
+  "response": [
+    "doc_16391.txt",
+    "doc_2254.txt",
+    "doc_5653.txt",
+    "doc_1620.txt",
+    "doc_8814.txt"
+  ]
+}

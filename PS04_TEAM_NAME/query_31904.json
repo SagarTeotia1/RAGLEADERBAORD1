@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what happened to Drake McHugh as a result of an operation?",
+  "response": [
+    "doc_13745.txt",
+    "doc_10.txt",
+    "doc_13749.txt",
+    "doc_5059.txt",
+    "doc_5060.txt"
+  ]
+}

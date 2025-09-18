@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a song by Hilary Duff that is listed in the provided text?",
+  "response": [
+    "doc_19840.txt",
+    "doc_3338.txt",
+    "doc_2345.txt",
+    "doc_20293.txt",
+    "doc_17802.txt"
+  ]
+}

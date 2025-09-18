@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Universidad Católica Santo Domingo established?",
+  "response": [
+    "doc_22785.txt",
+    "doc_22783.txt",
+    "doc_22786.txt",
+    "doc_22787.txt",
+    "doc_22789.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, what three things were famous about the city in the seventh century B.C.?",
+  "response": [
+    "doc_13705.txt",
+    "doc_5424.txt",
+    "doc_5428.txt",
+    "doc_8344.txt",
+    "doc_22405.txt"
+  ]
+}

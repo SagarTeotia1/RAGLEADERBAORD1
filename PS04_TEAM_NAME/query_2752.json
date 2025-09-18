@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how much does the water level change between the two chambers of the Soo Locks?",
+  "response": [
+    "doc_1651.txt",
+    "doc_1633.txt",
+    "doc_1634.txt",
+    "doc_1646.txt",
+    "doc_1647.txt"
+  ]
+}

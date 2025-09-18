@@ -1,0 +1,10 @@
+{
+  "query": "Which television shows has Terry Christian presented?",
+  "response": [
+    "doc_4027.txt",
+    "doc_5212.txt",
+    "doc_469.txt",
+    "doc_2113.txt",
+    "doc_18435.txt"
+  ]
+}

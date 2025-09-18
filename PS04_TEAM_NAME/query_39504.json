@@ -1,0 +1,10 @@
+{
+  "query": "In 1997, what type of flower was unveiled as the darkest species by two Dutch growers?",
+  "response": [
+    "doc_23128.txt",
+    "doc_23145.txt",
+    "doc_23134.txt",
+    "doc_23136.txt",
+    "doc_1356.txt"
+  ]
+}

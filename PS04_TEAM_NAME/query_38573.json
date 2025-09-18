@@ -1,0 +1,10 @@
+{
+  "query": "What was noted as the “Best. Musical of 1980” regarding the production of *Evita*?",
+  "response": [
+    "doc_22622.txt",
+    "doc_22624.txt",
+    "doc_22630.txt",
+    "doc_22628.txt",
+    "doc_22631.txt"
+  ]
+}

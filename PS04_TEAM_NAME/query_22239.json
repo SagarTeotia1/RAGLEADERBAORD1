@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, who are Professor Milton Friedman and Friedrich Hayek?",
+  "response": [
+    "doc_12812.txt",
+    "doc_18251.txt",
+    "doc_12821.txt",
+    "doc_18250.txt",
+    "doc_12825.txt"
+  ]
+}

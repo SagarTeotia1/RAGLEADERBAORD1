@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was Richard Scrushy directed to do?",
+  "response": [
+    "doc_1921.txt",
+    "doc_18.txt",
+    "doc_20.txt",
+    "doc_17.txt",
+    "doc_4851.txt"
+  ]
+}

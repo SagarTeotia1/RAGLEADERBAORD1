@@ -1,0 +1,10 @@
+{
+  "query": "What specific rules were adopted by the European Parliament to improve the supervision of the financial system?",
+  "response": [
+    "doc_5623.txt",
+    "doc_5622.txt",
+    "doc_18309.txt",
+    "doc_5624.txt",
+    "doc_14841.txt"
+  ]
+}

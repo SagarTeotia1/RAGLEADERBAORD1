@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Kathy Bates make her film debut in “Taking Off”?",
+  "response": [
+    "doc_22745.txt",
+    "doc_22746.txt",
+    "doc_22744.txt",
+    "doc_22747.txt",
+    "doc_22750.txt"
+  ]
+}

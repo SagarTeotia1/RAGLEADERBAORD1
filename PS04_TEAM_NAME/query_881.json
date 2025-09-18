@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, who played Clark Kent’s teenage love interest in Smallville?",
+  "response": [
+    "doc_494.txt",
+    "doc_498.txt",
+    "doc_495.txt",
+    "doc_500.txt",
+    "doc_497.txt"
+  ]
+}

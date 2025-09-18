@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary role of the Best Available Techniques (BAT) reference documents (BREFs) in the context of the IPPC Directive?",
+  "response": [
+    "doc_20109.txt",
+    "doc_8398.txt",
+    "doc_20110.txt",
+    "doc_16396.txt",
+    "doc_18024.txt"
+  ]
+}

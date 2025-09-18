@@ -1,0 +1,10 @@
+{
+  "query": "What was the total amount of expenses incurred by the Council General Secretariat under the mentioned rules in 2008?",
+  "response": [
+    "doc_14912.txt",
+    "doc_10308.txt",
+    "doc_13234.txt",
+    "doc_22210.txt",
+    "doc_22229.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the location of the Bloomingdale's store mentioned in the text?",
+  "response": [
+    "doc_22587.txt",
+    "doc_22592.txt",
+    "doc_22585.txt",
+    "doc_21997.txt",
+    "doc_21996.txt"
+  ]
+}

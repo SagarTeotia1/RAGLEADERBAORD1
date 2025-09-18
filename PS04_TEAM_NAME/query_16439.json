@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a key concept related to power in Medea’s story?",
+  "response": [
+    "doc_9547.txt",
+    "doc_9556.txt",
+    "doc_9553.txt",
+    "doc_9554.txt",
+    "doc_9555.txt"
+  ]
+}

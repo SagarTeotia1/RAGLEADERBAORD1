@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the origin of “The Names of Plants” book?",
+  "response": [
+    "doc_13574.txt",
+    "doc_14367.txt",
+    "doc_1459.txt",
+    "doc_14373.txt",
+    "doc_14371.txt"
+  ]
+}

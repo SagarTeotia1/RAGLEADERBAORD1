@@ -1,0 +1,10 @@
+{
+  "query": "What is the year of the movie \"Kony 2012\"?",
+  "response": [
+    "doc_8317.txt",
+    "doc_8319.txt",
+    "doc_21459.txt",
+    "doc_10023.txt",
+    "doc_2135.txt"
+  ]
+}

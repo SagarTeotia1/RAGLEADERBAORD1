@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, who is the narrator of the story of Pinocchio?",
+  "response": [
+    "doc_20622.txt",
+    "doc_20619.txt",
+    "doc_20611.txt",
+    "doc_20614.txt",
+    "doc_20615.txt"
+  ]
+}

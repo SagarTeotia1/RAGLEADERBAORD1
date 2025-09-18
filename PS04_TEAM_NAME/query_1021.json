@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the hotel that features Chandeliers from New York’s Plaza Hotel?",
+  "response": [
+    "doc_573.txt",
+    "doc_572.txt",
+    "doc_574.txt",
+    "doc_563.txt",
+    "doc_565.txt"
+  ]
+}

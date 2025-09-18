@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate distance between the THSR Taichung Station and Hsinchu?",
+  "response": [
+    "doc_20224.txt",
+    "doc_20225.txt",
+    "doc_20223.txt",
+    "doc_16759.txt",
+    "doc_9857.txt"
+  ]
+}

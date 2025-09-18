@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Ronald Reagan play the role of Drake McHugh in *Kings Row*?",
+  "response": [
+    "doc_18600.txt",
+    "doc_18598.txt",
+    "doc_18597.txt",
+    "doc_18595.txt",
+    "doc_18593.txt"
+  ]
+}

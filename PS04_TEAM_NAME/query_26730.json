@@ -1,0 +1,10 @@
+{
+  "query": "What types of texts are referenced in relation to the “Romantic myths of the origin of man”?",
+  "response": [
+    "doc_16067.txt",
+    "doc_15529.txt",
+    "doc_15530.txt",
+    "doc_16070.txt",
+    "doc_20264.txt"
+  ]
+}

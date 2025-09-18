@@ -1,0 +1,10 @@
+{
+  "query": "What is a Carnegie library?",
+  "response": [
+    "doc_4248.txt",
+    "doc_4247.txt",
+    "doc_4246.txt",
+    "doc_4242.txt",
+    "doc_4241.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What initiatives have been passed in California, Arizona, and Massachusetts regarding bilingual education?",
+  "response": [
+    "doc_11398.txt",
+    "doc_11400.txt",
+    "doc_11399.txt",
+    "doc_11404.txt",
+    "doc_11405.txt"
+  ]
+}

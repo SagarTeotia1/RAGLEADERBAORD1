@@ -1,0 +1,10 @@
+{
+  "query": "Which action related to the audiovisual industry had a 100% funding rate in the “Media Plus” category?",
+  "response": [
+    "doc_18507.txt",
+    "doc_22226.txt",
+    "doc_18506.txt",
+    "doc_23002.txt",
+    "doc_17621.txt"
+  ]
+}

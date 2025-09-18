@@ -1,0 +1,10 @@
+{
+  "query": "What is one of the criticisms leveled against manufacturers regarding repairability, as described in the Smithsonian Magazine article?",
+  "response": [
+    "doc_1713.txt",
+    "doc_8705.txt",
+    "doc_17660.txt",
+    "doc_1712.txt",
+    "doc_1699.txt"
+  ]
+}

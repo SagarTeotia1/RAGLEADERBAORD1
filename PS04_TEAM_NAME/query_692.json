@@ -1,0 +1,10 @@
+{
+  "query": "According to Jamie Oliver, what makes a fish finger sandwich a particularly enjoyable dish?",
+  "response": [
+    "doc_14349.txt",
+    "doc_14362.txt",
+    "doc_14356.txt",
+    "doc_14352.txt",
+    "doc_14350.txt"
+  ]
+}

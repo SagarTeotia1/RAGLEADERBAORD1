@@ -1,0 +1,10 @@
+{
+  "query": "Who was Edgar Allan Poe, according to the provided text?",
+  "response": [
+    "doc_14007.txt",
+    "doc_14011.txt",
+    "doc_4148.txt",
+    "doc_4147.txt",
+    "doc_4151.txt"
+  ]
+}

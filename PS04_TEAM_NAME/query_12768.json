@@ -1,0 +1,10 @@
+{
+  "query": "Which figure, alongside W.E.B. Du Bois, was influential in conceiving a united African movement?",
+  "response": [
+    "doc_7416.txt",
+    "doc_7425.txt",
+    "doc_7414.txt",
+    "doc_7421.txt",
+    "doc_7422.txt"
+  ]
+}

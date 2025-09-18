@@ -1,0 +1,10 @@
+{
+  "query": "According to several articles, what location is featured prominently in Marco Rubio’s ad?",
+  "response": [
+    "doc_15172.txt",
+    "doc_15171.txt",
+    "doc_15169.txt",
+    "doc_15168.txt",
+    "doc_15174.txt"
+  ]
+}

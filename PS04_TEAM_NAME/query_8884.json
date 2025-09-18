@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what types of stories are being told about the Vietnam War (e.g., oral histories, coming-of-age tales)?",
+  "response": [
+    "doc_4732.txt",
+    "doc_5131.txt",
+    "doc_6483.txt",
+    "doc_6482.txt",
+    "doc_4733.txt"
+  ]
+}

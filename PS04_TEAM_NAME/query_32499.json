@@ -1,0 +1,10 @@
+{
+  "query": "Which Billboard award did Vonda Shepard’s duet with Dan Hill receive in 1987?",
+  "response": [
+    "doc_18968.txt",
+    "doc_18969.txt",
+    "doc_18971.txt",
+    "doc_18970.txt",
+    "doc_18972.txt"
+  ]
+}

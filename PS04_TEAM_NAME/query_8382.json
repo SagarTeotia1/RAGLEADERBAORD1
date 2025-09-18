@@ -1,0 +1,10 @@
+{
+  "query": "If Hillary Clinton had to step down, who was another possible choice to replace her, as mentioned in the Heavy.com article?",
+  "response": [
+    "doc_4845.txt",
+    "doc_15234.txt",
+    "doc_9121.txt",
+    "doc_16613.txt",
+    "doc_15229.txt"
+  ]
+}

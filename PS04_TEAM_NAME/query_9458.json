@@ -1,0 +1,10 @@
+{
+  "query": "M. John Davis sent vessels to discover a passage between ______.",
+  "response": [
+    "doc_5456.txt",
+    "doc_5457.txt",
+    "doc_22940.txt",
+    "doc_9614.txt",
+    "doc_11011.txt"
+  ]
+}

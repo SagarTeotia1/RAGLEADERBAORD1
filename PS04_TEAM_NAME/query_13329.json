@@ -1,0 +1,10 @@
+{
+  "query": "How many deaths have resulted from clashes between communities in Nigeria in recent years?",
+  "response": [
+    "doc_1824.txt",
+    "doc_1825.txt",
+    "doc_2316.txt",
+    "doc_20649.txt",
+    "doc_2315.txt"
+  ]
+}

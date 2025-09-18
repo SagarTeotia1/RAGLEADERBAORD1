@@ -1,0 +1,10 @@
+{
+  "query": "What terrorist organization did Sergio D’Elia once belong to?",
+  "response": [
+    "doc_12237.txt",
+    "doc_18785.txt",
+    "doc_18782.txt",
+    "doc_23440.txt",
+    "doc_23162.txt"
+  ]
+}

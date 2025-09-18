@@ -1,0 +1,10 @@
+{
+  "query": "What happened that led to George VI becoming king?",
+  "response": [
+    "doc_9756.txt",
+    "doc_9757.txt",
+    "doc_9759.txt",
+    "doc_9755.txt",
+    "doc_9767.txt"
+  ]
+}

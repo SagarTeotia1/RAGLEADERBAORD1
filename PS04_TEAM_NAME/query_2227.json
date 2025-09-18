@@ -1,0 +1,10 @@
+{
+  "query": "When was Arizmendi Bakery founded?",
+  "response": [
+    "doc_1319.txt",
+    "doc_1318.txt",
+    "doc_8951.txt",
+    "doc_23462.txt",
+    "doc_23451.txt"
+  ]
+}

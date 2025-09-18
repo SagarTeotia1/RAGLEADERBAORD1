@@ -1,0 +1,10 @@
+{
+  "query": "What is the Old Post Office (Pullman, Washington) currently used as?",
+  "response": [
+    "doc_19970.txt",
+    "doc_673.txt",
+    "doc_19972.txt",
+    "doc_19971.txt",
+    "doc_671.txt"
+  ]
+}

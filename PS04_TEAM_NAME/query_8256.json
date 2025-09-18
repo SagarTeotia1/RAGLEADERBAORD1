@@ -1,0 +1,10 @@
+{
+  "query": "What was Michael Foot’s role in the Labour party between 1980 and 1983?",
+  "response": [
+    "doc_4774.txt",
+    "doc_4775.txt",
+    "doc_4773.txt",
+    "doc_4772.txt",
+    "doc_4777.txt"
+  ]
+}

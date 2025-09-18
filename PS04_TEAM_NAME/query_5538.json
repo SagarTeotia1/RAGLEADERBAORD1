@@ -1,0 +1,10 @@
+{
+  "query": "Who is the only woman director to have ever received the Palme d'Or at Cannes?",
+  "response": [
+    "doc_3227.txt",
+    "doc_3224.txt",
+    "doc_3222.txt",
+    "doc_3226.txt",
+    "doc_3219.txt"
+  ]
+}

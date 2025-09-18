@@ -1,0 +1,10 @@
+{
+  "query": "What categories of vehicles are now required to have seat belts available according to the Commission’s proposal?",
+  "response": [
+    "doc_8449.txt",
+    "doc_8450.txt",
+    "doc_4547.txt",
+    "doc_8445.txt",
+    "doc_8446.txt"
+  ]
+}

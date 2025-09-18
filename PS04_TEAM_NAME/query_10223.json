@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the secret project approved by President Truman to improve the facilities at Camp David?",
+  "response": [
+    "doc_5926.txt",
+    "doc_9946.txt",
+    "doc_11846.txt",
+    "doc_18396.txt",
+    "doc_886.txt"
+  ]
+}

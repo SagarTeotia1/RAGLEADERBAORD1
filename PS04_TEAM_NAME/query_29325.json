@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the James Bond-inspired New Year’s Eve Extravaganza?",
+  "response": [
+    "doc_17070.txt",
+    "doc_17069.txt",
+    "doc_21350.txt",
+    "doc_21342.txt",
+    "doc_21341.txt"
+  ]
+}

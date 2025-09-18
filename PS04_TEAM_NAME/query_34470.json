@@ -1,0 +1,10 @@
+{
+  "query": "Which band performed the song “Jeremy” on a circular moving platform?",
+  "response": [
+    "doc_20050.txt",
+    "doc_20054.txt",
+    "doc_20041.txt",
+    "doc_20043.txt",
+    "doc_20044.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did George Frideric Handel become a naturalized British subject?",
+  "response": [
+    "doc_21068.txt",
+    "doc_21074.txt",
+    "doc_3840.txt",
+    "doc_9768.txt",
+    "doc_21963.txt"
+  ]
+}

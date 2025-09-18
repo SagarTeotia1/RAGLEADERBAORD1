@@ -1,0 +1,10 @@
+{
+  "query": "What did Tim do after graduating from Harvard Business School?",
+  "response": [
+    "doc_15853.txt",
+    "doc_15852.txt",
+    "doc_19102.txt",
+    "doc_19635.txt",
+    "doc_8983.txt"
+  ]
+}

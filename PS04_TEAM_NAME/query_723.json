@@ -1,0 +1,10 @@
+{
+  "query": "What did Mick pluck from a block, referencing a character from “The Difference Engine”?",
+  "response": [
+    "doc_6570.txt",
+    "doc_2821.txt",
+    "doc_2723.txt",
+    "doc_2738.txt",
+    "doc_6352.txt"
+  ]
+}

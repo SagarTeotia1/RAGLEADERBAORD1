@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of the draft opinion discussed by the EMPL Committee?",
+  "response": [
+    "doc_2760.txt",
+    "doc_18876.txt",
+    "doc_2458.txt",
+    "doc_9874.txt",
+    "doc_15566.txt"
+  ]
+}

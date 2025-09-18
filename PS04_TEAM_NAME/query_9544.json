@@ -1,0 +1,10 @@
+{
+  "query": "In what country was Ivo Moring born, and what type of music did he initially work with before becoming a producer?",
+  "response": [
+    "doc_5500.txt",
+    "doc_1421.txt",
+    "doc_1423.txt",
+    "doc_1425.txt",
+    "doc_1424.txt"
+  ]
+}

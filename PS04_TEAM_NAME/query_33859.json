@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Lisa Simpson in “The Simpson Family Smile-Time Variety Hour”?",
+  "response": [
+    "doc_7716.txt",
+    "doc_17776.txt",
+    "doc_6683.txt",
+    "doc_19705.txt",
+    "doc_6684.txt"
+  ]
+}

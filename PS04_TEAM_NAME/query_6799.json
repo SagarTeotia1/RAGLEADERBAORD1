@@ -1,0 +1,10 @@
+{
+  "query": "According to the ABC News comments, what is a common characteristic observed about Trump supporters’ online profiles?",
+  "response": [
+    "doc_23182.txt",
+    "doc_16029.txt",
+    "doc_3907.txt",
+    "doc_3900.txt",
+    "doc_3904.txt"
+  ]
+}

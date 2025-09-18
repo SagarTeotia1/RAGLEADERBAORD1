@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary goal of the annual conferences held in Brussels, organized by the CoR?",
+  "response": [
+    "doc_17400.txt",
+    "doc_17399.txt",
+    "doc_13374.txt",
+    "doc_15946.txt",
+    "doc_15940.txt"
+  ]
+}
