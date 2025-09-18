@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Pinochet after his arrest in London?",
+  "response": [
+    "doc_21737.txt",
+    "doc_5344.txt",
+    "doc_4775.txt",
+    "doc_14306.txt",
+    "doc_8839.txt"
+  ]
+}

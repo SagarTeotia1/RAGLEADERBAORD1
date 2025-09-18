@@ -1,0 +1,10 @@
+{
+  "query": "How much land was given as a wedding gift to Jean and her husband?",
+  "response": [
+    "doc_12188.txt",
+    "doc_14061.txt",
+    "doc_14331.txt",
+    "doc_19915.txt",
+    "doc_19912.txt"
+  ]
+}

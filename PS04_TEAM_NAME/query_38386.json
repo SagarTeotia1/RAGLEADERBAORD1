@@ -1,0 +1,10 @@
+{
+  "query": "What legislation, introduced in 1994, specifically addresses the “general good” within Irish health insurance contracts?",
+  "response": [
+    "doc_22511.txt",
+    "doc_3021.txt",
+    "doc_14366.txt",
+    "doc_14544.txt",
+    "doc_9340.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the original title of Usher’s album “Here I Stand”?",
+  "response": [
+    "doc_10582.txt",
+    "doc_12043.txt",
+    "doc_7542.txt",
+    "doc_7541.txt",
+    "doc_7543.txt"
+  ]
+}

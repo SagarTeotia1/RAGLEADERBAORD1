@@ -1,0 +1,10 @@
+{
+  "query": "On which Greek island was Sappho born, and what is a notable aspect of her poetry as described in the passage?",
+  "response": [
+    "doc_20478.txt",
+    "doc_20483.txt",
+    "doc_20471.txt",
+    "doc_20476.txt",
+    "doc_20467.txt"
+  ]
+}

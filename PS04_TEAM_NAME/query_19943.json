@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what did Krishna keep for his daily prayers?",
+  "response": [
+    "doc_11505.txt",
+    "doc_11503.txt",
+    "doc_5712.txt",
+    "doc_11497.txt",
+    "doc_11518.txt"
+  ]
+}

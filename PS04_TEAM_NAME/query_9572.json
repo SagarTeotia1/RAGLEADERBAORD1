@@ -1,0 +1,10 @@
+{
+  "query": "When did Emily Dickinson begin writing the lines, “Some keep the Sabbath going to church – I keep it, staying at home”?",
+  "response": [
+    "doc_5514.txt",
+    "doc_5512.txt",
+    "doc_5510.txt",
+    "doc_5506.txt",
+    "doc_5509.txt"
+  ]
+}

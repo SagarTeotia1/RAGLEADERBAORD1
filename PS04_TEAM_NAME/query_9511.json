@@ -1,0 +1,10 @@
+{
+  "query": "What are some natural flavorings that come from MSG?",
+  "response": [
+    "doc_5485.txt",
+    "doc_5480.txt",
+    "doc_5488.txt",
+    "doc_5481.txt",
+    "doc_5483.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to NPR Music’s favorite songs of 2015, what was the song that propelled Xavier Dphrepaulezz and his band to victory?",
+  "response": [
+    "doc_20051.txt",
+    "doc_23310.txt",
+    "doc_908.txt",
+    "doc_7670.txt",
+    "doc_11134.txt"
+  ]
+}

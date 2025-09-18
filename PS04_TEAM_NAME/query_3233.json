@@ -1,0 +1,10 @@
+{
+  "query": "According to the legend, what tools did John Henry use in his contests?",
+  "response": [
+    "doc_1946.txt",
+    "doc_1945.txt",
+    "doc_1954.txt",
+    "doc_1944.txt",
+    "doc_1950.txt"
+  ]
+}

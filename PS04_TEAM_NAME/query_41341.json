@@ -1,0 +1,10 @@
+{
+  "query": "What is a “design type” in relation to a U.S. coin?",
+  "response": [
+    "doc_24223.txt",
+    "doc_24210.txt",
+    "doc_2930.txt",
+    "doc_5920.txt",
+    "doc_5917.txt"
+  ]
+}

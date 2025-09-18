@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Alexander the Great die?",
+  "response": [
+    "doc_5199.txt",
+    "doc_5196.txt",
+    "doc_5195.txt",
+    "doc_5198.txt",
+    "doc_5191.txt"
+  ]
+}

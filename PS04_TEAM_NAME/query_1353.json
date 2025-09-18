@@ -1,0 +1,10 @@
+{
+  "query": "Where did Elmore Leonard set many of his stories?",
+  "response": [
+    "doc_765.txt",
+    "doc_764.txt",
+    "doc_768.txt",
+    "doc_773.txt",
+    "doc_771.txt"
+  ]
+}

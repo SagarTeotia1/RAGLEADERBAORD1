@@ -1,0 +1,10 @@
+{
+  "query": "Which states were providing transgender healthcare coverage before Oregon?",
+  "response": [
+    "doc_8287.txt",
+    "doc_4212.txt",
+    "doc_894.txt",
+    "doc_891.txt",
+    "doc_19319.txt"
+  ]
+}

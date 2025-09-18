@@ -1,0 +1,10 @@
+{
+  "query": "What two specific questions is the Commission being asked regarding future payments and compliance?",
+  "response": [
+    "doc_19519.txt",
+    "doc_23845.txt",
+    "doc_15925.txt",
+    "doc_19696.txt",
+    "doc_11438.txt"
+  ]
+}

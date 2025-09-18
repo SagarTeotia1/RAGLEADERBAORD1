@@ -1,0 +1,10 @@
+{
+  "query": "In what region of France did the severe flooding occur in November 1999?",
+  "response": [
+    "doc_4548.txt",
+    "doc_14618.txt",
+    "doc_14617.txt",
+    "doc_14621.txt",
+    "doc_3734.txt"
+  ]
+}

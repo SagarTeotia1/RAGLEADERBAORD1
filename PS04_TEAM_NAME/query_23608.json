@@ -1,0 +1,10 @@
+{
+  "query": "What is a recommended practice when visiting Mount Beacon, as described in one of the linked articles?",
+  "response": [
+    "doc_13691.txt",
+    "doc_18552.txt",
+    "doc_7953.txt",
+    "doc_7958.txt",
+    "doc_7954.txt"
+  ]
+}

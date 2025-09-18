@@ -1,0 +1,10 @@
+{
+  "query": "What year did the 1993 Notre Dame Fighting Irish football team compete?",
+  "response": [
+    "doc_20063.txt",
+    "doc_20067.txt",
+    "doc_20064.txt",
+    "doc_20073.txt",
+    "doc_20068.txt"
+  ]
+}

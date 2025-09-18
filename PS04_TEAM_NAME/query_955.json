@@ -1,0 +1,10 @@
+{
+  "query": "What is the population ranking of El Salvador compared to other countries in Central America?",
+  "response": [
+    "doc_538.txt",
+    "doc_539.txt",
+    "doc_534.txt",
+    "doc_536.txt",
+    "doc_552.txt"
+  ]
+}

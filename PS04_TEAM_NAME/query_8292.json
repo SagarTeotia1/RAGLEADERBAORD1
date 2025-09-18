@@ -1,0 +1,10 @@
+{
+  "query": "During what time period did Mr. Zimmerman hold the position of Vice President of Finance and Planning for Brunswick Corp.’s Server and Technology division?",
+  "response": [
+    "doc_691.txt",
+    "doc_16835.txt",
+    "doc_7504.txt",
+    "doc_16830.txt",
+    "doc_6237.txt"
+  ]
+}

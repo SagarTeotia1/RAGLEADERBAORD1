@@ -1,0 +1,10 @@
+{
+  "query": "Which actors appeared in the film *Hush, Sweet Charlotte*?",
+  "response": [
+    "doc_23557.txt",
+    "doc_23558.txt",
+    "doc_23565.txt",
+    "doc_23561.txt",
+    "doc_18823.txt"
+  ]
+}

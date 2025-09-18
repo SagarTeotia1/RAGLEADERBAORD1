@@ -1,0 +1,10 @@
+{
+  "query": "What was Dr. Charles Hamilton’s primary profession, as detailed in one of the articles provided?",
+  "response": [
+    "doc_3544.txt",
+    "doc_2920.txt",
+    "doc_3554.txt",
+    "doc_2921.txt",
+    "doc_11090.txt"
+  ]
+}

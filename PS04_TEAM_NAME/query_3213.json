@@ -1,0 +1,10 @@
+{
+  "query": "What was a common belief surrounding John Henry’s death, as referenced in one of the articles?",
+  "response": [
+    "doc_1941.txt",
+    "doc_1954.txt",
+    "doc_1952.txt",
+    "doc_1944.txt",
+    "doc_1950.txt"
+  ]
+}

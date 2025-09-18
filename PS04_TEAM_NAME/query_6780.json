@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what concerns were raised regarding visits to Andargachew by UK consular officials?",
+  "response": [
+    "doc_5219.txt",
+    "doc_19245.txt",
+    "doc_4065.txt",
+    "doc_3082.txt",
+    "doc_1898.txt"
+  ]
+}

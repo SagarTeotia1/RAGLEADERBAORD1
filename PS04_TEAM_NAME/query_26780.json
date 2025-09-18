@@ -1,0 +1,10 @@
+{
+  "query": "What were the two books J.R.R. Tolkien famously wrote before “The Lord of the Rings”?",
+  "response": [
+    "doc_15556.txt",
+    "doc_15555.txt",
+    "doc_15545.txt",
+    "doc_15546.txt",
+    "doc_15550.txt"
+  ]
+}

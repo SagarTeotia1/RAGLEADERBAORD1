@@ -1,0 +1,10 @@
+{
+  "query": "Which President was Chief Counsel to Andrew Johnson during his impeachment trial?",
+  "response": [
+    "doc_10670.txt",
+    "doc_10672.txt",
+    "doc_18471.txt",
+    "doc_18470.txt",
+    "doc_10676.txt"
+  ]
+}

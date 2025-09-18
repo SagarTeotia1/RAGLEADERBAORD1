@@ -1,0 +1,10 @@
+{
+  "query": "What event in Japan may cause “more devastating mudslides”?",
+  "response": [
+    "doc_7565.txt",
+    "doc_7566.txt",
+    "doc_7575.txt",
+    "doc_4239.txt",
+    "doc_16444.txt"
+  ]
+}

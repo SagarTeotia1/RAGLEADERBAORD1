@@ -1,0 +1,10 @@
+{
+  "query": "Besides the Alka-Seltzer commercial, what other achievement was Bruce Jenner recognized for in 1980?",
+  "response": [
+    "doc_19110.txt",
+    "doc_9391.txt",
+    "doc_3257.txt",
+    "doc_19108.txt",
+    "doc_3256.txt"
+  ]
+}

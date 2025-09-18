@@ -1,0 +1,10 @@
+{
+  "query": "Which actor is known for playing Rick Blaine in *Casablanca*?",
+  "response": [
+    "doc_18747.txt",
+    "doc_18755.txt",
+    "doc_18754.txt",
+    "doc_18753.txt",
+    "doc_18749.txt"
+  ]
+}

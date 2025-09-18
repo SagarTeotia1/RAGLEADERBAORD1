@@ -1,0 +1,10 @@
+{
+  "query": "When was Charles Keating arrested and indicted for fraud, and what event triggered this action?",
+  "response": [
+    "doc_19515.txt",
+    "doc_19513.txt",
+    "doc_19511.txt",
+    "doc_19516.txt",
+    "doc_19510.txt"
+  ]
+}

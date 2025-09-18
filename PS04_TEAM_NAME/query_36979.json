@@ -1,0 +1,10 @@
+{
+  "query": "What specific region is receiving a special interest during the 17th session of the CSD?",
+  "response": [
+    "doc_21633.txt",
+    "doc_281.txt",
+    "doc_17561.txt",
+    "doc_8381.txt",
+    "doc_8380.txt"
+  ]
+}

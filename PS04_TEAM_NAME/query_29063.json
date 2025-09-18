@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Patrick Henry High School begin as a consolidated school?",
+  "response": [
+    "doc_16937.txt",
+    "doc_10062.txt",
+    "doc_10066.txt",
+    "doc_10067.txt",
+    "doc_10063.txt"
+  ]
+}

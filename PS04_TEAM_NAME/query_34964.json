@@ -1,0 +1,10 @@
+{
+  "query": "Where is the Chinese Xiangqi Association based?",
+  "response": [
+    "doc_20402.txt",
+    "doc_1052.txt",
+    "doc_1053.txt",
+    "doc_70.txt",
+    "doc_65.txt"
+  ]
+}

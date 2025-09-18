@@ -1,0 +1,10 @@
+{
+  "query": "In what year was East St. Louis, Illinois founded?",
+  "response": [
+    "doc_24008.txt",
+    "doc_21161.txt",
+    "doc_21162.txt",
+    "doc_21164.txt",
+    "doc_21168.txt"
+  ]
+}

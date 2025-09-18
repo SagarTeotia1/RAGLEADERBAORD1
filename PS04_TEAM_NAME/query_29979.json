@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Patrick Henry deliver the line \"Give Me Liberty or Give Me Death\"?",
+  "response": [
+    "doc_345.txt",
+    "doc_339.txt",
+    "doc_340.txt",
+    "doc_10065.txt",
+    "doc_338.txt"
+  ]
+}

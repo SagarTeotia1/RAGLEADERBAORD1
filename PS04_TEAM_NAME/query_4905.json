@@ -1,0 +1,10 @@
+{
+  "query": "Who are the stars of “Resident Evil: The Final Chapter”?",
+  "response": [
+    "doc_2849.txt",
+    "doc_185.txt",
+    "doc_2850.txt",
+    "doc_17067.txt",
+    "doc_20160.txt"
+  ]
+}

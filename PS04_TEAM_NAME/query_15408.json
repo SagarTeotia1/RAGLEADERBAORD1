@@ -1,0 +1,10 @@
+{
+  "query": "What did Samson do with the lion, as described in Judges 14?",
+  "response": [
+    "doc_8902.txt",
+    "doc_8908.txt",
+    "doc_8901.txt",
+    "doc_8900.txt",
+    "doc_8905.txt"
+  ]
+}

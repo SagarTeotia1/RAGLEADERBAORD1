@@ -1,0 +1,10 @@
+{
+  "query": "What happened between the Krum and Franks?",
+  "response": [
+    "doc_7214.txt",
+    "doc_7203.txt",
+    "doc_7205.txt",
+    "doc_7207.txt",
+    "doc_7204.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who created the giant Lincoln statue?",
+  "response": [
+    "doc_12450.txt",
+    "doc_12455.txt",
+    "doc_12459.txt",
+    "doc_12461.txt",
+    "doc_12453.txt"
+  ]
+}

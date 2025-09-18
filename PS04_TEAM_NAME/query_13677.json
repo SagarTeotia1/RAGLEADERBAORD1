@@ -1,0 +1,10 @@
+{
+  "query": "What European Union accession led to the implementation of Regulation (EC) No 320/2006?",
+  "response": [
+    "doc_24096.txt",
+    "doc_10308.txt",
+    "doc_14226.txt",
+    "doc_9874.txt",
+    "doc_8324.txt"
+  ]
+}

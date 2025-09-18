@@ -1,0 +1,10 @@
+{
+  "query": "Has the Council been informed about Leyla Zana’s imprisonment?",
+  "response": [
+    "doc_14683.txt",
+    "doc_12938.txt",
+    "doc_4752.txt",
+    "doc_10337.txt",
+    "doc_19590.txt"
+  ]
+}

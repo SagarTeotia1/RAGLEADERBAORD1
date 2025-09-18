@@ -1,0 +1,10 @@
+{
+  "query": "Which country claims the area west of the Essequibo River?",
+  "response": [
+    "doc_13471.txt",
+    "doc_4414.txt",
+    "doc_4413.txt",
+    "doc_4418.txt",
+    "doc_12986.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the town that someone “out there” lives in, according to Stephen King?",
+  "response": [
+    "doc_3723.txt",
+    "doc_3711.txt",
+    "doc_3713.txt",
+    "doc_3719.txt",
+    "doc_3716.txt"
+  ]
+}

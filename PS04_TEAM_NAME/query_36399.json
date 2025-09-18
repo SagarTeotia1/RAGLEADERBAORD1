@@ -1,0 +1,10 @@
+{
+  "query": "According to R.T.E. Latham, what was the repeal of the Statute *not* a reflection of?",
+  "response": [
+    "doc_8944.txt",
+    "doc_4210.txt",
+    "doc_8943.txt",
+    "doc_4212.txt",
+    "doc_7518.txt"
+  ]
+}

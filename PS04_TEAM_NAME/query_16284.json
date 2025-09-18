@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the story “Monsters Are Due on Maple Street”?",
+  "response": [
+    "doc_3723.txt",
+    "doc_3713.txt",
+    "doc_3726.txt",
+    "doc_3712.txt",
+    "doc_3719.txt"
+  ]
+}

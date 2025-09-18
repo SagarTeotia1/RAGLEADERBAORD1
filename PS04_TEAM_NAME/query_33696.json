@@ -1,0 +1,10 @@
+{
+  "query": "What significant championship match occurred in 1996 involving Tiger Woods?",
+  "response": [
+    "doc_19640.txt",
+    "doc_19623.txt",
+    "doc_19625.txt",
+    "doc_19624.txt",
+    "doc_19628.txt"
+  ]
+}

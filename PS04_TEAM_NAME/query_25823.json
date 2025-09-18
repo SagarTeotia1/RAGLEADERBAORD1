@@ -1,0 +1,10 @@
+{
+  "query": "In 1998, what television show did Carolyn return to after making *DEVIL TIMES FIVE*?",
+  "response": [
+    "doc_15013.txt",
+    "doc_10551.txt",
+    "doc_19287.txt",
+    "doc_15853.txt",
+    "doc_15854.txt"
+  ]
+}

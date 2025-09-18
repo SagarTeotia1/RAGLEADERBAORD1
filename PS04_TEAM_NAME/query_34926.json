@@ -1,0 +1,10 @@
+{
+  "query": "How many works of art are in the Smith College Museum of Art’s permanent collection?",
+  "response": [
+    "doc_20380.txt",
+    "doc_14118.txt",
+    "doc_11201.txt",
+    "doc_20379.txt",
+    "doc_355.txt"
+  ]
+}

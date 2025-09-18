@@ -1,0 +1,10 @@
+{
+  "query": "What is happening with elections in Guatemala, according to the L.A. Times?",
+  "response": [
+    "doc_21180.txt",
+    "doc_21179.txt",
+    "doc_21184.txt",
+    "doc_21189.txt",
+    "doc_543.txt"
+  ]
+}

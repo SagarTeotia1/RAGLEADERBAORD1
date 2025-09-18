@@ -1,0 +1,10 @@
+{
+  "query": "What events occurred in November 1980 regarding the U.S. presidential election?",
+  "response": [
+    "doc_20675.txt",
+    "doc_20686.txt",
+    "doc_20676.txt",
+    "doc_22761.txt",
+    "doc_17410.txt"
+  ]
+}

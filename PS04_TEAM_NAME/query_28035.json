@@ -1,0 +1,10 @@
+{
+  "query": "Which record label released Florence Valentin’s album “Johnny Drama”?",
+  "response": [
+    "doc_16279.txt",
+    "doc_16278.txt",
+    "doc_4737.txt",
+    "doc_9464.txt",
+    "doc_9470.txt"
+  ]
+}

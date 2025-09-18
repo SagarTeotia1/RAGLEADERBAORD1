@@ -1,0 +1,10 @@
+{
+  "query": "What event led Lee Strasberg to leave Italy and immigrate to the United States?",
+  "response": [
+    "doc_7987.txt",
+    "doc_7985.txt",
+    "doc_7986.txt",
+    "doc_7988.txt",
+    "doc_7992.txt"
+  ]
+}

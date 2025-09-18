@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of Mark Mardell’s blog entry that won the internet category, and when was it published?",
+  "response": [
+    "doc_8342.txt",
+    "doc_21412.txt",
+    "doc_22291.txt",
+    "doc_412.txt",
+    "doc_7392.txt"
+  ]
+}

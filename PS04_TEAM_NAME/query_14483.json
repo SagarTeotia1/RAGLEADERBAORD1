@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of the WSSD, as outlined in the text?",
+  "response": [
+    "doc_8381.txt",
+    "doc_8380.txt",
+    "doc_8379.txt",
+    "doc_8384.txt",
+    "doc_8382.txt"
+  ]
+}

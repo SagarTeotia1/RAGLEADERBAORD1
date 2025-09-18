@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Stewart drafted by the Buffalo Sabres?",
+  "response": [
+    "doc_2009.txt",
+    "doc_21942.txt",
+    "doc_2008.txt",
+    "doc_2002.txt",
+    "doc_1995.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the bank that was headquartered at 1906 West 43rd Street in Kansas City, KS?",
+  "response": [
+    "doc_17059.txt",
+    "doc_17060.txt",
+    "doc_19517.txt",
+    "doc_278.txt",
+    "doc_273.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the NCCU basketball team that won the CIAA championship in 1950?",
+  "response": [
+    "doc_20192.txt",
+    "doc_20191.txt",
+    "doc_20193.txt",
+    "doc_20194.txt",
+    "doc_20190.txt"
+  ]
+}

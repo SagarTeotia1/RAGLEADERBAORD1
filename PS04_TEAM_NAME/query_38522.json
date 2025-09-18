@@ -1,0 +1,10 @@
+{
+  "query": "Where is the new location of BCBG Max Azria’s third Manhattan store?",
+  "response": [
+    "doc_22587.txt",
+    "doc_22586.txt",
+    "doc_21996.txt",
+    "doc_22585.txt",
+    "doc_21995.txt"
+  ]
+}

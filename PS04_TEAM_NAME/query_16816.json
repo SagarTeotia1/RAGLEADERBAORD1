@@ -1,0 +1,10 @@
+{
+  "query": "On what date will this Decision officially enter into force?",
+  "response": [
+    "doc_10308.txt",
+    "doc_21823.txt",
+    "doc_20849.txt",
+    "doc_20823.txt",
+    "doc_24055.txt"
+  ]
+}

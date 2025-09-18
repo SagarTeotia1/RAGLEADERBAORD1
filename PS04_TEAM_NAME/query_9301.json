@@ -1,0 +1,10 @@
+{
+  "query": "What was a specific concern expressed about Donald Trump’s comments regarding a woman, as reported in the WFMJ.com article?",
+  "response": [
+    "doc_16023.txt",
+    "doc_7617.txt",
+    "doc_23181.txt",
+    "doc_23182.txt",
+    "doc_22930.txt"
+  ]
+}

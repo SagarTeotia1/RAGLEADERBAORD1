@@ -1,0 +1,10 @@
+{
+  "query": "Who shared the Best Adapted Screenplay award for *The Descendants*?",
+  "response": [
+    "doc_20928.txt",
+    "doc_14342.txt",
+    "doc_4924.txt",
+    "doc_22121.txt",
+    "doc_4917.txt"
+  ]
+}

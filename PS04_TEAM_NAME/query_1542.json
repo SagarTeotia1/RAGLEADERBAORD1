@@ -1,0 +1,10 @@
+{
+  "query": "How many tons of supplies were delivered each day during the Berlin Airlift?",
+  "response": [
+    "doc_881.txt",
+    "doc_875.txt",
+    "doc_886.txt",
+    "doc_876.txt",
+    "doc_883.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is a common error in English usage regarding the placement of spaces between words?",
+  "response": [
+    "doc_1498.txt",
+    "doc_17734.txt",
+    "doc_20463.txt",
+    "doc_2884.txt",
+    "doc_1495.txt"
+  ]
+}

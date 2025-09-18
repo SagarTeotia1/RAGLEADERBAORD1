@@ -1,0 +1,10 @@
+{
+  "query": "Which Gulf rulers skipped the US summit?",
+  "response": [
+    "doc_15726.txt",
+    "doc_15733.txt",
+    "doc_15735.txt",
+    "doc_15736.txt",
+    "doc_15728.txt"
+  ]
+}

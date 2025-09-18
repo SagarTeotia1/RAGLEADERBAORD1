@@ -1,0 +1,10 @@
+{
+  "query": "What landmark is described as the “jewel of Athens”?",
+  "response": [
+    "doc_22657.txt",
+    "doc_22656.txt",
+    "doc_22654.txt",
+    "doc_22659.txt",
+    "doc_22653.txt"
+  ]
+}

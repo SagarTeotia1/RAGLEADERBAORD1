@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what distance separates Port-au-Prince, Haiti, from a seismic monitoring station?",
+  "response": [
+    "doc_4931.txt",
+    "doc_4932.txt",
+    "doc_4934.txt",
+    "doc_4937.txt",
+    "doc_4936.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which airports does Northern California TRACON control airspace over?",
+  "response": [
+    "doc_11492.txt",
+    "doc_3410.txt",
+    "doc_16697.txt",
+    "doc_3147.txt",
+    "doc_16690.txt"
+  ]
+}

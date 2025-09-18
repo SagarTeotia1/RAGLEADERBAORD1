@@ -1,0 +1,10 @@
+{
+  "query": "Which director received an Oscar for Best Director in 1935 for “It Happened One Night”?",
+  "response": [
+    "doc_21387.txt",
+    "doc_21394.txt",
+    "doc_21392.txt",
+    "doc_21395.txt",
+    "doc_21396.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the resolution, what increases in funding are proposed for Eurojust, and why?",
+  "response": [
+    "doc_17627.txt",
+    "doc_3595.txt",
+    "doc_17372.txt",
+    "doc_21011.txt",
+    "doc_12049.txt"
+  ]
+}

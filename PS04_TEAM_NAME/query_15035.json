@@ -1,0 +1,10 @@
+{
+  "query": "Which regions have recently concluded bilateral trade agreements with the EU regarding fisheries?",
+  "response": [
+    "doc_8716.txt",
+    "doc_24110.txt",
+    "doc_17615.txt",
+    "doc_12161.txt",
+    "doc_13108.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What role did Sarah Siddons play in British theatre, as referenced in the provided texts?",
+  "response": [
+    "doc_20412.txt",
+    "doc_20415.txt",
+    "doc_20405.txt",
+    "doc_20418.txt",
+    "doc_20417.txt"
+  ]
+}

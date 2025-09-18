@@ -1,0 +1,10 @@
+{
+  "query": "What does Garfield think the buzzer means?",
+  "response": [
+    "doc_1867.txt",
+    "doc_1876.txt",
+    "doc_1863.txt",
+    "doc_8632.txt",
+    "doc_1859.txt"
+  ]
+}

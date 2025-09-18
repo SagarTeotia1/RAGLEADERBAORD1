@@ -1,0 +1,10 @@
+{
+  "query": "How many Stanley Cups did Stéphane Richer win?",
+  "response": [
+    "doc_2004.txt",
+    "doc_1995.txt",
+    "doc_2006.txt",
+    "doc_2003.txt",
+    "doc_1992.txt"
+  ]
+}

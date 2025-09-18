@@ -1,0 +1,10 @@
+{
+  "query": "When was “The Masque of the Red Death” written?",
+  "response": [
+    "doc_4148.txt",
+    "doc_4147.txt",
+    "doc_4150.txt",
+    "doc_4151.txt",
+    "doc_4149.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the Science.gov links, what is the effect of exposure to more than 10[sup 7] rad of gamma radiation?",
+  "response": [
+    "doc_10256.txt",
+    "doc_238.txt",
+    "doc_1687.txt",
+    "doc_16567.txt",
+    "doc_10255.txt"
+  ]
+}

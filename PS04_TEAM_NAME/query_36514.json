@@ -1,0 +1,10 @@
+{
+  "query": "What musical force did Rocco, described as a police man, leave in 1984?",
+  "response": [
+    "doc_21314.txt",
+    "doc_21313.txt",
+    "doc_21306.txt",
+    "doc_21308.txt",
+    "doc_21309.txt"
+  ]
+}

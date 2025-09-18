@@ -1,0 +1,10 @@
+{
+  "query": "Who transcribed the legendary songs of Led Zeppelin for guitar?",
+  "response": [
+    "doc_11135.txt",
+    "doc_11137.txt",
+    "doc_11138.txt",
+    "doc_11125.txt",
+    "doc_11130.txt"
+  ]
+}

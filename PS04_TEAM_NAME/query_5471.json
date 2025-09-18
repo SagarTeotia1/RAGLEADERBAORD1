@@ -1,0 +1,10 @@
+{
+  "query": "Who directed “Hostel: Part III”?",
+  "response": [
+    "doc_3201.txt",
+    "doc_3202.txt",
+    "doc_23996.txt",
+    "doc_186.txt",
+    "doc_5332.txt"
+  ]
+}

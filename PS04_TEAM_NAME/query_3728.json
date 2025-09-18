@@ -1,0 +1,10 @@
+{
+  "query": "With which actor did Winona Ryder date in the early 1990s, and in what film did they co-star?",
+  "response": [
+    "doc_2191.txt",
+    "doc_2190.txt",
+    "doc_2193.txt",
+    "doc_4871.txt",
+    "doc_3888.txt"
+  ]
+}

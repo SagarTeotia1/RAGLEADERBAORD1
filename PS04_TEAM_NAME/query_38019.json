@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Greg Norman in 1976?",
+  "response": [
+    "doc_3287.txt",
+    "doc_22296.txt",
+    "doc_22297.txt",
+    "doc_3288.txt",
+    "doc_3301.txt"
+  ]
+}

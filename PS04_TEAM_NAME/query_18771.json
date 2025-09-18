@@ -1,0 +1,10 @@
+{
+  "query": "Which actress played Katya in the original Dutch film that “Interview” is a remake of?",
+  "response": [
+    "doc_20928.txt",
+    "doc_9707.txt",
+    "doc_22744.txt",
+    "doc_3523.txt",
+    "doc_20927.txt"
+  ]
+}

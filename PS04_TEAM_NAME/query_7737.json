@@ -1,0 +1,10 @@
+{
+  "query": "Which regulations, besides the Common Fisheries Policy (CFP), are referenced in this resolution?",
+  "response": [
+    "doc_15419.txt",
+    "doc_12066.txt",
+    "doc_13460.txt",
+    "doc_12069.txt",
+    "doc_20092.txt"
+  ]
+}

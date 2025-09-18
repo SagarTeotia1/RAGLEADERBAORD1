@@ -1,0 +1,10 @@
+{
+  "query": "What is Louis’s final remark to Isla in the film?",
+  "response": [
+    "doc_18750.txt",
+    "doc_18756.txt",
+    "doc_18757.txt",
+    "doc_18751.txt",
+    "doc_18749.txt"
+  ]
+}

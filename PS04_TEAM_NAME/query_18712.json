@@ -1,0 +1,10 @@
+{
+  "query": "What was the role of Hippolyta?",
+  "response": [
+    "doc_10881.txt",
+    "doc_10867.txt",
+    "doc_10866.txt",
+    "doc_10870.txt",
+    "doc_10879.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which NBA team did Joe Dumars play for?",
+  "response": [
+    "doc_5574.txt",
+    "doc_5573.txt",
+    "doc_5576.txt",
+    "doc_5578.txt",
+    "doc_5577.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What anniversary was celebrated at the Taylors Bridge Fire Department?",
+  "response": [
+    "doc_12179.txt",
+    "doc_12182.txt",
+    "doc_12177.txt",
+    "doc_12186.txt",
+    "doc_12178.txt"
+  ]
+}

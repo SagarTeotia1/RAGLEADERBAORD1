@@ -1,0 +1,10 @@
+{
+  "query": "Which edition of “Dinosaur Park” featured a dinosaur cover?",
+  "response": [
+    "doc_12870.txt",
+    "doc_23742.txt",
+    "doc_23740.txt",
+    "doc_12878.txt",
+    "doc_12879.txt"
+  ]
+}

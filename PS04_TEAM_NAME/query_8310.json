@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the Apache leader mentioned in the passage?",
+  "response": [
+    "doc_4794.txt",
+    "doc_4797.txt",
+    "doc_4793.txt",
+    "doc_4802.txt",
+    "doc_4795.txt"
+  ]
+}

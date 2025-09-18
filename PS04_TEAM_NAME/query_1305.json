@@ -1,0 +1,10 @@
+{
+  "query": "What was Fanny Kemble’s profession before her marriage?",
+  "response": [
+    "doc_748.txt",
+    "doc_759.txt",
+    "doc_749.txt",
+    "doc_760.txt",
+    "doc_756.txt"
+  ]
+}

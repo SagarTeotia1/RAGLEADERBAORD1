@@ -1,0 +1,10 @@
+{
+  "query": "According to W.C. Handy’s autobiography, where was he born?",
+  "response": [
+    "doc_1908.txt",
+    "doc_1907.txt",
+    "doc_1911.txt",
+    "doc_1913.txt",
+    "doc_1906.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what specific terrorist attacks highlighted the need to reinforce the EU’s strategy on terrorism?",
+  "response": [
+    "doc_22581.txt",
+    "doc_22583.txt",
+    "doc_22582.txt",
+    "doc_15131.txt",
+    "doc_22579.txt"
+  ]
+}

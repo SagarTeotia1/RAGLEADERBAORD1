@@ -1,0 +1,10 @@
+{
+  "query": "What meeting did Mr. Van Rompuy attend before the Bilderberg conference?",
+  "response": [
+    "doc_11525.txt",
+    "doc_11018.txt",
+    "doc_1145.txt",
+    "doc_15248.txt",
+    "doc_10307.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Arnold Schwarzenegger’s career before entering politics and acting?",
+  "response": [
+    "doc_18587.txt",
+    "doc_18586.txt",
+    "doc_18588.txt",
+    "doc_18584.txt",
+    "doc_18585.txt"
+  ]
+}

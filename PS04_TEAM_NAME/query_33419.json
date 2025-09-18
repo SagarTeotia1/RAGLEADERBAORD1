@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Turkish troops occupy Belgrade?",
+  "response": [
+    "doc_15045.txt",
+    "doc_15041.txt",
+    "doc_15043.txt",
+    "doc_15051.txt",
+    "doc_3098.txt"
+  ]
+}

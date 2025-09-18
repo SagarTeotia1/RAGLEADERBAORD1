@@ -1,0 +1,10 @@
+{
+  "query": "What was Saul’s family background, specifically his tribe and father’s name?",
+  "response": [
+    "doc_1241.txt",
+    "doc_1243.txt",
+    "doc_1246.txt",
+    "doc_1242.txt",
+    "doc_1237.txt"
+  ]
+}

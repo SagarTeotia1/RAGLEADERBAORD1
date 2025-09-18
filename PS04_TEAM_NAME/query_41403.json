@@ -1,0 +1,10 @@
+{
+  "query": "What character plays Sam Spade in the 1931 film adaptation of “The Maltese Falcon”?",
+  "response": [
+    "doc_4871.txt",
+    "doc_10361.txt",
+    "doc_18829.txt",
+    "doc_4878.txt",
+    "doc_15278.txt"
+  ]
+}

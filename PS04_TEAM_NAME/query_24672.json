@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was MTV’s initial stance regarding the internet in 1993?",
+  "response": [
+    "doc_9391.txt",
+    "doc_14335.txt",
+    "doc_14336.txt",
+    "doc_15009.txt",
+    "doc_9384.txt"
+  ]
+}

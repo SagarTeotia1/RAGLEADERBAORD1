@@ -1,0 +1,10 @@
+{
+  "query": "Who wrote “The Teahouse of the August Moon,” and what awards did the play receive?",
+  "response": [
+    "doc_8807.txt",
+    "doc_8805.txt",
+    "doc_8804.txt",
+    "doc_8808.txt",
+    "doc_8800.txt"
+  ]
+}

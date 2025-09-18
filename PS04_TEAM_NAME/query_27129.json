@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was a key focus of the 1992 Democratic campaign?",
+  "response": [
+    "doc_15748.txt",
+    "doc_15747.txt",
+    "doc_15750.txt",
+    "doc_15751.txt",
+    "doc_15746.txt"
+  ]
+}

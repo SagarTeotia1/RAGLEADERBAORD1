@@ -1,0 +1,10 @@
+{
+  "query": "What happens when the last syllable of a stem in Korean verbs or adjectives ends in a vowel?",
+  "response": [
+    "doc_20877.txt",
+    "doc_20878.txt",
+    "doc_20881.txt",
+    "doc_20885.txt",
+    "doc_20882.txt"
+  ]
+}

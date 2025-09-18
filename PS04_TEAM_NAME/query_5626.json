@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate length of Egypt’s coastline bordering the Mediterranean Sea?",
+  "response": [
+    "doc_3275.txt",
+    "doc_3270.txt",
+    "doc_3267.txt",
+    "doc_3269.txt",
+    "doc_3276.txt"
+  ]
+}

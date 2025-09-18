@@ -1,0 +1,10 @@
+{
+  "query": "What type of building was constructed in 1810 for John Brown Craighead, and where was it located?",
+  "response": [
+    "doc_20725.txt",
+    "doc_20723.txt",
+    "doc_13603.txt",
+    "doc_20726.txt",
+    "doc_13596.txt"
+  ]
+}

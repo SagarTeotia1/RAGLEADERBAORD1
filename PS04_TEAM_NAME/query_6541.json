@@ -1,0 +1,10 @@
+{
+  "query": "What did President George W. Bush declare?",
+  "response": [
+    "doc_23346.txt",
+    "doc_3763.txt",
+    "doc_23347.txt",
+    "doc_10308.txt",
+    "doc_23348.txt"
+  ]
+}

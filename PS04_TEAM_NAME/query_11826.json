@@ -1,0 +1,10 @@
+{
+  "query": "What exhibit is featured at the Scottsdale Historical Museum?",
+  "response": [
+    "doc_9338.txt",
+    "doc_23889.txt",
+    "doc_9335.txt",
+    "doc_23894.txt",
+    "doc_9325.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of MEPs are female?",
+  "response": [
+    "doc_8653.txt",
+    "doc_19062.txt",
+    "doc_1695.txt",
+    "doc_8652.txt",
+    "doc_5648.txt"
+  ]
+}

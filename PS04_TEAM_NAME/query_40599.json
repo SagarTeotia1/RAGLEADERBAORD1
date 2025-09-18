@@ -1,0 +1,10 @@
+{
+  "query": "What was the state of France at the time of Catherine’s birth?",
+  "response": [
+    "doc_23753.txt",
+    "doc_23750.txt",
+    "doc_23752.txt",
+    "doc_23751.txt",
+    "doc_23748.txt"
+  ]
+}

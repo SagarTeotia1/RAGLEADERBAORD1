@@ -1,0 +1,10 @@
+{
+  "query": "What is the updated political situation in Chad?",
+  "response": [
+    "doc_780.txt",
+    "doc_19181.txt",
+    "doc_8725.txt",
+    "doc_19184.txt",
+    "doc_19182.txt"
+  ]
+}

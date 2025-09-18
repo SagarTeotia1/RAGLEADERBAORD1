@@ -1,0 +1,10 @@
+{
+  "query": "What kind of critters were wrapped up in tiger cloth in South Africa?",
+  "response": [
+    "doc_1370.txt",
+    "doc_1371.txt",
+    "doc_1373.txt",
+    "doc_1374.txt",
+    "doc_847.txt"
+  ]
+}

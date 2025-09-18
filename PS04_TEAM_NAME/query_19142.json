@@ -1,0 +1,10 @@
+{
+  "query": "Which groups submitted motions regarding the Euro-Mediterranean partnership?",
+  "response": [
+    "doc_11103.txt",
+    "doc_11104.txt",
+    "doc_2493.txt",
+    "doc_11968.txt",
+    "doc_2492.txt"
+  ]
+}

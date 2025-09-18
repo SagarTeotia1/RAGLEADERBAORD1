@@ -1,0 +1,10 @@
+{
+  "query": "On what radio station did Dr. Crane initially work in Seattle?",
+  "response": [
+    "doc_16899.txt",
+    "doc_16900.txt",
+    "doc_16904.txt",
+    "doc_16903.txt",
+    "doc_16901.txt"
+  ]
+}

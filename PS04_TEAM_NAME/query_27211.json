@@ -1,0 +1,10 @@
+{
+  "query": "In what year was AstroTurf installed at the University of Washington’s stadium?",
+  "response": [
+    "doc_15816.txt",
+    "doc_15808.txt",
+    "doc_11265.txt",
+    "doc_11263.txt",
+    "doc_11267.txt"
+  ]
+}

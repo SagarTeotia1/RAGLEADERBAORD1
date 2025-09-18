@@ -1,0 +1,10 @@
+{
+  "query": "What slogan did Marx utter?",
+  "response": [
+    "doc_124.txt",
+    "doc_111.txt",
+    "doc_109.txt",
+    "doc_117.txt",
+    "doc_112.txt"
+  ]
+}

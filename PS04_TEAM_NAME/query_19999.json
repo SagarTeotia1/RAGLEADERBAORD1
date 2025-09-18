@@ -1,0 +1,10 @@
+{
+  "query": "What is Al-Jazari’s full name according to his book?",
+  "response": [
+    "doc_15055.txt",
+    "doc_15729.txt",
+    "doc_15056.txt",
+    "doc_11987.txt",
+    "doc_15734.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How are Latin adjectives of class 3 modified?",
+  "response": [
+    "doc_20876.txt",
+    "doc_20883.txt",
+    "doc_20893.txt",
+    "doc_20881.txt",
+    "doc_20878.txt"
+  ]
+}

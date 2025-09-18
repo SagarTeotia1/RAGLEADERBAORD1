@@ -1,0 +1,10 @@
+{
+  "query": "What happened to FHA’s losses for the year ending September 1988?",
+  "response": [
+    "doc_5008.txt",
+    "doc_5009.txt",
+    "doc_5010.txt",
+    "doc_5020.txt",
+    "doc_5016.txt"
+  ]
+}

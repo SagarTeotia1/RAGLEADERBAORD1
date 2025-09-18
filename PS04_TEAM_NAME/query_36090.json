@@ -1,0 +1,10 @@
+{
+  "query": "What was the Emanuel administration announcing last month?",
+  "response": [
+    "doc_5974.txt",
+    "doc_16851.txt",
+    "doc_11852.txt",
+    "doc_22953.txt",
+    "doc_7737.txt"
+  ]
+}

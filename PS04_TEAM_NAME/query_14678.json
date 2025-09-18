@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the *Titanic* film released?",
+  "response": [
+    "doc_8482.txt",
+    "doc_8481.txt",
+    "doc_8488.txt",
+    "doc_8476.txt",
+    "doc_8480.txt"
+  ]
+}

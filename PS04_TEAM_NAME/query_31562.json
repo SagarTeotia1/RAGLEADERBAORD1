@@ -1,0 +1,10 @@
+{
+  "query": "What historical events led to exploration for precious metals in the Ottawa National Forest area?",
+  "response": [
+    "doc_18421.txt",
+    "doc_18426.txt",
+    "doc_18424.txt",
+    "doc_18420.txt",
+    "doc_18427.txt"
+  ]
+}

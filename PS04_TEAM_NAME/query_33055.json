@@ -1,0 +1,10 @@
+{
+  "query": "How many athletes participated in the 2015 European Games?",
+  "response": [
+    "doc_16859.txt",
+    "doc_16149.txt",
+    "doc_11332.txt",
+    "doc_17485.txt",
+    "doc_4160.txt"
+  ]
+}

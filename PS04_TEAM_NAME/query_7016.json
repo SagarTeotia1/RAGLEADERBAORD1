@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Captain Jumonville?",
+  "response": [
+    "doc_4015.txt",
+    "doc_4018.txt",
+    "doc_4017.txt",
+    "doc_4022.txt",
+    "doc_4016.txt"
+  ]
+}

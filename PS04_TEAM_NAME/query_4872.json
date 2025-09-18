@@ -1,0 +1,10 @@
+{
+  "query": "What specific directive addresses misleading and comparative advertising within the European Union?",
+  "response": [
+    "doc_2842.txt",
+    "doc_2841.txt",
+    "doc_3021.txt",
+    "doc_2835.txt",
+    "doc_3020.txt"
+  ]
+}

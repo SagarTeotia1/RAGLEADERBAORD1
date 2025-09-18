@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is a potential negative consequence of working at Walmart?",
+  "response": [
+    "doc_22929.txt",
+    "doc_22928.txt",
+    "doc_17740.txt",
+    "doc_1477.txt",
+    "doc_2183.txt"
+  ]
+}

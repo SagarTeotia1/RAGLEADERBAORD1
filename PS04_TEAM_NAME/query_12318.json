@@ -1,0 +1,10 @@
+{
+  "query": "Who portray Lorelai Gilmore and Rory Gilmore in the *Gilmore Girls* series?",
+  "response": [
+    "doc_7179.txt",
+    "doc_7194.txt",
+    "doc_7188.txt",
+    "doc_7180.txt",
+    "doc_7193.txt"
+  ]
+}

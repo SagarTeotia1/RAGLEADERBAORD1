@@ -1,0 +1,10 @@
+{
+  "query": "A Democratic campaign catchphrase in 1992 was “It’s” this, “stupid”?",
+  "response": [
+    "doc_15750.txt",
+    "doc_15747.txt",
+    "doc_15751.txt",
+    "doc_15749.txt",
+    "doc_15752.txt"
+  ]
+}

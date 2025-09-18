@@ -1,0 +1,10 @@
+{
+  "query": "What emotion was Chandra Levy expressing when she shouted a swear word?",
+  "response": [
+    "doc_1474.txt",
+    "doc_17873.txt",
+    "doc_7751.txt",
+    "doc_5678.txt",
+    "doc_12585.txt"
+  ]
+}

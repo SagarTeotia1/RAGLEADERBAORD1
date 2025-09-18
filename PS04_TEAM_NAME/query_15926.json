@@ -1,0 +1,10 @@
+{
+  "query": "Who are the two main characters who travel across the U.S. in the novel?",
+  "response": [
+    "doc_9229.txt",
+    "doc_9233.txt",
+    "doc_9244.txt",
+    "doc_9230.txt",
+    "doc_9231.txt"
+  ]
+}

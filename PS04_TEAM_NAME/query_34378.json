@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which song was performed by Joe Tex in 1966?",
+  "response": [
+    "doc_22729.txt",
+    "doc_20000.txt",
+    "doc_8025.txt",
+    "doc_20001.txt",
+    "doc_19992.txt"
+  ]
+}

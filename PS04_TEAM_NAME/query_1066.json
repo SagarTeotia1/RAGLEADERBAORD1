@@ -1,0 +1,10 @@
+{
+  "query": "What political party is Tsutomu Sato a member of, and in which national legislature does he serve?",
+  "response": [
+    "doc_595.txt",
+    "doc_596.txt",
+    "doc_793.txt",
+    "doc_22015.txt",
+    "doc_22023.txt"
+  ]
+}

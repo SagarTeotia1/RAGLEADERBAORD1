@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of one of Stephen King’s stories?",
+  "response": [
+    "doc_3728.txt",
+    "doc_3713.txt",
+    "doc_3714.txt",
+    "doc_3924.txt",
+    "doc_3711.txt"
+  ]
+}

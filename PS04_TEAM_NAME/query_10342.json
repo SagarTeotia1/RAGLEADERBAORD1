@@ -1,0 +1,10 @@
+{
+  "query": "What type of bivalves were affected by polymorpha in the St. Lawrence River?",
+  "response": [
+    "doc_5988.txt",
+    "doc_1644.txt",
+    "doc_5994.txt",
+    "doc_5993.txt",
+    "doc_1650.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What criteria must a flight meet to be considered a “cancelled flight” according to Amendment 12?",
+  "response": [
+    "doc_7014.txt",
+    "doc_6988.txt",
+    "doc_6984.txt",
+    "doc_6998.txt",
+    "doc_7008.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Can you provide an example of a situation where European banks did not adequately assess sustainability risks, as mentioned in the passage?",
+  "response": [
+    "doc_11066.txt",
+    "doc_5708.txt",
+    "doc_18127.txt",
+    "doc_23407.txt",
+    "doc_5623.txt"
+  ]
+}

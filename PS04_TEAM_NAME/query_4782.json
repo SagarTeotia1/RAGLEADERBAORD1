@@ -1,0 +1,10 @@
+{
+  "query": "In 1848, which political party was trying to pick its Presidential nominee?",
+  "response": [
+    "doc_2776.txt",
+    "doc_16812.txt",
+    "doc_2762.txt",
+    "doc_16805.txt",
+    "doc_2777.txt"
+  ]
+}

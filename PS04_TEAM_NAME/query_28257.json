@@ -1,0 +1,10 @@
+{
+  "query": "Besides Scotland, which other countries recognize Saint Andrew as their patron saint?",
+  "response": [
+    "doc_16448.txt",
+    "doc_16456.txt",
+    "doc_16455.txt",
+    "doc_16447.txt",
+    "doc_16458.txt"
+  ]
+}

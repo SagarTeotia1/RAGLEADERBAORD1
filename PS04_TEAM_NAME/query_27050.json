@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of the “Coldwater Corrido” mentioned in the passage?",
+  "response": [
+    "doc_20372.txt",
+    "doc_20370.txt",
+    "doc_2164.txt",
+    "doc_20375.txt",
+    "doc_861.txt"
+  ]
+}

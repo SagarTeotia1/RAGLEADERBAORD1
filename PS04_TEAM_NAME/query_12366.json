@@ -1,0 +1,10 @@
+{
+  "query": "What musical influences does Glass Pear cite?",
+  "response": [
+    "doc_7199.txt",
+    "doc_7200.txt",
+    "doc_20047.txt",
+    "doc_11133.txt",
+    "doc_2602.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific areas of the Constitution does this resolution focus on?",
+  "response": [
+    "doc_17368.txt",
+    "doc_8816.txt",
+    "doc_4666.txt",
+    "doc_17371.txt",
+    "doc_17344.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of West Bengal’s population is Muslim, according to the 2011 Census?",
+  "response": [
+    "doc_21705.txt",
+    "doc_15953.txt",
+    "doc_15956.txt",
+    "doc_18995.txt",
+    "doc_22173.txt"
+  ]
+}

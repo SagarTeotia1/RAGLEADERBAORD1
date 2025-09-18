@@ -1,0 +1,10 @@
+{
+  "query": "Which Pakistani visual effects artist received recognition for their work on *The Golden Compass*?",
+  "response": [
+    "doc_13631.txt",
+    "doc_13632.txt",
+    "doc_2264.txt",
+    "doc_3059.txt",
+    "doc_15021.txt"
+  ]
+}

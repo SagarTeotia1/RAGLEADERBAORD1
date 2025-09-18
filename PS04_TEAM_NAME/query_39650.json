@@ -1,0 +1,10 @@
+{
+  "query": "What was the percentage increase in container traffic in the Baltic Sea area between 2003 and 2004?",
+  "response": [
+    "doc_23219.txt",
+    "doc_23720.txt",
+    "doc_6749.txt",
+    "doc_23625.txt",
+    "doc_23626.txt"
+  ]
+}

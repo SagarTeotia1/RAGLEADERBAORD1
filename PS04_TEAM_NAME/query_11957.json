@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of James McNeill Whistler’s painting featuring Westminster Bridge?",
+  "response": [
+    "doc_6974.txt",
+    "doc_11578.txt",
+    "doc_11581.txt",
+    "doc_11579.txt",
+    "doc_20415.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What phrase did Woody Allen use when speaking to someone after they damaged his car?",
+  "response": [
+    "doc_8711.txt",
+    "doc_8712.txt",
+    "doc_11144.txt",
+    "doc_8715.txt",
+    "doc_5543.txt"
+  ]
+}

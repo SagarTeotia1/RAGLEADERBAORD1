@@ -1,0 +1,10 @@
+{
+  "query": "What was Grace Kelly’s role in the film *Rear Window*?",
+  "response": [
+    "doc_18826.txt",
+    "doc_18827.txt",
+    "doc_18829.txt",
+    "doc_18828.txt",
+    "doc_18822.txt"
+  ]
+}

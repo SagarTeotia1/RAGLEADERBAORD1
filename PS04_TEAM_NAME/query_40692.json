@@ -1,0 +1,10 @@
+{
+  "query": "How many times did Pierce Brosnan portray James Bond according to the provided information?",
+  "response": [
+    "doc_23809.txt",
+    "doc_23800.txt",
+    "doc_23810.txt",
+    "doc_23799.txt",
+    "doc_23806.txt"
+  ]
+}

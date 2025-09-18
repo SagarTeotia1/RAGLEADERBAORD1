@@ -1,0 +1,10 @@
+{
+  "query": "Which U.S. President got married in the White House in 1886?",
+  "response": [
+    "doc_19554.txt",
+    "doc_11835.txt",
+    "doc_12672.txt",
+    "doc_19536.txt",
+    "doc_12674.txt"
+  ]
+}

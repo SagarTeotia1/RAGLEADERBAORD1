@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what is the revenue of the Crane Company that Chevy Chase’s mother was an heir to?",
+  "response": [
+    "doc_14672.txt",
+    "doc_14675.txt",
+    "doc_14673.txt",
+    "doc_14674.txt",
+    "doc_271.txt"
+  ]
+}

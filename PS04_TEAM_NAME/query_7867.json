@@ -1,0 +1,10 @@
+{
+  "query": "Which European MP supported a European tax, and why did they believe it was the “only option not linked to the competition principle”?",
+  "response": [
+    "doc_4574.txt",
+    "doc_4575.txt",
+    "doc_21865.txt",
+    "doc_15576.txt",
+    "doc_5644.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, when did the style of the dirndl originate (e.g., as Tyrolean peasant wear)?",
+  "response": [
+    "doc_1070.txt",
+    "doc_1079.txt",
+    "doc_1072.txt",
+    "doc_1084.txt",
+    "doc_1075.txt"
+  ]
+}

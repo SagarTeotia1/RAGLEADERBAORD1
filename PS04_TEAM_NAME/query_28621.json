@@ -1,0 +1,10 @@
+{
+  "query": "What honor did Walter Alvarez receive?",
+  "response": [
+    "doc_16677.txt",
+    "doc_766.txt",
+    "doc_16678.txt",
+    "doc_12788.txt",
+    "doc_15823.txt"
+  ]
+}

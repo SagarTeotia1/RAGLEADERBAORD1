@@ -1,0 +1,10 @@
+{
+  "query": "What was featured in a 1963 Tampa Times newspaper clipping related to Tampans?",
+  "response": [
+    "doc_7736.txt",
+    "doc_7735.txt",
+    "doc_7316.txt",
+    "doc_4517.txt",
+    "doc_7729.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which singer recorded the album *Songs of Faith*, and where was it initially recorded?",
+  "response": [
+    "doc_2793.txt",
+    "doc_6391.txt",
+    "doc_6390.txt",
+    "doc_17788.txt",
+    "doc_2797.txt"
+  ]
+}

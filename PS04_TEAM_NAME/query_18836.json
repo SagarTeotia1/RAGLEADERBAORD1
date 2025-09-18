@@ -1,0 +1,10 @@
+{
+  "query": "To which countries are Togolese boys most frequently trafficked for labor?",
+  "response": [
+    "doc_10932.txt",
+    "doc_10933.txt",
+    "doc_3282.txt",
+    "doc_3273.txt",
+    "doc_3279.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what city is the Prado museum located, where a major exhibit of Hieronymus Bosch’s work was held?",
+  "response": [
+    "doc_4560.txt",
+    "doc_4564.txt",
+    "doc_4568.txt",
+    "doc_4554.txt",
+    "doc_4565.txt"
+  ]
+}

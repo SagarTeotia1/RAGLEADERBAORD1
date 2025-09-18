@@ -1,0 +1,10 @@
+{
+  "query": "What geological period is associated with the Latin word \"creta,\" meaning \"chalk\"?",
+  "response": [
+    "doc_8609.txt",
+    "doc_8606.txt",
+    "doc_8611.txt",
+    "doc_8608.txt",
+    "doc_8617.txt"
+  ]
+}

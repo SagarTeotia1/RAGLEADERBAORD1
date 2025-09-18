@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is a key characteristic of the Southern accent?",
+  "response": [
+    "doc_22377.txt",
+    "doc_2886.txt",
+    "doc_7094.txt",
+    "doc_9601.txt",
+    "doc_10438.txt"
+  ]
+}

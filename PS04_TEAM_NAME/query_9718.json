@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of the REACH legislation?",
+  "response": [
+    "doc_310.txt",
+    "doc_311.txt",
+    "doc_315.txt",
+    "doc_313.txt",
+    "doc_312.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the estimated oil reserve size in Libya as of 2010?",
+  "response": [
+    "doc_5454.txt",
+    "doc_3269.txt",
+    "doc_3272.txt",
+    "doc_22696.txt",
+    "doc_10385.txt"
+  ]
+}

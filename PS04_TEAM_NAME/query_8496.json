@@ -1,0 +1,10 @@
+{
+  "query": "For what award did Welles share an Oscar, and in what year did the film receive it?",
+  "response": [
+    "doc_4912.txt",
+    "doc_4916.txt",
+    "doc_4926.txt",
+    "doc_4911.txt",
+    "doc_4922.txt"
+  ]
+}

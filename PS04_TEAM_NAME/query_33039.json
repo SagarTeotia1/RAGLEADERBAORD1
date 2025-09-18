@@ -1,0 +1,10 @@
+{
+  "query": "When did someone reach India, according to the provided text?",
+  "response": [
+    "doc_19238.txt",
+    "doc_19236.txt",
+    "doc_19235.txt",
+    "doc_1204.txt",
+    "doc_19237.txt"
+  ]
+}

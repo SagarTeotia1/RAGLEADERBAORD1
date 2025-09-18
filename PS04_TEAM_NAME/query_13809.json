@@ -1,0 +1,10 @@
+{
+  "query": "What is stated about the ranking of Emory University in relation to other universities, according to the US News Best Colleges article?",
+  "response": [
+    "doc_9023.txt",
+    "doc_8038.txt",
+    "doc_8034.txt",
+    "doc_8040.txt",
+    "doc_8041.txt"
+  ]
+}

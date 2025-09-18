@@ -1,0 +1,10 @@
+{
+  "query": "What DC Comics character does the story focus on?",
+  "response": [
+    "doc_8455.txt",
+    "doc_21363.txt",
+    "doc_8458.txt",
+    "doc_21371.txt",
+    "doc_8459.txt"
+  ]
+}

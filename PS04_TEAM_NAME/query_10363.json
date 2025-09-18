@@ -1,0 +1,10 @@
+{
+  "query": "What specific stretch of the Ebro river is identified as the most vulnerable area, and where is it located?",
+  "response": [
+    "doc_6008.txt",
+    "doc_22064.txt",
+    "doc_22545.txt",
+    "doc_10303.txt",
+    "doc_23539.txt"
+  ]
+}

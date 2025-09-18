@@ -1,0 +1,10 @@
+{
+  "query": "How does the passage suggest Member States should coordinate enforcement activities related to this Regulation?",
+  "response": [
+    "doc_3004.txt",
+    "doc_3013.txt",
+    "doc_3005.txt",
+    "doc_3006.txt",
+    "doc_3017.txt"
+  ]
+}

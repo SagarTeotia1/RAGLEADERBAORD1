@@ -1,0 +1,10 @@
+{
+  "query": "What was the Boy Scout’s experience at a camp like, specifically regarding food?",
+  "response": [
+    "doc_13695.txt",
+    "doc_13681.txt",
+    "doc_13686.txt",
+    "doc_13692.txt",
+    "doc_13684.txt"
+  ]
+}

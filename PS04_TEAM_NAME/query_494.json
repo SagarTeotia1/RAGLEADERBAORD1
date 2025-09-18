@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of the first scene of Act V of Addison’s play *Cato*?",
+  "response": [
+    "doc_14825.txt",
+    "doc_16729.txt",
+    "doc_16728.txt",
+    "doc_18203.txt",
+    "doc_7107.txt"
+  ]
+}

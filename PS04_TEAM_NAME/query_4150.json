@@ -1,0 +1,10 @@
+{
+  "query": "What is the Pandora Box, and who is currently investigating its secrets?",
+  "response": [
+    "doc_18799.txt",
+    "doc_9561.txt",
+    "doc_10880.txt",
+    "doc_10878.txt",
+    "doc_10867.txt"
+  ]
+}

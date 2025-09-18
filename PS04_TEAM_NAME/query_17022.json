@@ -1,0 +1,10 @@
+{
+  "query": "When was the 2016 Indiana Republican primary held?",
+  "response": [
+    "doc_9861.txt",
+    "doc_9860.txt",
+    "doc_5974.txt",
+    "doc_5976.txt",
+    "doc_5972.txt"
+  ]
+}

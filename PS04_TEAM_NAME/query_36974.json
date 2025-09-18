@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what specific protein complex did Xiaodong Wang’s laboratory develop an assay for, and what is its role in apoptosis?",
+  "response": [
+    "doc_22610.txt",
+    "doc_22607.txt",
+    "doc_1689.txt",
+    "doc_13585.txt",
+    "doc_22604.txt"
+  ]
+}

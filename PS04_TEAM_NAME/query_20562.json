@@ -1,0 +1,10 @@
+{
+  "query": "What is the US military preparing to do next year?",
+  "response": [
+    "doc_11851.txt",
+    "doc_7062.txt",
+    "doc_17960.txt",
+    "doc_8070.txt",
+    "doc_11841.txt"
+  ]
+}

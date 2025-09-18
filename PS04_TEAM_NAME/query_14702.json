@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Faurot Field officially named in honor of Don Faurot?",
+  "response": [
+    "doc_11261.txt",
+    "doc_11255.txt",
+    "doc_11267.txt",
+    "doc_11264.txt",
+    "doc_11262.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What action is being requested of the Commission concerning the rules of origin for Southern Mediterranean countries?",
+  "response": [
+    "doc_2489.txt",
+    "doc_1214.txt",
+    "doc_1216.txt",
+    "doc_1215.txt",
+    "doc_1210.txt"
+  ]
+}

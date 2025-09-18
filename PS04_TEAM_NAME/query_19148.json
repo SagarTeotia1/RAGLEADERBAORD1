@@ -1,0 +1,10 @@
+{
+  "query": "What action is the European Parliament calling for the Commission to undertake regarding human rights in the Mediterranean countries?",
+  "response": [
+    "doc_11105.txt",
+    "doc_15524.txt",
+    "doc_17065.txt",
+    "doc_11104.txt",
+    "doc_3092.txt"
+  ]
+}

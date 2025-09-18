@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Brancusi create the sculpture “Bird in Space”?",
+  "response": [
+    "doc_21751.txt",
+    "doc_21753.txt",
+    "doc_21747.txt",
+    "doc_21752.txt",
+    "doc_21748.txt"
+  ]
+}

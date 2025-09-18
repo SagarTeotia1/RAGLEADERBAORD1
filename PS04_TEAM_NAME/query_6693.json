@@ -1,0 +1,10 @@
+{
+  "query": "What musical work did Sergei Rachmaninoff compose, and when did he live in exile?",
+  "response": [
+    "doc_3846.txt",
+    "doc_21522.txt",
+    "doc_9899.txt",
+    "doc_21524.txt",
+    "doc_21526.txt"
+  ]
+}

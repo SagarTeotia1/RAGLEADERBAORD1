@@ -1,0 +1,10 @@
+{
+  "query": "In 2016, who succeeded Dick Armey as the representative from Texas?",
+  "response": [
+    "doc_1924.txt",
+    "doc_1929.txt",
+    "doc_1921.txt",
+    "doc_1920.txt",
+    "doc_1928.txt"
+  ]
+}

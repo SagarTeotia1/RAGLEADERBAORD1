@@ -1,0 +1,10 @@
+{
+  "query": "How many Olympic gold medals did Venus and Serena Williams win together?",
+  "response": [
+    "doc_6288.txt",
+    "doc_15518.txt",
+    "doc_15517.txt",
+    "doc_15513.txt",
+    "doc_15510.txt"
+  ]
+}

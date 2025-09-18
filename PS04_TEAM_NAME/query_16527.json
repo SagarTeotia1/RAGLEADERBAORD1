@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what type of events are held in Savannah’s historic district?",
+  "response": [
+    "doc_9603.txt",
+    "doc_9602.txt",
+    "doc_9601.txt",
+    "doc_9600.txt",
+    "doc_3500.txt"
+  ]
+}

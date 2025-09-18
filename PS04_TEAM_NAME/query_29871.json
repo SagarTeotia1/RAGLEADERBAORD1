@@ -1,0 +1,10 @@
+{
+  "query": "What specific tools are recommended to generate a dialogue on European policies among young people?",
+  "response": [
+    "doc_20039.txt",
+    "doc_20032.txt",
+    "doc_20027.txt",
+    "doc_20038.txt",
+    "doc_17385.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What sport was Richard Petty known for before running for North Carolina Secretary of State?",
+  "response": [
+    "doc_9084.txt",
+    "doc_9083.txt",
+    "doc_9085.txt",
+    "doc_9094.txt",
+    "doc_9091.txt"
+  ]
+}

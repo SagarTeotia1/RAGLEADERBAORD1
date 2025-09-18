@@ -1,0 +1,10 @@
+{
+  "query": "What historical event occurred in Paris in 1919, involving the “Big Four nations”?",
+  "response": [
+    "doc_23521.txt",
+    "doc_23516.txt",
+    "doc_15505.txt",
+    "doc_15504.txt",
+    "doc_10774.txt"
+  ]
+}

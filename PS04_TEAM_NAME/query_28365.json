@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Thallus’s position in relation to Jesus?",
+  "response": [
+    "doc_9128.txt",
+    "doc_9131.txt",
+    "doc_9129.txt",
+    "doc_9127.txt",
+    "doc_9130.txt"
+  ]
+}

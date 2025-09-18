@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the U.S. Representative whose seat is being vacated?",
+  "response": [
+    "doc_19325.txt",
+    "doc_5966.txt",
+    "doc_1931.txt",
+    "doc_1926.txt",
+    "doc_1935.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what artistic movement is associated with opera during the post-Romantic period?",
+  "response": [
+    "doc_21962.txt",
+    "doc_327.txt",
+    "doc_332.txt",
+    "doc_21961.txt",
+    "doc_21521.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Besides “Maude,” what other television series featured Bea Arthur playing the character Dorothy Zbornak?",
+  "response": [
+    "doc_4643.txt",
+    "doc_4649.txt",
+    "doc_4642.txt",
+    "doc_4651.txt",
+    "doc_4646.txt"
+  ]
+}

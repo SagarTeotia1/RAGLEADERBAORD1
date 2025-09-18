@@ -1,0 +1,10 @@
+{
+  "query": "In what city were Boudin’s founders located, and what did they create?",
+  "response": [
+    "doc_8951.txt",
+    "doc_16321.txt",
+    "doc_10528.txt",
+    "doc_21928.txt",
+    "doc_7082.txt"
+  ]
+}

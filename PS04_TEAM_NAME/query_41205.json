@@ -1,0 +1,10 @@
+{
+  "query": "What significant achievement did Ralph Sampson accomplish in 1986?",
+  "response": [
+    "doc_24139.txt",
+    "doc_24142.txt",
+    "doc_24141.txt",
+    "doc_9907.txt",
+    "doc_20198.txt"
+  ]
+}

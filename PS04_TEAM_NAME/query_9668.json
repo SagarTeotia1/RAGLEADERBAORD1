@@ -1,0 +1,10 @@
+{
+  "query": "Which American artists are highlighted in the Museum of Fine Arts, Boston’s collection?",
+  "response": [
+    "doc_11201.txt",
+    "doc_12456.txt",
+    "doc_22824.txt",
+    "doc_11198.txt",
+    "doc_11197.txt"
+  ]
+}

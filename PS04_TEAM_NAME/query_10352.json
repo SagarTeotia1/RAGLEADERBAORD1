@@ -1,0 +1,10 @@
+{
+  "query": "In what geographical area were the Five Finger Lakes, Lake Ontario, and the Saint Lawrence River located?",
+  "response": [
+    "doc_1636.txt",
+    "doc_1647.txt",
+    "doc_1638.txt",
+    "doc_1645.txt",
+    "doc_1646.txt"
+  ]
+}

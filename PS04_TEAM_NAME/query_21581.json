@@ -1,0 +1,10 @@
+{
+  "query": "When did Ralph Houk resign as manager?",
+  "response": [
+    "doc_12439.txt",
+    "doc_12438.txt",
+    "doc_12442.txt",
+    "doc_12434.txt",
+    "doc_12443.txt"
+  ]
+}

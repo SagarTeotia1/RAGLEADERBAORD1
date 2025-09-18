@@ -1,0 +1,10 @@
+{
+  "query": "What type of vehicle is used to transport visitors up the cliffs of Chino Canyon?",
+  "response": [
+    "doc_13019.txt",
+    "doc_13025.txt",
+    "doc_13015.txt",
+    "doc_13016.txt",
+    "doc_13022.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how large is Mars compared to Earth, according to the Scientific American article?",
+  "response": [
+    "doc_12290.txt",
+    "doc_1285.txt",
+    "doc_1287.txt",
+    "doc_12278.txt",
+    "doc_1280.txt"
+  ]
+}

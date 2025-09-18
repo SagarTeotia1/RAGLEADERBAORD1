@@ -1,0 +1,10 @@
+{
+  "query": "What did Dr. Robert Ballard discover around the vents on the ocean floor near the Titanic wreck?",
+  "response": [
+    "doc_21107.txt",
+    "doc_21096.txt",
+    "doc_21094.txt",
+    "doc_21095.txt",
+    "doc_21101.txt"
+  ]
+}

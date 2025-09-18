@@ -1,0 +1,10 @@
+{
+  "query": "What was “Internatsionalnaya Literatura”?",
+  "response": [
+    "doc_8193.txt",
+    "doc_19733.txt",
+    "doc_19739.txt",
+    "doc_3314.txt",
+    "doc_3310.txt"
+  ]
+}

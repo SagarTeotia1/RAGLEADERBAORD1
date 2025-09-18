@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Chevrolet begin offering trucks, and what were they initially described as?",
+  "response": [
+    "doc_17153.txt",
+    "doc_17154.txt",
+    "doc_17150.txt",
+    "doc_17161.txt",
+    "doc_17158.txt"
+  ]
+}

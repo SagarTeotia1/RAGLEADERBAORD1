@@ -1,0 +1,10 @@
+{
+  "query": "What did Benedict Wong state about the portrayal of Wong in *Doctor Strange*?",
+  "response": [
+    "doc_22751.txt",
+    "doc_4195.txt",
+    "doc_4874.txt",
+    "doc_9526.txt",
+    "doc_221.txt"
+  ]
+}

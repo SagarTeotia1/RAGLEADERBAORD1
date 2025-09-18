@@ -1,0 +1,10 @@
+{
+  "query": "What is one potential consequence of requesting Australian Dollars?",
+  "response": [
+    "doc_24198.txt",
+    "doc_24192.txt",
+    "doc_24190.txt",
+    "doc_24199.txt",
+    "doc_24196.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "For which film did Cate Blanchett receive a BAFTA Award for Best Actress in 1998?",
+  "response": [
+    "doc_21156.txt",
+    "doc_8486.txt",
+    "doc_8482.txt",
+    "doc_8481.txt",
+    "doc_12637.txt"
+  ]
+}

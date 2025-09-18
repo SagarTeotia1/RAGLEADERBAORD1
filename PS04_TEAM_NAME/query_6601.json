@@ -1,0 +1,10 @@
+{
+  "query": "According to Thomas Jefferson, what is considered “no object”?",
+  "response": [
+    "doc_23879.txt",
+    "doc_23884.txt",
+    "doc_11213.txt",
+    "doc_23873.txt",
+    "doc_343.txt"
+  ]
+}

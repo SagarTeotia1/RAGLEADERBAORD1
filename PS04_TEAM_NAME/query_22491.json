@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is the primary focus of Guru Nanak’s teachings?",
+  "response": [
+    "doc_12959.txt",
+    "doc_12961.txt",
+    "doc_12967.txt",
+    "doc_12968.txt",
+    "doc_12962.txt"
+  ]
+}

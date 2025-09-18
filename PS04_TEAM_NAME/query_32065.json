@@ -1,0 +1,10 @@
+{
+  "query": "What was used to come closer to the true phonetic rendition of Chinese words?",
+  "response": [
+    "doc_15835.txt",
+    "doc_15836.txt",
+    "doc_5246.txt",
+    "doc_5243.txt",
+    "doc_5242.txt"
+  ]
+}

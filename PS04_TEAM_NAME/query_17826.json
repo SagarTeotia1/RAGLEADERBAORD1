@@ -1,0 +1,10 @@
+{
+  "query": "Where is McMurdo Station located, and what is its proximity to the ice shelf?",
+  "response": [
+    "doc_10317.txt",
+    "doc_10316.txt",
+    "doc_10333.txt",
+    "doc_10332.txt",
+    "doc_10320.txt"
+  ]
+}

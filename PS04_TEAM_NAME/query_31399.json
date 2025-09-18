@@ -1,0 +1,10 @@
+{
+  "query": "Where was the fort built on the Mohawk River located?",
+  "response": [
+    "doc_12981.txt",
+    "doc_4304.txt",
+    "doc_4307.txt",
+    "doc_4305.txt",
+    "doc_4300.txt"
+  ]
+}

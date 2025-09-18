@@ -1,0 +1,10 @@
+{
+  "query": "What was the Titanic rumored to be?",
+  "response": [
+    "doc_8475.txt",
+    "doc_21097.txt",
+    "doc_21098.txt",
+    "doc_8476.txt",
+    "doc_8474.txt"
+  ]
+}

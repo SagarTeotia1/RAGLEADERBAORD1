@@ -1,0 +1,10 @@
+{
+  "query": "How old was Lucy Marie when she was last seen?",
+  "response": [
+    "doc_10360.txt",
+    "doc_10356.txt",
+    "doc_10355.txt",
+    "doc_10359.txt",
+    "doc_10354.txt"
+  ]
+}

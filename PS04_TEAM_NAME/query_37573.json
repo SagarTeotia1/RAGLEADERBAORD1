@@ -1,0 +1,10 @@
+{
+  "query": "What is the Order of the Rising Sun?",
+  "response": [
+    "doc_22010.txt",
+    "doc_22020.txt",
+    "doc_22023.txt",
+    "doc_22011.txt",
+    "doc_22019.txt"
+  ]
+}

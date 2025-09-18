@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, when was the National Archives born?",
+  "response": [
+    "doc_46.txt",
+    "doc_2706.txt",
+    "doc_8944.txt",
+    "doc_48.txt",
+    "doc_57.txt"
+  ]
+}

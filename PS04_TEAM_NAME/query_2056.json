@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Meredith win the U.S. Open Mixed Doubles Championship?",
+  "response": [
+    "doc_12406.txt",
+    "doc_12398.txt",
+    "doc_19632.txt",
+    "doc_19640.txt",
+    "doc_19641.txt"
+  ]
+}

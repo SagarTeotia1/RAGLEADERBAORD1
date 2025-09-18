@@ -1,0 +1,10 @@
+{
+  "query": "In what city was T.S. Eliot born?",
+  "response": [
+    "doc_13663.txt",
+    "doc_13664.txt",
+    "doc_13669.txt",
+    "doc_13671.txt",
+    "doc_13668.txt"
+  ]
+}

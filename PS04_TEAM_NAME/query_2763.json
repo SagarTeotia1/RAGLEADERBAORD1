@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many acres is West Okoboji Lake?",
+  "response": [
+    "doc_1654.txt",
+    "doc_14051.txt",
+    "doc_14040.txt",
+    "doc_14046.txt",
+    "doc_14039.txt"
+  ]
+}

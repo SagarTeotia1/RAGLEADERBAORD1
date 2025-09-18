@@ -1,0 +1,10 @@
+{
+  "query": "What role did Rodney play in the film about a murderous couple?",
+  "response": [
+    "doc_11732.txt",
+    "doc_11736.txt",
+    "doc_11738.txt",
+    "doc_11739.txt",
+    "doc_11731.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Larry Brown doing when he was in Philadelphia?",
+  "response": [
+    "doc_20191.txt",
+    "doc_5576.txt",
+    "doc_16338.txt",
+    "doc_5575.txt",
+    "doc_22649.txt"
+  ]
+}

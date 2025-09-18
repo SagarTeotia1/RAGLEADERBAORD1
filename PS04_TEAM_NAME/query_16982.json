@@ -1,0 +1,10 @@
+{
+  "query": "What recognition did *The Tin Drum* receive after its publication in 1959?",
+  "response": [
+    "doc_9241.txt",
+    "doc_9235.txt",
+    "doc_9244.txt",
+    "doc_9228.txt",
+    "doc_9238.txt"
+  ]
+}

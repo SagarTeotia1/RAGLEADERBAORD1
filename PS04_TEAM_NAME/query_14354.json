@@ -1,0 +1,10 @@
+{
+  "query": "What year was the “Alien Wars (Ed Hunt, 1977)” science-fiction title released?",
+  "response": [
+    "doc_8321.txt",
+    "doc_21444.txt",
+    "doc_8320.txt",
+    "doc_21452.txt",
+    "doc_21445.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of Sidney Lumet’s guide?",
+  "response": [
+    "doc_14338.txt",
+    "doc_8521.txt",
+    "doc_14342.txt",
+    "doc_14340.txt",
+    "doc_8519.txt"
+  ]
+}

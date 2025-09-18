@@ -1,0 +1,10 @@
+{
+  "query": "What was Dr. Michael White leading when he performed at Jazz Fest in New Orleans?",
+  "response": [
+    "doc_3512.txt",
+    "doc_3513.txt",
+    "doc_15245.txt",
+    "doc_21907.txt",
+    "doc_21913.txt"
+  ]
+}

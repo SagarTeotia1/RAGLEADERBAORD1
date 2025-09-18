@@ -1,0 +1,10 @@
+{
+  "query": "When did food fortification in the United States begin?",
+  "response": [
+    "doc_933.txt",
+    "doc_926.txt",
+    "doc_924.txt",
+    "doc_921.txt",
+    "doc_925.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which court case led to the passage of the Major Crimes Act?",
+  "response": [
+    "doc_2173.txt",
+    "doc_2172.txt",
+    "doc_18917.txt",
+    "doc_9672.txt",
+    "doc_8568.txt"
+  ]
+}

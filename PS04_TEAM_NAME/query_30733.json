@@ -1,0 +1,10 @@
+{
+  "query": "When did Frank Foster first appear in *Coronation Street*?",
+  "response": [
+    "doc_17887.txt",
+    "doc_17888.txt",
+    "doc_744.txt",
+    "doc_730.txt",
+    "doc_18829.txt"
+  ]
+}

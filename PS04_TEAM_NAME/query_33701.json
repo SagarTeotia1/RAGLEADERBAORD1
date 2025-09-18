@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, how long has Tiger Woods been playing professionally as of 2015?",
+  "response": [
+    "doc_19640.txt",
+    "doc_19624.txt",
+    "doc_19625.txt",
+    "doc_19628.txt",
+    "doc_19623.txt"
+  ]
+}

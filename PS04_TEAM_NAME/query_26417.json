@@ -1,0 +1,10 @@
+{
+  "query": "At Zaventem airport, the night lasts only seven hours, from 23.00 to 6.00. Does this mean that the airport's operators are violating Directive 2002/49/EC?",
+  "response": [
+    "doc_7001.txt",
+    "doc_9886.txt",
+    "doc_7007.txt",
+    "doc_1759.txt",
+    "doc_5617.txt"
+  ]
+}

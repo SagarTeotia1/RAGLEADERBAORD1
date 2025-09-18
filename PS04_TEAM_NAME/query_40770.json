@@ -1,0 +1,10 @@
+{
+  "query": "What action should Sarah take if someone asks her for money?",
+  "response": [
+    "doc_24199.txt",
+    "doc_9213.txt",
+    "doc_1185.txt",
+    "doc_5227.txt",
+    "doc_24200.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What oil does Subaru recommend for promoting good gas mileage?",
+  "response": [
+    "doc_10479.txt",
+    "doc_10486.txt",
+    "doc_10478.txt",
+    "doc_10487.txt",
+    "doc_10483.txt"
+  ]
+}

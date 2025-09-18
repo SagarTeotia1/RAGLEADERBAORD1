@@ -1,0 +1,10 @@
+{
+  "query": "In the Cinema Audio Society nominees from 2016, who was the re-recording mixer?",
+  "response": [
+    "doc_20928.txt",
+    "doc_19277.txt",
+    "doc_22117.txt",
+    "doc_18882.txt",
+    "doc_2793.txt"
+  ]
+}

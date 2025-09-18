@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what happened to John Henry after he completed his work?",
+  "response": [
+    "doc_1950.txt",
+    "doc_1944.txt",
+    "doc_1953.txt",
+    "doc_1941.txt",
+    "doc_1954.txt"
+  ]
+}

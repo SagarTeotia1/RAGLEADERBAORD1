@@ -1,0 +1,10 @@
+{
+  "query": "What was the profession of Jeff Ashton featured in the movie?",
+  "response": [
+    "doc_19881.txt",
+    "doc_11732.txt",
+    "doc_11737.txt",
+    "doc_5216.txt",
+    "doc_15852.txt"
+  ]
+}

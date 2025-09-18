@@ -1,0 +1,10 @@
+{
+  "query": "Which films earned Harrison Ford an Academy Award nomination?",
+  "response": [
+    "doc_17131.txt",
+    "doc_17132.txt",
+    "doc_4924.txt",
+    "doc_3059.txt",
+    "doc_23287.txt"
+  ]
+}

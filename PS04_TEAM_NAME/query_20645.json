@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the publication where Oliver Twist first appeared?",
+  "response": [
+    "doc_20550.txt",
+    "doc_20538.txt",
+    "doc_11910.txt",
+    "doc_20544.txt",
+    "doc_20546.txt"
+  ]
+}

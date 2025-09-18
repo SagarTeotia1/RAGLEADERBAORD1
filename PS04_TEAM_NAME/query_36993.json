@@ -1,0 +1,10 @@
+{
+  "query": "Nelson Mandela used a particular phrase in his early speeches, reflecting a sentiment about achieving freedom. What was that phrase?",
+  "response": [
+    "doc_120.txt",
+    "doc_21721.txt",
+    "doc_16472.txt",
+    "doc_115.txt",
+    "doc_16471.txt"
+  ]
+}

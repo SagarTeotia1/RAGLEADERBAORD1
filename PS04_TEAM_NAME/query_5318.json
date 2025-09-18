@@ -1,0 +1,10 @@
+{
+  "query": "What action did Parliament call for regarding the treatment of Roma, specifically mentioning countries?",
+  "response": [
+    "doc_3091.txt",
+    "doc_3090.txt",
+    "doc_3580.txt",
+    "doc_3092.txt",
+    "doc_399.txt"
+  ]
+}

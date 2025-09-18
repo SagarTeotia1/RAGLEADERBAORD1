@@ -1,0 +1,10 @@
+{
+  "query": "What country did the person who came to Fiji previously originate from?",
+  "response": [
+    "doc_4688.txt",
+    "doc_23099.txt",
+    "doc_1765.txt",
+    "doc_4685.txt",
+    "doc_4686.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the documentary film “The Judge and the General” released, and what was its subject matter?",
+  "response": [
+    "doc_6485.txt",
+    "doc_6481.txt",
+    "doc_22464.txt",
+    "doc_6478.txt",
+    "doc_6480.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how are John Wayne’s films often viewed?",
+  "response": [
+    "doc_23288.txt",
+    "doc_23287.txt",
+    "doc_23291.txt",
+    "doc_23278.txt",
+    "doc_23285.txt"
+  ]
+}

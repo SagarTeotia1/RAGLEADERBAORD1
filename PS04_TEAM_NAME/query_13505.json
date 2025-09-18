@@ -1,0 +1,10 @@
+{
+  "query": "Who was Daphne du Maurier’s father?",
+  "response": [
+    "doc_7885.txt",
+    "doc_7883.txt",
+    "doc_7882.txt",
+    "doc_7884.txt",
+    "doc_7886.txt"
+  ]
+}

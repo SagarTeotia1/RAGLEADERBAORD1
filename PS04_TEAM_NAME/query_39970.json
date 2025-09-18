@@ -1,0 +1,10 @@
+{
+  "query": "Which Dutch settlers named the sea now known as the White Sea?",
+  "response": [
+    "doc_23409.txt",
+    "doc_23408.txt",
+    "doc_22151.txt",
+    "doc_23410.txt",
+    "doc_23411.txt"
+  ]
+}

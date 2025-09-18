@@ -1,0 +1,10 @@
+{
+  "query": "Through what kind of entrance does the driver pass before reaching the Beule Gate?",
+  "response": [
+    "doc_22662.txt",
+    "doc_22659.txt",
+    "doc_22658.txt",
+    "doc_22656.txt",
+    "doc_22654.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was Levi Strauss & Co. founded?",
+  "response": [
+    "doc_10529.txt",
+    "doc_7520.txt",
+    "doc_666.txt",
+    "doc_10532.txt",
+    "doc_19466.txt"
+  ]
+}

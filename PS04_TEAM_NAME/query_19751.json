@@ -1,0 +1,10 @@
+{
+  "query": "Which artist released “Crying In The Rain,” a song co-written by Carole King and Gerry Goffin?",
+  "response": [
+    "doc_11425.txt",
+    "doc_11428.txt",
+    "doc_11418.txt",
+    "doc_11416.txt",
+    "doc_11423.txt"
+  ]
+}

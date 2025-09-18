@@ -1,0 +1,10 @@
+{
+  "query": "Who was the co-founder, publisher, editor, and heart and soul of the magazine Rolling Stone?",
+  "response": [
+    "doc_19187.txt",
+    "doc_19190.txt",
+    "doc_19200.txt",
+    "doc_19196.txt",
+    "doc_19202.txt"
+  ]
+}

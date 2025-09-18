@@ -1,0 +1,10 @@
+{
+  "query": "In what fictional town, Maine, does a new shop called “Needful Things” open?",
+  "response": [
+    "doc_3711.txt",
+    "doc_3713.txt",
+    "doc_3718.txt",
+    "doc_3723.txt",
+    "doc_3712.txt"
+  ]
+}

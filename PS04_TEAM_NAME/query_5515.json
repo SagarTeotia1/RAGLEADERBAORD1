@@ -1,0 +1,10 @@
+{
+  "query": "What is Jane Campion known for, according to the provided articles, regarding her career?",
+  "response": [
+    "doc_3220.txt",
+    "doc_3231.txt",
+    "doc_3232.txt",
+    "doc_3230.txt",
+    "doc_3226.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what month did the first production offices open, according to the Doraville, GA article?",
+  "response": [
+    "doc_22835.txt",
+    "doc_8404.txt",
+    "doc_8417.txt",
+    "doc_697.txt",
+    "doc_22833.txt"
+  ]
+}

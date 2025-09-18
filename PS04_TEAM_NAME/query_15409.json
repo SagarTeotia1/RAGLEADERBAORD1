@@ -1,0 +1,10 @@
+{
+  "query": "Which Sites of Community Importance (SCIs) are located in the province of Lugo, Galicia?",
+  "response": [
+    "doc_8910.txt",
+    "doc_827.txt",
+    "doc_10822.txt",
+    "doc_12201.txt",
+    "doc_4869.txt"
+  ]
+}

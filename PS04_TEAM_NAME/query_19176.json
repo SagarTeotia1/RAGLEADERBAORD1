@@ -1,0 +1,10 @@
+{
+  "query": "What specific action is the European Parliament calling for the British and Spanish Governments to take?",
+  "response": [
+    "doc_22064.txt",
+    "doc_14096.txt",
+    "doc_3091.txt",
+    "doc_10288.txt",
+    "doc_15776.txt"
+  ]
+}

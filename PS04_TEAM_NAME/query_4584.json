@@ -1,0 +1,10 @@
+{
+  "query": "What institution did John A. Lott graduate from with honors?",
+  "response": [
+    "doc_2652.txt",
+    "doc_14767.txt",
+    "doc_8984.txt",
+    "doc_12824.txt",
+    "doc_8990.txt"
+  ]
+}

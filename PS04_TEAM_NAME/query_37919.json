@@ -1,0 +1,10 @@
+{
+  "query": "Since what year has there been a rise in white nationalism in the U.S.?",
+  "response": [
+    "doc_22238.txt",
+    "doc_22236.txt",
+    "doc_22237.txt",
+    "doc_3897.txt",
+    "doc_20174.txt"
+  ]
+}

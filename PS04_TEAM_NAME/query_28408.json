@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate length of the Danube River?",
+  "response": [
+    "doc_82.txt",
+    "doc_78.txt",
+    "doc_77.txt",
+    "doc_79.txt",
+    "doc_80.txt"
+  ]
+}

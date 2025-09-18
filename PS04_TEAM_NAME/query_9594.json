@@ -1,0 +1,10 @@
+{
+  "query": "How many farm managers were there in the EU-27 in 2007, according to the Farm Structure Survey?",
+  "response": [
+    "doc_4701.txt",
+    "doc_7995.txt",
+    "doc_23471.txt",
+    "doc_17362.txt",
+    "doc_17125.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What event is being held in honor of David Bowie in the Pinelake Hash?",
+  "response": [
+    "doc_15066.txt",
+    "doc_15064.txt",
+    "doc_15061.txt",
+    "doc_15065.txt",
+    "doc_15067.txt"
+  ]
+}

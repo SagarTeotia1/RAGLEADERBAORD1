@@ -1,0 +1,10 @@
+{
+  "query": "What was John Fallon’s role within Pearson?",
+  "response": [
+    "doc_19886.txt",
+    "doc_19885.txt",
+    "doc_10549.txt",
+    "doc_10538.txt",
+    "doc_11702.txt"
+  ]
+}

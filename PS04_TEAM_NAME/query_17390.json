@@ -1,0 +1,10 @@
+{
+  "query": "Besides being an orator, what other professions and roles did Patrick Henry have, as described in the provided text?",
+  "response": [
+    "doc_10066.txt",
+    "doc_10065.txt",
+    "doc_10062.txt",
+    "doc_10063.txt",
+    "doc_10067.txt"
+  ]
+}

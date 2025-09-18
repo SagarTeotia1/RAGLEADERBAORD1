@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of the 2006 \"Napoli Prize\" competition?",
+  "response": [
+    "doc_329.txt",
+    "doc_244.txt",
+    "doc_330.txt",
+    "doc_10765.txt",
+    "doc_331.txt"
+  ]
+}

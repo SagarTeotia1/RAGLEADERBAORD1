@@ -1,0 +1,10 @@
+{
+  "query": "By what date must the Agency forward its annual report to the European Parliament, the Council, and the Commission?",
+  "response": [
+    "doc_12493.txt",
+    "doc_12494.txt",
+    "doc_23656.txt",
+    "doc_23634.txt",
+    "doc_7813.txt"
+  ]
+}

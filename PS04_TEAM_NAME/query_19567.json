@@ -1,0 +1,10 @@
+{
+  "query": "Which sculptor received training in anatomy with William Rimmer and in drawing with William Morris Hunt?",
+  "response": [
+    "doc_355.txt",
+    "doc_353.txt",
+    "doc_352.txt",
+    "doc_10759.txt",
+    "doc_21753.txt"
+  ]
+}

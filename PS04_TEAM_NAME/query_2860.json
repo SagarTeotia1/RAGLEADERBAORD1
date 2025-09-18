@@ -1,0 +1,10 @@
+{
+  "query": "What was a common reason cited for women traveling to San Francisco?",
+  "response": [
+    "doc_1735.txt",
+    "doc_6466.txt",
+    "doc_5175.txt",
+    "doc_17816.txt",
+    "doc_17814.txt"
+  ]
+}

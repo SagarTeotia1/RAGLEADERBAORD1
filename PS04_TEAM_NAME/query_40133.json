@@ -1,0 +1,10 @@
+{
+  "query": "According to CNBC, what is one of Google’s biggest investments going forward?",
+  "response": [
+    "doc_8406.txt",
+    "doc_23502.txt",
+    "doc_23579.txt",
+    "doc_23500.txt",
+    "doc_23589.txt"
+  ]
+}

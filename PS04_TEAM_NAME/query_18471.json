@@ -1,0 +1,10 @@
+{
+  "query": "What is a phrase associated with New England that has a historical significance?",
+  "response": [
+    "doc_22812.txt",
+    "doc_14450.txt",
+    "doc_22811.txt",
+    "doc_22815.txt",
+    "doc_15362.txt"
+  ]
+}

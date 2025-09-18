@@ -1,0 +1,10 @@
+{
+  "query": "Which projects, in the Commission’s view, show the longest delays and what are the reasons for these delays?",
+  "response": [
+    "doc_12144.txt",
+    "doc_14213.txt",
+    "doc_14217.txt",
+    "doc_14215.txt",
+    "doc_20403.txt"
+  ]
+}

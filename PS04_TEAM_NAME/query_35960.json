@@ -1,0 +1,10 @@
+{
+  "query": "Which baseball team is currently affiliated with the Tampa Bay Rays?",
+  "response": [
+    "doc_22500.txt",
+    "doc_22499.txt",
+    "doc_22501.txt",
+    "doc_7452.txt",
+    "doc_2357.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to Article 7a, what Directive governs the processing of personal data related to this Directive?",
+  "response": [
+    "doc_182.txt",
+    "doc_21823.txt",
+    "doc_21821.txt",
+    "doc_21816.txt",
+    "doc_21812.txt"
+  ]
+}

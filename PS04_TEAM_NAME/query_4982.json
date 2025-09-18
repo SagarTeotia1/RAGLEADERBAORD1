@@ -1,0 +1,10 @@
+{
+  "query": "What is the nickname associated with the Roman numeral for ten on a particular U.S. note?",
+  "response": [
+    "doc_2905.txt",
+    "doc_2907.txt",
+    "doc_2918.txt",
+    "doc_2906.txt",
+    "doc_5912.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the American Federation of Teachers founded?",
+  "response": [
+    "doc_4504.txt",
+    "doc_4521.txt",
+    "doc_4503.txt",
+    "doc_4508.txt",
+    "doc_9797.txt"
+  ]
+}

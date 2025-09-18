@@ -1,0 +1,10 @@
+{
+  "query": "What specific action is requested of the Commission regarding the enforcement of VPAs?",
+  "response": [
+    "doc_16441.txt",
+    "doc_20830.txt",
+    "doc_20766.txt",
+    "doc_20829.txt",
+    "doc_20826.txt"
+  ]
+}

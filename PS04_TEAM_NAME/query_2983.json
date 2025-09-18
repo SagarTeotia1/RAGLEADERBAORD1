@@ -1,0 +1,10 @@
+{
+  "query": "What was the Ark of the Covenant referred to as in the text?",
+  "response": [
+    "doc_1816.txt",
+    "doc_1817.txt",
+    "doc_1815.txt",
+    "doc_1822.txt",
+    "doc_1814.txt"
+  ]
+}

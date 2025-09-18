@@ -1,0 +1,10 @@
+{
+  "query": "What principle was inserted into the agreement due to Mr. Deprez’s insistence?",
+  "response": [
+    "doc_13351.txt",
+    "doc_16820.txt",
+    "doc_13350.txt",
+    "doc_13363.txt",
+    "doc_19823.txt"
+  ]
+}

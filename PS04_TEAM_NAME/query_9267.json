@@ -1,0 +1,10 @@
+{
+  "query": "Who ruled Libya before 1969?",
+  "response": [
+    "doc_5349.txt",
+    "doc_5345.txt",
+    "doc_5346.txt",
+    "doc_5350.txt",
+    "doc_5344.txt"
+  ]
+}

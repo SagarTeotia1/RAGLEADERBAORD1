@@ -1,0 +1,10 @@
+{
+  "query": "What literary figure is associated with works like \"Riding the Bullet\" and \"Christine\"?",
+  "response": [
+    "doc_3925.txt",
+    "doc_3924.txt",
+    "doc_9245.txt",
+    "doc_3927.txt",
+    "doc_3923.txt"
+  ]
+}

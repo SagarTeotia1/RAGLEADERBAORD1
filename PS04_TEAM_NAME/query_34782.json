@@ -1,0 +1,10 @@
+{
+  "query": "When was an innovative system of locks designed for Milan?",
+  "response": [
+    "doc_20245.txt",
+    "doc_20236.txt",
+    "doc_20253.txt",
+    "doc_20243.txt",
+    "doc_20235.txt"
+  ]
+}

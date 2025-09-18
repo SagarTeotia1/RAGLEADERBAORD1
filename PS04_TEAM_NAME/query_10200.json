@@ -1,0 +1,10 @@
+{
+  "query": "What event was described by Neil Armstrong upon landing on the moon, and in what year did it occur?",
+  "response": [
+    "doc_5921.txt",
+    "doc_5923.txt",
+    "doc_5922.txt",
+    "doc_21840.txt",
+    "doc_12268.txt"
+  ]
+}

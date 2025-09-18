@@ -1,0 +1,10 @@
+{
+  "query": "What national park does the northern lobe of Petrified Forest National Park lie within?",
+  "response": [
+    "doc_9331.txt",
+    "doc_9326.txt",
+    "doc_9328.txt",
+    "doc_9333.txt",
+    "doc_9337.txt"
+  ]
+}

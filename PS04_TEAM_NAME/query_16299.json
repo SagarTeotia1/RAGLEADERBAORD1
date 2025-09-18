@@ -1,0 +1,10 @@
+{
+  "query": "Who was Bonnie Lake’s male singer in the Shaw band?",
+  "response": [
+    "doc_9458.txt",
+    "doc_18938.txt",
+    "doc_17796.txt",
+    "doc_15740.txt",
+    "doc_15907.txt"
+  ]
+}

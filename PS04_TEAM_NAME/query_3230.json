@@ -1,0 +1,10 @@
+{
+  "query": "What type of tool did John Henry primarily use to compete?",
+  "response": [
+    "doc_1946.txt",
+    "doc_1945.txt",
+    "doc_1944.txt",
+    "doc_1956.txt",
+    "doc_1959.txt"
+  ]
+}

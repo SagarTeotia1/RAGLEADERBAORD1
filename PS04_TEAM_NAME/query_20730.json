@@ -1,0 +1,10 @@
+{
+  "query": "What was the topic of the debate regarding EU trade policy instruments?",
+  "response": [
+    "doc_16657.txt",
+    "doc_19526.txt",
+    "doc_8716.txt",
+    "doc_19532.txt",
+    "doc_15031.txt"
+  ]
+}

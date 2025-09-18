@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s proposed course of action to address the beach regression on Isla de Buda?",
+  "response": [
+    "doc_10304.txt",
+    "doc_10303.txt",
+    "doc_2146.txt",
+    "doc_17145.txt",
+    "doc_4317.txt"
+  ]
+}

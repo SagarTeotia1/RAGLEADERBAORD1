@@ -1,0 +1,10 @@
+{
+  "query": "What was Alexander’s age when he became king after his father’s death?",
+  "response": [
+    "doc_5199.txt",
+    "doc_5198.txt",
+    "doc_5196.txt",
+    "doc_5195.txt",
+    "doc_5197.txt"
+  ]
+}

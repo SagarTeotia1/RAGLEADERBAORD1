@@ -1,0 +1,10 @@
+{
+  "query": "How is the Commission collaborating with Parliament regarding the European elections?",
+  "response": [
+    "doc_13354.txt",
+    "doc_13353.txt",
+    "doc_13359.txt",
+    "doc_13358.txt",
+    "doc_13355.txt"
+  ]
+}

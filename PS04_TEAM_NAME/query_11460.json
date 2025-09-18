@@ -1,0 +1,10 @@
+{
+  "query": "What was noted about “Breakfast at Tiffany’s” in Time magazine?",
+  "response": [
+    "doc_6660.txt",
+    "doc_4982.txt",
+    "doc_21991.txt",
+    "doc_21997.txt",
+    "doc_6661.txt"
+  ]
+}

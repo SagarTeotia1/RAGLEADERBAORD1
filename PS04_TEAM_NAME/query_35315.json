@@ -1,0 +1,10 @@
+{
+  "query": "How is Ma Joad described in relation to the other characters, based on the sources?",
+  "response": [
+    "doc_20572.txt",
+    "doc_20571.txt",
+    "doc_20573.txt",
+    "doc_20579.txt",
+    "doc_20577.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What event was held at The Joint in Hard Rock Hotel and Casino on January 21, 2017?",
+  "response": [
+    "doc_3263.txt",
+    "doc_12399.txt",
+    "doc_8026.txt",
+    "doc_8013.txt",
+    "doc_22556.txt"
+  ]
+}

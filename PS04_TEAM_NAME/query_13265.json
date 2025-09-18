@@ -1,0 +1,10 @@
+{
+  "query": "Which of the films mentioned, including “The Magnificent Ambersons,” were associated with The Mercury Theatre on the Air?",
+  "response": [
+    "doc_7770.txt",
+    "doc_7765.txt",
+    "doc_7766.txt",
+    "doc_7769.txt",
+    "doc_7768.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what region of Russia was Anton Chekhov born?",
+  "response": [
+    "doc_3307.txt",
+    "doc_3308.txt",
+    "doc_3306.txt",
+    "doc_3305.txt",
+    "doc_3309.txt"
+  ]
+}

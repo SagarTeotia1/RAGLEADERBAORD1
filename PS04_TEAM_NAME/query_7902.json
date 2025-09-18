@@ -1,0 +1,10 @@
+{
+  "query": "What role did Grace have in the 1951 film *Fourteen Hours*?",
+  "response": [
+    "doc_4587.txt",
+    "doc_4595.txt",
+    "doc_18826.txt",
+    "doc_18829.txt",
+    "doc_18824.txt"
+  ]
+}

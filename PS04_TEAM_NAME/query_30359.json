@@ -1,0 +1,10 @@
+{
+  "query": "What is mentioned as a potential route for travel from the Algarve to Barreiro?",
+  "response": [
+    "doc_17639.txt",
+    "doc_17640.txt",
+    "doc_17641.txt",
+    "doc_17646.txt",
+    "doc_17647.txt"
+  ]
+}

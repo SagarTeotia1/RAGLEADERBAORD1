@@ -1,0 +1,10 @@
+{
+  "query": "What colors are associated with the blood of Jesus Christ, according to the passage?",
+  "response": [
+    "doc_1112.txt",
+    "doc_6328.txt",
+    "doc_6319.txt",
+    "doc_6322.txt",
+    "doc_9649.txt"
+  ]
+}

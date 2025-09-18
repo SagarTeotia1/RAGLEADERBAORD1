@@ -1,0 +1,10 @@
+{
+  "query": "Who played Marty McFly’s girlfriend in the original *Back to the Future* film?",
+  "response": [
+    "doc_8389.txt",
+    "doc_8388.txt",
+    "doc_8395.txt",
+    "doc_8391.txt",
+    "doc_8394.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the comic book series where John Carter must fight for his freedom?",
+  "response": [
+    "doc_21451.txt",
+    "doc_21452.txt",
+    "doc_10880.txt",
+    "doc_16138.txt",
+    "doc_21459.txt"
+  ]
+}

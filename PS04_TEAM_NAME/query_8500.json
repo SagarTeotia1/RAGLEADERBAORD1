@@ -1,0 +1,10 @@
+{
+  "query": "For which category did *Citizen Kane* receive an Oscar, and what was the outcome?",
+  "response": [
+    "doc_4919.txt",
+    "doc_4912.txt",
+    "doc_4911.txt",
+    "doc_4923.txt",
+    "doc_4924.txt"
+  ]
+}

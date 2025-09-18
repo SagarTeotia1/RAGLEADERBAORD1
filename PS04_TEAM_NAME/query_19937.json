@@ -1,0 +1,10 @@
+{
+  "query": "What is mentioned in the Wikipedia article about Indian martial arts regarding duels between deities and heroes?",
+  "response": [
+    "doc_11497.txt",
+    "doc_5711.txt",
+    "doc_18642.txt",
+    "doc_11518.txt",
+    "doc_11521.txt"
+  ]
+}

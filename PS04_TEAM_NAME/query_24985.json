@@ -1,0 +1,10 @@
+{
+  "query": "Who cut Samson’s hair?",
+  "response": [
+    "doc_14536.txt",
+    "doc_14529.txt",
+    "doc_14532.txt",
+    "doc_14524.txt",
+    "doc_14528.txt"
+  ]
+}

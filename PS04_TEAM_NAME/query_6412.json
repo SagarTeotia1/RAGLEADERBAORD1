@@ -1,0 +1,10 @@
+{
+  "query": "Where is Stephen King a native of, and what is the name of his fictional Maine topography?",
+  "response": [
+    "doc_3710.txt",
+    "doc_3711.txt",
+    "doc_3713.txt",
+    "doc_3723.txt",
+    "doc_3719.txt"
+  ]
+}

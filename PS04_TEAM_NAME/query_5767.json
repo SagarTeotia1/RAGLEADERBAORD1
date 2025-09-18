@@ -1,0 +1,10 @@
+{
+  "query": "What did the person writing the review of “Raven’s House Party” say about the show compared to programming on Disney Channel?",
+  "response": [
+    "doc_3350.txt",
+    "doc_3343.txt",
+    "doc_3346.txt",
+    "doc_3358.txt",
+    "doc_3352.txt"
+  ]
+}

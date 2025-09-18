@@ -1,0 +1,10 @@
+{
+  "query": "What significant step has Brazil taken since 2016?",
+  "response": [
+    "doc_23424.txt",
+    "doc_23423.txt",
+    "doc_23425.txt",
+    "doc_16291.txt",
+    "doc_23426.txt"
+  ]
+}

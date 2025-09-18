@@ -1,0 +1,10 @@
+{
+  "query": "What Old Norse word is the origin of the English word \"window\"?",
+  "response": [
+    "doc_12505.txt",
+    "doc_12506.txt",
+    "doc_12508.txt",
+    "doc_12509.txt",
+    "doc_12510.txt"
+  ]
+}

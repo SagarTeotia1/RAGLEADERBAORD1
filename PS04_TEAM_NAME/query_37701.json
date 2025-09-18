@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the film starring Vanessa Redgrave that aired on ABC?",
+  "response": [
+    "doc_22115.txt",
+    "doc_22113.txt",
+    "doc_3231.txt",
+    "doc_3230.txt",
+    "doc_3232.txt"
+  ]
+}

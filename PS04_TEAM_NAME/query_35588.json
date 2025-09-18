@@ -1,0 +1,10 @@
+{
+  "query": "Which regulation, (EU) No 182/2011, is referenced when a specific paragraph of Regulation (EEC) No 2841/72 is invoked?",
+  "response": [
+    "doc_9874.txt",
+    "doc_14624.txt",
+    "doc_20753.txt",
+    "doc_14226.txt",
+    "doc_20832.txt"
+  ]
+}

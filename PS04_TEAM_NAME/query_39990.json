@@ -1,0 +1,10 @@
+{
+  "query": "Who replaced Jean-Philippe Susilovic as maitre d'?",
+  "response": [
+    "doc_2190.txt",
+    "doc_18212.txt",
+    "doc_16321.txt",
+    "doc_574.txt",
+    "doc_10278.txt"
+  ]
+}

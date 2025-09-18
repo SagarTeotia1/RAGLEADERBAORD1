@@ -1,0 +1,10 @@
+{
+  "query": "What kind of clothing does Shiloh dress in, according to the passage?",
+  "response": [
+    "doc_1071.txt",
+    "doc_21616.txt",
+    "doc_21600.txt",
+    "doc_1084.txt",
+    "doc_21599.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was John F. Kennedy’s intended vocation according to his Harvard College yearbook?",
+  "response": [
+    "doc_21980.txt",
+    "doc_21972.txt",
+    "doc_22761.txt",
+    "doc_22756.txt",
+    "doc_22762.txt"
+  ]
+}

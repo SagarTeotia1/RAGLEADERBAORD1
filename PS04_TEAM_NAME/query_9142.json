@@ -1,0 +1,10 @@
+{
+  "query": "What was the inaugural event that the Paynesville Press won?",
+  "response": [
+    "doc_5267.txt",
+    "doc_3500.txt",
+    "doc_5268.txt",
+    "doc_5276.txt",
+    "doc_5263.txt"
+  ]
+}

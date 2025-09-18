@@ -1,0 +1,10 @@
+{
+  "query": "How many delegates from twelve of the thirteen states attended the Articles of Confederation?",
+  "response": [
+    "doc_4203.txt",
+    "doc_19852.txt",
+    "doc_19853.txt",
+    "doc_19842.txt",
+    "doc_19845.txt"
+  ]
+}

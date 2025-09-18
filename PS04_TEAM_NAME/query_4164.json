@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how much money was spent on the Lumiere Place casino complex in St. Louis?",
+  "response": [
+    "doc_2427.txt",
+    "doc_2426.txt",
+    "doc_16833.txt",
+    "doc_16832.txt",
+    "doc_16831.txt"
+  ]
+}

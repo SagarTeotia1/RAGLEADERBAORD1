@@ -1,0 +1,10 @@
+{
+  "query": "According to the “Cost of Unlawful Immigrants to the U.S. Taxpayers” article, what types of programs receive significant funding from taxpayer dollars?",
+  "response": [
+    "doc_7460.txt",
+    "doc_5222.txt",
+    "doc_12540.txt",
+    "doc_18698.txt",
+    "doc_7466.txt"
+  ]
+}

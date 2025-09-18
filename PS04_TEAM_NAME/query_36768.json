@@ -1,0 +1,10 @@
+{
+  "query": "According to the Google Books result, in “Three Men and a Baby,” who had the baby?",
+  "response": [
+    "doc_21483.txt",
+    "doc_21488.txt",
+    "doc_21489.txt",
+    "doc_21484.txt",
+    "doc_21485.txt"
+  ]
+}

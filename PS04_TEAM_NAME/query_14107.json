@@ -1,0 +1,10 @@
+{
+  "query": "What Gothic tale inspired the work mentioned in the passage?",
+  "response": [
+    "doc_8171.txt",
+    "doc_8178.txt",
+    "doc_8166.txt",
+    "doc_8165.txt",
+    "doc_8173.txt"
+  ]
+}

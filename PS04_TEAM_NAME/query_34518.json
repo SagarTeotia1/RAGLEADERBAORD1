@@ -1,0 +1,10 @@
+{
+  "query": "What film depicts an undersized student’s pursuit of playing for Notre Dame football?",
+  "response": [
+    "doc_20071.txt",
+    "doc_20064.txt",
+    "doc_20073.txt",
+    "doc_20067.txt",
+    "doc_20068.txt"
+  ]
+}

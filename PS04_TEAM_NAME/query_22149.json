@@ -1,0 +1,10 @@
+{
+  "query": "In what region of the United States is “The Ox-Bow Incident” primarily set?",
+  "response": [
+    "doc_12794.txt",
+    "doc_12792.txt",
+    "doc_12785.txt",
+    "doc_12797.txt",
+    "doc_12783.txt"
+  ]
+}

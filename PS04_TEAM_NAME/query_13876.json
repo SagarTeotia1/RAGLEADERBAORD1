@@ -1,0 +1,10 @@
+{
+  "query": "What activity is being increased by Russian forces?",
+  "response": [
+    "doc_16788.txt",
+    "doc_11851.txt",
+    "doc_11841.txt",
+    "doc_23266.txt",
+    "doc_23267.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to Business Insider, what did Donald Trump refuse to do regarding his favorite Bible verse?",
+  "response": [
+    "doc_18438.txt",
+    "doc_18437.txt",
+    "doc_22478.txt",
+    "doc_14469.txt",
+    "doc_14527.txt"
+  ]
+}

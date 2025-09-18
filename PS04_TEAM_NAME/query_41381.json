@@ -1,0 +1,10 @@
+{
+  "query": "In 2004, what state championship did John Smith lead Dixon to?",
+  "response": [
+    "doc_24241.txt",
+    "doc_6195.txt",
+    "doc_6194.txt",
+    "doc_20064.txt",
+    "doc_22651.txt"
+  ]
+}

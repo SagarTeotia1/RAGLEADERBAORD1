@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which actress won the Academy Award for Best Actress for *Gone with the Wind*?",
+  "response": [
+    "doc_16983.txt",
+    "doc_23290.txt",
+    "doc_16176.txt",
+    "doc_23285.txt",
+    "doc_16984.txt"
+  ]
+}

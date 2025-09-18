@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the film *My Little Chickadee* released, and who starred alongside W.C. Fields?",
+  "response": [
+    "doc_14389.txt",
+    "doc_14398.txt",
+    "doc_14394.txt",
+    "doc_14393.txt",
+    "doc_14386.txt"
+  ]
+}

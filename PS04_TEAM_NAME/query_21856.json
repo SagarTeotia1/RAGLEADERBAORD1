@@ -1,0 +1,10 @@
+{
+  "query": "What is the Grand Canal, and where did construction of its northern section begin?",
+  "response": [
+    "doc_20243.txt",
+    "doc_20236.txt",
+    "doc_20253.txt",
+    "doc_2300.txt",
+    "doc_1647.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many female senators were present in the 114th Congress?",
+  "response": [
+    "doc_19315.txt",
+    "doc_19325.txt",
+    "doc_19319.txt",
+    "doc_19322.txt",
+    "doc_19317.txt"
+  ]
+}

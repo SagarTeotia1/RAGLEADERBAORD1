@@ -1,0 +1,10 @@
+{
+  "query": "Which episode of “The Simpsons” featured Homer becoming a Nuclear Safety Inspector?",
+  "response": [
+    "doc_19705.txt",
+    "doc_6682.txt",
+    "doc_19704.txt",
+    "doc_12732.txt",
+    "doc_6683.txt"
+  ]
+}

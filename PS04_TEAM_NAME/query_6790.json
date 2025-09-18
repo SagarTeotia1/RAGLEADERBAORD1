@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the BBC’s reaction to a program for racial integration?",
+  "response": [
+    "doc_22102.txt",
+    "doc_4771.txt",
+    "doc_3896.txt",
+    "doc_22101.txt",
+    "doc_4782.txt"
+  ]
+}

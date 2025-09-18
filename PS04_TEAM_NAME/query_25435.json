@@ -1,0 +1,10 @@
+{
+  "query": "Which museum is the branch of the Metropolitan Museum of Art dedicated to Medieval art a part of?",
+  "response": [
+    "doc_20379.txt",
+    "doc_14737.txt",
+    "doc_14736.txt",
+    "doc_14738.txt",
+    "doc_14747.txt"
+  ]
+}

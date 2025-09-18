@@ -1,0 +1,10 @@
+{
+  "query": "What type of art is Roula Partheniou creating?",
+  "response": [
+    "doc_9932.txt",
+    "doc_9069.txt",
+    "doc_5591.txt",
+    "doc_21747.txt",
+    "doc_9063.txt"
+  ]
+}

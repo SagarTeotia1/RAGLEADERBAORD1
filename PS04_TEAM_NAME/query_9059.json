@@ -1,0 +1,10 @@
+{
+  "query": "Which actor played Lieutenant Michael Tao on the TNT series *The Closer*?",
+  "response": [
+    "doc_5215.txt",
+    "doc_5208.txt",
+    "doc_5203.txt",
+    "doc_5204.txt",
+    "doc_4871.txt"
+  ]
+}

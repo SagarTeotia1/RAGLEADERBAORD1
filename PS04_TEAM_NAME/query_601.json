@@ -1,0 +1,10 @@
+{
+  "query": "Which British sculptors, besides Henry Moore, are mentioned as being part of a post-war school?",
+  "response": [
+    "doc_353.txt",
+    "doc_352.txt",
+    "doc_354.txt",
+    "doc_355.txt",
+    "doc_13668.txt"
+  ]
+}

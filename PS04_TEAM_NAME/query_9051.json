@@ -1,0 +1,10 @@
+{
+  "query": "Which Canadian actor is primarily known for his role as Marty McFly?",
+  "response": [
+    "doc_8391.txt",
+    "doc_8390.txt",
+    "doc_8387.txt",
+    "doc_8389.txt",
+    "doc_8395.txt"
+  ]
+}

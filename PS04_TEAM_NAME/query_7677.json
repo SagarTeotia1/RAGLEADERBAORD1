@@ -1,0 +1,10 @@
+{
+  "query": "How many Emmys did Michael Richards win on *Seinfeld*?",
+  "response": [
+    "doc_4459.txt",
+    "doc_4469.txt",
+    "doc_4460.txt",
+    "doc_4474.txt",
+    "doc_4461.txt"
+  ]
+}

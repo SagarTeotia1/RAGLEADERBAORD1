@@ -1,0 +1,10 @@
+{
+  "query": "In what U.S. state is the Hood To Coast Relay race held annually?",
+  "response": [
+    "doc_898.txt",
+    "doc_890.txt",
+    "doc_3328.txt",
+    "doc_893.txt",
+    "doc_896.txt"
+  ]
+}

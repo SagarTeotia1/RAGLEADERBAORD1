@@ -1,0 +1,10 @@
+{
+  "query": "Where does New Mexico State Road 267 begin and end?",
+  "response": [
+    "doc_21712.txt",
+    "doc_21711.txt",
+    "doc_20370.txt",
+    "doc_20376.txt",
+    "doc_20371.txt"
+  ]
+}

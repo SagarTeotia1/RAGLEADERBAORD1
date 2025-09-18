@@ -1,0 +1,10 @@
+{
+  "query": "What type of filmmaker is Phyllis Lassner described as?",
+  "response": [
+    "doc_17843.txt",
+    "doc_23514.txt",
+    "doc_11737.txt",
+    "doc_14339.txt",
+    "doc_23571.txt"
+  ]
+}

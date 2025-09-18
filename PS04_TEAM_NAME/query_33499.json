@@ -1,0 +1,10 @@
+{
+  "query": "In what publication was the resolution regarding the EU’s economic and trade relations with India published?",
+  "response": [
+    "doc_22326.txt",
+    "doc_22885.txt",
+    "doc_19523.txt",
+    "doc_19532.txt",
+    "doc_22868.txt"
+  ]
+}

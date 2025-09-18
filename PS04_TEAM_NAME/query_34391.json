@@ -1,0 +1,10 @@
+{
+  "query": "What type of adventure does Captain Flint embark on?",
+  "response": [
+    "doc_20007.txt",
+    "doc_20012.txt",
+    "doc_20015.txt",
+    "doc_20014.txt",
+    "doc_20011.txt"
+  ]
+}

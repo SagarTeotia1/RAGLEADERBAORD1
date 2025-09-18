@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was a fashion trend introduced at the emperor’s court in ancient China around 1100 AD?",
+  "response": [
+    "doc_21601.txt",
+    "doc_21602.txt",
+    "doc_1087.txt",
+    "doc_21598.txt",
+    "doc_1086.txt"
+  ]
+}

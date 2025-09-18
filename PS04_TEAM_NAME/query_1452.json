@@ -1,0 +1,10 @@
+{
+  "query": "Which region is involved in Case C-235/04 regarding SPA designation?",
+  "response": [
+    "doc_827.txt",
+    "doc_6425.txt",
+    "doc_2635.txt",
+    "doc_6761.txt",
+    "doc_16441.txt"
+  ]
+}

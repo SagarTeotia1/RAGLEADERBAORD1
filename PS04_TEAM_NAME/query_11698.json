@@ -1,0 +1,10 @@
+{
+  "query": "Which radio station in Dayton, Ohio simulcasts AM station WHIO 1290?",
+  "response": [
+    "doc_23503.txt",
+    "doc_7545.txt",
+    "doc_14337.txt",
+    "doc_12928.txt",
+    "doc_19359.txt"
+  ]
+}

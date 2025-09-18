@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the article discussing the Target’s trans bathroom policy?",
+  "response": [
+    "doc_22930.txt",
+    "doc_3958.txt",
+    "doc_10914.txt",
+    "doc_10915.txt",
+    "doc_7702.txt"
+  ]
+}

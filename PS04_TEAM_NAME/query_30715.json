@@ -1,0 +1,10 @@
+{
+  "query": "What does the resolution passed by the Ukrainian Parliament define the Holodomor as?",
+  "response": [
+    "doc_21971.txt",
+    "doc_17868.txt",
+    "doc_3599.txt",
+    "doc_14687.txt",
+    "doc_4130.txt"
+  ]
+}

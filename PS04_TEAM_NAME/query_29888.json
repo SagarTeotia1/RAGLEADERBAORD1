@@ -1,0 +1,10 @@
+{
+  "query": "What specific finding did the European Ombudsman make regarding the Council’s legislative process?",
+  "response": [
+    "doc_17266.txt",
+    "doc_18908.txt",
+    "doc_23601.txt",
+    "doc_22439.txt",
+    "doc_23600.txt"
+  ]
+}

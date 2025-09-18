@@ -1,0 +1,10 @@
+{
+  "query": "What was happening in Egypt during the time of heavy monsoon rains?",
+  "response": [
+    "doc_20208.txt",
+    "doc_22400.txt",
+    "doc_1298.txt",
+    "doc_1301.txt",
+    "doc_18490.txt"
+  ]
+}

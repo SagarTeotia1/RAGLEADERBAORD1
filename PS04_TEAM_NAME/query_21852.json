@@ -1,0 +1,10 @@
+{
+  "query": "Who won the 1970 1000 km race at Monza, and what car did they drive?",
+  "response": [
+    "doc_12600.txt",
+    "doc_12816.txt",
+    "doc_12601.txt",
+    "doc_6758.txt",
+    "doc_9878.txt"
+  ]
+}

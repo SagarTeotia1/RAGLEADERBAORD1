@@ -1,0 +1,10 @@
+{
+  "query": "When and where was the 2008 UEFA Champions League Final held?",
+  "response": [
+    "doc_3337.txt",
+    "doc_20253.txt",
+    "doc_1010.txt",
+    "doc_17865.txt",
+    "doc_3977.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where did Charles Manson and his family live during the late 1960s?",
+  "response": [
+    "doc_8999.txt",
+    "doc_8997.txt",
+    "doc_9015.txt",
+    "doc_9011.txt",
+    "doc_9003.txt"
+  ]
+}

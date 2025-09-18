@@ -1,0 +1,10 @@
+{
+  "query": "What film featured Ruby Dee, and who directed it?",
+  "response": [
+    "doc_9710.txt",
+    "doc_23562.txt",
+    "doc_23569.txt",
+    "doc_7556.txt",
+    "doc_219.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what language are the Torah and the holy books of Shinto written?",
+  "response": [
+    "doc_7132.txt",
+    "doc_7135.txt",
+    "doc_7130.txt",
+    "doc_7131.txt",
+    "doc_7146.txt"
+  ]
+}

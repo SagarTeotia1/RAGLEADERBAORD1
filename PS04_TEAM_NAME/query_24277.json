@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, who was Ralph Waldo Emerson?",
+  "response": [
+    "doc_14077.txt",
+    "doc_12353.txt",
+    "doc_14087.txt",
+    "doc_12350.txt",
+    "doc_12352.txt"
+  ]
+}

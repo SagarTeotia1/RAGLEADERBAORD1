@@ -1,0 +1,10 @@
+{
+  "query": "What event is depicted on the reverse of commemorative coins recognizing the 50th anniversary of Apollo 11?",
+  "response": [
+    "doc_5921.txt",
+    "doc_5923.txt",
+    "doc_5915.txt",
+    "doc_5922.txt",
+    "doc_5912.txt"
+  ]
+}

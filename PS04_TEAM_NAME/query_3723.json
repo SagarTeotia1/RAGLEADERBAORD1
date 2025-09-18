@@ -1,0 +1,10 @@
+{
+  "query": "What was Johnny Depp’s role in the film *Edward Scissorhands*?",
+  "response": [
+    "doc_2191.txt",
+    "doc_2192.txt",
+    "doc_2190.txt",
+    "doc_2198.txt",
+    "doc_2197.txt"
+  ]
+}

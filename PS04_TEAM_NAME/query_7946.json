@@ -1,0 +1,10 @@
+{
+  "query": "What is the Prayer Tower associated with?",
+  "response": [
+    "doc_4615.txt",
+    "doc_4609.txt",
+    "doc_4621.txt",
+    "doc_4614.txt",
+    "doc_4617.txt"
+  ]
+}

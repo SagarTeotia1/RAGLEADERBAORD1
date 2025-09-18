@@ -1,0 +1,10 @@
+{
+  "query": "What types of media are listed as having releases associated with Eclipse Records?",
+  "response": [
+    "doc_9516.txt",
+    "doc_9075.txt",
+    "doc_23608.txt",
+    "doc_23609.txt",
+    "doc_11768.txt"
+  ]
+}

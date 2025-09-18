@@ -1,0 +1,10 @@
+{
+  "query": "What nickname did Al Capone earn due to an injury he sustained?",
+  "response": [
+    "doc_12233.txt",
+    "doc_12242.txt",
+    "doc_12234.txt",
+    "doc_12244.txt",
+    "doc_12237.txt"
+  ]
+}

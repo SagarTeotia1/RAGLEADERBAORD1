@@ -1,0 +1,10 @@
+{
+  "query": "Which of the listed dams is located in North Dakota?",
+  "response": [
+    "doc_14046.txt",
+    "doc_14052.txt",
+    "doc_14047.txt",
+    "doc_14045.txt",
+    "doc_14048.txt"
+  ]
+}

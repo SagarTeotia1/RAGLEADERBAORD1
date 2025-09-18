@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was a key element in preventing enemies from deciphering messages sent via the Enigma machine?",
+  "response": [
+    "doc_18794.txt",
+    "doc_18793.txt",
+    "doc_18792.txt",
+    "doc_18810.txt",
+    "doc_18800.txt"
+  ]
+}

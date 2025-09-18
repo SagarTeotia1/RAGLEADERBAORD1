@@ -1,0 +1,10 @@
+{
+  "query": "What UK album did “Smack My Bitch Up,” “Omen,” and “Warrior’s Dance” release at?",
+  "response": [
+    "doc_17718.txt",
+    "doc_17717.txt",
+    "doc_17720.txt",
+    "doc_17727.txt",
+    "doc_17728.txt"
+  ]
+}

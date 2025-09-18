@@ -1,0 +1,10 @@
+{
+  "query": "According to a report from the University of Las Palmas and the Institute of Zoology in London, what was the cause of death for the whales stranded during the ‘Neo Tapon 2002’ naval manoeuvres?",
+  "response": [
+    "doc_21333.txt",
+    "doc_10288.txt",
+    "doc_11118.txt",
+    "doc_10819.txt",
+    "doc_14096.txt"
+  ]
+}

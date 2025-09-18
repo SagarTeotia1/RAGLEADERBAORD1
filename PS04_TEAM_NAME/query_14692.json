@@ -1,0 +1,10 @@
+{
+  "query": "Kate Winslet wears a blue diamond necklace called the “Heart of the Ocean” in this 1997 film.",
+  "response": [
+    "doc_8482.txt",
+    "doc_8486.txt",
+    "doc_8471.txt",
+    "doc_8477.txt",
+    "doc_8479.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is a synonym for “pharaoh” according to the Thesaurus.com website?",
+  "response": [
+    "doc_12657.txt",
+    "doc_12654.txt",
+    "doc_12653.txt",
+    "doc_12650.txt",
+    "doc_18487.txt"
+  ]
+}

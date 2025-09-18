@@ -1,0 +1,10 @@
+{
+  "query": "Which city in Scotland is associated with the Tea Leaf family and its pottery traditions?",
+  "response": [
+    "doc_7902.txt",
+    "doc_7903.txt",
+    "doc_8430.txt",
+    "doc_4245.txt",
+    "doc_8429.txt"
+  ]
+}

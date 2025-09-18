@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate length of Phillips’s newspaper career?",
+  "response": [
+    "doc_23499.txt",
+    "doc_23500.txt",
+    "doc_23497.txt",
+    "doc_23495.txt",
+    "doc_19190.txt"
+  ]
+}

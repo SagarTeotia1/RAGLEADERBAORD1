@@ -1,0 +1,10 @@
+{
+  "query": "Which film adaptation features Jim Carrey portraying multiple roles, including Ebenezer Scrooge?",
+  "response": [
+    "doc_14519.txt",
+    "doc_7838.txt",
+    "doc_7839.txt",
+    "doc_14520.txt",
+    "doc_8464.txt"
+  ]
+}

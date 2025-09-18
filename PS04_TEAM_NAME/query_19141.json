@@ -1,0 +1,10 @@
+{
+  "query": "What decision was the 133 Committee’s ad hoc service scheduled to make on May 29th, 2002?",
+  "response": [
+    "doc_8324.txt",
+    "doc_19820.txt",
+    "doc_6425.txt",
+    "doc_6116.txt",
+    "doc_23845.txt"
+  ]
+}

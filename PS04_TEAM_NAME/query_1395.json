@@ -1,0 +1,10 @@
+{
+  "query": "Who created the character Jack Ryan?",
+  "response": [
+    "doc_16137.txt",
+    "doc_19892.txt",
+    "doc_19890.txt",
+    "doc_1728.txt",
+    "doc_1725.txt"
+  ]
+}

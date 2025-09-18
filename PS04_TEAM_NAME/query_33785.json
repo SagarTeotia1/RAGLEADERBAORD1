@@ -1,0 +1,10 @@
+{
+  "query": "When was “The Jimi Hendrix Collection” released?",
+  "response": [
+    "doc_19669.txt",
+    "doc_19668.txt",
+    "doc_20903.txt",
+    "doc_19670.txt",
+    "doc_20902.txt"
+  ]
+}

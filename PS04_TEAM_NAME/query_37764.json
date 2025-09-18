@@ -1,0 +1,10 @@
+{
+  "query": "What did Trisha Brown and Bob work on together at Judson?",
+  "response": [
+    "doc_20591.txt",
+    "doc_8994.txt",
+    "doc_8312.txt",
+    "doc_8310.txt",
+    "doc_15853.txt"
+  ]
+}

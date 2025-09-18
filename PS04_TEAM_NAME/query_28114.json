@@ -1,0 +1,10 @@
+{
+  "query": "How long did Gray spend on the river?",
+  "response": [
+    "doc_19076.txt",
+    "doc_8458.txt",
+    "doc_19081.txt",
+    "doc_16334.txt",
+    "doc_11584.txt"
+  ]
+}

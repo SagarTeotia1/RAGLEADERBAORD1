@@ -1,0 +1,10 @@
+{
+  "query": "What was Karl’s contribution to the Swiss Army in 1891?",
+  "response": [
+    "doc_23522.txt",
+    "doc_656.txt",
+    "doc_9490.txt",
+    "doc_4816.txt",
+    "doc_16648.txt"
+  ]
+}

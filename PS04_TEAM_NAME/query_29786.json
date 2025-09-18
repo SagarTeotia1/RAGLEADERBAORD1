@@ -1,0 +1,10 @@
+{
+  "query": "When was William Greene born?",
+  "response": [
+    "doc_17299.txt",
+    "doc_17300.txt",
+    "doc_17290.txt",
+    "doc_17283.txt",
+    "doc_22451.txt"
+  ]
+}

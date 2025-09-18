@@ -1,0 +1,10 @@
+{
+  "query": "What is the total amount allocated under Heading 5 of the Financial Perspective, according to the Council’s 2006 Draft Budget?",
+  "response": [
+    "doc_17545.txt",
+    "doc_17604.txt",
+    "doc_17563.txt",
+    "doc_17542.txt",
+    "doc_17620.txt"
+  ]
+}

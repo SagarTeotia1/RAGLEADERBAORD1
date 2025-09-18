@@ -1,0 +1,10 @@
+{
+  "query": "Which James Cameron film is described as “always hold a special place in my heart”?",
+  "response": [
+    "doc_4995.txt",
+    "doc_4985.txt",
+    "doc_4990.txt",
+    "doc_4986.txt",
+    "doc_4996.txt"
+  ]
+}

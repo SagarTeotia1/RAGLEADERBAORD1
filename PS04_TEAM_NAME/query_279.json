@@ -1,0 +1,10 @@
+{
+  "query": "What did Sweeney recall Clarridge saying?",
+  "response": [
+    "doc_1448.txt",
+    "doc_20555.txt",
+    "doc_19593.txt",
+    "doc_1452.txt",
+    "doc_18758.txt"
+  ]
+}

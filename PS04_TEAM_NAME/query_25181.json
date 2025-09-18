@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the river that Paris is located on?",
+  "response": [
+    "doc_14620.txt",
+    "doc_14618.txt",
+    "doc_14617.txt",
+    "doc_14616.txt",
+    "doc_5459.txt"
+  ]
+}

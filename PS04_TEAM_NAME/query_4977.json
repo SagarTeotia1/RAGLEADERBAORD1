@@ -1,0 +1,10 @@
+{
+  "query": "Who is featured on the $20 United States bill?",
+  "response": [
+    "doc_2905.txt",
+    "doc_2908.txt",
+    "doc_2907.txt",
+    "doc_47.txt",
+    "doc_44.txt"
+  ]
+}

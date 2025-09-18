@@ -1,0 +1,10 @@
+{
+  "query": "Can you identify any locations mentioned in the text, like \"Crystal Palace\" or \"Cathedral\"?",
+  "response": [
+    "doc_14407.txt",
+    "doc_2537.txt",
+    "doc_2538.txt",
+    "doc_2545.txt",
+    "doc_14408.txt"
+  ]
+}

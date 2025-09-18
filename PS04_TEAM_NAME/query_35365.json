@@ -1,0 +1,10 @@
+{
+  "query": "Which characters appear in *Pinocchio* alongside Jiminy Cricket and Geppetto?",
+  "response": [
+    "doc_20611.txt",
+    "doc_20612.txt",
+    "doc_20624.txt",
+    "doc_20622.txt",
+    "doc_20625.txt"
+  ]
+}

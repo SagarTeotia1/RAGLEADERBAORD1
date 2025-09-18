@@ -1,0 +1,10 @@
+{
+  "query": "What specific example is given to illustrate the ineffectiveness of Community policy regarding the reduction of the fleet?",
+  "response": [
+    "doc_20101.txt",
+    "doc_20099.txt",
+    "doc_20098.txt",
+    "doc_20100.txt",
+    "doc_12111.txt"
+  ]
+}

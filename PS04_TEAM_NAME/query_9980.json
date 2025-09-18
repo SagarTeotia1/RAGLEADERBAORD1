@@ -1,0 +1,10 @@
+{
+  "query": "When did Amelia Earhart and Fred Noonan set off on their flight?",
+  "response": [
+    "doc_5787.txt",
+    "doc_5789.txt",
+    "doc_5780.txt",
+    "doc_5784.txt",
+    "doc_5779.txt"
+  ]
+}

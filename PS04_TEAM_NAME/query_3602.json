@@ -1,0 +1,10 @@
+{
+  "query": "An episode of the History Channel’s “Modern Marvels” featured this landmark seen here: (in San Francisco)",
+  "response": [
+    "doc_2116.txt",
+    "doc_2114.txt",
+    "doc_2117.txt",
+    "doc_2115.txt",
+    "doc_2121.txt"
+  ]
+}

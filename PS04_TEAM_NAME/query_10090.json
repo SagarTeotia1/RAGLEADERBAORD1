@@ -1,0 +1,10 @@
+{
+  "query": "During which century did the viol enjoy greater prestige in France?",
+  "response": [
+    "doc_5859.txt",
+    "doc_5854.txt",
+    "doc_5860.txt",
+    "doc_5853.txt",
+    "doc_5852.txt"
+  ]
+}

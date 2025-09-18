@@ -1,0 +1,10 @@
+{
+  "query": "Which R&B song did the Temps last have a top 10 hit with, and in what year was it released?",
+  "response": [
+    "doc_20565.txt",
+    "doc_20559.txt",
+    "doc_20561.txt",
+    "doc_20566.txt",
+    "doc_20562.txt"
+  ]
+}

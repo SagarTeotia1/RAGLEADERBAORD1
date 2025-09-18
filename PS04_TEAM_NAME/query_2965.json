@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, where did Dupont find information about workplace health?",
+  "response": [
+    "doc_19789.txt",
+    "doc_18816.txt",
+    "doc_4292.txt",
+    "doc_18812.txt",
+    "doc_18819.txt"
+  ]
+}

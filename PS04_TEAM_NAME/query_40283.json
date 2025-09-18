@@ -1,0 +1,10 @@
+{
+  "query": "Which actors are listed in the passage besides Bette Davis?",
+  "response": [
+    "doc_23567.txt",
+    "doc_23558.txt",
+    "doc_23562.txt",
+    "doc_23561.txt",
+    "doc_743.txt"
+  ]
+}

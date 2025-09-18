@@ -1,0 +1,10 @@
+{
+  "query": "What roles is Talia Shire known for, according to the provided text?",
+  "response": [
+    "doc_10922.txt",
+    "doc_10924.txt",
+    "doc_7777.txt",
+    "doc_3700.txt",
+    "doc_1622.txt"
+  ]
+}

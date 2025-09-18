@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Tate-LaBianca murder trial held in Los Angeles?",
+  "response": [
+    "doc_9002.txt",
+    "doc_8999.txt",
+    "doc_9015.txt",
+    "doc_9016.txt",
+    "doc_9010.txt"
+  ]
+}

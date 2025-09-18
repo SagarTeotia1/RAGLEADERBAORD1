@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate distance of the Coast to Coast Walk?",
+  "response": [
+    "doc_18137.txt",
+    "doc_1008.txt",
+    "doc_8429.txt",
+    "doc_8430.txt",
+    "doc_8546.txt"
+  ]
+}

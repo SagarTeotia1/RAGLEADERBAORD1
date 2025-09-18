@@ -1,0 +1,10 @@
+{
+  "query": "What animal is Stanford’s mascot described as being?",
+  "response": [
+    "doc_6776.txt",
+    "doc_6777.txt",
+    "doc_6782.txt",
+    "doc_6784.txt",
+    "doc_6778.txt"
+  ]
+}

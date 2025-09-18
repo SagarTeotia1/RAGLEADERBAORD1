@@ -1,0 +1,10 @@
+{
+  "query": "What type of team does Walter Matthau coach in the movie “The Bad News Bears”?",
+  "response": [
+    "doc_3782.txt",
+    "doc_3778.txt",
+    "doc_3783.txt",
+    "doc_3777.txt",
+    "doc_3784.txt"
+  ]
+}

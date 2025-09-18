@@ -1,0 +1,10 @@
+{
+  "query": "What is Tom Johnston known for, besides his work with The Doobie Brothers?",
+  "response": [
+    "doc_17091.txt",
+    "doc_8026.txt",
+    "doc_8025.txt",
+    "doc_5203.txt",
+    "doc_8019.txt"
+  ]
+}

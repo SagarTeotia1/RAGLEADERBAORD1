@@ -1,0 +1,10 @@
+{
+  "query": "What was the score of the game between U.S.C. and Nebraska, as reported in The New York Times?",
+  "response": [
+    "doc_24240.txt",
+    "doc_24232.txt",
+    "doc_24250.txt",
+    "doc_24251.txt",
+    "doc_24234.txt"
+  ]
+}

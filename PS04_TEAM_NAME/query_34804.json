@@ -1,0 +1,10 @@
+{
+  "query": "How old was Mark Twain when his family moved to Hannibal?",
+  "response": [
+    "doc_20258.txt",
+    "doc_20262.txt",
+    "doc_7307.txt",
+    "doc_7306.txt",
+    "doc_7510.txt"
+  ]
+}

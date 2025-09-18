@@ -1,0 +1,10 @@
+{
+  "query": "Why did the man leave England?",
+  "response": [
+    "doc_14656.txt",
+    "doc_15072.txt",
+    "doc_14661.txt",
+    "doc_18455.txt",
+    "doc_211.txt"
+  ]
+}

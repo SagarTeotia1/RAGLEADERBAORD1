@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the first book in the Earthsea Cycle?",
+  "response": [
+    "doc_14979.txt",
+    "doc_14978.txt",
+    "doc_14989.txt",
+    "doc_14980.txt",
+    "doc_14976.txt"
+  ]
+}

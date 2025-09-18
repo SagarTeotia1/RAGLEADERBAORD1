@@ -1,0 +1,10 @@
+{
+  "query": "When was John Smith carried to Polk?",
+  "response": [
+    "doc_14861.txt",
+    "doc_14863.txt",
+    "doc_14862.txt",
+    "doc_14858.txt",
+    "doc_3769.txt"
+  ]
+}

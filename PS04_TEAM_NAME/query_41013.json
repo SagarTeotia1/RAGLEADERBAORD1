@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is the title of Adele Geras’s book about *The Odyssey*?",
+  "response": [
+    "doc_23999.txt",
+    "doc_23998.txt",
+    "doc_23997.txt",
+    "doc_24000.txt",
+    "doc_24001.txt"
+  ]
+}

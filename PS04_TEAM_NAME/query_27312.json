@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the population of the Los Angeles metropolitan area?",
+  "response": [
+    "doc_23080.txt",
+    "doc_10513.txt",
+    "doc_8058.txt",
+    "doc_3147.txt",
+    "doc_8782.txt"
+  ]
+}

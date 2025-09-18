@@ -1,0 +1,10 @@
+{
+  "query": "Since the work had not been performed for so long, La Scala had to re-print the score of _______.",
+  "response": [
+    "doc_14189.txt",
+    "doc_327.txt",
+    "doc_244.txt",
+    "doc_322.txt",
+    "doc_248.txt"
+  ]
+}

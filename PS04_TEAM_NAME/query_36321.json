@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which Mexican newspapers are mentioned as sources of information?",
+  "response": [
+    "doc_21189.txt",
+    "doc_21184.txt",
+    "doc_21177.txt",
+    "doc_21174.txt",
+    "doc_21179.txt"
+  ]
+}

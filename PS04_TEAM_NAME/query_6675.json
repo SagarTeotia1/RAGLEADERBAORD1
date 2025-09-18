@@ -1,0 +1,10 @@
+{
+  "query": "How long did *Porgy and Bess* run as a full-length performance?",
+  "response": [
+    "doc_3837.txt",
+    "doc_3839.txt",
+    "doc_3840.txt",
+    "doc_3841.txt",
+    "doc_3848.txt"
+  ]
+}

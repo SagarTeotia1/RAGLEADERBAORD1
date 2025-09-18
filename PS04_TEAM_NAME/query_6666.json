@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the approximate number of unique monthly visitors to ICTMN in June 2014?",
+  "response": [
+    "doc_21726.txt",
+    "doc_23084.txt",
+    "doc_5221.txt",
+    "doc_8203.txt",
+    "doc_16491.txt"
+  ]
+}

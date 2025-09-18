@@ -1,0 +1,10 @@
+{
+  "query": "In what state is Corpus Christi located, and what is the estimated population of its metropolitan area?",
+  "response": [
+    "doc_15881.txt",
+    "doc_22510.txt",
+    "doc_15880.txt",
+    "doc_22507.txt",
+    "doc_20374.txt"
+  ]
+}

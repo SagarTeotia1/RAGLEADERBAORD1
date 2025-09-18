@@ -1,0 +1,10 @@
+{
+  "query": "What rank did Adolf von Brauchitsch achieve in the German Army?",
+  "response": [
+    "doc_19666.txt",
+    "doc_4349.txt",
+    "doc_10770.txt",
+    "doc_14752.txt",
+    "doc_14757.txt"
+  ]
+}

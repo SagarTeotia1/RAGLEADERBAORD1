@@ -1,0 +1,10 @@
+{
+  "query": "What types of recipes are described in the Stockholm Papyrus?",
+  "response": [
+    "doc_15004.txt",
+    "doc_14999.txt",
+    "doc_5795.txt",
+    "doc_14998.txt",
+    "doc_5796.txt"
+  ]
+}

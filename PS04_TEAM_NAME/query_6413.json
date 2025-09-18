@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of Stephen King’s production company, and what is it based on?",
+  "response": [
+    "doc_3729.txt",
+    "doc_3728.txt",
+    "doc_3725.txt",
+    "doc_3715.txt",
+    "doc_3711.txt"
+  ]
+}

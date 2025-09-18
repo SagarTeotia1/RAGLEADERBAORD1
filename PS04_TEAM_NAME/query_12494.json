@@ -1,0 +1,10 @@
+{
+  "query": "How long are the Komodo dragons’ feet, including their tail?",
+  "response": [
+    "doc_7271.txt",
+    "doc_2677.txt",
+    "doc_12296.txt",
+    "doc_7270.txt",
+    "doc_12301.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name given to the “Book of the Dead” by an Egyptologist?",
+  "response": [
+    "doc_1295.txt",
+    "doc_1294.txt",
+    "doc_1299.txt",
+    "doc_1301.txt",
+    "doc_1302.txt"
+  ]
+}

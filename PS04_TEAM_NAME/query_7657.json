@@ -1,0 +1,10 @@
+{
+  "query": "According to Merriam-Webster, what does “Tinseltown” define?",
+  "response": [
+    "doc_4457.txt",
+    "doc_4454.txt",
+    "doc_4453.txt",
+    "doc_4455.txt",
+    "doc_4456.txt"
+  ]
+}

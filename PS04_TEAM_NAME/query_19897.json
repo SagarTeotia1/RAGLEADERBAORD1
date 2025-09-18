@@ -1,0 +1,10 @@
+{
+  "query": "When did Laurent Fabius serve as Prime Minister of France?",
+  "response": [
+    "doc_11480.txt",
+    "doc_10151.txt",
+    "doc_11475.txt",
+    "doc_11476.txt",
+    "doc_10142.txt"
+  ]
+}

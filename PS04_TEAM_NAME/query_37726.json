@@ -1,0 +1,10 @@
+{
+  "query": "Which movie features Mel Fisher as the main character, and in what year was it released?",
+  "response": [
+    "doc_22117.txt",
+    "doc_22105.txt",
+    "doc_22108.txt",
+    "doc_22116.txt",
+    "doc_22109.txt"
+  ]
+}

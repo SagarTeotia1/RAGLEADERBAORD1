@@ -1,0 +1,10 @@
+{
+  "query": "What rivers meet to form Charleston harbor, and where does the promenade begin?",
+  "response": [
+    "doc_23248.txt",
+    "doc_19083.txt",
+    "doc_21168.txt",
+    "doc_21162.txt",
+    "doc_21161.txt"
+  ]
+}

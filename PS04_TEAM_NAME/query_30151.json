@@ -1,0 +1,10 @@
+{
+  "query": "Which policy areas received budget lines previously categorized under the A-30 chapter?",
+  "response": [
+    "doc_17538.txt",
+    "doc_17477.txt",
+    "doc_17562.txt",
+    "doc_17595.txt",
+    "doc_17572.txt"
+  ]
+}

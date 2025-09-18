@@ -1,0 +1,10 @@
+{
+  "query": "What types of costumes were included in the group assembled by Jacques Morali in 1977?",
+  "response": [
+    "doc_1086.txt",
+    "doc_20851.txt",
+    "doc_1085.txt",
+    "doc_5851.txt",
+    "doc_1084.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the intention behind the original Star Trek episode referenced?",
+  "response": [
+    "doc_15121.txt",
+    "doc_6249.txt",
+    "doc_19597.txt",
+    "doc_6247.txt",
+    "doc_15119.txt"
+  ]
+}

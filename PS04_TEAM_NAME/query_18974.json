@@ -1,0 +1,10 @@
+{
+  "query": "What does the United States Constitution prohibit?",
+  "response": [
+    "doc_11003.txt",
+    "doc_10996.txt",
+    "doc_4206.txt",
+    "doc_4209.txt",
+    "doc_4201.txt"
+  ]
+}

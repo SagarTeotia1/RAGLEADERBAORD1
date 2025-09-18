@@ -1,0 +1,10 @@
+{
+  "query": "In what year did William Hooker become a member of the Florida legislature?",
+  "response": [
+    "doc_19375.txt",
+    "doc_18675.txt",
+    "doc_984.txt",
+    "doc_3833.txt",
+    "doc_5976.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was Erasmus officially established?",
+  "response": [
+    "doc_5381.txt",
+    "doc_17621.txt",
+    "doc_5643.txt",
+    "doc_17625.txt",
+    "doc_17622.txt"
+  ]
+}

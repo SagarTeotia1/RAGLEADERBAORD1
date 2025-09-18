@@ -1,0 +1,10 @@
+{
+  "query": "What type of film was made starring John Houseman and Timothy Bottoms, as mentioned in one of the linked documents?",
+  "response": [
+    "doc_15854.txt",
+    "doc_21457.txt",
+    "doc_19893.txt",
+    "doc_6662.txt",
+    "doc_7560.txt"
+  ]
+}

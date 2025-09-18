@@ -1,0 +1,10 @@
+{
+  "query": "Besides Don Johnson, who were some of the well-known actors featured in the series “Miami Vice”?",
+  "response": [
+    "doc_5203.txt",
+    "doc_5209.txt",
+    "doc_5213.txt",
+    "doc_5210.txt",
+    "doc_5204.txt"
+  ]
+}

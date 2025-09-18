@@ -1,0 +1,10 @@
+{
+  "query": "What is the Jade Emperor’s role in the Chinese religion described in the provided texts?",
+  "response": [
+    "doc_18293.txt",
+    "doc_18292.txt",
+    "doc_18294.txt",
+    "doc_18291.txt",
+    "doc_18295.txt"
+  ]
+}

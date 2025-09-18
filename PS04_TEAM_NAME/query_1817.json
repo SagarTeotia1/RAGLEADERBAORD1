@@ -1,0 +1,10 @@
+{
+  "query": "Which proposal for a decision was adopted regarding Antonio Tajani’s appointment?",
+  "response": [
+    "doc_13239.txt",
+    "doc_4530.txt",
+    "doc_394.txt",
+    "doc_20871.txt",
+    "doc_13388.txt"
+  ]
+}

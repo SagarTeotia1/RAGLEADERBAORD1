@@ -1,0 +1,10 @@
+{
+  "query": "What did the French wrongly use the term \"hova\" to mean?",
+  "response": [
+    "doc_12654.txt",
+    "doc_5045.txt",
+    "doc_12653.txt",
+    "doc_12128.txt",
+    "doc_16502.txt"
+  ]
+}

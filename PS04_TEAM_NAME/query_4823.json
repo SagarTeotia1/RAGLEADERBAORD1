@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of Phil Spector’s recording technique?",
+  "response": [
+    "doc_2783.txt",
+    "doc_2785.txt",
+    "doc_2788.txt",
+    "doc_2784.txt",
+    "doc_2795.txt"
+  ]
+}

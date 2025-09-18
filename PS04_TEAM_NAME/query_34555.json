@@ -1,0 +1,10 @@
+{
+  "query": "What legal documents were referenced in the European Parliament’s decision regarding Olivier Dupuis’s immunity request?",
+  "response": [
+    "doc_20103.txt",
+    "doc_20105.txt",
+    "doc_20104.txt",
+    "doc_20108.txt",
+    "doc_20107.txt"
+  ]
+}

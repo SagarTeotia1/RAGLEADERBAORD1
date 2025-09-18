@@ -1,0 +1,10 @@
+{
+  "query": "What event immediately follows Tom’s return from boarding?",
+  "response": [
+    "doc_4583.txt",
+    "doc_14278.txt",
+    "doc_7804.txt",
+    "doc_4586.txt",
+    "doc_15342.txt"
+  ]
+}

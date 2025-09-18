@@ -1,0 +1,10 @@
+{
+  "query": "What form did *Paradise Lost* take initially, and how many books did it contain?",
+  "response": [
+    "doc_8728.txt",
+    "doc_8729.txt",
+    "doc_17767.txt",
+    "doc_17770.txt",
+    "doc_18245.txt"
+  ]
+}

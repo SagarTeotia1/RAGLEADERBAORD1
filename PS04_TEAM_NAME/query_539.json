@@ -1,0 +1,10 @@
+{
+  "query": "What is the literal translation of the phrase “Rustic Chivalry” as it relates to the opera’s title?",
+  "response": [
+    "doc_322.txt",
+    "doc_323.txt",
+    "doc_321.txt",
+    "doc_333.txt",
+    "doc_329.txt"
+  ]
+}

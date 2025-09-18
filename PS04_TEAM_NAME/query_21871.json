@@ -1,0 +1,10 @@
+{
+  "query": "What natural feature is mentioned as being separated from China by the events described?",
+  "response": [
+    "doc_9614.txt",
+    "doc_12604.txt",
+    "doc_9619.txt",
+    "doc_12609.txt",
+    "doc_2590.txt"
+  ]
+}

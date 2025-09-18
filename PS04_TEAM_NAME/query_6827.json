@@ -1,0 +1,10 @@
+{
+  "query": "Which groups submitted the motions regarding the World Social Forum and World Economic Forum?",
+  "response": [
+    "doc_3917.txt",
+    "doc_18349.txt",
+    "doc_5521.txt",
+    "doc_19916.txt",
+    "doc_9397.txt"
+  ]
+}

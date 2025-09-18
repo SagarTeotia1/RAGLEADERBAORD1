@@ -1,0 +1,10 @@
+{
+  "query": "What special effect was developed during the filming of *The Abyss*?",
+  "response": [
+    "doc_4984.txt",
+    "doc_4990.txt",
+    "doc_4991.txt",
+    "doc_4988.txt",
+    "doc_4992.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred almost 25 years after Jack Dempsey lost his title?",
+  "response": [
+    "doc_7237.txt",
+    "doc_7233.txt",
+    "doc_7236.txt",
+    "doc_7234.txt",
+    "doc_7222.txt"
+  ]
+}

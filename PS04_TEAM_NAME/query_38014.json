@@ -1,0 +1,10 @@
+{
+  "query": "What was the Townsville Harbour Board’s first meeting date?",
+  "response": [
+    "doc_1764.txt",
+    "doc_1776.txt",
+    "doc_1775.txt",
+    "doc_1765.txt",
+    "doc_1780.txt"
+  ]
+}

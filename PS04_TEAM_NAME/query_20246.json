@@ -1,0 +1,10 @@
+{
+  "query": "What singles were included on The Grass Roots’ album, “More Golden Grass”?",
+  "response": [
+    "doc_19993.txt",
+    "doc_19997.txt",
+    "doc_9697.txt",
+    "doc_8025.txt",
+    "doc_19999.txt"
+  ]
+}

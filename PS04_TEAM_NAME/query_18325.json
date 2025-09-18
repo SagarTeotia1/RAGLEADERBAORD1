@@ -1,0 +1,10 @@
+{
+  "query": "What color are the flowers produced by *Stylidium austrocapense*?",
+  "response": [
+    "doc_10610.txt",
+    "doc_10611.txt",
+    "doc_17773.txt",
+    "doc_13975.txt",
+    "doc_13974.txt"
+  ]
+}

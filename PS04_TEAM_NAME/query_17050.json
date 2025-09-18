@@ -1,0 +1,10 @@
+{
+  "query": "Which filmmaker created the documentary “Fallen Champ: The Untold Story of Mike Tyson”?",
+  "response": [
+    "doc_22047.txt",
+    "doc_7546.txt",
+    "doc_10574.txt",
+    "doc_10586.txt",
+    "doc_22053.txt"
+  ]
+}

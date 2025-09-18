@@ -1,0 +1,10 @@
+{
+  "query": "What color diamonds are similar to an E or F color diamond, according to the Moissanite article?",
+  "response": [
+    "doc_10636.txt",
+    "doc_10638.txt",
+    "doc_10646.txt",
+    "doc_10634.txt",
+    "doc_10641.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What directive protects migratory bird species outside the EU?",
+  "response": [
+    "doc_4602.txt",
+    "doc_14973.txt",
+    "doc_4601.txt",
+    "doc_23314.txt",
+    "doc_5611.txt"
+  ]
+}

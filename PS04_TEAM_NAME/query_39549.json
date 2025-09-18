@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, where was the Hells Angels Motorcycle Club originally formed?",
+  "response": [
+    "doc_23161.txt",
+    "doc_23162.txt",
+    "doc_23163.txt",
+    "doc_23160.txt",
+    "doc_23164.txt"
+  ]
+}

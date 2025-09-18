@@ -1,0 +1,10 @@
+{
+  "query": "Which boxers are associated with the phrase \"Hands of Stone\"?",
+  "response": [
+    "doc_10584.txt",
+    "doc_10580.txt",
+    "doc_10582.txt",
+    "doc_10586.txt",
+    "doc_10578.txt"
+  ]
+}

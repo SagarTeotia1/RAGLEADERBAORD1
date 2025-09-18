@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many Greek adults participated in mobility actions between 2000 and 2009 as part of continuous vocational training?",
+  "response": [
+    "doc_17489.txt",
+    "doc_14405.txt",
+    "doc_17491.txt",
+    "doc_6410.txt",
+    "doc_23471.txt"
+  ]
+}

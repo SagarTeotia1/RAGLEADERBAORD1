@@ -1,0 +1,10 @@
+{
+  "query": "What type of work did Willy Loman’s father perform?",
+  "response": [
+    "doc_16997.txt",
+    "doc_16999.txt",
+    "doc_17009.txt",
+    "doc_17003.txt",
+    "doc_17001.txt"
+  ]
+}

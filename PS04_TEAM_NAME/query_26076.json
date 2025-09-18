@@ -1,0 +1,10 @@
+{
+  "query": "What sport did Patrick Baum compete in, and when did he win the singles title at the World Junior Table Tennis Championships?",
+  "response": [
+    "doc_15160.txt",
+    "doc_15510.txt",
+    "doc_21945.txt",
+    "doc_15509.txt",
+    "doc_15512.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of vessel was the “Labrador” and what was its primary function?",
+  "response": [
+    "doc_23412.txt",
+    "doc_23971.txt",
+    "doc_12040.txt",
+    "doc_23411.txt",
+    "doc_9253.txt"
+  ]
+}

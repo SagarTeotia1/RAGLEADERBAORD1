@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the book that Rosemary received from Hutch?",
+  "response": [
+    "doc_4725.txt",
+    "doc_3867.txt",
+    "doc_3869.txt",
+    "doc_3863.txt",
+    "doc_3866.txt"
+  ]
+}

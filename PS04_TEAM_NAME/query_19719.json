@@ -1,0 +1,10 @@
+{
+  "query": "What action did FDR take in 1934 regarding contracts with airlines?",
+  "response": [
+    "doc_11381.txt",
+    "doc_11368.txt",
+    "doc_11369.txt",
+    "doc_11374.txt",
+    "doc_11378.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which Broadway musical did Brooke Shields star in alongside Tony Bennett and others in 2011?",
+  "response": [
+    "doc_17919.txt",
+    "doc_17922.txt",
+    "doc_17920.txt",
+    "doc_17918.txt",
+    "doc_17927.txt"
+  ]
+}

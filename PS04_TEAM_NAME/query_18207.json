@@ -1,0 +1,10 @@
+{
+  "query": "How many episodes of Rawhide did Martha Quinn appear in?",
+  "response": [
+    "doc_10545.txt",
+    "doc_22682.txt",
+    "doc_22681.txt",
+    "doc_10546.txt",
+    "doc_22684.txt"
+  ]
+}

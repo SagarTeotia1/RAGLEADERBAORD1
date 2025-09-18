@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what does the Latin word “uncia” mean?",
+  "response": [
+    "doc_12746.txt",
+    "doc_12753.txt",
+    "doc_12742.txt",
+    "doc_12747.txt",
+    "doc_12754.txt"
+  ]
+}

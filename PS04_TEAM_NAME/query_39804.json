@@ -1,0 +1,10 @@
+{
+  "query": "What award did John Wayne receive for his performance in the movie *True Grit*?",
+  "response": [
+    "doc_23292.txt",
+    "doc_23281.txt",
+    "doc_23277.txt",
+    "doc_23288.txt",
+    "doc_23287.txt"
+  ]
+}

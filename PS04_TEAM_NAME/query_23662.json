@@ -1,0 +1,10 @@
+{
+  "query": "What are two well-known sweater patterns originating from Norway?",
+  "response": [
+    "doc_12170.txt",
+    "doc_12171.txt",
+    "doc_1079.txt",
+    "doc_12169.txt",
+    "doc_21601.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was John Henry’s primary occupation, as described in the provided texts?",
+  "response": [
+    "doc_1944.txt",
+    "doc_1941.txt",
+    "doc_1953.txt",
+    "doc_1950.txt",
+    "doc_1952.txt"
+  ]
+}

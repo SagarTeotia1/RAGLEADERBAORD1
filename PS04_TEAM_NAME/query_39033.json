@@ -1,0 +1,10 @@
+{
+  "query": "According to Richard Gere, what was his initial impression of Julia Roberts’ role in *Pretty Woman*?",
+  "response": [
+    "doc_22841.txt",
+    "doc_22843.txt",
+    "doc_22840.txt",
+    "doc_22839.txt",
+    "doc_22849.txt"
+  ]
+}

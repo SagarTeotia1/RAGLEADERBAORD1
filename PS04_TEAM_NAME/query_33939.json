@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what did Antiochus IV Epiphanes attempt to forbid?",
+  "response": [
+    "doc_19772.txt",
+    "doc_19766.txt",
+    "doc_19768.txt",
+    "doc_19757.txt",
+    "doc_19774.txt"
+  ]
+}

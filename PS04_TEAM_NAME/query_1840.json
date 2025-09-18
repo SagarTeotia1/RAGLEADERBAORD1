@@ -1,0 +1,10 @@
+{
+  "query": "In what year did student leaders occupy Tiananmen Square?",
+  "response": [
+    "doc_10978.txt",
+    "doc_10972.txt",
+    "doc_10988.txt",
+    "doc_10979.txt",
+    "doc_10971.txt"
+  ]
+}

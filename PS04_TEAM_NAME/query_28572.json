@@ -1,0 +1,10 @@
+{
+  "query": "Which television series featured Tom Noonan in the episode “Paper Hearts”?",
+  "response": [
+    "doc_16652.txt",
+    "doc_3888.txt",
+    "doc_21897.txt",
+    "doc_10903.txt",
+    "doc_5204.txt"
+  ]
+}

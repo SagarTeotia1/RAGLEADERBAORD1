@@ -1,0 +1,10 @@
+{
+  "query": "What types of work do undergraduate students typically engage in at schools like Notre Dame?",
+  "response": [
+    "doc_20079.txt",
+    "doc_20078.txt",
+    "doc_20077.txt",
+    "doc_20067.txt",
+    "doc_20070.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Chris Chelios’s first NHL team?",
+  "response": [
+    "doc_1994.txt",
+    "doc_2005.txt",
+    "doc_2000.txt",
+    "doc_2004.txt",
+    "doc_1995.txt"
+  ]
+}

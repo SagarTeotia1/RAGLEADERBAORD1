@@ -1,0 +1,10 @@
+{
+  "query": "What historical event was featured on the “Modern Marvels” series, as highlighted by the Hamburg Inn?",
+  "response": [
+    "doc_2111.txt",
+    "doc_2110.txt",
+    "doc_2116.txt",
+    "doc_2121.txt",
+    "doc_2113.txt"
+  ]
+}

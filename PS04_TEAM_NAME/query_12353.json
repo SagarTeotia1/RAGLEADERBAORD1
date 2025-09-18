@@ -1,0 +1,10 @@
+{
+  "query": "What role is Kiefer Sutherland taking over in the new drama?",
+  "response": [
+    "doc_19059.txt",
+    "doc_17034.txt",
+    "doc_485.txt",
+    "doc_3523.txt",
+    "doc_7195.txt"
+  ]
+}

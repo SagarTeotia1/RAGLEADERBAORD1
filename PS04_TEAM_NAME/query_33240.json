@@ -1,0 +1,10 @@
+{
+  "query": "What types of items are subject to regulatory restrictions according to the FWS?",
+  "response": [
+    "doc_4672.txt",
+    "doc_4670.txt",
+    "doc_6344.txt",
+    "doc_5611.txt",
+    "doc_4673.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Argent Gallery exhibit John Henry’s work?",
+  "response": [
+    "doc_1944.txt",
+    "doc_1945.txt",
+    "doc_1952.txt",
+    "doc_1950.txt",
+    "doc_1941.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the Qianlong Emperor building in 1755?",
+  "response": [
+    "doc_1048.txt",
+    "doc_1053.txt",
+    "doc_18295.txt",
+    "doc_1047.txt",
+    "doc_1051.txt"
+  ]
+}

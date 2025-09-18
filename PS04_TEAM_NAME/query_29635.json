@@ -1,0 +1,10 @@
+{
+  "query": "The passage mentions a woman who won a Golden Globe and an Academy Award; who is she?",
+  "response": [
+    "doc_20928.txt",
+    "doc_20925.txt",
+    "doc_20924.txt",
+    "doc_20927.txt",
+    "doc_12637.txt"
+  ]
+}

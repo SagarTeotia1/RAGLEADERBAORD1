@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was a significant impact of HIV/AIDS stigma on family dynamics?",
+  "response": [
+    "doc_1662.txt",
+    "doc_17042.txt",
+    "doc_22101.txt",
+    "doc_5220.txt",
+    "doc_2505.txt"
+  ]
+}

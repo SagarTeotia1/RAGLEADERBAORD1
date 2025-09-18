@@ -1,0 +1,10 @@
+{
+  "query": "What time was she set up in downtown Dallas?",
+  "response": [
+    "doc_17312.txt",
+    "doc_2153.txt",
+    "doc_14174.txt",
+    "doc_21995.txt",
+    "doc_21991.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the purpose of “Ovid’s Ars Amoris”?",
+  "response": [
+    "doc_957.txt",
+    "doc_11026.txt",
+    "doc_14830.txt",
+    "doc_9447.txt",
+    "doc_21238.txt"
+  ]
+}

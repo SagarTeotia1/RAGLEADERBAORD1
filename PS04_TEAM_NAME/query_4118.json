@@ -1,0 +1,10 @@
+{
+  "query": "What was Lenny’s role in the 70s and 80s?",
+  "response": [
+    "doc_2404.txt",
+    "doc_7989.txt",
+    "doc_9382.txt",
+    "doc_2403.txt",
+    "doc_10930.txt"
+  ]
+}

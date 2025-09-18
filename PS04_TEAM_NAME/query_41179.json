@@ -1,0 +1,10 @@
+{
+  "query": "Who consults the European Parliament regarding a new Protocol?",
+  "response": [
+    "doc_13355.txt",
+    "doc_21467.txt",
+    "doc_13231.txt",
+    "doc_13210.txt",
+    "doc_13232.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Besides Roxas Boulevard, what other location is mentioned as being near Manila Bay?",
+  "response": [
+    "doc_2619.txt",
+    "doc_2630.txt",
+    "doc_2626.txt",
+    "doc_2627.txt",
+    "doc_2620.txt"
+  ]
+}

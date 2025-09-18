@@ -1,0 +1,10 @@
+{
+  "query": "What percentage decrease occurred in R&D spending on sustainable energy systems in 2006?",
+  "response": [
+    "doc_5133.txt",
+    "doc_17591.txt",
+    "doc_17592.txt",
+    "doc_12678.txt",
+    "doc_14448.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which organization recognized the Golden Gate Bridge as a National Historic Civil Engineering Landmark?",
+  "response": [
+    "doc_2118.txt",
+    "doc_2116.txt",
+    "doc_2117.txt",
+    "doc_2108.txt",
+    "doc_2115.txt"
+  ]
+}

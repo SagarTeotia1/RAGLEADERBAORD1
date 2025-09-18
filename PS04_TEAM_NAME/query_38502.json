@@ -1,0 +1,10 @@
+{
+  "query": "How many Booker Prizes has J.M. Coetzee won?",
+  "response": [
+    "doc_22577.txt",
+    "doc_22570.txt",
+    "doc_22575.txt",
+    "doc_22576.txt",
+    "doc_22574.txt"
+  ]
+}

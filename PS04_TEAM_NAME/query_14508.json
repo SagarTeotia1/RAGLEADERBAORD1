@@ -1,0 +1,10 @@
+{
+  "query": "What year was *Back to the Future* released, and what year does *Back to the Future Part II* take place?",
+  "response": [
+    "doc_8393.txt",
+    "doc_8391.txt",
+    "doc_8394.txt",
+    "doc_8392.txt",
+    "doc_8389.txt"
+  ]
+}

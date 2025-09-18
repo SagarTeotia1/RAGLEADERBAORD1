@@ -1,0 +1,10 @@
+{
+  "query": "What phrase is associated with the beginning of the Superman television series?",
+  "response": [
+    "doc_21368.txt",
+    "doc_21362.txt",
+    "doc_21372.txt",
+    "doc_21364.txt",
+    "doc_21358.txt"
+  ]
+}

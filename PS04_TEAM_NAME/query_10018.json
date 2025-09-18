@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is a common dish associated with Sichuan cuisine?",
+  "response": [
+    "doc_65.txt",
+    "doc_66.txt",
+    "doc_8757.txt",
+    "doc_67.txt",
+    "doc_8755.txt"
+  ]
+}

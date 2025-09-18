@@ -1,0 +1,10 @@
+{
+  "query": "What names are associated with the movie \"Helen Keller\"?",
+  "response": [
+    "doc_8217.txt",
+    "doc_16668.txt",
+    "doc_16667.txt",
+    "doc_16669.txt",
+    "doc_8211.txt"
+  ]
+}

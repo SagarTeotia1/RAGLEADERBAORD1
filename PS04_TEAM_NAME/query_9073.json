@@ -1,0 +1,10 @@
+{
+  "query": "According to Pew Research Center, in 2014, what was the most common living arrangement for 18- to 34-year-olds?",
+  "response": [
+    "doc_5221.txt",
+    "doc_5224.txt",
+    "doc_5220.txt",
+    "doc_6850.txt",
+    "doc_14809.txt"
+  ]
+}

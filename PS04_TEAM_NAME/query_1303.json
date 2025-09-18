@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Eleanor Parker portray Connie Rossi?",
+  "response": [
+    "doc_745.txt",
+    "doc_744.txt",
+    "doc_10927.txt",
+    "doc_729.txt",
+    "doc_3737.txt"
+  ]
+}

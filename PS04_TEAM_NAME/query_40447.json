@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the Administrative Board’s members is required to approve the appointment of the Executive Director?",
+  "response": [
+    "doc_23640.txt",
+    "doc_23655.txt",
+    "doc_8152.txt",
+    "doc_23670.txt",
+    "doc_8154.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many years has the National Alliance for Musical Theatre’s Annual event been running?",
+  "response": [
+    "doc_9828.txt",
+    "doc_9833.txt",
+    "doc_17095.txt",
+    "doc_17094.txt",
+    "doc_9820.txt"
+  ]
+}

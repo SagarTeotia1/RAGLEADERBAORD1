@@ -1,0 +1,10 @@
+{
+  "query": "What was the original purpose of the Nixon silver dollar?",
+  "response": [
+    "doc_5914.txt",
+    "doc_5916.txt",
+    "doc_5921.txt",
+    "doc_5911.txt",
+    "doc_5910.txt"
+  ]
+}

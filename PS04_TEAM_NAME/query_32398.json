@@ -1,0 +1,10 @@
+{
+  "query": "In what theater of World War II did the 502nd Infantry Regiment see substantial action?",
+  "response": [
+    "doc_18899.txt",
+    "doc_15912.txt",
+    "doc_15917.txt",
+    "doc_10769.txt",
+    "doc_10775.txt"
+  ]
+}

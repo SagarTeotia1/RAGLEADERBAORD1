@@ -1,0 +1,10 @@
+{
+  "query": "According to the 2004 Progress Report, what action did the Turkish government take regarding the “Secondary Committee for Minorities”?",
+  "response": [
+    "doc_11485.txt",
+    "doc_7761.txt",
+    "doc_14971.txt",
+    "doc_1831.txt",
+    "doc_20668.txt"
+  ]
+}

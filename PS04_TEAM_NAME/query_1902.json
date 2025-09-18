@@ -1,0 +1,10 @@
+{
+  "query": "What year did Kurt Cobain commit suicide?",
+  "response": [
+    "doc_15009.txt",
+    "doc_19009.txt",
+    "doc_20152.txt",
+    "doc_19006.txt",
+    "doc_19007.txt"
+  ]
+}

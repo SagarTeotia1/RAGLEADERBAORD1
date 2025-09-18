@@ -1,0 +1,10 @@
+{
+  "query": "On what U.S. bill can a sculpture by Daniel Chester French be found?",
+  "response": [
+    "doc_12468.txt",
+    "doc_12453.txt",
+    "doc_12454.txt",
+    "doc_12450.txt",
+    "doc_12455.txt"
+  ]
+}

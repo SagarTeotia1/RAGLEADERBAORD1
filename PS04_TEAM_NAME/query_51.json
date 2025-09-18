@@ -1,0 +1,10 @@
+{
+  "query": "What is the estimated value of the proposed contract between Spain and Saudi Arabia involving Leopard 2E combat vehicles and armoured recovery vehicles?",
+  "response": [
+    "doc_31.txt",
+    "doc_22545.txt",
+    "doc_22064.txt",
+    "doc_15187.txt",
+    "doc_8745.txt"
+  ]
+}

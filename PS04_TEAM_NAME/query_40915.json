@@ -1,0 +1,10 @@
+{
+  "query": "What does Goldline sell?",
+  "response": [
+    "doc_23929.txt",
+    "doc_9789.txt",
+    "doc_15876.txt",
+    "doc_10785.txt",
+    "doc_15860.txt"
+  ]
+}

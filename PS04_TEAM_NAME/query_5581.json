@@ -1,0 +1,10 @@
+{
+  "query": "According to the European Statistics \"Wind in Power,\" what percentage of new installations were wind power installations in 2009?",
+  "response": [
+    "doc_5133.txt",
+    "doc_14639.txt",
+    "doc_6656.txt",
+    "doc_14448.txt",
+    "doc_3253.txt"
+  ]
+}

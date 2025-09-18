@@ -1,0 +1,10 @@
+{
+  "query": "Within what timeframe can the European Parliament request an ad hoc meeting regarding the Regulation’s implementation?",
+  "response": [
+    "doc_20849.txt",
+    "doc_13348.txt",
+    "doc_20770.txt",
+    "doc_13347.txt",
+    "doc_20823.txt"
+  ]
+}

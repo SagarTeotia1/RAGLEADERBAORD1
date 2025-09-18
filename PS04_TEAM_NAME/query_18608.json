@@ -1,0 +1,10 @@
+{
+  "query": "Which brand is associated with the “Rouge De Fete Holiday Red” lip liner?",
+  "response": [
+    "doc_10813.txt",
+    "doc_10808.txt",
+    "doc_10816.txt",
+    "doc_10811.txt",
+    "doc_10809.txt"
+  ]
+}

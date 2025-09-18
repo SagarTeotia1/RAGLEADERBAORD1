@@ -1,0 +1,10 @@
+{
+  "query": "What did the Republican senators hope to achieve with their letter dated March 9, 2015?",
+  "response": [
+    "doc_10005.txt",
+    "doc_5978.txt",
+    "doc_16623.txt",
+    "doc_22921.txt",
+    "doc_5981.txt"
+  ]
+}

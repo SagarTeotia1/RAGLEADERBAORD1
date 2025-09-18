@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the All Bengal Teachers Association established?",
+  "response": [
+    "doc_21708.txt",
+    "doc_21707.txt",
+    "doc_15956.txt",
+    "doc_18995.txt",
+    "doc_22172.txt"
+  ]
+}

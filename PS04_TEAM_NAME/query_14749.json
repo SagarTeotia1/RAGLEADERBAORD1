@@ -1,0 +1,10 @@
+{
+  "query": "How long did Abigail finish the one-mile race?",
+  "response": [
+    "doc_8555.txt",
+    "doc_8546.txt",
+    "doc_8548.txt",
+    "doc_8543.txt",
+    "doc_8538.txt"
+  ]
+}

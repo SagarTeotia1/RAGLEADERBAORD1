@@ -1,0 +1,10 @@
+{
+  "query": "What musical group released the song “Man Overboard,” and when was it originally released?",
+  "response": [
+    "doc_19993.txt",
+    "doc_20561.txt",
+    "doc_3486.txt",
+    "doc_11430.txt",
+    "doc_20565.txt"
+  ]
+}

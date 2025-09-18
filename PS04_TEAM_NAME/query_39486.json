@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked documents, what considerations are required when managing natural resources in relation to Indigenous law and custom?",
+  "response": [
+    "doc_11872.txt",
+    "doc_23103.txt",
+    "doc_23102.txt",
+    "doc_23106.txt",
+    "doc_23098.txt"
+  ]
+}

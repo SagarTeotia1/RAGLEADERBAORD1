@@ -1,0 +1,10 @@
+{
+  "query": "When did Charles receive his CIB?",
+  "response": [
+    "doc_15823.txt",
+    "doc_7503.txt",
+    "doc_15820.txt",
+    "doc_15822.txt",
+    "doc_12524.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was Markus Wolf’s assessment of Willy Brandt’s downfall?",
+  "response": [
+    "doc_21741.txt",
+    "doc_21730.txt",
+    "doc_21733.txt",
+    "doc_21744.txt",
+    "doc_21738.txt"
+  ]
+}

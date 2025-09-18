@@ -1,0 +1,10 @@
+{
+  "query": "What was C.J. Leslie’s height?",
+  "response": [
+    "doc_18569.txt",
+    "doc_18568.txt",
+    "doc_20199.txt",
+    "doc_1994.txt",
+    "doc_1995.txt"
+  ]
+}

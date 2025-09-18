@@ -1,0 +1,10 @@
+{
+  "query": "Who authored the “Sheerness dockyard” book mentioned in the passages?",
+  "response": [
+    "doc_9035.txt",
+    "doc_9629.txt",
+    "doc_9641.txt",
+    "doc_9636.txt",
+    "doc_9640.txt"
+  ]
+}

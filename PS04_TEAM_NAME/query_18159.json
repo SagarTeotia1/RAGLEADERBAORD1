@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what difficulty did Los Angeles face when attempting to accommodate three NFL teams simultaneously?",
+  "response": [
+    "doc_11264.txt",
+    "doc_11255.txt",
+    "doc_11266.txt",
+    "doc_11268.txt",
+    "doc_10517.txt"
+  ]
+}

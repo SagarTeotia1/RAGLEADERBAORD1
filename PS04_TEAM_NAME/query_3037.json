@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of King Arthur’s sword, as referenced in the passage?",
+  "response": [
+    "doc_1848.txt",
+    "doc_1849.txt",
+    "doc_1846.txt",
+    "doc_1850.txt",
+    "doc_1838.txt"
+  ]
+}

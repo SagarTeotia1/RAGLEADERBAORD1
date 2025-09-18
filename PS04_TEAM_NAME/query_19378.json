@@ -1,0 +1,10 @@
+{
+  "query": "Who will participate in the debate regarding the “Eurozone”?",
+  "response": [
+    "doc_15389.txt",
+    "doc_1144.txt",
+    "doc_1146.txt",
+    "doc_1145.txt",
+    "doc_2057.txt"
+  ]
+}

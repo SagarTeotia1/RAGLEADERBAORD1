@@ -1,0 +1,10 @@
+{
+  "query": "The Dictionary.com Blog discusses how the concept of “FTR” (future tense reference) differs between German and English. What is the primary difference highlighted in this blog post?",
+  "response": [
+    "doc_12503.txt",
+    "doc_12502.txt",
+    "doc_12500.txt",
+    "doc_20892.txt",
+    "doc_9052.txt"
+  ]
+}

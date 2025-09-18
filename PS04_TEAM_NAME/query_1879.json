@@ -1,0 +1,10 @@
+{
+  "query": "What types of systems are the Clearview Pants designed to be used in?",
+  "response": [
+    "doc_1101.txt",
+    "doc_1102.txt",
+    "doc_1090.txt",
+    "doc_1097.txt",
+    "doc_1092.txt"
+  ]
+}

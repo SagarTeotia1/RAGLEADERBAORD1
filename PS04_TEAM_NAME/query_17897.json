@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of equipment currently on sale was found to be illegal by the Milan Polytechnic?",
+  "response": [
+    "doc_10365.txt",
+    "doc_17245.txt",
+    "doc_18011.txt",
+    "doc_18044.txt",
+    "doc_5096.txt"
+  ]
+}

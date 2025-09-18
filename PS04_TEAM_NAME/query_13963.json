@@ -1,0 +1,10 @@
+{
+  "query": "How many camels did Rebekah water for the servant?",
+  "response": [
+    "doc_8104.txt",
+    "doc_8107.txt",
+    "doc_8093.txt",
+    "doc_8096.txt",
+    "doc_8091.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of locations are the oversized signs in Philadelphia located throughout the city?",
+  "response": [
+    "doc_2710.txt",
+    "doc_2425.txt",
+    "doc_13061.txt",
+    "doc_13062.txt",
+    "doc_7403.txt"
+  ]
+}

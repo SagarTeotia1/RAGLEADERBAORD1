@@ -1,0 +1,10 @@
+{
+  "query": "Which country’s troops surrendered in Stalingrad, and when did this occur?",
+  "response": [
+    "doc_15915.txt",
+    "doc_15910.txt",
+    "doc_15918.txt",
+    "doc_15911.txt",
+    "doc_15912.txt"
+  ]
+}

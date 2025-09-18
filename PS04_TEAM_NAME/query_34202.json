@@ -1,0 +1,10 @@
+{
+  "query": "Which author’s writing has been compared to that of John Grisham, Robert Ludlum, and Tom Clancy?",
+  "response": [
+    "doc_19891.txt",
+    "doc_19888.txt",
+    "doc_19892.txt",
+    "doc_19881.txt",
+    "doc_19890.txt"
+  ]
+}

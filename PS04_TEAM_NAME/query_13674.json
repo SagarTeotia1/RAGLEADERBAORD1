@@ -1,0 +1,10 @@
+{
+  "query": "Who drafted the opinion on \"Nuclear Safety and Security Assistance\"?",
+  "response": [
+    "doc_14332.txt",
+    "doc_774.txt",
+    "doc_11885.txt",
+    "doc_16104.txt",
+    "doc_18363.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What awards has Sean Connery received?",
+  "response": [
+    "doc_9788.txt",
+    "doc_23806.txt",
+    "doc_23809.txt",
+    "doc_23808.txt",
+    "doc_23799.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what specific acknowledgment did President Clinton make to the grand jury?",
+  "response": [
+    "doc_10676.txt",
+    "doc_9994.txt",
+    "doc_10006.txt",
+    "doc_10002.txt",
+    "doc_10004.txt"
+  ]
+}

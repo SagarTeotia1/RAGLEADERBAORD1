@@ -1,0 +1,10 @@
+{
+  "query": "What was the nickname of the coach for the Hamburg Freezers?",
+  "response": [
+    "doc_2009.txt",
+    "doc_3783.txt",
+    "doc_3777.txt",
+    "doc_3782.txt",
+    "doc_3778.txt"
+  ]
+}

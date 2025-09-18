@@ -1,0 +1,10 @@
+{
+  "query": "Which bird species, besides griffon vultures, have experienced a high mortality rate due to the wind farms in Castellón, Spain?",
+  "response": [
+    "doc_9670.txt",
+    "doc_9671.txt",
+    "doc_12802.txt",
+    "doc_10822.txt",
+    "doc_10377.txt"
+  ]
+}

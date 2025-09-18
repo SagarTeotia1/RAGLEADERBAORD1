@@ -1,0 +1,10 @@
+{
+  "query": "What products did Bill Cosby endorse, according to the provided text?",
+  "response": [
+    "doc_18836.txt",
+    "doc_18843.txt",
+    "doc_18846.txt",
+    "doc_18837.txt",
+    "doc_18852.txt"
+  ]
+}

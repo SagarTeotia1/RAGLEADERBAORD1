@@ -1,0 +1,10 @@
+{
+  "query": "Who welcomed Pope Francis to the United States?",
+  "response": [
+    "doc_16238.txt",
+    "doc_16233.txt",
+    "doc_16234.txt",
+    "doc_16237.txt",
+    "doc_16239.txt"
+  ]
+}

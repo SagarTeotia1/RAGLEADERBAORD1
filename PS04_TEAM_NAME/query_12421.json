@@ -1,0 +1,10 @@
+{
+  "query": "Who did Gene Tunney defeat in a decision on September 23, 1926?",
+  "response": [
+    "doc_7230.txt",
+    "doc_7234.txt",
+    "doc_7232.txt",
+    "doc_7220.txt",
+    "doc_7222.txt"
+  ]
+}

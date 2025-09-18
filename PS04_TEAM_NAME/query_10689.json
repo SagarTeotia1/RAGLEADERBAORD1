@@ -1,0 +1,10 @@
+{
+  "query": "What year did 30,000 fans attend a Chicago team event?",
+  "response": [
+    "doc_6198.txt",
+    "doc_10550.txt",
+    "doc_6206.txt",
+    "doc_6197.txt",
+    "doc_6212.txt"
+  ]
+}

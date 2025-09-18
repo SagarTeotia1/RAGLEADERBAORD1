@@ -1,0 +1,10 @@
+{
+  "query": "What academic positions does Robert Parkes currently hold?",
+  "response": [
+    "doc_1781.txt",
+    "doc_12822.txt",
+    "doc_1765.txt",
+    "doc_1764.txt",
+    "doc_16674.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who played Max in the original *Mad Max* film, and who played him in *Mad Max: Fury Road*?",
+  "response": [
+    "doc_16102.txt",
+    "doc_16096.txt",
+    "doc_16099.txt",
+    "doc_16093.txt",
+    "doc_16095.txt"
+  ]
+}

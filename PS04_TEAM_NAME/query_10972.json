@@ -1,0 +1,10 @@
+{
+  "query": "What was the Boston fans calling Reggie Jackson?",
+  "response": [
+    "doc_6356.txt",
+    "doc_359.txt",
+    "doc_363.txt",
+    "doc_360.txt",
+    "doc_364.txt"
+  ]
+}

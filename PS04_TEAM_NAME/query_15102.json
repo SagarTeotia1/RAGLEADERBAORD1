@@ -1,0 +1,10 @@
+{
+  "query": "Besides French onion soup, what other soup is available?",
+  "response": [
+    "doc_8761.txt",
+    "doc_8766.txt",
+    "doc_16762.txt",
+    "doc_8760.txt",
+    "doc_8753.txt"
+  ]
+}

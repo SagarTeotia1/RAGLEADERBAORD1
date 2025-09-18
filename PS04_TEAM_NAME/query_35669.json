@@ -1,0 +1,10 @@
+{
+  "query": "What information does the annual report presented by the Commission under Article 19a of Regulation (EC) No 427/2003 include?",
+  "response": [
+    "doc_12493.txt",
+    "doc_23845.txt",
+    "doc_2635.txt",
+    "doc_20831.txt",
+    "doc_20788.txt"
+  ]
+}

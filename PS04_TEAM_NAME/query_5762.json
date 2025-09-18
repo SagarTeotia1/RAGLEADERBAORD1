@@ -1,0 +1,10 @@
+{
+  "query": "What information does the Commission state it requires to provide a full response regarding a specific case involving a refused construction permit?",
+  "response": [
+    "doc_10501.txt",
+    "doc_11948.txt",
+    "doc_11117.txt",
+    "doc_3341.txt",
+    "doc_16441.txt"
+  ]
+}

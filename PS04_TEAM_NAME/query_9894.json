@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what specific event occurred in France in 1995?",
+  "response": [
+    "doc_10145.txt",
+    "doc_11158.txt",
+    "doc_12926.txt",
+    "doc_6963.txt",
+    "doc_10149.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many editions of the Follies did W.C. Fields appear in?",
+  "response": [
+    "doc_14387.txt",
+    "doc_14394.txt",
+    "doc_14399.txt",
+    "doc_14398.txt",
+    "doc_14395.txt"
+  ]
+}

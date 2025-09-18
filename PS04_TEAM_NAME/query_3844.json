@@ -1,0 +1,10 @@
+{
+  "query": "In what Framework Programme for Research and Technological Development has research on brain diseases received significant support?",
+  "response": [
+    "doc_2262.txt",
+    "doc_3967.txt",
+    "doc_16229.txt",
+    "doc_5124.txt",
+    "doc_8674.txt"
+  ]
+}

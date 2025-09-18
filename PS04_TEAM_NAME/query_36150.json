@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Disney Dream launched?",
+  "response": [
+    "doc_21081.txt",
+    "doc_21080.txt",
+    "doc_21082.txt",
+    "doc_21079.txt",
+    "doc_16842.txt"
+  ]
+}

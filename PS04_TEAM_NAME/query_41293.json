@@ -1,0 +1,10 @@
+{
+  "query": "Which of the following films did Logan Lerman star in: “The Three Musketeers”, “Fury”, and “The Butterfly Effect”?",
+  "response": [
+    "doc_24189.txt",
+    "doc_24188.txt",
+    "doc_5239.txt",
+    "doc_5238.txt",
+    "doc_19284.txt"
+  ]
+}

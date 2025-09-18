@@ -1,0 +1,10 @@
+{
+  "query": "How many women held seats in the United States Congress in 2015, according to one of the provided sources?",
+  "response": [
+    "doc_19325.txt",
+    "doc_19315.txt",
+    "doc_9116.txt",
+    "doc_19312.txt",
+    "doc_19313.txt"
+  ]
+}

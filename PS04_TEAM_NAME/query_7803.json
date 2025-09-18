@@ -1,0 +1,10 @@
+{
+  "query": "Does the passage suggest that these practices by Member States violate a specific principle?",
+  "response": [
+    "doc_2829.txt",
+    "doc_2835.txt",
+    "doc_20691.txt",
+    "doc_11791.txt",
+    "doc_2827.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what was the style of typeface used by Gutenberg to print his Bible modeled after?",
+  "response": [
+    "doc_5113.txt",
+    "doc_18410.txt",
+    "doc_18413.txt",
+    "doc_1225.txt",
+    "doc_18418.txt"
+  ]
+}

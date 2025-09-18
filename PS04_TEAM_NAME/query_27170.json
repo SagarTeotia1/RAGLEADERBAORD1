@@ -1,0 +1,10 @@
+{
+  "query": "Which recipes specifically mention using Greek yogurt in a sauce or marinade?",
+  "response": [
+    "doc_15779.txt",
+    "doc_15782.txt",
+    "doc_15784.txt",
+    "doc_15781.txt",
+    "doc_15778.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What role did gold mining play in Ghana, according to one of the documents?",
+  "response": [
+    "doc_7427.txt",
+    "doc_7420.txt",
+    "doc_7424.txt",
+    "doc_7414.txt",
+    "doc_7425.txt"
+  ]
+}

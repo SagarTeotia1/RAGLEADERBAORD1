@@ -1,0 +1,10 @@
+{
+  "query": "Which sitcom did Edward Herrmann star in alongside Marjorie Lord, earning him an Emmy award?",
+  "response": [
+    "doc_3737.txt",
+    "doc_3739.txt",
+    "doc_3740.txt",
+    "doc_3736.txt",
+    "doc_12269.txt"
+  ]
+}

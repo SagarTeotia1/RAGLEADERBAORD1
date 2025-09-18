@@ -1,0 +1,10 @@
+{
+  "query": "Which teams did Joe Greene coach for after playing as a player?",
+  "response": [
+    "doc_12993.txt",
+    "doc_12988.txt",
+    "doc_12987.txt",
+    "doc_12994.txt",
+    "doc_13004.txt"
+  ]
+}

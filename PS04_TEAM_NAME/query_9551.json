@@ -1,0 +1,10 @@
+{
+  "query": "What is Richard Keith known for as a writer?",
+  "response": [
+    "doc_210.txt",
+    "doc_3715.txt",
+    "doc_3924.txt",
+    "doc_16144.txt",
+    "doc_3728.txt"
+  ]
+}

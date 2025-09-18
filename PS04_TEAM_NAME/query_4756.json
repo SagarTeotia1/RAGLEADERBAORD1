@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Eugene V. Debs run for president on the Socialist ticket?",
+  "response": [
+    "doc_2763.txt",
+    "doc_3813.txt",
+    "doc_23157.txt",
+    "doc_2779.txt",
+    "doc_23151.txt"
+  ]
+}

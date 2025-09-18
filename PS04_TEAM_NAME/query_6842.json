@@ -1,0 +1,10 @@
+{
+  "query": "In 2000, what digital novella did Stephen King write?",
+  "response": [
+    "doc_3924.txt",
+    "doc_3925.txt",
+    "doc_3923.txt",
+    "doc_3714.txt",
+    "doc_3728.txt"
+  ]
+}

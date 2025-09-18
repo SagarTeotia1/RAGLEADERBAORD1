@@ -1,0 +1,10 @@
+{
+  "query": "What significant document did Thomas Jefferson present in 1776?",
+  "response": [
+    "doc_19850.txt",
+    "doc_19852.txt",
+    "doc_19845.txt",
+    "doc_19851.txt",
+    "doc_19844.txt"
+  ]
+}

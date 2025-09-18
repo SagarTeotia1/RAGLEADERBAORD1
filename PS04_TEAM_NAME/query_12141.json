@@ -1,0 +1,10 @@
+{
+  "query": "What was Odysseus’s return to Ithaca described as?",
+  "response": [
+    "doc_23998.txt",
+    "doc_18203.txt",
+    "doc_18197.txt",
+    "doc_18201.txt",
+    "doc_18208.txt"
+  ]
+}

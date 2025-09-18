@@ -1,0 +1,10 @@
+{
+  "query": "Who guest starred as Juliet in “Drama Queen”?",
+  "response": [
+    "doc_6684.txt",
+    "doc_15008.txt",
+    "doc_7757.txt",
+    "doc_22876.txt",
+    "doc_495.txt"
+  ]
+}

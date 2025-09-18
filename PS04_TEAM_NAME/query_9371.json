@@ -1,0 +1,10 @@
+{
+  "query": "What is the secret identity of Hank Henshaw in the television show *Supergirl*?",
+  "response": [
+    "doc_5408.txt",
+    "doc_498.txt",
+    "doc_497.txt",
+    "doc_21361.txt",
+    "doc_496.txt"
+  ]
+}

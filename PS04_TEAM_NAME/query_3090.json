@@ -1,0 +1,10 @@
+{
+  "query": "Who does Steve McQueen remind of his lost love Madeleine?",
+  "response": [
+    "doc_1888.txt",
+    "doc_1892.txt",
+    "doc_1894.txt",
+    "doc_23565.txt",
+    "doc_18829.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many tracks did Benson lay down?",
+  "response": [
+    "doc_7856.txt",
+    "doc_12577.txt",
+    "doc_12578.txt",
+    "doc_19995.txt",
+    "doc_18865.txt"
+  ]
+}

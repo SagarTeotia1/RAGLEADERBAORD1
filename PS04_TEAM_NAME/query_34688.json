@@ -1,0 +1,10 @@
+{
+  "query": "Which individual, associated with North Carolina Central University, was inducted into the Memorial Basketball Hall of Fame in 1984?",
+  "response": [
+    "doc_20189.txt",
+    "doc_20191.txt",
+    "doc_20201.txt",
+    "doc_20190.txt",
+    "doc_20192.txt"
+  ]
+}

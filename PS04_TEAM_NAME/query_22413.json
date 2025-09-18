@@ -1,0 +1,10 @@
+{
+  "query": "What must California drivers keep doing?",
+  "response": [
+    "doc_10485.txt",
+    "doc_10481.txt",
+    "doc_10488.txt",
+    "doc_10487.txt",
+    "doc_10490.txt"
+  ]
+}

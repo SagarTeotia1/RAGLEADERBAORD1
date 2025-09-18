@@ -1,0 +1,10 @@
+{
+  "query": "Approximately what percentage of California’s economy is accounted for by agriculture, despite using 80% of the state’s water?",
+  "response": [
+    "doc_3160.txt",
+    "doc_3144.txt",
+    "doc_3146.txt",
+    "doc_3153.txt",
+    "doc_3151.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific type of equidae received a derogation in the draft Regulation?",
+  "response": [
+    "doc_5367.txt",
+    "doc_5366.txt",
+    "doc_12683.txt",
+    "doc_20774.txt",
+    "doc_722.txt"
+  ]
+}

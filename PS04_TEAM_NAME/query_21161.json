@@ -1,0 +1,10 @@
+{
+  "query": "What is Sutter Medical Center, Sacramento’s ownership structure?",
+  "response": [
+    "doc_270.txt",
+    "doc_275.txt",
+    "doc_10037.txt",
+    "doc_3157.txt",
+    "doc_276.txt"
+  ]
+}

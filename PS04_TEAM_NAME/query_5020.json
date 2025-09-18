@@ -1,0 +1,10 @@
+{
+  "query": "When did the United States Mint produce silver dollar coins?",
+  "response": [
+    "doc_5917.txt",
+    "doc_5920.txt",
+    "doc_2930.txt",
+    "doc_5913.txt",
+    "doc_2931.txt"
+  ]
+}

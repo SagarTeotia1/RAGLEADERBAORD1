@@ -1,0 +1,10 @@
+{
+  "query": "During which historical event was Richard a central Christian commander?",
+  "response": [
+    "doc_461.txt",
+    "doc_460.txt",
+    "doc_462.txt",
+    "doc_463.txt",
+    "doc_459.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the twin brother of Guerdwich Montimere, as mentioned in the ESPN article?",
+  "response": [
+    "doc_5577.txt",
+    "doc_5576.txt",
+    "doc_20076.txt",
+    "doc_5582.txt",
+    "doc_20066.txt"
+  ]
+}

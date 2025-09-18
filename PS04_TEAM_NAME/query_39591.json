@@ -1,0 +1,10 @@
+{
+  "query": "According to the “Survivor: Never Say Die - The AV Club” article, what representation are the “Survivors” depicted as?",
+  "response": [
+    "doc_23185.txt",
+    "doc_3103.txt",
+    "doc_12892.txt",
+    "doc_17048.txt",
+    "doc_17045.txt"
+  ]
+}

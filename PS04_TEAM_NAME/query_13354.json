@@ -1,0 +1,10 @@
+{
+  "query": "According to multiple sources, what type of allegations were made against Jeff Smith?",
+  "response": [
+    "doc_7817.txt",
+    "doc_7818.txt",
+    "doc_7822.txt",
+    "doc_7816.txt",
+    "doc_7819.txt"
+  ]
+}

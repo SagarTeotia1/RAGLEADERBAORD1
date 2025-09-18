@@ -1,0 +1,10 @@
+{
+  "query": "What event did a James Bond-themed video open in Britain?",
+  "response": [
+    "doc_17070.txt",
+    "doc_9788.txt",
+    "doc_9791.txt",
+    "doc_17069.txt",
+    "doc_21350.txt"
+  ]
+}

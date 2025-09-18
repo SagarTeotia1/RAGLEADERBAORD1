@@ -1,0 +1,10 @@
+{
+  "query": "What is Steve Guttenberg and Ted Danson’s role in the movie “Three Men and a Baby”?",
+  "response": [
+    "doc_21485.txt",
+    "doc_21482.txt",
+    "doc_21483.txt",
+    "doc_21484.txt",
+    "doc_21486.txt"
+  ]
+}

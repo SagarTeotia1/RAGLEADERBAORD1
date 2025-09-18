@@ -1,0 +1,10 @@
+{
+  "query": "What happens to Mel Gibson’s image repeatedly in the film?",
+  "response": [
+    "doc_22112.txt",
+    "doc_16103.txt",
+    "doc_16097.txt",
+    "doc_22108.txt",
+    "doc_16102.txt"
+  ]
+}

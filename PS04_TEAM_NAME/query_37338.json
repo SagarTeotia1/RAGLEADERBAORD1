@@ -1,0 +1,10 @@
+{
+  "query": "What type of vehicle is a Jamboree according to the provided text?",
+  "response": [
+    "doc_21860.txt",
+    "doc_21861.txt",
+    "doc_21856.txt",
+    "doc_17166.txt",
+    "doc_21858.txt"
+  ]
+}

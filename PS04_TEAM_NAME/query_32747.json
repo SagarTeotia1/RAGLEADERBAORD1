@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate size (in square miles) of the county of Clay?",
+  "response": [
+    "doc_19082.txt",
+    "doc_7517.txt",
+    "doc_7519.txt",
+    "doc_19076.txt",
+    "doc_7516.txt"
+  ]
+}

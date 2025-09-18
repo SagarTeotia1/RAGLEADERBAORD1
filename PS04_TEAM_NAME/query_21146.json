@@ -1,0 +1,10 @@
+{
+  "query": "What type of dish is being prepared for the New Year's party?",
+  "response": [
+    "doc_12212.txt",
+    "doc_15449.txt",
+    "doc_15448.txt",
+    "doc_15455.txt",
+    "doc_15447.txt"
+  ]
+}

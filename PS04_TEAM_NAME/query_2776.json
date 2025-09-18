@@ -1,0 +1,10 @@
+{
+  "query": "What was Joan Chen’s initial reaction to meeting other Chinese people?",
+  "response": [
+    "doc_1659.txt",
+    "doc_1673.txt",
+    "doc_1661.txt",
+    "doc_1662.txt",
+    "doc_1050.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How large were the groups of Asian water buffalo mentioned in one of the documents?",
+  "response": [
+    "doc_23390.txt",
+    "doc_23380.txt",
+    "doc_23383.txt",
+    "doc_23379.txt",
+    "doc_23382.txt"
+  ]
+}

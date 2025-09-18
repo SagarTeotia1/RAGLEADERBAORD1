@@ -1,0 +1,10 @@
+{
+  "query": "When was the Aphrodite statue (Venus) discovered?",
+  "response": [
+    "doc_3873.txt",
+    "doc_3875.txt",
+    "doc_3874.txt",
+    "doc_3870.txt",
+    "doc_9930.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which film was the last released by American International Pictures?",
+  "response": [
+    "doc_23561.txt",
+    "doc_23562.txt",
+    "doc_19256.txt",
+    "doc_21395.txt",
+    "doc_22835.txt"
+  ]
+}

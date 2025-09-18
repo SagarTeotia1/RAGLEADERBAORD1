@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what percentage of the EU’s gas imports originate from Russia?",
+  "response": [
+    "doc_175.txt",
+    "doc_6656.txt",
+    "doc_19176.txt",
+    "doc_174.txt",
+    "doc_14447.txt"
+  ]
+}

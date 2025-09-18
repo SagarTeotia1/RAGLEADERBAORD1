@@ -1,0 +1,10 @@
+{
+  "query": "Where was The Family filmed?",
+  "response": [
+    "doc_9004.txt",
+    "doc_8999.txt",
+    "doc_8997.txt",
+    "doc_9015.txt",
+    "doc_17034.txt"
+  ]
+}

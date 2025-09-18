@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is Stephen King known for writing?",
+  "response": [
+    "doc_3728.txt",
+    "doc_3925.txt",
+    "doc_3924.txt",
+    "doc_3710.txt",
+    "doc_3719.txt"
+  ]
+}

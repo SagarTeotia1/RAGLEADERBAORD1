@@ -1,0 +1,10 @@
+{
+  "query": "What significant event occurred in 1847 related to the Marines?",
+  "response": [
+    "doc_13490.txt",
+    "doc_13498.txt",
+    "doc_13497.txt",
+    "doc_13506.txt",
+    "doc_13500.txt"
+  ]
+}

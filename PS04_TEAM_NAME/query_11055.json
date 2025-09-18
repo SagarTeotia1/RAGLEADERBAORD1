@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s expectation regarding wage growth in Greece, as outlined in the passage?",
+  "response": [
+    "doc_6396.txt",
+    "doc_6395.txt",
+    "doc_9473.txt",
+    "doc_3654.txt",
+    "doc_19241.txt"
+  ]
+}

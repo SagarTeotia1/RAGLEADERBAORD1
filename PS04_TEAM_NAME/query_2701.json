@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the sitcom featuring Tia and Tamera Mowry as twin sisters?",
+  "response": [
+    "doc_1621.txt",
+    "doc_1625.txt",
+    "doc_1622.txt",
+    "doc_1624.txt",
+    "doc_1623.txt"
+  ]
+}

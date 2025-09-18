@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many million tons of cargo passed through the locks at Sault Ste Marie, Michigan, in 2016?",
+  "response": [
+    "doc_1643.txt",
+    "doc_1648.txt",
+    "doc_1644.txt",
+    "doc_1647.txt",
+    "doc_1637.txt"
+  ]
+}

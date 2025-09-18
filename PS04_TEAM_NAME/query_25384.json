@@ -1,0 +1,10 @@
+{
+  "query": "According to the EU, where are the highest murder and crime rates located within Venezuela?",
+  "response": [
+    "doc_550.txt",
+    "doc_541.txt",
+    "doc_540.txt",
+    "doc_537.txt",
+    "doc_21183.txt"
+  ]
+}

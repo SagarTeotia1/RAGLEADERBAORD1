@@ -1,0 +1,10 @@
+{
+  "query": "What is the relationship between Quasimodo and Esmeralda?",
+  "response": [
+    "doc_9192.txt",
+    "doc_9190.txt",
+    "doc_9194.txt",
+    "doc_9191.txt",
+    "doc_9193.txt"
+  ]
+}

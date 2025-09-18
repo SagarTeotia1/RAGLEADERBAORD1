@@ -1,0 +1,10 @@
+{
+  "query": "Charlie lived with Kathleen’s sister, Joanne, while her mom was in prison.",
+  "response": [
+    "doc_9017.txt",
+    "doc_9003.txt",
+    "doc_22745.txt",
+    "doc_10551.txt",
+    "doc_9001.txt"
+  ]
+}

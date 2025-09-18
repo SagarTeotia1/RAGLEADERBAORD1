@@ -1,0 +1,10 @@
+{
+  "query": "What was Poughkeepsie’s role during the American Revolutionary War?",
+  "response": [
+    "doc_8083.txt",
+    "doc_8079.txt",
+    "doc_8080.txt",
+    "doc_8081.txt",
+    "doc_8082.txt"
+  ]
+}

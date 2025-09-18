@@ -1,0 +1,10 @@
+{
+  "query": "What series did Steven Bochco co-create that influenced the storylines in “NYPD Blue”?",
+  "response": [
+    "doc_5604.txt",
+    "doc_5597.txt",
+    "doc_5605.txt",
+    "doc_5596.txt",
+    "doc_5603.txt"
+  ]
+}

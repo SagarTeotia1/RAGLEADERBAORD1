@@ -1,0 +1,10 @@
+{
+  "query": "In what year did LaBelle promote “Absolutely Fabulous” on Dutch TV?",
+  "response": [
+    "doc_9710.txt",
+    "doc_9707.txt",
+    "doc_7756.txt",
+    "doc_18215.txt",
+    "doc_7556.txt"
+  ]
+}

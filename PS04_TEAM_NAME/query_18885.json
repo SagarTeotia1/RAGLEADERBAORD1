@@ -1,0 +1,10 @@
+{
+  "query": "What restrictions were placed on the publication of material related to Pete Rose’s application for reinstatement?",
+  "response": [
+    "doc_10955.txt",
+    "doc_10954.txt",
+    "doc_10957.txt",
+    "doc_10956.txt",
+    "doc_10959.txt"
+  ]
+}

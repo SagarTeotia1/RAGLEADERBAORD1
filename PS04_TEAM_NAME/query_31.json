@@ -1,0 +1,10 @@
+{
+  "query": "What was Billy Lewis II attempting to do?",
+  "response": [
+    "doc_16.txt",
+    "doc_17.txt",
+    "doc_20199.txt",
+    "doc_15340.txt",
+    "doc_765.txt"
+  ]
+}

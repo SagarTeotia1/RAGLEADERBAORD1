@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was a characteristic of Dickens' writing style?",
+  "response": [
+    "doc_20545.txt",
+    "doc_20548.txt",
+    "doc_20538.txt",
+    "doc_20546.txt",
+    "doc_20542.txt"
+  ]
+}

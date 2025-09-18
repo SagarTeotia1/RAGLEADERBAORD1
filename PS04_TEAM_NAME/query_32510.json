@@ -1,0 +1,10 @@
+{
+  "query": "In what television show did Vonda Shepard perform as a resident performer?",
+  "response": [
+    "doc_18969.txt",
+    "doc_18966.txt",
+    "doc_18973.txt",
+    "doc_18972.txt",
+    "doc_18967.txt"
+  ]
+}

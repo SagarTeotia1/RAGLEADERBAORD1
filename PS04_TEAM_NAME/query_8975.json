@@ -1,0 +1,10 @@
+{
+  "query": "Which album did Michael Jackson’s song “(I Can’t Make It) Another Day” appear on?",
+  "response": [
+    "doc_6771.txt",
+    "doc_7603.txt",
+    "doc_7610.txt",
+    "doc_6768.txt",
+    "doc_6766.txt"
+  ]
+}

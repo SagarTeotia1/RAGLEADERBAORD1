@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, who led the Conservative Party in 1975?",
+  "response": [
+    "doc_4775.txt",
+    "doc_4774.txt",
+    "doc_11468.txt",
+    "doc_15073.txt",
+    "doc_4772.txt"
+  ]
+}

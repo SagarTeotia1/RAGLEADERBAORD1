@@ -1,0 +1,10 @@
+{
+  "query": "Steve Fox works with the History Channel camera crew, specifically on an episode about what crop?",
+  "response": [
+    "doc_2111.txt",
+    "doc_8929.txt",
+    "doc_2124.txt",
+    "doc_2121.txt",
+    "doc_2120.txt"
+  ]
+}

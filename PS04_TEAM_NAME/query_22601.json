@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, who was named Coach of the Year at the 2015 NFL Honors?",
+  "response": [
+    "doc_13002.txt",
+    "doc_13005.txt",
+    "doc_12988.txt",
+    "doc_12989.txt",
+    "doc_13004.txt"
+  ]
+}

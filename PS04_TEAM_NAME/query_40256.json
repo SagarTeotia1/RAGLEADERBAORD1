@@ -1,0 +1,10 @@
+{
+  "query": "What action did Henry VIII take in response to the Pope’s refusal to grant him a divorce?",
+  "response": [
+    "doc_23553.txt",
+    "doc_23548.txt",
+    "doc_23554.txt",
+    "doc_23551.txt",
+    "doc_23550.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to several articles, what was Lee Perlman described as by his friends?",
+  "response": [
+    "doc_7989.txt",
+    "doc_7988.txt",
+    "doc_7987.txt",
+    "doc_7986.txt",
+    "doc_2193.txt"
+  ]
+}

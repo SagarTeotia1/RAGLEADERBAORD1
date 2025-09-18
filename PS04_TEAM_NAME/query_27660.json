@@ -1,0 +1,10 @@
+{
+  "query": "Who co-wrote the paper that Brown and Batygin set out to disprove?",
+  "response": [
+    "doc_12279.txt",
+    "doc_16079.txt",
+    "doc_12290.txt",
+    "doc_16074.txt",
+    "doc_12283.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what was William Gill’s role in Maine?",
+  "response": [
+    "doc_17299.txt",
+    "doc_7518.txt",
+    "doc_17295.txt",
+    "doc_17289.txt",
+    "doc_19875.txt"
+  ]
+}

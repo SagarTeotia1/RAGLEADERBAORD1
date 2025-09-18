@@ -1,0 +1,10 @@
+{
+  "query": "What action is the Commission requesting regarding African institutions and courts in relation to this situation?",
+  "response": [
+    "doc_9472.txt",
+    "doc_17824.txt",
+    "doc_16598.txt",
+    "doc_10501.txt",
+    "doc_22128.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was the European Council meeting scheduled to discuss the Constitutional Treaty?",
+  "response": [
+    "doc_17342.txt",
+    "doc_14304.txt",
+    "doc_17368.txt",
+    "doc_17344.txt",
+    "doc_17378.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided articles, what was Richard Seed’s response to concerns about his cloning plans?",
+  "response": [
+    "doc_6.txt",
+    "doc_7.txt",
+    "doc_8.txt",
+    "doc_18.txt",
+    "doc_9.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What times are the primetime editions of “CNN Tonight”?",
+  "response": [
+    "doc_20608.txt",
+    "doc_20607.txt",
+    "doc_20606.txt",
+    "doc_3903.txt",
+    "doc_15014.txt"
+  ]
+}

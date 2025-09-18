@@ -1,0 +1,10 @@
+{
+  "query": "What was the event that caused Cary to receive a standing ovation?",
+  "response": [
+    "doc_18819.txt",
+    "doc_18812.txt",
+    "doc_14458.txt",
+    "doc_12931.txt",
+    "doc_18814.txt"
+  ]
+}

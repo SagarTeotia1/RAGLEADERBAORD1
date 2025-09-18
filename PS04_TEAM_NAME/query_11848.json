@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what significant event occurred in San Francisco in 1906?",
+  "response": [
+    "doc_6888.txt",
+    "doc_6891.txt",
+    "doc_6902.txt",
+    "doc_16682.txt",
+    "doc_19678.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, when did David Gregory begin his work?",
+  "response": [
+    "doc_4266.txt",
+    "doc_16356.txt",
+    "doc_16355.txt",
+    "doc_16353.txt",
+    "doc_16358.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What event is scheduled to be held at Lexington’s Keeneland Racetrack?",
+  "response": [
+    "doc_13729.txt",
+    "doc_9090.txt",
+    "doc_9087.txt",
+    "doc_9099.txt",
+    "doc_9086.txt"
+  ]
+}

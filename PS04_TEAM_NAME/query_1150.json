@@ -1,0 +1,10 @@
+{
+  "query": "What quantities of plutonium were unaccounted for at Sellafield in 1999 and 2001?",
+  "response": [
+    "doc_23349.txt",
+    "doc_23346.txt",
+    "doc_2612.txt",
+    "doc_9426.txt",
+    "doc_5739.txt"
+  ]
+}

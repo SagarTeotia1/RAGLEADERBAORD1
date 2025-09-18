@@ -1,0 +1,10 @@
+{
+  "query": "What recognition did Vanya Milanova receive in her native Bulgaria?",
+  "response": [
+    "doc_19811.txt",
+    "doc_18770.txt",
+    "doc_3586.txt",
+    "doc_18766.txt",
+    "doc_19808.txt"
+  ]
+}

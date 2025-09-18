@@ -1,0 +1,10 @@
+{
+  "query": "In December 1914, what decision was made regarding Flanders?",
+  "response": [
+    "doc_23519.txt",
+    "doc_14622.txt",
+    "doc_16643.txt",
+    "doc_23522.txt",
+    "doc_23516.txt"
+  ]
+}

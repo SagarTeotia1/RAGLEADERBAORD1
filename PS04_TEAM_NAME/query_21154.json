@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what specific regulation is the EU obligated to apply and enforce regarding waste shipments?",
+  "response": [
+    "doc_5722.txt",
+    "doc_12703.txt",
+    "doc_18027.txt",
+    "doc_12225.txt",
+    "doc_18009.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the Commission, what type of movement is the acquisition of real estate by a non-resident?",
+  "response": [
+    "doc_3341.txt",
+    "doc_15776.txt",
+    "doc_15349.txt",
+    "doc_16072.txt",
+    "doc_7430.txt"
+  ]
+}

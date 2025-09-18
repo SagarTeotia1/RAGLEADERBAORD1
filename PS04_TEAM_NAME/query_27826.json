@@ -1,0 +1,10 @@
+{
+  "query": "Which actor was transformed into Broderick Crawford’s character in the film *All the Kings Men*?",
+  "response": [
+    "doc_16187.txt",
+    "doc_16186.txt",
+    "doc_16171.txt",
+    "doc_16182.txt",
+    "doc_16172.txt"
+  ]
+}

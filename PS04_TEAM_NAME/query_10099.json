@@ -1,0 +1,10 @@
+{
+  "query": "What historical event led to a shift in dance styles in Britain, as described in one of the linked articles?",
+  "response": [
+    "doc_5862.txt",
+    "doc_12705.txt",
+    "doc_5851.txt",
+    "doc_5858.txt",
+    "doc_5857.txt"
+  ]
+}

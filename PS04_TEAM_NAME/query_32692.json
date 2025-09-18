@@ -1,0 +1,10 @@
+{
+  "query": "According to the EC Treaty, who is primarily responsible for education within Member States?",
+  "response": [
+    "doc_19052.txt",
+    "doc_19150.txt",
+    "doc_10364.txt",
+    "doc_19051.txt",
+    "doc_19151.txt"
+  ]
+}

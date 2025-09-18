@@ -1,0 +1,10 @@
+{
+  "query": "How many ATP titles did Gustavo Kuerten win in his career?",
+  "response": [
+    "doc_1830.txt",
+    "doc_1829.txt",
+    "doc_6289.txt",
+    "doc_1234.txt",
+    "doc_6288.txt"
+  ]
+}

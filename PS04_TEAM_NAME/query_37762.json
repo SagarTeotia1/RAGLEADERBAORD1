@@ -1,0 +1,10 @@
+{
+  "query": "How did Alice feel after starting a conversation?",
+  "response": [
+    "doc_22141.txt",
+    "doc_22140.txt",
+    "doc_19543.txt",
+    "doc_22135.txt",
+    "doc_20943.txt"
+  ]
+}

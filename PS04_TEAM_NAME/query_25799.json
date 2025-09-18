@@ -1,0 +1,10 @@
+{
+  "query": "In what year was *A Wizard of Earthsea* first published?",
+  "response": [
+    "doc_14989.txt",
+    "doc_14975.txt",
+    "doc_14976.txt",
+    "doc_14994.txt",
+    "doc_14978.txt"
+  ]
+}

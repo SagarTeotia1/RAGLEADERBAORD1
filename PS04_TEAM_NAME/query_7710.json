@@ -1,0 +1,10 @@
+{
+  "query": "Which actor was best known for portraying police sergeant Joseph Beck in “Juliet Bravo”?",
+  "response": [
+    "doc_4871.txt",
+    "doc_10357.txt",
+    "doc_10719.txt",
+    "doc_18863.txt",
+    "doc_18823.txt"
+  ]
+}

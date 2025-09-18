@@ -1,0 +1,10 @@
+{
+  "query": "When did Diane Baker move to Glendale, California?",
+  "response": [
+    "doc_9003.txt",
+    "doc_8999.txt",
+    "doc_17172.txt",
+    "doc_17184.txt",
+    "doc_9002.txt"
+  ]
+}

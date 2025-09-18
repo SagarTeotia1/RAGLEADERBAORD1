@@ -1,0 +1,10 @@
+{
+  "query": "What type of event is described as “Summerfest, The World’s Largest Music Festival”?",
+  "response": [
+    "doc_12020.txt",
+    "doc_12019.txt",
+    "doc_12021.txt",
+    "doc_12024.txt",
+    "doc_12009.txt"
+  ]
+}

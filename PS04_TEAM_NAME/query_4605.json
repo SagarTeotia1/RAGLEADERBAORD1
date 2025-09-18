@@ -1,0 +1,10 @@
+{
+  "query": "Who designed and constructed the Kali River Rapids attraction?",
+  "response": [
+    "doc_2668.txt",
+    "doc_2667.txt",
+    "doc_16833.txt",
+    "doc_20947.txt",
+    "doc_6901.txt"
+  ]
+}

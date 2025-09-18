@@ -1,0 +1,10 @@
+{
+  "query": "What specific action did the Iranian government announce plans to implement concerning internet access?",
+  "response": [
+    "doc_21078.txt",
+    "doc_21077.txt",
+    "doc_7525.txt",
+    "doc_22957.txt",
+    "doc_2064.txt"
+  ]
+}

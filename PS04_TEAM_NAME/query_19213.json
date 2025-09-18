@@ -1,0 +1,10 @@
+{
+  "query": "What band did Roger Daltrey and Pete Townshend initially gain recognition with?",
+  "response": [
+    "doc_11124.txt",
+    "doc_11127.txt",
+    "doc_11136.txt",
+    "doc_11126.txt",
+    "doc_11128.txt"
+  ]
+}

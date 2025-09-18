@@ -1,0 +1,10 @@
+{
+  "query": "What is one of the former White House hopeful’s main concerns?",
+  "response": [
+    "doc_5978.txt",
+    "doc_16613.txt",
+    "doc_17415.txt",
+    "doc_16626.txt",
+    "doc_17412.txt"
+  ]
+}

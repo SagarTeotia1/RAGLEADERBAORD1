@@ -1,0 +1,10 @@
+{
+  "query": "Which NBC comedy series featured George Segal and earned him Golden Globe nominations?",
+  "response": [
+    "doc_1486.txt",
+    "doc_1485.txt",
+    "doc_1492.txt",
+    "doc_1487.txt",
+    "doc_1489.txt"
+  ]
+}

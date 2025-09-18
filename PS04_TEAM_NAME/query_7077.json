@@ -1,0 +1,10 @@
+{
+  "query": "Who offered the African slave to the tree?",
+  "response": [
+    "doc_4047.txt",
+    "doc_15668.txt",
+    "doc_15676.txt",
+    "doc_18450.txt",
+    "doc_15681.txt"
+  ]
+}

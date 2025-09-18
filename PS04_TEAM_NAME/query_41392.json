@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the individual attend the Don Martin School of Broadcasting?",
+  "response": [
+    "doc_8982.txt",
+    "doc_8985.txt",
+    "doc_10536.txt",
+    "doc_8986.txt",
+    "doc_16904.txt"
+  ]
+}

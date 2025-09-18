@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the name of the airline that merged with Republic Airlines in 1986?",
+  "response": [
+    "doc_2990.txt",
+    "doc_2984.txt",
+    "doc_2991.txt",
+    "doc_2987.txt",
+    "doc_2985.txt"
+  ]
+}

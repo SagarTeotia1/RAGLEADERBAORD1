@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Hvorostovsky receive a trophy?",
+  "response": [
+    "doc_2005.txt",
+    "doc_15510.txt",
+    "doc_1995.txt",
+    "doc_15543.txt",
+    "doc_2006.txt"
+  ]
+}

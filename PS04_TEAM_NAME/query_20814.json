@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how much money was raised for African famine relief as a result of Live Aid?",
+  "response": [
+    "doc_12010.txt",
+    "doc_12023.txt",
+    "doc_12024.txt",
+    "doc_12026.txt",
+    "doc_12013.txt"
+  ]
+}

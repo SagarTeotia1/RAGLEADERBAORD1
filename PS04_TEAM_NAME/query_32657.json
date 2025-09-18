@@ -1,0 +1,10 @@
+{
+  "query": "What was Lorenzo Smith III’s academic achievement before competing in the Winter Olympics?",
+  "response": [
+    "doc_19036.txt",
+    "doc_15519.txt",
+    "doc_15521.txt",
+    "doc_15513.txt",
+    "doc_15508.txt"
+  ]
+}

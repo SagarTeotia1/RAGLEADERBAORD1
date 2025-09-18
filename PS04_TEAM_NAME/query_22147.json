@@ -1,0 +1,10 @@
+{
+  "query": "What was the year that “The Ox-Bow Incident” was published?",
+  "response": [
+    "doc_12794.txt",
+    "doc_12797.txt",
+    "doc_12798.txt",
+    "doc_12790.txt",
+    "doc_12795.txt"
+  ]
+}

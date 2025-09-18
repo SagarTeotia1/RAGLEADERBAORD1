@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the political party dedicated to a specific goal on Nidor?",
+  "response": [
+    "doc_6245.txt",
+    "doc_2764.txt",
+    "doc_6249.txt",
+    "doc_6244.txt",
+    "doc_2765.txt"
+  ]
+}

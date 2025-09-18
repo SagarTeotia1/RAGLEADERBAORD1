@@ -1,0 +1,10 @@
+{
+  "query": "How did Bill Gates initially promote his first computer, according to the passage?",
+  "response": [
+    "doc_8705.txt",
+    "doc_10606.txt",
+    "doc_8703.txt",
+    "doc_18843.txt",
+    "doc_20920.txt"
+  ]
+}

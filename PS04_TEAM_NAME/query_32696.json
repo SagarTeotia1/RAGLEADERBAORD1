@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what does Ariel say about flying?",
+  "response": [
+    "doc_19054.txt",
+    "doc_18200.txt",
+    "doc_14881.txt",
+    "doc_14884.txt",
+    "doc_18197.txt"
+  ]
+}

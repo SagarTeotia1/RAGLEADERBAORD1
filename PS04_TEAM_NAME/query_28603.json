@@ -1,0 +1,10 @@
+{
+  "query": "Who portrayed Hector in “Troy”?",
+  "response": [
+    "doc_20160.txt",
+    "doc_24189.txt",
+    "doc_22110.txt",
+    "doc_16188.txt",
+    "doc_18952.txt"
+  ]
+}

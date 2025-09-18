@@ -1,0 +1,10 @@
+{
+  "query": "What Maine specialty requires removing claw and tail meat from lobsters and using hot dog buns?",
+  "response": [
+    "doc_14350.txt",
+    "doc_14348.txt",
+    "doc_14349.txt",
+    "doc_14354.txt",
+    "doc_14353.txt"
+  ]
+}

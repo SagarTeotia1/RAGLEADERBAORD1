@@ -1,0 +1,10 @@
+{
+  "query": "What specific marine species are negatively impacted by the veined rapa whelk population in the Black Sea?",
+  "response": [
+    "doc_22161.txt",
+    "doc_22163.txt",
+    "doc_22159.txt",
+    "doc_22162.txt",
+    "doc_22160.txt"
+  ]
+}

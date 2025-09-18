@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the United Nations Convention on the Rights of the Child adopted?",
+  "response": [
+    "doc_14055.txt",
+    "doc_11331.txt",
+    "doc_11792.txt",
+    "doc_5583.txt",
+    "doc_11816.txt"
+  ]
+}

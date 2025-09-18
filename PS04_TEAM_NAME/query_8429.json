@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is a common feature of newer restaurants in Milwaukee?",
+  "response": [
+    "doc_2215.txt",
+    "doc_2216.txt",
+    "doc_2208.txt",
+    "doc_4176.txt",
+    "doc_4184.txt"
+  ]
+}

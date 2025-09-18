@@ -1,0 +1,10 @@
+{
+  "query": "What holiday is specifically mentioned as having a “Badniak” ceremony?",
+  "response": [
+    "doc_104.txt",
+    "doc_19762.txt",
+    "doc_19761.txt",
+    "doc_19772.txt",
+    "doc_19769.txt"
+  ]
+}

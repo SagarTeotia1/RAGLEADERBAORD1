@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of the Xerox seminar mentioned in the passage?",
+  "response": [
+    "doc_10608.txt",
+    "doc_10606.txt",
+    "doc_22092.txt",
+    "doc_11157.txt",
+    "doc_22100.txt"
+  ]
+}

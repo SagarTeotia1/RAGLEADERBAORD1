@@ -1,0 +1,10 @@
+{
+  "query": "What legal change was Arnold Schwarzenegger seeking to allow him to run for president?",
+  "response": [
+    "doc_18586.txt",
+    "doc_18588.txt",
+    "doc_18587.txt",
+    "doc_18585.txt",
+    "doc_18584.txt"
+  ]
+}

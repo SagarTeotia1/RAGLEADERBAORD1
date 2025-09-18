@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of Council Directive 98/83/EC regarding water quality?",
+  "response": [
+    "doc_5962.txt",
+    "doc_8727.txt",
+    "doc_12619.txt",
+    "doc_2087.txt",
+    "doc_23314.txt"
+  ]
+}

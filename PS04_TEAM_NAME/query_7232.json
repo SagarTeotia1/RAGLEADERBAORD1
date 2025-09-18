@@ -1,0 +1,10 @@
+{
+  "query": "According to the documents, what was a notable feature of Peavey Plaza in Minneapolis?",
+  "response": [
+    "doc_4177.txt",
+    "doc_23298.txt",
+    "doc_17681.txt",
+    "doc_2423.txt",
+    "doc_17685.txt"
+  ]
+}

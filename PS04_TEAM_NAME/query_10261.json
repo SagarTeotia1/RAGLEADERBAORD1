@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the newspaper from Rome, NY, published on November 4, 2013, that mentioned Taylor’s store?",
+  "response": [
+    "doc_22587.txt",
+    "doc_3626.txt",
+    "doc_21994.txt",
+    "doc_21995.txt",
+    "doc_3627.txt"
+  ]
+}

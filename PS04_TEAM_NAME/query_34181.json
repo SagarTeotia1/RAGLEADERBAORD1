@@ -1,0 +1,10 @@
+{
+  "query": "How many copies of John Grisham’s books are currently in print worldwide?",
+  "response": [
+    "doc_19880.txt",
+    "doc_19888.txt",
+    "doc_19885.txt",
+    "doc_19884.txt",
+    "doc_19879.txt"
+  ]
+}

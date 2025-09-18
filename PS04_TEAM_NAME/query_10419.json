@@ -1,0 +1,10 @@
+{
+  "query": "What type of animals reside in Siegfried & Roy’s “Secret Garden”?",
+  "response": [
+    "doc_6028.txt",
+    "doc_6030.txt",
+    "doc_6032.txt",
+    "doc_6039.txt",
+    "doc_6031.txt"
+  ]
+}

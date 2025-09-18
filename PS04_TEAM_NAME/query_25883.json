@@ -1,0 +1,10 @@
+{
+  "query": "In what year was a version of the Arabic text published in Rome?",
+  "response": [
+    "doc_7133.txt",
+    "doc_7135.txt",
+    "doc_7132.txt",
+    "doc_12139.txt",
+    "doc_7130.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Catholic Church begin keeping a secret file related to Galileo’s work?",
+  "response": [
+    "doc_16517.txt",
+    "doc_16519.txt",
+    "doc_16513.txt",
+    "doc_16508.txt",
+    "doc_16522.txt"
+  ]
+}

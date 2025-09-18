@@ -1,0 +1,10 @@
+{
+  "query": "What type of flowers do Iva species produce?",
+  "response": [
+    "doc_21546.txt",
+    "doc_21545.txt",
+    "doc_21544.txt",
+    "doc_21542.txt",
+    "doc_21547.txt"
+  ]
+}

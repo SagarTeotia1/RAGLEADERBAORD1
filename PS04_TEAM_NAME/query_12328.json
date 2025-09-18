@@ -1,0 +1,10 @@
+{
+  "query": "What is the relationship at the center of the television show *Gilmore Girls*?",
+  "response": [
+    "doc_7189.txt",
+    "doc_7190.txt",
+    "doc_7188.txt",
+    "doc_7186.txt",
+    "doc_7179.txt"
+  ]
+}

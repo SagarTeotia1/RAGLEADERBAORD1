@@ -1,0 +1,10 @@
+{
+  "query": "What actions were proposed regarding goods manufactured in Mauritius?",
+  "response": [
+    "doc_17211.txt",
+    "doc_17210.txt",
+    "doc_20817.txt",
+    "doc_21426.txt",
+    "doc_20818.txt"
+  ]
+}

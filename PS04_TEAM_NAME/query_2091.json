@@ -1,0 +1,10 @@
+{
+  "query": "What tribe was Kish, the man mentioned in the passage, a member of?",
+  "response": [
+    "doc_1248.txt",
+    "doc_1241.txt",
+    "doc_1239.txt",
+    "doc_1250.txt",
+    "doc_1249.txt"
+  ]
+}

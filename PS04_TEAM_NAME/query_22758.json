@@ -1,0 +1,10 @@
+{
+  "query": "Which actors were featured prominently in the 1940 film *Santa Fe Trail*?",
+  "response": [
+    "doc_18936.txt",
+    "doc_14394.txt",
+    "doc_18935.txt",
+    "doc_14390.txt",
+    "doc_14398.txt"
+  ]
+}

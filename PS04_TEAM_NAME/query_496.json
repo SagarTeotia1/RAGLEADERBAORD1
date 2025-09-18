@@ -1,0 +1,10 @@
+{
+  "query": "What did Hamlet tell his friends to do if he started acting strangely?",
+  "response": [
+    "doc_7118.txt",
+    "doc_7117.txt",
+    "doc_9211.txt",
+    "doc_7111.txt",
+    "doc_7113.txt"
+  ]
+}

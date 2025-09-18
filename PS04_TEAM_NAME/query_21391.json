@@ -1,0 +1,10 @@
+{
+  "query": "Which musicians are part of Guns 'N Roses?",
+  "response": [
+    "doc_680.txt",
+    "doc_683.txt",
+    "doc_679.txt",
+    "doc_678.txt",
+    "doc_681.txt"
+  ]
+}

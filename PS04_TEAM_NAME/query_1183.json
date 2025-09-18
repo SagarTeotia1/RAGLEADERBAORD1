@@ -1,0 +1,10 @@
+{
+  "query": "What type of product did the Bishops resume producing after reopening the facility?",
+  "response": [
+    "doc_660.txt",
+    "doc_666.txt",
+    "doc_665.txt",
+    "doc_659.txt",
+    "doc_661.txt"
+  ]
+}

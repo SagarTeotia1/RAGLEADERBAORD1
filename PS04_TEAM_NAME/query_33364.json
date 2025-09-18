@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was a significant event related to parades in Macy’s history?",
+  "response": [
+    "doc_3514.txt",
+    "doc_3501.txt",
+    "doc_3510.txt",
+    "doc_3498.txt",
+    "doc_3515.txt"
+  ]
+}

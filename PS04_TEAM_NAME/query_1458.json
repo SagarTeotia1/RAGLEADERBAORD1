@@ -1,0 +1,10 @@
+{
+  "query": "What financial losses did the EU incur in the financial year 2008 as a result of supervisory and control systems for the policy area ‘Enterprise’ being only partially effective?",
+  "response": [
+    "doc_829.txt",
+    "doc_14322.txt",
+    "doc_11710.txt",
+    "doc_23212.txt",
+    "doc_12810.txt"
+  ]
+}

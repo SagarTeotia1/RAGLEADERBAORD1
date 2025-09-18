@@ -1,0 +1,10 @@
+{
+  "query": "What is the size of Acadia National Park?",
+  "response": [
+    "doc_15477.txt",
+    "doc_18133.txt",
+    "doc_23071.txt",
+    "doc_9337.txt",
+    "doc_18131.txt"
+  ]
+}

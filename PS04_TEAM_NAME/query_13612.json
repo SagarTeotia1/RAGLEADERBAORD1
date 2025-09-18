@@ -1,0 +1,10 @@
+{
+  "query": "Where were Abraham Lincoln and his wife attending when he was assassinated?",
+  "response": [
+    "doc_7931.txt",
+    "doc_7934.txt",
+    "doc_7923.txt",
+    "doc_7926.txt",
+    "doc_7924.txt"
+  ]
+}

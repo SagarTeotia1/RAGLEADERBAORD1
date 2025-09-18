@@ -1,0 +1,10 @@
+{
+  "query": "In what conference did the 2011 Nebraska Cornhuskers play, and what was their finishing position in that conference?",
+  "response": [
+    "doc_15564.txt",
+    "doc_11116.txt",
+    "doc_24240.txt",
+    "doc_24251.txt",
+    "doc_14819.txt"
+  ]
+}

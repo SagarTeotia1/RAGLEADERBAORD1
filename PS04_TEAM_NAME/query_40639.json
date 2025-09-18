@@ -1,0 +1,10 @@
+{
+  "query": "How did the dog in *Old Yeller* ultimately succumb to a dangerous illness?",
+  "response": [
+    "doc_23765.txt",
+    "doc_23766.txt",
+    "doc_23773.txt",
+    "doc_23775.txt",
+    "doc_23767.txt"
+  ]
+}

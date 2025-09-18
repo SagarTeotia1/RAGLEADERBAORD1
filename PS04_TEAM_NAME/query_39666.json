@@ -1,0 +1,10 @@
+{
+  "query": "What is the Parliament’s request regarding redress procedures for EU citizens?",
+  "response": [
+    "doc_16887.txt",
+    "doc_16882.txt",
+    "doc_16884.txt",
+    "doc_13287.txt",
+    "doc_23224.txt"
+  ]
+}

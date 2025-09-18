@@ -1,0 +1,10 @@
+{
+  "query": "How many lessons are included in the “Jumping for Health” curriculum?",
+  "response": [
+    "doc_7590.txt",
+    "doc_7597.txt",
+    "doc_7601.txt",
+    "doc_7591.txt",
+    "doc_7596.txt"
+  ]
+}

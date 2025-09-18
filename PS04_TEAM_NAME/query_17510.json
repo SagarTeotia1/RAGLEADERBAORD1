@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the republic that Louis ruled?",
+  "response": [
+    "doc_10151.txt",
+    "doc_10148.txt",
+    "doc_10146.txt",
+    "doc_10150.txt",
+    "doc_10143.txt"
+  ]
+}

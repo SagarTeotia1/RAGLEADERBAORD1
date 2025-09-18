@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked documents, what is a key goal for Broward County’s residents?",
+  "response": [
+    "doc_10710.txt",
+    "doc_16122.txt",
+    "doc_10702.txt",
+    "doc_10700.txt",
+    "doc_10701.txt"
+  ]
+}

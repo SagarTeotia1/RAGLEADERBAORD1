@@ -1,0 +1,10 @@
+{
+  "query": "What activity did Emily Dickinson engage in while writing her poems?",
+  "response": [
+    "doc_5506.txt",
+    "doc_5511.txt",
+    "doc_5508.txt",
+    "doc_5513.txt",
+    "doc_5510.txt"
+  ]
+}

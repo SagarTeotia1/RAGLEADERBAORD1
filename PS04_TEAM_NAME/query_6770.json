@@ -1,0 +1,10 @@
+{
+  "query": "How many studio albums has HIM released?",
+  "response": [
+    "doc_3883.txt",
+    "doc_3884.txt",
+    "doc_22030.txt",
+    "doc_22553.txt",
+    "doc_22556.txt"
+  ]
+}

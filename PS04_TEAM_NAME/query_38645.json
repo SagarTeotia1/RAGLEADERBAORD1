@@ -1,0 +1,10 @@
+{
+  "query": "What monument is described as Greece’s most famous temple, located within the Acropolis?",
+  "response": [
+    "doc_22657.txt",
+    "doc_22656.txt",
+    "doc_22653.txt",
+    "doc_22654.txt",
+    "doc_22660.txt"
+  ]
+}

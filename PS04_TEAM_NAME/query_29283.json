@@ -1,0 +1,10 @@
+{
+  "query": "Which TV show featured Kevin’s troubled, hippie older sister?",
+  "response": [
+    "doc_1625.txt",
+    "doc_17052.txt",
+    "doc_1624.txt",
+    "doc_17055.txt",
+    "doc_1622.txt"
+  ]
+}

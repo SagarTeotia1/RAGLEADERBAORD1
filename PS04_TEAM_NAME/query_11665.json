@@ -1,0 +1,10 @@
+{
+  "query": "What was Poe reported to have been drinking the night before his death?",
+  "response": [
+    "doc_6793.txt",
+    "doc_4152.txt",
+    "doc_8177.txt",
+    "doc_14007.txt",
+    "doc_14022.txt"
+  ]
+}

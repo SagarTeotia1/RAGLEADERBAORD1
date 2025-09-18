@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what specific areas of nanotechnologies have seen significant progress in Europe?",
+  "response": [
+    "doc_14290.txt",
+    "doc_14295.txt",
+    "doc_14284.txt",
+    "doc_14291.txt",
+    "doc_14285.txt"
+  ]
+}

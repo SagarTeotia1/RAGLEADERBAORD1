@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what inspired Jeremy to pursue engineering?",
+  "response": [
+    "doc_11535.txt",
+    "doc_1953.txt",
+    "doc_1959.txt",
+    "doc_1960.txt",
+    "doc_1703.txt"
+  ]
+}

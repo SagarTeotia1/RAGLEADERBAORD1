@@ -1,0 +1,10 @@
+{
+  "query": "Which NHL teams are listed as having Luc Robitaille on their Mount Rushmore team?",
+  "response": [
+    "doc_15539.txt",
+    "doc_15536.txt",
+    "doc_15537.txt",
+    "doc_15538.txt",
+    "doc_15543.txt"
+  ]
+}

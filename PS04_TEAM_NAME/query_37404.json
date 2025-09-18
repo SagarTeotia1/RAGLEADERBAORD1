@@ -1,0 +1,10 @@
+{
+  "query": "What did President Benjamin Harrison present to Sousa on July 29, 1892?",
+  "response": [
+    "doc_21906.txt",
+    "doc_21907.txt",
+    "doc_21912.txt",
+    "doc_21908.txt",
+    "doc_21914.txt"
+  ]
+}

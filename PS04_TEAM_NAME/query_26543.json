@@ -1,0 +1,10 @@
+{
+  "query": "According to D Magazine, who were the two members who spoke the longest?",
+  "response": [
+    "doc_11129.txt",
+    "doc_15434.txt",
+    "doc_22646.txt",
+    "doc_11136.txt",
+    "doc_11128.txt"
+  ]
+}

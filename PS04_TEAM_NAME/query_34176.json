@@ -1,0 +1,10 @@
+{
+  "query": "Which director adapted John Grisham’s “The Rainmaker” into a film?",
+  "response": [
+    "doc_19881.txt",
+    "doc_19878.txt",
+    "doc_19884.txt",
+    "doc_19877.txt",
+    "doc_19882.txt"
+  ]
+}

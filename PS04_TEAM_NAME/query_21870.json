@@ -1,0 +1,10 @@
+{
+  "query": "Where were the events related to a failed attack on a Turkish fleet located?",
+  "response": [
+    "doc_14202.txt",
+    "doc_14200.txt",
+    "doc_14203.txt",
+    "doc_14198.txt",
+    "doc_23519.txt"
+  ]
+}

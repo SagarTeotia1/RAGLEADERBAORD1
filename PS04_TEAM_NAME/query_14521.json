@@ -1,0 +1,10 @@
+{
+  "query": "Who is Marty McFly’s girlfriend in *Back to the Future Part II*?",
+  "response": [
+    "doc_8388.txt",
+    "doc_8391.txt",
+    "doc_8395.txt",
+    "doc_8393.txt",
+    "doc_8394.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Jim Crow’s position in the House?",
+  "response": [
+    "doc_1926.txt",
+    "doc_1925.txt",
+    "doc_3812.txt",
+    "doc_3814.txt",
+    "doc_1922.txt"
+  ]
+}

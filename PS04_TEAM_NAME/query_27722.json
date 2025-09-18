@@ -1,0 +1,10 @@
+{
+  "query": "Which author used the pseudonym Clark Fitch when writing juvenile fiction?",
+  "response": [
+    "doc_16148.txt",
+    "doc_16129.txt",
+    "doc_16131.txt",
+    "doc_16130.txt",
+    "doc_16147.txt"
+  ]
+}

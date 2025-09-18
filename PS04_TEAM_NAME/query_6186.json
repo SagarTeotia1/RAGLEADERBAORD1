@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the Socialist Group’s amendment regarding the Commission’s proposal?",
+  "response": [
+    "doc_20830.txt",
+    "doc_20822.txt",
+    "doc_20848.txt",
+    "doc_20805.txt",
+    "doc_20849.txt"
+  ]
+}

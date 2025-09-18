@@ -1,0 +1,10 @@
+{
+  "query": "Who was the House Majority Leader mentioned in the provided text?",
+  "response": [
+    "doc_1926.txt",
+    "doc_1937.txt",
+    "doc_1925.txt",
+    "doc_1930.txt",
+    "doc_5965.txt"
+  ]
+}

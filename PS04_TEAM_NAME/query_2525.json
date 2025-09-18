@@ -1,0 +1,10 @@
+{
+  "query": "What television show featured Frank Gorshin as the Riddler?",
+  "response": [
+    "doc_21619.txt",
+    "doc_15400.txt",
+    "doc_8455.txt",
+    "doc_8452.txt",
+    "doc_10352.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was Bill Cosby’s role in the television show *I Spy*?",
+  "response": [
+    "doc_18843.txt",
+    "doc_18846.txt",
+    "doc_18836.txt",
+    "doc_18854.txt",
+    "doc_18835.txt"
+  ]
+}

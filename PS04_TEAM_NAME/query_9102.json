@@ -1,0 +1,10 @@
+{
+  "query": "Which actor played the title role in the “Percy Jackson” films?",
+  "response": [
+    "doc_24189.txt",
+    "doc_24188.txt",
+    "doc_5239.txt",
+    "doc_24187.txt",
+    "doc_5238.txt"
+  ]
+}

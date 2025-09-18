@@ -1,0 +1,10 @@
+{
+  "query": "What period accumulated 10,000 Japanese diplomatic messages?",
+  "response": [
+    "doc_6220.txt",
+    "doc_11661.txt",
+    "doc_11656.txt",
+    "doc_11657.txt",
+    "doc_12522.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who is Antiope, and what is her connection to Mars?",
+  "response": [
+    "doc_10876.txt",
+    "doc_10869.txt",
+    "doc_10875.txt",
+    "doc_10872.txt",
+    "doc_10881.txt"
+  ]
+}

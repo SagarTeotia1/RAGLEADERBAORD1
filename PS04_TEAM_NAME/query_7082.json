@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of the painting \"Tattooed Man\" by Billy Morrow Jackson?",
+  "response": [
+    "doc_4053.txt",
+    "doc_9061.txt",
+    "doc_9067.txt",
+    "doc_9068.txt",
+    "doc_9060.txt"
+  ]
+}

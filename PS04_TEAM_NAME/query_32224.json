@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what specific event was planned by the Black September terrorist group?",
+  "response": [
+    "doc_18776.txt",
+    "doc_18773.txt",
+    "doc_18781.txt",
+    "doc_18775.txt",
+    "doc_18780.txt"
+  ]
+}

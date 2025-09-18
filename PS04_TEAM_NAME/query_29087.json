@@ -1,0 +1,10 @@
+{
+  "query": "What was the first line spoken by Rocky’s corner man?",
+  "response": [
+    "doc_16953.txt",
+    "doc_16959.txt",
+    "doc_16950.txt",
+    "doc_16969.txt",
+    "doc_16960.txt"
+  ]
+}

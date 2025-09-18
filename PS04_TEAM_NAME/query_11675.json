@@ -1,0 +1,10 @@
+{
+  "query": "Which groups submitted motions regarding the OSCE?",
+  "response": [
+    "doc_6798.txt",
+    "doc_6800.txt",
+    "doc_14689.txt",
+    "doc_4132.txt",
+    "doc_13159.txt"
+  ]
+}

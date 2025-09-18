@@ -1,0 +1,10 @@
+{
+  "query": "How many players in history have signed by the Braves in consecutive games?",
+  "response": [
+    "doc_23059.txt",
+    "doc_23062.txt",
+    "doc_23047.txt",
+    "doc_23046.txt",
+    "doc_23050.txt"
+  ]
+}

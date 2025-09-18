@@ -1,0 +1,10 @@
+{
+  "query": "According to the report, by approximately what percentage can armed conflict shrink an African nation’s economy?",
+  "response": [
+    "doc_23112.txt",
+    "doc_23111.txt",
+    "doc_3283.txt",
+    "doc_3273.txt",
+    "doc_1824.txt"
+  ]
+}

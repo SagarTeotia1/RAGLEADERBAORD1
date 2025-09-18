@@ -1,0 +1,10 @@
+{
+  "query": "What song did Clint walker immediately enjoy hearing?",
+  "response": [
+    "doc_17799.txt",
+    "doc_17798.txt",
+    "doc_12251.txt",
+    "doc_11421.txt",
+    "doc_11427.txt"
+  ]
+}

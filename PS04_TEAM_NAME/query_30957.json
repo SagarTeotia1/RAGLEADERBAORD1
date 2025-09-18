@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s stated purpose in proposing these amendments regarding information reporting?",
+  "response": [
+    "doc_20824.txt",
+    "doc_20801.txt",
+    "doc_20802.txt",
+    "doc_20849.txt",
+    "doc_5838.txt"
+  ]
+}

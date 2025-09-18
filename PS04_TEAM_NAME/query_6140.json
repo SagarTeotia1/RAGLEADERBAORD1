@@ -1,0 +1,10 @@
+{
+  "query": "What was Ronald Reagan’s date of death?",
+  "response": [
+    "doc_3567.txt",
+    "doc_3571.txt",
+    "doc_3564.txt",
+    "doc_3568.txt",
+    "doc_3569.txt"
+  ]
+}

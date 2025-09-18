@@ -1,0 +1,10 @@
+{
+  "query": "What type of publication is *Naturen*, and where is it based?",
+  "response": [
+    "doc_19203.txt",
+    "doc_7342.txt",
+    "doc_19204.txt",
+    "doc_6779.txt",
+    "doc_19191.txt"
+  ]
+}

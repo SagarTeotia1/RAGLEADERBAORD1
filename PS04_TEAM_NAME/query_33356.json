@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what line is Alan Dessen’s favorite from Shakespeare?",
+  "response": [
+    "doc_19421.txt",
+    "doc_19431.txt",
+    "doc_19420.txt",
+    "doc_19432.txt",
+    "doc_19427.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Christopher Reeve’s role in “The Bostonians”?",
+  "response": [
+    "doc_22116.txt",
+    "doc_22111.txt",
+    "doc_22122.txt",
+    "doc_22120.txt",
+    "doc_22106.txt"
+  ]
+}

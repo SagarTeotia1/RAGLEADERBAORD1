@@ -1,0 +1,10 @@
+{
+  "query": "What measures were taken to bring the militia into immediate service in Pennsylvania in 1781?",
+  "response": [
+    "doc_10422.txt",
+    "doc_2715.txt",
+    "doc_4303.txt",
+    "doc_4312.txt",
+    "doc_19844.txt"
+  ]
+}

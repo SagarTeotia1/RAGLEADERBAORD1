@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what implications does Book III of Trithemius’s Steganographia have?",
+  "response": [
+    "doc_18810.txt",
+    "doc_18791.txt",
+    "doc_18795.txt",
+    "doc_18796.txt",
+    "doc_18794.txt"
+  ]
+}

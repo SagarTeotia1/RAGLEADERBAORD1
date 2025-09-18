@@ -1,0 +1,10 @@
+{
+  "query": "What action is the European Parliament calling for the Commission and the Council to undertake, based on the ‘blue pass’ example?",
+  "response": [
+    "doc_5635.txt",
+    "doc_19662.txt",
+    "doc_5634.txt",
+    "doc_5290.txt",
+    "doc_23648.txt"
+  ]
+}

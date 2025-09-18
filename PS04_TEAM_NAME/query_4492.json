@@ -1,0 +1,10 @@
+{
+  "query": "When did Marc-André Fleury win his first Stanley Cup championship?",
+  "response": [
+    "doc_2006.txt",
+    "doc_2615.txt",
+    "doc_1992.txt",
+    "doc_21625.txt",
+    "doc_2001.txt"
+  ]
+}

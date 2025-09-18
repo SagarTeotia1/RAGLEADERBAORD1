@@ -1,0 +1,10 @@
+{
+  "query": "Does the Council condone this unequal treatment of the four members of Mercosur?",
+  "response": [
+    "doc_20529.txt",
+    "doc_12781.txt",
+    "doc_8324.txt",
+    "doc_18908.txt",
+    "doc_4080.txt"
+  ]
+}

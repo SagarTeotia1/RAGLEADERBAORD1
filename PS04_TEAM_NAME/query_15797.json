@@ -1,0 +1,10 @@
+{
+  "query": "What is the stance of the passage regarding the use of accrued interest from EDF treasury accounts?",
+  "response": [
+    "doc_9145.txt",
+    "doc_9146.txt",
+    "doc_3251.txt",
+    "doc_9141.txt",
+    "doc_9137.txt"
+  ]
+}

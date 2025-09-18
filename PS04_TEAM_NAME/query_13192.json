@@ -1,0 +1,10 @@
+{
+  "query": "In what year did David Tod open the Brier Hill Coal Mine?",
+  "response": [
+    "doc_15204.txt",
+    "doc_15207.txt",
+    "doc_7406.txt",
+    "doc_7398.txt",
+    "doc_14656.txt"
+  ]
+}

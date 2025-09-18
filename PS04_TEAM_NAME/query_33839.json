@@ -1,0 +1,10 @@
+{
+  "query": "Which Directorate Generals are responsible for implementing the Commission’s General Budget, specifically concerning claims for recovery of community resources?",
+  "response": [
+    "doc_19696.txt",
+    "doc_16598.txt",
+    "doc_11710.txt",
+    "doc_3806.txt",
+    "doc_23029.txt"
+  ]
+}

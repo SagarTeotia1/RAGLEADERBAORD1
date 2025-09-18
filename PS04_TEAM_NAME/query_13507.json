@@ -1,0 +1,10 @@
+{
+  "query": "What type of work did Daphne du Maurier write about her family’s history?",
+  "response": [
+    "doc_7882.txt",
+    "doc_7883.txt",
+    "doc_7885.txt",
+    "doc_7884.txt",
+    "doc_7886.txt"
+  ]
+}

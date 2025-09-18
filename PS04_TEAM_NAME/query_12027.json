@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the links, what is Dr. Dave’s promise?",
+  "response": [
+    "doc_10912.txt",
+    "doc_7038.txt",
+    "doc_22479.txt",
+    "doc_22486.txt",
+    "doc_10.txt"
+  ]
+}

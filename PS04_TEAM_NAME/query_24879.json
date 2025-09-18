@@ -1,0 +1,10 @@
+{
+  "query": "According to George Wilkes, how long did it take for the phrase “Smart Alec” to germinate?",
+  "response": [
+    "doc_1445.txt",
+    "doc_1459.txt",
+    "doc_1457.txt",
+    "doc_11683.txt",
+    "doc_1458.txt"
+  ]
+}

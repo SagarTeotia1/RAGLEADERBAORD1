@@ -1,0 +1,10 @@
+{
+  "query": "Which radio personality transitioned USC football from KNX to KLSX in 1996?",
+  "response": [
+    "doc_24248.txt",
+    "doc_24246.txt",
+    "doc_15808.txt",
+    "doc_24249.txt",
+    "doc_20081.txt"
+  ]
+}

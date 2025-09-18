@@ -1,0 +1,10 @@
+{
+  "query": "Which film adaptation of “The Three Musketeers” featured Gene Kelly and Lana Turner?",
+  "response": [
+    "doc_24187.txt",
+    "doc_24188.txt",
+    "doc_8521.txt",
+    "doc_744.txt",
+    "doc_9709.txt"
+  ]
+}

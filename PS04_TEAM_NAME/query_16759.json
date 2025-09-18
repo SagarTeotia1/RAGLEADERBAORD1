@@ -1,0 +1,10 @@
+{
+  "query": "What film did Kelly play the role of in the Hollywood remake?",
+  "response": [
+    "doc_9707.txt",
+    "doc_9706.txt",
+    "doc_9708.txt",
+    "doc_9710.txt",
+    "doc_7743.txt"
+  ]
+}

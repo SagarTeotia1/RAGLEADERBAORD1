@@ -1,0 +1,10 @@
+{
+  "query": "What happened that prevented *Mad Max 4* from filming in 2003?",
+  "response": [
+    "doc_16093.txt",
+    "doc_16094.txt",
+    "doc_16101.txt",
+    "doc_16102.txt",
+    "doc_16096.txt"
+  ]
+}

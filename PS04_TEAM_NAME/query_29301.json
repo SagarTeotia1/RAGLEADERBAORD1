@@ -1,0 +1,10 @@
+{
+  "query": "What type of sale is hosted by “Multiples of Kansas City”?",
+  "response": [
+    "doc_17060.txt",
+    "doc_17062.txt",
+    "doc_17061.txt",
+    "doc_17057.txt",
+    "doc_17063.txt"
+  ]
+}

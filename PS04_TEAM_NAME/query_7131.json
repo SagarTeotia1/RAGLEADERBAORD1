@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the links, what is a common belief about Jesus’s birth?",
+  "response": [
+    "doc_9653.txt",
+    "doc_9656.txt",
+    "doc_9664.txt",
+    "doc_9658.txt",
+    "doc_6054.txt"
+  ]
+}

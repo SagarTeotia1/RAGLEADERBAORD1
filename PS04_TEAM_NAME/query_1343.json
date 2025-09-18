@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the novel *The Virginian* published?",
+  "response": [
+    "doc_752.txt",
+    "doc_760.txt",
+    "doc_750.txt",
+    "doc_753.txt",
+    "doc_762.txt"
+  ]
+}

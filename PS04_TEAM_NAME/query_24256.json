@@ -1,0 +1,10 @@
+{
+  "query": "What name was Ralph Ellison initially given?",
+  "response": [
+    "doc_14074.txt",
+    "doc_14073.txt",
+    "doc_14077.txt",
+    "doc_14075.txt",
+    "doc_14076.txt"
+  ]
+}

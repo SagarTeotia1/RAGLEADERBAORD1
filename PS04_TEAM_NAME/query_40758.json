@@ -1,0 +1,10 @@
+{
+  "query": "In what region of Germany did the problem of unused power stations become apparent, as described in one of the linked articles?",
+  "response": [
+    "doc_11680.txt",
+    "doc_22337.txt",
+    "doc_14447.txt",
+    "doc_23444.txt",
+    "doc_22336.txt"
+  ]
+}

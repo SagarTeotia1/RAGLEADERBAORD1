@@ -1,0 +1,10 @@
+{
+  "query": "Which countries border Libya, according to the provided links?",
+  "response": [
+    "doc_3269.txt",
+    "doc_3276.txt",
+    "doc_3268.txt",
+    "doc_3277.txt",
+    "doc_22688.txt"
+  ]
+}

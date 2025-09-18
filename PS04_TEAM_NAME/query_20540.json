@@ -1,0 +1,10 @@
+{
+  "query": "What country is Russia considering restoring military bases in?",
+  "response": [
+    "doc_11851.txt",
+    "doc_11854.txt",
+    "doc_23271.txt",
+    "doc_23270.txt",
+    "doc_23079.txt"
+  ]
+}

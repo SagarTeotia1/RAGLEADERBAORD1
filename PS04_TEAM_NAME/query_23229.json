@@ -1,0 +1,10 @@
+{
+  "query": "Who is Curly McLain in the story?",
+  "response": [
+    "doc_13454.txt",
+    "doc_14573.txt",
+    "doc_13450.txt",
+    "doc_14569.txt",
+    "doc_13453.txt"
+  ]
+}

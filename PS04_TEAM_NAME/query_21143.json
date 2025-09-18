@@ -1,0 +1,10 @@
+{
+  "query": "What is the writer’s relationship to Heidi?",
+  "response": [
+    "doc_11865.txt",
+    "doc_10276.txt",
+    "doc_23258.txt",
+    "doc_10280.txt",
+    "doc_16665.txt"
+  ]
+}

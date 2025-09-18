@@ -1,0 +1,10 @@
+{
+  "query": "What album is considered one of the best rock albums of all time by Slash?",
+  "response": [
+    "doc_681.txt",
+    "doc_683.txt",
+    "doc_678.txt",
+    "doc_679.txt",
+    "doc_685.txt"
+  ]
+}

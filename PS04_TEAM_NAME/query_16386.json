@@ -1,0 +1,10 @@
+{
+  "query": "When did “Holy Cornholio” air on MTV?",
+  "response": [
+    "doc_5443.txt",
+    "doc_5205.txt",
+    "doc_5206.txt",
+    "doc_5216.txt",
+    "doc_5212.txt"
+  ]
+}

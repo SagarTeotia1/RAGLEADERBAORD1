@@ -1,0 +1,10 @@
+{
+  "query": "In what film did Fred Thompson portray the Director of the CIA?",
+  "response": [
+    "doc_19249.txt",
+    "doc_19247.txt",
+    "doc_19256.txt",
+    "doc_19250.txt",
+    "doc_19254.txt"
+  ]
+}

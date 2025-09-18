@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred in Sacramento in March 1997?",
+  "response": [
+    "doc_8775.txt",
+    "doc_22283.txt",
+    "doc_8774.txt",
+    "doc_11153.txt",
+    "doc_5261.txt"
+  ]
+}

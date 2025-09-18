@@ -1,0 +1,10 @@
+{
+  "query": "According to nuclear experts, how did the reported missing plutonium amounts from Sellafield rate?",
+  "response": [
+    "doc_5733.txt",
+    "doc_5739.txt",
+    "doc_9426.txt",
+    "doc_5734.txt",
+    "doc_5729.txt"
+  ]
+}

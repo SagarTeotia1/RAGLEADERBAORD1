@@ -1,0 +1,10 @@
+{
+  "query": "What policy did the United Kingdom adopt regarding the metric system prior to joining the European Union?",
+  "response": [
+    "doc_21969.txt",
+    "doc_9668.txt",
+    "doc_10081.txt",
+    "doc_6905.txt",
+    "doc_5649.txt"
+  ]
+}

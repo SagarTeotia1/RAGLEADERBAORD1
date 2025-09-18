@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what did Robert Heinlein say about his wife’s death?",
+  "response": [
+    "doc_13881.txt",
+    "doc_13886.txt",
+    "doc_19551.txt",
+    "doc_13880.txt",
+    "doc_14983.txt"
+  ]
+}

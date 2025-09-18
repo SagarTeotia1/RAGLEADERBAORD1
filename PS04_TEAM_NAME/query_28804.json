@@ -1,0 +1,10 @@
+{
+  "query": "According to the article, what is a key difference between British and American sporting traditions?",
+  "response": [
+    "doc_16796.txt",
+    "doc_16797.txt",
+    "doc_6829.txt",
+    "doc_16798.txt",
+    "doc_19449.txt"
+  ]
+}

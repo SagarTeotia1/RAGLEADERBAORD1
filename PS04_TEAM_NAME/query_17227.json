@@ -1,0 +1,10 @@
+{
+  "query": "How far away is Madurai from the village?",
+  "response": [
+    "doc_1206.txt",
+    "doc_14635.txt",
+    "doc_19090.txt",
+    "doc_1207.txt",
+    "doc_15215.txt"
+  ]
+}

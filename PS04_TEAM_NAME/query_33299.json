@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred in 1752 involving the burning of a village and the deaths of Indians?",
+  "response": [
+    "doc_981.txt",
+    "doc_10409.txt",
+    "doc_4305.txt",
+    "doc_4015.txt",
+    "doc_4307.txt"
+  ]
+}

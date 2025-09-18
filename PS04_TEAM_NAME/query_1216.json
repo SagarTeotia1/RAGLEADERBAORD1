@@ -1,0 +1,10 @@
+{
+  "query": "Where was Guns N' Roses' debut album, \"Appetite for Destruction,\" recorded?",
+  "response": [
+    "doc_684.txt",
+    "doc_685.txt",
+    "doc_683.txt",
+    "doc_679.txt",
+    "doc_681.txt"
+  ]
+}

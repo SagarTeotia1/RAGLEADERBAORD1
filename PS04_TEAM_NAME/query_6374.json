@@ -1,0 +1,10 @@
+{
+  "query": "Name some of the European artists and craftsmen featured in the collection.",
+  "response": [
+    "doc_3693.txt",
+    "doc_4562.txt",
+    "doc_20387.txt",
+    "doc_3686.txt",
+    "doc_4561.txt"
+  ]
+}

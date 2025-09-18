@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate age at which Jesus began his public ministry?",
+  "response": [
+    "doc_11648.txt",
+    "doc_11652.txt",
+    "doc_11654.txt",
+    "doc_23693.txt",
+    "doc_1193.txt"
+  ]
+}

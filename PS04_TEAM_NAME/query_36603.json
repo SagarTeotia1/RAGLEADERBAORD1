@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a DVD set related to Superman’s story, as mentioned in the passage?",
+  "response": [
+    "doc_21363.txt",
+    "doc_21373.txt",
+    "doc_21374.txt",
+    "doc_21364.txt",
+    "doc_21362.txt"
+  ]
+}

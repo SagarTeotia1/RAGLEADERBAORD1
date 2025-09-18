@@ -1,0 +1,10 @@
+{
+  "query": "Which college did William and Mary’s charter specify it was granted by the grace of God from?",
+  "response": [
+    "doc_17290.txt",
+    "doc_17287.txt",
+    "doc_17283.txt",
+    "doc_17284.txt",
+    "doc_17294.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "With whom did Harper Lee travel to Kansas to assist with research?",
+  "response": [
+    "doc_3026.txt",
+    "doc_3032.txt",
+    "doc_3024.txt",
+    "doc_3027.txt",
+    "doc_3023.txt"
+  ]
+}

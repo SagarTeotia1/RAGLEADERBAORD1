@@ -1,0 +1,10 @@
+{
+  "query": "What era of entertainment did Robert Preston recreate films from?",
+  "response": [
+    "doc_7025.txt",
+    "doc_7027.txt",
+    "doc_7026.txt",
+    "doc_7022.txt",
+    "doc_7021.txt"
+  ]
+}

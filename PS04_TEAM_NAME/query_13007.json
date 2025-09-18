@@ -1,0 +1,10 @@
+{
+  "query": "What was Michael Jackson’s self-styled title?",
+  "response": [
+    "doc_7609.txt",
+    "doc_7610.txt",
+    "doc_7613.txt",
+    "doc_7603.txt",
+    "doc_7604.txt"
+  ]
+}

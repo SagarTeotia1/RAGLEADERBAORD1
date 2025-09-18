@@ -1,0 +1,10 @@
+{
+  "query": "During what time period did Napoleon III hold the presidency of the Second Republic?",
+  "response": [
+    "doc_10148.txt",
+    "doc_10146.txt",
+    "doc_10141.txt",
+    "doc_10142.txt",
+    "doc_10150.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What university is specifically mentioned as being located in Cambridge, MA?",
+  "response": [
+    "doc_4808.txt",
+    "doc_9024.txt",
+    "doc_9023.txt",
+    "doc_4805.txt",
+    "doc_6615.txt"
+  ]
+}

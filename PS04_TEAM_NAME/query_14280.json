@@ -1,0 +1,10 @@
+{
+  "query": "What is the capital of the North Star State?",
+  "response": [
+    "doc_8285.txt",
+    "doc_8279.txt",
+    "doc_8278.txt",
+    "doc_8287.txt",
+    "doc_8283.txt"
+  ]
+}

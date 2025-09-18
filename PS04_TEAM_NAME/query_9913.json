@@ -1,0 +1,10 @@
+{
+  "query": "What is Gurney Plaza and where is it located?",
+  "response": [
+    "doc_22434.txt",
+    "doc_22433.txt",
+    "doc_22429.txt",
+    "doc_2619.txt",
+    "doc_2630.txt"
+  ]
+}

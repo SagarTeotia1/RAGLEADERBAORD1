@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the British population believed religion does more in 2006?",
+  "response": [
+    "doc_12134.txt",
+    "doc_12142.txt",
+    "doc_16460.txt",
+    "doc_14104.txt",
+    "doc_16449.txt"
+  ]
+}

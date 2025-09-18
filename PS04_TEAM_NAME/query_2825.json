@@ -1,0 +1,10 @@
+{
+  "query": "According to the VMware blog, what is considered an important part of the workplace community?",
+  "response": [
+    "doc_1711.txt",
+    "doc_4180.txt",
+    "doc_9434.txt",
+    "doc_22092.txt",
+    "doc_21473.txt"
+  ]
+}

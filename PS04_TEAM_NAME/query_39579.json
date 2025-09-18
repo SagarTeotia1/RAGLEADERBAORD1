@@ -1,0 +1,10 @@
+{
+  "query": "What is the original French meaning of the word “La Manche”?",
+  "response": [
+    "doc_23170.txt",
+    "doc_23172.txt",
+    "doc_23173.txt",
+    "doc_23167.txt",
+    "doc_23175.txt"
+  ]
+}

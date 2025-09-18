@@ -1,0 +1,10 @@
+{
+  "query": "How many albums has Harrison sold worldwide as of October 2009?",
+  "response": [
+    "doc_12044.txt",
+    "doc_5568.txt",
+    "doc_20903.txt",
+    "doc_5567.txt",
+    "doc_20902.txt"
+  ]
+}

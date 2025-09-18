@@ -1,0 +1,10 @@
+{
+  "query": "What animal is described as an officially recognized endangered species in Arizona?",
+  "response": [
+    "doc_12300.txt",
+    "doc_12294.txt",
+    "doc_9332.txt",
+    "doc_12299.txt",
+    "doc_12298.txt"
+  ]
+}

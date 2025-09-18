@@ -1,0 +1,10 @@
+{
+  "query": "What question does Blake pose in “The Tyger,” echoing a question from “The Lamb”?",
+  "response": [
+    "doc_20534.txt",
+    "doc_20531.txt",
+    "doc_20532.txt",
+    "doc_20535.txt",
+    "doc_20536.txt"
+  ]
+}

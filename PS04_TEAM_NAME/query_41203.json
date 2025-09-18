@@ -1,0 +1,10 @@
+{
+  "query": "What was a surplus military vehicle recently acquired by the St. Cloud police department, as reported in one of the articles?",
+  "response": [
+    "doc_17159.txt",
+    "doc_17157.txt",
+    "doc_24127.txt",
+    "doc_17160.txt",
+    "doc_17152.txt"
+  ]
+}

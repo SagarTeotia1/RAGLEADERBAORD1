@@ -1,0 +1,10 @@
+{
+  "query": "In what city did Jack Dempsey begin his boxing career?",
+  "response": [
+    "doc_7233.txt",
+    "doc_7232.txt",
+    "doc_7235.txt",
+    "doc_7236.txt",
+    "doc_7221.txt"
+  ]
+}

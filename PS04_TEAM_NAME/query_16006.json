@@ -1,0 +1,10 @@
+{
+  "query": "What country is described as “Finnish” and “Suomalainen”?",
+  "response": [
+    "doc_9262.txt",
+    "doc_9268.txt",
+    "doc_9260.txt",
+    "doc_9259.txt",
+    "doc_3882.txt"
+  ]
+}

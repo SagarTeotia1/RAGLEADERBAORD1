@@ -1,0 +1,10 @@
+{
+  "query": "What specific action is the Committee on the Environment, Public Health and Food Safety calling for the Committee on Fisheries to take?",
+  "response": [
+    "doc_12111.txt",
+    "doc_6727.txt",
+    "doc_14541.txt",
+    "doc_12100.txt",
+    "doc_20093.txt"
+  ]
+}

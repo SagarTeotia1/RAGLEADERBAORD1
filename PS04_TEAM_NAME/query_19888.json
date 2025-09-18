@@ -1,0 +1,10 @@
+{
+  "query": "When did Pierre Elliott Trudeau announce his intention to resign as Liberal Party leader?",
+  "response": [
+    "doc_11468.txt",
+    "doc_11471.txt",
+    "doc_11469.txt",
+    "doc_11467.txt",
+    "doc_11472.txt"
+  ]
+}

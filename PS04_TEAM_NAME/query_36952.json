@@ -1,0 +1,10 @@
+{
+  "query": "What were the dimensions (length and width) of the Batskiboat manufactured for *Batman Returns*?",
+  "response": [
+    "doc_21620.txt",
+    "doc_21619.txt",
+    "doc_21618.txt",
+    "doc_21617.txt",
+    "doc_21622.txt"
+  ]
+}

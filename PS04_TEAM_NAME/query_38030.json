@@ -1,0 +1,10 @@
+{
+  "query": "What stance has the European Union taken regarding discrimination based on sexual orientation?",
+  "response": [
+    "doc_6670.txt",
+    "doc_21150.txt",
+    "doc_5097.txt",
+    "doc_8400.txt",
+    "doc_2473.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What movie was Scott Joplin’s music adapted for, and for what award did the composer receive recognition?",
+  "response": [
+    "doc_12359.txt",
+    "doc_12358.txt",
+    "doc_12360.txt",
+    "doc_12363.txt",
+    "doc_12364.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the 2013 Brandchannel article, what is Drew Barrymore expanding into?",
+  "response": [
+    "doc_23196.txt",
+    "doc_14601.txt",
+    "doc_23198.txt",
+    "doc_8404.txt",
+    "doc_14600.txt"
+  ]
+}

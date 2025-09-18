@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of the report titled \"Participation of non-state actors in EC development policy\"?",
+  "response": [
+    "doc_9178.txt",
+    "doc_18529.txt",
+    "doc_9177.txt",
+    "doc_9144.txt",
+    "doc_18523.txt"
+  ]
+}

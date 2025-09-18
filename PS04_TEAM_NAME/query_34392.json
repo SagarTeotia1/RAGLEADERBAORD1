@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what ship does Jim Hawkins sail on in search of treasure?",
+  "response": [
+    "doc_20023.txt",
+    "doc_20006.txt",
+    "doc_20007.txt",
+    "doc_20016.txt",
+    "doc_20008.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What award did Rose Byrne receive for her role in “The Goddess of 1967”?",
+  "response": [
+    "doc_13824.txt",
+    "doc_13823.txt",
+    "doc_20925.txt",
+    "doc_20927.txt",
+    "doc_20928.txt"
+  ]
+}

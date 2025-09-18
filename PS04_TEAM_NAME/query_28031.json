@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Portland’s Mississippi Records reissue an album on vinyl?",
+  "response": [
+    "doc_20047.txt",
+    "doc_16526.txt",
+    "doc_19993.txt",
+    "doc_8025.txt",
+    "doc_19008.txt"
+  ]
+}

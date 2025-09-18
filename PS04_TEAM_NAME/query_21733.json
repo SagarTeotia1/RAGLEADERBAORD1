@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred in Casablanca, Morocco, involving President Roosevelt?",
+  "response": [
+    "doc_12519.txt",
+    "doc_12518.txt",
+    "doc_12536.txt",
+    "doc_12525.txt",
+    "doc_12526.txt"
+  ]
+}

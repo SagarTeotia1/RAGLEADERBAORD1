@@ -1,0 +1,10 @@
+{
+  "query": "How many people are estimated to have been on Tiananmen Square during the protests?",
+  "response": [
+    "doc_10975.txt",
+    "doc_10979.txt",
+    "doc_10972.txt",
+    "doc_10988.txt",
+    "doc_10976.txt"
+  ]
+}

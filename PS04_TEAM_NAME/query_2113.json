@@ -1,0 +1,10 @@
+{
+  "query": "What was Saul’s father’s name?",
+  "response": [
+    "doc_1241.txt",
+    "doc_1237.txt",
+    "doc_1243.txt",
+    "doc_1242.txt",
+    "doc_1253.txt"
+  ]
+}

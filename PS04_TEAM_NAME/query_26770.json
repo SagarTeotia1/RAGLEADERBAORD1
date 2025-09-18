@@ -1,0 +1,10 @@
+{
+  "query": "How many hobbits are mentioned as characters in *The Two Towers*?",
+  "response": [
+    "doc_15546.txt",
+    "doc_15555.txt",
+    "doc_15545.txt",
+    "doc_15551.txt",
+    "doc_15544.txt"
+  ]
+}

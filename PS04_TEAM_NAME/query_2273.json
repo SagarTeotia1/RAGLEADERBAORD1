@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the first book published by the Cool Hunter Book Publishing Series?",
+  "response": [
+    "doc_23916.txt",
+    "doc_1340.txt",
+    "doc_23909.txt",
+    "doc_8320.txt",
+    "doc_8319.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the film for which Jane Campion won the Palme d’Or in 1993?",
+  "response": [
+    "doc_3231.txt",
+    "doc_3226.txt",
+    "doc_3230.txt",
+    "doc_3228.txt",
+    "doc_3220.txt"
+  ]
+}

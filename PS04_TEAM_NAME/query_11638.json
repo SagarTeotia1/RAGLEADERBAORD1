@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Janet Jackson’s song “Miss You Much” featured in the data?",
+  "response": [
+    "doc_6771.txt",
+    "doc_6767.txt",
+    "doc_6770.txt",
+    "doc_6773.txt",
+    "doc_6768.txt"
+  ]
+}

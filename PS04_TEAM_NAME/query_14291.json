@@ -1,0 +1,10 @@
+{
+  "query": "What city is explicitly stated to be distinct from Saint Paul?",
+  "response": [
+    "doc_8287.txt",
+    "doc_8288.txt",
+    "doc_8279.txt",
+    "doc_8285.txt",
+    "doc_8286.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which publisher is considered one of the most prestigious in Germany and has published works by Günter Grass?",
+  "response": [
+    "doc_9840.txt",
+    "doc_22573.txt",
+    "doc_997.txt",
+    "doc_22577.txt",
+    "doc_22570.txt"
+  ]
+}

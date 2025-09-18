@@ -1,0 +1,10 @@
+{
+  "query": "What was Thomas Dewey’s position when the Paynesville Press event occurred?",
+  "response": [
+    "doc_5267.txt",
+    "doc_10531.txt",
+    "doc_23151.txt",
+    "doc_23155.txt",
+    "doc_23156.txt"
+  ]
+}

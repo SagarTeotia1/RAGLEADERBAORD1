@@ -1,0 +1,10 @@
+{
+  "query": "What was Elizabeth Montgomery’s connection to the *Bewitched* series?",
+  "response": [
+    "doc_7073.txt",
+    "doc_7072.txt",
+    "doc_7077.txt",
+    "doc_7074.txt",
+    "doc_7078.txt"
+  ]
+}

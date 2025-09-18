@@ -1,0 +1,10 @@
+{
+  "query": "According to the Politico article, what is a particular habit of Marco Rubio?",
+  "response": [
+    "doc_6791.txt",
+    "doc_15169.txt",
+    "doc_15168.txt",
+    "doc_15172.txt",
+    "doc_15174.txt"
+  ]
+}

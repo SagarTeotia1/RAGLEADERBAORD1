@@ -1,0 +1,10 @@
+{
+  "query": "What was Kathy Kinney’s role on the sitcom *The Drew Carey Show*?",
+  "response": [
+    "doc_12927.txt",
+    "doc_12931.txt",
+    "doc_12928.txt",
+    "doc_1624.txt",
+    "doc_22750.txt"
+  ]
+}

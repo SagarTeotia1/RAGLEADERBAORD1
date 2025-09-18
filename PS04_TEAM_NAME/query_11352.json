@@ -1,0 +1,10 @@
+{
+  "query": "What year was the film “Short Circuit” released?",
+  "response": [
+    "doc_6592.txt",
+    "doc_6591.txt",
+    "doc_8389.txt",
+    "doc_4594.txt",
+    "doc_6234.txt"
+  ]
+}

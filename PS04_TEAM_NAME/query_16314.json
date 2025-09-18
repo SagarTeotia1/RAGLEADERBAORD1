@@ -1,0 +1,10 @@
+{
+  "query": "When did Elvis, Scotty, and Bill make their first appearance?",
+  "response": [
+    "doc_13934.txt",
+    "doc_12269.txt",
+    "doc_17179.txt",
+    "doc_9460.txt",
+    "doc_13935.txt"
+  ]
+}

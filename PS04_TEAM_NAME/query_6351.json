@@ -1,0 +1,10 @@
+{
+  "query": "What issue was Mattel facing in 2004 regarding toys manufactured in China?",
+  "response": [
+    "doc_3676.txt",
+    "doc_3674.txt",
+    "doc_11547.txt",
+    "doc_3673.txt",
+    "doc_3677.txt"
+  ]
+}

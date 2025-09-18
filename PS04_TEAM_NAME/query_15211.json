@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of the business platform established by the Commission in 2009?",
+  "response": [
+    "doc_14323.txt",
+    "doc_21807.txt",
+    "doc_21818.txt",
+    "doc_21819.txt",
+    "doc_21806.txt"
+  ]
+}

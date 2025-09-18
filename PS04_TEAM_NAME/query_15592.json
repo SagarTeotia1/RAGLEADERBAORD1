@@ -1,0 +1,10 @@
+{
+  "query": "What support is available to fishing fleets affected by the Recovery Plan, as outlined in the referenced regulation?",
+  "response": [
+    "doc_22009.txt",
+    "doc_9026.txt",
+    "doc_12095.txt",
+    "doc_12072.txt",
+    "doc_12085.txt"
+  ]
+}

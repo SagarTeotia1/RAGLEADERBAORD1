@@ -1,0 +1,10 @@
+{
+  "query": "When did Timor hold its first democratic elections?",
+  "response": [
+    "doc_9574.txt",
+    "doc_15237.txt",
+    "doc_19735.txt",
+    "doc_19738.txt",
+    "doc_21276.txt"
+  ]
+}

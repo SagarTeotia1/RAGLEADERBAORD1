@@ -1,0 +1,10 @@
+{
+  "query": "Who was Nelson instructing Hardy to take care of?",
+  "response": [
+    "doc_17982.txt",
+    "doc_17987.txt",
+    "doc_17983.txt",
+    "doc_17986.txt",
+    "doc_17980.txt"
+  ]
+}

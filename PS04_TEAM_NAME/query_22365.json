@@ -1,0 +1,10 @@
+{
+  "query": "According to the Institute for Research on Poverty, what is the impact of racial stigma?",
+  "response": [
+    "doc_12887.txt",
+    "doc_12889.txt",
+    "doc_5227.txt",
+    "doc_5224.txt",
+    "doc_12888.txt"
+  ]
+}

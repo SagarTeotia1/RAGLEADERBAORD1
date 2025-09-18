@@ -1,0 +1,10 @@
+{
+  "query": "According to the Disaster Management Center, what was the prevailing wind condition before Tropical Cyclone Roanu made landfall?",
+  "response": [
+    "doc_15800.txt",
+    "doc_15799.txt",
+    "doc_15796.txt",
+    "doc_15792.txt",
+    "doc_15791.txt"
+  ]
+}

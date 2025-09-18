@@ -1,0 +1,10 @@
+{
+  "query": "Which political groups submitted the joint motion for a resolution regarding human rights in Iran?",
+  "response": [
+    "doc_3062.txt",
+    "doc_2066.txt",
+    "doc_21078.txt",
+    "doc_6405.txt",
+    "doc_6404.txt"
+  ]
+}

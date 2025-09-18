@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred on June 7, 2009, at Temple Emanu-El of Long Beach?",
+  "response": [
+    "doc_3399.txt",
+    "doc_20591.txt",
+    "doc_6531.txt",
+    "doc_2069.txt",
+    "doc_6534.txt"
+  ]
+}

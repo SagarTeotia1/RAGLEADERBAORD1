@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was King Henry VIII’s relationship with the papal court?",
+  "response": [
+    "doc_23553.txt",
+    "doc_23551.txt",
+    "doc_23548.txt",
+    "doc_23555.txt",
+    "doc_23549.txt"
+  ]
+}

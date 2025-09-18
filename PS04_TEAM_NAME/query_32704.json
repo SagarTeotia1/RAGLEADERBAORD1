@@ -1,0 +1,10 @@
+{
+  "query": "Which actor plays Gordon in “Gotham”?",
+  "response": [
+    "doc_19058.txt",
+    "doc_19057.txt",
+    "doc_10363.txt",
+    "doc_10362.txt",
+    "doc_10352.txt"
+  ]
+}

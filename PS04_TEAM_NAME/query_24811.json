@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of a book by Sir Walter Scott referenced in the passage?",
+  "response": [
+    "doc_7976.txt",
+    "doc_7980.txt",
+    "doc_386.txt",
+    "doc_7975.txt",
+    "doc_3820.txt"
+  ]
+}

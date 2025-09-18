@@ -1,0 +1,10 @@
+{
+  "query": "What type of train service operates in Spain by Renfe?",
+  "response": [
+    "doc_17656.txt",
+    "doc_20403.txt",
+    "doc_16566.txt",
+    "doc_17639.txt",
+    "doc_16860.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the document, what actions did chickens exhibit in battery cages, leading to a ban in the European Union?",
+  "response": [
+    "doc_9870.txt",
+    "doc_19506.txt",
+    "doc_21480.txt",
+    "doc_12867.txt",
+    "doc_19876.txt"
+  ]
+}

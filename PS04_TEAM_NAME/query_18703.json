@@ -1,0 +1,10 @@
+{
+  "query": "What gift did Hippolyta receive?",
+  "response": [
+    "doc_10867.txt",
+    "doc_10881.txt",
+    "doc_10866.txt",
+    "doc_10870.txt",
+    "doc_10868.txt"
+  ]
+}

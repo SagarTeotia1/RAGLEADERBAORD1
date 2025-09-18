@@ -1,0 +1,10 @@
+{
+  "query": "To whom, besides the European Parliament, is the President instructed to forward the Decision and resolution?",
+  "response": [
+    "doc_21823.txt",
+    "doc_19907.txt",
+    "doc_13363.txt",
+    "doc_22885.txt",
+    "doc_13244.txt"
+  ]
+}

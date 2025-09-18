@@ -1,0 +1,10 @@
+{
+  "query": "What type of team did a group of scrappy Yanks defeat in ice hockey, according to one of the linked articles?",
+  "response": [
+    "doc_11353.txt",
+    "doc_11342.txt",
+    "doc_11339.txt",
+    "doc_11351.txt",
+    "doc_11349.txt"
+  ]
+}

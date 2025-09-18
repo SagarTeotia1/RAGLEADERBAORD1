@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate width of the falls at St. Marys?",
+  "response": [
+    "doc_1641.txt",
+    "doc_1639.txt",
+    "doc_1650.txt",
+    "doc_1642.txt",
+    "doc_1637.txt"
+  ]
+}

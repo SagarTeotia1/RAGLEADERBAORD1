@@ -1,0 +1,10 @@
+{
+  "query": "What anniversary is the House of Givenchy celebrating?",
+  "response": [
+    "doc_21136.txt",
+    "doc_16862.txt",
+    "doc_21149.txt",
+    "doc_21854.txt",
+    "doc_21143.txt"
+  ]
+}

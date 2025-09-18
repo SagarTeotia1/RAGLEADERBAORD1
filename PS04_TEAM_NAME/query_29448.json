@@ -1,0 +1,10 @@
+{
+  "query": "In what animated film does the Millennium Falcon appear in Lego form, with specific actors reprising their roles?",
+  "response": [
+    "doc_4446.txt",
+    "doc_17130.txt",
+    "doc_17131.txt",
+    "doc_14445.txt",
+    "doc_4445.txt"
+  ]
+}

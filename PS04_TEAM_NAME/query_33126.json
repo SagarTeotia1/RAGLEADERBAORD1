@@ -1,0 +1,10 @@
+{
+  "query": "Besides acting, what other profession has Arden Cho pursued (as indicated in the provided links)?",
+  "response": [
+    "doc_19279.txt",
+    "doc_19278.txt",
+    "doc_19286.txt",
+    "doc_10768.txt",
+    "doc_19280.txt"
+  ]
+}

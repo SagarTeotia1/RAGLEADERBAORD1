@@ -1,0 +1,10 @@
+{
+  "query": "What were Edward and Vivian’s professions in *Pretty Woman*?",
+  "response": [
+    "doc_22845.txt",
+    "doc_22840.txt",
+    "doc_22842.txt",
+    "doc_22855.txt",
+    "doc_22839.txt"
+  ]
+}

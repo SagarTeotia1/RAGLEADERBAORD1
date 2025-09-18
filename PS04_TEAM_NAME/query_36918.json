@@ -1,0 +1,10 @@
+{
+  "query": "Which monkey groups are found in the New World and boast prehensile tails?",
+  "response": [
+    "doc_21583.txt",
+    "doc_21586.txt",
+    "doc_21581.txt",
+    "doc_21582.txt",
+    "doc_21584.txt"
+  ]
+}

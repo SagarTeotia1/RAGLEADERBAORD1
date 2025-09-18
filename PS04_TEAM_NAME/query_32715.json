@@ -1,0 +1,10 @@
+{
+  "query": "Reports indicate that hackers are intercepting bank account codes through the e-banking system. What is the Commission’s assessment of the current legislative framework for combating cybercrime in light of these reports?",
+  "response": [
+    "doc_19064.txt",
+    "doc_1505.txt",
+    "doc_23887.txt",
+    "doc_16294.txt",
+    "doc_21340.txt"
+  ]
+}

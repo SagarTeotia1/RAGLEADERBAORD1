@@ -1,0 +1,10 @@
+{
+  "query": "What is Hy’s built-in literal for creating floating-point numbers?",
+  "response": [
+    "doc_21676.txt",
+    "doc_21673.txt",
+    "doc_21675.txt",
+    "doc_21674.txt",
+    "doc_21665.txt"
+  ]
+}

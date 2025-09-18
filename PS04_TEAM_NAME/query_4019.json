@@ -1,0 +1,10 @@
+{
+  "query": "Which tour was supported by Taylor Swift’s third studio album, “Speak Now”?",
+  "response": [
+    "doc_2346.txt",
+    "doc_2348.txt",
+    "doc_2347.txt",
+    "doc_2345.txt",
+    "doc_15319.txt"
+  ]
+}

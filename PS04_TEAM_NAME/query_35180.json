@@ -1,0 +1,10 @@
+{
+  "query": "Which Committee adopted the report by Tanja Fajon on the Council regulation regarding visa requirements?",
+  "response": [
+    "doc_20517.txt",
+    "doc_8324.txt",
+    "doc_20518.txt",
+    "doc_23467.txt",
+    "doc_11794.txt"
+  ]
+}

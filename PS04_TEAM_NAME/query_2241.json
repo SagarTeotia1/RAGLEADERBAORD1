@@ -1,0 +1,10 @@
+{
+  "query": "What type of humor is described as being reminiscent of Buster Keaton?",
+  "response": [
+    "doc_14392.txt",
+    "doc_18935.txt",
+    "doc_14389.txt",
+    "doc_14394.txt",
+    "doc_14395.txt"
+  ]
+}

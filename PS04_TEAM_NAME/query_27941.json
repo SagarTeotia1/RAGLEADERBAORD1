@@ -1,0 +1,10 @@
+{
+  "query": "What has Pope Francis admired about President Obama’s leadership?",
+  "response": [
+    "doc_16239.txt",
+    "doc_16233.txt",
+    "doc_16240.txt",
+    "doc_16241.txt",
+    "doc_16245.txt"
+  ]
+}

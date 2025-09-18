@@ -1,0 +1,10 @@
+{
+  "query": "Where is Jack Entertainment headquartered?",
+  "response": [
+    "doc_4454.txt",
+    "doc_16833.txt",
+    "doc_3729.txt",
+    "doc_14640.txt",
+    "doc_4457.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How did Friedman utilize cryptography, as evidenced by the provided documents?",
+  "response": [
+    "doc_14013.txt",
+    "doc_14014.txt",
+    "doc_18793.txt",
+    "doc_18809.txt",
+    "doc_18792.txt"
+  ]
+}

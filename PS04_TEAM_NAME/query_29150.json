@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, who aided the Wars of Independence?",
+  "response": [
+    "doc_53.txt",
+    "doc_4312.txt",
+    "doc_19845.txt",
+    "doc_51.txt",
+    "doc_4303.txt"
+  ]
+}

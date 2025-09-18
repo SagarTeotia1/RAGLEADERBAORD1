@@ -1,0 +1,10 @@
+{
+  "query": "What date did a lecture on John Brown occur in Boston?",
+  "response": [
+    "doc_12371.txt",
+    "doc_6609.txt",
+    "doc_6611.txt",
+    "doc_6608.txt",
+    "doc_22818.txt"
+  ]
+}

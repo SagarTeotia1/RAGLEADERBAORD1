@@ -1,0 +1,10 @@
+{
+  "query": "Which article of the Stabilisation and Association Agreement does the Commission use to adopt detailed rules for ‘baby-beef’ products?",
+  "response": [
+    "doc_20773.txt",
+    "doc_20774.txt",
+    "doc_20778.txt",
+    "doc_20776.txt",
+    "doc_20812.txt"
+  ]
+}

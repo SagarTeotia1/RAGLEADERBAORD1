@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was the primary characteristic of seating arrangements at the Round Table?",
+  "response": [
+    "doc_1833.txt",
+    "doc_1834.txt",
+    "doc_1840.txt",
+    "doc_1841.txt",
+    "doc_1846.txt"
+  ]
+}

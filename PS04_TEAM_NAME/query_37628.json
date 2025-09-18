@@ -1,0 +1,10 @@
+{
+  "query": "During what period did the individual compete for a Scottish boxing title?",
+  "response": [
+    "doc_7232.txt",
+    "doc_7229.txt",
+    "doc_7226.txt",
+    "doc_7233.txt",
+    "doc_7224.txt"
+  ]
+}

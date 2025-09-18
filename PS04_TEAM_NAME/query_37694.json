@@ -1,0 +1,10 @@
+{
+  "query": "What specific region of Thailand was a setting for a teacher’s work described in the text?",
+  "response": [
+    "doc_1200.txt",
+    "doc_22095.txt",
+    "doc_1193.txt",
+    "doc_1196.txt",
+    "doc_1198.txt"
+  ]
+}

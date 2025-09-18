@@ -1,0 +1,10 @@
+{
+  "query": "Which Treaty articles are cited as justification for the European Parliament’s actions in this resolution?",
+  "response": [
+    "doc_13218.txt",
+    "doc_17341.txt",
+    "doc_16794.txt",
+    "doc_18908.txt",
+    "doc_12049.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what role did John Wayne play that was considered a “badly miscast” performance?",
+  "response": [
+    "doc_23287.txt",
+    "doc_16595.txt",
+    "doc_23288.txt",
+    "doc_23285.txt",
+    "doc_23280.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What awards did C.V. Morris Dickstein receive?",
+  "response": [
+    "doc_5773.txt",
+    "doc_5759.txt",
+    "doc_5760.txt",
+    "doc_5758.txt",
+    "doc_12821.txt"
+  ]
+}

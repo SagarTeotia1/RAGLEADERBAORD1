@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which NFL team was considered the “best defense to ever play football” in 2014?",
+  "response": [
+    "doc_22642.txt",
+    "doc_22638.txt",
+    "doc_22637.txt",
+    "doc_12999.txt",
+    "doc_22635.txt"
+  ]
+}

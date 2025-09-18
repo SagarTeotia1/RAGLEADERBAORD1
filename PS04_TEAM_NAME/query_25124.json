@@ -1,0 +1,10 @@
+{
+  "query": "What is the Arabic number equivalent of the Roman numeral \"IV\"?",
+  "response": [
+    "doc_14582.txt",
+    "doc_14583.txt",
+    "doc_14596.txt",
+    "doc_14590.txt",
+    "doc_14589.txt"
+  ]
+}

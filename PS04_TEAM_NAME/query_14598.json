@@ -1,0 +1,10 @@
+{
+  "query": "What type of location is Sibenik described as?",
+  "response": [
+    "doc_7356.txt",
+    "doc_8438.txt",
+    "doc_14208.txt",
+    "doc_14191.txt",
+    "doc_14209.txt"
+  ]
+}

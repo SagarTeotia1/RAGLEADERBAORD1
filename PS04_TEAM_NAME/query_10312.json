@@ -1,0 +1,10 @@
+{
+  "query": "Who was speaker of the House during Newt Gingrich’s time in office?",
+  "response": [
+    "doc_1926.txt",
+    "doc_1925.txt",
+    "doc_5971.txt",
+    "doc_5982.txt",
+    "doc_5972.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to Milton Friedman, where is inflation “made”?",
+  "response": [
+    "doc_4102.txt",
+    "doc_12812.txt",
+    "doc_18251.txt",
+    "doc_18250.txt",
+    "doc_12825.txt"
+  ]
+}

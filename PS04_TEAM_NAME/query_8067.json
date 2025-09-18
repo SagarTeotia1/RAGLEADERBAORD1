@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the Minnesota State Fair section?",
+  "response": [
+    "doc_8277.txt",
+    "doc_22539.txt",
+    "doc_8285.txt",
+    "doc_8288.txt",
+    "doc_8279.txt"
+  ]
+}

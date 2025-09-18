@@ -1,0 +1,10 @@
+{
+  "query": "According to research from the 1930s, what was a characteristic of the “typical Paterson product”?",
+  "response": [
+    "doc_919.txt",
+    "doc_926.txt",
+    "doc_923.txt",
+    "doc_929.txt",
+    "doc_6473.txt"
+  ]
+}

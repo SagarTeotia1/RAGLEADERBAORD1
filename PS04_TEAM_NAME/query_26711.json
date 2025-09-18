@@ -1,0 +1,10 @@
+{
+  "query": "What is Canada's history at the Winter Olympics, specifically regarding Olympic medals?",
+  "response": [
+    "doc_15514.txt",
+    "doc_15517.txt",
+    "doc_15508.txt",
+    "doc_15522.txt",
+    "doc_15505.txt"
+  ]
+}

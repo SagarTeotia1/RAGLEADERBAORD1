@@ -1,0 +1,10 @@
+{
+  "query": "What was the first Formula One race held at night, and where did it take place?",
+  "response": [
+    "doc_5660.txt",
+    "doc_18379.txt",
+    "doc_18378.txt",
+    "doc_12816.txt",
+    "doc_23477.txt"
+  ]
+}

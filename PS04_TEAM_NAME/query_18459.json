@@ -1,0 +1,10 @@
+{
+  "query": "What is Ohio’s current state motto, and what is the role of Ohio’s legislative bodies in its selection?",
+  "response": [
+    "doc_10703.txt",
+    "doc_10710.txt",
+    "doc_10700.txt",
+    "doc_10704.txt",
+    "doc_10699.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the sources, what recognition did Jane Darwell receive for her performance as Ma Joad?",
+  "response": [
+    "doc_20582.txt",
+    "doc_20581.txt",
+    "doc_20578.txt",
+    "doc_20576.txt",
+    "doc_20583.txt"
+  ]
+}

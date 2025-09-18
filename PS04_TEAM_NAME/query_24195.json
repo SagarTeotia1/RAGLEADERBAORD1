@@ -1,0 +1,10 @@
+{
+  "query": "On which river does the Missouri flow through the United States?",
+  "response": [
+    "doc_14048.txt",
+    "doc_21168.txt",
+    "doc_21167.txt",
+    "doc_14053.txt",
+    "doc_16256.txt"
+  ]
+}

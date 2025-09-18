@@ -1,0 +1,10 @@
+{
+  "query": "What role did a character play in a restaurant, as an example used by Sartre?",
+  "response": [
+    "doc_9447.txt",
+    "doc_17006.txt",
+    "doc_9222.txt",
+    "doc_7118.txt",
+    "doc_16999.txt"
+  ]
+}

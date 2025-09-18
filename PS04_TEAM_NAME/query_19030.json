@@ -1,0 +1,10 @@
+{
+  "query": "What qualities are associated with Venus in the artwork referenced?",
+  "response": [
+    "doc_11026.txt",
+    "doc_3873.txt",
+    "doc_9932.txt",
+    "doc_3875.txt",
+    "doc_9933.txt"
+  ]
+}

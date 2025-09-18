@@ -1,0 +1,10 @@
+{
+  "query": "Can you list at least five specific SIC rulings from the provided list?",
+  "response": [
+    "doc_5475.txt",
+    "doc_5479.txt",
+    "doc_22531.txt",
+    "doc_5477.txt",
+    "doc_5478.txt"
+  ]
+}

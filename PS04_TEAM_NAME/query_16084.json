@@ -1,0 +1,10 @@
+{
+  "query": "What is the Latin term for the “veil” mentioned in the passages?",
+  "response": [
+    "doc_9308.txt",
+    "doc_15888.txt",
+    "doc_9309.txt",
+    "doc_9310.txt",
+    "doc_9313.txt"
+  ]
+}

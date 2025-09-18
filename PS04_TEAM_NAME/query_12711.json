@@ -1,0 +1,10 @@
+{
+  "query": "When was the Great Conestoga Road opened?",
+  "response": [
+    "doc_7403.txt",
+    "doc_4305.txt",
+    "doc_7402.txt",
+    "doc_7407.txt",
+    "doc_4300.txt"
+  ]
+}

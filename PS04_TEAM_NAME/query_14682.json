@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the fictional diamond featured prominently in the movie *Titanic*?",
+  "response": [
+    "doc_8479.txt",
+    "doc_8477.txt",
+    "doc_8475.txt",
+    "doc_8474.txt",
+    "doc_8478.txt"
+  ]
+}

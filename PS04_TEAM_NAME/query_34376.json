@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what year did the Beach Boys release the EP titled “Wild Honey”?",
+  "response": [
+    "doc_19993.txt",
+    "doc_19990.txt",
+    "doc_19992.txt",
+    "doc_19989.txt",
+    "doc_19987.txt"
+  ]
+}

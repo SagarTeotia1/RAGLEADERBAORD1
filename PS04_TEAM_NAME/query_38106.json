@@ -1,0 +1,10 @@
+{
+  "query": "According to the World Health Organisation, what proportion of the population in developing countries suffers from diseases linked to poor water quality?",
+  "response": [
+    "doc_12955.txt",
+    "doc_22338.txt",
+    "doc_9176.txt",
+    "doc_5522.txt",
+    "doc_9175.txt"
+  ]
+}

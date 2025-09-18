@@ -1,0 +1,10 @@
+{
+  "query": "What year was a new bridge built connecting Niobrara with South Dakota?",
+  "response": [
+    "doc_14048.txt",
+    "doc_14039.txt",
+    "doc_14045.txt",
+    "doc_14047.txt",
+    "doc_14044.txt"
+  ]
+}

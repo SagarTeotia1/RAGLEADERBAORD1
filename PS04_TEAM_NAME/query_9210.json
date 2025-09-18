@@ -1,0 +1,10 @@
+{
+  "query": "What is the capital of the Sousse Governorate?",
+  "response": [
+    "doc_10131.txt",
+    "doc_10129.txt",
+    "doc_10128.txt",
+    "doc_10132.txt",
+    "doc_10134.txt"
+  ]
+}

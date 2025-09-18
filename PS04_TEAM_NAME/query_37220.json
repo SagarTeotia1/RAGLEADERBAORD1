@@ -1,0 +1,10 @@
+{
+  "query": "In multiple texts, the phrase “rained upon Sodom and Gomorrah” appears; what is the general consequence described in connection with this rainfall?",
+  "response": [
+    "doc_21768.txt",
+    "doc_21761.txt",
+    "doc_21765.txt",
+    "doc_21766.txt",
+    "doc_21756.txt"
+  ]
+}

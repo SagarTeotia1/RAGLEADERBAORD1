@@ -1,0 +1,10 @@
+{
+  "query": "What is traditionally used to establish and exploit an impression in Japanese cinema, according to one text?",
+  "response": [
+    "doc_798.txt",
+    "doc_797.txt",
+    "doc_795.txt",
+    "doc_796.txt",
+    "doc_787.txt"
+  ]
+}

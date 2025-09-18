@@ -1,0 +1,10 @@
+{
+  "query": "Which film, released in 1966, earned Warren Beatty an Academy Award nomination for Best Actor?",
+  "response": [
+    "doc_4872.txt",
+    "doc_4873.txt",
+    "doc_4875.txt",
+    "doc_16184.txt",
+    "doc_4871.txt"
+  ]
+}

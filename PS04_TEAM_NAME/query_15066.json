@@ -1,0 +1,10 @@
+{
+  "query": "How many books was *Paradise Lost* initially published with?",
+  "response": [
+    "doc_8728.txt",
+    "doc_8729.txt",
+    "doc_17767.txt",
+    "doc_17770.txt",
+    "doc_17758.txt"
+  ]
+}

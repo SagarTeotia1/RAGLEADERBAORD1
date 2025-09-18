@@ -1,0 +1,10 @@
+{
+  "query": "According to the OSCE report, how did units generally operate?",
+  "response": [
+    "doc_6798.txt",
+    "doc_14689.txt",
+    "doc_6800.txt",
+    "doc_15937.txt",
+    "doc_6799.txt"
+  ]
+}

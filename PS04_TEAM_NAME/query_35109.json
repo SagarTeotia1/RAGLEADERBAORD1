@@ -1,0 +1,10 @@
+{
+  "query": "According to Plato, what was Sappho’s title?",
+  "response": [
+    "doc_20478.txt",
+    "doc_20471.txt",
+    "doc_20483.txt",
+    "doc_20470.txt",
+    "doc_20472.txt"
+  ]
+}

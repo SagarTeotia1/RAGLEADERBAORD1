@@ -1,0 +1,10 @@
+{
+  "query": "What language is the official language of Portugal, and what group of people historically occupied the Iberian Peninsula?",
+  "response": [
+    "doc_10367.txt",
+    "doc_10371.txt",
+    "doc_10369.txt",
+    "doc_10368.txt",
+    "doc_10374.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate length of the U.S.-Mexico border, as mentioned in one of the linked documents?",
+  "response": [
+    "doc_4936.txt",
+    "doc_20374.txt",
+    "doc_4931.txt",
+    "doc_16486.txt",
+    "doc_16494.txt"
+  ]
+}

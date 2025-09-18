@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what did Dionysus successfully fight the river god Achelous for?",
+  "response": [
+    "doc_6055.txt",
+    "doc_10875.txt",
+    "doc_18199.txt",
+    "doc_21300.txt",
+    "doc_12559.txt"
+  ]
+}

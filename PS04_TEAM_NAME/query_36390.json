@@ -1,0 +1,10 @@
+{
+  "query": "What type of events are mentioned in the provided links as being showcased by Warner Bros.?",
+  "response": [
+    "doc_8404.txt",
+    "doc_8405.txt",
+    "doc_8407.txt",
+    "doc_8419.txt",
+    "doc_8417.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What band performed “Mr. Brightside” at Jeremy and Kate Richens’ wedding?",
+  "response": [
+    "doc_20050.txt",
+    "doc_20049.txt",
+    "doc_20047.txt",
+    "doc_20044.txt",
+    "doc_20041.txt"
+  ]
+}

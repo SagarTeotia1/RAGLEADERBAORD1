@@ -1,0 +1,10 @@
+{
+  "query": "What action is the resolution calling for the Venezuelan Government to take regarding the upcoming parliamentary elections on 26 September 2010?",
+  "response": [
+    "doc_35.txt",
+    "doc_3600.txt",
+    "doc_33.txt",
+    "doc_14690.txt",
+    "doc_34.txt"
+  ]
+}

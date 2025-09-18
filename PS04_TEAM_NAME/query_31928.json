@@ -1,0 +1,10 @@
+{
+  "query": "When was the European Parliament’s resolution on the ministerial meeting of the European Space Agency?",
+  "response": [
+    "doc_18604.txt",
+    "doc_18605.txt",
+    "doc_17355.txt",
+    "doc_23542.txt",
+    "doc_5948.txt"
+  ]
+}

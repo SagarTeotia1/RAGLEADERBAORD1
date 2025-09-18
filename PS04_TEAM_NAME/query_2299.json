@@ -1,0 +1,10 @@
+{
+  "query": "In what geographic region are dense deciduous forests found, specifically between eastern North America and where?",
+  "response": [
+    "doc_8841.txt",
+    "doc_8844.txt",
+    "doc_8838.txt",
+    "doc_536.txt",
+    "doc_543.txt"
+  ]
+}

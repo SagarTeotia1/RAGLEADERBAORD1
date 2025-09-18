@@ -1,0 +1,10 @@
+{
+  "query": "Who directed *The Kid from Brooklyn*, and what notable actors starred in it?",
+  "response": [
+    "doc_23514.txt",
+    "doc_7546.txt",
+    "doc_4924.txt",
+    "doc_18483.txt",
+    "doc_18478.txt"
+  ]
+}

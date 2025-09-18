@@ -1,0 +1,10 @@
+{
+  "query": "What was the value of the ‘British rebate’ for each year since 1982?",
+  "response": [
+    "doc_2664.txt",
+    "doc_2494.txt",
+    "doc_11483.txt",
+    "doc_1270.txt",
+    "doc_22200.txt"
+  ]
+}

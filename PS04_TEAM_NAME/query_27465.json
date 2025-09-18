@@ -1,0 +1,10 @@
+{
+  "query": "Which body of water is mentioned in connection with earthquakes and Bangladesh?",
+  "response": [
+    "doc_15953.txt",
+    "doc_15952.txt",
+    "doc_15954.txt",
+    "doc_15955.txt",
+    "doc_15956.txt"
+  ]
+}

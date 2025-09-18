@@ -1,0 +1,10 @@
+{
+  "query": "Who received the artifacts from the Spanish government?",
+  "response": [
+    "doc_10372.txt",
+    "doc_8782.txt",
+    "doc_10370.txt",
+    "doc_2249.txt",
+    "doc_20369.txt"
+  ]
+}

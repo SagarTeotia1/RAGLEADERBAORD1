@@ -1,0 +1,10 @@
+{
+  "query": "In what episode of *Nash Bridges* did Tommy Chong and Philip Michael Thomas appear?",
+  "response": [
+    "doc_5205.txt",
+    "doc_5201.txt",
+    "doc_5202.txt",
+    "doc_5209.txt",
+    "doc_5207.txt"
+  ]
+}

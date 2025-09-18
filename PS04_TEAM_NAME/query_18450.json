@@ -1,0 +1,10 @@
+{
+  "query": "What is the state motto of North Carolina?",
+  "response": [
+    "doc_10699.txt",
+    "doc_10702.txt",
+    "doc_10708.txt",
+    "doc_9085.txt",
+    "doc_10710.txt"
+  ]
+}

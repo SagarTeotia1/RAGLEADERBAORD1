@@ -1,0 +1,10 @@
+{
+  "query": "Which countries has the Commission contacted regarding the company in question?",
+  "response": [
+    "doc_11948.txt",
+    "doc_16441.txt",
+    "doc_23845.txt",
+    "doc_20842.txt",
+    "doc_2635.txt"
+  ]
+}

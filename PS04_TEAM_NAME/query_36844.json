@@ -1,0 +1,10 @@
+{
+  "query": "Which 19th-century composer’s Opus 14 is classified as a Krakowiak, and what other musical work is mentioned as being associated with this piece?",
+  "response": [
+    "doc_21520.txt",
+    "doc_21526.txt",
+    "doc_21522.txt",
+    "doc_21524.txt",
+    "doc_21527.txt"
+  ]
+}

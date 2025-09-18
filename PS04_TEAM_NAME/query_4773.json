@@ -1,0 +1,10 @@
+{
+  "query": "In 2014, which former president was backed by the Tea Party movement?",
+  "response": [
+    "doc_1936.txt",
+    "doc_2770.txt",
+    "doc_2769.txt",
+    "doc_5982.txt",
+    "doc_1924.txt"
+  ]
+}

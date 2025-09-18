@@ -1,0 +1,10 @@
+{
+  "query": "How was Michael Lewis’s bestseller, “The Big Short,” used?",
+  "response": [
+    "doc_7613.txt",
+    "doc_21494.txt",
+    "doc_23407.txt",
+    "doc_19512.txt",
+    "doc_764.txt"
+  ]
+}

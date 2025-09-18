@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate maximum length of a Western Diamondback rattlesnake?",
+  "response": [
+    "doc_839.txt",
+    "doc_18647.txt",
+    "doc_12298.txt",
+    "doc_840.txt",
+    "doc_835.txt"
+  ]
+}

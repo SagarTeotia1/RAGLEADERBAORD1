@@ -1,0 +1,10 @@
+{
+  "query": "What was the significance of the Battle of Edessa mentioned in one of the linked documents?",
+  "response": [
+    "doc_23521.txt",
+    "doc_15051.txt",
+    "doc_22401.txt",
+    "doc_505.txt",
+    "doc_15042.txt"
+  ]
+}

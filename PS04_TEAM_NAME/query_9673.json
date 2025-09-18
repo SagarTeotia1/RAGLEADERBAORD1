@@ -1,0 +1,10 @@
+{
+  "query": "Who was a co-creator of *NYPD Blue* and wrote a script for *Hill Street Blues*?",
+  "response": [
+    "doc_5605.txt",
+    "doc_5598.txt",
+    "doc_5596.txt",
+    "doc_5601.txt",
+    "doc_5606.txt"
+  ]
+}

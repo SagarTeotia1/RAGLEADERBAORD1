@@ -1,0 +1,10 @@
+{
+  "query": "What role did Robert Ballard and his crew play in the discovery of the Titanic?",
+  "response": [
+    "doc_21107.txt",
+    "doc_21095.txt",
+    "doc_21094.txt",
+    "doc_21112.txt",
+    "doc_21106.txt"
+  ]
+}

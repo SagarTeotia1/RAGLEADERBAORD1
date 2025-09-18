@@ -1,0 +1,10 @@
+{
+  "query": "What is the role of manufacturers regarding detergents not complying with the Regulation?",
+  "response": [
+    "doc_16401.txt",
+    "doc_16398.txt",
+    "doc_16400.txt",
+    "doc_16404.txt",
+    "doc_16406.txt"
+  ]
+}

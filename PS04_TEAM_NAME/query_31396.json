@@ -1,0 +1,10 @@
+{
+  "query": "Which streets are referenced in the “Call of Cthulhu” text regarding New York City?",
+  "response": [
+    "doc_18341.txt",
+    "doc_18344.txt",
+    "doc_18345.txt",
+    "doc_18342.txt",
+    "doc_18343.txt"
+  ]
+}

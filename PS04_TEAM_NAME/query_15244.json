@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many square miles does Patagonia encompass?",
+  "response": [
+    "doc_8839.txt",
+    "doc_8841.txt",
+    "doc_8851.txt",
+    "doc_8842.txt",
+    "doc_8849.txt"
+  ]
+}

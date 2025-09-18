@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what did Gary Fleder call the *Homefront* film?",
+  "response": [
+    "doc_13431.txt",
+    "doc_1570.txt",
+    "doc_21447.txt",
+    "doc_13433.txt",
+    "doc_23570.txt"
+  ]
+}

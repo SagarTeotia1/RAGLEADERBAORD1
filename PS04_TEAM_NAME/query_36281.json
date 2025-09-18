@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the Redbone Coonhound primarily used for?",
+  "response": [
+    "doc_21154.txt",
+    "doc_21152.txt",
+    "doc_17013.txt",
+    "doc_21153.txt",
+    "doc_17014.txt"
+  ]
+}

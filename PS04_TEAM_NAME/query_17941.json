@@ -1,0 +1,10 @@
+{
+  "query": "In what language were Isaac Bashevis Singer’s novels, such as “The Family Moskat,” typically written?",
+  "response": [
+    "doc_10387.txt",
+    "doc_10390.txt",
+    "doc_10401.txt",
+    "doc_10391.txt",
+    "doc_10394.txt"
+  ]
+}

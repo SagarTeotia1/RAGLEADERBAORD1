@@ -1,0 +1,10 @@
+{
+  "query": "In what decade was “Elmer Gantry” by Sinclair Lewis published?",
+  "response": [
+    "doc_8521.txt",
+    "doc_15829.txt",
+    "doc_8517.txt",
+    "doc_8519.txt",
+    "doc_8520.txt"
+  ]
+}

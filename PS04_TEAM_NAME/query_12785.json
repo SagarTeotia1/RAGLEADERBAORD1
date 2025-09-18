@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary restriction outlined in the Ministry’s guidelines regarding the implementation of crop rotation for cross-compliance?",
+  "response": [
+    "doc_7431.txt",
+    "doc_21032.txt",
+    "doc_12471.txt",
+    "doc_12477.txt",
+    "doc_12489.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What country was the 1946 film adaptation of “The Three Musketeers” primarily filmed in?",
+  "response": [
+    "doc_21247.txt",
+    "doc_24187.txt",
+    "doc_21245.txt",
+    "doc_21387.txt",
+    "doc_12519.txt"
+  ]
+}

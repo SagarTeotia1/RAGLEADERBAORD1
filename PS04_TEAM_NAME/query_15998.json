@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what cultural elements are frequently associated with Finland?",
+  "response": [
+    "doc_9260.txt",
+    "doc_9262.txt",
+    "doc_9263.txt",
+    "doc_9259.txt",
+    "doc_3882.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what television show featured a character named Mr. Mooney?",
+  "response": [
+    "doc_10349.txt",
+    "doc_10358.txt",
+    "doc_10354.txt",
+    "doc_10353.txt",
+    "doc_10362.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which articles of the Charter of Fundamental Rights of the European Union address equality before the law and non-discrimination?",
+  "response": [
+    "doc_7625.txt",
+    "doc_5368.txt",
+    "doc_3090.txt",
+    "doc_7319.txt",
+    "doc_3091.txt"
+  ]
+}

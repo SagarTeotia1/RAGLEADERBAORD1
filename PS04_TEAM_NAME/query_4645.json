@@ -1,0 +1,10 @@
+{
+  "query": "Who took the Nobel Prize medals of Max?",
+  "response": [
+    "doc_12815.txt",
+    "doc_12814.txt",
+    "doc_8207.txt",
+    "doc_12813.txt",
+    "doc_12822.txt"
+  ]
+}

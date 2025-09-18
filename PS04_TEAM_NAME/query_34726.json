@@ -1,0 +1,10 @@
+{
+  "query": "What is the significance of the John D. Bush House, and who built it?",
+  "response": [
+    "doc_10088.txt",
+    "doc_1331.txt",
+    "doc_11826.txt",
+    "doc_3570.txt",
+    "doc_23347.txt"
+  ]
+}

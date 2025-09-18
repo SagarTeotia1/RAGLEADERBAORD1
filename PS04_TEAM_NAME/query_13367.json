@@ -1,0 +1,10 @@
+{
+  "query": "Which cookbook author won six James Beard and IACP awards?",
+  "response": [
+    "doc_3663.txt",
+    "doc_3665.txt",
+    "doc_7822.txt",
+    "doc_3664.txt",
+    "doc_7821.txt"
+  ]
+}

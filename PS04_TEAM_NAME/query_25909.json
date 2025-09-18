@@ -1,0 +1,10 @@
+{
+  "query": "What instructions did David Bowie’s manager give the next day at the concert?",
+  "response": [
+    "doc_15067.txt",
+    "doc_15064.txt",
+    "doc_15068.txt",
+    "doc_15066.txt",
+    "doc_15069.txt"
+  ]
+}

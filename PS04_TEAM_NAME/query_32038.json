@@ -1,0 +1,10 @@
+{
+  "query": "How long did Jefferson spend approximately each day at his writing desk?",
+  "response": [
+    "doc_18667.txt",
+    "doc_18666.txt",
+    "doc_18663.txt",
+    "doc_41.txt",
+    "doc_18677.txt"
+  ]
+}

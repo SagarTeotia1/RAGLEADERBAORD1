@@ -1,0 +1,10 @@
+{
+  "query": "According to one document, what percentage of veterans in New Mexico served during the Gulf Wars?",
+  "response": [
+    "doc_20227.txt",
+    "doc_20228.txt",
+    "doc_20229.txt",
+    "doc_8777.txt",
+    "doc_6483.txt"
+  ]
+}

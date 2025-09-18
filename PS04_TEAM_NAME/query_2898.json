@@ -1,0 +1,10 @@
+{
+  "query": "What county in Ulster did William and Janette get married in?",
+  "response": [
+    "doc_1753.txt",
+    "doc_17296.txt",
+    "doc_9256.txt",
+    "doc_15209.txt",
+    "doc_14422.txt"
+  ]
+}

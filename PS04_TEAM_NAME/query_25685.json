@@ -1,0 +1,10 @@
+{
+  "query": "Which countries have implemented near identical regulations for liquids in passenger hand luggage alongside the EU?",
+  "response": [
+    "doc_14894.txt",
+    "doc_584.txt",
+    "doc_585.txt",
+    "doc_10188.txt",
+    "doc_9977.txt"
+  ]
+}

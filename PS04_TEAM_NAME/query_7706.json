@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Jason Alexander’s role in the CBS detective pilot?",
+  "response": [
+    "doc_4473.txt",
+    "doc_22894.txt",
+    "doc_4464.txt",
+    "doc_22895.txt",
+    "doc_480.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In South Africa, what were the workers on the site not?",
+  "response": [
+    "doc_21713.txt",
+    "doc_21280.txt",
+    "doc_21272.txt",
+    "doc_21723.txt",
+    "doc_21719.txt"
+  ]
+}

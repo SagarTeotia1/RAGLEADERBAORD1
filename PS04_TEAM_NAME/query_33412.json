@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Spanish establish the first capital of Texas?",
+  "response": [
+    "doc_19468.txt",
+    "doc_14308.txt",
+    "doc_20369.txt",
+    "doc_14305.txt",
+    "doc_14306.txt"
+  ]
+}

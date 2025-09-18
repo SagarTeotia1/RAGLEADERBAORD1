@@ -1,0 +1,10 @@
+{
+  "query": "What is the Pennsylvania Coalition of Mayors Against Illegal Guns part of?",
+  "response": [
+    "doc_5992.txt",
+    "doc_7410.txt",
+    "doc_7403.txt",
+    "doc_7409.txt",
+    "doc_7407.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who is the famous Chilean poet who is exiled to a small Italian island?",
+  "response": [
+    "doc_17699.txt",
+    "doc_17704.txt",
+    "doc_17707.txt",
+    "doc_17701.txt",
+    "doc_17708.txt"
+  ]
+}

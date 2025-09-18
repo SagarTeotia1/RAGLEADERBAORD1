@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the creek that the Yankees used as the basis for naming a clash during the Civil War?",
+  "response": [
+    "doc_200.txt",
+    "doc_195.txt",
+    "doc_206.txt",
+    "doc_194.txt",
+    "doc_199.txt"
+  ]
+}

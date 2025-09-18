@@ -1,0 +1,10 @@
+{
+  "query": "What specific type of information regarding identity documents does the committee want to remove from the Schengen Information System?",
+  "response": [
+    "doc_10989.txt",
+    "doc_7293.txt",
+    "doc_7291.txt",
+    "doc_17248.txt",
+    "doc_17247.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What impact did food fortification have on pellagra rates in the United States?",
+  "response": [
+    "doc_921.txt",
+    "doc_926.txt",
+    "doc_923.txt",
+    "doc_933.txt",
+    "doc_920.txt"
+  ]
+}

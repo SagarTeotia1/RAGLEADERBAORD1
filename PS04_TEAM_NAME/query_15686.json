@@ -1,0 +1,10 @@
+{
+  "query": "In what state was Dale Earnhardt born?",
+  "response": [
+    "doc_9098.txt",
+    "doc_9095.txt",
+    "doc_9094.txt",
+    "doc_9099.txt",
+    "doc_9085.txt"
+  ]
+}

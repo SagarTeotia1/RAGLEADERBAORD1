@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission studying to improve detention standards?",
+  "response": [
+    "doc_13551.txt",
+    "doc_10908.txt",
+    "doc_6907.txt",
+    "doc_16467.txt",
+    "doc_20320.txt"
+  ]
+}

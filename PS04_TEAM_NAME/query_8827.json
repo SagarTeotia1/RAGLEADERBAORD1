@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what happened to inhabitants of Eldorado?",
+  "response": [
+    "doc_5102.txt",
+    "doc_5101.txt",
+    "doc_5100.txt",
+    "doc_5113.txt",
+    "doc_5106.txt"
+  ]
+}

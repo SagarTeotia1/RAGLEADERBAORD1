@@ -1,0 +1,10 @@
+{
+  "query": "Which actor earned an Oscar nomination for his performance in *Who’s Afraid of Virginia Woolf?*",
+  "response": [
+    "doc_1486.txt",
+    "doc_1488.txt",
+    "doc_1487.txt",
+    "doc_1485.txt",
+    "doc_1492.txt"
+  ]
+}

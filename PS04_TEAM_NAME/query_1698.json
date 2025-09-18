@@ -1,0 +1,10 @@
+{
+  "query": "Which King was Georgia named after?",
+  "response": [
+    "doc_971.txt",
+    "doc_968.txt",
+    "doc_973.txt",
+    "doc_972.txt",
+    "doc_970.txt"
+  ]
+}

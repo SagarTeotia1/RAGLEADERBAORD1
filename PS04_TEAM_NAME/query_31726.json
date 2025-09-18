@@ -1,0 +1,10 @@
+{
+  "query": "What was the city referred to as “New Rome”?",
+  "response": [
+    "doc_5418.txt",
+    "doc_11652.txt",
+    "doc_11647.txt",
+    "doc_2706.txt",
+    "doc_5419.txt"
+  ]
+}

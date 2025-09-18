@@ -1,0 +1,10 @@
+{
+  "query": "Which religious groups were represented among the colonists, aside from Anglican/Church of England?",
+  "response": [
+    "doc_22812.txt",
+    "doc_14451.txt",
+    "doc_22816.txt",
+    "doc_972.txt",
+    "doc_22818.txt"
+  ]
+}

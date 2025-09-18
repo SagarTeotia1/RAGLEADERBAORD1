@@ -1,0 +1,10 @@
+{
+  "query": "What is one of the world’s most important collections of paintings that the Thyssen-Bornemisza museum has?",
+  "response": [
+    "doc_4558.txt",
+    "doc_4555.txt",
+    "doc_4560.txt",
+    "doc_4561.txt",
+    "doc_4568.txt"
+  ]
+}

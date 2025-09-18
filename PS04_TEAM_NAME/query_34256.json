@@ -1,0 +1,10 @@
+{
+  "query": "How many National Book Award nominations has Diane Johnson received?",
+  "response": [
+    "doc_19914.txt",
+    "doc_19909.txt",
+    "doc_19911.txt",
+    "doc_19913.txt",
+    "doc_19908.txt"
+  ]
+}

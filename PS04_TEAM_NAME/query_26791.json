@@ -1,0 +1,10 @@
+{
+  "query": "What publisher initially released “The Two Towers” in 1954?",
+  "response": [
+    "doc_15551.txt",
+    "doc_15555.txt",
+    "doc_15550.txt",
+    "doc_15549.txt",
+    "doc_15546.txt"
+  ]
+}

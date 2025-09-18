@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what event occurred in April involving a U.S. and Chinese fighter jet?",
+  "response": [
+    "doc_16038.txt",
+    "doc_16036.txt",
+    "doc_16041.txt",
+    "doc_16044.txt",
+    "doc_16037.txt"
+  ]
+}

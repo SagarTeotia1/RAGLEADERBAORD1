@@ -1,0 +1,10 @@
+{
+  "query": "Which NBA player was the cover athlete for the 'Legend Edition' of NBA 2K17?",
+  "response": [
+    "doc_10291.txt",
+    "doc_20201.txt",
+    "doc_6720.txt",
+    "doc_6721.txt",
+    "doc_5575.txt"
+  ]
+}

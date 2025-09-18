@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, in which European cuisines are chanterelles commonly found?",
+  "response": [
+    "doc_21928.txt",
+    "doc_21929.txt",
+    "doc_21926.txt",
+    "doc_21919.txt",
+    "doc_21920.txt"
+  ]
+}

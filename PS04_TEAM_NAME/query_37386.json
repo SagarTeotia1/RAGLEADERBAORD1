@@ -1,0 +1,10 @@
+{
+  "query": "How many seasons did “Six Feet Under” broadcast?",
+  "response": [
+    "doc_21897.txt",
+    "doc_3738.txt",
+    "doc_12928.txt",
+    "doc_15016.txt",
+    "doc_15020.txt"
+  ]
+}

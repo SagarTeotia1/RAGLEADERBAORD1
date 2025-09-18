@@ -1,0 +1,10 @@
+{
+  "query": "What are the names of the three Muses associated with poetry in *Apollo*?",
+  "response": [
+    "doc_15655.txt",
+    "doc_15651.txt",
+    "doc_15662.txt",
+    "doc_15658.txt",
+    "doc_15661.txt"
+  ]
+}

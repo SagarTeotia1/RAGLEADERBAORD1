@@ -1,0 +1,10 @@
+{
+  "query": "In what town was the Battle of Sharpsburg located?",
+  "response": [
+    "doc_200.txt",
+    "doc_202.txt",
+    "doc_195.txt",
+    "doc_193.txt",
+    "doc_199.txt"
+  ]
+}

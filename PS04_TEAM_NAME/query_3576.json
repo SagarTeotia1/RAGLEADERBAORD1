@@ -1,0 +1,10 @@
+{
+  "query": "Which film, featured in a Heart of Green event, focuses on human rights and environmental disasters?",
+  "response": [
+    "doc_8485.txt",
+    "doc_21457.txt",
+    "doc_21459.txt",
+    "doc_8486.txt",
+    "doc_8489.txt"
+  ]
+}

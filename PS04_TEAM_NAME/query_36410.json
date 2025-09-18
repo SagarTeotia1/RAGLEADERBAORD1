@@ -1,0 +1,10 @@
+{
+  "query": "In 1902, what role did Parkin take on?",
+  "response": [
+    "doc_21258.txt",
+    "doc_16644.txt",
+    "doc_4266.txt",
+    "doc_15073.txt",
+    "doc_15072.txt"
+  ]
+}

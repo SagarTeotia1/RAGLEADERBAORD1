@@ -1,0 +1,10 @@
+{
+  "query": "What was the population of Prague in 2003?",
+  "response": [
+    "doc_16215.txt",
+    "doc_16216.txt",
+    "doc_16208.txt",
+    "doc_16213.txt",
+    "doc_16212.txt"
+  ]
+}

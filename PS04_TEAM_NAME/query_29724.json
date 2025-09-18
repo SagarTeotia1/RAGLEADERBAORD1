@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the play “El marqués de Bradomín” first performed?",
+  "response": [
+    "doc_9184.txt",
+    "doc_10373.txt",
+    "doc_22630.txt",
+    "doc_14306.txt",
+    "doc_20496.txt"
+  ]
+}

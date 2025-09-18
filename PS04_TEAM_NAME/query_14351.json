@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary goal of the expedition detailed in Michael Crichton’s novel *Congo*?",
+  "response": [
+    "doc_8317.txt",
+    "doc_8319.txt",
+    "doc_8318.txt",
+    "doc_8320.txt",
+    "doc_2135.txt"
+  ]
+}

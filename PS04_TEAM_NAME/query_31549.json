@@ -1,0 +1,10 @@
+{
+  "query": "What happened in Fulda during the 18th century?",
+  "response": [
+    "doc_18416.txt",
+    "doc_23522.txt",
+    "doc_23518.txt",
+    "doc_6188.txt",
+    "doc_18415.txt"
+  ]
+}

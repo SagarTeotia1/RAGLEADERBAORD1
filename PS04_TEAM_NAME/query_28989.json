@@ -1,0 +1,10 @@
+{
+  "query": "Where was Dr. Frasier Winslow Crane born and raised?",
+  "response": [
+    "doc_16900.txt",
+    "doc_16899.txt",
+    "doc_16903.txt",
+    "doc_16901.txt",
+    "doc_16898.txt"
+  ]
+}

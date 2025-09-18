@@ -1,0 +1,10 @@
+{
+  "query": "What type of salesman was Smith’s father described as?",
+  "response": [
+    "doc_7818.txt",
+    "doc_16997.txt",
+    "doc_17002.txt",
+    "doc_16998.txt",
+    "doc_17001.txt"
+  ]
+}

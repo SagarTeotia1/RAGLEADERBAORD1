@@ -1,0 +1,10 @@
+{
+  "query": "Who served as Washington’s secretary of the treasury, and for how long?",
+  "response": [
+    "doc_46.txt",
+    "doc_40.txt",
+    "doc_57.txt",
+    "doc_43.txt",
+    "doc_56.txt"
+  ]
+}

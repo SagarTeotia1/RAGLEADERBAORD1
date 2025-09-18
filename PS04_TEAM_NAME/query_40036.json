@@ -1,0 +1,10 @@
+{
+  "query": "What does the acronym MNLF stand for?",
+  "response": [
+    "doc_23438.txt",
+    "doc_23437.txt",
+    "doc_23441.txt",
+    "doc_23440.txt",
+    "doc_23436.txt"
+  ]
+}

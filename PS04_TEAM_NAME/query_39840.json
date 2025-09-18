@@ -1,0 +1,10 @@
+{
+  "query": "What musical genres are fused together in the New York dance craze 'reggaeton'?",
+  "response": [
+    "doc_23313.txt",
+    "doc_6598.txt",
+    "doc_6596.txt",
+    "doc_23297.txt",
+    "doc_22789.txt"
+  ]
+}

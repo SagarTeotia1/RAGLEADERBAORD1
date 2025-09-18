@@ -1,0 +1,10 @@
+{
+  "query": "How much popcorn do Americans consume annually?",
+  "response": [
+    "doc_23979.txt",
+    "doc_23985.txt",
+    "doc_23984.txt",
+    "doc_23982.txt",
+    "doc_23983.txt"
+  ]
+}

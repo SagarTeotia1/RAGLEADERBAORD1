@@ -1,0 +1,10 @@
+{
+  "query": "Where is Easter Island located geographically?",
+  "response": [
+    "doc_2253.txt",
+    "doc_2245.txt",
+    "doc_2244.txt",
+    "doc_2237.txt",
+    "doc_2243.txt"
+  ]
+}

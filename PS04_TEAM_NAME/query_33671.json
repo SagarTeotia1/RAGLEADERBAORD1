@@ -1,0 +1,10 @@
+{
+  "query": "In the third movement of his “Titan” symphony Mahler used the theme of this French children’s song?",
+  "response": [
+    "doc_19618.txt",
+    "doc_19620.txt",
+    "doc_19615.txt",
+    "doc_19619.txt",
+    "doc_19616.txt"
+  ]
+}

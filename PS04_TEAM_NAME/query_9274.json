@@ -1,0 +1,10 @@
+{
+  "query": "What event took place in Libya in 1969?",
+  "response": [
+    "doc_5344.txt",
+    "doc_5345.txt",
+    "doc_5346.txt",
+    "doc_5351.txt",
+    "doc_5349.txt"
+  ]
+}

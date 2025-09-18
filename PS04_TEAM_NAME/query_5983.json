@@ -1,0 +1,10 @@
+{
+  "query": "Gerry & the Pacemakers ferry crossed this Liverpool river?",
+  "response": [
+    "doc_3492.txt",
+    "doc_3489.txt",
+    "doc_3494.txt",
+    "doc_3486.txt",
+    "doc_3491.txt"
+  ]
+}

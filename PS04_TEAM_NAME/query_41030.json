@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Coopers move to Burlington City?",
+  "response": [
+    "doc_24009.txt",
+    "doc_24008.txt",
+    "doc_24011.txt",
+    "doc_24010.txt",
+    "doc_15209.txt"
+  ]
+}

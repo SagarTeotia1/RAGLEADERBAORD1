@@ -1,0 +1,10 @@
+{
+  "query": "What type of items are displayed at the Abraham Lincoln Museum in Springfield, Ill.?",
+  "response": [
+    "doc_7931.txt",
+    "doc_7930.txt",
+    "doc_14119.txt",
+    "doc_12167.txt",
+    "doc_4821.txt"
+  ]
+}

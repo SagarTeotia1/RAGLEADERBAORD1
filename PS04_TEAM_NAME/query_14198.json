@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate border length of Arizona with Mexico?",
+  "response": [
+    "doc_9335.txt",
+    "doc_9338.txt",
+    "doc_9326.txt",
+    "doc_9337.txt",
+    "doc_9331.txt"
+  ]
+}

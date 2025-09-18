@@ -1,0 +1,10 @@
+{
+  "query": "What is Madonna referred to as?",
+  "response": [
+    "doc_21314.txt",
+    "doc_21307.txt",
+    "doc_21312.txt",
+    "doc_21306.txt",
+    "doc_23255.txt"
+  ]
+}

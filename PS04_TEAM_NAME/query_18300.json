@@ -1,0 +1,10 @@
+{
+  "query": "In what musical film did Eleanor Powell first perform the song “Easy to Love”?",
+  "response": [
+    "doc_245.txt",
+    "doc_745.txt",
+    "doc_8894.txt",
+    "doc_8896.txt",
+    "doc_244.txt"
+  ]
+}

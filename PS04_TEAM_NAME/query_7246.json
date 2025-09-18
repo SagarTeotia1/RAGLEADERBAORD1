@@ -1,0 +1,10 @@
+{
+  "query": "What specific dish is described as “I ate his liver with some fava beans and a nice Chianti”?",
+  "response": [
+    "doc_4193.txt",
+    "doc_4192.txt",
+    "doc_4198.txt",
+    "doc_4194.txt",
+    "doc_4197.txt"
+  ]
+}

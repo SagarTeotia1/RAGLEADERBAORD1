@@ -1,0 +1,10 @@
+{
+  "query": "According to Peter Tork, which Monkees track is one of his favorites?",
+  "response": [
+    "doc_12339.txt",
+    "doc_19994.txt",
+    "doc_19993.txt",
+    "doc_19992.txt",
+    "doc_11418.txt"
+  ]
+}

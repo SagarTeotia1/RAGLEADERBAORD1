@@ -1,0 +1,10 @@
+{
+  "query": "According to the rapporteur, what is a potential obstacle to effective competition in the European natural gas sector?",
+  "response": [
+    "doc_6655.txt",
+    "doc_5842.txt",
+    "doc_5829.txt",
+    "doc_16485.txt",
+    "doc_5828.txt"
+  ]
+}

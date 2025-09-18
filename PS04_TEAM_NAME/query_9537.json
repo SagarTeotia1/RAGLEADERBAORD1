@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Legacy propose converting the building into an emergency room?",
+  "response": [
+    "doc_4174.txt",
+    "doc_10093.txt",
+    "doc_5059.txt",
+    "doc_4622.txt",
+    "doc_4616.txt"
+  ]
+}

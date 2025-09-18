@@ -1,0 +1,10 @@
+{
+  "query": "What type of writer is described as contributing to Chapter 14 in the document titled “Democracy and Diversity in American Culture”?",
+  "response": [
+    "doc_14082.txt",
+    "doc_14083.txt",
+    "doc_14079.txt",
+    "doc_14088.txt",
+    "doc_14081.txt"
+  ]
+}

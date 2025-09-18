@@ -1,0 +1,10 @@
+{
+  "query": "What event is being referenced when it’s described as “celebrating” the work of Leonard Bernstein and Shakespeare?",
+  "response": [
+    "doc_12399.txt",
+    "doc_9828.txt",
+    "doc_9825.txt",
+    "doc_17095.txt",
+    "doc_248.txt"
+  ]
+}

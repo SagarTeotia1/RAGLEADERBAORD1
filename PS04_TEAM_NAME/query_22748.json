@@ -1,0 +1,10 @@
+{
+  "query": "What types of animals are mentioned as being affected by lime, according to the Hampstead Homeowner’s Guide?",
+  "response": [
+    "doc_20979.txt",
+    "doc_7279.txt",
+    "doc_6627.txt",
+    "doc_23728.txt",
+    "doc_6635.txt"
+  ]
+}

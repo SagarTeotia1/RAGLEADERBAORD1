@@ -1,0 +1,10 @@
+{
+  "query": "What happened during Bill Clinton’s impeachment trial in 1998?",
+  "response": [
+    "doc_10676.txt",
+    "doc_10671.txt",
+    "doc_10672.txt",
+    "doc_10673.txt",
+    "doc_9994.txt"
+  ]
+}

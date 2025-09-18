@@ -1,0 +1,10 @@
+{
+  "query": "What image is featured on the reverse of the Eisenhower dollar coins commemorating the Apollo 11 moon landing?",
+  "response": [
+    "doc_5912.txt",
+    "doc_5923.txt",
+    "doc_5921.txt",
+    "doc_5922.txt",
+    "doc_5928.txt"
+  ]
+}

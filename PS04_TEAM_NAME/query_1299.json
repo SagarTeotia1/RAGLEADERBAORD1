@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the film “Walter, [Street Name] (1977)” released, and with whom did Frank Sinatra appear in it?",
+  "response": [
+    "doc_743.txt",
+    "doc_742.txt",
+    "doc_735.txt",
+    "doc_744.txt",
+    "doc_736.txt"
+  ]
+}

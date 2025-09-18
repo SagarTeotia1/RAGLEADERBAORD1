@@ -1,0 +1,10 @@
+{
+  "query": "What is the minimum GPA requirement for academic accommodations at Houston Baptist University?",
+  "response": [
+    "doc_18932.txt",
+    "doc_10311.txt",
+    "doc_12544.txt",
+    "doc_10310.txt",
+    "doc_10313.txt"
+  ]
+}

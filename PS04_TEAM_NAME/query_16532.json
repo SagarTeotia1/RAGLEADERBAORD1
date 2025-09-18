@@ -1,0 +1,10 @@
+{
+  "query": "What did John Berendt research when he went to Savannah?",
+  "response": [
+    "doc_9601.txt",
+    "doc_9600.txt",
+    "doc_9598.txt",
+    "doc_9602.txt",
+    "doc_9606.txt"
+  ]
+}

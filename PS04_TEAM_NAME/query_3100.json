@@ -1,0 +1,10 @@
+{
+  "query": "What film, released in 1985, is referenced on Pinterest as “Back to the Future”?",
+  "response": [
+    "doc_8392.txt",
+    "doc_8389.txt",
+    "doc_8391.txt",
+    "doc_8393.txt",
+    "doc_8386.txt"
+  ]
+}

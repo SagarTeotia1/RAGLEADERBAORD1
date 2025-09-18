@@ -1,0 +1,10 @@
+{
+  "query": "What plays are being performed at The Muny in 2016?",
+  "response": [
+    "doc_17094.txt",
+    "doc_22311.txt",
+    "doc_22309.txt",
+    "doc_248.txt",
+    "doc_17095.txt"
+  ]
+}

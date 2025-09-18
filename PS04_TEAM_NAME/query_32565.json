@@ -1,0 +1,10 @@
+{
+  "query": "What event occurred on August 14, 1947, related to India’s neighboring country, Pakistan?",
+  "response": [
+    "doc_18986.txt",
+    "doc_18990.txt",
+    "doc_18992.txt",
+    "doc_18991.txt",
+    "doc_19000.txt"
+  ]
+}

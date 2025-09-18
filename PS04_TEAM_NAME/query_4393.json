@@ -1,0 +1,10 @@
+{
+  "query": "Which company produces Sussex Golden Ginger Ale?",
+  "response": [
+    "doc_10529.txt",
+    "doc_10533.txt",
+    "doc_3192.txt",
+    "doc_20916.txt",
+    "doc_20325.txt"
+  ]
+}

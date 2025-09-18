@@ -1,0 +1,10 @@
+{
+  "query": "What musical did James Earl Jones win a Tony Award for in 1968?",
+  "response": [
+    "doc_9833.txt",
+    "doc_9835.txt",
+    "doc_1972.txt",
+    "doc_1964.txt",
+    "doc_1966.txt"
+  ]
+}

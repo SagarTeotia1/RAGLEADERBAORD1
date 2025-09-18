@@ -1,0 +1,10 @@
+{
+  "query": "What is Zhang Kangzhi’s position at Renmin University of China?",
+  "response": [
+    "doc_18385.txt",
+    "doc_18295.txt",
+    "doc_12607.txt",
+    "doc_12609.txt",
+    "doc_1053.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What sitcom did Tia Landry star in during the 1990s?",
+  "response": [
+    "doc_1624.txt",
+    "doc_1623.txt",
+    "doc_1625.txt",
+    "doc_1622.txt",
+    "doc_1621.txt"
+  ]
+}

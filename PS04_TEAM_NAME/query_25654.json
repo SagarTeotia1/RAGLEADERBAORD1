@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the purpose of Smith’s 1624 historical work?",
+  "response": [
+    "doc_14862.txt",
+    "doc_14861.txt",
+    "doc_14859.txt",
+    "doc_14858.txt",
+    "doc_14857.txt"
+  ]
+}

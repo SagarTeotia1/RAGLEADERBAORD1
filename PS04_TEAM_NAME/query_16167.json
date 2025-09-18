@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Wal-Mart become the world's largest corporation based on gross sales?",
+  "response": [
+    "doc_270.txt",
+    "doc_271.txt",
+    "doc_274.txt",
+    "doc_278.txt",
+    "doc_273.txt"
+  ]
+}

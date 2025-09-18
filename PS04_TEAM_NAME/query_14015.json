@@ -1,0 +1,10 @@
+{
+  "query": "What is the ‘Blue Belt’ project intended to do?",
+  "response": [
+    "doc_23625.txt",
+    "doc_8137.txt",
+    "doc_23626.txt",
+    "doc_23619.txt",
+    "doc_23648.txt"
+  ]
+}

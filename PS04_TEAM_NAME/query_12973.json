@@ -1,0 +1,10 @@
+{
+  "query": "What album reached number one on the Canadian Albums Chart, similar to \"My World 2.0\"?",
+  "response": [
+    "doc_15009.txt",
+    "doc_9699.txt",
+    "doc_19921.txt",
+    "doc_4606.txt",
+    "doc_20559.txt"
+  ]
+}

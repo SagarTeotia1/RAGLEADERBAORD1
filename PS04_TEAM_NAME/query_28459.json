@@ -1,0 +1,10 @@
+{
+  "query": "Which facility showcases the World War II Manhattan Project?",
+  "response": [
+    "doc_2121.txt",
+    "doc_22425.txt",
+    "doc_16585.txt",
+    "doc_22426.txt",
+    "doc_2116.txt"
+  ]
+}

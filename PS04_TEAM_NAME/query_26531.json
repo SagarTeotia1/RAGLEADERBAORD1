@@ -1,0 +1,10 @@
+{
+  "query": "What type of clothing did Hondo wear in the present, according to the passage?",
+  "response": [
+    "doc_2164.txt",
+    "doc_1089.txt",
+    "doc_1086.txt",
+    "doc_21613.txt",
+    "doc_21616.txt"
+  ]
+}

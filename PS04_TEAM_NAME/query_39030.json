@@ -1,0 +1,10 @@
+{
+  "query": "Which two Hollywood films were selected for translation into Bollywood?",
+  "response": [
+    "doc_10967.txt",
+    "doc_4748.txt",
+    "doc_4747.txt",
+    "doc_11147.txt",
+    "doc_22842.txt"
+  ]
+}

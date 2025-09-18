@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which city was previously known as the second tallest in the United States before One World Trade Center?",
+  "response": [
+    "doc_14169.txt",
+    "doc_14164.txt",
+    "doc_14171.txt",
+    "doc_14168.txt",
+    "doc_14178.txt"
+  ]
+}

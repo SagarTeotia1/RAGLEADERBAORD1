@@ -1,0 +1,10 @@
+{
+  "query": "Who are some musicians nurtured by Sun Ra and Andrew Hill?",
+  "response": [
+    "doc_8022.txt",
+    "doc_8015.txt",
+    "doc_8023.txt",
+    "doc_8021.txt",
+    "doc_23607.txt"
+  ]
+}

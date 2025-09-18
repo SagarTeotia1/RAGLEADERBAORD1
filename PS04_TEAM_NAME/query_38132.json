@@ -1,0 +1,10 @@
+{
+  "query": "What is the Firth of Forth located in?",
+  "response": [
+    "doc_22366.txt",
+    "doc_8429.txt",
+    "doc_22365.txt",
+    "doc_8430.txt",
+    "doc_8434.txt"
+  ]
+}

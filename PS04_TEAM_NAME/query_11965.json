@@ -1,0 +1,10 @@
+{
+  "query": "When did the Commission submit the proposal to Parliament?",
+  "response": [
+    "doc_13373.txt",
+    "doc_13360.txt",
+    "doc_13208.txt",
+    "doc_13355.txt",
+    "doc_13349.txt"
+  ]
+}

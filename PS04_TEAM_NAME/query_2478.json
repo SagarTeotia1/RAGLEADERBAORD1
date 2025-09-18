@@ -1,0 +1,10 @@
+{
+  "query": "What types of works are mentioned as sharing a one-time employer, such as *Robinson Crusoe* and *The History of Henry*?",
+  "response": [
+    "doc_17769.txt",
+    "doc_17770.txt",
+    "doc_17754.txt",
+    "doc_17763.txt",
+    "doc_17757.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which Commission Communication served as a basis for the European Parliament’s resolution on demographic challenge?",
+  "response": [
+    "doc_1494.txt",
+    "doc_14139.txt",
+    "doc_14124.txt",
+    "doc_12349.txt",
+    "doc_14138.txt"
+  ]
+}

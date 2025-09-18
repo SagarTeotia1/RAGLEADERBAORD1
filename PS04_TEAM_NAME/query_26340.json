@@ -1,0 +1,10 @@
+{
+  "query": "When did Aerosmith release their new album, and how did they promote it?",
+  "response": [
+    "doc_15320.txt",
+    "doc_15319.txt",
+    "doc_685.txt",
+    "doc_22556.txt",
+    "doc_684.txt"
+  ]
+}

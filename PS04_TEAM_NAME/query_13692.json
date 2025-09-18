@@ -1,0 +1,10 @@
+{
+  "query": "Who gave a positive review to Jane Austen’s book, *Northanger Abbey*?",
+  "response": [
+    "doc_7975.txt",
+    "doc_7976.txt",
+    "doc_2320.txt",
+    "doc_2323.txt",
+    "doc_2322.txt"
+  ]
+}

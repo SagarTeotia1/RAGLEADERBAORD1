@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the article about the winning view from Chicago?",
+  "response": [
+    "doc_23080.txt",
+    "doc_12824.txt",
+    "doc_12821.txt",
+    "doc_7698.txt",
+    "doc_10088.txt"
+  ]
+}

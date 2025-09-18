@@ -1,0 +1,10 @@
+{
+  "query": "Which episode of “30 Rock” featured guest stars like Will Arnett and Chris Parnell?",
+  "response": [
+    "doc_24097.txt",
+    "doc_4444.txt",
+    "doc_2806.txt",
+    "doc_15025.txt",
+    "doc_22875.txt"
+  ]
+}

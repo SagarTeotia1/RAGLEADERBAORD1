@@ -1,0 +1,10 @@
+{
+  "query": "Who was Jack in *Three Men and a Baby*, and what was the reason for the baby’s existence?",
+  "response": [
+    "doc_21481.txt",
+    "doc_21483.txt",
+    "doc_21488.txt",
+    "doc_21482.txt",
+    "doc_21484.txt"
+  ]
+}

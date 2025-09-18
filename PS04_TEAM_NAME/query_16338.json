@@ -1,0 +1,10 @@
+{
+  "query": "What role did Caterina have in Bavaria?",
+  "response": [
+    "doc_23753.txt",
+    "doc_23755.txt",
+    "doc_9478.txt",
+    "doc_23748.txt",
+    "doc_23762.txt"
+  ]
+}

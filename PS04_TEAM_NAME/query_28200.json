@@ -1,0 +1,10 @@
+{
+  "query": "What type of pump is used in many parts of Africa?",
+  "response": [
+    "doc_16384.txt",
+    "doc_16387.txt",
+    "doc_16383.txt",
+    "doc_16385.txt",
+    "doc_16381.txt"
+  ]
+}

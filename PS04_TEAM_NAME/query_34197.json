@@ -1,0 +1,10 @@
+{
+  "query": "Which author is associated with the novel “A Time to Kill,” and when was it first published?",
+  "response": [
+    "doc_19888.txt",
+    "doc_3033.txt",
+    "doc_3026.txt",
+    "doc_3041.txt",
+    "doc_3028.txt"
+  ]
+}

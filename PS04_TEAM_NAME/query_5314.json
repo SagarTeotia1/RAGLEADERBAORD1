@@ -1,0 +1,10 @@
+{
+  "query": "What academic degrees did Nikiforos Diamandourous earn?",
+  "response": [
+    "doc_20528.txt",
+    "doc_18199.txt",
+    "doc_12813.txt",
+    "doc_12812.txt",
+    "doc_16939.txt"
+  ]
+}

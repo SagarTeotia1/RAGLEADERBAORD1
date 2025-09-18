@@ -1,0 +1,10 @@
+{
+  "query": "What decision did the San Francisco Giants make regarding the designated hitter?",
+  "response": [
+    "doc_2357.txt",
+    "doc_2359.txt",
+    "doc_2367.txt",
+    "doc_2363.txt",
+    "doc_2354.txt"
+  ]
+}

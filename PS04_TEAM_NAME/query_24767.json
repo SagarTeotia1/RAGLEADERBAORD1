@@ -1,0 +1,10 @@
+{
+  "query": "In what year was W.C. Fields’ film *My Little Chickadee* produced?",
+  "response": [
+    "doc_14389.txt",
+    "doc_14394.txt",
+    "doc_14398.txt",
+    "doc_14386.txt",
+    "doc_14393.txt"
+  ]
+}

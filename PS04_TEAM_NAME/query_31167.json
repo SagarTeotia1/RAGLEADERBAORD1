@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate population of Baghdad as of 2016?",
+  "response": [
+    "doc_22402.txt",
+    "doc_5075.txt",
+    "doc_22405.txt",
+    "doc_22414.txt",
+    "doc_24082.txt"
+  ]
+}

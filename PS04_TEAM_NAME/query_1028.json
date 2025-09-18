@@ -1,0 +1,10 @@
+{
+  "query": "Which hotels are mentioned as being part of a deal involving Chinese investors?",
+  "response": [
+    "doc_576.txt",
+    "doc_6852.txt",
+    "doc_573.txt",
+    "doc_6855.txt",
+    "doc_574.txt"
+  ]
+}

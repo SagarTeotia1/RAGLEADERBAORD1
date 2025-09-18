@@ -1,0 +1,10 @@
+{
+  "query": "Which airport is the largest in Germany?",
+  "response": [
+    "doc_23824.txt",
+    "doc_23818.txt",
+    "doc_23825.txt",
+    "doc_23822.txt",
+    "doc_23814.txt"
+  ]
+}

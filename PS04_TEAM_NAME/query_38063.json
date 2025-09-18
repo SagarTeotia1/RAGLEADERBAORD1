@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the musical based on the Brothers Grimm fairy tales?",
+  "response": [
+    "doc_22309.txt",
+    "doc_22314.txt",
+    "doc_22313.txt",
+    "doc_22310.txt",
+    "doc_22311.txt"
+  ]
+}

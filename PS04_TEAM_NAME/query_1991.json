@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, when did the tradition of Rome’s founding date back to?",
+  "response": [
+    "doc_11647.txt",
+    "doc_8352.txt",
+    "doc_8356.txt",
+    "doc_11650.txt",
+    "doc_5418.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What document outlines the European Commission’s HIV/AIDS policy?",
+  "response": [
+    "doc_9587.txt",
+    "doc_1721.txt",
+    "doc_1828.txt",
+    "doc_10522.txt",
+    "doc_10592.txt"
+  ]
+}

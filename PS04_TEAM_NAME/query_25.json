@@ -1,0 +1,10 @@
+{
+  "query": "What did Ralph Snyderman, MD, announce?",
+  "response": [
+    "doc_12.txt",
+    "doc_13863.txt",
+    "doc_13859.txt",
+    "doc_19255.txt",
+    "doc_13864.txt"
+  ]
+}

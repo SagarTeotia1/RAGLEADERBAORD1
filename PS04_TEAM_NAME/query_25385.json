@@ -1,0 +1,10 @@
+{
+  "query": "What action is the EU taking in response to the security situation in Venezuela?",
+  "response": [
+    "doc_14722.txt",
+    "doc_35.txt",
+    "doc_3600.txt",
+    "doc_34.txt",
+    "doc_987.txt"
+  ]
+}

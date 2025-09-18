@@ -1,0 +1,10 @@
+{
+  "query": "Which NFL teams did Lee Riley play for professionally?",
+  "response": [
+    "doc_3577.txt",
+    "doc_3576.txt",
+    "doc_12997.txt",
+    "doc_13000.txt",
+    "doc_22645.txt"
+  ]
+}

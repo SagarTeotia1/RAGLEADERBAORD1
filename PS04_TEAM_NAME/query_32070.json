@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the approximate monthly cost to support a family in Montreal?",
+  "response": [
+    "doc_18688.txt",
+    "doc_7471.txt",
+    "doc_14809.txt",
+    "doc_18692.txt",
+    "doc_4044.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the O’Reilly family known for welcoming visitors to?",
+  "response": [
+    "doc_17231.txt",
+    "doc_17234.txt",
+    "doc_3617.txt",
+    "doc_3614.txt",
+    "doc_3616.txt"
+  ]
+}

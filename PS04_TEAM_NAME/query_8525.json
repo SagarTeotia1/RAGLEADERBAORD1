@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Tori Kelly nominated for Best New Artist at the Grammy Awards?",
+  "response": [
+    "doc_4938.txt",
+    "doc_11677.txt",
+    "doc_8121.txt",
+    "doc_4270.txt",
+    "doc_2346.txt"
+  ]
+}

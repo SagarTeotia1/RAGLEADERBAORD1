@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was Tyler Posey’s father’s profession?",
+  "response": [
+    "doc_19275.txt",
+    "doc_23199.txt",
+    "doc_19274.txt",
+    "doc_23198.txt",
+    "doc_19273.txt"
+  ]
+}

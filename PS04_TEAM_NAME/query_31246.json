@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the Norman Parkinson photograph of Wedding day at the Chteau de Cand taken?",
+  "response": [
+    "doc_4055.txt",
+    "doc_216.txt",
+    "doc_18215.txt",
+    "doc_9903.txt",
+    "doc_14666.txt"
+  ]
+}

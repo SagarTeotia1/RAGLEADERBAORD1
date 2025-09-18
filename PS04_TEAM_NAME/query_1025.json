@@ -1,0 +1,10 @@
+{
+  "query": "Which hotels are listed as being among the “American luxury hotels” alongside the St. Regis, Waldorf-Astoria, The Carlyle, and The Plaza?",
+  "response": [
+    "doc_573.txt",
+    "doc_565.txt",
+    "doc_563.txt",
+    "doc_574.txt",
+    "doc_571.txt"
+  ]
+}

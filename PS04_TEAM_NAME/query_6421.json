@@ -1,0 +1,10 @@
+{
+  "query": "In Stephen King’s work, what is a recurring element that often appears in stories set in small towns?",
+  "response": [
+    "doc_3713.txt",
+    "doc_3723.txt",
+    "doc_3711.txt",
+    "doc_3728.txt",
+    "doc_3722.txt"
+  ]
+}

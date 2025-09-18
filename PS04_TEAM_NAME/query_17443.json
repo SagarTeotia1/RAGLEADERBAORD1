@@ -1,0 +1,10 @@
+{
+  "query": "According to Prentice, what was one of the most exciting features of the new hospital?",
+  "response": [
+    "doc_14407.txt",
+    "doc_10093.txt",
+    "doc_10092.txt",
+    "doc_10088.txt",
+    "doc_11096.txt"
+  ]
+}

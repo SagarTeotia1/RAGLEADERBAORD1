@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, which dance was particularly popular in the 17th century and symbolized the elegance of France?",
+  "response": [
+    "doc_5851.txt",
+    "doc_5861.txt",
+    "doc_5858.txt",
+    "doc_5860.txt",
+    "doc_5862.txt"
+  ]
+}

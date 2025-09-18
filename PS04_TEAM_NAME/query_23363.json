@@ -1,0 +1,10 @@
+{
+  "query": "What are Albert and Bernard doing for Cheryl’s birthday?",
+  "response": [
+    "doc_11732.txt",
+    "doc_7551.txt",
+    "doc_21138.txt",
+    "doc_3798.txt",
+    "doc_9733.txt"
+  ]
+}

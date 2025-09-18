@@ -1,0 +1,10 @@
+{
+  "query": "Which country did J.M. Coetzee move to, and when did he become a citizen?",
+  "response": [
+    "doc_22576.txt",
+    "doc_22569.txt",
+    "doc_22575.txt",
+    "doc_22572.txt",
+    "doc_22577.txt"
+  ]
+}

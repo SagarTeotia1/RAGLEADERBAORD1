@@ -1,0 +1,10 @@
+{
+  "query": "What is Irma P. Hall best known for playing in films like *Soul Food* and *The Ladykillers*?",
+  "response": [
+    "doc_7550.txt",
+    "doc_7551.txt",
+    "doc_7556.txt",
+    "doc_17172.txt",
+    "doc_17030.txt"
+  ]
+}

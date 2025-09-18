@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is a popular dish at Bestia in Los Angeles?",
+  "response": [
+    "doc_14361.txt",
+    "doc_8765.txt",
+    "doc_8764.txt",
+    "doc_12207.txt",
+    "doc_10439.txt"
+  ]
+}

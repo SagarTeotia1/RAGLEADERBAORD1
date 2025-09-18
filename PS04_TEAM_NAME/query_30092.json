@@ -1,0 +1,10 @@
+{
+  "query": "For which type of projects is the Cohesion Fund specifically designed to provide financial assistance?",
+  "response": [
+    "doc_17499.txt",
+    "doc_945.txt",
+    "doc_944.txt",
+    "doc_17360.txt",
+    "doc_8461.txt"
+  ]
+}

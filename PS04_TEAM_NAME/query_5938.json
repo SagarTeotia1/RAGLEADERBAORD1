@@ -1,0 +1,10 @@
+{
+  "query": "Which artist did Prince grow up listening to alongside Fleetwood Mac?",
+  "response": [
+    "doc_3475.txt",
+    "doc_3476.txt",
+    "doc_3470.txt",
+    "doc_3477.txt",
+    "doc_3479.txt"
+  ]
+}

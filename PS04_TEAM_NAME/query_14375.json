@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the first British edition of a particular publication issued?",
+  "response": [
+    "doc_20265.txt",
+    "doc_20264.txt",
+    "doc_15551.txt",
+    "doc_15549.txt",
+    "doc_15554.txt"
+  ]
+}

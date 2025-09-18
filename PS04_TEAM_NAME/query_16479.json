@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, what was the outcome of the referendum held on April 1, 1979 in Iran?",
+  "response": [
+    "doc_9574.txt",
+    "doc_9578.txt",
+    "doc_9575.txt",
+    "doc_9577.txt",
+    "doc_9573.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How much money did Sinclair invest based on the success of “The Jungle”?",
+  "response": [
+    "doc_16133.txt",
+    "doc_16129.txt",
+    "doc_16148.txt",
+    "doc_15829.txt",
+    "doc_16130.txt"
+  ]
+}

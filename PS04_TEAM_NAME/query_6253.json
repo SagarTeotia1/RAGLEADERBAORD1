@@ -1,0 +1,10 @@
+{
+  "query": "What color was the paint likely used on the frames at Knole Park?",
+  "response": [
+    "doc_3620.txt",
+    "doc_3616.txt",
+    "doc_3615.txt",
+    "doc_3613.txt",
+    "doc_3614.txt"
+  ]
+}

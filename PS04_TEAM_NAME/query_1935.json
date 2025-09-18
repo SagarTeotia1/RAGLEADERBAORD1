@@ -1,0 +1,10 @@
+{
+  "query": "What is Bonn known as, based on the information provided about Germany?",
+  "response": [
+    "doc_23824.txt",
+    "doc_6193.txt",
+    "doc_14623.txt",
+    "doc_3337.txt",
+    "doc_23825.txt"
+  ]
+}

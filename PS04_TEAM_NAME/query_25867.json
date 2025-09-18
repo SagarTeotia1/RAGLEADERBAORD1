@@ -1,0 +1,10 @@
+{
+  "query": "What was the role of Mustafa Kemal in Turkish historiography, according to the provided texts?",
+  "response": [
+    "doc_15051.txt",
+    "doc_15048.txt",
+    "doc_15040.txt",
+    "doc_15053.txt",
+    "doc_15054.txt"
+  ]
+}

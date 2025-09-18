@@ -1,0 +1,10 @@
+{
+  "query": "What type of sculpture is featured in the Tom and Mary statue at Raymond James Stadium?",
+  "response": [
+    "doc_9367.txt",
+    "doc_355.txt",
+    "doc_9380.txt",
+    "doc_352.txt",
+    "doc_353.txt"
+  ]
+}

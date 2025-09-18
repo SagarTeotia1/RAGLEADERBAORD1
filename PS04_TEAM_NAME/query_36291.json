@@ -1,0 +1,10 @@
+{
+  "query": "According to “The Sunday Times,” who is Dyas?",
+  "response": [
+    "doc_4007.txt",
+    "doc_506.txt",
+    "doc_14709.txt",
+    "doc_16449.txt",
+    "doc_18196.txt"
+  ]
+}

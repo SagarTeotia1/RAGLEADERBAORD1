@@ -1,0 +1,10 @@
+{
+  "query": "What year did the murder of Laura occur?",
+  "response": [
+    "doc_15017.txt",
+    "doc_14656.txt",
+    "doc_9003.txt",
+    "doc_14663.txt",
+    "doc_9017.txt"
+  ]
+}

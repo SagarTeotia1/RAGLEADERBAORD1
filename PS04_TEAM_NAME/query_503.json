@@ -1,0 +1,10 @@
+{
+  "query": "When and where was the Miss World 2003 pageant held?",
+  "response": [
+    "doc_12064.txt",
+    "doc_6710.txt",
+    "doc_6526.txt",
+    "doc_18219.txt",
+    "doc_22783.txt"
+  ]
+}

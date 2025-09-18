@@ -1,0 +1,10 @@
+{
+  "query": "What historical events took place at Corregidor Island?",
+  "response": [
+    "doc_11632.txt",
+    "doc_11641.txt",
+    "doc_11638.txt",
+    "doc_11633.txt",
+    "doc_11631.txt"
+  ]
+}

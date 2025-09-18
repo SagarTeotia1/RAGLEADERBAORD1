@@ -1,0 +1,10 @@
+{
+  "query": "What is the significance of the name “Familiar” associated with a particular beer?",
+  "response": [
+    "doc_10215.txt",
+    "doc_10223.txt",
+    "doc_10209.txt",
+    "doc_10219.txt",
+    "doc_10222.txt"
+  ]
+}

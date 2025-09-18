@@ -1,0 +1,10 @@
+{
+  "query": "How was the letter “V” used by Winston Churchill, as mentioned in one of the linked articles?",
+  "response": [
+    "doc_14106.txt",
+    "doc_14101.txt",
+    "doc_14115.txt",
+    "doc_14099.txt",
+    "doc_14098.txt"
+  ]
+}

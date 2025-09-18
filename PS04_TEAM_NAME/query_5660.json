@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, how many Ryder Cup players are considered among the greatest of all time?",
+  "response": [
+    "doc_3287.txt",
+    "doc_3290.txt",
+    "doc_3286.txt",
+    "doc_3289.txt",
+    "doc_3288.txt"
+  ]
+}

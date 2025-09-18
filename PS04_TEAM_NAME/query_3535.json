@@ -1,0 +1,10 @@
+{
+  "query": "What historical event is being compared to the Red Scare?",
+  "response": [
+    "doc_2092.txt",
+    "doc_2095.txt",
+    "doc_2103.txt",
+    "doc_2098.txt",
+    "doc_2096.txt"
+  ]
+}

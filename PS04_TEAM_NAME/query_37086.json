@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is West Bengal’s position in terms of population within India?",
+  "response": [
+    "doc_15955.txt",
+    "doc_15956.txt",
+    "doc_15953.txt",
+    "doc_21705.txt",
+    "doc_15960.txt"
+  ]
+}

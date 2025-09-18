@@ -1,0 +1,10 @@
+{
+  "query": "What specific finding did the German scientists’ study reveal regarding sea level rise compared to previous 20-year periods?",
+  "response": [
+    "doc_16282.txt",
+    "doc_10328.txt",
+    "doc_10322.txt",
+    "doc_10318.txt",
+    "doc_10333.txt"
+  ]
+}

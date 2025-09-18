@@ -1,0 +1,10 @@
+{
+  "query": "When was the Ukrainian Parliament’s resolution on the Holodomor adopted?",
+  "response": [
+    "doc_17868.txt",
+    "doc_21971.txt",
+    "doc_3599.txt",
+    "doc_14687.txt",
+    "doc_3600.txt"
+  ]
+}

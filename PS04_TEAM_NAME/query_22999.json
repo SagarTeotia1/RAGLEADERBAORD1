@@ -1,0 +1,10 @@
+{
+  "query": "Which committee is responsible for the common foreign and security policy (CFSP) and the European security and defence policy (ESDP)?",
+  "response": [
+    "doc_13305.txt",
+    "doc_2409.txt",
+    "doc_13308.txt",
+    "doc_17355.txt",
+    "doc_13307.txt"
+  ]
+}

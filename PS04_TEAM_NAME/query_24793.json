@@ -1,0 +1,10 @@
+{
+  "query": "What musical work is arranged by Herman Finck and features Frank Sinatra?",
+  "response": [
+    "doc_9468.txt",
+    "doc_9454.txt",
+    "doc_9466.txt",
+    "doc_9462.txt",
+    "doc_9456.txt"
+  ]
+}

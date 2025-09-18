@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided articles, who currently holds the record for the most major victories – Jack Nicklaus or Tiger Woods?",
+  "response": [
+    "doc_3291.txt",
+    "doc_3304.txt",
+    "doc_3288.txt",
+    "doc_3289.txt",
+    "doc_3286.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What year was “The Haunting” (1999 film) released in the United States?",
+  "response": [
+    "doc_23795.txt",
+    "doc_23794.txt",
+    "doc_3728.txt",
+    "doc_3719.txt",
+    "doc_3726.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which novel does the passage reference when it states, “Reader, I married him”?",
+  "response": [
+    "doc_634.txt",
+    "doc_635.txt",
+    "doc_633.txt",
+    "doc_636.txt",
+    "doc_646.txt"
+  ]
+}

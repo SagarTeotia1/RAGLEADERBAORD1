@@ -1,0 +1,10 @@
+{
+  "query": "What language were the Hebrew Bible texts written in?",
+  "response": [
+    "doc_7132.txt",
+    "doc_15373.txt",
+    "doc_22399.txt",
+    "doc_15374.txt",
+    "doc_7131.txt"
+  ]
+}

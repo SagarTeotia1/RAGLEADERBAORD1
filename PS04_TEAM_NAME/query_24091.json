@@ -1,0 +1,10 @@
+{
+  "query": "What type of flower is called Texas sugarberry?",
+  "response": [
+    "doc_13977.txt",
+    "doc_13975.txt",
+    "doc_13965.txt",
+    "doc_13976.txt",
+    "doc_13966.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the currency used in France from 781 to 1794?",
+  "response": [
+    "doc_23004.txt",
+    "doc_2917.txt",
+    "doc_24220.txt",
+    "doc_10146.txt",
+    "doc_23006.txt"
+  ]
+}

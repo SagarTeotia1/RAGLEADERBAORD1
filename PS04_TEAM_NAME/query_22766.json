@@ -1,0 +1,10 @@
+{
+  "query": "Which artist covered “Tutti Frutti,” and what other musical acts are mentioned in the same article (e.g., Judas Priest, Metallica)?",
+  "response": [
+    "doc_13093.txt",
+    "doc_13101.txt",
+    "doc_13094.txt",
+    "doc_13091.txt",
+    "doc_13090.txt"
+  ]
+}

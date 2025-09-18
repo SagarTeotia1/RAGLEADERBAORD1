@@ -1,0 +1,10 @@
+{
+  "query": "In which rebellion did General Gordon and Li Hung Chang participate?",
+  "response": [
+    "doc_9854.txt",
+    "doc_9853.txt",
+    "doc_9843.txt",
+    "doc_9841.txt",
+    "doc_9847.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what type of actor was John Wayne described as in “True Grit”?",
+  "response": [
+    "doc_23288.txt",
+    "doc_23281.txt",
+    "doc_23278.txt",
+    "doc_23287.txt",
+    "doc_23279.txt"
+  ]
+}

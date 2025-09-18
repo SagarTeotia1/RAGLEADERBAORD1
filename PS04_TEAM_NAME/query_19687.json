@@ -1,0 +1,10 @@
+{
+  "query": "How did the Post Office initially handle mail transportation before the Kelly Act?",
+  "response": [
+    "doc_11372.txt",
+    "doc_11368.txt",
+    "doc_11369.txt",
+    "doc_11371.txt",
+    "doc_11370.txt"
+  ]
+}

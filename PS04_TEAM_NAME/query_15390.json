@@ -1,0 +1,10 @@
+{
+  "query": "With what animal did Samson kill a lion using only his bare hands?",
+  "response": [
+    "doc_8908.txt",
+    "doc_8909.txt",
+    "doc_8903.txt",
+    "doc_8902.txt",
+    "doc_8900.txt"
+  ]
+}

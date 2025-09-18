@@ -1,0 +1,10 @@
+{
+  "query": "What was happening nearby the car when Jones was observing?",
+  "response": [
+    "doc_1890.txt",
+    "doc_1887.txt",
+    "doc_15099.txt",
+    "doc_1889.txt",
+    "doc_1888.txt"
+  ]
+}

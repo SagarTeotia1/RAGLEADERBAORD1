@@ -1,0 +1,10 @@
+{
+  "query": "What is Katy from?",
+  "response": [
+    "doc_12612.txt",
+    "doc_12927.txt",
+    "doc_12613.txt",
+    "doc_22750.txt",
+    "doc_22745.txt"
+  ]
+}

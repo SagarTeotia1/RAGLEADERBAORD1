@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of Joseph’s daughter?",
+  "response": [
+    "doc_9130.txt",
+    "doc_9131.txt",
+    "doc_9133.txt",
+    "doc_9127.txt",
+    "doc_9128.txt"
+  ]
+}

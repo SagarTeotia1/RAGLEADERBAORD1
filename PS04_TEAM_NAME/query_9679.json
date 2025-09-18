@@ -1,0 +1,10 @@
+{
+  "query": "Which television series did Steven Bochco and David Milch collaborate on after “Hill Street Blues”?",
+  "response": [
+    "doc_5595.txt",
+    "doc_5601.txt",
+    "doc_5605.txt",
+    "doc_5602.txt",
+    "doc_5604.txt"
+  ]
+}

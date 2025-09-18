@@ -1,0 +1,10 @@
+{
+  "query": "How many stops were in the organ at the Marienkirche that Bach visited?",
+  "response": [
+    "doc_22033.txt",
+    "doc_22032.txt",
+    "doc_22034.txt",
+    "doc_18405.txt",
+    "doc_18410.txt"
+  ]
+}

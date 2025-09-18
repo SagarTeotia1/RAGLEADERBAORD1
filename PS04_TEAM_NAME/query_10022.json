@@ -1,0 +1,10 @@
+{
+  "query": "What types of food and goods are mentioned as being available in Delhi?",
+  "response": [
+    "doc_68.txt",
+    "doc_5800.txt",
+    "doc_5804.txt",
+    "doc_4105.txt",
+    "doc_1798.txt"
+  ]
+}

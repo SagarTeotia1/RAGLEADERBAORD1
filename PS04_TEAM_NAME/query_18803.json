@@ -1,0 +1,10 @@
+{
+  "query": "What degree did the individual attend Penn State for, and at what university did Val Demings earn her bachelor's degree?",
+  "response": [
+    "doc_10918.txt",
+    "doc_11697.txt",
+    "doc_8982.txt",
+    "doc_8986.txt",
+    "doc_8990.txt"
+  ]
+}

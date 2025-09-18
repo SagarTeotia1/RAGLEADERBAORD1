@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Daniel Boone’s remains after his wife, Rebecca, died in Missouri?",
+  "response": [
+    "doc_1746.txt",
+    "doc_1741.txt",
+    "doc_1751.txt",
+    "doc_1744.txt",
+    "doc_1743.txt"
+  ]
+}

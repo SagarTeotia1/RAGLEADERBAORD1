@@ -1,0 +1,10 @@
+{
+  "query": "What is the famous catchphrase used at the beginning of Charlotte Bront’s novel?",
+  "response": [
+    "doc_641.txt",
+    "doc_636.txt",
+    "doc_646.txt",
+    "doc_640.txt",
+    "doc_633.txt"
+  ]
+}

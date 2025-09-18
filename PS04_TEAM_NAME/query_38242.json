@@ -1,0 +1,10 @@
+{
+  "query": "What is the Empire State Plaza located in?",
+  "response": [
+    "doc_22435.txt",
+    "doc_22436.txt",
+    "doc_22431.txt",
+    "doc_22434.txt",
+    "doc_22424.txt"
+  ]
+}

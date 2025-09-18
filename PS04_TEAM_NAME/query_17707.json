@@ -1,0 +1,10 @@
+{
+  "query": "What is Karl von Kraft studying at the University of Heidelberg?",
+  "response": [
+    "doc_10274.txt",
+    "doc_10276.txt",
+    "doc_10273.txt",
+    "doc_10269.txt",
+    "doc_10280.txt"
+  ]
+}

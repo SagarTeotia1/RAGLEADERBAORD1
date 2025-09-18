@@ -1,0 +1,10 @@
+{
+  "query": "What was Sgt. Robert Takeo’s role in the 100th Infantry Battalion?",
+  "response": [
+    "doc_2970.txt",
+    "doc_6481.txt",
+    "doc_2976.txt",
+    "doc_2968.txt",
+    "doc_6482.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific concerns has the Commission repeatedly raised with the Turkish authorities regarding freedom of expression?",
+  "response": [
+    "doc_1831.txt",
+    "doc_20222.txt",
+    "doc_20668.txt",
+    "doc_17465.txt",
+    "doc_14543.txt"
+  ]
+}

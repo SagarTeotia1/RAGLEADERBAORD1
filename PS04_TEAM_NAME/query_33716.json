@@ -1,0 +1,10 @@
+{
+  "query": "How many world titles did Smith win as an Oklahoma State wrestler?",
+  "response": [
+    "doc_19637.txt",
+    "doc_20189.txt",
+    "doc_2012.txt",
+    "doc_15511.txt",
+    "doc_8678.txt"
+  ]
+}

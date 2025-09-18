@@ -1,0 +1,10 @@
+{
+  "query": "Which Californian bands are credited as pioneers of stoner rock?",
+  "response": [
+    "doc_10077.txt",
+    "doc_8025.txt",
+    "doc_8014.txt",
+    "doc_8026.txt",
+    "doc_8020.txt"
+  ]
+}

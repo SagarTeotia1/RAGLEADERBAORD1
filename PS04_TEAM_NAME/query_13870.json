@@ -1,0 +1,10 @@
+{
+  "query": "Which television series featured Courtney Thorne-Smith in a recurring role as Lyndsey McElroy?",
+  "response": [
+    "doc_8066.txt",
+    "doc_8067.txt",
+    "doc_7193.txt",
+    "doc_7194.txt",
+    "doc_1624.txt"
+  ]
+}

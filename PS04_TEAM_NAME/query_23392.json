@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Mariah Carey’s billboards in California?",
+  "response": [
+    "doc_13546.txt",
+    "doc_4606.txt",
+    "doc_11752.txt",
+    "doc_11748.txt",
+    "doc_11749.txt"
+  ]
+}

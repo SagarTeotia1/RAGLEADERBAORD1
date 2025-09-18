@@ -1,0 +1,10 @@
+{
+  "query": "What year was Inspector Harry Callahan introduced to the world through the film *Dirty Harry*?",
+  "response": [
+    "doc_19687.txt",
+    "doc_19686.txt",
+    "doc_19692.txt",
+    "doc_19690.txt",
+    "doc_19693.txt"
+  ]
+}

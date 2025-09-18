@@ -1,0 +1,10 @@
+{
+  "query": "What type of ecosystems are found in Alabama, according to the passage?",
+  "response": [
+    "doc_13607.txt",
+    "doc_13598.txt",
+    "doc_13604.txt",
+    "doc_13602.txt",
+    "doc_13597.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What year did Tiger Woods leave Stanford University to turn professional?",
+  "response": [
+    "doc_19635.txt",
+    "doc_19625.txt",
+    "doc_19624.txt",
+    "doc_19623.txt",
+    "doc_19627.txt"
+  ]
+}

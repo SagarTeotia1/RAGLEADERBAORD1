@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, who composed the opera *Cavalleria Rusticana*?",
+  "response": [
+    "doc_323.txt",
+    "doc_326.txt",
+    "doc_331.txt",
+    "doc_328.txt",
+    "doc_327.txt"
+  ]
+}

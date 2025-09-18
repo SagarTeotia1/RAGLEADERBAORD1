@@ -1,0 +1,10 @@
+{
+  "query": "What specific insult did Donald Trump use during a debate, referencing a previous comment made by Dan Quayle?",
+  "response": [
+    "doc_17412.txt",
+    "doc_17416.txt",
+    "doc_17411.txt",
+    "doc_17410.txt",
+    "doc_17414.txt"
+  ]
+}

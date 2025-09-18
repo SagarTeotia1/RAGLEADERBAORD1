@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, where can one find a picture of the Infanta in a blue dress?",
+  "response": [
+    "doc_9489.txt",
+    "doc_24100.txt",
+    "doc_9488.txt",
+    "doc_9482.txt",
+    "doc_21513.txt"
+  ]
+}

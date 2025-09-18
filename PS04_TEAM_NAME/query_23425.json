@@ -1,0 +1,10 @@
+{
+  "query": "When did Jefferson Davis’s inaugural address take place?",
+  "response": [
+    "doc_11833.txt",
+    "doc_2706.txt",
+    "doc_13597.txt",
+    "doc_13611.txt",
+    "doc_4980.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of book is described in the UD History of American Civilization Ph.D. Program Blog excerpt?",
+  "response": [
+    "doc_5108.txt",
+    "doc_16132.txt",
+    "doc_4171.txt",
+    "doc_14858.txt",
+    "doc_4166.txt"
+  ]
+}

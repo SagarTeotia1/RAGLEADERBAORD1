@@ -1,0 +1,10 @@
+{
+  "query": "Who co-wrote the song “Duke of Earl” alongside Phil Spector?",
+  "response": [
+    "doc_2783.txt",
+    "doc_2795.txt",
+    "doc_2796.txt",
+    "doc_2788.txt",
+    "doc_2790.txt"
+  ]
+}

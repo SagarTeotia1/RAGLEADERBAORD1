@@ -1,0 +1,10 @@
+{
+  "query": "What specific songs are mentioned as standouts in the \"Cat Funk\" set?",
+  "response": [
+    "doc_905.txt",
+    "doc_909.txt",
+    "doc_16541.txt",
+    "doc_17727.txt",
+    "doc_23306.txt"
+  ]
+}

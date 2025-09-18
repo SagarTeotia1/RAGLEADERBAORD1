@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Gandhi lead a march to the sea to protest the British monopoly on salt?",
+  "response": [
+    "doc_1415.txt",
+    "doc_1414.txt",
+    "doc_1403.txt",
+    "doc_1410.txt",
+    "doc_1412.txt"
+  ]
+}

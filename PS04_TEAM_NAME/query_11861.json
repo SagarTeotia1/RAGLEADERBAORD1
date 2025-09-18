@@ -1,0 +1,10 @@
+{
+  "query": "In what year did California establish its first rail line?",
+  "response": [
+    "doc_6899.txt",
+    "doc_19676.txt",
+    "doc_6902.txt",
+    "doc_19678.txt",
+    "doc_6888.txt"
+  ]
+}

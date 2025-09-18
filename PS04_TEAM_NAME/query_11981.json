@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary reason for the delay in the Regulation's implementation in 1998?",
+  "response": [
+    "doc_23845.txt",
+    "doc_16441.txt",
+    "doc_2635.txt",
+    "doc_13349.txt",
+    "doc_12477.txt"
+  ]
+}

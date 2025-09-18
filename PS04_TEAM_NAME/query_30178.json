@@ -1,0 +1,10 @@
+{
+  "query": "What percentage reduction is proposed for policy area 10, Direct Research, according to the PDB?",
+  "response": [
+    "doc_17552.txt",
+    "doc_17551.txt",
+    "doc_17613.txt",
+    "doc_17599.txt",
+    "doc_17601.txt"
+  ]
+}

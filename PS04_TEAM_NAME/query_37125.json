@@ -1,0 +1,10 @@
+{
+  "query": "Which organization sent David Livingstone to South Africa?",
+  "response": [
+    "doc_21713.txt",
+    "doc_21723.txt",
+    "doc_21715.txt",
+    "doc_21275.txt",
+    "doc_21280.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Besides Antietam, what other name was the Battle of Antietam known by, and where was it fought?",
+  "response": [
+    "doc_194.txt",
+    "doc_190.txt",
+    "doc_195.txt",
+    "doc_200.txt",
+    "doc_197.txt"
+  ]
+}

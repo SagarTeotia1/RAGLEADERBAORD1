@@ -1,0 +1,10 @@
+{
+  "query": "What image was used to begin and end the animated short “Coyote Falls”?",
+  "response": [
+    "doc_19212.txt",
+    "doc_19211.txt",
+    "doc_19213.txt",
+    "doc_19216.txt",
+    "doc_19215.txt"
+  ]
+}

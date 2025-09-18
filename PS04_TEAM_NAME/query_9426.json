@@ -1,0 +1,10 @@
+{
+  "query": "The Annual Redneck Games have been held in Malone, NY for nine years, starting in 2010.",
+  "response": [
+    "doc_5443.txt",
+    "doc_5442.txt",
+    "doc_5439.txt",
+    "doc_5440.txt",
+    "doc_5441.txt"
+  ]
+}

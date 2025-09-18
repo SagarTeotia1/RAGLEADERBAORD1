@@ -1,0 +1,10 @@
+{
+  "query": "What is the highest point in Oregon west of the Cascade Range?",
+  "response": [
+    "doc_3328.txt",
+    "doc_3329.txt",
+    "doc_3326.txt",
+    "doc_3325.txt",
+    "doc_3323.txt"
+  ]
+}

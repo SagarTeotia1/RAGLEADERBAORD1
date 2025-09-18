@@ -1,0 +1,10 @@
+{
+  "query": "What is the rapporteur’s primary concern regarding the Council’s proposed changes to the Regulation?",
+  "response": [
+    "doc_15608.txt",
+    "doc_15607.txt",
+    "doc_15606.txt",
+    "doc_14226.txt",
+    "doc_9874.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to Truman Capote, what was Nelle Harper Lee intending to write after the style of *In Cold Blood*?",
+  "response": [
+    "doc_3027.txt",
+    "doc_3023.txt",
+    "doc_3032.txt",
+    "doc_3033.txt",
+    "doc_3029.txt"
+  ]
+}

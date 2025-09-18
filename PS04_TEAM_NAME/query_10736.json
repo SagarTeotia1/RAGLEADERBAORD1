@@ -1,0 +1,10 @@
+{
+  "query": "Who is credited with conceiving the initial plan for the Pearl Harbor attack?",
+  "response": [
+    "doc_6220.txt",
+    "doc_6215.txt",
+    "doc_6218.txt",
+    "doc_6217.txt",
+    "doc_6221.txt"
+  ]
+}

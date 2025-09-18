@@ -1,0 +1,10 @@
+{
+  "query": "How was Ralph Waldo Ellison named, and who was he named after?",
+  "response": [
+    "doc_14074.txt",
+    "doc_14087.txt",
+    "doc_14077.txt",
+    "doc_14073.txt",
+    "doc_14088.txt"
+  ]
+}

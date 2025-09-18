@@ -1,0 +1,10 @@
+{
+  "query": "What types of items were airlifted into West Berlin?",
+  "response": [
+    "doc_875.txt",
+    "doc_876.txt",
+    "doc_886.txt",
+    "doc_881.txt",
+    "doc_872.txt"
+  ]
+}

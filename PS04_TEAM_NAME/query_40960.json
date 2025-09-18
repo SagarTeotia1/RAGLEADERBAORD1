@@ -1,0 +1,10 @@
+{
+  "query": "What legal policy was adopted by officials regarding the Arctic and Antarctic regions?",
+  "response": [
+    "doc_23969.txt",
+    "doc_3409.txt",
+    "doc_10317.txt",
+    "doc_3417.txt",
+    "doc_15934.txt"
+  ]
+}

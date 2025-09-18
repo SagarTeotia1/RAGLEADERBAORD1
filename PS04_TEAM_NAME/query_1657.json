@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what phrase did Dryden use to describe Native Americans?",
+  "response": [
+    "doc_15358.txt",
+    "doc_15356.txt",
+    "doc_15357.txt",
+    "doc_15362.txt",
+    "doc_15359.txt"
+  ]
+}

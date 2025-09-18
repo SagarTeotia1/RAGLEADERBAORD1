@@ -1,0 +1,10 @@
+{
+  "query": "Which country has won the most medals at the Winter Olympics?",
+  "response": [
+    "doc_15513.txt",
+    "doc_15508.txt",
+    "doc_15514.txt",
+    "doc_15517.txt",
+    "doc_15510.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the European Parliament’s stance on the trial of former Khmer Rouge leaders, and what is the rationale behind this stance?",
+  "response": [
+    "doc_15280.txt",
+    "doc_15279.txt",
+    "doc_4061.txt",
+    "doc_5847.txt",
+    "doc_5846.txt"
+  ]
+}

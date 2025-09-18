@@ -1,0 +1,10 @@
+{
+  "query": "What happened to space travel in Russia for approximately three months?",
+  "response": [
+    "doc_613.txt",
+    "doc_607.txt",
+    "doc_603.txt",
+    "doc_604.txt",
+    "doc_612.txt"
+  ]
+}

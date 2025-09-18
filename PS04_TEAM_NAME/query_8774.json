@@ -1,0 +1,10 @@
+{
+  "query": "According to the article, what was the situation faced by the writers of *The West Wing*?",
+  "response": [
+    "doc_5057.txt",
+    "doc_13636.txt",
+    "doc_5058.txt",
+    "doc_15016.txt",
+    "doc_19251.txt"
+  ]
+}

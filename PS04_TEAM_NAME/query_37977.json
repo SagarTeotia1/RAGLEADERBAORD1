@@ -1,0 +1,10 @@
+{
+  "query": "During whose reign did Sir Thomas Maleore finish his work?",
+  "response": [
+    "doc_22255.txt",
+    "doc_22251.txt",
+    "doc_22248.txt",
+    "doc_22252.txt",
+    "doc_22246.txt"
+  ]
+}

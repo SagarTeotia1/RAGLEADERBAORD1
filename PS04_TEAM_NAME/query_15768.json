@@ -1,0 +1,10 @@
+{
+  "query": "What documents were referenced alongside the Commission’s report on the follow-up to the discharge for 2008?",
+  "response": [
+    "doc_13303.txt",
+    "doc_17534.txt",
+    "doc_9105.txt",
+    "doc_23214.txt",
+    "doc_9139.txt"
+  ]
+}

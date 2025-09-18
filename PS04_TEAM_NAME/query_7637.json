@@ -1,0 +1,10 @@
+{
+  "query": "Who reprised their role as Batman in the film?",
+  "response": [
+    "doc_4446.txt",
+    "doc_21619.txt",
+    "doc_21622.txt",
+    "doc_21617.txt",
+    "doc_21620.txt"
+  ]
+}

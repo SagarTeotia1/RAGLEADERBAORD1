@@ -1,0 +1,10 @@
+{
+  "query": "Who did King Danaus condemn Daedalus and his son Icarus for?",
+  "response": [
+    "doc_18204.txt",
+    "doc_18200.txt",
+    "doc_18207.txt",
+    "doc_18209.txt",
+    "doc_18203.txt"
+  ]
+}

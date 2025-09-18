@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is Oprah Winfrey associated with?",
+  "response": [
+    "doc_4086.txt",
+    "doc_4091.txt",
+    "doc_4099.txt",
+    "doc_4090.txt",
+    "doc_11079.txt"
+  ]
+}

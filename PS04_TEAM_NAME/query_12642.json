@@ -1,0 +1,10 @@
+{
+  "query": "What types of motifs are found in the Basque country, according to the provided links?",
+  "response": [
+    "doc_1007.txt",
+    "doc_1005.txt",
+    "doc_1006.txt",
+    "doc_1004.txt",
+    "doc_1001.txt"
+  ]
+}

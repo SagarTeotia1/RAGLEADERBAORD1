@@ -1,0 +1,10 @@
+{
+  "query": "According to the Wall Street Journal, what specific action is Goldman Sachs allegedly taking to manipulate aluminium prices?",
+  "response": [
+    "doc_6940.txt",
+    "doc_24216.txt",
+    "doc_10601.txt",
+    "doc_19699.txt",
+    "doc_24213.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What specific actions does the European Parliament suggest to promote European films?",
+  "response": [
+    "doc_19149.txt",
+    "doc_5640.txt",
+    "doc_5639.txt",
+    "doc_2148.txt",
+    "doc_19418.txt"
+  ]
+}

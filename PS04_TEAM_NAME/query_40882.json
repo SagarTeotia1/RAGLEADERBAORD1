@@ -1,0 +1,10 @@
+{
+  "query": "In what region of the United States is Arizona located?",
+  "response": [
+    "doc_9335.txt",
+    "doc_9333.txt",
+    "doc_9331.txt",
+    "doc_9338.txt",
+    "doc_23889.txt"
+  ]
+}

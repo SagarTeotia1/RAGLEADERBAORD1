@@ -1,0 +1,10 @@
+{
+  "query": "According to the Live Science article, what is a characteristic of Nostradamus’s prophecies?",
+  "response": [
+    "doc_2861.txt",
+    "doc_14711.txt",
+    "doc_14717.txt",
+    "doc_15892.txt",
+    "doc_2862.txt"
+  ]
+}

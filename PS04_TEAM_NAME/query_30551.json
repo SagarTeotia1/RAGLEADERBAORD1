@@ -1,0 +1,10 @@
+{
+  "query": "Besides *Robinson Crusoe*, name two other novels written by Daniel Defoe.",
+  "response": [
+    "doc_17757.txt",
+    "doc_17762.txt",
+    "doc_17769.txt",
+    "doc_17763.txt",
+    "doc_17754.txt"
+  ]
+}

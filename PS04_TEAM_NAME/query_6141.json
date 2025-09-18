@@ -1,0 +1,10 @@
+{
+  "query": "Which NFL team did Paul Jappe play for when they won the 1927 NFL Championship?",
+  "response": [
+    "doc_22642.txt",
+    "doc_22636.txt",
+    "doc_12998.txt",
+    "doc_12993.txt",
+    "doc_6197.txt"
+  ]
+}

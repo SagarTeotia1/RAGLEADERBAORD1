@@ -1,0 +1,10 @@
+{
+  "query": "Who was Sergio Vieira de Mello, and what role did he have?",
+  "response": [
+    "doc_15235.txt",
+    "doc_19239.txt",
+    "doc_15236.txt",
+    "doc_16647.txt",
+    "doc_15237.txt"
+  ]
+}

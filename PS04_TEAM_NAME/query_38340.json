@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of the Commission’s recent action strategy for Africa?",
+  "response": [
+    "doc_22490.txt",
+    "doc_10522.txt",
+    "doc_17841.txt",
+    "doc_21633.txt",
+    "doc_19782.txt"
+  ]
+}

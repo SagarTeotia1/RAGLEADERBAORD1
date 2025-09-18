@@ -1,0 +1,10 @@
+{
+  "query": "During which century did the Kon-baung Dynasty rule?",
+  "response": [
+    "doc_15850.txt",
+    "doc_15954.txt",
+    "doc_20654.txt",
+    "doc_1193.txt",
+    "doc_15847.txt"
+  ]
+}

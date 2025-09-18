@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of the report discussed in the Committee on Development?",
+  "response": [
+    "doc_15857.txt",
+    "doc_15929.txt",
+    "doc_18529.txt",
+    "doc_9177.txt",
+    "doc_13305.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What action does Rule 152 outline if disturbances threaten the business of the House?",
+  "response": [
+    "doc_1832.txt",
+    "doc_13261.txt",
+    "doc_4009.txt",
+    "doc_13260.txt",
+    "doc_7029.txt"
+  ]
+}

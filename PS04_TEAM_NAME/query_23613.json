@@ -1,0 +1,10 @@
+{
+  "query": "What kind of troop was the Boy Scout “Rose” earning a merit badge in?",
+  "response": [
+    "doc_15825.txt",
+    "doc_3959.txt",
+    "doc_13695.txt",
+    "doc_3957.txt",
+    "doc_13681.txt"
+  ]
+}

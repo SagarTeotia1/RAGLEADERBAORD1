@@ -1,0 +1,10 @@
+{
+  "query": "What film featured Warren Beatty and Diane Keaton?",
+  "response": [
+    "doc_4872.txt",
+    "doc_4875.txt",
+    "doc_4871.txt",
+    "doc_4876.txt",
+    "doc_4873.txt"
+  ]
+}

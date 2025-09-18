@@ -1,0 +1,10 @@
+{
+  "query": "What authors are mentioned in connection with Tennessee Williams according to the provided links?",
+  "response": [
+    "doc_14083.txt",
+    "doc_5956.txt",
+    "doc_2508.txt",
+    "doc_5959.txt",
+    "doc_2511.txt"
+  ]
+}

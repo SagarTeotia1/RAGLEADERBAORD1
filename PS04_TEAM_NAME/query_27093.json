@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the primary airport in Saudi Arabia?",
+  "response": [
+    "doc_15731.txt",
+    "doc_15722.txt",
+    "doc_15716.txt",
+    "doc_15725.txt",
+    "doc_15723.txt"
+  ]
+}

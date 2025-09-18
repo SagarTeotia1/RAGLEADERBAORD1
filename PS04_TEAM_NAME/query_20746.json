@@ -1,0 +1,10 @@
+{
+  "query": "What special investigation was conducted by the secret police regarding the Lubovitcher Jewish community?",
+  "response": [
+    "doc_11996.txt",
+    "doc_11980.txt",
+    "doc_11992.txt",
+    "doc_11981.txt",
+    "doc_11982.txt"
+  ]
+}

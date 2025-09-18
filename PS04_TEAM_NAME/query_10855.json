@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what are the fees associated with registering a yacht on the Croatian shipping register, depending on its origin?",
+  "response": [
+    "doc_6291.txt",
+    "doc_21468.txt",
+    "doc_15349.txt",
+    "doc_12075.txt",
+    "doc_12088.txt"
+  ]
+}

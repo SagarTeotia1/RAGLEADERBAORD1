@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate size of the Havasupai Reservation?",
+  "response": [
+    "doc_23894.txt",
+    "doc_23889.txt",
+    "doc_23891.txt",
+    "doc_23895.txt",
+    "doc_23888.txt"
+  ]
+}

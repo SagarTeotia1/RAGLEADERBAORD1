@@ -1,0 +1,10 @@
+{
+  "query": "What was Marvin Mandel’s role in the Fifth District in 1962?",
+  "response": [
+    "doc_5973.txt",
+    "doc_22762.txt",
+    "doc_3814.txt",
+    "doc_22761.txt",
+    "doc_12270.txt"
+  ]
+}

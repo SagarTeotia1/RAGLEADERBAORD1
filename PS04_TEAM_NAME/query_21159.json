@@ -1,0 +1,10 @@
+{
+  "query": "What was the original purpose of the building located at 68 High Street?",
+  "response": [
+    "doc_22827.txt",
+    "doc_7958.txt",
+    "doc_11199.txt",
+    "doc_22828.txt",
+    "doc_4177.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What flavor coffee is described as combining Irish cream with hazelnut?",
+  "response": [
+    "doc_23959.txt",
+    "doc_23957.txt",
+    "doc_23462.txt",
+    "doc_19575.txt",
+    "doc_23958.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What college did alumni of the Nickelodeon Animation Studio attend?",
+  "response": [
+    "doc_20438.txt",
+    "doc_8982.txt",
+    "doc_20445.txt",
+    "doc_20444.txt",
+    "doc_20441.txt"
+  ]
+}

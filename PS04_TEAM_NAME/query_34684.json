@@ -1,0 +1,10 @@
+{
+  "query": "Who was Bill Bowerman, and what was his connection to Nike?",
+  "response": [
+    "doc_2658.txt",
+    "doc_20192.txt",
+    "doc_20203.txt",
+    "doc_20189.txt",
+    "doc_20199.txt"
+  ]
+}

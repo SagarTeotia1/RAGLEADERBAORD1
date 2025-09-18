@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what article of the Treaty establishing the European Community (TEC) was used as the legal basis for the proposed regulation?",
+  "response": [
+    "doc_14821.txt",
+    "doc_19662.txt",
+    "doc_20764.txt",
+    "doc_21822.txt",
+    "doc_20831.txt"
+  ]
+}

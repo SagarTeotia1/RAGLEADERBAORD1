@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, how did written language come to Russia?",
+  "response": [
+    "doc_7211.txt",
+    "doc_7213.txt",
+    "doc_15373.txt",
+    "doc_15375.txt",
+    "doc_15374.txt"
+  ]
+}

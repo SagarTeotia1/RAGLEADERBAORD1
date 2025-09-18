@@ -1,0 +1,10 @@
+{
+  "query": "Which organization was established as a result of the Helsinki Final Act?",
+  "response": [
+    "doc_15932.txt",
+    "doc_15944.txt",
+    "doc_15940.txt",
+    "doc_15934.txt",
+    "doc_15930.txt"
+  ]
+}

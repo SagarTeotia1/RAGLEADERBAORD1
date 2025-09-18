@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the Anglican Diocese highlighted in one of the linked articles, and what region does it serve?",
+  "response": [
+    "doc_5311.txt",
+    "doc_15619.txt",
+    "doc_1779.txt",
+    "doc_4756.txt",
+    "doc_9256.txt"
+  ]
+}

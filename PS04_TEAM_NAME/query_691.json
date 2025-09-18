@@ -1,0 +1,10 @@
+{
+  "query": "What was the purpose of Hugh's Chicken Run campaign?",
+  "response": [
+    "doc_218.txt",
+    "doc_19109.txt",
+    "doc_211.txt",
+    "doc_19112.txt",
+    "doc_4782.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where is Seal Island located geographically?",
+  "response": [
+    "doc_139.txt",
+    "doc_9615.txt",
+    "doc_16230.txt",
+    "doc_9614.txt",
+    "doc_9621.txt"
+  ]
+}

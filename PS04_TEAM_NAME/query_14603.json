@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, what is the approximate age of the granite intrusions that occurred in Scotland?",
+  "response": [
+    "doc_8440.txt",
+    "doc_8432.txt",
+    "doc_378.txt",
+    "doc_374.txt",
+    "doc_386.txt"
+  ]
+}

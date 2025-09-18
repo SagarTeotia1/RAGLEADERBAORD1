@@ -1,0 +1,10 @@
+{
+  "query": "What is a notable location associated with Oxford, mentioned in the provided links?",
+  "response": [
+    "doc_5308.txt",
+    "doc_5314.txt",
+    "doc_5309.txt",
+    "doc_5312.txt",
+    "doc_5315.txt"
+  ]
+}

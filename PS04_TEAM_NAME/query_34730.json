@@ -1,0 +1,10 @@
+{
+  "query": "When did Danish health authorities first recognize a case of work-related cancer linked to aircraft engine emissions?",
+  "response": [
+    "doc_20221.txt",
+    "doc_9879.txt",
+    "doc_10305.txt",
+    "doc_12225.txt",
+    "doc_23489.txt"
+  ]
+}

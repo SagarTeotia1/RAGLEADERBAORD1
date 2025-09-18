@@ -1,0 +1,10 @@
+{
+  "query": "What was the French occupation of Pondichry related to?",
+  "response": [
+    "doc_18987.txt",
+    "doc_1412.txt",
+    "doc_18986.txt",
+    "doc_1418.txt",
+    "doc_8373.txt"
+  ]
+}

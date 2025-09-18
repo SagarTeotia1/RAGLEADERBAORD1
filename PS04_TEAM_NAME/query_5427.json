@@ -1,0 +1,10 @@
+{
+  "query": "What two rivers meet just west of Antioch?",
+  "response": [
+    "doc_3145.txt",
+    "doc_3147.txt",
+    "doc_3156.txt",
+    "doc_3153.txt",
+    "doc_3149.txt"
+  ]
+}

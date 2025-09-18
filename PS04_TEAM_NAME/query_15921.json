@@ -1,0 +1,10 @@
+{
+  "query": "According to the sources, when was Jack Kerouac’s novel *On the Road* first published?",
+  "response": [
+    "doc_9241.txt",
+    "doc_9243.txt",
+    "doc_9228.txt",
+    "doc_9229.txt",
+    "doc_9233.txt"
+  ]
+}

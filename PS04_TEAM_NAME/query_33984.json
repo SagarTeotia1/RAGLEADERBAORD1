@@ -1,0 +1,10 @@
+{
+  "query": "Who was the tyrannical Greek-Syrian Seleucid King mentioned in the passage?",
+  "response": [
+    "doc_19763.txt",
+    "doc_19764.txt",
+    "doc_19774.txt",
+    "doc_19767.txt",
+    "doc_19758.txt"
+  ]
+}

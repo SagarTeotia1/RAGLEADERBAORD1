@@ -1,0 +1,10 @@
+{
+  "query": "What types of artists are mentioned in the passage, such as Nicholas Hilliard?",
+  "response": [
+    "doc_24106.txt",
+    "doc_24102.txt",
+    "doc_24101.txt",
+    "doc_21507.txt",
+    "doc_24107.txt"
+  ]
+}

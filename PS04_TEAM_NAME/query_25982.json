@@ -1,0 +1,10 @@
+{
+  "query": "What roles did William Shatner star in alongside Christopher Plummer?",
+  "response": [
+    "doc_15115.txt",
+    "doc_15122.txt",
+    "doc_15118.txt",
+    "doc_15121.txt",
+    "doc_15114.txt"
+  ]
+}

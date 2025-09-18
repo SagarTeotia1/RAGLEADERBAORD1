@@ -1,0 +1,10 @@
+{
+  "query": "What university was Rob Cover previously a Senior Lecturer at?",
+  "response": [
+    "doc_8986.txt",
+    "doc_1781.txt",
+    "doc_5309.txt",
+    "doc_1765.txt",
+    "doc_14662.txt"
+  ]
+}

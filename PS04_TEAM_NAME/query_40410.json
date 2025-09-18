@@ -1,0 +1,10 @@
+{
+  "query": "What type of budgeting is the Agency’s budget intended to be based on?",
+  "response": [
+    "doc_7813.txt",
+    "doc_23660.txt",
+    "doc_23657.txt",
+    "doc_23642.txt",
+    "doc_8155.txt"
+  ]
+}

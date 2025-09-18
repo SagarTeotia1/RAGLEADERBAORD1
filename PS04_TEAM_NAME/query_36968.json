@@ -1,0 +1,10 @@
+{
+  "query": "When was the player traded from the Boston Cannons to the Florida Launch?",
+  "response": [
+    "doc_15540.txt",
+    "doc_1993.txt",
+    "doc_23063.txt",
+    "doc_23060.txt",
+    "doc_5573.txt"
+  ]
+}

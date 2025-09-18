@@ -1,0 +1,10 @@
+{
+  "query": "According to the Versailles Treaty, what restrictions were placed on the German army?",
+  "response": [
+    "doc_10770.txt",
+    "doc_10774.txt",
+    "doc_10771.txt",
+    "doc_23517.txt",
+    "doc_10773.txt"
+  ]
+}

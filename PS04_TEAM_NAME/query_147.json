@@ -1,0 +1,10 @@
+{
+  "query": "What city is known as the “natural pharmacy store” and “Henan rural medicine”?",
+  "response": [
+    "doc_39.txt",
+    "doc_65.txt",
+    "doc_71.txt",
+    "doc_66.txt",
+    "doc_67.txt"
+  ]
+}

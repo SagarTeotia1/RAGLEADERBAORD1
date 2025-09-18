@@ -1,0 +1,10 @@
+{
+  "query": "What role did Eve Arden play in the movie *Mildred Pierce*?",
+  "response": [
+    "doc_23562.txt",
+    "doc_23561.txt",
+    "doc_16189.txt",
+    "doc_4587.txt",
+    "doc_731.txt"
+  ]
+}

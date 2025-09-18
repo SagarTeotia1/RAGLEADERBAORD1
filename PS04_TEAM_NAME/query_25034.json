@@ -1,0 +1,10 @@
+{
+  "query": "What was the worldwide box office earnings of “Carol”?",
+  "response": [
+    "doc_14549.txt",
+    "doc_14548.txt",
+    "doc_11433.txt",
+    "doc_11425.txt",
+    "doc_14546.txt"
+  ]
+}

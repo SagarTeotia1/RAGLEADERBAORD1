@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the novel *Kill a Mockingbird* published?",
+  "response": [
+    "doc_14275.txt",
+    "doc_3033.txt",
+    "doc_3026.txt",
+    "doc_3032.txt",
+    "doc_14276.txt"
+  ]
+}

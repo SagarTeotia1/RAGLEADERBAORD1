@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the game where Mike Eruzione scored a goal against the Soviets?",
+  "response": [
+    "doc_11353.txt",
+    "doc_11342.txt",
+    "doc_11358.txt",
+    "doc_11351.txt",
+    "doc_11347.txt"
+  ]
+}

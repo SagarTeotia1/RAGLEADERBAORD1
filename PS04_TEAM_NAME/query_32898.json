@@ -1,0 +1,10 @@
+{
+  "query": "What nickname did Lance Armstrong earn due to his cycling performance?",
+  "response": [
+    "doc_19167.txt",
+    "doc_19164.txt",
+    "doc_19172.txt",
+    "doc_19169.txt",
+    "doc_19166.txt"
+  ]
+}

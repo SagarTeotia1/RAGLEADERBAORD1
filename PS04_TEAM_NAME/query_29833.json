@@ -1,0 +1,10 @@
+{
+  "query": "What was the European Council’s assessment of the results from the referendums in France and the Netherlands regarding the Constitution?",
+  "response": [
+    "doc_17342.txt",
+    "doc_17378.txt",
+    "doc_14304.txt",
+    "doc_17394.txt",
+    "doc_17368.txt"
+  ]
+}

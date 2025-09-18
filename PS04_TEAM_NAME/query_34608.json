@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Robert Allen Iger’s compensation in 2015?",
+  "response": [
+    "doc_8410.txt",
+    "doc_8408.txt",
+    "doc_20141.txt",
+    "doc_20140.txt",
+    "doc_8412.txt"
+  ]
+}

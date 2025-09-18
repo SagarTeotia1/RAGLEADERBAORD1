@@ -1,0 +1,10 @@
+{
+  "query": "What is the height of Angel Falls?",
+  "response": [
+    "doc_8850.txt",
+    "doc_1342.txt",
+    "doc_23421.txt",
+    "doc_8851.txt",
+    "doc_1343.txt"
+  ]
+}

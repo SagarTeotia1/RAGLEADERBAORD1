@@ -1,0 +1,10 @@
+{
+  "query": "How many kings of France did Catherine de Medici have?",
+  "response": [
+    "doc_23746.txt",
+    "doc_23748.txt",
+    "doc_23750.txt",
+    "doc_23753.txt",
+    "doc_23747.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was Apollo the god of?",
+  "response": [
+    "doc_15661.txt",
+    "doc_15651.txt",
+    "doc_15662.txt",
+    "doc_15649.txt",
+    "doc_15658.txt"
+  ]
+}

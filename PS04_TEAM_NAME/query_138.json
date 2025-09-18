@@ -1,0 +1,10 @@
+{
+  "query": "Where is the capital of the prefecture located, and what is its approximate distance from Chengdu?",
+  "response": [
+    "doc_65.txt",
+    "doc_66.txt",
+    "doc_67.txt",
+    "doc_16758.txt",
+    "doc_68.txt"
+  ]
+}

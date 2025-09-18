@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, what role did First Nations, Inuit, and Métis Canadians play in the Canadian military?",
+  "response": [
+    "doc_21264.txt",
+    "doc_10051.txt",
+    "doc_10056.txt",
+    "doc_10055.txt",
+    "doc_9250.txt"
+  ]
+}

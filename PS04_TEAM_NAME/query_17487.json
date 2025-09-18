@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which capital city is located in Algeria and has nearly 3 million inhabitants?",
+  "response": [
+    "doc_10128.txt",
+    "doc_10129.txt",
+    "doc_10132.txt",
+    "doc_10127.txt",
+    "doc_10134.txt"
+  ]
+}

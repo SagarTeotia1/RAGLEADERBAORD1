@@ -1,0 +1,10 @@
+{
+  "query": "What initiative is the Commission promoting regarding parking for people with disabilities?",
+  "response": [
+    "doc_23706.txt",
+    "doc_23707.txt",
+    "doc_5583.txt",
+    "doc_19051.txt",
+    "doc_15586.txt"
+  ]
+}

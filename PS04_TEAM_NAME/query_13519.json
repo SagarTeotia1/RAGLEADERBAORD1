@@ -1,0 +1,10 @@
+{
+  "query": "What color is often associated with a lion, representing royal beasts in England?",
+  "response": [
+    "doc_7904.txt",
+    "doc_7892.txt",
+    "doc_7903.txt",
+    "doc_7891.txt",
+    "doc_7893.txt"
+  ]
+}

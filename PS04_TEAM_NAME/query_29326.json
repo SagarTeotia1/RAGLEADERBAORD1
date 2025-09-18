@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the movie *Tomorrow Never Dies* released?",
+  "response": [
+    "doc_17068.txt",
+    "doc_17067.txt",
+    "doc_17075.txt",
+    "doc_17070.txt",
+    "doc_17074.txt"
+  ]
+}

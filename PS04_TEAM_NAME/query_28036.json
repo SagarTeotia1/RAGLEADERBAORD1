@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of Babymetal’s debut major single?",
+  "response": [
+    "doc_16279.txt",
+    "doc_11763.txt",
+    "doc_22674.txt",
+    "doc_6766.txt",
+    "doc_6767.txt"
+  ]
+}

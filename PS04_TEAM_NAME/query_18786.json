@@ -1,0 +1,10 @@
+{
+  "query": "What principle does the author of the question believe Spain is violating?",
+  "response": [
+    "doc_10907.txt",
+    "doc_7624.txt",
+    "doc_15776.txt",
+    "doc_22385.txt",
+    "doc_16825.txt"
+  ]
+}

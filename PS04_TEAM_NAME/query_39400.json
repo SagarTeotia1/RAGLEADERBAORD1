@@ -1,0 +1,10 @@
+{
+  "query": "What was Curt Flood’s year of birth?",
+  "response": [
+    "doc_23059.txt",
+    "doc_15808.txt",
+    "doc_4024.txt",
+    "doc_4025.txt",
+    "doc_23054.txt"
+  ]
+}

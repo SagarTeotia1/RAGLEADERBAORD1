@@ -1,0 +1,10 @@
+{
+  "query": "Which specific model names fall under the “Tioga” category of recreational vehicles?",
+  "response": [
+    "doc_21857.txt",
+    "doc_21859.txt",
+    "doc_21858.txt",
+    "doc_21861.txt",
+    "doc_21856.txt"
+  ]
+}

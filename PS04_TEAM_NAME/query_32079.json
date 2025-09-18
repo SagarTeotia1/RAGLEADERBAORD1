@@ -1,0 +1,10 @@
+{
+  "query": "According to the article, how long does the refugee screening process in the US typically last?",
+  "response": [
+    "doc_18700.txt",
+    "doc_18698.txt",
+    "doc_12537.txt",
+    "doc_1428.txt",
+    "doc_18690.txt"
+  ]
+}

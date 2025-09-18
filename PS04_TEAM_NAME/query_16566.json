@@ -1,0 +1,10 @@
+{
+  "query": "Which species of fish are found in the largest concentrations in the Eastern Bering Sea?",
+  "response": [
+    "doc_9618.txt",
+    "doc_9620.txt",
+    "doc_9617.txt",
+    "doc_9609.txt",
+    "doc_9610.txt"
+  ]
+}

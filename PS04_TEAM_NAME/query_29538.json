@@ -1,0 +1,10 @@
+{
+  "query": "In what year did *The Beverly Hillbillies* originally air?",
+  "response": [
+    "doc_17181.txt",
+    "doc_17179.txt",
+    "doc_17186.txt",
+    "doc_17175.txt",
+    "doc_17183.txt"
+  ]
+}

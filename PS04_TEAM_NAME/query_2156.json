@@ -1,0 +1,10 @@
+{
+  "query": "How hot is the atmosphere above Jupiter’s Great Red Spot?",
+  "response": [
+    "doc_1289.txt",
+    "doc_1281.txt",
+    "doc_1282.txt",
+    "doc_1290.txt",
+    "doc_1280.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which actor played Elizabeth I in the 2005 miniseries “The Virgin Queen”?",
+  "response": [
+    "doc_5320.txt",
+    "doc_24100.txt",
+    "doc_24099.txt",
+    "doc_458.txt",
+    "doc_12638.txt"
+  ]
+}

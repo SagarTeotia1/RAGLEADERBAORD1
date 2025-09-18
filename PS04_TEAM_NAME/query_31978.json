@@ -1,0 +1,10 @@
+{
+  "query": "What show does Tim Allen currently host, according to the provided text?",
+  "response": [
+    "doc_18628.txt",
+    "doc_18636.txt",
+    "doc_18629.txt",
+    "doc_18635.txt",
+    "doc_18634.txt"
+  ]
+}

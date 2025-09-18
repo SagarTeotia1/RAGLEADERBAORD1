@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the recovery center that was renamed in honor of Betty Ford?",
+  "response": [
+    "doc_435.txt",
+    "doc_438.txt",
+    "doc_444.txt",
+    "doc_437.txt",
+    "doc_433.txt"
+  ]
+}

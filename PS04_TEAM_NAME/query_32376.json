@@ -1,0 +1,10 @@
+{
+  "query": "Which motion picture won the Academy Award for Best Documentary Feature?",
+  "response": [
+    "doc_22716.txt",
+    "doc_4924.txt",
+    "doc_16189.txt",
+    "doc_22753.txt",
+    "doc_4919.txt"
+  ]
+}

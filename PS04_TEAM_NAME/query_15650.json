@@ -1,0 +1,10 @@
+{
+  "query": "What is Anne Miano known for?",
+  "response": [
+    "doc_10470.txt",
+    "doc_10468.txt",
+    "doc_10462.txt",
+    "doc_10459.txt",
+    "doc_10460.txt"
+  ]
+}

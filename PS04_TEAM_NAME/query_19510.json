@@ -1,0 +1,10 @@
+{
+  "query": "What is Mario Williams' current team?",
+  "response": [
+    "doc_11286.txt",
+    "doc_23063.txt",
+    "doc_1994.txt",
+    "doc_5576.txt",
+    "doc_5577.txt"
+  ]
+}

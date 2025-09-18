@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, how did Francis Ford Coppola ensure his niece’s safety on the set of *The Godfather Part II*?",
+  "response": [
+    "doc_10924.txt",
+    "doc_10923.txt",
+    "doc_10929.txt",
+    "doc_10925.txt",
+    "doc_10926.txt"
+  ]
+}

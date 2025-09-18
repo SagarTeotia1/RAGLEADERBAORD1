@@ -1,0 +1,10 @@
+{
+  "query": "What procedure was used for the debate and vote on the “Report on the situation as regards fundamental rights in the European Union (2002)”?",
+  "response": [
+    "doc_21000.txt",
+    "doc_19820.txt",
+    "doc_4666.txt",
+    "doc_8815.txt",
+    "doc_11789.txt"
+  ]
+}

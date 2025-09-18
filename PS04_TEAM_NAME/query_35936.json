@@ -1,0 +1,10 @@
+{
+  "query": "What geographical location is associated with the “Frozen Niagara” feature of Mammoth Cave?",
+  "response": [
+    "doc_20938.txt",
+    "doc_20939.txt",
+    "doc_20954.txt",
+    "doc_20949.txt",
+    "doc_20948.txt"
+  ]
+}

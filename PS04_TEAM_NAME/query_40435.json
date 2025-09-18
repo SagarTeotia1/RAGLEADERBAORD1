@@ -1,0 +1,10 @@
+{
+  "query": "What two documents should be referenced as the legal basis for establishing a new EU agency?",
+  "response": [
+    "doc_23653.txt",
+    "doc_17373.txt",
+    "doc_23643.txt",
+    "doc_23655.txt",
+    "doc_23623.txt"
+  ]
+}

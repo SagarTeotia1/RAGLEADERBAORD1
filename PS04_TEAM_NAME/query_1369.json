@@ -1,0 +1,10 @@
+{
+  "query": "In what state is Elmore’s first crime novel, *The Big Bounce*, set?",
+  "response": [
+    "doc_773.txt",
+    "doc_765.txt",
+    "doc_764.txt",
+    "doc_769.txt",
+    "doc_768.txt"
+  ]
+}

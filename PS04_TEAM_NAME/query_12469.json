@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is Euler’s three-body problem?",
+  "response": [
+    "doc_16942.txt",
+    "doc_16943.txt",
+    "doc_16940.txt",
+    "doc_13999.txt",
+    "doc_16078.txt"
+  ]
+}

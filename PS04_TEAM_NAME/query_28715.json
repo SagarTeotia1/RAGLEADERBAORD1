@@ -1,0 +1,10 @@
+{
+  "query": "Which character expresses concern that the events surrounding Caesar’s death will appear “too bloody”?",
+  "response": [
+    "doc_16731.txt",
+    "doc_16728.txt",
+    "doc_16730.txt",
+    "doc_16736.txt",
+    "doc_16732.txt"
+  ]
+}

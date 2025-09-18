@@ -1,0 +1,10 @@
+{
+  "query": "Which city is South Portland Bus Service located in, and what is a key feature of its bus routes?",
+  "response": [
+    "doc_8248.txt",
+    "doc_893.txt",
+    "doc_891.txt",
+    "doc_890.txt",
+    "doc_894.txt"
+  ]
+}

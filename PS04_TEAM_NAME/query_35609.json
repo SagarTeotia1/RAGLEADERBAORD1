@@ -1,0 +1,10 @@
+{
+  "query": "Which article is replaced by Article 14a, and what are the specific areas covered by the powers granted to the Commission within that article?",
+  "response": [
+    "doc_20760.txt",
+    "doc_20809.txt",
+    "doc_20822.txt",
+    "doc_20805.txt",
+    "doc_23623.txt"
+  ]
+}

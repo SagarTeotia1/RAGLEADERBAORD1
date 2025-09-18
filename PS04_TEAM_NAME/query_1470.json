@@ -1,0 +1,10 @@
+{
+  "query": "How many different species of snakes are found in South Africa?",
+  "response": [
+    "doc_848.txt",
+    "doc_834.txt",
+    "doc_841.txt",
+    "doc_845.txt",
+    "doc_847.txt"
+  ]
+}

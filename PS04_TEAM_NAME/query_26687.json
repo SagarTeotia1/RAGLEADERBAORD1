@@ -1,0 +1,10 @@
+{
+  "query": "How many medals did the Netherlands win at the 2014 Winter Olympics?",
+  "response": [
+    "doc_15508.txt",
+    "doc_15513.txt",
+    "doc_15511.txt",
+    "doc_15510.txt",
+    "doc_15519.txt"
+  ]
+}

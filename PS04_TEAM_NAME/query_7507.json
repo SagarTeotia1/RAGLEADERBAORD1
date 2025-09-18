@@ -1,0 +1,10 @@
+{
+  "query": "Where was Hitler's marriage to Eva Braun finalized?",
+  "response": [
+    "doc_4346.txt",
+    "doc_4344.txt",
+    "doc_4345.txt",
+    "doc_4349.txt",
+    "doc_4350.txt"
+  ]
+}

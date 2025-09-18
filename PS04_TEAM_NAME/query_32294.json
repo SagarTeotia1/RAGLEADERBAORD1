@@ -1,0 +1,10 @@
+{
+  "query": "For what award did Grace Kelly receive a nomination?",
+  "response": [
+    "doc_18826.txt",
+    "doc_4595.txt",
+    "doc_4587.txt",
+    "doc_18827.txt",
+    "doc_18828.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of Hunter S. Thompson’s property in Colorado?",
+  "response": [
+    "doc_15686.txt",
+    "doc_15691.txt",
+    "doc_15687.txt",
+    "doc_15688.txt",
+    "doc_15689.txt"
+  ]
+}

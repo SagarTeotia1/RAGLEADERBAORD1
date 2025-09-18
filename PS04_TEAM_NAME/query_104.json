@@ -1,0 +1,10 @@
+{
+  "query": "According to Secretary Knox, what experience did those involved in the militia possess?",
+  "response": [
+    "doc_51.txt",
+    "doc_50.txt",
+    "doc_16645.txt",
+    "doc_4308.txt",
+    "doc_4300.txt"
+  ]
+}

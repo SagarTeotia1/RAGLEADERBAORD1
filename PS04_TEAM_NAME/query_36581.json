@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked articles, what was a notable change in the appearance of the Superman series?",
+  "response": [
+    "doc_21363.txt",
+    "doc_21366.txt",
+    "doc_21364.txt",
+    "doc_21362.txt",
+    "doc_21374.txt"
+  ]
+}

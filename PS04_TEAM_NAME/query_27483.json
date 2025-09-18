@@ -1,0 +1,10 @@
+{
+  "query": "Who defeated Lee Kun-fang in the 1997 WPA World Nine-ball Championship final?",
+  "response": [
+    "doc_15973.txt",
+    "doc_15972.txt",
+    "doc_24160.txt",
+    "doc_21708.txt",
+    "doc_22062.txt"
+  ]
+}

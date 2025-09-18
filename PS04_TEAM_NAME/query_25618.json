@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate financial loss caused by the theft of coaches in Italy in 2009?",
+  "response": [
+    "doc_14849.txt",
+    "doc_8187.txt",
+    "doc_21904.txt",
+    "doc_3660.txt",
+    "doc_15604.txt"
+  ]
+}

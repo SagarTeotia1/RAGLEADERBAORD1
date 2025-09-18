@@ -1,0 +1,10 @@
+{
+  "query": "Which European capital is mentioned in connection with Kafka and Dvorak’s burial locations?",
+  "response": [
+    "doc_16214.txt",
+    "doc_16211.txt",
+    "doc_16212.txt",
+    "doc_16208.txt",
+    "doc_16209.txt"
+  ]
+}

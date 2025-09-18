@@ -1,0 +1,10 @@
+{
+  "query": "What was the original intended title of Paul Simon’s “Greatest Hits, Etc.” album?",
+  "response": [
+    "doc_8008.txt",
+    "doc_5567.txt",
+    "doc_5568.txt",
+    "doc_2796.txt",
+    "doc_22732.txt"
+  ]
+}

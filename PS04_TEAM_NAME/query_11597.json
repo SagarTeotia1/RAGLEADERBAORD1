@@ -1,0 +1,10 @@
+{
+  "query": "Which organizations have the European Union communicated with regarding the situation in Darfur?",
+  "response": [
+    "doc_6750.txt",
+    "doc_10124.txt",
+    "doc_21403.txt",
+    "doc_780.txt",
+    "doc_6685.txt"
+  ]
+}

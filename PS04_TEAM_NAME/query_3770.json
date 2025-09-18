@@ -1,0 +1,10 @@
+{
+  "query": "Which film featured Bonnie McKee and showcased the song “Somebody” on its soundtrack?",
+  "response": [
+    "doc_23513.txt",
+    "doc_6381.txt",
+    "doc_15740.txt",
+    "doc_9710.txt",
+    "doc_17922.txt"
+  ]
+}

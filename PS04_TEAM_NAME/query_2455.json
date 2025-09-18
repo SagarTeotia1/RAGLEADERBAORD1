@@ -1,0 +1,10 @@
+{
+  "query": "What was William Makepeace Thackeray’s profession, as mentioned in the provided text?",
+  "response": [
+    "doc_1451.txt",
+    "doc_1457.txt",
+    "doc_1458.txt",
+    "doc_1447.txt",
+    "doc_1444.txt"
+  ]
+}

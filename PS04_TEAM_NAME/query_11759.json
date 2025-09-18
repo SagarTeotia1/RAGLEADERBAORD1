@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, how much could a child spend to gain access to an Ivy League education?",
+  "response": [
+    "doc_5224.txt",
+    "doc_22098.txt",
+    "doc_11705.txt",
+    "doc_2429.txt",
+    "doc_11080.txt"
+  ]
+}

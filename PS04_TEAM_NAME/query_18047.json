@@ -1,0 +1,10 @@
+{
+  "query": "Who directed the film “Arjun Reddy”?",
+  "response": [
+    "doc_10447.txt",
+    "doc_10446.txt",
+    "doc_10060.txt",
+    "doc_10966.txt",
+    "doc_5433.txt"
+  ]
+}

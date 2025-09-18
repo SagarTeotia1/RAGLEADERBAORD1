@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the novel that *The Lost World: Jurassic Park* is based on?",
+  "response": [
+    "doc_12870.txt",
+    "doc_12878.txt",
+    "doc_12876.txt",
+    "doc_12868.txt",
+    "doc_12879.txt"
+  ]
+}

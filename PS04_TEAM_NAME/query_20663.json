@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Trafford Centre open?",
+  "response": [
+    "doc_11918.txt",
+    "doc_10886.txt",
+    "doc_9778.txt",
+    "doc_2179.txt",
+    "doc_274.txt"
+  ]
+}

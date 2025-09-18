@@ -1,0 +1,10 @@
+{
+  "query": "What types of texts are included in courses at McHenry County College?",
+  "response": [
+    "doc_8265.txt",
+    "doc_8267.txt",
+    "doc_8264.txt",
+    "doc_18088.txt",
+    "doc_8268.txt"
+  ]
+}

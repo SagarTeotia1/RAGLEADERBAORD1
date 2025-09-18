@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what song became one of Pearl Jam’s most successful?",
+  "response": [
+    "doc_20042.txt",
+    "doc_20043.txt",
+    "doc_20047.txt",
+    "doc_20041.txt",
+    "doc_20051.txt"
+  ]
+}

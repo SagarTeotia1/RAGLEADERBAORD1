@@ -1,0 +1,10 @@
+{
+  "query": "When were the English lyrics to “Nos Galan” written?",
+  "response": [
+    "doc_10469.txt",
+    "doc_16974.txt",
+    "doc_21964.txt",
+    "doc_901.txt",
+    "doc_916.txt"
+  ]
+}

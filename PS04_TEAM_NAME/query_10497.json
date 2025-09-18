@@ -1,0 +1,10 @@
+{
+  "query": "Which group of gods does Odin belong to?",
+  "response": [
+    "doc_6084.txt",
+    "doc_6090.txt",
+    "doc_6081.txt",
+    "doc_6085.txt",
+    "doc_6086.txt"
+  ]
+}

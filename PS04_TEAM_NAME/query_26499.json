@@ -1,0 +1,10 @@
+{
+  "query": "What did Charles Lindbergh’s mother do to support her family?",
+  "response": [
+    "doc_15404.txt",
+    "doc_15405.txt",
+    "doc_15410.txt",
+    "doc_15406.txt",
+    "doc_19229.txt"
+  ]
+}

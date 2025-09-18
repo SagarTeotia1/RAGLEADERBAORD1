@@ -1,0 +1,10 @@
+{
+  "query": "What style of American Hollywood comedy was reportedly no longer present in *The Crucible* and *Teahouse of the August Moon*?",
+  "response": [
+    "doc_8811.txt",
+    "doc_8810.txt",
+    "doc_8812.txt",
+    "doc_8809.txt",
+    "doc_8807.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which film, released in 2008, is a remake of a 2004 Thai horror film?",
+  "response": [
+    "doc_23795.txt",
+    "doc_23794.txt",
+    "doc_23571.txt",
+    "doc_14684.txt",
+    "doc_3202.txt"
+  ]
+}

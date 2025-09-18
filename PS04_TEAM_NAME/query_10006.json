@@ -1,0 +1,10 @@
+{
+  "query": "What types of food are commonly found in Pasadena, California, according to one of the linked resources?",
+  "response": [
+    "doc_16377.txt",
+    "doc_19437.txt",
+    "doc_14358.txt",
+    "doc_8758.txt",
+    "doc_8749.txt"
+  ]
+}

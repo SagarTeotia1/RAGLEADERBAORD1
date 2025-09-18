@@ -1,0 +1,10 @@
+{
+  "query": "What was Irene Smart’s profession?",
+  "response": [
+    "doc_17173.txt",
+    "doc_17185.txt",
+    "doc_17172.txt",
+    "doc_21087.txt",
+    "doc_21088.txt"
+  ]
+}

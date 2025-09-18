@@ -1,0 +1,10 @@
+{
+  "query": "What does the German name “Holbein” mean, according to the passage?",
+  "response": [
+    "doc_4693.txt",
+    "doc_4694.txt",
+    "doc_21505.txt",
+    "doc_21504.txt",
+    "doc_21514.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the Style Guide from Point University, how should prepositions of five or more letters be treated in titles and headings?",
+  "response": [
+    "doc_1188.txt",
+    "doc_1186.txt",
+    "doc_1187.txt",
+    "doc_1189.txt",
+    "doc_11150.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What did the three dots on the Domino’s logo originally represent, as indicated in the Pizza Hut article?",
+  "response": [
+    "doc_10227.txt",
+    "doc_10228.txt",
+    "doc_10235.txt",
+    "doc_10230.txt",
+    "doc_10246.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was the source proposed for the architectural elements of a mosque in Java in the early 15th century?",
+  "response": [
+    "doc_15847.txt",
+    "doc_15850.txt",
+    "doc_15841.txt",
+    "doc_15844.txt",
+    "doc_15842.txt"
+  ]
+}

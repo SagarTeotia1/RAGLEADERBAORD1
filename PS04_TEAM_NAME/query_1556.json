@@ -1,0 +1,10 @@
+{
+  "query": "What was the daily minimum amount of food, fuel, and necessities required to supply Berlin?",
+  "response": [
+    "doc_881.txt",
+    "doc_872.txt",
+    "doc_876.txt",
+    "doc_884.txt",
+    "doc_886.txt"
+  ]
+}

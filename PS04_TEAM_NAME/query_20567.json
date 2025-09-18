@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of the written question by Mario Borghezio?",
+  "response": [
+    "doc_4734.txt",
+    "doc_3602.txt",
+    "doc_2635.txt",
+    "doc_16814.txt",
+    "doc_3190.txt"
+  ]
+}

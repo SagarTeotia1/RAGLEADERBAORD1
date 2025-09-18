@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what percentage of unemployment exists among young people in Europe?",
+  "response": [
+    "doc_10827.txt",
+    "doc_17489.txt",
+    "doc_21337.txt",
+    "doc_14139.txt",
+    "doc_17490.txt"
+  ]
+}

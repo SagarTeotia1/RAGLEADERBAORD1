@@ -1,0 +1,10 @@
+{
+  "query": "Besides *It Happened One Night*, what other film directed by Frank Capra was nominated for Best Picture?",
+  "response": [
+    "doc_21386.txt",
+    "doc_21387.txt",
+    "doc_21394.txt",
+    "doc_21388.txt",
+    "doc_21385.txt"
+  ]
+}

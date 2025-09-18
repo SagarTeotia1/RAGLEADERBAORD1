@@ -1,0 +1,10 @@
+{
+  "query": "Who was Drew Barrymore’s grandfather, and what was his profession?",
+  "response": [
+    "doc_23198.txt",
+    "doc_23196.txt",
+    "doc_23194.txt",
+    "doc_23195.txt",
+    "doc_23200.txt"
+  ]
+}

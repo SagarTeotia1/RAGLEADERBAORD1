@@ -1,0 +1,10 @@
+{
+  "query": "What countries border the Strait of Hormuz?",
+  "response": [
+    "doc_22945.txt",
+    "doc_22947.txt",
+    "doc_22938.txt",
+    "doc_22941.txt",
+    "doc_22937.txt"
+  ]
+}

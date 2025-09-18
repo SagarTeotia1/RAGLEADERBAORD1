@@ -1,0 +1,10 @@
+{
+  "query": "What reasons does the Commission state it lacks for investigating the allegations mentioned?",
+  "response": [
+    "doc_10501.txt",
+    "doc_16654.txt",
+    "doc_11948.txt",
+    "doc_5815.txt",
+    "doc_1322.txt"
+  ]
+}

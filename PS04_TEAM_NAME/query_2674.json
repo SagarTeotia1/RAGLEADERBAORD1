@@ -1,0 +1,10 @@
+{
+  "query": "Can you list some of the hotels mentioned on the Expedia.ca website that are near Copley Square?",
+  "response": [
+    "doc_1610.txt",
+    "doc_1606.txt",
+    "doc_1608.txt",
+    "doc_1607.txt",
+    "doc_1605.txt"
+  ]
+}

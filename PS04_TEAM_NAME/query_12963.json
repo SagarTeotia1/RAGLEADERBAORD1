@@ -1,0 +1,10 @@
+{
+  "query": "In what city was David’s first restaurant outside of Spain located?",
+  "response": [
+    "doc_14308.txt",
+    "doc_10220.txt",
+    "doc_22789.txt",
+    "doc_14307.txt",
+    "doc_6699.txt"
+  ]
+}

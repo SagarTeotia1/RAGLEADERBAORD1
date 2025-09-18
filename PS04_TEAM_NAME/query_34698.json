@@ -1,0 +1,10 @@
+{
+  "query": "What was Dean Smith’s role in the early basketball career of Michael Jordan?",
+  "response": [
+    "doc_20189.txt",
+    "doc_20190.txt",
+    "doc_20203.txt",
+    "doc_20188.txt",
+    "doc_20200.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where did Tom Williams jog with his donkey, Justine?",
+  "response": [
+    "doc_5955.txt",
+    "doc_4583.txt",
+    "doc_23174.txt",
+    "doc_4264.txt",
+    "doc_3616.txt"
+  ]
+}

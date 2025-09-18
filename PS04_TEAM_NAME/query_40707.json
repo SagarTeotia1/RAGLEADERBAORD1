@@ -1,0 +1,10 @@
+{
+  "query": "Where was Pierce Brosnan born, and what county was it in?",
+  "response": [
+    "doc_23799.txt",
+    "doc_23808.txt",
+    "doc_23809.txt",
+    "doc_23810.txt",
+    "doc_23800.txt"
+  ]
+}

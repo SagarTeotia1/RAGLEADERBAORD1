@@ -1,0 +1,10 @@
+{
+  "query": "In what year did UNESCO inscribe the wine traditions of a particular region in France?",
+  "response": [
+    "doc_12848.txt",
+    "doc_12849.txt",
+    "doc_12851.txt",
+    "doc_20387.txt",
+    "doc_6510.txt"
+  ]
+}

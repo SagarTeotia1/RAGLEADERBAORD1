@@ -1,0 +1,10 @@
+{
+  "query": "What type of comedy was “The Teahouse of the August Moon” described as?",
+  "response": [
+    "doc_8807.txt",
+    "doc_8798.txt",
+    "doc_8805.txt",
+    "doc_8797.txt",
+    "doc_8796.txt"
+  ]
+}

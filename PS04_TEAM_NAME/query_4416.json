@@ -1,0 +1,10 @@
+{
+  "query": "What year was George W. Bush born?",
+  "response": [
+    "doc_23347.txt",
+    "doc_23348.txt",
+    "doc_2559.txt",
+    "doc_2561.txt",
+    "doc_23346.txt"
+  ]
+}

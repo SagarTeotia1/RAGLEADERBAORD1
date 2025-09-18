@@ -1,0 +1,10 @@
+{
+  "query": "What NBC series featured the recurring character Dr. Jules Bedford?",
+  "response": [
+    "doc_3741.txt",
+    "doc_3738.txt",
+    "doc_3737.txt",
+    "doc_3745.txt",
+    "doc_3736.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of power plant went online in Shiawase Corporation?",
+  "response": [
+    "doc_20224.txt",
+    "doc_12606.txt",
+    "doc_36.txt",
+    "doc_6438.txt",
+    "doc_11184.txt"
+  ]
+}

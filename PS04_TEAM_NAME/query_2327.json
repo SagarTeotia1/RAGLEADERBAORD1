@@ -1,0 +1,10 @@
+{
+  "query": "What role is Roger fulfilling during this event?",
+  "response": [
+    "doc_19016.txt",
+    "doc_19025.txt",
+    "doc_5275.txt",
+    "doc_12016.txt",
+    "doc_5260.txt"
+  ]
+}

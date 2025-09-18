@@ -1,0 +1,10 @@
+{
+  "query": "What year did Frank Sinatra star in the movie *Tony Rome*?",
+  "response": [
+    "doc_9454.txt",
+    "doc_9470.txt",
+    "doc_744.txt",
+    "doc_9455.txt",
+    "doc_9469.txt"
+  ]
+}

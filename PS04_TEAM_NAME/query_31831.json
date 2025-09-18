@@ -1,0 +1,10 @@
+{
+  "query": "What was Alex Len's shooting percentage within five feet of the basket in 2015-16?",
+  "response": [
+    "doc_18557.txt",
+    "doc_18566.txt",
+    "doc_18555.txt",
+    "doc_18563.txt",
+    "doc_6720.txt"
+  ]
+}

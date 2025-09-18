@@ -1,0 +1,10 @@
+{
+  "query": "On which page of the document COM(2010)0608 does the Commission refer to the 12% VAT uncollected?",
+  "response": [
+    "doc_18092.txt",
+    "doc_16165.txt",
+    "doc_20669.txt",
+    "doc_2455.txt",
+    "doc_18093.txt"
+  ]
+}

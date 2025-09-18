@@ -1,0 +1,10 @@
+{
+  "query": "Who is among the six US troops mentioned in the passage?",
+  "response": [
+    "doc_6481.txt",
+    "doc_6485.txt",
+    "doc_6477.txt",
+    "doc_6484.txt",
+    "doc_6482.txt"
+  ]
+}

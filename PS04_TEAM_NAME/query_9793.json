@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the vote on José Manuel Barroso’s appointment as President of the Commission?",
+  "response": [
+    "doc_19803.txt",
+    "doc_13388.txt",
+    "doc_19804.txt",
+    "doc_19135.txt",
+    "doc_12327.txt"
+  ]
+}

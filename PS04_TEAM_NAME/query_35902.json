@@ -1,0 +1,10 @@
+{
+  "query": "What awards did Meryl Streep receive, according to the provided text?",
+  "response": [
+    "doc_20924.txt",
+    "doc_20925.txt",
+    "doc_20927.txt",
+    "doc_20929.txt",
+    "doc_20928.txt"
+  ]
+}

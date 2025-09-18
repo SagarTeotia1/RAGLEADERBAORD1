@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided documents, what was the initial reaction to the New Deal within the United States?",
+  "response": [
+    "doc_9957.txt",
+    "doc_9944.txt",
+    "doc_9949.txt",
+    "doc_9951.txt",
+    "doc_9956.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many MVP awards were given to players?",
+  "response": [
+    "doc_20190.txt",
+    "doc_20201.txt",
+    "doc_6201.txt",
+    "doc_6200.txt",
+    "doc_23047.txt"
+  ]
+}

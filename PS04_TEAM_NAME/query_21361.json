@@ -1,0 +1,10 @@
+{
+  "query": "In what work did Alexander Pope write the phrase “All seems infected that the infected spy”?",
+  "response": [
+    "doc_12325.txt",
+    "doc_12322.txt",
+    "doc_12324.txt",
+    "doc_12323.txt",
+    "doc_12321.txt"
+  ]
+}

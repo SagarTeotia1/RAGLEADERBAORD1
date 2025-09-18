@@ -1,0 +1,10 @@
+{
+  "query": "Who is described as “the Dame Ceres” in the passage?",
+  "response": [
+    "doc_11057.txt",
+    "doc_10876.txt",
+    "doc_7108.txt",
+    "doc_9931.txt",
+    "doc_12560.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who is the second-all-time leader in regular-season goals scored in Major League Soccer?",
+  "response": [
+    "doc_12780.txt",
+    "doc_12779.txt",
+    "doc_12778.txt",
+    "doc_15521.txt",
+    "doc_1995.txt"
+  ]
+}

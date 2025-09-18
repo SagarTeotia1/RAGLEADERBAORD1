@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the song “In a Big Country” released?",
+  "response": [
+    "doc_15741.txt",
+    "doc_15739.txt",
+    "doc_15743.txt",
+    "doc_15742.txt",
+    "doc_15744.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was South Africa declared a republic?",
+  "response": [
+    "doc_21274.txt",
+    "doc_21271.txt",
+    "doc_21277.txt",
+    "doc_21273.txt",
+    "doc_21276.txt"
+  ]
+}

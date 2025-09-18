@@ -1,0 +1,10 @@
+{
+  "query": "According to the EESC, what should the European Parliament prioritize in terms of EU communication budget allocation?",
+  "response": [
+    "doc_17390.txt",
+    "doc_17385.txt",
+    "doc_6589.txt",
+    "doc_17366.txt",
+    "doc_17391.txt"
+  ]
+}

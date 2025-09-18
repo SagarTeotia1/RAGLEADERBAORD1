@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what historical event is linked to the phrase “Workers of the World Unite”?",
+  "response": [
+    "doc_111.txt",
+    "doc_115.txt",
+    "doc_109.txt",
+    "doc_114.txt",
+    "doc_120.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did the students in *The Paper Chase* graduate, according to the provided text?",
+  "response": [
+    "doc_8980.txt",
+    "doc_8990.txt",
+    "doc_8993.txt",
+    "doc_14756.txt",
+    "doc_8981.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What kind of story does B.R. Myers write?",
+  "response": [
+    "doc_3923.txt",
+    "doc_3924.txt",
+    "doc_3713.txt",
+    "doc_5764.txt",
+    "doc_3925.txt"
+  ]
+}

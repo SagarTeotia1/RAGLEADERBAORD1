@@ -1,0 +1,10 @@
+{
+  "query": "What biblical reference is mentioned in relation to the destruction of Sodom and Gomorrah (specifically, what animals are mentioned)?",
+  "response": [
+    "doc_21761.txt",
+    "doc_21768.txt",
+    "doc_21765.txt",
+    "doc_21764.txt",
+    "doc_21756.txt"
+  ]
+}

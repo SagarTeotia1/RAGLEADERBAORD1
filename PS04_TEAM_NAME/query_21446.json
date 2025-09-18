@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Marvin Hamlisch win three Oscars?",
+  "response": [
+    "doc_12363.txt",
+    "doc_12360.txt",
+    "doc_9824.txt",
+    "doc_9830.txt",
+    "doc_12358.txt"
+  ]
+}

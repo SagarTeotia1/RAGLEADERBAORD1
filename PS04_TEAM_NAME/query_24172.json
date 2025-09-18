@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what significant impact did the Oahe Dam have on land?",
+  "response": [
+    "doc_14039.txt",
+    "doc_14045.txt",
+    "doc_14036.txt",
+    "doc_14048.txt",
+    "doc_14051.txt"
+  ]
+}

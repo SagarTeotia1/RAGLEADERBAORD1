@@ -1,0 +1,10 @@
+{
+  "query": "Where was Edmund Randolph educated?",
+  "response": [
+    "doc_17282.txt",
+    "doc_17285.txt",
+    "doc_17288.txt",
+    "doc_17284.txt",
+    "doc_17290.txt"
+  ]
+}

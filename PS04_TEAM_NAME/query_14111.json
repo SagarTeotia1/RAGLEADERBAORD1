@@ -1,0 +1,10 @@
+{
+  "query": "What opera is composed by Philip Glass and first commissioned by the American Repertory Theater?",
+  "response": [
+    "doc_8176.txt",
+    "doc_8172.txt",
+    "doc_8166.txt",
+    "doc_8165.txt",
+    "doc_8167.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which will the Commission recommend regarding funding options for these information networks?",
+  "response": [
+    "doc_473.txt",
+    "doc_21126.txt",
+    "doc_22986.txt",
+    "doc_22991.txt",
+    "doc_21123.txt"
+  ]
+}

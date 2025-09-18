@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the hotel associated with the Omni Parker House?",
+  "response": [
+    "doc_1611.txt",
+    "doc_1609.txt",
+    "doc_1608.txt",
+    "doc_1604.txt",
+    "doc_1612.txt"
+  ]
+}

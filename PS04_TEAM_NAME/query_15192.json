@@ -1,0 +1,10 @@
+{
+  "query": "What war is the musical comedy “The Teahouse of the August Moon” set in?",
+  "response": [
+    "doc_8807.txt",
+    "doc_8805.txt",
+    "doc_8798.txt",
+    "doc_8804.txt",
+    "doc_8808.txt"
+  ]
+}

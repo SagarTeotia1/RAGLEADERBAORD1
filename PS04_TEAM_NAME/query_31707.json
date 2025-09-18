@@ -1,0 +1,10 @@
+{
+  "query": "According to the Smithsonian article, what was one of Cleopatra’s actions to demonstrate her wealth and status?",
+  "response": [
+    "doc_18491.txt",
+    "doc_5424.txt",
+    "doc_5418.txt",
+    "doc_18490.txt",
+    "doc_11053.txt"
+  ]
+}

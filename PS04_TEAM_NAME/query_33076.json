@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Chuck Hagel’s role during a visit to Pakistan?",
+  "response": [
+    "doc_17975.txt",
+    "doc_20656.txt",
+    "doc_11853.txt",
+    "doc_7057.txt",
+    "doc_20685.txt"
+  ]
+}

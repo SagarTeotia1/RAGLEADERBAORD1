@@ -1,0 +1,10 @@
+{
+  "query": "What year was Sir Thomas Malory’s “Tale of King Arthur” completed?",
+  "response": [
+    "doc_22245.txt",
+    "doc_22248.txt",
+    "doc_22251.txt",
+    "doc_22244.txt",
+    "doc_22246.txt"
+  ]
+}

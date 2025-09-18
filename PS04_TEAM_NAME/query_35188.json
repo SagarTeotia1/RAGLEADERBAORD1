@@ -1,0 +1,10 @@
+{
+  "query": "Who answered the oral question (O-0112/2009) by Herbert Reul?",
+  "response": [
+    "doc_17964.txt",
+    "doc_14226.txt",
+    "doc_14624.txt",
+    "doc_2635.txt",
+    "doc_9874.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What film won the Academy Award for Best Director in 1929?",
+  "response": [
+    "doc_16984.txt",
+    "doc_16988.txt",
+    "doc_16983.txt",
+    "doc_16989.txt",
+    "doc_16987.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What role did Captain John Smith play in Jamestown?",
+  "response": [
+    "doc_14862.txt",
+    "doc_14858.txt",
+    "doc_14861.txt",
+    "doc_14863.txt",
+    "doc_14857.txt"
+  ]
+}

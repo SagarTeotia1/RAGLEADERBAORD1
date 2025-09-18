@@ -1,0 +1,10 @@
+{
+  "query": "What time period is mentioned in relation to Chinese porcelain production?",
+  "response": [
+    "doc_15834.txt",
+    "doc_15838.txt",
+    "doc_15836.txt",
+    "doc_15845.txt",
+    "doc_15835.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year were Canada and the U.S. established an integrated North American Air defense?",
+  "response": [
+    "doc_3409.txt",
+    "doc_3414.txt",
+    "doc_3406.txt",
+    "doc_3407.txt",
+    "doc_3408.txt"
+  ]
+}

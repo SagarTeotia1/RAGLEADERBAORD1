@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what dietary approach does Dr. Dean Ornish promote?",
+  "response": [
+    "doc_7030.txt",
+    "doc_7033.txt",
+    "doc_7031.txt",
+    "doc_7032.txt",
+    "doc_7037.txt"
+  ]
+}

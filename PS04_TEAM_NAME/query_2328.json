@@ -1,0 +1,10 @@
+{
+  "query": "What action is being suggested regarding the “UN table”?",
+  "response": [
+    "doc_2065.txt",
+    "doc_22869.txt",
+    "doc_15234.txt",
+    "doc_22333.txt",
+    "doc_9171.txt"
+  ]
+}

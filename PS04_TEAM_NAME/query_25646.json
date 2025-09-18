@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what is John Smith’s connection to the book “The Generall Historie of Virginia, New England, and the Summer Isles”?",
+  "response": [
+    "doc_14862.txt",
+    "doc_14858.txt",
+    "doc_14861.txt",
+    "doc_14859.txt",
+    "doc_14857.txt"
+  ]
+}

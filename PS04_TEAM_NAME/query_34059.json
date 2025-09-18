@@ -1,0 +1,10 @@
+{
+  "query": "What is a ‘freezing order’ defined as in Amendment 9?",
+  "response": [
+    "doc_19825.txt",
+    "doc_19826.txt",
+    "doc_19828.txt",
+    "doc_19833.txt",
+    "doc_19827.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the San Francisco Giants pitcher Tim Lincecum’s fastball velocity?",
+  "response": [
+    "doc_2351.txt",
+    "doc_2367.txt",
+    "doc_2356.txt",
+    "doc_2357.txt",
+    "doc_2355.txt"
+  ]
+}

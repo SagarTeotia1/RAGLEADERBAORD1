@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Jackie Robinson integrate Major League Baseball?",
+  "response": [
+    "doc_20256.txt",
+    "doc_9363.txt",
+    "doc_23050.txt",
+    "doc_23061.txt",
+    "doc_23062.txt"
+  ]
+}

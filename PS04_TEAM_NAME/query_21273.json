@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is the primary composition of the Earth’s core?",
+  "response": [
+    "doc_12280.txt",
+    "doc_12277.txt",
+    "doc_12282.txt",
+    "doc_12285.txt",
+    "doc_12273.txt"
+  ]
+}

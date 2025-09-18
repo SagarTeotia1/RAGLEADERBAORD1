@@ -1,0 +1,10 @@
+{
+  "query": "Who is buried in the stairs of Prague?",
+  "response": [
+    "doc_16211.txt",
+    "doc_16210.txt",
+    "doc_16208.txt",
+    "doc_16209.txt",
+    "doc_16215.txt"
+  ]
+}

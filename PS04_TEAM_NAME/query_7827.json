@@ -1,0 +1,10 @@
+{
+  "query": "Where is “The Garden of Earthly Delights” currently located?",
+  "response": [
+    "doc_4560.txt",
+    "doc_4552.txt",
+    "doc_4567.txt",
+    "doc_4568.txt",
+    "doc_4555.txt"
+  ]
+}

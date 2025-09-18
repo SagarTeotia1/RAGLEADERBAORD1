@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what specific British directors’ films are no longer shown on the BBC?",
+  "response": [
+    "doc_8468.txt",
+    "doc_21160.txt",
+    "doc_215.txt",
+    "doc_8470.txt",
+    "doc_14654.txt"
+  ]
+}

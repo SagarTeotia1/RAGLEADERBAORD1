@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many Chinese people gathered at Tiananmen Square on May 17th?",
+  "response": [
+    "doc_10979.txt",
+    "doc_10975.txt",
+    "doc_10972.txt",
+    "doc_10988.txt",
+    "doc_10980.txt"
+  ]
+}

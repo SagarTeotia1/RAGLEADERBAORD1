@@ -1,0 +1,10 @@
+{
+  "query": "According to the Oklahoma Baptist University catalog, what records does OBU need to maintain regarding students?",
+  "response": [
+    "doc_12544.txt",
+    "doc_4613.txt",
+    "doc_4619.txt",
+    "doc_4612.txt",
+    "doc_4611.txt"
+  ]
+}

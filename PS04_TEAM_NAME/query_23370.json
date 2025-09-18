@@ -1,0 +1,10 @@
+{
+  "query": "On what day was the Greek commemorative feast of All Souls' Day held?",
+  "response": [
+    "doc_106.txt",
+    "doc_95.txt",
+    "doc_104.txt",
+    "doc_96.txt",
+    "doc_102.txt"
+  ]
+}

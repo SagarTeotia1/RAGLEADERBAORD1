@@ -1,0 +1,10 @@
+{
+  "query": "In what country did an American chess prodigy travel in the mid-19th century?",
+  "response": [
+    "doc_953.txt",
+    "doc_18977.txt",
+    "doc_952.txt",
+    "doc_18975.txt",
+    "doc_8207.txt"
+  ]
+}

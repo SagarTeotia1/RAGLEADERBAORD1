@@ -1,0 +1,10 @@
+{
+  "query": "What line does Jason Alexander deliver in the Rold Gold pretzel commercial?",
+  "response": [
+    "doc_22894.txt",
+    "doc_22895.txt",
+    "doc_22902.txt",
+    "doc_22903.txt",
+    "doc_22896.txt"
+  ]
+}

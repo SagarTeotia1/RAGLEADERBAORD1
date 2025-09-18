@@ -1,0 +1,10 @@
+{
+  "query": "What time periods are associated with Boiserie, a type of richly carved woodwork?",
+  "response": [
+    "doc_15841.txt",
+    "doc_15837.txt",
+    "doc_15838.txt",
+    "doc_5852.txt",
+    "doc_5862.txt"
+  ]
+}

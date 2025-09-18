@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what types of content were present in the 1980 *Evita* television movie?",
+  "response": [
+    "doc_22624.txt",
+    "doc_22629.txt",
+    "doc_22622.txt",
+    "doc_22628.txt",
+    "doc_22630.txt"
+  ]
+}

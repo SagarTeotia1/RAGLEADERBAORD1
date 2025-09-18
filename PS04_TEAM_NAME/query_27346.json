@@ -1,0 +1,10 @@
+{
+  "query": "For how many years did “Kay Kyser’s Kollege of Musical Knowledge” run on radio?",
+  "response": [
+    "doc_15904.txt",
+    "doc_15907.txt",
+    "doc_15902.txt",
+    "doc_15905.txt",
+    "doc_15903.txt"
+  ]
+}

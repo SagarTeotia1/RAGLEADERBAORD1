@@ -1,0 +1,10 @@
+{
+  "query": "What was behind the statue that Lincoln was looking at?",
+  "response": [
+    "doc_6110.txt",
+    "doc_7931.txt",
+    "doc_7921.txt",
+    "doc_12450.txt",
+    "doc_7930.txt"
+  ]
+}

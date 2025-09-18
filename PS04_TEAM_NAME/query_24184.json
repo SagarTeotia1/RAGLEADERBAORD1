@@ -1,0 +1,10 @@
+{
+  "query": "How many dams did the author and JP portage around?",
+  "response": [
+    "doc_14043.txt",
+    "doc_1644.txt",
+    "doc_1645.txt",
+    "doc_1640.txt",
+    "doc_1647.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the film for which John Wayne won an Oscar?",
+  "response": [
+    "doc_23291.txt",
+    "doc_23288.txt",
+    "doc_23287.txt",
+    "doc_23285.txt",
+    "doc_23281.txt"
+  ]
+}

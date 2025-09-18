@@ -1,0 +1,10 @@
+{
+  "query": "What was Spike Lee’s film titled that is referenced in one of the linked documents?",
+  "response": [
+    "doc_7683.txt",
+    "doc_19263.txt",
+    "doc_7682.txt",
+    "doc_19262.txt",
+    "doc_7546.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is mentioned regarding the rights to the U.S. Open?",
+  "response": [
+    "doc_10602.txt",
+    "doc_10603.txt",
+    "doc_12757.txt",
+    "doc_10606.txt",
+    "doc_3296.txt"
+  ]
+}

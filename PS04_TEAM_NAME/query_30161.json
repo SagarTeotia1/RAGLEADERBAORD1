@@ -1,0 +1,10 @@
+{
+  "query": "What is the estimated margin associated with restoring the PDB partially?",
+  "response": [
+    "doc_17544.txt",
+    "doc_17613.txt",
+    "doc_17550.txt",
+    "doc_17551.txt",
+    "doc_17624.txt"
+  ]
+}

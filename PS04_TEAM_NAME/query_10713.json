@@ -1,0 +1,10 @@
+{
+  "query": "How many Super Bowl titles did the 49ers have in 2015?",
+  "response": [
+    "doc_6206.txt",
+    "doc_6194.txt",
+    "doc_6195.txt",
+    "doc_13005.txt",
+    "doc_6197.txt"
+  ]
+}

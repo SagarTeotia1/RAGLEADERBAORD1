@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Major-General Edward Braddock?",
+  "response": [
+    "doc_20723.txt",
+    "doc_4022.txt",
+    "doc_10420.txt",
+    "doc_4016.txt",
+    "doc_10422.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of fonts are described as “TX fonts”?",
+  "response": [
+    "doc_14107.txt",
+    "doc_22038.txt",
+    "doc_22035.txt",
+    "doc_21475.txt",
+    "doc_12392.txt"
+  ]
+}

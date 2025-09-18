@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary focus of the *Big Eyes, Small Mouth* role-playing game?",
+  "response": [
+    "doc_9166.txt",
+    "doc_9165.txt",
+    "doc_20664.txt",
+    "doc_20663.txt",
+    "doc_11775.txt"
+  ]
+}

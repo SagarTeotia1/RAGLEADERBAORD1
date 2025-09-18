@@ -1,0 +1,10 @@
+{
+  "query": "What is Chile’s primary export metal?",
+  "response": [
+    "doc_5154.txt",
+    "doc_5146.txt",
+    "doc_5145.txt",
+    "doc_5149.txt",
+    "doc_5141.txt"
+  ]
+}

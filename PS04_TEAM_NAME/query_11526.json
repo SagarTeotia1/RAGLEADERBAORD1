@@ -1,0 +1,10 @@
+{
+  "query": "According to the Cooper Museum walking tour, what types of goods are found in the public streets?",
+  "response": [
+    "doc_13059.txt",
+    "doc_21995.txt",
+    "doc_21993.txt",
+    "doc_14742.txt",
+    "doc_19481.txt"
+  ]
+}

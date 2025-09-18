@@ -1,0 +1,10 @@
+{
+  "query": "What channel produced the series “Modern Marvels: The Brooklyn Bridge”?",
+  "response": [
+    "doc_2120.txt",
+    "doc_2115.txt",
+    "doc_2116.txt",
+    "doc_2117.txt",
+    "doc_2114.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What event led to Willy Brandt’s resignation in 1974?",
+  "response": [
+    "doc_21735.txt",
+    "doc_21733.txt",
+    "doc_21746.txt",
+    "doc_21729.txt",
+    "doc_21741.txt"
+  ]
+}

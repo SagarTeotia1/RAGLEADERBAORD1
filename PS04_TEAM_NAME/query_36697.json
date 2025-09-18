@@ -1,0 +1,10 @@
+{
+  "query": "What is the first step a Vice President of Finance should take?",
+  "response": [
+    "doc_21436.txt",
+    "doc_18697.txt",
+    "doc_21495.txt",
+    "doc_24191.txt",
+    "doc_2430.txt"
+  ]
+}

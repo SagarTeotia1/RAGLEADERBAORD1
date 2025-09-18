@@ -1,0 +1,10 @@
+{
+  "query": "What is the average household paying in interest per year according to NerdWallet?",
+  "response": [
+    "doc_7471.txt",
+    "doc_21436.txt",
+    "doc_21438.txt",
+    "doc_5224.txt",
+    "doc_5019.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to rumors, what did Sylvester Stallone’s father tell him?",
+  "response": [
+    "doc_16951.txt",
+    "doc_16966.txt",
+    "doc_16965.txt",
+    "doc_16963.txt",
+    "doc_16958.txt"
+  ]
+}

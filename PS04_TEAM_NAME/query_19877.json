@@ -1,0 +1,10 @@
+{
+  "query": "What item did Trudeau habitually wear in his lapel during his announcement?",
+  "response": [
+    "doc_11469.txt",
+    "doc_11471.txt",
+    "doc_11468.txt",
+    "doc_7890.txt",
+    "doc_7895.txt"
+  ]
+}

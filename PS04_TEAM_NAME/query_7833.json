@@ -1,0 +1,10 @@
+{
+  "query": "Which painting, “The Garden of Earthly Delights,” is frequently reproduced and studied throughout history?",
+  "response": [
+    "doc_4560.txt",
+    "doc_4554.txt",
+    "doc_4564.txt",
+    "doc_4568.txt",
+    "doc_4555.txt"
+  ]
+}

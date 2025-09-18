@@ -1,0 +1,10 @@
+{
+  "query": "According to the rapporteur, what are the potential exemptions for national bus and coach services under the Council text?",
+  "response": [
+    "doc_15608.txt",
+    "doc_15589.txt",
+    "doc_15605.txt",
+    "doc_15606.txt",
+    "doc_15582.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Moose posting on his myspace blog in June 2007?",
+  "response": [
+    "doc_1528.txt",
+    "doc_21135.txt",
+    "doc_15091.txt",
+    "doc_19390.txt",
+    "doc_22907.txt"
+  ]
+}

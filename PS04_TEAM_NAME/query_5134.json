@@ -1,0 +1,10 @@
+{
+  "query": "What is the price of general admission tickets to visit the World of Coca-Cola in Atlanta, GA?",
+  "response": [
+    "doc_17316.txt",
+    "doc_17317.txt",
+    "doc_17314.txt",
+    "doc_17313.txt",
+    "doc_17318.txt"
+  ]
+}

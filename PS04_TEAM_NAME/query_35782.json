@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the British conquer the city mentioned in the passage?",
+  "response": [
+    "doc_10058.txt",
+    "doc_10052.txt",
+    "doc_10051.txt",
+    "doc_19477.txt",
+    "doc_23519.txt"
+  ]
+}

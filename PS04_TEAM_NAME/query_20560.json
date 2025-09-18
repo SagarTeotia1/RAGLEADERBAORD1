@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which countries were involved in clandestine operations, including those related to Cuba, Vietnam, and China?",
+  "response": [
+    "doc_11841.txt",
+    "doc_11846.txt",
+    "doc_16040.txt",
+    "doc_11842.txt",
+    "doc_11840.txt"
+  ]
+}

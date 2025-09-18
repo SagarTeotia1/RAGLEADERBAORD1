@@ -1,0 +1,10 @@
+{
+  "query": "Who discovered Noah’s state and what did they do?",
+  "response": [
+    "doc_15677.txt",
+    "doc_7353.txt",
+    "doc_7445.txt",
+    "doc_7440.txt",
+    "doc_15670.txt"
+  ]
+}

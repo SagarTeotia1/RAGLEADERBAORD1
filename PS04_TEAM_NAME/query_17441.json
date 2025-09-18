@@ -1,0 +1,10 @@
+{
+  "query": "What method was used to excavate shafts for the new structures in Chicago?",
+  "response": [
+    "doc_10091.txt",
+    "doc_10089.txt",
+    "doc_10093.txt",
+    "doc_2116.txt",
+    "doc_10086.txt"
+  ]
+}

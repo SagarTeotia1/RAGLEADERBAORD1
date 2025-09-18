@@ -1,0 +1,10 @@
+{
+  "query": "When was BBC World News officially renamed?",
+  "response": [
+    "doc_2025.txt",
+    "doc_2023.txt",
+    "doc_8468.txt",
+    "doc_20658.txt",
+    "doc_23503.txt"
+  ]
+}

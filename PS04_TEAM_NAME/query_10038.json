@@ -1,0 +1,10 @@
+{
+  "query": "What band was John Humphrey a drummer for before joining Seether?",
+  "response": [
+    "doc_5820.txt",
+    "doc_5819.txt",
+    "doc_20047.txt",
+    "doc_20050.txt",
+    "doc_20043.txt"
+  ]
+}

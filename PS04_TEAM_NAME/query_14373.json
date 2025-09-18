@@ -1,0 +1,10 @@
+{
+  "query": "How many copies of “High Times” were being circulated by 1977?",
+  "response": [
+    "doc_19195.txt",
+    "doc_19194.txt",
+    "doc_19202.txt",
+    "doc_8023.txt",
+    "doc_19190.txt"
+  ]
+}

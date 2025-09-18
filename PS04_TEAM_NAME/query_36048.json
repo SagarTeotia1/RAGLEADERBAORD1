@@ -1,0 +1,10 @@
+{
+  "query": "In which county is Temple Hirst located?",
+  "response": [
+    "doc_11200.txt",
+    "doc_11199.txt",
+    "doc_11202.txt",
+    "doc_11201.txt",
+    "doc_11203.txt"
+  ]
+}

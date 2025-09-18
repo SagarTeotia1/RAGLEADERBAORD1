@@ -1,0 +1,10 @@
+{
+  "query": "Who did Susanne Lautenbacher study violin with?",
+  "response": [
+    "doc_21901.txt",
+    "doc_6419.txt",
+    "doc_16775.txt",
+    "doc_16774.txt",
+    "doc_9483.txt"
+  ]
+}

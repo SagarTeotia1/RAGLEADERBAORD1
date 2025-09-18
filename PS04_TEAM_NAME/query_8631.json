@@ -1,0 +1,10 @@
+{
+  "query": "What was James Cameron’s directorial debut film?",
+  "response": [
+    "doc_4985.txt",
+    "doc_4990.txt",
+    "doc_4984.txt",
+    "doc_4991.txt",
+    "doc_4986.txt"
+  ]
+}

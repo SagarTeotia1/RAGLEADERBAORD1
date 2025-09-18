@@ -1,0 +1,10 @@
+{
+  "query": "According to the Daily Kos article, what was the approximate number of comments the diary \"Eating on $5 a Day\" received?",
+  "response": [
+    "doc_7471.txt",
+    "doc_7462.txt",
+    "doc_22281.txt",
+    "doc_7473.txt",
+    "doc_11924.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did the documentary “Cancer Wars” air on PBS?",
+  "response": [
+    "doc_10045.txt",
+    "doc_10038.txt",
+    "doc_10041.txt",
+    "doc_10044.txt",
+    "doc_10036.txt"
+  ]
+}

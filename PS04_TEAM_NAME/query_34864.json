@@ -1,0 +1,10 @@
+{
+  "query": "Which author wrote “Alice in Verse: The Lost Rhymes of Wonderland”?",
+  "response": [
+    "doc_5769.txt",
+    "doc_5767.txt",
+    "doc_6303.txt",
+    "doc_5760.txt",
+    "doc_5763.txt"
+  ]
+}

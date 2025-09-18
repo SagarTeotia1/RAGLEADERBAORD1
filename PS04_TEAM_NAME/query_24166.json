@@ -1,0 +1,10 @@
+{
+  "query": "What type of dam is the Oahe Dam described as being?",
+  "response": [
+    "doc_14046.txt",
+    "doc_14051.txt",
+    "doc_14048.txt",
+    "doc_14052.txt",
+    "doc_14049.txt"
+  ]
+}

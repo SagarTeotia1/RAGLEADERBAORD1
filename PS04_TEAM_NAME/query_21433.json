@@ -1,0 +1,10 @@
+{
+  "query": "In what year was *The Sting* hugely successful at the Academy Awards, and what type of music did Hamlisch adapt for the film?",
+  "response": [
+    "doc_12358.txt",
+    "doc_12363.txt",
+    "doc_12359.txt",
+    "doc_12360.txt",
+    "doc_9827.txt"
+  ]
+}

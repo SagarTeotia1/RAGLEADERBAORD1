@@ -1,0 +1,10 @@
+{
+  "query": "For what award did Benj Pasek and Justin Paul win for the song “City of Stars”?",
+  "response": [
+    "doc_5181.txt",
+    "doc_12359.txt",
+    "doc_9835.txt",
+    "doc_9831.txt",
+    "doc_9823.txt"
+  ]
+}

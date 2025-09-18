@@ -1,0 +1,10 @@
+{
+  "query": "What is the feeling expressed about the villain Thrawn in the *Star Wars Rebels* article?",
+  "response": [
+    "doc_4144.txt",
+    "doc_5902.txt",
+    "doc_293.txt",
+    "doc_9525.txt",
+    "doc_6454.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the origin of one of the replies received by the Commission?",
+  "response": [
+    "doc_23845.txt",
+    "doc_2635.txt",
+    "doc_23870.txt",
+    "doc_9874.txt",
+    "doc_8324.txt"
+  ]
+}

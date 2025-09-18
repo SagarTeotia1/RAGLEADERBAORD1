@@ -1,0 +1,10 @@
+{
+  "query": "What activities did Jed engage in during his free time?",
+  "response": [
+    "doc_20043.txt",
+    "doc_20042.txt",
+    "doc_20046.txt",
+    "doc_18836.txt",
+    "doc_15701.txt"
+  ]
+}

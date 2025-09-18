@@ -1,0 +1,10 @@
+{
+  "query": "Where is the LRA movement currently moving towards?",
+  "response": [
+    "doc_10801.txt",
+    "doc_12630.txt",
+    "doc_8115.txt",
+    "doc_12629.txt",
+    "doc_8116.txt"
+  ]
+}

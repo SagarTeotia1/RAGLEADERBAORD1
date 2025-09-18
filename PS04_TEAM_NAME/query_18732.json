@@ -1,0 +1,10 @@
+{
+  "query": "Which actor portrayed Diana’s rival, Artemis, in the Deluxe Edition of *Wonder Woman*?",
+  "response": [
+    "doc_10883.txt",
+    "doc_10880.txt",
+    "doc_10873.txt",
+    "doc_10877.txt",
+    "doc_7779.txt"
+  ]
+}

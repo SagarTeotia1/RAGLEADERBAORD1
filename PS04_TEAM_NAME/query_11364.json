@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of the CONGA network-based mechanism described in the passage?",
+  "response": [
+    "doc_6600.txt",
+    "doc_6599.txt",
+    "doc_12068.txt",
+    "doc_3004.txt",
+    "doc_1683.txt"
+  ]
+}

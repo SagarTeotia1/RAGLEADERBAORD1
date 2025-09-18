@@ -1,0 +1,10 @@
+{
+  "query": "For what film is Drew Barrymore and Jessica Lange known for portraying Edith Bouvier Beale/“Little Edie”?",
+  "response": [
+    "doc_23196.txt",
+    "doc_23197.txt",
+    "doc_23198.txt",
+    "doc_23194.txt",
+    "doc_23195.txt"
+  ]
+}

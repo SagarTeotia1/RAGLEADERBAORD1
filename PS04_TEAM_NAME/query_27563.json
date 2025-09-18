@@ -1,0 +1,10 @@
+{
+  "query": "What did Richard Nixon express a preference for regarding his presidency?",
+  "response": [
+    "doc_16475.txt",
+    "doc_3808.txt",
+    "doc_16470.txt",
+    "doc_16474.txt",
+    "doc_16473.txt"
+  ]
+}

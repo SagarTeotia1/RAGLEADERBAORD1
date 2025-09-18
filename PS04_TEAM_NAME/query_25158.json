@@ -1,0 +1,10 @@
+{
+  "query": "What type of clothing does the brand Kensie inspire?",
+  "response": [
+    "doc_6732.txt",
+    "doc_6733.txt",
+    "doc_6734.txt",
+    "doc_6742.txt",
+    "doc_14600.txt"
+  ]
+}

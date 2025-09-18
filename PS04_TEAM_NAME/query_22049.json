@@ -1,0 +1,10 @@
+{
+  "query": "What anniversary is Guinness World Records celebrating?",
+  "response": [
+    "doc_12722.txt",
+    "doc_12728.txt",
+    "doc_12726.txt",
+    "doc_12727.txt",
+    "doc_12729.txt"
+  ]
+}

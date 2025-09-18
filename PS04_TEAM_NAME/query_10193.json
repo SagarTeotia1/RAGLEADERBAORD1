@@ -1,0 +1,10 @@
+{
+  "query": "When was Dwight D. Eisenhower’s passing commemorated on a coin?",
+  "response": [
+    "doc_5911.txt",
+    "doc_5912.txt",
+    "doc_5916.txt",
+    "doc_5928.txt",
+    "doc_5926.txt"
+  ]
+}

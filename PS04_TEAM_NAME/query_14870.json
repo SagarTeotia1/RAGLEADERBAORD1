@@ -1,0 +1,10 @@
+{
+  "query": "What was Vienna’s role as a residence for centuries?",
+  "response": [
+    "doc_8645.txt",
+    "doc_8638.txt",
+    "doc_8650.txt",
+    "doc_8640.txt",
+    "doc_8635.txt"
+  ]
+}

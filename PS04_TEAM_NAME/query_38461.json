@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, when did Joan Jett release her hit song “I Love Rock N Roll”?",
+  "response": [
+    "doc_22549.txt",
+    "doc_22550.txt",
+    "doc_22565.txt",
+    "doc_22547.txt",
+    "doc_22559.txt"
+  ]
+}

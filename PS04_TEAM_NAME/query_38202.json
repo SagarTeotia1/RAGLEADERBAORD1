@@ -1,0 +1,10 @@
+{
+  "query": "What was John Scopes’ profession before he became a teacher?",
+  "response": [
+    "doc_22415.txt",
+    "doc_22417.txt",
+    "doc_22416.txt",
+    "doc_22419.txt",
+    "doc_22418.txt"
+  ]
+}

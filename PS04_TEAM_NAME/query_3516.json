@@ -1,0 +1,10 @@
+{
+  "query": "What was the focus of the RPG game “Time War” from which information was taken?",
+  "response": [
+    "doc_2928.txt",
+    "doc_2925.txt",
+    "doc_5739.txt",
+    "doc_7626.txt",
+    "doc_7627.txt"
+  ]
+}

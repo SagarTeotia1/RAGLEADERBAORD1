@@ -1,0 +1,10 @@
+{
+  "query": "What company was involved in the St. Marys Falls Ship Canal?",
+  "response": [
+    "doc_1638.txt",
+    "doc_1635.txt",
+    "doc_1637.txt",
+    "doc_1641.txt",
+    "doc_1639.txt"
+  ]
+}

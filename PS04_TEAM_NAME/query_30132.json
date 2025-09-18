@@ -1,0 +1,10 @@
+{
+  "query": "What was the total budget allocated to the European Migration Monitoring Centre in 2005?",
+  "response": [
+    "doc_17526.txt",
+    "doc_17514.txt",
+    "doc_16467.txt",
+    "doc_17563.txt",
+    "doc_17516.txt"
+  ]
+}

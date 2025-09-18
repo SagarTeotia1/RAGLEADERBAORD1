@@ -1,0 +1,10 @@
+{
+  "query": "What is the rapporteur’s opinion regarding the margin in Heading 2 of the Draft Budget 2011?",
+  "response": [
+    "doc_13158.txt",
+    "doc_17545.txt",
+    "doc_17544.txt",
+    "doc_19504.txt",
+    "doc_22187.txt"
+  ]
+}

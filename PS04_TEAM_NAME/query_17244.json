@@ -1,0 +1,10 @@
+{
+  "query": "What musical artist is associated with \"Jim Belushi\"?",
+  "response": [
+    "doc_9965.txt",
+    "doc_9968.txt",
+    "doc_20152.txt",
+    "doc_5443.txt",
+    "doc_9976.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which judge returned from series 10 of “The Xtra Factor”?",
+  "response": [
+    "doc_17118.txt",
+    "doc_17117.txt",
+    "doc_129.txt",
+    "doc_17119.txt",
+    "doc_15019.txt"
+  ]
+}

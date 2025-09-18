@@ -1,0 +1,10 @@
+{
+  "query": "According to Directive 94/60/EC, what types of substances should not be placed on the market for public use?",
+  "response": [
+    "doc_13931.txt",
+    "doc_13932.txt",
+    "doc_13930.txt",
+    "doc_16396.txt",
+    "doc_13933.txt"
+  ]
+}

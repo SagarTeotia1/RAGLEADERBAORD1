@@ -1,0 +1,10 @@
+{
+  "query": "Who received the 2008 Dirac Medal and the 2016 Breakthrough Prize in Fundamental Physics?",
+  "response": [
+    "doc_12813.txt",
+    "doc_579.txt",
+    "doc_22617.txt",
+    "doc_22608.txt",
+    "doc_7252.txt"
+  ]
+}

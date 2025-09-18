@@ -1,0 +1,10 @@
+{
+  "query": "What event is Diana Ross scheduled to perform at?",
+  "response": [
+    "doc_7544.txt",
+    "doc_7542.txt",
+    "doc_7541.txt",
+    "doc_12399.txt",
+    "doc_12362.txt"
+  ]
+}

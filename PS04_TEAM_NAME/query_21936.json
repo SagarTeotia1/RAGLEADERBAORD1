@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Cheetos invented and began national distribution in the U.S.?",
+  "response": [
+    "doc_12646.txt",
+    "doc_12645.txt",
+    "doc_12195.txt",
+    "doc_23985.txt",
+    "doc_23984.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the book series that “The Nine Lives of Chloe King” is based on?",
+  "response": [
+    "doc_6604.txt",
+    "doc_3712.txt",
+    "doc_3723.txt",
+    "doc_14990.txt",
+    "doc_7194.txt"
+  ]
+}

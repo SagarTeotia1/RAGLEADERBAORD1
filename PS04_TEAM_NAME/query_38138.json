@@ -1,0 +1,10 @@
+{
+  "query": "What sound was heard coming from the direction of Chertsey?",
+  "response": [
+    "doc_22370.txt",
+    "doc_20732.txt",
+    "doc_13907.txt",
+    "doc_4237.txt",
+    "doc_3492.txt"
+  ]
+}

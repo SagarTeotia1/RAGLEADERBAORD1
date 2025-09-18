@@ -1,0 +1,10 @@
+{
+  "query": "Which royal family did Richard II belong to?",
+  "response": [
+    "doc_460.txt",
+    "doc_461.txt",
+    "doc_458.txt",
+    "doc_464.txt",
+    "doc_462.txt"
+  ]
+}

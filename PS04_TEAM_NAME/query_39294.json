@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission being called upon to examine regarding subsidy rules?",
+  "response": [
+    "doc_20830.txt",
+    "doc_20829.txt",
+    "doc_17537.txt",
+    "doc_3707.txt",
+    "doc_20781.txt"
+  ]
+}

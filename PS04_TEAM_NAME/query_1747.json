@@ -1,0 +1,10 @@
+{
+  "query": "Which university is associated with Lehigh University Press?",
+  "response": [
+    "doc_998.txt",
+    "doc_7406.txt",
+    "doc_997.txt",
+    "doc_7400.txt",
+    "doc_19359.txt"
+  ]
+}

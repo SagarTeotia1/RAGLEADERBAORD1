@@ -1,0 +1,10 @@
+{
+  "query": "What line did Ronald Reagan’s character, Drake McHugh, utter in *Kings Row*?",
+  "response": [
+    "doc_18597.txt",
+    "doc_18593.txt",
+    "doc_18592.txt",
+    "doc_18596.txt",
+    "doc_18600.txt"
+  ]
+}

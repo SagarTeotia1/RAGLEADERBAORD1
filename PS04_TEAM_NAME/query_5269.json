@@ -1,0 +1,10 @@
+{
+  "query": "What company purchased all rights to the Garfield comic strips from 1978-1993?",
+  "response": [
+    "doc_3069.txt",
+    "doc_8404.txt",
+    "doc_23500.txt",
+    "doc_3071.txt",
+    "doc_0.txt"
+  ]
+}

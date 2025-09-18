@@ -1,0 +1,10 @@
+{
+  "query": "What is the Oktoberfest associated with?",
+  "response": [
+    "doc_1072.txt",
+    "doc_23828.txt",
+    "doc_106.txt",
+    "doc_9652.txt",
+    "doc_23825.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What types of snakes are most frequently seen in McKittrick Canyon?",
+  "response": [
+    "doc_838.txt",
+    "doc_839.txt",
+    "doc_840.txt",
+    "doc_834.txt",
+    "doc_835.txt"
+  ]
+}

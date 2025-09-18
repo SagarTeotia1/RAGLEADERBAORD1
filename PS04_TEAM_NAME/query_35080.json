@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what is Sappho traditionally considered to be?",
+  "response": [
+    "doc_20483.txt",
+    "doc_20478.txt",
+    "doc_20467.txt",
+    "doc_20472.txt",
+    "doc_20471.txt"
+  ]
+}

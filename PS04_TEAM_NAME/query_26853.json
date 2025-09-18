@@ -1,0 +1,10 @@
+{
+  "query": "What is the Council’s position regarding the importance of information for passengers’ rights?",
+  "response": [
+    "doc_15601.txt",
+    "doc_15606.txt",
+    "doc_15586.txt",
+    "doc_15587.txt",
+    "doc_15600.txt"
+  ]
+}

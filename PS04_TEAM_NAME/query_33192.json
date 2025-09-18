@@ -1,0 +1,10 @@
+{
+  "query": "What was Barbara Mikulski’s first elected position in Congress?",
+  "response": [
+    "doc_19318.txt",
+    "doc_19314.txt",
+    "doc_19325.txt",
+    "doc_19323.txt",
+    "doc_19316.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was elected Senate majority leader in November 1984?",
+  "response": [
+    "doc_19315.txt",
+    "doc_19325.txt",
+    "doc_19331.txt",
+    "doc_16623.txt",
+    "doc_19330.txt"
+  ]
+}

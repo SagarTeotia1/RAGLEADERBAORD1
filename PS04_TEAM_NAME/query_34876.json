@@ -1,0 +1,10 @@
+{
+  "query": "How many members attended the ICCAT Summit in Paris?",
+  "response": [
+    "doc_23003.txt",
+    "doc_20526.txt",
+    "doc_3255.txt",
+    "doc_19135.txt",
+    "doc_7850.txt"
+  ]
+}

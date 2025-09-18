@@ -1,0 +1,10 @@
+{
+  "query": "What was Morocco’s role during the war?",
+  "response": [
+    "doc_12526.txt",
+    "doc_12525.txt",
+    "doc_14194.txt",
+    "doc_12532.txt",
+    "doc_22689.txt"
+  ]
+}

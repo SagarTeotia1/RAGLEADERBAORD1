@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate purchase price of United Press International when it was acquired?",
+  "response": [
+    "doc_23500.txt",
+    "doc_23499.txt",
+    "doc_23498.txt",
+    "doc_23503.txt",
+    "doc_23501.txt"
+  ]
+}

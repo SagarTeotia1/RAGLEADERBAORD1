@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Jason Alexander appear in fitness product commercials?",
+  "response": [
+    "doc_22904.txt",
+    "doc_22894.txt",
+    "doc_22903.txt",
+    "doc_22896.txt",
+    "doc_22895.txt"
+  ]
+}

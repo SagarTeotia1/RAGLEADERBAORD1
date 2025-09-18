@@ -1,0 +1,10 @@
+{
+  "query": "In what ancient city was the statue described in “Ozymandias” located, and what was found on the western side of this city?",
+  "response": [
+    "doc_22398.txt",
+    "doc_5428.txt",
+    "doc_22405.txt",
+    "doc_5418.txt",
+    "doc_22414.txt"
+  ]
+}

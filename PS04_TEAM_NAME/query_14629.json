@@ -1,0 +1,10 @@
+{
+  "query": "What company does Bruce Wayne visit?",
+  "response": [
+    "doc_8458.txt",
+    "doc_8456.txt",
+    "doc_8452.txt",
+    "doc_8455.txt",
+    "doc_8453.txt"
+  ]
+}

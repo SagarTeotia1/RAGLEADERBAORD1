@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what actions did the Guatemalan government carry out?",
+  "response": [
+    "doc_5387.txt",
+    "doc_5386.txt",
+    "doc_21180.txt",
+    "doc_5185.txt",
+    "doc_543.txt"
+  ]
+}

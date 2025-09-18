@@ -1,0 +1,10 @@
+{
+  "query": "Who composed the music for “A Chorus Line”?",
+  "response": [
+    "doc_9819.txt",
+    "doc_9821.txt",
+    "doc_9820.txt",
+    "doc_9827.txt",
+    "doc_9826.txt"
+  ]
+}

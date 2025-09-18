@@ -1,0 +1,10 @@
+{
+  "query": "What was the initial reaction to a film screening in New York in 2003?",
+  "response": [
+    "doc_2071.txt",
+    "doc_2085.txt",
+    "doc_2083.txt",
+    "doc_2074.txt",
+    "doc_2069.txt"
+  ]
+}

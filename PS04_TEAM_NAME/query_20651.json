@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of one of Charles Dickens’s earliest and most popular novels?",
+  "response": [
+    "doc_20546.txt",
+    "doc_20538.txt",
+    "doc_11915.txt",
+    "doc_20544.txt",
+    "doc_11914.txt"
+  ]
+}

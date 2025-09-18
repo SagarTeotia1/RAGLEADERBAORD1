@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the film featuring Walter Matthau and Jack Lemmon?",
+  "response": [
+    "doc_18100.txt",
+    "doc_18097.txt",
+    "doc_18098.txt",
+    "doc_18099.txt",
+    "doc_18105.txt"
+  ]
+}

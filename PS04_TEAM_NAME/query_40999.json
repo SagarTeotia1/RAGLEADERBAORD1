@@ -1,0 +1,10 @@
+{
+  "query": "Which studio refused to allow Sam Raimi to edit the film?",
+  "response": [
+    "doc_23995.txt",
+    "doc_23996.txt",
+    "doc_3728.txt",
+    "doc_4990.txt",
+    "doc_4993.txt"
+  ]
+}

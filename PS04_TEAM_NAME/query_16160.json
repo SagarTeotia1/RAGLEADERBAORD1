@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of Ian Buruma’s 2006 book, “Murder in Amsterdam”?",
+  "response": [
+    "doc_4562.txt",
+    "doc_4557.txt",
+    "doc_4556.txt",
+    "doc_21513.txt",
+    "doc_4565.txt"
+  ]
+}

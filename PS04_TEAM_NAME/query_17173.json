@@ -1,0 +1,10 @@
+{
+  "query": "What did Cato do according to the text regarding Dante’s journey?",
+  "response": [
+    "doc_18209.txt",
+    "doc_18204.txt",
+    "doc_18203.txt",
+    "doc_18198.txt",
+    "doc_18194.txt"
+  ]
+}

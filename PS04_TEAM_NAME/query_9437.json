@@ -1,0 +1,10 @@
+{
+  "query": "What is the date of the European Council meeting referenced in the agenda?",
+  "response": [
+    "doc_4499.txt",
+    "doc_11034.txt",
+    "doc_15248.txt",
+    "doc_11035.txt",
+    "doc_16746.txt"
+  ]
+}

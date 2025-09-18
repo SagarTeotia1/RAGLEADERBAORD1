@@ -1,0 +1,10 @@
+{
+  "query": "Which Greek god is the subject of the ballet Apollo, and what is he associated with?",
+  "response": [
+    "doc_15658.txt",
+    "doc_15663.txt",
+    "doc_15661.txt",
+    "doc_15651.txt",
+    "doc_15662.txt"
+  ]
+}

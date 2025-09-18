@@ -1,0 +1,10 @@
+{
+  "query": "What part of a shirt does “La Manche” refer to?",
+  "response": [
+    "doc_23175.txt",
+    "doc_23168.txt",
+    "doc_23167.txt",
+    "doc_23170.txt",
+    "doc_23174.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What era is the play “The Teahouse of the August Moon” set in?",
+  "response": [
+    "doc_8805.txt",
+    "doc_8807.txt",
+    "doc_8804.txt",
+    "doc_8808.txt",
+    "doc_8798.txt"
+  ]
+}

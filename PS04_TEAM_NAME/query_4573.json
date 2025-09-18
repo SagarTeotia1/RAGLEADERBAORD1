@@ -1,0 +1,10 @@
+{
+  "query": "What was Zachary Taylor’s profession before becoming President?",
+  "response": [
+    "doc_3766.txt",
+    "doc_2647.txt",
+    "doc_3757.txt",
+    "doc_40.txt",
+    "doc_46.txt"
+  ]
+}

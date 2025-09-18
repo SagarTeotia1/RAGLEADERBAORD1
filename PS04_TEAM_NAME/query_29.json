@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the ESPN blog article referenced in the passage?",
+  "response": [
+    "doc_7697.txt",
+    "doc_7715.txt",
+    "doc_7703.txt",
+    "doc_20074.txt",
+    "doc_20075.txt"
+  ]
+}

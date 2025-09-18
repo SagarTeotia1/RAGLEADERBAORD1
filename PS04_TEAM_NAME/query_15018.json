@@ -1,0 +1,10 @@
+{
+  "query": "With whom did Woody Allen tour in Europe during the filming of “Wild Man Blues”?",
+  "response": [
+    "doc_8712.txt",
+    "doc_8711.txt",
+    "doc_8713.txt",
+    "doc_8715.txt",
+    "doc_8714.txt"
+  ]
+}

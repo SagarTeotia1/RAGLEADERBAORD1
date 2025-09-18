@@ -1,0 +1,10 @@
+{
+  "query": "What action has the Commission already taken regarding the issue raised?",
+  "response": [
+    "doc_16441.txt",
+    "doc_23845.txt",
+    "doc_10501.txt",
+    "doc_11948.txt",
+    "doc_11821.txt"
+  ]
+}

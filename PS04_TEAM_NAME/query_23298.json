@@ -1,0 +1,10 @@
+{
+  "query": "In what year and at what location did the U.S. Marines participate in a significant battle that led to the capture of Mexico City?",
+  "response": [
+    "doc_13496.txt",
+    "doc_13490.txt",
+    "doc_13491.txt",
+    "doc_13494.txt",
+    "doc_13500.txt"
+  ]
+}

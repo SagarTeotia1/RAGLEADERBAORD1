@@ -1,0 +1,10 @@
+{
+  "query": "What is the prevailing view in English criminal law regarding the criminalization of individual omissions?",
+  "response": [
+    "doc_18931.txt",
+    "doc_18919.txt",
+    "doc_18921.txt",
+    "doc_2173.txt",
+    "doc_18923.txt"
+  ]
+}

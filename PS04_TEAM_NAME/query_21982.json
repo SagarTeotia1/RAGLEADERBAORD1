@@ -1,0 +1,10 @@
+{
+  "query": "Theodore Roosevelt spent his first summer in Oyster Bay with his family in 1874.",
+  "response": [
+    "doc_12674.txt",
+    "doc_12676.txt",
+    "doc_12673.txt",
+    "doc_12672.txt",
+    "doc_11665.txt"
+  ]
+}

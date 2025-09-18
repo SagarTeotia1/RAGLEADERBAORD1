@@ -1,0 +1,10 @@
+{
+  "query": "What was Hayden’s profession before he became an actor?",
+  "response": [
+    "doc_4873.txt",
+    "doc_4871.txt",
+    "doc_23199.txt",
+    "doc_19282.txt",
+    "doc_19276.txt"
+  ]
+}

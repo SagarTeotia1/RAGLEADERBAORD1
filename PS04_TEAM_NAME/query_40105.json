@@ -1,0 +1,10 @@
+{
+  "query": "Who was Nils Bohlin employed by Volvo, and what department did he work in?",
+  "response": [
+    "doc_23474.txt",
+    "doc_23476.txt",
+    "doc_23479.txt",
+    "doc_23475.txt",
+    "doc_23480.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many Stanley Cups have the Pittsburgh Penguins won?",
+  "response": [
+    "doc_21628.txt",
+    "doc_1997.txt",
+    "doc_1994.txt",
+    "doc_2003.txt",
+    "doc_1993.txt"
+  ]
+}

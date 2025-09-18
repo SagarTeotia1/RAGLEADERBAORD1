@@ -1,0 +1,10 @@
+{
+  "query": "What two documents does the Commission cite as providing guidance on restructuring and managing change?",
+  "response": [
+    "doc_13917.txt",
+    "doc_13916.txt",
+    "doc_9293.txt",
+    "doc_18241.txt",
+    "doc_21035.txt"
+  ]
+}

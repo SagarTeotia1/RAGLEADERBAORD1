@@ -1,0 +1,10 @@
+{
+  "query": "In what state are the Anasazi cliff dwellings located?",
+  "response": [
+    "doc_14224.txt",
+    "doc_14223.txt",
+    "doc_9331.txt",
+    "doc_9338.txt",
+    "doc_9335.txt"
+  ]
+}

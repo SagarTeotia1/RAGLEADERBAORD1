@@ -1,0 +1,10 @@
+{
+  "query": "What amount of funding is being mobilized for the Parliamentary \"Quick Win\" initiative?",
+  "response": [
+    "doc_17570.txt",
+    "doc_17569.txt",
+    "doc_17510.txt",
+    "doc_17478.txt",
+    "doc_8465.txt"
+  ]
+}

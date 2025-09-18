@@ -1,0 +1,10 @@
+{
+  "query": "What specific types of information is the European Parliament requesting from EU Member States regarding their anti-terrorism measures?",
+  "response": [
+    "doc_21026.txt",
+    "doc_22582.txt",
+    "doc_15134.txt",
+    "doc_5636.txt",
+    "doc_14344.txt"
+  ]
+}

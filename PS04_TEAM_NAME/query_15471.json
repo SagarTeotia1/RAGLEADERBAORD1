@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is one of the listed organizations associated with the City of Livingston, MT?",
+  "response": [
+    "doc_8954.txt",
+    "doc_8955.txt",
+    "doc_8958.txt",
+    "doc_11163.txt",
+    "doc_14327.txt"
+  ]
+}

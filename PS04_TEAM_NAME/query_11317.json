@@ -1,0 +1,10 @@
+{
+  "query": "What was the tagline of the 2002 Tom Hanks film mentioned in the text?",
+  "response": [
+    "doc_12759.txt",
+    "doc_11147.txt",
+    "doc_3525.txt",
+    "doc_9222.txt",
+    "doc_1575.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What did Joan Didion explore in her novel *Democracy*?",
+  "response": [
+    "doc_20304.txt",
+    "doc_9244.txt",
+    "doc_20303.txt",
+    "doc_9241.txt",
+    "doc_9233.txt"
+  ]
+}

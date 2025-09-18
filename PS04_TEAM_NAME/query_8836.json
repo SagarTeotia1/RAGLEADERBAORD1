@@ -1,0 +1,10 @@
+{
+  "query": "What book did Voltaire have in his library?",
+  "response": [
+    "doc_5107.txt",
+    "doc_5106.txt",
+    "doc_5099.txt",
+    "doc_5098.txt",
+    "doc_5102.txt"
+  ]
+}

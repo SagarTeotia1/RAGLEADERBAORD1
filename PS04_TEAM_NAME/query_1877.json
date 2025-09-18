@@ -1,0 +1,10 @@
+{
+  "query": "Why are Hilary Duff’s cargo pants described as popular?",
+  "response": [
+    "doc_1100.txt",
+    "doc_1099.txt",
+    "doc_1090.txt",
+    "doc_1089.txt",
+    "doc_1107.txt"
+  ]
+}

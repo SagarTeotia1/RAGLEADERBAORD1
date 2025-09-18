@@ -1,0 +1,10 @@
+{
+  "query": "What specific behavior is John Romano observing that leads him to describe an athlete as “feeling aggressive”?",
+  "response": [
+    "doc_24121.txt",
+    "doc_24120.txt",
+    "doc_24124.txt",
+    "doc_24132.txt",
+    "doc_24125.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, where did the Egyptians build tombs for the pharaohs?",
+  "response": [
+    "doc_5425.txt",
+    "doc_18487.txt",
+    "doc_5416.txt",
+    "doc_5424.txt",
+    "doc_5415.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what bowl game did the 2014 Nebraska Cornhuskers lose, and who coached them in that game?",
+  "response": [
+    "doc_24240.txt",
+    "doc_14819.txt",
+    "doc_24242.txt",
+    "doc_24232.txt",
+    "doc_24233.txt"
+  ]
+}

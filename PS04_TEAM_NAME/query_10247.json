@@ -1,0 +1,10 @@
+{
+  "query": "For which Member States does the Commission have test reports for 2000, 2001, 2002, and 2003?",
+  "response": [
+    "doc_1316.txt",
+    "doc_23845.txt",
+    "doc_1174.txt",
+    "doc_14226.txt",
+    "doc_24096.txt"
+  ]
+}

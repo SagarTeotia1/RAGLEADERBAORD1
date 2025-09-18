@@ -1,0 +1,10 @@
+{
+  "query": "Which band members are currently associated with Fantômas?",
+  "response": [
+    "doc_12713.txt",
+    "doc_1423.txt",
+    "doc_22030.txt",
+    "doc_2401.txt",
+    "doc_2396.txt"
+  ]
+}

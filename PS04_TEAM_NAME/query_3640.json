@@ -1,0 +1,10 @@
+{
+  "query": "What era did the writing of *Heart of Darkness* take place within, according to one of the linked articles?",
+  "response": [
+    "doc_2142.txt",
+    "doc_2127.txt",
+    "doc_2139.txt",
+    "doc_2135.txt",
+    "doc_2143.txt"
+  ]
+}

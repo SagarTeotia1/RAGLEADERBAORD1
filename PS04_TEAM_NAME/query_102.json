@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what was Washington’s concern regarding the future of America?",
+  "response": [
+    "doc_41.txt",
+    "doc_53.txt",
+    "doc_52.txt",
+    "doc_4020.txt",
+    "doc_40.txt"
+  ]
+}

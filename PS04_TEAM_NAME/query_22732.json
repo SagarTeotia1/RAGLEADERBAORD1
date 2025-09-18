@@ -1,0 +1,10 @@
+{
+  "query": "Which neighborhood in New York City is described as the “hub of African-American culture”?",
+  "response": [
+    "doc_13066.txt",
+    "doc_13058.txt",
+    "doc_13051.txt",
+    "doc_13067.txt",
+    "doc_13050.txt"
+  ]
+}

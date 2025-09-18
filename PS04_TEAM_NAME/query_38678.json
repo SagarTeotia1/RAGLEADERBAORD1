@@ -1,0 +1,10 @@
+{
+  "query": "When was the written question regarding this issue posed to the Commission?",
+  "response": [
+    "doc_23845.txt",
+    "doc_2635.txt",
+    "doc_14624.txt",
+    "doc_23870.txt",
+    "doc_14226.txt"
+  ]
+}

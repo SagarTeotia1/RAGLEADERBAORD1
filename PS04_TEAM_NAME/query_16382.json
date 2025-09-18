@@ -1,0 +1,10 @@
+{
+  "query": "Besides Vitamin A, what other vitamins are mentioned as being essential for maintaining health?",
+  "response": [
+    "doc_9512.txt",
+    "doc_9510.txt",
+    "doc_930.txt",
+    "doc_9513.txt",
+    "doc_9509.txt"
+  ]
+}

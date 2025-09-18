@@ -1,0 +1,10 @@
+{
+  "query": "Which author wrote the fantasy novel \"Blue Moon Rising\"?",
+  "response": [
+    "doc_14990.txt",
+    "doc_14988.txt",
+    "doc_14979.txt",
+    "doc_14982.txt",
+    "doc_14978.txt"
+  ]
+}

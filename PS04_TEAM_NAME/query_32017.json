@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Roosters win the match played at Allianz Stadium in Sydney?",
+  "response": [
+    "doc_18657.txt",
+    "doc_18658.txt",
+    "doc_8720.txt",
+    "doc_8719.txt",
+    "doc_18656.txt"
+  ]
+}

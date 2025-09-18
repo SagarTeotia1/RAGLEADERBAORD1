@@ -1,0 +1,10 @@
+{
+  "query": "According to the Court of Justice of the European Union, what conditions must be met for a restriction on fundamental freedoms, such as those related to quotas, to be justified?",
+  "response": [
+    "doc_4600.txt",
+    "doc_10501.txt",
+    "doc_13012.txt",
+    "doc_24226.txt",
+    "doc_3683.txt"
+  ]
+}

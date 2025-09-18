@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, what is the basis for the story of *Into the Woods*?",
+  "response": [
+    "doc_22310.txt",
+    "doc_22323.txt",
+    "doc_22309.txt",
+    "doc_22311.txt",
+    "doc_22314.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which television drama was based on the story of Koi Kei Bakery?",
+  "response": [
+    "doc_1319.txt",
+    "doc_1318.txt",
+    "doc_1317.txt",
+    "doc_7183.txt",
+    "doc_593.txt"
+  ]
+}

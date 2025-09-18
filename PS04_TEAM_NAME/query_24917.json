@@ -1,0 +1,10 @@
+{
+  "query": "Where is Rubn Dario’s burial spot located?",
+  "response": [
+    "doc_14500.txt",
+    "doc_14508.txt",
+    "doc_14510.txt",
+    "doc_14509.txt",
+    "doc_14511.txt"
+  ]
+}

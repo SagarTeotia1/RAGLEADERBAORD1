@@ -1,0 +1,10 @@
+{
+  "query": "What was Abby doing on a typical day regarding her jogging?",
+  "response": [
+    "doc_8546.txt",
+    "doc_8541.txt",
+    "doc_8555.txt",
+    "doc_8542.txt",
+    "doc_8538.txt"
+  ]
+}

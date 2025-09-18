@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided sources, what question did Joseph McCarthy frequently use to accuse individuals of communist ties?",
+  "response": [
+    "doc_2089.txt",
+    "doc_2088.txt",
+    "doc_2090.txt",
+    "doc_2092.txt",
+    "doc_2095.txt"
+  ]
+}

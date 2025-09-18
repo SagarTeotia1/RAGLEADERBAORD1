@@ -1,0 +1,10 @@
+{
+  "query": "In what franchise is Bruce Campbell best known for portraying Ash Williams?",
+  "response": [
+    "doc_23994.txt",
+    "doc_23996.txt",
+    "doc_8460.txt",
+    "doc_8459.txt",
+    "doc_3203.txt"
+  ]
+}

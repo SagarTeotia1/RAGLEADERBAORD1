@@ -1,0 +1,10 @@
+{
+  "query": "What was the date of construction for the U.S. Lighthouse on the island known for housing Al Capone?",
+  "response": [
+    "doc_7734.txt",
+    "doc_7723.txt",
+    "doc_7726.txt",
+    "doc_7727.txt",
+    "doc_7738.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Dr. Giuseppe Segato sentenced to prison for?",
+  "response": [
+    "doc_8.txt",
+    "doc_12237.txt",
+    "doc_621.txt",
+    "doc_9.txt",
+    "doc_10.txt"
+  ]
+}

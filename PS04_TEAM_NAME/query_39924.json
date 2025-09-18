@@ -1,0 +1,10 @@
+{
+  "query": "When were EU sanctions adopted against Belarusian officials?",
+  "response": [
+    "doc_4159.txt",
+    "doc_23375.txt",
+    "doc_8089.txt",
+    "doc_3210.txt",
+    "doc_4155.txt"
+  ]
+}

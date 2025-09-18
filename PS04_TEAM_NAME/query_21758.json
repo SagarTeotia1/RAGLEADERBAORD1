@@ -1,0 +1,10 @@
+{
+  "query": "In 1972, Richard Nixon became the first U.S. president to visit China.",
+  "response": [
+    "doc_3808.txt",
+    "doc_22759.txt",
+    "doc_10982.txt",
+    "doc_5921.txt",
+    "doc_10981.txt"
+  ]
+}

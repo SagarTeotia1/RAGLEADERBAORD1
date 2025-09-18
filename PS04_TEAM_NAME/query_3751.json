@@ -1,0 +1,10 @@
+{
+  "query": "What is one free sample being offered at the Brewpub this week?",
+  "response": [
+    "doc_2207.txt",
+    "doc_2216.txt",
+    "doc_7178.txt",
+    "doc_8760.txt",
+    "doc_2226.txt"
+  ]
+}

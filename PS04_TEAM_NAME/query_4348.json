@@ -1,0 +1,10 @@
+{
+  "query": "According to Marlon Brando, what philosophical influences and religious beliefs were particularly important to him?",
+  "response": [
+    "doc_2524.txt",
+    "doc_16967.txt",
+    "doc_16955.txt",
+    "doc_8811.txt",
+    "doc_14085.txt"
+  ]
+}

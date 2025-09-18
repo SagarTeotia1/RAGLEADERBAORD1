@@ -1,0 +1,10 @@
+{
+  "query": "What was the role of Ronald Reagan at the CWA's Fourth event?",
+  "response": [
+    "doc_20676.txt",
+    "doc_20675.txt",
+    "doc_20672.txt",
+    "doc_3569.txt",
+    "doc_3571.txt"
+  ]
+}

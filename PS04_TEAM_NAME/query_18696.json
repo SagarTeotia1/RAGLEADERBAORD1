@@ -1,0 +1,10 @@
+{
+  "query": "Who is Daphne, and what is her connection to Greek mythology?",
+  "response": [
+    "doc_18202.txt",
+    "doc_10869.txt",
+    "doc_18207.txt",
+    "doc_18199.txt",
+    "doc_20467.txt"
+  ]
+}

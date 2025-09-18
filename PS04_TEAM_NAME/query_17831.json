@@ -1,0 +1,10 @@
+{
+  "query": "What was the proposed acquisition price of Staples’ deal with Office Depot?",
+  "response": [
+    "doc_10343.txt",
+    "doc_10342.txt",
+    "doc_10340.txt",
+    "doc_10339.txt",
+    "doc_10346.txt"
+  ]
+}

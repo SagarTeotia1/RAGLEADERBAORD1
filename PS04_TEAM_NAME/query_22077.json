@@ -1,0 +1,10 @@
+{
+  "query": "From what historical unit of measurement does the English word “ounce” originate?",
+  "response": [
+    "doc_12739.txt",
+    "doc_12738.txt",
+    "doc_12741.txt",
+    "doc_12742.txt",
+    "doc_12753.txt"
+  ]
+}

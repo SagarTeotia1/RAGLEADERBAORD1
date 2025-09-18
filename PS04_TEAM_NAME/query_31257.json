@@ -1,0 +1,10 @@
+{
+  "query": "According to one source, what type of medium did James call a “white crow”?",
+  "response": [
+    "doc_18230.txt",
+    "doc_18226.txt",
+    "doc_18234.txt",
+    "doc_18236.txt",
+    "doc_18231.txt"
+  ]
+}

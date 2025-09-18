@@ -1,0 +1,10 @@
+{
+  "query": "In what region of South Asia is Dhaka located?",
+  "response": [
+    "doc_22173.txt",
+    "doc_22172.txt",
+    "doc_22175.txt",
+    "doc_22174.txt",
+    "doc_15953.txt"
+  ]
+}

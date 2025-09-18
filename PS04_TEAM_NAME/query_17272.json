@@ -1,0 +1,10 @@
+{
+  "query": "According to the CBS Chicago article, what is the primary concern regarding federal income tax returns?",
+  "response": [
+    "doc_21438.txt",
+    "doc_21434.txt",
+    "doc_21433.txt",
+    "doc_21435.txt",
+    "doc_21431.txt"
+  ]
+}

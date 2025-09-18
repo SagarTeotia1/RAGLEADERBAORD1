@@ -1,0 +1,10 @@
+{
+  "query": "Which Carole King song inspired the titles of episodes in the *Gilmore Girls* revival?",
+  "response": [
+    "doc_7182.txt",
+    "doc_7191.txt",
+    "doc_7194.txt",
+    "doc_11425.txt",
+    "doc_7193.txt"
+  ]
+}

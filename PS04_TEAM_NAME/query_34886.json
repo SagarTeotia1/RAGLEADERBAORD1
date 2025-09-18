@@ -1,0 +1,10 @@
+{
+  "query": "What was the year of the quote, “Power can be held in the smallest of things”?",
+  "response": [
+    "doc_4292.txt",
+    "doc_6067.txt",
+    "doc_8706.txt",
+    "doc_8207.txt",
+    "doc_20999.txt"
+  ]
+}

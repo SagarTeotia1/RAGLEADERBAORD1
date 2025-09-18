@@ -1,0 +1,10 @@
+{
+  "query": "What happened at Iwo Jima in 1945?",
+  "response": [
+    "doc_1577.txt",
+    "doc_1582.txt",
+    "doc_1570.txt",
+    "doc_1571.txt",
+    "doc_1580.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What action has the Commission taken regarding the issue of connectivity in medical devices?",
+  "response": [
+    "doc_18512.txt",
+    "doc_18012.txt",
+    "doc_7156.txt",
+    "doc_133.txt",
+    "doc_22991.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which regulation applies if reference is made to Article 15, paragraph 1a?",
+  "response": [
+    "doc_3015.txt",
+    "doc_3016.txt",
+    "doc_20791.txt",
+    "doc_20771.txt",
+    "doc_3020.txt"
+  ]
+}

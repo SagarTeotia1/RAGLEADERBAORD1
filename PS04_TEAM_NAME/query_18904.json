@@ -1,0 +1,10 @@
+{
+  "query": "When was the film referred to as “Deewana” released nationally?",
+  "response": [
+    "doc_10967.txt",
+    "doc_12935.txt",
+    "doc_10966.txt",
+    "doc_5435.txt",
+    "doc_5434.txt"
+  ]
+}

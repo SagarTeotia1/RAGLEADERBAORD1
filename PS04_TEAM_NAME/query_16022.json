@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the film directed by Cody Cameron that featured him as a voice actor?",
+  "response": [
+    "doc_12718.txt",
+    "doc_9274.txt",
+    "doc_3061.txt",
+    "doc_17637.txt",
+    "doc_11180.txt"
+  ]
+}

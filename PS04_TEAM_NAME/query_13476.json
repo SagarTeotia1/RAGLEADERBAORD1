@@ -1,0 +1,10 @@
+{
+  "query": "In what month and year did an event involving Joseph Papp, Helen Hayes, and the Royal Shakespeare Company take place?",
+  "response": [
+    "doc_17095.txt",
+    "doc_12362.txt",
+    "doc_8894.txt",
+    "doc_22627.txt",
+    "doc_22626.txt"
+  ]
+}

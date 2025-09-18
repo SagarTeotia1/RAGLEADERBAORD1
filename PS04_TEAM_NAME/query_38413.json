@@ -1,0 +1,10 @@
+{
+  "query": "Which cities does Interstate 25 connect in Wyoming, besides Cheyenne?",
+  "response": [
+    "doc_22539.txt",
+    "doc_18131.txt",
+    "doc_20376.txt",
+    "doc_18142.txt",
+    "doc_18132.txt"
+  ]
+}

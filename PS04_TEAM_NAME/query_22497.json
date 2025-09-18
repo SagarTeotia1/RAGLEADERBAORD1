@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what is the significance of the Granth Sahib to Sikhs?",
+  "response": [
+    "doc_12967.txt",
+    "doc_12959.txt",
+    "doc_12970.txt",
+    "doc_12962.txt",
+    "doc_12966.txt"
+  ]
+}

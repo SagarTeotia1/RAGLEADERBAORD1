@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, in what year did “The Hobbit” and “The Return of the King” come out?",
+  "response": [
+    "doc_15561.txt",
+    "doc_15555.txt",
+    "doc_15548.txt",
+    "doc_15560.txt",
+    "doc_15554.txt"
+  ]
+}

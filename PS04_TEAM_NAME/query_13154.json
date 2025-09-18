@@ -1,0 +1,10 @@
+{
+  "query": "What was the response to “carnage” mentioned in the Huffington Post article?",
+  "response": [
+    "doc_18347.txt",
+    "doc_561.txt",
+    "doc_13879.txt",
+    "doc_2080.txt",
+    "doc_4851.txt"
+  ]
+}

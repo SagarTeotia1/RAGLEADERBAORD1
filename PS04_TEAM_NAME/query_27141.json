@@ -1,0 +1,10 @@
+{
+  "query": "In 1992, who put “It’s the economy, stupid” on the door of his Little Rock office?",
+  "response": [
+    "doc_15747.txt",
+    "doc_15746.txt",
+    "doc_15750.txt",
+    "doc_15751.txt",
+    "doc_15752.txt"
+  ]
+}

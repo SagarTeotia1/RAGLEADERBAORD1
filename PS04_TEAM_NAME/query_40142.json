@@ -1,0 +1,10 @@
+{
+  "query": "What event, involving a trader and a specific time frame, led to a significant drop in the Dow Jones index?",
+  "response": [
+    "doc_23501.txt",
+    "doc_23496.txt",
+    "doc_19516.txt",
+    "doc_16853.txt",
+    "doc_23497.txt"
+  ]
+}

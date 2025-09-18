@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided texts, what was the name of the princess in the Brothers Grimm tale?",
+  "response": [
+    "doc_22323.txt",
+    "doc_10269.txt",
+    "doc_6016.txt",
+    "doc_6014.txt",
+    "doc_22314.txt"
+  ]
+}

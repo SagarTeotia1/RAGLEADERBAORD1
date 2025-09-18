@@ -1,0 +1,10 @@
+{
+  "query": "What action did the French Foreign Ministry take in October 2008 to express concern about human rights issues in Iran?",
+  "response": [
+    "doc_22957.txt",
+    "doc_7525.txt",
+    "doc_14180.txt",
+    "doc_3064.txt",
+    "doc_14901.txt"
+  ]
+}

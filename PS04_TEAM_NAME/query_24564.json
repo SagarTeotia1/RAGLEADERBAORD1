@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what does the “A.F.” designation stand for?",
+  "response": [
+    "doc_3418.txt",
+    "doc_3419.txt",
+    "doc_3409.txt",
+    "doc_18648.txt",
+    "doc_21646.txt"
+  ]
+}

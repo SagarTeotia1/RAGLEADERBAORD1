@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of pigs in the EU are reportedly having their tails docked, despite the Council Directive?",
+  "response": [
+    "doc_22932.txt",
+    "doc_3239.txt",
+    "doc_3234.txt",
+    "doc_3240.txt",
+    "doc_16157.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the article, what is Chris Murray counting down in his Sunday List?",
+  "response": [
+    "doc_3723.txt",
+    "doc_15019.txt",
+    "doc_15020.txt",
+    "doc_10027.txt",
+    "doc_14111.txt"
+  ]
+}

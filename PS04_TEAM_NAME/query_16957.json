@@ -1,0 +1,10 @@
+{
+  "query": "What musical won the Tony Award for Best Musical, according to Limelight Magazine?",
+  "response": [
+    "doc_9828.txt",
+    "doc_17095.txt",
+    "doc_17920.txt",
+    "doc_17919.txt",
+    "doc_17094.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what city was Washington Irving born?",
+  "response": [
+    "doc_18975.txt",
+    "doc_18976.txt",
+    "doc_18977.txt",
+    "doc_18978.txt",
+    "doc_12371.txt"
+  ]
+}

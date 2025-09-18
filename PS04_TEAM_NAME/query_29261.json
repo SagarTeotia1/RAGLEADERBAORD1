@@ -1,0 +1,10 @@
+{
+  "query": "Who quit their position as Black Business Council CEO?",
+  "response": [
+    "doc_17038.txt",
+    "doc_529.txt",
+    "doc_23834.txt",
+    "doc_19266.txt",
+    "doc_7425.txt"
+  ]
+}

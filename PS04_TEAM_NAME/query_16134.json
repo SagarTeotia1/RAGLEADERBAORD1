@@ -1,0 +1,10 @@
+{
+  "query": "Which Native American nation has land within the Painted Desert?",
+  "response": [
+    "doc_9325.txt",
+    "doc_9331.txt",
+    "doc_9326.txt",
+    "doc_9330.txt",
+    "doc_9332.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the box office gross of “Ratatouille” in North America?",
+  "response": [
+    "doc_3058.txt",
+    "doc_3059.txt",
+    "doc_8410.txt",
+    "doc_14445.txt",
+    "doc_8405.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the document, what is the maximum length of a boat slip provided by the DBH?",
+  "response": [
+    "doc_12079.txt",
+    "doc_12080.txt",
+    "doc_12075.txt",
+    "doc_12113.txt",
+    "doc_12077.txt"
+  ]
+}

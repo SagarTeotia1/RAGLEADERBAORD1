@@ -1,0 +1,10 @@
+{
+  "query": "What organizations are listed as registered lobbyists in Alabama?",
+  "response": [
+    "doc_11168.txt",
+    "doc_11163.txt",
+    "doc_11173.txt",
+    "doc_11166.txt",
+    "doc_11174.txt"
+  ]
+}

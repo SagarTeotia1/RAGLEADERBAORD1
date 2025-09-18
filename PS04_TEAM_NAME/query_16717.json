@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was the reason given by an angry mob for the actions of Jesus’ followers?",
+  "response": [
+    "doc_9131.txt",
+    "doc_9318.txt",
+    "doc_11989.txt",
+    "doc_23703.txt",
+    "doc_21769.txt"
+  ]
+}

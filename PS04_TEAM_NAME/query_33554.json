@@ -1,0 +1,10 @@
+{
+  "query": "What is the connection between Zachary Taylor and Franklin D. Roosevelt?",
+  "response": [
+    "doc_2647.txt",
+    "doc_3766.txt",
+    "doc_12531.txt",
+    "doc_12528.txt",
+    "doc_12522.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What musical alumni are associated with the Alpha Boys' School?",
+  "response": [
+    "doc_19019.txt",
+    "doc_10470.txt",
+    "doc_15335.txt",
+    "doc_15907.txt",
+    "doc_2404.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the linked resources, what was a reason Bill Haley and his band avoided flying?",
+  "response": [
+    "doc_9731.txt",
+    "doc_9460.txt",
+    "doc_9464.txt",
+    "doc_7493.txt",
+    "doc_24008.txt"
+  ]
+}

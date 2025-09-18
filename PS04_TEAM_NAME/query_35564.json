@@ -1,0 +1,10 @@
+{
+  "query": "What battle took place near Petersburg in 1864?",
+  "response": [
+    "doc_20727.txt",
+    "doc_20718.txt",
+    "doc_20719.txt",
+    "doc_20717.txt",
+    "doc_20726.txt"
+  ]
+}

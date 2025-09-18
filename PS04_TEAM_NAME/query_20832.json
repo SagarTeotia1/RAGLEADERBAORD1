@@ -1,0 +1,10 @@
+{
+  "query": "When was Live Aid held?",
+  "response": [
+    "doc_12024.txt",
+    "doc_12023.txt",
+    "doc_12026.txt",
+    "doc_12014.txt",
+    "doc_12013.txt"
+  ]
+}

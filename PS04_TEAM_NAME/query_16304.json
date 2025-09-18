@@ -1,0 +1,10 @@
+{
+  "query": "What was Frank Sinatra’s profession, and when did he make his first record?",
+  "response": [
+    "doc_9454.txt",
+    "doc_9455.txt",
+    "doc_9463.txt",
+    "doc_9471.txt",
+    "doc_9469.txt"
+  ]
+}

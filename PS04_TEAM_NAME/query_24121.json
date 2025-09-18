@@ -1,0 +1,10 @@
+{
+  "query": "What was Poe’s fascination with that led him to solve messages?",
+  "response": [
+    "doc_14008.txt",
+    "doc_14005.txt",
+    "doc_14007.txt",
+    "doc_14006.txt",
+    "doc_14010.txt"
+  ]
+}

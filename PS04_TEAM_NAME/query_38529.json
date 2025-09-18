@@ -1,0 +1,10 @@
+{
+  "query": "Where is the Chanel store located?",
+  "response": [
+    "doc_21996.txt",
+    "doc_22587.txt",
+    "doc_21995.txt",
+    "doc_22585.txt",
+    "doc_22590.txt"
+  ]
+}

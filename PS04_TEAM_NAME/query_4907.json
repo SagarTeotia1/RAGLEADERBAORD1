@@ -1,0 +1,10 @@
+{
+  "query": "Who directed the film starring Christian Slater?",
+  "response": [
+    "doc_2851.txt",
+    "doc_18438.txt",
+    "doc_185.txt",
+    "doc_3518.txt",
+    "doc_22117.txt"
+  ]
+}

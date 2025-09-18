@@ -1,0 +1,10 @@
+{
+  "query": "What types of events might be associated with a “Ship” according to the provided text?",
+  "response": [
+    "doc_15283.txt",
+    "doc_15300.txt",
+    "doc_15292.txt",
+    "doc_15286.txt",
+    "doc_15297.txt"
+  ]
+}

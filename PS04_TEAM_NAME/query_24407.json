@@ -1,0 +1,10 @@
+{
+  "query": "At what speed do the elevators climb One World Trade Center?",
+  "response": [
+    "doc_14172.txt",
+    "doc_14171.txt",
+    "doc_14177.txt",
+    "doc_14164.txt",
+    "doc_14169.txt"
+  ]
+}

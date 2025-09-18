@@ -1,0 +1,10 @@
+{
+  "query": "According to the Wikipedia article on Algebraic notation (chess), what piece is represented by “N”?",
+  "response": [
+    "doc_8730.txt",
+    "doc_8731.txt",
+    "doc_8736.txt",
+    "doc_8732.txt",
+    "doc_8739.txt"
+  ]
+}

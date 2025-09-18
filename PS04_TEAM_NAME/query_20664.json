@@ -1,0 +1,10 @@
+{
+  "query": "What was Rhoda Power’s profession?",
+  "response": [
+    "doc_21087.txt",
+    "doc_4649.txt",
+    "doc_21088.txt",
+    "doc_4648.txt",
+    "doc_19543.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How long did the entire performance by Led Zeppelin last?",
+  "response": [
+    "doc_2407.txt",
+    "doc_12024.txt",
+    "doc_2406.txt",
+    "doc_2390.txt",
+    "doc_12021.txt"
+  ]
+}

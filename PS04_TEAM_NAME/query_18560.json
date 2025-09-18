@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which country was invaded by Germany but subsequently influenced by the Soviet Union after World War II?",
+  "response": [
+    "doc_10772.txt",
+    "doc_3942.txt",
+    "doc_3941.txt",
+    "doc_10776.txt",
+    "doc_10771.txt"
+  ]
+}

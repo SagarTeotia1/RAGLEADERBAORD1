@@ -1,0 +1,10 @@
+{
+  "query": "What era was the Pro Street car style most popular in?",
+  "response": [
+    "doc_17157.txt",
+    "doc_23260.txt",
+    "doc_17163.txt",
+    "doc_17158.txt",
+    "doc_23261.txt"
+  ]
+}

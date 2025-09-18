@@ -1,0 +1,10 @@
+{
+  "query": "What landmark is mentioned as being located on a pedestal in San Francisco?",
+  "response": [
+    "doc_6904.txt",
+    "doc_16682.txt",
+    "doc_6888.txt",
+    "doc_16686.txt",
+    "doc_16684.txt"
+  ]
+}

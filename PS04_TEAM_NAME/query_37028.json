@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the film directed by Francois Truffaut that sensitively recreates the trials of a childhood?",
+  "response": [
+    "doc_21655.txt",
+    "doc_23558.txt",
+    "doc_21654.txt",
+    "doc_3522.txt",
+    "doc_21656.txt"
+  ]
+}

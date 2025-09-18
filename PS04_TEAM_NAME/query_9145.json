@@ -1,0 +1,10 @@
+{
+  "query": "How much does the conference cost for attendees in Wisconsin and Minnesota?",
+  "response": [
+    "doc_5269.txt",
+    "doc_8288.txt",
+    "doc_8279.txt",
+    "doc_8277.txt",
+    "doc_8278.txt"
+  ]
+}

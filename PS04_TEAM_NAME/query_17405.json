@@ -1,0 +1,10 @@
+{
+  "query": "What was Patrick Henry known for?",
+  "response": [
+    "doc_10065.txt",
+    "doc_10066.txt",
+    "doc_345.txt",
+    "doc_10067.txt",
+    "doc_339.txt"
+  ]
+}

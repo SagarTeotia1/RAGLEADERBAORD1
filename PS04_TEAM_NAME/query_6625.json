@@ -1,0 +1,10 @@
+{
+  "query": "What animal was Mark Wedloe's constant companion?",
+  "response": [
+    "doc_3798.txt",
+    "doc_3799.txt",
+    "doc_3805.txt",
+    "doc_5059.txt",
+    "doc_3800.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was West Park annexed into the city of Cleveland?",
+  "response": [
+    "doc_24008.txt",
+    "doc_7726.txt",
+    "doc_5886.txt",
+    "doc_7725.txt",
+    "doc_5885.txt"
+  ]
+}

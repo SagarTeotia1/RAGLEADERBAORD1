@@ -1,0 +1,10 @@
+{
+  "query": "How many persons are deployed by Poland for border control?",
+  "response": [
+    "doc_21304.txt",
+    "doc_19354.txt",
+    "doc_3584.txt",
+    "doc_855.txt",
+    "doc_10820.txt"
+  ]
+}

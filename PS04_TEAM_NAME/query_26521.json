@@ -1,0 +1,10 @@
+{
+  "query": "What are some of the actions the European Parliament requests of the Council?",
+  "response": [
+    "doc_18908.txt",
+    "doc_3092.txt",
+    "doc_3243.txt",
+    "doc_13355.txt",
+    "doc_23229.txt"
+  ]
+}

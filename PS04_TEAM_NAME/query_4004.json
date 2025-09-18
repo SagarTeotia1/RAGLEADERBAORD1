@@ -1,0 +1,10 @@
+{
+  "query": "What year was *Pride and Prejudice* published?",
+  "response": [
+    "doc_2322.txt",
+    "doc_2321.txt",
+    "doc_2320.txt",
+    "doc_2317.txt",
+    "doc_2332.txt"
+  ]
+}

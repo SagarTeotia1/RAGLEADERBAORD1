@@ -1,0 +1,10 @@
+{
+  "query": "What was the average monthly mortgage payment in the Netherlands in 2016?",
+  "response": [
+    "doc_18695.txt",
+    "doc_18694.txt",
+    "doc_21437.txt",
+    "doc_15080.txt",
+    "doc_2494.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the U.S. men’s hockey team’s game against West Germany on February 22, 1980?",
+  "response": [
+    "doc_11351.txt",
+    "doc_11347.txt",
+    "doc_11344.txt",
+    "doc_11358.txt",
+    "doc_11355.txt"
+  ]
+}

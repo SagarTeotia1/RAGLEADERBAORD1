@@ -1,0 +1,10 @@
+{
+  "query": "In what decade did “Adventures of Superman” episodes featuring George Reeves establish a particular tone?",
+  "response": [
+    "doc_21372.txt",
+    "doc_21364.txt",
+    "doc_21362.txt",
+    "doc_21367.txt",
+    "doc_21371.txt"
+  ]
+}

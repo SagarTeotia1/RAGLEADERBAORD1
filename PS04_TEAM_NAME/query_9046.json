@@ -1,0 +1,10 @@
+{
+  "query": "In 1997, what episode of Miami Vice was ranked #90 on TV?",
+  "response": [
+    "doc_5211.txt",
+    "doc_5209.txt",
+    "doc_5210.txt",
+    "doc_5213.txt",
+    "doc_5204.txt"
+  ]
+}

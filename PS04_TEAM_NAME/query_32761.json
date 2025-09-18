@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate length and width of the Liberty ship mentioned in the passage?",
+  "response": [
+    "doc_19091.txt",
+    "doc_18157.txt",
+    "doc_19088.txt",
+    "doc_21098.txt",
+    "doc_19089.txt"
+  ]
+}

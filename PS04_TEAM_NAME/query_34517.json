@@ -1,0 +1,10 @@
+{
+  "query": "What term did someone spend as Association president?",
+  "response": [
+    "doc_15821.txt",
+    "doc_15826.txt",
+    "doc_16986.txt",
+    "doc_22761.txt",
+    "doc_16985.txt"
+  ]
+}

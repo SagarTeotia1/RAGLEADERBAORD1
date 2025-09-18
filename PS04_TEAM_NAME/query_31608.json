@@ -1,0 +1,10 @@
+{
+  "query": "How many firms in the Netherlands are estimated to use workers posted from other European Union countries?",
+  "response": [
+    "doc_18443.txt",
+    "doc_16390.txt",
+    "doc_12314.txt",
+    "doc_7784.txt",
+    "doc_2655.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s stance on the increasing pressure for self-declaration of dangerous goods?",
+  "response": [
+    "doc_13658.txt",
+    "doc_4677.txt",
+    "doc_12681.txt",
+    "doc_20824.txt",
+    "doc_15033.txt"
+  ]
+}

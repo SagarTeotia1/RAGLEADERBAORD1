@@ -1,0 +1,10 @@
+{
+  "query": "When did Kenny Rogers first appear on the US country chart?",
+  "response": [
+    "doc_6389.txt",
+    "doc_6390.txt",
+    "doc_6383.txt",
+    "doc_6386.txt",
+    "doc_6394.txt"
+  ]
+}

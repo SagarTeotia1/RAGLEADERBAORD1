@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of Betty Edwards’ bestselling book?",
+  "response": [
+    "doc_7044.txt",
+    "doc_7048.txt",
+    "doc_7045.txt",
+    "doc_7043.txt",
+    "doc_7042.txt"
+  ]
+}

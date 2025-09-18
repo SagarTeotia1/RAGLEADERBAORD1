@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the Pittsburgh Penguins finish last in the NHL Entry Draft?",
+  "response": [
+    "doc_1993.txt",
+    "doc_1997.txt",
+    "doc_1991.txt",
+    "doc_1992.txt",
+    "doc_1994.txt"
+  ]
+}

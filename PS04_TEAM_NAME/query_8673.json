@@ -1,0 +1,10 @@
+{
+  "query": "How did Fannie Mae initially operate?",
+  "response": [
+    "doc_5010.txt",
+    "doc_5008.txt",
+    "doc_5007.txt",
+    "doc_5009.txt",
+    "doc_5014.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the film *King Kong* released, and who produced it?",
+  "response": [
+    "doc_22835.txt",
+    "doc_14684.txt",
+    "doc_22836.txt",
+    "doc_1560.txt",
+    "doc_22838.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the description of Mike Logan?",
+  "response": [
+    "doc_8318.txt",
+    "doc_10362.txt",
+    "doc_17050.txt",
+    "doc_8322.txt",
+    "doc_10357.txt"
+  ]
+}

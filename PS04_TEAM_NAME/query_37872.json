@@ -1,0 +1,10 @@
+{
+  "query": "Which appropriation covers the cost of language and IT courses for Members of the European Parliament?",
+  "response": [
+    "doc_22205.txt",
+    "doc_22206.txt",
+    "doc_22227.txt",
+    "doc_22228.txt",
+    "doc_22229.txt"
+  ]
+}

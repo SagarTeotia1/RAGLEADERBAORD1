@@ -1,0 +1,10 @@
+{
+  "query": "Besides Mount Elbert, what other 14er did someone hike in July 2014?",
+  "response": [
+    "doc_18543.txt",
+    "doc_18537.txt",
+    "doc_18536.txt",
+    "doc_18538.txt",
+    "doc_18539.txt"
+  ]
+}

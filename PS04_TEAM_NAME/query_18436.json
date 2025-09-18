@@ -1,0 +1,10 @@
+{
+  "query": "What type of dish, featuring “small golden eggs,” is mentioned in a Russian article from 1900?",
+  "response": [
+    "doc_10687.txt",
+    "doc_10689.txt",
+    "doc_10688.txt",
+    "doc_10685.txt",
+    "doc_10686.txt"
+  ]
+}

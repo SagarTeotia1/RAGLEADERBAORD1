@@ -1,0 +1,10 @@
+{
+  "query": "What television show was Danny Thomas best known for starring in?",
+  "response": [
+    "doc_3739.txt",
+    "doc_3738.txt",
+    "doc_3744.txt",
+    "doc_3742.txt",
+    "doc_3740.txt"
+  ]
+}

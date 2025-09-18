@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate length of the barrier at Niagara Falls?",
+  "response": [
+    "doc_1647.txt",
+    "doc_19087.txt",
+    "doc_1646.txt",
+    "doc_1645.txt",
+    "doc_1638.txt"
+  ]
+}

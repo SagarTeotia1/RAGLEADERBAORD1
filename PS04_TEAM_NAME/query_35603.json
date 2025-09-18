@@ -1,0 +1,10 @@
+{
+  "query": "Which regulation does the Commission need to adhere to when adopting various measures?",
+  "response": [
+    "doc_20771.txt",
+    "doc_20826.txt",
+    "doc_21035.txt",
+    "doc_20830.txt",
+    "doc_20832.txt"
+  ]
+}

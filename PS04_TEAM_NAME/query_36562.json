@@ -1,0 +1,10 @@
+{
+  "query": "What kind of testing protocol did Dr. Pusztai use to assess the safety of GM potatoes?",
+  "response": [
+    "doc_8188.txt",
+    "doc_22675.txt",
+    "doc_8189.txt",
+    "doc_5949.txt",
+    "doc_3075.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How many people are estimated to have lost their lives in the Atlantic between November and December 2005?",
+  "response": [
+    "doc_4934.txt",
+    "doc_14197.txt",
+    "doc_15798.txt",
+    "doc_15795.txt",
+    "doc_15955.txt"
+  ]
+}

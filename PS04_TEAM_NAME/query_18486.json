@@ -1,0 +1,10 @@
+{
+  "query": "What specific show did Victor Sifuentes appear in?",
+  "response": [
+    "doc_10719.txt",
+    "doc_10723.txt",
+    "doc_10721.txt",
+    "doc_10727.txt",
+    "doc_10720.txt"
+  ]
+}

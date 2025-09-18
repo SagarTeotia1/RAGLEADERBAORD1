@@ -1,0 +1,10 @@
+{
+  "query": "Since 1997, has the pace of price convergence within the European Union slowed down?",
+  "response": [
+    "doc_13918.txt",
+    "doc_21660.txt",
+    "doc_2929.txt",
+    "doc_4295.txt",
+    "doc_10081.txt"
+  ]
+}

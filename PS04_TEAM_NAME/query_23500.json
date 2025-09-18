@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary mission of the spacecraft crew in the film *Sunshine*?",
+  "response": [
+    "doc_1576.txt",
+    "doc_1566.txt",
+    "doc_1568.txt",
+    "doc_18948.txt",
+    "doc_1571.txt"
+  ]
+}

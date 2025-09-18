@@ -1,0 +1,10 @@
+{
+  "query": "According to scientific studies, how many protected and documented species are found in the marine mountains between Majorca and the Pitiusas Islands?",
+  "response": [
+    "doc_23535.txt",
+    "doc_23530.txt",
+    "doc_23526.txt",
+    "doc_23533.txt",
+    "doc_23532.txt"
+  ]
+}

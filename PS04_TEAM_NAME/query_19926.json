@@ -1,0 +1,10 @@
+{
+  "query": "How many airports are located within the Greater Toronto Area that provide scheduled passenger service?",
+  "response": [
+    "doc_11492.txt",
+    "doc_15725.txt",
+    "doc_11493.txt",
+    "doc_8439.txt",
+    "doc_11491.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which Central American capital city is the largest?",
+  "response": [
+    "doc_537.txt",
+    "doc_536.txt",
+    "doc_535.txt",
+    "doc_534.txt",
+    "doc_545.txt"
+  ]
+}

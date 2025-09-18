@@ -1,0 +1,10 @@
+{
+  "query": "What was Brenda Bailey’s role in the Melwood project?",
+  "response": [
+    "doc_17043.txt",
+    "doc_15812.txt",
+    "doc_1775.txt",
+    "doc_12362.txt",
+    "doc_1770.txt"
+  ]
+}

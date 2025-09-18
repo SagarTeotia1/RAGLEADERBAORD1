@@ -1,0 +1,10 @@
+{
+  "query": "What actions have governments outside of Belgium taken against branches of the al-Aqsa Foundation?",
+  "response": [
+    "doc_1314.txt",
+    "doc_8161.txt",
+    "doc_9942.txt",
+    "doc_5896.txt",
+    "doc_21011.txt"
+  ]
+}

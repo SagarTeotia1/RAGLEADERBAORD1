@@ -1,0 +1,10 @@
+{
+  "query": "What was George Gershwin’s birth year?",
+  "response": [
+    "doc_3838.txt",
+    "doc_3839.txt",
+    "doc_3837.txt",
+    "doc_3840.txt",
+    "doc_3841.txt"
+  ]
+}

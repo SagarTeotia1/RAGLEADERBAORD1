@@ -1,0 +1,10 @@
+{
+  "query": "Based on the article from RadioTimes.com, what is a positive aspect of *Tomorrow Never Dies* mentioned in the first hour of the film?",
+  "response": [
+    "doc_17068.txt",
+    "doc_17070.txt",
+    "doc_17074.txt",
+    "doc_17069.txt",
+    "doc_17071.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate surface area of the Mediterranean Sea?",
+  "response": [
+    "doc_3267.txt",
+    "doc_3268.txt",
+    "doc_3270.txt",
+    "doc_3275.txt",
+    "doc_3269.txt"
+  ]
+}

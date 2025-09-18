@@ -1,0 +1,10 @@
+{
+  "query": "What specific legal proceedings were Mr. Olivier Dupuis subjected to in Italy?",
+  "response": [
+    "doc_621.txt",
+    "doc_16511.txt",
+    "doc_21041.txt",
+    "doc_11471.txt",
+    "doc_21040.txt"
+  ]
+}

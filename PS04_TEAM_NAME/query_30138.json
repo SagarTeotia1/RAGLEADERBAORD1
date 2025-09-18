@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what percentage of heading 3 in the Financial Perspective did the agencies account for in PDB 2006?",
+  "response": [
+    "doc_17529.txt",
+    "doc_17530.txt",
+    "doc_17528.txt",
+    "doc_17533.txt",
+    "doc_17535.txt"
+  ]
+}

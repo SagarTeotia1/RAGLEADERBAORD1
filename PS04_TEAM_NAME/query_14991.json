@@ -1,0 +1,10 @@
+{
+  "query": "Which company released the video game based on “Jurassic Park”?",
+  "response": [
+    "doc_8693.txt",
+    "doc_23742.txt",
+    "doc_8692.txt",
+    "doc_12870.txt",
+    "doc_12879.txt"
+  ]
+}

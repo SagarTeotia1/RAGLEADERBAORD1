@@ -1,0 +1,10 @@
+{
+  "query": "What is a tagline associated with Monty Python?",
+  "response": [
+    "doc_11950.txt",
+    "doc_11958.txt",
+    "doc_11951.txt",
+    "doc_14884.txt",
+    "doc_10713.txt"
+  ]
+}

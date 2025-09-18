@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the musical that inspired the Pittsburgh Public Theater’s 2013-2014 season?",
+  "response": [
+    "doc_17920.txt",
+    "doc_17094.txt",
+    "doc_22311.txt",
+    "doc_9828.txt",
+    "doc_248.txt"
+  ]
+}

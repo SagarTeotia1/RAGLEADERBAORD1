@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many people immigrated to New England between 1632 and 1635?",
+  "response": [
+    "doc_14451.txt",
+    "doc_972.txt",
+    "doc_6610.txt",
+    "doc_6609.txt",
+    "doc_6614.txt"
+  ]
+}

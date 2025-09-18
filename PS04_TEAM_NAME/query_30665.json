@@ -1,0 +1,10 @@
+{
+  "query": "Which novel did Arthur Conan Doyle write that the passage references as the basis for *The Lost World*?",
+  "response": [
+    "doc_8320.txt",
+    "doc_12877.txt",
+    "doc_12876.txt",
+    "doc_12870.txt",
+    "doc_12869.txt"
+  ]
+}

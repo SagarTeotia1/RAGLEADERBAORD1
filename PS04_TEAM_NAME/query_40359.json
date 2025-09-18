@@ -1,0 +1,10 @@
+{
+  "query": "What is the primary benefit of declaring intra-EU goods on a ship?",
+  "response": [
+    "doc_23620.txt",
+    "doc_13658.txt",
+    "doc_12077.txt",
+    "doc_12078.txt",
+    "doc_12080.txt"
+  ]
+}

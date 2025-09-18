@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what was a key element of the visual design for the “It’s a Bird, It’s a Plane, It’s Superman” production?",
+  "response": [
+    "doc_21364.txt",
+    "doc_21373.txt",
+    "doc_21371.txt",
+    "doc_21374.txt",
+    "doc_21358.txt"
+  ]
+}

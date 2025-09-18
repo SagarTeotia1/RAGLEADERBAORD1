@@ -1,0 +1,10 @@
+{
+  "query": "What specific region of France is mentioned in connection with a beer used in a collaboration between Rick Bayless and Crown Imports?",
+  "response": [
+    "doc_10212.txt",
+    "doc_10219.txt",
+    "doc_10215.txt",
+    "doc_10220.txt",
+    "doc_10211.txt"
+  ]
+}

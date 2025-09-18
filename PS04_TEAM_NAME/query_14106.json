@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what literary theme was Edgar Allen Poe interested in, as evidenced by his notes?",
+  "response": [
+    "doc_14007.txt",
+    "doc_4148.txt",
+    "doc_14006.txt",
+    "doc_4150.txt",
+    "doc_4149.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how many Americans are injured each year by these products?",
+  "response": [
+    "doc_11221.txt",
+    "doc_2947.txt",
+    "doc_23990.txt",
+    "doc_19486.txt",
+    "doc_8123.txt"
+  ]
+}

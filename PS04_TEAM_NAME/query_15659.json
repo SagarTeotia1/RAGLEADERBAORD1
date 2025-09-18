@@ -1,0 +1,10 @@
+{
+  "query": "How many Southern 500 Wins did Jeff Gordon have?",
+  "response": [
+    "doc_9083.txt",
+    "doc_9086.txt",
+    "doc_9098.txt",
+    "doc_9082.txt",
+    "doc_9085.txt"
+  ]
+}

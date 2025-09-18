@@ -1,0 +1,10 @@
+{
+  "query": "What type of activity took place at Spahn Ranch?",
+  "response": [
+    "doc_8997.txt",
+    "doc_9000.txt",
+    "doc_8999.txt",
+    "doc_8998.txt",
+    "doc_9001.txt"
+  ]
+}

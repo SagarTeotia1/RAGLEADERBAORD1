@@ -1,0 +1,10 @@
+{
+  "query": "In 1997, Ira Levin delivered “Son of Rosemary,” the sequel to what novel?",
+  "response": [
+    "doc_3863.txt",
+    "doc_3862.txt",
+    "doc_3866.txt",
+    "doc_3864.txt",
+    "doc_3869.txt"
+  ]
+}

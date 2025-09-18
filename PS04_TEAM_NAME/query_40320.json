@@ -1,0 +1,10 @@
+{
+  "query": "When was *The Alchemy of Happiness* written?",
+  "response": [
+    "doc_14271.txt",
+    "doc_14267.txt",
+    "doc_14265.txt",
+    "doc_22248.txt",
+    "doc_12354.txt"
+  ]
+}

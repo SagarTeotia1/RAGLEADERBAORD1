@@ -1,0 +1,10 @@
+{
+  "query": "When was the United States Naval Academy established, and where?",
+  "response": [
+    "doc_12982.txt",
+    "doc_12983.txt",
+    "doc_12979.txt",
+    "doc_23464.txt",
+    "doc_12978.txt"
+  ]
+}

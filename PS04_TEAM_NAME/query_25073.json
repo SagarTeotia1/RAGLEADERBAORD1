@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the Ninth Symphony?",
+  "response": [
+    "doc_14552.txt",
+    "doc_14555.txt",
+    "doc_14554.txt",
+    "doc_14556.txt",
+    "doc_14557.txt"
+  ]
+}

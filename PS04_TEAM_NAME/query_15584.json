@@ -1,0 +1,10 @@
+{
+  "query": "What is USC’s contribution to the economy of the Los Angeles metropolitan area and California?",
+  "response": [
+    "doc_9024.txt",
+    "doc_9362.txt",
+    "doc_8409.txt",
+    "doc_10513.txt",
+    "doc_8058.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did John F. Kennedy sign the Equal Pay Act?",
+  "response": [
+    "doc_3333.txt",
+    "doc_3332.txt",
+    "doc_3336.txt",
+    "doc_5175.txt",
+    "doc_3334.txt"
+  ]
+}

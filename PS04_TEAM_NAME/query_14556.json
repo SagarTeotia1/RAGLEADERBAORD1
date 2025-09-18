@@ -1,0 +1,10 @@
+{
+  "query": "How many stickers are sent daily by Line users?",
+  "response": [
+    "doc_8414.txt",
+    "doc_8413.txt",
+    "doc_7466.txt",
+    "doc_693.txt",
+    "doc_7467.txt"
+  ]
+}

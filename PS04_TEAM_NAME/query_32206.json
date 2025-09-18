@@ -1,0 +1,10 @@
+{
+  "query": "Who were some of the Russian artists mentioned in the passage?",
+  "response": [
+    "doc_19811.txt",
+    "doc_19810.txt",
+    "doc_18766.txt",
+    "doc_2546.txt",
+    "doc_19809.txt"
+  ]
+}

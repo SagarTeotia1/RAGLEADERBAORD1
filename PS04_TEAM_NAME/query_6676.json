@@ -1,0 +1,10 @@
+{
+  "query": "When did George Gershwin pass away?",
+  "response": [
+    "doc_3838.txt",
+    "doc_3839.txt",
+    "doc_3840.txt",
+    "doc_3837.txt",
+    "doc_3848.txt"
+  ]
+}

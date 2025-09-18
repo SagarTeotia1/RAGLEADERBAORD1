@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate height of the Ishtar Gate?",
+  "response": [
+    "doc_22400.txt",
+    "doc_22399.txt",
+    "doc_18487.txt",
+    "doc_22411.txt",
+    "doc_22402.txt"
+  ]
+}

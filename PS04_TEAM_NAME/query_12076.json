@@ -1,0 +1,10 @@
+{
+  "query": "What year was the Touson University White Student Union founded?",
+  "response": [
+    "doc_11269.txt",
+    "doc_19362.txt",
+    "doc_4613.txt",
+    "doc_21280.txt",
+    "doc_4612.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Martin Bohm’s profession?",
+  "response": [
+    "doc_8207.txt",
+    "doc_24249.txt",
+    "doc_14372.txt",
+    "doc_4558.txt",
+    "doc_18086.txt"
+  ]
+}

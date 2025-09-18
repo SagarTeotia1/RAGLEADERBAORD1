@@ -1,0 +1,10 @@
+{
+  "query": "What are the detailed rules being laid down for the implementation of this Regulation, excluding measures designed to amend non-essential elements?",
+  "response": [
+    "doc_20838.txt",
+    "doc_20832.txt",
+    "doc_20803.txt",
+    "doc_20783.txt",
+    "doc_20756.txt"
+  ]
+}

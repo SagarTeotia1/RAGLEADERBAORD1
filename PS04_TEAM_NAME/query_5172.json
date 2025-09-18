@@ -1,0 +1,10 @@
+{
+  "query": "Which European Parliament and Council Directive deals with the protection of purchasers in respect of timeshare contracts?",
+  "response": [
+    "doc_3021.txt",
+    "doc_15467.txt",
+    "doc_2847.txt",
+    "doc_3020.txt",
+    "doc_17443.txt"
+  ]
+}

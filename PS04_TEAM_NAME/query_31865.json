@@ -1,0 +1,10 @@
+{
+  "query": "What lists did “Midnight in Peking” appear on?",
+  "response": [
+    "doc_20996.txt",
+    "doc_17068.txt",
+    "doc_20997.txt",
+    "doc_4595.txt",
+    "doc_7564.txt"
+  ]
+}

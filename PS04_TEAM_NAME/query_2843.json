@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the comedy web series created by Jake Hurwitz and Amir Blumenfeld, featuring themselves as characters?",
+  "response": [
+    "doc_1723.txt",
+    "doc_1724.txt",
+    "doc_24098.txt",
+    "doc_483.txt",
+    "doc_22895.txt"
+  ]
+}

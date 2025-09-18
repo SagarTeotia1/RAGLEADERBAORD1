@@ -1,0 +1,10 @@
+{
+  "query": "Who produced “Song for Someone” by U2?",
+  "response": [
+    "doc_2793.txt",
+    "doc_2782.txt",
+    "doc_2798.txt",
+    "doc_2792.txt",
+    "doc_2795.txt"
+  ]
+}

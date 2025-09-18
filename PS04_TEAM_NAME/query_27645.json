@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what is a similarity between humans and *Homo naledi*?",
+  "response": [
+    "doc_16069.txt",
+    "doc_21578.txt",
+    "doc_21589.txt",
+    "doc_9353.txt",
+    "doc_16067.txt"
+  ]
+}

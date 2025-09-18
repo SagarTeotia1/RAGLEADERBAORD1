@@ -1,0 +1,10 @@
+{
+  "query": "How much did the Council reduce payments overall, specifically in heading 2?",
+  "response": [
+    "doc_17482.txt",
+    "doc_17549.txt",
+    "doc_17471.txt",
+    "doc_17545.txt",
+    "doc_17550.txt"
+  ]
+}

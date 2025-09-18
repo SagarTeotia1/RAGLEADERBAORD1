@@ -1,0 +1,10 @@
+{
+  "query": "Who sent Brett Gold the information about D'Ambrosio?",
+  "response": [
+    "doc_13778.txt",
+    "doc_10468.txt",
+    "doc_19172.txt",
+    "doc_18240.txt",
+    "doc_5058.txt"
+  ]
+}

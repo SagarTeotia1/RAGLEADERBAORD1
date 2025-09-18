@@ -1,0 +1,10 @@
+{
+  "query": "What architectural style is reflected in the design of the Castro Theatre?",
+  "response": [
+    "doc_23030.txt",
+    "doc_6888.txt",
+    "doc_16695.txt",
+    "doc_2111.txt",
+    "doc_16691.txt"
+  ]
+}

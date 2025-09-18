@@ -1,0 +1,10 @@
+{
+  "query": "According to Lucius Apuleius, what types of transformations are described in the text (e.g., from \\ngod to man)?",
+  "response": [
+    "doc_12565.txt",
+    "doc_12554.txt",
+    "doc_12564.txt",
+    "doc_12559.txt",
+    "doc_12562.txt"
+  ]
+}

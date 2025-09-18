@@ -1,0 +1,10 @@
+{
+  "query": "What information is the Commission being asked to provide regarding higher education spending?",
+  "response": [
+    "doc_12940.txt",
+    "doc_12546.txt",
+    "doc_5376.txt",
+    "doc_5379.txt",
+    "doc_23845.txt"
+  ]
+}

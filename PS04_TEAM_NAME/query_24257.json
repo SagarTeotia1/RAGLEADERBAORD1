@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the primary focus of Ralph Waldo Emerson’s writing?",
+  "response": [
+    "doc_12353.txt",
+    "doc_12350.txt",
+    "doc_12352.txt",
+    "doc_12354.txt",
+    "doc_12351.txt"
+  ]
+}

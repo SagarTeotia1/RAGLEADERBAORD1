@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “Friend Request” released in Germany?",
+  "response": [
+    "doc_10059.txt",
+    "doc_6766.txt",
+    "doc_9699.txt",
+    "doc_22029.txt",
+    "doc_6772.txt"
+  ]
+}

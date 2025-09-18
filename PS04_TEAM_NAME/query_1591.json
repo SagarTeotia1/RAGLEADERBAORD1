@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the mountain overlooking the Rogue River Valley, and when was it officially named?",
+  "response": [
+    "doc_3328.txt",
+    "doc_893.txt",
+    "doc_891.txt",
+    "doc_895.txt",
+    "doc_3323.txt"
+  ]
+}

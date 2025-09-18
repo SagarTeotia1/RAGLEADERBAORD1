@@ -1,0 +1,10 @@
+{
+  "query": "What was the “Castor” ship involved in the frigate action of 29 May 1794?",
+  "response": [
+    "doc_10053.txt",
+    "doc_4300.txt",
+    "doc_10057.txt",
+    "doc_9255.txt",
+    "doc_4313.txt"
+  ]
+}

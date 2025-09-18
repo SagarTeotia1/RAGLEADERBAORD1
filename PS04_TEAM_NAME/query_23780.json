@@ -1,0 +1,10 @@
+{
+  "query": "What award did Kate receive, and what composer’s demands did she overcome?",
+  "response": [
+    "doc_10470.txt",
+    "doc_15243.txt",
+    "doc_20928.txt",
+    "doc_2376.txt",
+    "doc_3228.txt"
+  ]
+}

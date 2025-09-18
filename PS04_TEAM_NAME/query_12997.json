@@ -1,0 +1,10 @@
+{
+  "query": "What skin condition did Michael Jackson state he had, as mentioned in a 1984 interview?",
+  "response": [
+    "doc_7603.txt",
+    "doc_7608.txt",
+    "doc_7623.txt",
+    "doc_7607.txt",
+    "doc_7610.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How did Tiger Woods’s time at Stanford end, and what did he do immediately afterward?",
+  "response": [
+    "doc_19635.txt",
+    "doc_19623.txt",
+    "doc_19626.txt",
+    "doc_19627.txt",
+    "doc_19624.txt"
+  ]
+}

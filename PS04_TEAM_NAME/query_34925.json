@@ -1,0 +1,10 @@
+{
+  "query": "What materials were used in the construction of The Cloisters building?",
+  "response": [
+    "doc_20379.txt",
+    "doc_20382.txt",
+    "doc_20380.txt",
+    "doc_14730.txt",
+    "doc_14728.txt"
+  ]
+}

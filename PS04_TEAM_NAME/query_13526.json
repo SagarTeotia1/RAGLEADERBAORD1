@@ -1,0 +1,10 @@
+{
+  "query": "What colors are the horn, mane, and hooves of the Scottish unicorn?",
+  "response": [
+    "doc_7892.txt",
+    "doc_7891.txt",
+    "doc_7894.txt",
+    "doc_7890.txt",
+    "doc_7893.txt"
+  ]
+}

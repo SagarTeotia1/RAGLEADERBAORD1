@@ -1,0 +1,10 @@
+{
+  "query": "In what month was the Proposal for a White Paper on European defence presented?",
+  "response": [
+    "doc_8745.txt",
+    "doc_20519.txt",
+    "doc_17355.txt",
+    "doc_5230.txt",
+    "doc_5637.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which football conference does the University of Nebraska participate in?",
+  "response": [
+    "doc_24251.txt",
+    "doc_24240.txt",
+    "doc_24250.txt",
+    "doc_24238.txt",
+    "doc_15564.txt"
+  ]
+}

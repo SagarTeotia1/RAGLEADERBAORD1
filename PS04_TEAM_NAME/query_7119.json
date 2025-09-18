@@ -1,0 +1,10 @@
+{
+  "query": "How many votes did the resolution drafted by Lambert Van Nistelrooij receive?",
+  "response": [
+    "doc_23242.txt",
+    "doc_19135.txt",
+    "doc_14162.txt",
+    "doc_3255.txt",
+    "doc_23003.txt"
+  ]
+}

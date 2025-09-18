@@ -1,0 +1,10 @@
+{
+  "query": "What is Jamie Parkes’s role at the Empire State Plaza?",
+  "response": [
+    "doc_22431.txt",
+    "doc_22430.txt",
+    "doc_22434.txt",
+    "doc_22425.txt",
+    "doc_22428.txt"
+  ]
+}

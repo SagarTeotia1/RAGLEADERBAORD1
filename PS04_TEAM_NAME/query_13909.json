@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Tanushree Dutta receive the Femina Miss India Universe title?",
+  "response": [
+    "doc_8086.txt",
+    "doc_5435.txt",
+    "doc_5434.txt",
+    "doc_1021.txt",
+    "doc_15955.txt"
+  ]
+}

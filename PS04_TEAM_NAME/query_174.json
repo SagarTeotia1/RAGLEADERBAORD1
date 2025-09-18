@@ -1,0 +1,10 @@
+{
+  "query": "What events are expected to draw large crowds in France this summer?",
+  "response": [
+    "doc_14618.txt",
+    "doc_5462.txt",
+    "doc_5463.txt",
+    "doc_14617.txt",
+    "doc_23171.txt"
+  ]
+}

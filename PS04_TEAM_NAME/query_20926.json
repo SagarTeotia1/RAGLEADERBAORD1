@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate number of islands that make up the Philippine archipelago?",
+  "response": [
+    "doc_12063.txt",
+    "doc_12057.txt",
+    "doc_12061.txt",
+    "doc_12059.txt",
+    "doc_12064.txt"
+  ]
+}

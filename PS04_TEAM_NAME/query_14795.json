@@ -1,0 +1,10 @@
+{
+  "query": "According to the NPR article, what was Julia Wolfe’s approach to Appalachian sounds?",
+  "response": [
+    "doc_10198.txt",
+    "doc_15246.txt",
+    "doc_8310.txt",
+    "doc_12401.txt",
+    "doc_8589.txt"
+  ]
+}

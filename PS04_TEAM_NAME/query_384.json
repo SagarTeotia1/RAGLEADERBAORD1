@@ -1,0 +1,10 @@
+{
+  "query": "What was the governor’s action regarding the General Assembly, and where did he call them to meet?",
+  "response": [
+    "doc_976.txt",
+    "doc_20722.txt",
+    "doc_7924.txt",
+    "doc_974.txt",
+    "doc_20717.txt"
+  ]
+}

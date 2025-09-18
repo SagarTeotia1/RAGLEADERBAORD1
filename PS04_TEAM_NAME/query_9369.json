@@ -1,0 +1,10 @@
+{
+  "query": "What did Larry write that formed the basis of the series?",
+  "response": [
+    "doc_480.txt",
+    "doc_3714.txt",
+    "doc_5598.txt",
+    "doc_5596.txt",
+    "doc_3723.txt"
+  ]
+}

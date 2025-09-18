@@ -1,0 +1,10 @@
+{
+  "query": "Where will President Poettering be traveling to on Saturday?",
+  "response": [
+    "doc_16237.txt",
+    "doc_10279.txt",
+    "doc_8869.txt",
+    "doc_5269.txt",
+    "doc_16245.txt"
+  ]
+}

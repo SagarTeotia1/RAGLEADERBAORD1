@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many people arrived in the American colonies according to the passage?",
+  "response": [
+    "doc_14451.txt",
+    "doc_972.txt",
+    "doc_977.txt",
+    "doc_970.txt",
+    "doc_22818.txt"
+  ]
+}

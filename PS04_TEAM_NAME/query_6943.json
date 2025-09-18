@@ -1,0 +1,10 @@
+{
+  "query": "What is Copenhagen’s role in relation to the Royal Theatre?",
+  "response": [
+    "doc_3973.txt",
+    "doc_3976.txt",
+    "doc_3975.txt",
+    "doc_3971.txt",
+    "doc_3974.txt"
+  ]
+}

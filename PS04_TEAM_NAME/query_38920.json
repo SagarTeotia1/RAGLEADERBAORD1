@@ -1,0 +1,10 @@
+{
+  "query": "Which regional bloc does not have an embassy in Santo Domingo?",
+  "response": [
+    "doc_4414.txt",
+    "doc_21970.txt",
+    "doc_4415.txt",
+    "doc_4418.txt",
+    "doc_4419.txt"
+  ]
+}

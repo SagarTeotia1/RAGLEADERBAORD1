@@ -1,0 +1,10 @@
+{
+  "query": "What action is the Commission taking to ensure full compliance with existing EC law regarding air fares?",
+  "response": [
+    "doc_1269.txt",
+    "doc_5616.txt",
+    "doc_12419.txt",
+    "doc_6994.txt",
+    "doc_16680.txt"
+  ]
+}

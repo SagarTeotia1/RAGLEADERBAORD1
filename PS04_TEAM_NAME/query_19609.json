@@ -1,0 +1,10 @@
+{
+  "query": "What percentage increase in Official Development Assistance (ODA) did the EU experience between 2000 and 2009?",
+  "response": [
+    "doc_18515.txt",
+    "doc_7760.txt",
+    "doc_4941.txt",
+    "doc_10364.txt",
+    "doc_22490.txt"
+  ]
+}

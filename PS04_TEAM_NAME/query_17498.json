@@ -1,0 +1,10 @@
+{
+  "query": "What is mentioned as a challenge facing Tunisia, specifically related to infrastructure?",
+  "response": [
+    "doc_1656.txt",
+    "doc_10131.txt",
+    "doc_10130.txt",
+    "doc_10132.txt",
+    "doc_10128.txt"
+  ]
+}

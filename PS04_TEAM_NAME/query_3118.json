@@ -1,0 +1,10 @@
+{
+  "query": "What record did Vic Washington set at the 56th Grey Cup?",
+  "response": [
+    "doc_1902.txt",
+    "doc_1901.txt",
+    "doc_1900.txt",
+    "doc_6197.txt",
+    "doc_6201.txt"
+  ]
+}

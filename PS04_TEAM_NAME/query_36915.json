@@ -1,0 +1,10 @@
+{
+  "query": "What characteristic distinguishes Old World monkeys from New World monkeys?",
+  "response": [
+    "doc_21577.txt",
+    "doc_21586.txt",
+    "doc_21582.txt",
+    "doc_21581.txt",
+    "doc_21584.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the purpose of examining a common policy mechanism for the six countries bordering the Black Sea?",
+  "response": [
+    "doc_22164.txt",
+    "doc_22159.txt",
+    "doc_22165.txt",
+    "doc_22162.txt",
+    "doc_22161.txt"
+  ]
+}

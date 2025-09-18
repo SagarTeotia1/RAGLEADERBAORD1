@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Woodcroft College celebrate its Silver Jubilee?",
+  "response": [
+    "doc_5311.txt",
+    "doc_5310.txt",
+    "doc_8981.txt",
+    "doc_10549.txt",
+    "doc_5312.txt"
+  ]
+}

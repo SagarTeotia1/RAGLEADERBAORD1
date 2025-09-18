@@ -1,0 +1,10 @@
+{
+  "query": "What is Scott Wolf known for, according to the provided links?",
+  "response": [
+    "doc_19271.txt",
+    "doc_19280.txt",
+    "doc_19278.txt",
+    "doc_19283.txt",
+    "doc_19272.txt"
+  ]
+}

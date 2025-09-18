@@ -1,0 +1,10 @@
+{
+  "query": "What types of establishments are mentioned in the Victorian Chick article (bars, diners, cafes, etc.)?",
+  "response": [
+    "doc_2221.txt",
+    "doc_2216.txt",
+    "doc_2214.txt",
+    "doc_22429.txt",
+    "doc_21565.txt"
+  ]
+}

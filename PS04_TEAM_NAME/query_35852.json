@@ -1,0 +1,10 @@
+{
+  "query": "With which bands did Eric Clapton play guitar before joining The Yardbirds?",
+  "response": [
+    "doc_20902.txt",
+    "doc_20896.txt",
+    "doc_20901.txt",
+    "doc_20895.txt",
+    "doc_20903.txt"
+  ]
+}

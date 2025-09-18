@@ -1,0 +1,10 @@
+{
+  "query": "What was the year of the Scottish Reformation, as mentioned in the Jeffrey Morgenthaler article?",
+  "response": [
+    "doc_16355.txt",
+    "doc_16451.txt",
+    "doc_16447.txt",
+    "doc_16448.txt",
+    "doc_5341.txt"
+  ]
+}

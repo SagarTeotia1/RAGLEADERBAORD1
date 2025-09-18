@@ -1,0 +1,10 @@
+{
+  "query": "What was Truman Capote’s role in the creation of the novel *In Cold Blood*?",
+  "response": [
+    "doc_3023.txt",
+    "doc_3024.txt",
+    "doc_3040.txt",
+    "doc_3036.txt",
+    "doc_3034.txt"
+  ]
+}

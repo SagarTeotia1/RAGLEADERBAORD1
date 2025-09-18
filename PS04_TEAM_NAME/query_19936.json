@@ -1,0 +1,10 @@
+{
+  "query": "Which film featured Boyd Holbrook as DEA Agent Steve Murphy?",
+  "response": [
+    "doc_11496.txt",
+    "doc_3928.txt",
+    "doc_18775.txt",
+    "doc_6592.txt",
+    "doc_19256.txt"
+  ]
+}

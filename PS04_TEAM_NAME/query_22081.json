@@ -1,0 +1,10 @@
+{
+  "query": "What is the Latin root of the word “prescription”?",
+  "response": [
+    "doc_12753.txt",
+    "doc_12752.txt",
+    "doc_20890.txt",
+    "doc_12394.txt",
+    "doc_8261.txt"
+  ]
+}

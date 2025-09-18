@@ -1,0 +1,10 @@
+{
+  "query": "What specific information must be included in the annual report presented to the European Parliament by the Commission, as outlined in Amendment 270?",
+  "response": [
+    "doc_21624.txt",
+    "doc_20802.txt",
+    "doc_20824.txt",
+    "doc_20834.txt",
+    "doc_20832.txt"
+  ]
+}

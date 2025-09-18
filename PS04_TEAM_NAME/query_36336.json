@@ -1,0 +1,10 @@
+{
+  "query": "What color palette is referenced in one of the linked images related to Carlos Slim?",
+  "response": [
+    "doc_21181.txt",
+    "doc_21182.txt",
+    "doc_22786.txt",
+    "doc_14056.txt",
+    "doc_22788.txt"
+  ]
+}

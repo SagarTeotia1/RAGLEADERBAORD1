@@ -1,0 +1,10 @@
+{
+  "query": "Who collaborated with Carole King on a song that became a hit?",
+  "response": [
+    "doc_11425.txt",
+    "doc_11428.txt",
+    "doc_11426.txt",
+    "doc_11430.txt",
+    "doc_11418.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the reporter, what is a view some people hold about Alcolu?",
+  "response": [
+    "doc_10218.txt",
+    "doc_21183.txt",
+    "doc_4108.txt",
+    "doc_11719.txt",
+    "doc_21184.txt"
+  ]
+}

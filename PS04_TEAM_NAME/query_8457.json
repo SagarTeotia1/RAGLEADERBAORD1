@@ -1,0 +1,10 @@
+{
+  "query": "Which author is associated with the title “Naked and the Dead”?",
+  "response": [
+    "doc_14083.txt",
+    "doc_14086.txt",
+    "doc_22570.txt",
+    "doc_9233.txt",
+    "doc_3927.txt"
+  ]
+}

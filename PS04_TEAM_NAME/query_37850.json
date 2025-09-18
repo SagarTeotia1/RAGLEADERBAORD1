@@ -1,0 +1,10 @@
+{
+  "query": "Did the administrative authorities in Catalonia state that the European Commission endorsed the Catalan river basin management plan?",
+  "response": [
+    "doc_22185.txt",
+    "doc_6008.txt",
+    "doc_22064.txt",
+    "doc_12224.txt",
+    "doc_12223.txt"
+  ]
+}

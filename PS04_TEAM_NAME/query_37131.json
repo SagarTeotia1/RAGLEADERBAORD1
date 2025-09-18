@@ -1,0 +1,10 @@
+{
+  "query": "According to several news sources, what is a significant concern regarding global debt levels that the IMF has highlighted?",
+  "response": [
+    "doc_21726.txt",
+    "doc_21727.txt",
+    "doc_22797.txt",
+    "doc_21728.txt",
+    "doc_8698.txt"
+  ]
+}

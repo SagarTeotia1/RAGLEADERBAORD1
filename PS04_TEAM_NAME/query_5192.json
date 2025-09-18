@@ -1,0 +1,10 @@
+{
+  "query": "What was the title of the book Harper Lee was working on before *To Kill a Mockingbird*, and when was it released?",
+  "response": [
+    "doc_3032.txt",
+    "doc_3027.txt",
+    "doc_3033.txt",
+    "doc_3026.txt",
+    "doc_3041.txt"
+  ]
+}

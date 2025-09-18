@@ -1,0 +1,10 @@
+{
+  "query": "What score did “Midnight in the Garden of Good and Evil” receive based on critic reviews?",
+  "response": [
+    "doc_9599.txt",
+    "doc_9605.txt",
+    "doc_9598.txt",
+    "doc_9600.txt",
+    "doc_9601.txt"
+  ]
+}

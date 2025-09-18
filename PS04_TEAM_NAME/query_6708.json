@@ -1,0 +1,10 @@
+{
+  "query": "What news did the Confederacy receive regarding Vicksburg following Grant’s capture of the city?",
+  "response": [
+    "doc_3850.txt",
+    "doc_3849.txt",
+    "doc_3859.txt",
+    "doc_3851.txt",
+    "doc_3853.txt"
+  ]
+}

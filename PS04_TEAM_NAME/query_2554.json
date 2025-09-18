@@ -1,0 +1,10 @@
+{
+  "query": "What agreement between the European Community and Romania is the regulation amending?",
+  "response": [
+    "doc_20810.txt",
+    "doc_1513.txt",
+    "doc_11119.txt",
+    "doc_2227.txt",
+    "doc_20792.txt"
+  ]
+}

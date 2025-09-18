@@ -1,0 +1,10 @@
+{
+  "query": "In what year was Dosan Seowon established?",
+  "response": [
+    "doc_12344.txt",
+    "doc_12342.txt",
+    "doc_16765.txt",
+    "doc_6225.txt",
+    "doc_6238.txt"
+  ]
+}

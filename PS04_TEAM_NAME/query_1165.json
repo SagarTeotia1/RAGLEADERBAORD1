@@ -1,0 +1,10 @@
+{
+  "query": "What was the League’s President during 1998-1999?",
+  "response": [
+    "doc_6207.txt",
+    "doc_22292.txt",
+    "doc_15024.txt",
+    "doc_13765.txt",
+    "doc_15808.txt"
+  ]
+}

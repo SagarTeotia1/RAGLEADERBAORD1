@@ -1,0 +1,10 @@
+{
+  "query": "To what previous question did the Council refer its members?",
+  "response": [
+    "doc_17964.txt",
+    "doc_8324.txt",
+    "doc_10308.txt",
+    "doc_3330.txt",
+    "doc_23845.txt"
+  ]
+}

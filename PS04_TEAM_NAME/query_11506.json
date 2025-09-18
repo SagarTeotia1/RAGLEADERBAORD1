@@ -1,0 +1,10 @@
+{
+  "query": "Which Linkin Park song reached #1 on the Billboard Modern Rock Tracks chart five times consecutively?",
+  "response": [
+    "doc_6688.txt",
+    "doc_6689.txt",
+    "doc_6690.txt",
+    "doc_20317.txt",
+    "doc_20316.txt"
+  ]
+}

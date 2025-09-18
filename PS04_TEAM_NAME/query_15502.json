@@ -1,0 +1,10 @@
+{
+  "query": "What was Professor Kingsfield’s attitude towards the students in his class?",
+  "response": [
+    "doc_8989.txt",
+    "doc_8980.txt",
+    "doc_8990.txt",
+    "doc_8981.txt",
+    "doc_8996.txt"
+  ]
+}

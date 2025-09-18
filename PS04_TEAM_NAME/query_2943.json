@@ -1,0 +1,10 @@
+{
+  "query": "Who was Townsville named after?",
+  "response": [
+    "doc_1764.txt",
+    "doc_1776.txt",
+    "doc_1781.txt",
+    "doc_1765.txt",
+    "doc_1768.txt"
+  ]
+}

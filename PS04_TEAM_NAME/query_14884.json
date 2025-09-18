@@ -1,0 +1,10 @@
+{
+  "query": "Besides Vienna, where else did the Hofburg Palace exist and remain in Habsburg possession?",
+  "response": [
+    "doc_8645.txt",
+    "doc_8634.txt",
+    "doc_8638.txt",
+    "doc_8640.txt",
+    "doc_8635.txt"
+  ]
+}

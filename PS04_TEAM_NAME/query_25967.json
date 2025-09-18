@@ -1,0 +1,10 @@
+{
+  "query": "According to the New Haven Police Department, what is a deterrent to thieves?",
+  "response": [
+    "doc_15108.txt",
+    "doc_1713.txt",
+    "doc_23935.txt",
+    "doc_23923.txt",
+    "doc_23928.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Does the passage suggest that the Region’s involvement in operating ferries constitutes a breach of European competition rules?",
+  "response": [
+    "doc_7963.txt",
+    "doc_18712.txt",
+    "doc_14769.txt",
+    "doc_19649.txt",
+    "doc_12881.txt"
+  ]
+}

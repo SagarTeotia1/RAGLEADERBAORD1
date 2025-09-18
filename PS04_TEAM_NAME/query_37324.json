@@ -1,0 +1,10 @@
+{
+  "query": "What is the approved budget for the project described in the sign at Serra do Courel?",
+  "response": [
+    "doc_21852.txt",
+    "doc_20295.txt",
+    "doc_8910.txt",
+    "doc_8124.txt",
+    "doc_26.txt"
+  ]
+}

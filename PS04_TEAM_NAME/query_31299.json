@@ -1,0 +1,10 @@
+{
+  "query": "According to the Newark article, what was the homicide rate in 2014?",
+  "response": [
+    "doc_18257.txt",
+    "doc_550.txt",
+    "doc_21183.txt",
+    "doc_13062.txt",
+    "doc_13056.txt"
+  ]
+}

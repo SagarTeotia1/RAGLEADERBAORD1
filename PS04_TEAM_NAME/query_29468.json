@@ -1,0 +1,10 @@
+{
+  "query": "When was the album “Endgame” released?",
+  "response": [
+    "doc_17076.txt",
+    "doc_9699.txt",
+    "doc_17069.txt",
+    "doc_17074.txt",
+    "doc_6391.txt"
+  ]
+}

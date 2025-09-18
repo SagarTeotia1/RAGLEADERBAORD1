@@ -1,0 +1,10 @@
+{
+  "query": "Which Billboard Hot 100 singles were associated with the group B2K?",
+  "response": [
+    "doc_11673.txt",
+    "doc_14726.txt",
+    "doc_6767.txt",
+    "doc_6768.txt",
+    "doc_7542.txt"
+  ]
+}

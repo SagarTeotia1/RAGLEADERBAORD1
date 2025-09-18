@@ -1,0 +1,10 @@
+{
+  "query": "What type of apologies has the Chinese government issued to the U.S. regarding incidents involving military aircraft?",
+  "response": [
+    "doc_16037.txt",
+    "doc_16038.txt",
+    "doc_16036.txt",
+    "doc_16043.txt",
+    "doc_16044.txt"
+  ]
+}

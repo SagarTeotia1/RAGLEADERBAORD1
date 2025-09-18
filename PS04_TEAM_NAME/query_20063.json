@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Leutze’s desired artistic advancement?",
+  "response": [
+    "doc_11581.txt",
+    "doc_11577.txt",
+    "doc_11582.txt",
+    "doc_11578.txt",
+    "doc_11579.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what city in Romania houses the Romanian National Art Museum?",
+  "response": [
+    "doc_21750.txt",
+    "doc_14731.txt",
+    "doc_21747.txt",
+    "doc_21751.txt",
+    "doc_21749.txt"
+  ]
+}

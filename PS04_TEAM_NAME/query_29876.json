@@ -1,0 +1,10 @@
+{
+  "query": "How many people are employed by the EU farming industry today?",
+  "response": [
+    "doc_17362.txt",
+    "doc_940.txt",
+    "doc_4701.txt",
+    "doc_7867.txt",
+    "doc_7868.txt"
+  ]
+}

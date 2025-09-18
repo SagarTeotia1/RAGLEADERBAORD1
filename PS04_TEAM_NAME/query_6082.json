@@ -1,0 +1,10 @@
+{
+  "query": "What was Emma Hamilton known for, according to the passage?",
+  "response": [
+    "doc_3544.txt",
+    "doc_3543.txt",
+    "doc_3545.txt",
+    "doc_3560.txt",
+    "doc_48.txt"
+  ]
+}

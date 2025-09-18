@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the film featuring Christopher Reeve and Vanessa Redgrave?",
+  "response": [
+    "doc_22113.txt",
+    "doc_22111.txt",
+    "doc_22118.txt",
+    "doc_22117.txt",
+    "doc_22106.txt"
+  ]
+}

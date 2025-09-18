@@ -1,0 +1,10 @@
+{
+  "query": "What was the First Continental Congress held at?",
+  "response": [
+    "doc_2711.txt",
+    "doc_2705.txt",
+    "doc_19842.txt",
+    "doc_2706.txt",
+    "doc_22817.txt"
+  ]
+}

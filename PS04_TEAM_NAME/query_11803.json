@@ -1,0 +1,10 @@
+{
+  "query": "With which team did Willie Stargell play his entire career?",
+  "response": [
+    "doc_6868.txt",
+    "doc_6869.txt",
+    "doc_6871.txt",
+    "doc_6873.txt",
+    "doc_6870.txt"
+  ]
+}

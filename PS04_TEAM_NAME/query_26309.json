@@ -1,0 +1,10 @@
+{
+  "query": "How did Marconi become associated with wireless communication, as indicated in the provided texts?",
+  "response": [
+    "doc_16301.txt",
+    "doc_2014.txt",
+    "doc_2015.txt",
+    "doc_8702.txt",
+    "doc_2013.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What titles is the Devil called according to the provided text?",
+  "response": [
+    "doc_20628.txt",
+    "doc_20634.txt",
+    "doc_20627.txt",
+    "doc_20647.txt",
+    "doc_20645.txt"
+  ]
+}

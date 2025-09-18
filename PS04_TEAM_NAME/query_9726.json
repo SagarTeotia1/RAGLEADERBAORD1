@@ -1,0 +1,10 @@
+{
+  "query": "Which sectors are included in the Emission Trading System directive aimed at reducing emissions?",
+  "response": [
+    "doc_3659.txt",
+    "doc_19508.txt",
+    "doc_4316.txt",
+    "doc_6876.txt",
+    "doc_4315.txt"
+  ]
+}

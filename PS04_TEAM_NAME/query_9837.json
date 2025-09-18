@@ -1,0 +1,10 @@
+{
+  "query": "What type of injury did Jeremy Menez suffer?",
+  "response": [
+    "doc_5706.txt",
+    "doc_5705.txt",
+    "doc_1998.txt",
+    "doc_11292.txt",
+    "doc_5707.txt"
+  ]
+}

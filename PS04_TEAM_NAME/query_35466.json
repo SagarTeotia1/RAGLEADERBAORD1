@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, was there a reported incident involving “Hungry Hungry Hippos” and VA staff?",
+  "response": [
+    "doc_20660.txt",
+    "doc_20661.txt",
+    "doc_20662.txt",
+    "doc_20664.txt",
+    "doc_20281.txt"
+  ]
+}

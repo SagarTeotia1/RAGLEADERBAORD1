@@ -1,0 +1,10 @@
+{
+  "query": "What strategic concern did the United States have regarding attacks across the North Pole?",
+  "response": [
+    "doc_3404.txt",
+    "doc_3409.txt",
+    "doc_3419.txt",
+    "doc_3412.txt",
+    "doc_3406.txt"
+  ]
+}

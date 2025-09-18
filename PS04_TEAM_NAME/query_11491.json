@@ -1,0 +1,10 @@
+{
+  "query": "When did the *Osomatsu-san* anime series first air in Japan?",
+  "response": [
+    "doc_6683.txt",
+    "doc_6682.txt",
+    "doc_16933.txt",
+    "doc_595.txt",
+    "doc_7134.txt"
+  ]
+}

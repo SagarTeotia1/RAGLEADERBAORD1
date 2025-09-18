@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate population of the Twin Cities metropolitan area?",
+  "response": [
+    "doc_8283.txt",
+    "doc_8279.txt",
+    "doc_21402.txt",
+    "doc_8280.txt",
+    "doc_8288.txt"
+  ]
+}

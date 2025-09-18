@@ -1,0 +1,10 @@
+{
+  "query": "Which international documents and treaties does the passage state Bahrain is a party to?",
+  "response": [
+    "doc_6488.txt",
+    "doc_6489.txt",
+    "doc_6491.txt",
+    "doc_2233.txt",
+    "doc_9926.txt"
+  ]
+}

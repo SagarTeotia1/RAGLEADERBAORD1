@@ -1,0 +1,10 @@
+{
+  "query": "On what date did the question “The gold standard of fake rock bands is this group whose ‘hits’ include ‘Big Bottom’ and ‘Sex Farm’” originally air?",
+  "response": [
+    "doc_14321.txt",
+    "doc_17732.txt",
+    "doc_16705.txt",
+    "doc_15745.txt",
+    "doc_15738.txt"
+  ]
+}

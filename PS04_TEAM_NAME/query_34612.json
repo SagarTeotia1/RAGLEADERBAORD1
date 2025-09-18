@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of U.S. consumer coffee maker sales did Mr. Coffee account for in 1979?",
+  "response": [
+    "doc_10527.txt",
+    "doc_10528.txt",
+    "doc_10533.txt",
+    "doc_19108.txt",
+    "doc_12196.txt"
+  ]
+}

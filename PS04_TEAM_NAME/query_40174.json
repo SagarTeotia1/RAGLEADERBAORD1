@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, which countries experienced the highest casualty counts in World War I?",
+  "response": [
+    "doc_23521.txt",
+    "doc_23517.txt",
+    "doc_23516.txt",
+    "doc_23520.txt",
+    "doc_23523.txt"
+  ]
+}

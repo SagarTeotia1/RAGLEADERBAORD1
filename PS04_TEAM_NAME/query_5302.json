@@ -1,0 +1,10 @@
+{
+  "query": "What was the total amount of EU financial contribution pledged to Afghanistan over a five-year period?",
+  "response": [
+    "doc_18532.txt",
+    "doc_21155.txt",
+    "doc_18533.txt",
+    "doc_3083.txt",
+    "doc_3081.txt"
+  ]
+}

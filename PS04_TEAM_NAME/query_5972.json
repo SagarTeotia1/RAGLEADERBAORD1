@@ -1,0 +1,10 @@
+{
+  "query": "What song is famously associated with the Mersey ferry?",
+  "response": [
+    "doc_3486.txt",
+    "doc_3492.txt",
+    "doc_3489.txt",
+    "doc_3491.txt",
+    "doc_3488.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What building did John F. Kennedy address from during his speech in Berlin?",
+  "response": [
+    "doc_3332.txt",
+    "doc_3333.txt",
+    "doc_3334.txt",
+    "doc_3336.txt",
+    "doc_3337.txt"
+  ]
+}

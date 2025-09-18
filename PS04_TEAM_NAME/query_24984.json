@@ -1,0 +1,10 @@
+{
+  "query": "For how long did Samson serve as a judge over Israel, as described in one of the passages?",
+  "response": [
+    "doc_8908.txt",
+    "doc_8902.txt",
+    "doc_8909.txt",
+    "doc_8905.txt",
+    "doc_8901.txt"
+  ]
+}

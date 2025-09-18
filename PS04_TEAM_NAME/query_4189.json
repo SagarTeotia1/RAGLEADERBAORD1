@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was a notable event that occurred less than 24 hours after the close of the Rio Olympics?",
+  "response": [
+    "doc_16291.txt",
+    "doc_7572.txt",
+    "doc_16853.txt",
+    "doc_16290.txt",
+    "doc_15964.txt"
+  ]
+}

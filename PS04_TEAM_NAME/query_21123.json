@@ -1,0 +1,10 @@
+{
+  "query": "What is the famous slogan associated with M&M's?",
+  "response": [
+    "doc_12196.txt",
+    "doc_12193.txt",
+    "doc_12198.txt",
+    "doc_12194.txt",
+    "doc_12191.txt"
+  ]
+}

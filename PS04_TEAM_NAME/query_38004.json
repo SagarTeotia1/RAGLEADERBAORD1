@@ -1,0 +1,10 @@
+{
+  "query": "In 2014, how many arrests did the Jackson Police Department make?",
+  "response": [
+    "doc_22286.txt",
+    "doc_8578.txt",
+    "doc_4721.txt",
+    "doc_4720.txt",
+    "doc_4586.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the relationship between the Cloisters and the Metropolitan Museum of Art?",
+  "response": [
+    "doc_20379.txt",
+    "doc_14728.txt",
+    "doc_14730.txt",
+    "doc_14737.txt",
+    "doc_20382.txt"
+  ]
+}

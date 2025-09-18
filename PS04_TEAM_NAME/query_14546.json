@@ -1,0 +1,10 @@
+{
+  "query": "What percentage increase in Star Wars merchandising sales is mentioned in the text?",
+  "response": [
+    "doc_8403.txt",
+    "doc_8404.txt",
+    "doc_8408.txt",
+    "doc_8407.txt",
+    "doc_8409.txt"
+  ]
+}

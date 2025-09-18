@@ -1,0 +1,10 @@
+{
+  "query": "What happened to United Tech shares during a specific period?",
+  "response": [
+    "doc_16853.txt",
+    "doc_23500.txt",
+    "doc_23499.txt",
+    "doc_23583.txt",
+    "doc_23581.txt"
+  ]
+}

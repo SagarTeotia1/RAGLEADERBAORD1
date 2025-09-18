@@ -1,0 +1,10 @@
+{
+  "query": "Which Frank Capra film is described as having an “ambiguous ending”?",
+  "response": [
+    "doc_21386.txt",
+    "doc_21387.txt",
+    "doc_21385.txt",
+    "doc_21394.txt",
+    "doc_21388.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the subject of a cover story in a 1970 issue of a magazine featuring Disney’s first European amusement park?",
+  "response": [
+    "doc_17199.txt",
+    "doc_3726.txt",
+    "doc_3974.txt",
+    "doc_17202.txt",
+    "doc_17198.txt"
+  ]
+}

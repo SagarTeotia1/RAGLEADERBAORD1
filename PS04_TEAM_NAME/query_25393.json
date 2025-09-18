@@ -1,0 +1,10 @@
+{
+  "query": "Which album did “Bad Blood” by Taylor Swift appear on, and when was the remixed version released?",
+  "response": [
+    "doc_2346.txt",
+    "doc_14726.txt",
+    "doc_2347.txt",
+    "doc_18602.txt",
+    "doc_2348.txt"
+  ]
+}

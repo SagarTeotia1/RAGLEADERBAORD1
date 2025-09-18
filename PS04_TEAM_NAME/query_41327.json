@@ -1,0 +1,10 @@
+{
+  "query": "What design was chosen for the reverse of Irish coins?",
+  "response": [
+    "doc_7891.txt",
+    "doc_7896.txt",
+    "doc_7895.txt",
+    "doc_7898.txt",
+    "doc_7892.txt"
+  ]
+}

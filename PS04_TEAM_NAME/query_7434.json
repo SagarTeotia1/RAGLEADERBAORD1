@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, how many troops did Washington spend the rest of 1775 training?",
+  "response": [
+    "doc_4303.txt",
+    "doc_4021.txt",
+    "doc_4015.txt",
+    "doc_4020.txt",
+    "doc_51.txt"
+  ]
+}

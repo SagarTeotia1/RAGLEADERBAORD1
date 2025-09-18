@@ -1,0 +1,10 @@
+{
+  "query": "What corrective measure has the Greek Government agreed to implement concerning future contract expenditures?",
+  "response": [
+    "doc_14033.txt",
+    "doc_14032.txt",
+    "doc_17997.txt",
+    "doc_19814.txt",
+    "doc_17996.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What concerns have security experts raised regarding the security of the UK’s nuclear deterrent system (Trident)?",
+  "response": [
+    "doc_3894.txt",
+    "doc_8745.txt",
+    "doc_5234.txt",
+    "doc_9668.txt",
+    "doc_11851.txt"
+  ]
+}

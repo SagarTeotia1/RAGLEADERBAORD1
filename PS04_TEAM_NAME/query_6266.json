@@ -1,0 +1,10 @@
+{
+  "query": "Which supermarket chains were part of A&P’s operations, according to the provided text?",
+  "response": [
+    "doc_3627.txt",
+    "doc_3626.txt",
+    "doc_3628.txt",
+    "doc_3630.txt",
+    "doc_3629.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what type of pizza did Eagle Boys advertise?",
+  "response": [
+    "doc_10229.txt",
+    "doc_10230.txt",
+    "doc_10246.txt",
+    "doc_10237.txt",
+    "doc_10235.txt"
+  ]
+}

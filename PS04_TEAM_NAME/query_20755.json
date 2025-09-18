@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what was the primary duty of cavalrymen during a period of European conflict?",
+  "response": [
+    "doc_23518.txt",
+    "doc_23521.txt",
+    "doc_23520.txt",
+    "doc_4019.txt",
+    "doc_1839.txt"
+  ]
+}

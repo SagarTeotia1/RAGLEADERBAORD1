@@ -1,0 +1,10 @@
+{
+  "query": "What bodies of water are described as being located “west of the Cape Fear River”?",
+  "response": [
+    "doc_22369.txt",
+    "doc_4068.txt",
+    "doc_4067.txt",
+    "doc_15795.txt",
+    "doc_12983.txt"
+  ]
+}

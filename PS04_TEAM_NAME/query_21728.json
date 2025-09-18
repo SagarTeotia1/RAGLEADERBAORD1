@@ -1,0 +1,10 @@
+{
+  "query": "What event involved Erwin Rommel visiting bunkers on the French coast in January 1944?",
+  "response": [
+    "doc_14203.txt",
+    "doc_12524.txt",
+    "doc_14194.txt",
+    "doc_10774.txt",
+    "doc_14204.txt"
+  ]
+}

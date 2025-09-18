@@ -1,0 +1,10 @@
+{
+  "query": "What happened to Harold at the Battle of Hastings?",
+  "response": [
+    "doc_7329.txt",
+    "doc_7328.txt",
+    "doc_7330.txt",
+    "doc_7335.txt",
+    "doc_7321.txt"
+  ]
+}

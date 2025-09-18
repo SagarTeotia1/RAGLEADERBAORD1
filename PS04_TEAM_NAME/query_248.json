@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission proposing to address the growing problem of tax fraud, specifically in relation to VAT?",
+  "response": [
+    "doc_131.txt",
+    "doc_18093.txt",
+    "doc_12147.txt",
+    "doc_6606.txt",
+    "doc_14001.txt"
+  ]
+}

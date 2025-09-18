@@ -1,0 +1,10 @@
+{
+  "query": "Which museum features exhibits related to Leonardo da Vinci and Franz Reuleaux, including control linkages?",
+  "response": [
+    "doc_623.txt",
+    "doc_20237.txt",
+    "doc_20245.txt",
+    "doc_20386.txt",
+    "doc_627.txt"
+  ]
+}

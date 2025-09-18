@@ -1,0 +1,10 @@
+{
+  "query": "What year was the Prudential Tower completed?",
+  "response": [
+    "doc_4.txt",
+    "doc_17318.txt",
+    "doc_3.txt",
+    "doc_5.txt",
+    "doc_14169.txt"
+  ]
+}

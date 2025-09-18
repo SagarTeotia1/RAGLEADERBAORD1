@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what type of event was “Cloud Nine by Caryl Churchill” when it was performed at Gallaudet University?",
+  "response": [
+    "doc_10312.txt",
+    "doc_10310.txt",
+    "doc_10313.txt",
+    "doc_10309.txt",
+    "doc_10311.txt"
+  ]
+}

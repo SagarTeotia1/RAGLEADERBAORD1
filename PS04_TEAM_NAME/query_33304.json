@@ -1,0 +1,10 @@
+{
+  "query": "What was the outcome of the vote regarding the topic of alleged mass graves in Indian-administered Kashmir?",
+  "response": [
+    "doc_19135.txt",
+    "doc_23242.txt",
+    "doc_11113.txt",
+    "doc_23003.txt",
+    "doc_24073.txt"
+  ]
+}

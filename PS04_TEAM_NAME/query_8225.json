@@ -1,0 +1,10 @@
+{
+  "query": "Which city in Philadelphia received a $20 million capital campaign from The Salvation Army?",
+  "response": [
+    "doc_2710.txt",
+    "doc_7410.txt",
+    "doc_7403.txt",
+    "doc_7406.txt",
+    "doc_4762.txt"
+  ]
+}

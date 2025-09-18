@@ -1,0 +1,10 @@
+{
+  "query": "What is the size of the Federation of Agricultural Cooperatives of Thessaloniki, and how many agricultural cooperatives does it consist of?",
+  "response": [
+    "doc_20923.txt",
+    "doc_19241.txt",
+    "doc_6687.txt",
+    "doc_22971.txt",
+    "doc_7431.txt"
+  ]
+}

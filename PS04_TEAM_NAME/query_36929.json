@@ -1,0 +1,10 @@
+{
+  "query": "What word describes the direction Tessa and Jack move?",
+  "response": [
+    "doc_14025.txt",
+    "doc_6570.txt",
+    "doc_14028.txt",
+    "doc_14026.txt",
+    "doc_14029.txt"
+  ]
+}

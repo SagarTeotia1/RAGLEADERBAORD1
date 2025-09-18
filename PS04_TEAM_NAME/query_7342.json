@@ -1,0 +1,10 @@
+{
+  "query": "What is Conrad’s name according to one church record?",
+  "response": [
+    "doc_4252.txt",
+    "doc_4251.txt",
+    "doc_4259.txt",
+    "doc_4255.txt",
+    "doc_4261.txt"
+  ]
+}

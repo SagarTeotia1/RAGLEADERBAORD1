@@ -1,0 +1,10 @@
+{
+  "query": "How does Fannie Mae’s role relate to mortgage-backed securities?",
+  "response": [
+    "doc_5010.txt",
+    "doc_5014.txt",
+    "doc_5016.txt",
+    "doc_5009.txt",
+    "doc_5008.txt"
+  ]
+}

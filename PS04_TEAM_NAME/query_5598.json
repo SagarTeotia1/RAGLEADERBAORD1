@@ -1,0 +1,10 @@
+{
+  "query": "Who presided over Bruce Willis’s wedding ceremony with Demi Moore?",
+  "response": [
+    "doc_3258.txt",
+    "doc_3261.txt",
+    "doc_3263.txt",
+    "doc_3264.txt",
+    "doc_3259.txt"
+  ]
+}

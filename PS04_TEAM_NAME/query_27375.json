@@ -1,0 +1,10 @@
+{
+  "query": "Approximately when did the last German troops at Stalingrad surrender?",
+  "response": [
+    "doc_15915.txt",
+    "doc_15918.txt",
+    "doc_15911.txt",
+    "doc_15908.txt",
+    "doc_15916.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was the Betty Ford Center established to assist?",
+  "response": [
+    "doc_438.txt",
+    "doc_435.txt",
+    "doc_444.txt",
+    "doc_437.txt",
+    "doc_446.txt"
+  ]
+}

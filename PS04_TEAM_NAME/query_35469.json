@@ -1,0 +1,10 @@
+{
+  "query": "What game did The Final Five play on The Tonight Show?",
+  "response": [
+    "doc_12267.txt",
+    "doc_24252.txt",
+    "doc_5573.txt",
+    "doc_469.txt",
+    "doc_468.txt"
+  ]
+}

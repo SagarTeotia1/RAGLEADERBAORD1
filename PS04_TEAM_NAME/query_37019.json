@@ -1,0 +1,10 @@
+{
+  "query": "Who appoints Hawaii’s justices?",
+  "response": [
+    "doc_12837.txt",
+    "doc_12836.txt",
+    "doc_12832.txt",
+    "doc_18466.txt",
+    "doc_12845.txt"
+  ]
+}

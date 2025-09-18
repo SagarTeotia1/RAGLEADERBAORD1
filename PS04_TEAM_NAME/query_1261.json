@@ -1,0 +1,10 @@
+{
+  "query": "What award did Connie Champagne win for her performance as Judy Garland?",
+  "response": [
+    "doc_724.txt",
+    "doc_20924.txt",
+    "doc_20926.txt",
+    "doc_20929.txt",
+    "doc_23508.txt"
+  ]
+}

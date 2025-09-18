@@ -1,0 +1,10 @@
+{
+  "query": "Would a major oil spill seriously affect the Curonian peninsula, half of the Lithuanian coast, and the Baltic Sea?",
+  "response": [
+    "doc_18380.txt",
+    "doc_8136.txt",
+    "doc_23630.txt",
+    "doc_1274.txt",
+    "doc_2749.txt"
+  ]
+}

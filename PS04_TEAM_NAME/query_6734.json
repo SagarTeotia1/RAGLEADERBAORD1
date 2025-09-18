@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, who wrote the novel *Spenser*?",
+  "response": [
+    "doc_5761.txt",
+    "doc_22258.txt",
+    "doc_14090.txt",
+    "doc_22248.txt",
+    "doc_756.txt"
+  ]
+}

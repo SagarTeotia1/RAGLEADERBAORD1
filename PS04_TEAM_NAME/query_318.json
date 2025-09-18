@@ -1,0 +1,10 @@
+{
+  "query": "According to the Eurobarometer survey, what percentage of EU citizens believe their national government should focus on developing the use of solar power?",
+  "response": [
+    "doc_176.txt",
+    "doc_175.txt",
+    "doc_14448.txt",
+    "doc_12677.txt",
+    "doc_5133.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which film, as mentioned in the IMDb FAQ, directly references Revelation 8:1?",
+  "response": [
+    "doc_7676.txt",
+    "doc_7677.txt",
+    "doc_7678.txt",
+    "doc_7693.txt",
+    "doc_7690.txt"
+  ]
+}

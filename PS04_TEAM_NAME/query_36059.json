@@ -1,0 +1,10 @@
+{
+  "query": "What tool was introduced by the Commission to evaluate the potential consequences of new initiatives?",
+  "response": [
+    "doc_21035.txt",
+    "doc_19507.txt",
+    "doc_11437.txt",
+    "doc_15949.txt",
+    "doc_312.txt"
+  ]
+}

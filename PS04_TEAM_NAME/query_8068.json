@@ -1,0 +1,10 @@
+{
+  "query": "According to the Colorado Parks & Wildlife FAQs, which animals are prohibited?",
+  "response": [
+    "doc_23392.txt",
+    "doc_4674.txt",
+    "doc_4672.txt",
+    "doc_12305.txt",
+    "doc_23388.txt"
+  ]
+}

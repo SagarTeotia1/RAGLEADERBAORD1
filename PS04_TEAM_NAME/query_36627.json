@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Frank Capra win his first Oscar, and for which film?",
+  "response": [
+    "doc_21387.txt",
+    "doc_21386.txt",
+    "doc_21394.txt",
+    "doc_21385.txt",
+    "doc_21396.txt"
+  ]
+}

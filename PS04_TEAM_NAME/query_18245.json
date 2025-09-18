@@ -1,0 +1,10 @@
+{
+  "query": "Who played Darwin in seasons 1-2-3?",
+  "response": [
+    "doc_10357.txt",
+    "doc_10362.txt",
+    "doc_3745.txt",
+    "doc_15853.txt",
+    "doc_3738.txt"
+  ]
+}

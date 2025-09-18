@@ -1,0 +1,10 @@
+{
+  "query": "How tall is the natural bridge at Natural Bridge State Resort Park?",
+  "response": [
+    "doc_7952.txt",
+    "doc_2880.txt",
+    "doc_2879.txt",
+    "doc_7959.txt",
+    "doc_7955.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "For Madden NFL 08, which platform did the game *not* initially release on?",
+  "response": [
+    "doc_6197.txt",
+    "doc_6195.txt",
+    "doc_6200.txt",
+    "doc_6206.txt",
+    "doc_6201.txt"
+  ]
+}

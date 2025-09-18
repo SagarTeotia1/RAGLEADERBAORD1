@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what happened to German medals?",
+  "response": [
+    "doc_2695.txt",
+    "doc_2686.txt",
+    "doc_2683.txt",
+    "doc_2694.txt",
+    "doc_2698.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how far is the Deep River from the cape?",
+  "response": [
+    "doc_21723.txt",
+    "doc_14197.txt",
+    "doc_21713.txt",
+    "doc_17647.txt",
+    "doc_19083.txt"
+  ]
+}

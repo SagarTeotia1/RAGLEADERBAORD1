@@ -1,0 +1,10 @@
+{
+  "query": "What types of issues were considered by the European Parliament in this session?",
+  "response": [
+    "doc_5650.txt",
+    "doc_15389.txt",
+    "doc_3092.txt",
+    "doc_5620.txt",
+    "doc_5649.txt"
+  ]
+}

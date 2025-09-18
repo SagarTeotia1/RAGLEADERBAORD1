@@ -1,0 +1,10 @@
+{
+  "query": "What color of MAC lipstick is specifically mentioned as being inspired by John Lennon’s art?",
+  "response": [
+    "doc_10814.txt",
+    "doc_10813.txt",
+    "doc_10809.txt",
+    "doc_10806.txt",
+    "doc_10817.txt"
+  ]
+}

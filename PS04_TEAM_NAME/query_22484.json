@@ -1,0 +1,10 @@
+{
+  "query": "In what century and region was the founder of the Sikh religion, Guru Nanak, born?",
+  "response": [
+    "doc_12961.txt",
+    "doc_12959.txt",
+    "doc_12972.txt",
+    "doc_12968.txt",
+    "doc_12960.txt"
+  ]
+}

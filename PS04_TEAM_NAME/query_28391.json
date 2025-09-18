@@ -1,0 +1,10 @@
+{
+  "query": "What event led Galileo into trouble with the Catholic Church?",
+  "response": [
+    "doc_16519.txt",
+    "doc_16513.txt",
+    "doc_16517.txt",
+    "doc_16515.txt",
+    "doc_16506.txt"
+  ]
+}

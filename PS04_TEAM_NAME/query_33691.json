@@ -1,0 +1,10 @@
+{
+  "query": "What was Jack Nicklaus's estimation of how many Masters titles Tiger Woods would win?",
+  "response": [
+    "doc_3291.txt",
+    "doc_3304.txt",
+    "doc_3298.txt",
+    "doc_3288.txt",
+    "doc_3290.txt"
+  ]
+}

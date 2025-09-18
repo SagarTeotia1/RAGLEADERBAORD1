@@ -1,0 +1,10 @@
+{
+  "query": "What was Chopin’s contemporary, Karol Kurpinski, known for?",
+  "response": [
+    "doc_21523.txt",
+    "doc_21522.txt",
+    "doc_21524.txt",
+    "doc_21519.txt",
+    "doc_21526.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the connection between the title of the film “Blue Moon Rising” and Manchester City Football Club?",
+  "response": [
+    "doc_8472.txt",
+    "doc_22110.txt",
+    "doc_23574.txt",
+    "doc_17070.txt",
+    "doc_215.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to several sources, what common comparison is presented in a Frank Sinatra song?",
+  "response": [
+    "doc_19716.txt",
+    "doc_19719.txt",
+    "doc_19712.txt",
+    "doc_19720.txt",
+    "doc_19710.txt"
+  ]
+}

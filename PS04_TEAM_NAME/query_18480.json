@@ -1,0 +1,10 @@
+{
+  "query": "What historical event is described as a “dramatic parable” in the US History outline?",
+  "response": [
+    "doc_11209.txt",
+    "doc_7520.txt",
+    "doc_11213.txt",
+    "doc_11210.txt",
+    "doc_192.txt"
+  ]
+}

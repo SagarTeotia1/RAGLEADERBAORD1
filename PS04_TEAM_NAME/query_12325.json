@@ -1,0 +1,10 @@
+{
+  "query": "How many search results returned titles featuring Scott Patterson as a cast member?",
+  "response": [
+    "doc_7185.txt",
+    "doc_19273.txt",
+    "doc_19281.txt",
+    "doc_3202.txt",
+    "doc_19280.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What general led Union forces that captured the nearby city of Petersburg?",
+  "response": [
+    "doc_20718.txt",
+    "doc_20717.txt",
+    "doc_20715.txt",
+    "doc_20727.txt",
+    "doc_20716.txt"
+  ]
+}

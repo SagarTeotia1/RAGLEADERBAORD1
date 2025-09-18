@@ -1,0 +1,10 @@
+{
+  "query": "The spiritual music in the first two acts of the opera reminded the reviewer of elements found in which composer’s work, Carlisle Floyd’s *Susannah*?",
+  "response": [
+    "doc_10463.txt",
+    "doc_8166.txt",
+    "doc_8171.txt",
+    "doc_10465.txt",
+    "doc_10462.txt"
+  ]
+}

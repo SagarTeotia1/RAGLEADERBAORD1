@@ -1,0 +1,10 @@
+{
+  "query": "What was Ann Vickers’s experience regarding a grown-up?",
+  "response": [
+    "doc_10722.txt",
+    "doc_20135.txt",
+    "doc_13885.txt",
+    "doc_23911.txt",
+    "doc_6559.txt"
+  ]
+}

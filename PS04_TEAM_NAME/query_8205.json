@@ -1,0 +1,10 @@
+{
+  "query": "What specific reforms is the European Council urging the Turkish authorities to pursue?",
+  "response": [
+    "doc_20222.txt",
+    "doc_1831.txt",
+    "doc_14543.txt",
+    "doc_4133.txt",
+    "doc_16163.txt"
+  ]
+}

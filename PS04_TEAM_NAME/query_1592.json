@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate annual rainfall in Medford, Oregon, compared to other locations?",
+  "response": [
+    "doc_893.txt",
+    "doc_890.txt",
+    "doc_894.txt",
+    "doc_891.txt",
+    "doc_892.txt"
+  ]
+}

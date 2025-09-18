@@ -1,0 +1,10 @@
+{
+  "query": "Did the EFSA conduct any studies related to the potential link between pesticides and child leukaemia?",
+  "response": [
+    "doc_15951.txt",
+    "doc_9059.txt",
+    "doc_10305.txt",
+    "doc_7099.txt",
+    "doc_11229.txt"
+  ]
+}

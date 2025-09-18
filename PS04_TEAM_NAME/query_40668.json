@@ -1,0 +1,10 @@
+{
+  "query": "Which film was inspired by \"Paranormal Activity\"?",
+  "response": [
+    "doc_23795.txt",
+    "doc_23794.txt",
+    "doc_3726.txt",
+    "doc_21378.txt",
+    "doc_21379.txt"
+  ]
+}

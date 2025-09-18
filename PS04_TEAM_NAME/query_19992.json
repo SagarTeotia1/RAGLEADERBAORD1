@@ -1,0 +1,10 @@
+{
+  "query": "What company was Anthony founded, and who did it later sell to?",
+  "response": [
+    "doc_21496.txt",
+    "doc_7178.txt",
+    "doc_7173.txt",
+    "doc_6729.txt",
+    "doc_2990.txt"
+  ]
+}

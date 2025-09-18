@@ -1,0 +1,10 @@
+{
+  "query": "What is Owen Wister’s most famous work?",
+  "response": [
+    "doc_12786.txt",
+    "doc_750.txt",
+    "doc_12797.txt",
+    "doc_12787.txt",
+    "doc_12790.txt"
+  ]
+}

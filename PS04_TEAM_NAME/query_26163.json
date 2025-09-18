@@ -1,0 +1,10 @@
+{
+  "query": "Who returned to Derby after Abigail Holbrook’s death?",
+  "response": [
+    "doc_15208.txt",
+    "doc_21513.txt",
+    "doc_20732.txt",
+    "doc_1752.txt",
+    "doc_1753.txt"
+  ]
+}

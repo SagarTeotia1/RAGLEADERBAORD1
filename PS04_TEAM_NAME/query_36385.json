@@ -1,0 +1,10 @@
+{
+  "query": "Where was “The Adventures of Robin Hood” filmed, and what was the size of the natural park used for filming?",
+  "response": [
+    "doc_21245.txt",
+    "doc_21247.txt",
+    "doc_21246.txt",
+    "doc_21248.txt",
+    "doc_8453.txt"
+  ]
+}

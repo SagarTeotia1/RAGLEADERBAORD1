@@ -1,0 +1,10 @@
+{
+  "query": "What other works did John Smith write about his travels, as mentioned in the passages?",
+  "response": [
+    "doc_14862.txt",
+    "doc_14858.txt",
+    "doc_14861.txt",
+    "doc_14857.txt",
+    "doc_14859.txt"
+  ]
+}

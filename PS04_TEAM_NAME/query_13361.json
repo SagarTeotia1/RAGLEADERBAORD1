@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Jeff Smith reach a settlement agreement?",
+  "response": [
+    "doc_7818.txt",
+    "doc_7817.txt",
+    "doc_7820.txt",
+    "doc_7816.txt",
+    "doc_7819.txt"
+  ]
+}

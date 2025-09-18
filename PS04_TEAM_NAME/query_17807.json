@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate area of the Antarctic ice sheet?",
+  "response": [
+    "doc_10326.txt",
+    "doc_10332.txt",
+    "doc_10316.txt",
+    "doc_10320.txt",
+    "doc_10318.txt"
+  ]
+}

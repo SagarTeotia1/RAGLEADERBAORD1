@@ -1,0 +1,10 @@
+{
+  "query": "What year did Louis Armstrong record a song?",
+  "response": [
+    "doc_9464.txt",
+    "doc_9454.txt",
+    "doc_15334.txt",
+    "doc_9469.txt",
+    "doc_9465.txt"
+  ]
+}

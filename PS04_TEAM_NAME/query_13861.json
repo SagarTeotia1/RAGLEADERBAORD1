@@ -1,0 +1,10 @@
+{
+  "query": "What event does AEG host in its LA LIVE campus that involves basketball?",
+  "response": [
+    "doc_10517.txt",
+    "doc_8062.txt",
+    "doc_10513.txt",
+    "doc_8058.txt",
+    "doc_10518.txt"
+  ]
+}

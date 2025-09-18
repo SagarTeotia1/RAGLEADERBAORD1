@@ -1,0 +1,10 @@
+{
+  "query": "What literary work does the passage compare “The Painted Bird” to?",
+  "response": [
+    "doc_6672.txt",
+    "doc_6674.txt",
+    "doc_6671.txt",
+    "doc_6673.txt",
+    "doc_6679.txt"
+  ]
+}

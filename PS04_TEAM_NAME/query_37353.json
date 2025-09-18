@@ -1,0 +1,10 @@
+{
+  "query": "What was Carpenter’s name?",
+  "response": [
+    "doc_528.txt",
+    "doc_530.txt",
+    "doc_522.txt",
+    "doc_529.txt",
+    "doc_8309.txt"
+  ]
+}

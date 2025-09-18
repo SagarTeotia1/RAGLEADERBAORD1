@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the Little League team that Morris Buttermaker is tasked with coaching?",
+  "response": [
+    "doc_3778.txt",
+    "doc_3784.txt",
+    "doc_3774.txt",
+    "doc_3773.txt",
+    "doc_3780.txt"
+  ]
+}

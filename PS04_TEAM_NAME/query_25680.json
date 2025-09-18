@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what specific campaign did Eastern Airlines implement in 1966?",
+  "response": [
+    "doc_14880.txt",
+    "doc_14882.txt",
+    "doc_14879.txt",
+    "doc_14881.txt",
+    "doc_14885.txt"
+  ]
+}

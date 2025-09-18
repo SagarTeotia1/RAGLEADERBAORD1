@@ -1,0 +1,10 @@
+{
+  "query": "What have spokesmen for the Polish government stated regarding fishermen violating the fishing ban?",
+  "response": [
+    "doc_1441.txt",
+    "doc_12098.txt",
+    "doc_7434.txt",
+    "doc_12094.txt",
+    "doc_12100.txt"
+  ]
+}

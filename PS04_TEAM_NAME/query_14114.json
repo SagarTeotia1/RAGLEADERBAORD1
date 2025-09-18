@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, which Edgar Allan Poe story is frequently referenced alongside other works?",
+  "response": [
+    "doc_8165.txt",
+    "doc_8179.txt",
+    "doc_8163.txt",
+    "doc_8178.txt",
+    "doc_8177.txt"
+  ]
+}

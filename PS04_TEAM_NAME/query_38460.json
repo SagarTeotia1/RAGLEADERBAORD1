@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, when is Joan Jett expected to headline her own 50th anniversary tour?",
+  "response": [
+    "doc_22549.txt",
+    "doc_22558.txt",
+    "doc_22556.txt",
+    "doc_22555.txt",
+    "doc_22553.txt"
+  ]
+}

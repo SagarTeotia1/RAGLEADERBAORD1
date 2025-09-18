@@ -1,0 +1,10 @@
+{
+  "query": "When did John F. Kennedy deliver his famous “Ich bin ein Berliner” speech?",
+  "response": [
+    "doc_3332.txt",
+    "doc_3334.txt",
+    "doc_3336.txt",
+    "doc_3333.txt",
+    "doc_3337.txt"
+  ]
+}

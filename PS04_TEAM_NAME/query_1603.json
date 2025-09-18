@@ -1,0 +1,10 @@
+{
+  "query": "What song did the Bee Gees remain at #1 with?",
+  "response": [
+    "doc_904.txt",
+    "doc_903.txt",
+    "doc_899.txt",
+    "doc_902.txt",
+    "doc_11430.txt"
+  ]
+}

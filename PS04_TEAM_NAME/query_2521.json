@@ -1,0 +1,10 @@
+{
+  "query": "What university did Wendy Carlos attend, and what is she known for?",
+  "response": [
+    "doc_1489.txt",
+    "doc_12403.txt",
+    "doc_13105.txt",
+    "doc_12821.txt",
+    "doc_19019.txt"
+  ]
+}

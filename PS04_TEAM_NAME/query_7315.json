@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the county associated with the Livingston Hazard Mitigation Plan?",
+  "response": [
+    "doc_10504.txt",
+    "doc_10503.txt",
+    "doc_4240.txt",
+    "doc_10502.txt",
+    "doc_10505.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is the first place the word “Satan” is used in an actual context?",
+  "response": [
+    "doc_20640.txt",
+    "doc_20628.txt",
+    "doc_20636.txt",
+    "doc_20645.txt",
+    "doc_20639.txt"
+  ]
+}

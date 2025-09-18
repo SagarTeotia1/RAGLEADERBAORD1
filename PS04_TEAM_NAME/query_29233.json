@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what movie is “The People Vs. Larry Flynt” based on?",
+  "response": [
+    "doc_17031.txt",
+    "doc_17022.txt",
+    "doc_17030.txt",
+    "doc_17024.txt",
+    "doc_17026.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the genus of the Gila Monster and Beaded Lizards?",
+  "response": [
+    "doc_12295.txt",
+    "doc_12294.txt",
+    "doc_12298.txt",
+    "doc_12296.txt",
+    "doc_12303.txt"
+  ]
+}

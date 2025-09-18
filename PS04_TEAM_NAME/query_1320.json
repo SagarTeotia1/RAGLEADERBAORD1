@@ -1,0 +1,10 @@
+{
+  "query": "Who was Owen Wister’s grandmother?",
+  "response": [
+    "doc_750.txt",
+    "doc_762.txt",
+    "doc_757.txt",
+    "doc_756.txt",
+    "doc_751.txt"
+  ]
+}

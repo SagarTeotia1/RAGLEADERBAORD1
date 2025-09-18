@@ -1,0 +1,10 @@
+{
+  "query": "What was a factor contributing to France’s rejection of something?",
+  "response": [
+    "doc_13821.txt",
+    "doc_11821.txt",
+    "doc_17342.txt",
+    "doc_10149.txt",
+    "doc_10151.txt"
+  ]
+}

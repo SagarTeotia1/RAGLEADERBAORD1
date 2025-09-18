@@ -1,0 +1,10 @@
+{
+  "query": "Which animated television series was created by Tom Ruegger?",
+  "response": [
+    "doc_8276.txt",
+    "doc_19594.txt",
+    "doc_8275.txt",
+    "doc_20439.txt",
+    "doc_20440.txt"
+  ]
+}

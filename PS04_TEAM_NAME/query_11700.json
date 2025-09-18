@@ -1,0 +1,10 @@
+{
+  "query": "What television channel did “Glenn Beck” host his program on from January 2009 to June 2011?",
+  "response": [
+    "doc_6807.txt",
+    "doc_6806.txt",
+    "doc_20608.txt",
+    "doc_10552.txt",
+    "doc_15014.txt"
+  ]
+}

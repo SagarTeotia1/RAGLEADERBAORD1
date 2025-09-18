@@ -1,0 +1,10 @@
+{
+  "query": "What is the Porta Nigra, and where is it located?",
+  "response": [
+    "doc_23816.txt",
+    "doc_8684.txt",
+    "doc_19471.txt",
+    "doc_20242.txt",
+    "doc_20252.txt"
+  ]
+}

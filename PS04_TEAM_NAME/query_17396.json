@@ -1,0 +1,10 @@
+{
+  "query": "What was Patrick Henry’s profession, as indicated by the provided texts?",
+  "response": [
+    "doc_10066.txt",
+    "doc_10065.txt",
+    "doc_10062.txt",
+    "doc_345.txt",
+    "doc_10063.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which Major League team called up Robinson Cancel?",
+  "response": [
+    "doc_23058.txt",
+    "doc_2351.txt",
+    "doc_23057.txt",
+    "doc_2363.txt",
+    "doc_22499.txt"
+  ]
+}

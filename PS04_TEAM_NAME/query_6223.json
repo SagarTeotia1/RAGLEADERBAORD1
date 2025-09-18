@@ -1,0 +1,10 @@
+{
+  "query": "What represents the days of the week at Knole House (e.g., courtyards, rooms)?",
+  "response": [
+    "doc_3608.txt",
+    "doc_3616.txt",
+    "doc_3615.txt",
+    "doc_3607.txt",
+    "doc_3614.txt"
+  ]
+}

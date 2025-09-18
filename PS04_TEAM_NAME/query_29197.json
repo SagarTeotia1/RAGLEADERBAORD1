@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is Willy Loman’s profession in Arthur Miller’s play, *Death of a Salesman*?",
+  "response": [
+    "doc_16997.txt",
+    "doc_16999.txt",
+    "doc_17002.txt",
+    "doc_17004.txt",
+    "doc_16998.txt"
+  ]
+}

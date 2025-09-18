@@ -1,0 +1,10 @@
+{
+  "query": "What countries, according to the article, will the MIT unit be conducting intelligence operations in?",
+  "response": [
+    "doc_4807.txt",
+    "doc_11851.txt",
+    "doc_4805.txt",
+    "doc_11855.txt",
+    "doc_20656.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What pseudonym did Upton Sinclair use to write juvenile novels?",
+  "response": [
+    "doc_16130.txt",
+    "doc_16129.txt",
+    "doc_16131.txt",
+    "doc_16148.txt",
+    "doc_16134.txt"
+  ]
+}

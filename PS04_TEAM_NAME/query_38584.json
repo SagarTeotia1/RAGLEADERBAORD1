@@ -1,0 +1,10 @@
+{
+  "query": "What award did Mandy Patinkin win for his performance in 1980’s *Evita*?",
+  "response": [
+    "doc_22628.txt",
+    "doc_22627.txt",
+    "doc_22626.txt",
+    "doc_22630.txt",
+    "doc_22622.txt"
+  ]
+}

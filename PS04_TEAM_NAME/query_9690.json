@@ -1,0 +1,10 @@
+{
+  "query": "What television series did Steven Bochco also create besides “Hill Street Blues”?",
+  "response": [
+    "doc_5604.txt",
+    "doc_5596.txt",
+    "doc_5605.txt",
+    "doc_5597.txt",
+    "doc_5603.txt"
+  ]
+}

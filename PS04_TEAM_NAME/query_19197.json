@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what distinguishes The Who’s approach to albums compared to Led Zeppelin’s?",
+  "response": [
+    "doc_11128.txt",
+    "doc_11127.txt",
+    "doc_11126.txt",
+    "doc_11124.txt",
+    "doc_11131.txt"
+  ]
+}

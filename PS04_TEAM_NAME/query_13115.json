@@ -1,0 +1,10 @@
+{
+  "query": "What is the film “The Seventh Seal” based on?",
+  "response": [
+    "doc_7686.txt",
+    "doc_7687.txt",
+    "doc_7691.txt",
+    "doc_7677.txt",
+    "doc_7688.txt"
+  ]
+}

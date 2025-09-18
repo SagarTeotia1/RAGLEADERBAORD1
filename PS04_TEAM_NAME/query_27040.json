@@ -1,0 +1,10 @@
+{
+  "query": "What types of writing did Carson produce (e.g., plays, essays)?",
+  "response": [
+    "doc_18814.txt",
+    "doc_18819.txt",
+    "doc_18812.txt",
+    "doc_18818.txt",
+    "doc_14083.txt"
+  ]
+}

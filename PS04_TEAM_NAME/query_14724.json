@@ -1,0 +1,10 @@
+{
+  "query": "On what record label was the second and final studio album by Neutral Milk Hotel released?",
+  "response": [
+    "doc_8511.txt",
+    "doc_8510.txt",
+    "doc_8512.txt",
+    "doc_19008.txt",
+    "doc_19009.txt"
+  ]
+}

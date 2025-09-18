@@ -1,0 +1,10 @@
+{
+  "query": "What was John Mayer’s musical style described as during the early 2000s, according to the Stereogum article?",
+  "response": [
+    "doc_24148.txt",
+    "doc_21423.txt",
+    "doc_20042.txt",
+    "doc_5568.txt",
+    "doc_7859.txt"
+  ]
+}

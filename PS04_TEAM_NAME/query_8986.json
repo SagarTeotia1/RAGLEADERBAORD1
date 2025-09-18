@@ -1,0 +1,10 @@
+{
+  "query": "What was the primary objective of the EUR 4 million emergency decision adopted by the Commission?",
+  "response": [
+    "doc_16441.txt",
+    "doc_14226.txt",
+    "doc_14624.txt",
+    "doc_20775.txt",
+    "doc_2635.txt"
+  ]
+}

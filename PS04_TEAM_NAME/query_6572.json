@@ -1,0 +1,10 @@
+{
+  "query": "Which actor played the coach in the remake of *The Bad News Bears*?",
+  "response": [
+    "doc_3777.txt",
+    "doc_3782.txt",
+    "doc_3783.txt",
+    "doc_3784.txt",
+    "doc_3774.txt"
+  ]
+}

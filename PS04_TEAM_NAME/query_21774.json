@@ -1,0 +1,10 @@
+{
+  "query": "On what date did Mr. Tajani provide the referenced answer?",
+  "response": [
+    "doc_17964.txt",
+    "doc_2635.txt",
+    "doc_10308.txt",
+    "doc_14624.txt",
+    "doc_8324.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is the name of a park located in Kentucky?",
+  "response": [
+    "doc_2882.txt",
+    "doc_20938.txt",
+    "doc_2879.txt",
+    "doc_2880.txt",
+    "doc_20954.txt"
+  ]
+}

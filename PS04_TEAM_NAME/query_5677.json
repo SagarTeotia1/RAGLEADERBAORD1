@@ -1,0 +1,10 @@
+{
+  "query": "What year was the Memorial course built?",
+  "response": [
+    "doc_3299.txt",
+    "doc_3298.txt",
+    "doc_3302.txt",
+    "doc_3295.txt",
+    "doc_3288.txt"
+  ]
+}

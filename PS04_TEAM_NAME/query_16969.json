@@ -1,0 +1,10 @@
+{
+  "query": "What musical did one direct in the 2006 Broadway revival of *A Chorus Line*?",
+  "response": [
+    "doc_9820.txt",
+    "doc_9837.txt",
+    "doc_9819.txt",
+    "doc_9821.txt",
+    "doc_9827.txt"
+  ]
+}

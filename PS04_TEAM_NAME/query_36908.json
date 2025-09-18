@@ -1,0 +1,10 @@
+{
+  "query": "What is a notable feature of the Squirrel Monkey’s tail, and how is it used?",
+  "response": [
+    "doc_21588.txt",
+    "doc_21586.txt",
+    "doc_21580.txt",
+    "doc_21584.txt",
+    "doc_21587.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was Mark Twain's profession, according to the provided links?",
+  "response": [
+    "doc_20258.txt",
+    "doc_20262.txt",
+    "doc_4238.txt",
+    "doc_16129.txt",
+    "doc_8206.txt"
+  ]
+}

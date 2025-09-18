@@ -1,0 +1,10 @@
+{
+  "query": "What type of disease is Primary Lateral Sclerosis, and what is a key characteristic of its progression?",
+  "response": [
+    "doc_1685.txt",
+    "doc_1689.txt",
+    "doc_20087.txt",
+    "doc_1681.txt",
+    "doc_20089.txt"
+  ]
+}

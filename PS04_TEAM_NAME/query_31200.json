@@ -1,0 +1,10 @@
+{
+  "query": "What herbs make up the remedy Sancho?",
+  "response": [
+    "doc_18185.txt",
+    "doc_18184.txt",
+    "doc_13576.txt",
+    "doc_18189.txt",
+    "doc_18190.txt"
+  ]
+}

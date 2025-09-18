@@ -1,0 +1,10 @@
+{
+  "query": "What is the Extra 260 aircraft derived from?",
+  "response": [
+    "doc_12767.txt",
+    "doc_12768.txt",
+    "doc_12765.txt",
+    "doc_21888.txt",
+    "doc_12766.txt"
+  ]
+}

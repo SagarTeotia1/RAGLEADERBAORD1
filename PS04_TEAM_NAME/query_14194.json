@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, how much does a travel card cost in Lisbon?",
+  "response": [
+    "doc_17644.txt",
+    "doc_17646.txt",
+    "doc_17642.txt",
+    "doc_17640.txt",
+    "doc_17645.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What university did King Ferdinand send his grandson to?",
+  "response": [
+    "doc_10269.txt",
+    "doc_9768.txt",
+    "doc_19550.txt",
+    "doc_10278.txt",
+    "doc_9767.txt"
+  ]
+}

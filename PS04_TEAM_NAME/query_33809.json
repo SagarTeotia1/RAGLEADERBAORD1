@@ -1,0 +1,10 @@
+{
+  "query": "Who bought John Mackrell’s items and other relatives’ items?",
+  "response": [
+    "doc_23938.txt",
+    "doc_1753.txt",
+    "doc_4260.txt",
+    "doc_3543.txt",
+    "doc_15709.txt"
+  ]
+}

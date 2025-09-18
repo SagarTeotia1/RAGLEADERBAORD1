@@ -1,0 +1,10 @@
+{
+  "query": "On what date was The Cab’s debut album, “Whisper War,” released?",
+  "response": [
+    "doc_2416.txt",
+    "doc_2415.txt",
+    "doc_2417.txt",
+    "doc_9814.txt",
+    "doc_16527.txt"
+  ]
+}

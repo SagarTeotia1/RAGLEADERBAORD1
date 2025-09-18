@@ -1,0 +1,10 @@
+{
+  "query": "What century did a portrait of Queen Elizabeth I appear?",
+  "response": [
+    "doc_24100.txt",
+    "doc_24099.txt",
+    "doc_24102.txt",
+    "doc_21506.txt",
+    "doc_21505.txt"
+  ]
+}

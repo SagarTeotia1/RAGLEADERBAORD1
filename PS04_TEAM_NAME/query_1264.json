@@ -1,0 +1,10 @@
+{
+  "query": "How many weeks did Judy Garland’s 1961 “Judy at Carnegie Hall” album spend on the Billboard charts?",
+  "response": [
+    "doc_725.txt",
+    "doc_726.txt",
+    "doc_11425.txt",
+    "doc_11435.txt",
+    "doc_743.txt"
+  ]
+}

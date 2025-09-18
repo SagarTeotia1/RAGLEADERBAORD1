@@ -1,0 +1,10 @@
+{
+  "query": "Where did Pope Francis meet with President Obama?",
+  "response": [
+    "doc_16233.txt",
+    "doc_16237.txt",
+    "doc_16239.txt",
+    "doc_16238.txt",
+    "doc_16245.txt"
+  ]
+}

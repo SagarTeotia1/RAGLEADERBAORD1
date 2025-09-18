@@ -1,0 +1,10 @@
+{
+  "query": "Who is the Iranian-born American designer associated with the perfume?",
+  "response": [
+    "doc_23937.txt",
+    "doc_23939.txt",
+    "doc_23938.txt",
+    "doc_23945.txt",
+    "doc_21854.txt"
+  ]
+}

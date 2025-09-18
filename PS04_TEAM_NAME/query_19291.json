@@ -1,0 +1,10 @@
+{
+  "query": "What video games has Troy Baker voiced?",
+  "response": [
+    "doc_11180.txt",
+    "doc_11179.txt",
+    "doc_17075.txt",
+    "doc_2850.txt",
+    "doc_2928.txt"
+  ]
+}

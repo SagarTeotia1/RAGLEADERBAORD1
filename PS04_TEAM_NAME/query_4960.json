@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is Shakespeare’s approach to artistic expression?",
+  "response": [
+    "doc_9447.txt",
+    "doc_19430.txt",
+    "doc_19425.txt",
+    "doc_19429.txt",
+    "doc_20496.txt"
+  ]
+}

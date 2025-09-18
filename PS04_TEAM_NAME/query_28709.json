@@ -1,0 +1,10 @@
+{
+  "query": "Who speaks the line “Cry ‘Havoc!’ and let slip the dogs of war” in Shakespeare’s *Julius Caesar*?",
+  "response": [
+    "doc_16728.txt",
+    "doc_16731.txt",
+    "doc_16730.txt",
+    "doc_16729.txt",
+    "doc_16737.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what did Hillary Clinton receive during a campaign event?",
+  "response": [
+    "doc_16023.txt",
+    "doc_16024.txt",
+    "doc_16022.txt",
+    "doc_1660.txt",
+    "doc_22488.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What technique did Phil Spector develop, and for which group was it famously used?",
+  "response": [
+    "doc_2783.txt",
+    "doc_2788.txt",
+    "doc_2782.txt",
+    "doc_2795.txt",
+    "doc_2784.txt"
+  ]
+}

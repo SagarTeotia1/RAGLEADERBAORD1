@@ -1,0 +1,10 @@
+{
+  "query": "What was the European Parliament's resolution date regarding Cesare Battisti’s refusal to extradite from Brazil?",
+  "response": [
+    "doc_163.txt",
+    "doc_164.txt",
+    "doc_165.txt",
+    "doc_19821.txt",
+    "doc_15250.txt"
+  ]
+}

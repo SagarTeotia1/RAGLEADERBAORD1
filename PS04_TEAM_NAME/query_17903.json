@@ -1,0 +1,10 @@
+{
+  "query": "What was a key area of conflict between Spain and France?",
+  "response": [
+    "doc_10370.txt",
+    "doc_10366.txt",
+    "doc_10373.txt",
+    "doc_10367.txt",
+    "doc_23532.txt"
+  ]
+}

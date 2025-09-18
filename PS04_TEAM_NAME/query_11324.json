@@ -1,0 +1,10 @@
+{
+  "query": "Why can the person not reside in London anymore?",
+  "response": [
+    "doc_211.txt",
+    "doc_14661.txt",
+    "doc_24167.txt",
+    "doc_21068.txt",
+    "doc_6564.txt"
+  ]
+}

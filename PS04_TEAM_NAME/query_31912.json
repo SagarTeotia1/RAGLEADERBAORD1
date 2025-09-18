@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what role was Ronald Reagan initially slated to play in *Casablanca*?",
+  "response": [
+    "doc_12519.txt",
+    "doc_12518.txt",
+    "doc_19560.txt",
+    "doc_3564.txt",
+    "doc_18597.txt"
+  ]
+}

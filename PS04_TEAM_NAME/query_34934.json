@@ -1,0 +1,10 @@
+{
+  "query": "What branch of the Metropolitan Museum of Art is dedicated to Romanesque and Gothic art in Northern Europe?",
+  "response": [
+    "doc_20384.txt",
+    "doc_20382.txt",
+    "doc_14736.txt",
+    "doc_20379.txt",
+    "doc_14737.txt"
+  ]
+}

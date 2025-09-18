@@ -1,0 +1,10 @@
+{
+  "query": "Who is Dean Moriarty, and what role does he play in the story described in the provided texts?",
+  "response": [
+    "doc_9231.txt",
+    "doc_9235.txt",
+    "doc_9239.txt",
+    "doc_9232.txt",
+    "doc_9234.txt"
+  ]
+}

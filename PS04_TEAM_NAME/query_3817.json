@@ -1,0 +1,10 @@
+{
+  "query": "What groups of people immigrated to Easter Island?",
+  "response": [
+    "doc_2238.txt",
+    "doc_2244.txt",
+    "doc_2242.txt",
+    "doc_2252.txt",
+    "doc_2239.txt"
+  ]
+}

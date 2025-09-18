@@ -1,0 +1,10 @@
+{
+  "query": "What specific aspect of existing EU legislation will the study evaluate regarding environmental protection?",
+  "response": [
+    "doc_23627.txt",
+    "doc_6171.txt",
+    "doc_5629.txt",
+    "doc_12936.txt",
+    "doc_2953.txt"
+  ]
+}

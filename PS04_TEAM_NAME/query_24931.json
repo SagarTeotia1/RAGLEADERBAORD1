@@ -1,0 +1,10 @@
+{
+  "query": "In which city did Ruben Dario spend his childhood?",
+  "response": [
+    "doc_14500.txt",
+    "doc_14506.txt",
+    "doc_14509.txt",
+    "doc_14499.txt",
+    "doc_14501.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate height of the Apollo statue?",
+  "response": [
+    "doc_3873.txt",
+    "doc_3876.txt",
+    "doc_3877.txt",
+    "doc_3874.txt",
+    "doc_15657.txt"
+  ]
+}

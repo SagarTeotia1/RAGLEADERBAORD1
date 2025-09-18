@@ -1,0 +1,10 @@
+{
+  "query": "What is the significance of the Round Table, according to the text?",
+  "response": [
+    "doc_1833.txt",
+    "doc_1837.txt",
+    "doc_1836.txt",
+    "doc_1841.txt",
+    "doc_1834.txt"
+  ]
+}

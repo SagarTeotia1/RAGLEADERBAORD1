@@ -1,0 +1,10 @@
+{
+  "query": "What year was the CNN article about hackers disrupting the “Lost World” website published?",
+  "response": [
+    "doc_12871.txt",
+    "doc_12870.txt",
+    "doc_12878.txt",
+    "doc_12877.txt",
+    "doc_12869.txt"
+  ]
+}

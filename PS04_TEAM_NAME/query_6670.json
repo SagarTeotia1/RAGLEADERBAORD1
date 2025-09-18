@@ -1,0 +1,10 @@
+{
+  "query": "What type of platform does *Ecojesuit* utilize to publish its content?",
+  "response": [
+    "doc_19198.txt",
+    "doc_23494.txt",
+    "doc_23502.txt",
+    "doc_11705.txt",
+    "doc_19491.txt"
+  ]
+}

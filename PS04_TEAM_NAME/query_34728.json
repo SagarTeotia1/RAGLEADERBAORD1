@@ -1,0 +1,10 @@
+{
+  "query": "What is John Bush known for, and what recognition did he receive?",
+  "response": [
+    "doc_20220.txt",
+    "doc_23347.txt",
+    "doc_20219.txt",
+    "doc_23348.txt",
+    "doc_1331.txt"
+  ]
+}

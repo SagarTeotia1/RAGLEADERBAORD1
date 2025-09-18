@@ -1,0 +1,10 @@
+{
+  "query": "What type of “non-rigorous” calculus did Newton use?",
+  "response": [
+    "doc_11882.txt",
+    "doc_11877.txt",
+    "doc_11881.txt",
+    "doc_11876.txt",
+    "doc_11878.txt"
+  ]
+}

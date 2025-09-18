@@ -1,0 +1,10 @@
+{
+  "query": "What is the Council Presidency’s view regarding media freedom in Russia?",
+  "response": [
+    "doc_21301.txt",
+    "doc_4901.txt",
+    "doc_14689.txt",
+    "doc_14691.txt",
+    "doc_18365.txt"
+  ]
+}

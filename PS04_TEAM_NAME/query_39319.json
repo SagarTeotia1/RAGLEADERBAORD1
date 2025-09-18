@@ -1,0 +1,10 @@
+{
+  "query": "When was Carlyle actually born?",
+  "response": [
+    "doc_14267.txt",
+    "doc_14264.txt",
+    "doc_14261.txt",
+    "doc_14262.txt",
+    "doc_18829.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did the Pine Street Railway change its name?",
+  "response": [
+    "doc_6904.txt",
+    "doc_6887.txt",
+    "doc_16581.txt",
+    "doc_6900.txt",
+    "doc_6899.txt"
+  ]
+}

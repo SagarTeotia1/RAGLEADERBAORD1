@@ -1,0 +1,10 @@
+{
+  "query": "What is the name of the tour company offering a Paris to Provence itinerary?",
+  "response": [
+    "doc_5463.txt",
+    "doc_12332.txt",
+    "doc_5462.txt",
+    "doc_12334.txt",
+    "doc_12335.txt"
+  ]
+}

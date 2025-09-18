@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what was Isaac Newton’s initial interest in science?",
+  "response": [
+    "doc_21072.txt",
+    "doc_21075.txt",
+    "doc_21066.txt",
+    "doc_21060.txt",
+    "doc_21062.txt"
+  ]
+}

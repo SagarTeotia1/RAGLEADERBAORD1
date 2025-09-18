@@ -1,0 +1,10 @@
+{
+  "query": "Who currently holds the title of highest-paid MLB player, and what is their annual salary?",
+  "response": [
+    "doc_23048.txt",
+    "doc_23051.txt",
+    "doc_23050.txt",
+    "doc_23047.txt",
+    "doc_23049.txt"
+  ]
+}

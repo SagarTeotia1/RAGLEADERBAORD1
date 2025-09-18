@@ -1,0 +1,10 @@
+{
+  "query": "What did Noah do that led to Ham’s discovery?",
+  "response": [
+    "doc_15670.txt",
+    "doc_15677.txt",
+    "doc_15675.txt",
+    "doc_15676.txt",
+    "doc_15673.txt"
+  ]
+}

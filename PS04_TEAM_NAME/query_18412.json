@@ -1,0 +1,10 @@
+{
+  "query": "Who observed that Matt Miller was arguing with ex-Presidents?",
+  "response": [
+    "doc_10673.txt",
+    "doc_17416.txt",
+    "doc_17415.txt",
+    "doc_10672.txt",
+    "doc_17413.txt"
+  ]
+}

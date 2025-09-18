@@ -1,0 +1,10 @@
+{
+  "query": "Besides “Star Trek,” what other notable television series did William Shatner appear in, specifically mentioning a “Twilight Zone” episode?",
+  "response": [
+    "doc_15110.txt",
+    "doc_15119.txt",
+    "doc_15122.txt",
+    "doc_15116.txt",
+    "doc_15114.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which creek was the site of battles during the Maryland Campaign, including those near Sharpsburg?",
+  "response": [
+    "doc_196.txt",
+    "doc_200.txt",
+    "doc_195.txt",
+    "doc_192.txt",
+    "doc_194.txt"
+  ]
+}

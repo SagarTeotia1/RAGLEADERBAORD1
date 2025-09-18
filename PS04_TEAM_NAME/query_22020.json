@@ -1,0 +1,10 @@
+{
+  "query": "Which band did Trevor Dunn initially gain prominence with in the 1990s?",
+  "response": [
+    "doc_12713.txt",
+    "doc_17730.txt",
+    "doc_17720.txt",
+    "doc_17729.txt",
+    "doc_20899.txt"
+  ]
+}

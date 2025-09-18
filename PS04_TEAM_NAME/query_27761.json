@@ -1,0 +1,10 @@
+{
+  "query": "How often is the animal health situation in the EU and worldwide reviewed?",
+  "response": [
+    "doc_16154.txt",
+    "doc_18113.txt",
+    "doc_19241.txt",
+    "doc_20004.txt",
+    "doc_8717.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is Los Angeles known as, and what is its approximate area?",
+  "response": [
+    "doc_10511.txt",
+    "doc_8056.txt",
+    "doc_10507.txt",
+    "doc_8052.txt",
+    "doc_23080.txt"
+  ]
+}

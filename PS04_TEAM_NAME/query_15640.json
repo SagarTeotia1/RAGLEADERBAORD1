@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the painting “Autumn Rhythm (Number 30)” created, and where is it currently located?",
+  "response": [
+    "doc_9063.txt",
+    "doc_9060.txt",
+    "doc_9068.txt",
+    "doc_9062.txt",
+    "doc_9061.txt"
+  ]
+}

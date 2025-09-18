@@ -1,0 +1,10 @@
+{
+  "query": "What international agreements were considered when drafting this European Parliament resolution regarding the Democratic Republic of Congo?",
+  "response": [
+    "doc_14581.txt",
+    "doc_12629.txt",
+    "doc_8111.txt",
+    "doc_14579.txt",
+    "doc_24070.txt"
+  ]
+}

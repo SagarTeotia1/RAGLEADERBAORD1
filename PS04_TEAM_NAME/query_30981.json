@@ -1,0 +1,10 @@
+{
+  "query": "How much oxygen is typically administered to COPD patients, and what is the purpose of this treatment according to one of the linked articles?",
+  "response": [
+    "doc_18070.txt",
+    "doc_18071.txt",
+    "doc_18063.txt",
+    "doc_18067.txt",
+    "doc_18066.txt"
+  ]
+}

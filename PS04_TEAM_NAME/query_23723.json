@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the National Track and Field Hall of Fame established?",
+  "response": [
+    "doc_13774.txt",
+    "doc_13775.txt",
+    "doc_13768.txt",
+    "doc_13772.txt",
+    "doc_20188.txt"
+  ]
+}

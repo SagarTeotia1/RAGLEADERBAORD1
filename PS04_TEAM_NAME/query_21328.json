@@ -1,0 +1,10 @@
+{
+  "query": "Besides Antarctica, on which continents are Gila monsters and Mexican beaded lizards found?",
+  "response": [
+    "doc_12295.txt",
+    "doc_12296.txt",
+    "doc_12297.txt",
+    "doc_12298.txt",
+    "doc_12301.txt"
+  ]
+}

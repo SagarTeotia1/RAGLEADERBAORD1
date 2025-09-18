@@ -1,0 +1,10 @@
+{
+  "query": "According to the “School and Town Gross Wages 2013 - North Andover” document, what is Alyssa Dalton’s wage?",
+  "response": [
+    "doc_19100.txt",
+    "doc_19103.txt",
+    "doc_19097.txt",
+    "doc_19104.txt",
+    "doc_19098.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "How long was Jennifer here before she started working at MOXIE Theatre?",
+  "response": [
+    "doc_8988.txt",
+    "doc_8994.txt",
+    "doc_15181.txt",
+    "doc_7513.txt",
+    "doc_17096.txt"
+  ]
+}

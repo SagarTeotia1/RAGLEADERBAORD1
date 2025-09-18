@@ -1,0 +1,10 @@
+{
+  "query": "Who was responsible for the construction of the Venice canals?",
+  "response": [
+    "doc_20253.txt",
+    "doc_20236.txt",
+    "doc_20243.txt",
+    "doc_20235.txt",
+    "doc_20240.txt"
+  ]
+}

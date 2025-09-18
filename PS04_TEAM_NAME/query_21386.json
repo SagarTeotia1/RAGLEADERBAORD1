@@ -1,0 +1,10 @@
+{
+  "query": "In what decade did Janelle Johnson work as a film actress?",
+  "response": [
+    "doc_20589.txt",
+    "doc_8395.txt",
+    "doc_20927.txt",
+    "doc_20586.txt",
+    "doc_20928.txt"
+  ]
+}

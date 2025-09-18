@@ -1,0 +1,10 @@
+{
+  "query": "What significant event occurred in Nan-Shan China in 1927?",
+  "response": [
+    "doc_12609.txt",
+    "doc_12610.txt",
+    "doc_12608.txt",
+    "doc_10976.txt",
+    "doc_12607.txt"
+  ]
+}

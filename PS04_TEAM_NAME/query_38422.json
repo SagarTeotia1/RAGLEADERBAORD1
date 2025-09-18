@@ -1,0 +1,10 @@
+{
+  "query": "What is the pronunciation of Massachusetts Amherst?",
+  "response": [
+    "doc_4808.txt",
+    "doc_6615.txt",
+    "doc_19360.txt",
+    "doc_6608.txt",
+    "doc_6611.txt"
+  ]
+}

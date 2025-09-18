@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate maximum length a Black Mamba can reach, as stated in the provided information?",
+  "response": [
+    "doc_830.txt",
+    "doc_831.txt",
+    "doc_835.txt",
+    "doc_833.txt",
+    "doc_834.txt"
+  ]
+}

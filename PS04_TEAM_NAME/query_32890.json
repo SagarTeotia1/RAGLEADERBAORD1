@@ -1,0 +1,10 @@
+{
+  "query": "What was the initial diagnosis that Lance Armstrong received in 1996?",
+  "response": [
+    "doc_19164.txt",
+    "doc_19163.txt",
+    "doc_19167.txt",
+    "doc_19165.txt",
+    "doc_19172.txt"
+  ]
+}

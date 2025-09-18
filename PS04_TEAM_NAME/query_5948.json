@@ -1,0 +1,10 @@
+{
+  "query": "In what year did Stevie Nicks begin her solo career?",
+  "response": [
+    "doc_3470.txt",
+    "doc_3479.txt",
+    "doc_3476.txt",
+    "doc_3477.txt",
+    "doc_3473.txt"
+  ]
+}

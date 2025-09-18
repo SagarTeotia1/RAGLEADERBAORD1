@@ -1,0 +1,10 @@
+{
+  "query": "What does the passage state is crucial for political and economic stability in the region, specifically regarding Taiwan?",
+  "response": [
+    "doc_18122.txt",
+    "doc_5825.txt",
+    "doc_18123.txt",
+    "doc_18119.txt",
+    "doc_9781.txt"
+  ]
+}

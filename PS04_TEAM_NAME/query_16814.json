@@ -1,0 +1,10 @@
+{
+  "query": "According to Article 4, what types of activities are included within the Daphne programme?",
+  "response": [
+    "doc_9748.txt",
+    "doc_9746.txt",
+    "doc_9750.txt",
+    "doc_9749.txt",
+    "doc_9754.txt"
+  ]
+}

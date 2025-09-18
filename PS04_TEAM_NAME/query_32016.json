@@ -1,0 +1,10 @@
+{
+  "query": "In what year was the 2014 World Club Challenge played, and where did it take place?",
+  "response": [
+    "doc_18657.txt",
+    "doc_18658.txt",
+    "doc_14308.txt",
+    "doc_18656.txt",
+    "doc_16291.txt"
+  ]
+}

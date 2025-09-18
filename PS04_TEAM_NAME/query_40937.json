@@ -1,0 +1,10 @@
+{
+  "query": "What is the \"Excelso\" grading term in Colombia?",
+  "response": [
+    "doc_23956.txt",
+    "doc_23961.txt",
+    "doc_23958.txt",
+    "doc_23963.txt",
+    "doc_23964.txt"
+  ]
+}

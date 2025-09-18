@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of assessed fish stocks in EU waters are currently outside safe biological limits?",
+  "response": [
+    "doc_20099.txt",
+    "doc_22009.txt",
+    "doc_12111.txt",
+    "doc_9202.txt",
+    "doc_20093.txt"
+  ]
+}

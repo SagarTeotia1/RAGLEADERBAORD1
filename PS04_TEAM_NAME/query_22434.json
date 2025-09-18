@@ -1,0 +1,10 @@
+{
+  "query": "Name three actors listed in the cast of the 1982 film “Satte Pe Satta”.",
+  "response": [
+    "doc_12935.txt",
+    "doc_12934.txt",
+    "doc_12933.txt",
+    "doc_5435.txt",
+    "doc_4748.txt"
+  ]
+}

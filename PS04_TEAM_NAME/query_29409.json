@@ -1,0 +1,10 @@
+{
+  "query": "Which chef served as the head judge for “Top Chef Suomi”?",
+  "response": [
+    "doc_23419.txt",
+    "doc_9262.txt",
+    "doc_17116.txt",
+    "doc_10669.txt",
+    "doc_3882.txt"
+  ]
+}

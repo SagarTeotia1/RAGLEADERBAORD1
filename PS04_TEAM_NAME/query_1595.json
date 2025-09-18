@@ -1,0 +1,10 @@
+{
+  "query": "In what year did a second radio station emerge in the Rogue River Valley?",
+  "response": [
+    "doc_897.txt",
+    "doc_892.txt",
+    "doc_893.txt",
+    "doc_891.txt",
+    "doc_890.txt"
+  ]
+}

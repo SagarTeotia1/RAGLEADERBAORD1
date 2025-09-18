@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the book Pete Rose wrote in 2004?",
+  "response": [
+    "doc_10955.txt",
+    "doc_10954.txt",
+    "doc_10956.txt",
+    "doc_10960.txt",
+    "doc_10962.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What happened in Okinawa after World War II, according to the provided information?",
+  "response": [
+    "doc_16202.txt",
+    "doc_786.txt",
+    "doc_8798.txt",
+    "doc_16201.txt",
+    "doc_16207.txt"
+  ]
+}

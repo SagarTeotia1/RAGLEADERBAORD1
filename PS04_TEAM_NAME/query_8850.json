@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what phrase does the song “America the Beautiful” include regarding God’s influence?",
+  "response": [
+    "doc_5116.txt",
+    "doc_5117.txt",
+    "doc_5118.txt",
+    "doc_5120.txt",
+    "doc_5119.txt"
+  ]
+}

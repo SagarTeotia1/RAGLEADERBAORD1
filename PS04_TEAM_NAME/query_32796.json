@@ -1,0 +1,10 @@
+{
+  "query": "What was Barry Manilow considering giving up?",
+  "response": [
+    "doc_19115.txt",
+    "doc_17802.txt",
+    "doc_21414.txt",
+    "doc_10196.txt",
+    "doc_17794.txt"
+  ]
+}

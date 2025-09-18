@@ -1,0 +1,10 @@
+{
+  "query": "What was China’s status during the time of the Kangxi Emperor?",
+  "response": [
+    "doc_18295.txt",
+    "doc_18294.txt",
+    "doc_15836.txt",
+    "doc_15834.txt",
+    "doc_18293.txt"
+  ]
+}

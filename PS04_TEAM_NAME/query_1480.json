@@ -1,0 +1,10 @@
+{
+  "query": "Which African snake is known as the “tree snake”?",
+  "response": [
+    "doc_835.txt",
+    "doc_833.txt",
+    "doc_844.txt",
+    "doc_830.txt",
+    "doc_834.txt"
+  ]
+}

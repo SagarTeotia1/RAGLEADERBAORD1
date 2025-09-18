@@ -1,0 +1,10 @@
+{
+  "query": "Which university did Mike Kelly coach at for the longest period of time?",
+  "response": [
+    "doc_76.txt",
+    "doc_75.txt",
+    "doc_2011.txt",
+    "doc_20074.txt",
+    "doc_24242.txt"
+  ]
+}

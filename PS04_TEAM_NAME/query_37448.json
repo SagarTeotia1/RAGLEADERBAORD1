@@ -1,0 +1,10 @@
+{
+  "query": "What was John F. Kennedy's senior essay about while studying at Harvard University?",
+  "response": [
+    "doc_22756.txt",
+    "doc_3336.txt",
+    "doc_22762.txt",
+    "doc_11842.txt",
+    "doc_3332.txt"
+  ]
+}

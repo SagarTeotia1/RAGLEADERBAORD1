@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what is a key reason for the perceived failure of the CFP (Common Fisheries Policy)?",
+  "response": [
+    "doc_20101.txt",
+    "doc_12111.txt",
+    "doc_20099.txt",
+    "doc_20102.txt",
+    "doc_12110.txt"
+  ]
+}

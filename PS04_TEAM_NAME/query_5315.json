@@ -1,0 +1,10 @@
+{
+  "query": "How many MEPs voted in favour of the Citizens' Rights Committee’s resolution concerning fundamental rights in the EU in 2001?",
+  "response": [
+    "doc_3090.txt",
+    "doc_8815.txt",
+    "doc_4663.txt",
+    "doc_21001.txt",
+    "doc_6983.txt"
+  ]
+}

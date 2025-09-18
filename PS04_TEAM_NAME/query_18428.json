@@ -1,0 +1,10 @@
+{
+  "query": "What two Guinness World Records did she receive?",
+  "response": [
+    "doc_20928.txt",
+    "doc_8217.txt",
+    "doc_23512.txt",
+    "doc_11623.txt",
+    "doc_23514.txt"
+  ]
+}

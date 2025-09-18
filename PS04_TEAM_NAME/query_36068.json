@@ -1,0 +1,10 @@
+{
+  "query": "According to one link, what claim did the Kings of Spain nominally hold?",
+  "response": [
+    "doc_10374.txt",
+    "doc_10370.txt",
+    "doc_10366.txt",
+    "doc_10372.txt",
+    "doc_10368.txt"
+  ]
+}

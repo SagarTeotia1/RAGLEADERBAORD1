@@ -1,0 +1,10 @@
+{
+  "query": "Where did the Battle of Antietam take place?",
+  "response": [
+    "doc_190.txt",
+    "doc_194.txt",
+    "doc_198.txt",
+    "doc_206.txt",
+    "doc_202.txt"
+  ]
+}

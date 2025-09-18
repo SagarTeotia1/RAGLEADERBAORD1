@@ -1,0 +1,10 @@
+{
+  "query": "What geographical feature contributes to the landscape around Scotland’s largest lake (e.g., glacial activity)?",
+  "response": [
+    "doc_8429.txt",
+    "doc_8430.txt",
+    "doc_8434.txt",
+    "doc_8428.txt",
+    "doc_8432.txt"
+  ]
+}

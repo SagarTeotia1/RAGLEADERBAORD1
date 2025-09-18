@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “War of the Colossal Beast” released?",
+  "response": [
+    "doc_12870.txt",
+    "doc_12878.txt",
+    "doc_4433.txt",
+    "doc_4436.txt",
+    "doc_23742.txt"
+  ]
+}

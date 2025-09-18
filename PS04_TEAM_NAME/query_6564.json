@@ -1,0 +1,10 @@
+{
+  "query": "What type of team did Walter Matthau coach in the 1976 film?",
+  "response": [
+    "doc_3782.txt",
+    "doc_3783.txt",
+    "doc_3773.txt",
+    "doc_3778.txt",
+    "doc_3777.txt"
+  ]
+}

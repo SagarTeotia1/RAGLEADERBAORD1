@@ -1,0 +1,10 @@
+{
+  "query": "According to Francis Bacon, what is a characteristic of friends?",
+  "response": [
+    "doc_15570.txt",
+    "doc_5875.txt",
+    "doc_15573.txt",
+    "doc_9211.txt",
+    "doc_9210.txt"
+  ]
+}

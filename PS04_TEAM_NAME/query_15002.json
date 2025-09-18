@@ -1,0 +1,10 @@
+{
+  "query": "What feature was present at the Liberty Baptist Church?",
+  "response": [
+    "doc_22827.txt",
+    "doc_22811.txt",
+    "doc_22826.txt",
+    "doc_22815.txt",
+    "doc_22824.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What city is most closely associated with W.C. Handy’s musical legacy, as evidenced by his song “Beale Street Blues”?",
+  "response": [
+    "doc_1911.txt",
+    "doc_1913.txt",
+    "doc_1910.txt",
+    "doc_1907.txt",
+    "doc_1908.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What are the opening hours for the grounds of the Buddhist monastery?",
+  "response": [
+    "doc_16572.txt",
+    "doc_16571.txt",
+    "doc_16574.txt",
+    "doc_14732.txt",
+    "doc_14728.txt"
+  ]
+}

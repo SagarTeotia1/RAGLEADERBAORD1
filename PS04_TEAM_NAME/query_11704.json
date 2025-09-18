@@ -1,0 +1,10 @@
+{
+  "query": "What type of stockings did Habitas wear?",
+  "response": [
+    "doc_14227.txt",
+    "doc_11059.txt",
+    "doc_11046.txt",
+    "doc_14229.txt",
+    "doc_14230.txt"
+  ]
+}

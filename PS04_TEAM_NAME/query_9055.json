@@ -1,0 +1,10 @@
+{
+  "query": "In what year did the episode “Wild Card” feature Philip Michael Thomas as a guest star?",
+  "response": [
+    "doc_5205.txt",
+    "doc_5209.txt",
+    "doc_5204.txt",
+    "doc_5201.txt",
+    "doc_5202.txt"
+  ]
+}

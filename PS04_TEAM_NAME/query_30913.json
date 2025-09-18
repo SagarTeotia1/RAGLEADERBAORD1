@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s responsibility regarding the scope of the Directive, as outlined in Amendment 25?",
+  "response": [
+    "doc_20822.txt",
+    "doc_20830.txt",
+    "doc_16441.txt",
+    "doc_20791.txt",
+    "doc_5159.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate distance between the Westchester and Fairfax high schools involved in the basketball rivalry?",
+  "response": [
+    "doc_10512.txt",
+    "doc_8057.txt",
+    "doc_10511.txt",
+    "doc_8056.txt",
+    "doc_18567.txt"
+  ]
+}

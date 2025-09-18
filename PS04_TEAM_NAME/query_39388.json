@@ -1,0 +1,10 @@
+{
+  "query": "Which major league teams did a player traded from the Indians play for between 1942 and 1946?",
+  "response": [
+    "doc_12445.txt",
+    "doc_23053.txt",
+    "doc_12437.txt",
+    "doc_23050.txt",
+    "doc_364.txt"
+  ]
+}

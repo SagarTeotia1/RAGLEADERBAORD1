@@ -1,0 +1,10 @@
+{
+  "query": "According to the text, what did Click Westin do in Hollywood?",
+  "response": [
+    "doc_16984.txt",
+    "doc_22836.txt",
+    "doc_11747.txt",
+    "doc_16989.txt",
+    "doc_22833.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what two musical influences did The Prodigy cite?",
+  "response": [
+    "doc_17722.txt",
+    "doc_17721.txt",
+    "doc_17726.txt",
+    "doc_17718.txt",
+    "doc_17728.txt"
+  ]
+}

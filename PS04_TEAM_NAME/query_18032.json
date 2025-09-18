@@ -1,0 +1,10 @@
+{
+  "query": "What types of food does the person making bread, pizza dough, pasta, and Southern-influenced Italian dishes create?",
+  "response": [
+    "doc_10437.txt",
+    "doc_7085.txt",
+    "doc_7086.txt",
+    "doc_7087.txt",
+    "doc_7094.txt"
+  ]
+}

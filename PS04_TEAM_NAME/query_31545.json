@@ -1,0 +1,10 @@
+{
+  "query": "In what century did the first Wittenberg hymnal appear, featuring hymns by Martin Luther?",
+  "response": [
+    "doc_18408.txt",
+    "doc_18405.txt",
+    "doc_18406.txt",
+    "doc_18404.txt",
+    "doc_18418.txt"
+  ]
+}

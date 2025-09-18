@@ -1,0 +1,10 @@
+{
+  "query": "Where did Nuryko and the author go after Paris?",
+  "response": [
+    "doc_9903.txt",
+    "doc_9902.txt",
+    "doc_9899.txt",
+    "doc_9900.txt",
+    "doc_9904.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When did Venus Williams achieve the No. 1 singles ranking?",
+  "response": [
+    "doc_3292.txt",
+    "doc_7541.txt",
+    "doc_19632.txt",
+    "doc_20201.txt",
+    "doc_19625.txt"
+  ]
+}

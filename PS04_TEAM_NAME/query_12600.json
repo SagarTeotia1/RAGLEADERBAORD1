@@ -1,0 +1,10 @@
+{
+  "query": "When did King Edward die, leading to a change in the English monarchy?",
+  "response": [
+    "doc_22255.txt",
+    "doc_22257.txt",
+    "doc_22253.txt",
+    "doc_7335.txt",
+    "doc_22251.txt"
+  ]
+}

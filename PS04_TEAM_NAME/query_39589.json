@@ -1,0 +1,10 @@
+{
+  "query": "According to the “Economist’s View” article, what factors can be used to estimate the details of a person’s life based on a blog?",
+  "response": [
+    "doc_14804.txt",
+    "doc_5221.txt",
+    "doc_22092.txt",
+    "doc_18694.txt",
+    "doc_21595.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which piano composition by Chopin is specifically identified as a “grand rondeau de concert” (Krakowiak)?",
+  "response": [
+    "doc_21522.txt",
+    "doc_21521.txt",
+    "doc_21524.txt",
+    "doc_21523.txt",
+    "doc_21526.txt"
+  ]
+}

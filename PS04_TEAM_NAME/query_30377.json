@@ -1,0 +1,10 @@
+{
+  "query": "Who officially opened the Assembly?",
+  "response": [
+    "doc_2058.txt",
+    "doc_2051.txt",
+    "doc_20526.txt",
+    "doc_17676.txt",
+    "doc_17675.txt"
+  ]
+}

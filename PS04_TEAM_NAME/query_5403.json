@@ -1,0 +1,10 @@
+{
+  "query": "Approximately what percentage of water flowing into the San Francisco Bay originates from the Sacramento-San Joaquin Delta?",
+  "response": [
+    "doc_3149.txt",
+    "doc_3145.txt",
+    "doc_3146.txt",
+    "doc_3153.txt",
+    "doc_3159.txt"
+  ]
+}

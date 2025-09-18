@@ -1,0 +1,10 @@
+{
+  "query": "Who shoots Zasa dead in “The Godfather Part III”?",
+  "response": [
+    "doc_10928.txt",
+    "doc_21312.txt",
+    "doc_10929.txt",
+    "doc_10924.txt",
+    "doc_10925.txt"
+  ]
+}

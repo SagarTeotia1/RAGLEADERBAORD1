@@ -1,0 +1,10 @@
+{
+  "query": "How was Rebekah chosen as Isaac’s wife, according to the information provided?",
+  "response": [
+    "doc_8091.txt",
+    "doc_8104.txt",
+    "doc_8095.txt",
+    "doc_8093.txt",
+    "doc_8092.txt"
+  ]
+}

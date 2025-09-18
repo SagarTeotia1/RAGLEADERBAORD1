@@ -1,0 +1,10 @@
+{
+  "query": "What was Joe Louis’s role in Capitol Broadcasting Company?",
+  "response": [
+    "doc_15329.txt",
+    "doc_15338.txt",
+    "doc_15333.txt",
+    "doc_6795.txt",
+    "doc_15340.txt"
+  ]
+}

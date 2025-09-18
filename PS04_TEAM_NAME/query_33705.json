@@ -1,0 +1,10 @@
+{
+  "query": "What were Tiger Woods' accomplishments before turning professional, including his junior amateur titles?",
+  "response": [
+    "doc_19640.txt",
+    "doc_19625.txt",
+    "doc_19628.txt",
+    "doc_19624.txt",
+    "doc_19627.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to one article, what was a notable element of the 2015 depicted in *Back to the Future Part II*?",
+  "response": [
+    "doc_8394.txt",
+    "doc_8393.txt",
+    "doc_8389.txt",
+    "doc_8391.txt",
+    "doc_8395.txt"
+  ]
+}

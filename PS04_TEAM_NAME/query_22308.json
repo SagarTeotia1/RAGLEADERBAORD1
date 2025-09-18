@@ -1,0 +1,10 @@
+{
+  "query": "According to one of the articles, what is Dennis Duffy working on in Napa Valley?",
+  "response": [
+    "doc_12849.txt",
+    "doc_12848.txt",
+    "doc_7799.txt",
+    "doc_7800.txt",
+    "doc_12401.txt"
+  ]
+}

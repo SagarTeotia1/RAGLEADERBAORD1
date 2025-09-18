@@ -1,0 +1,10 @@
+{
+  "query": "What gesture did a person make toward O.J.?",
+  "response": [
+    "doc_4086.txt",
+    "doc_11153.txt",
+    "doc_22297.txt",
+    "doc_18844.txt",
+    "doc_4381.txt"
+  ]
+}

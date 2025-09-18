@@ -1,0 +1,10 @@
+{
+  "query": "Which Shakespeare play is Richard III a part of, and what is stated about its place in Shakespeare’s early works?",
+  "response": [
+    "doc_19425.txt",
+    "doc_19420.txt",
+    "doc_19419.txt",
+    "doc_19426.txt",
+    "doc_460.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which NHL player had their number 12 jersey retired by Dsseldorfer EG?",
+  "response": [
+    "doc_1995.txt",
+    "doc_1994.txt",
+    "doc_2001.txt",
+    "doc_2009.txt",
+    "doc_1993.txt"
+  ]
+}

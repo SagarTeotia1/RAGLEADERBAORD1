@@ -1,0 +1,10 @@
+{
+  "query": "What was Philadelphia’s role in the establishment of the District of Columbia?",
+  "response": [
+    "doc_2706.txt",
+    "doc_2710.txt",
+    "doc_2711.txt",
+    "doc_2715.txt",
+    "doc_2714.txt"
+  ]
+}

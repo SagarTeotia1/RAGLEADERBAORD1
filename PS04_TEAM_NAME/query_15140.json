@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided text, what was the initial territory of Rome in North Africa?",
+  "response": [
+    "doc_8788.txt",
+    "doc_8785.txt",
+    "doc_8352.txt",
+    "doc_8786.txt",
+    "doc_8789.txt"
+  ]
+}

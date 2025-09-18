@@ -1,0 +1,10 @@
+{
+  "query": "What percentage of the required population was Nevada made a state during this war?",
+  "response": [
+    "doc_20228.txt",
+    "doc_20234.txt",
+    "doc_20226.txt",
+    "doc_20227.txt",
+    "doc_3764.txt"
+  ]
+}

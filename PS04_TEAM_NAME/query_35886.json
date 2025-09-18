@@ -1,0 +1,10 @@
+{
+  "query": "What type of beer is Porter described as?",
+  "response": [
+    "doc_20918.txt",
+    "doc_11716.txt",
+    "doc_11725.txt",
+    "doc_20915.txt",
+    "doc_7171.txt"
+  ]
+}

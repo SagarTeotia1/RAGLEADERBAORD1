@@ -1,0 +1,10 @@
+{
+  "query": "What event led to Shawn Pelton playing with the band G.E.?",
+  "response": [
+    "doc_19024.txt",
+    "doc_685.txt",
+    "doc_15742.txt",
+    "doc_15317.txt",
+    "doc_5126.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which film features Mel Gibson in his movie debut as a shy character?",
+  "response": [
+    "doc_22108.txt",
+    "doc_22112.txt",
+    "doc_22120.txt",
+    "doc_16103.txt",
+    "doc_16102.txt"
+  ]
+}

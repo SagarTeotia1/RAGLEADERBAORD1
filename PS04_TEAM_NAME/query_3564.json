@@ -1,0 +1,10 @@
+{
+  "query": "Can you describe a historical event similar to McCarthyism, such as the Salem Witch Trials?",
+  "response": [
+    "doc_2088.txt",
+    "doc_2095.txt",
+    "doc_2103.txt",
+    "doc_2092.txt",
+    "doc_2096.txt"
+  ]
+}

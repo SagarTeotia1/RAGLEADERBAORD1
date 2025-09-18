@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, who was elected to the Board of Directors in 2013?",
+  "response": [
+    "doc_19196.txt",
+    "doc_19195.txt",
+    "doc_10473.txt",
+    "doc_11165.txt",
+    "doc_11161.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which film was Warner’s screenplay for?",
+  "response": [
+    "doc_4917.txt",
+    "doc_12870.txt",
+    "doc_17846.txt",
+    "doc_21247.txt",
+    "doc_5296.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Approximately how many British officers were wounded during the capture of Fort Ticonderoga?",
+  "response": [
+    "doc_4310.txt",
+    "doc_4307.txt",
+    "doc_4300.txt",
+    "doc_4303.txt",
+    "doc_4301.txt"
+  ]
+}

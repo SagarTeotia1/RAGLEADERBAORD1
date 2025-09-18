@@ -1,0 +1,10 @@
+{
+  "query": "What specific words are cited as examples of spellings that British English retains while other variations might simplify (e.g., “colour”)?",
+  "response": [
+    "doc_2888.txt",
+    "doc_2889.txt",
+    "doc_2883.txt",
+    "doc_1498.txt",
+    "doc_2885.txt"
+  ]
+}

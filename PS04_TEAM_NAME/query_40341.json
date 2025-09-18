@@ -1,0 +1,10 @@
+{
+  "query": "What was the name of the restaurant associated with someone from Guatemala?",
+  "response": [
+    "doc_22780.txt",
+    "doc_10220.txt",
+    "doc_10215.txt",
+    "doc_22786.txt",
+    "doc_14506.txt"
+  ]
+}

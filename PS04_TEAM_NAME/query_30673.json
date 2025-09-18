@@ -1,0 +1,10 @@
+{
+  "query": "How far is the hiking path at Holmenkollen?",
+  "response": [
+    "doc_17852.txt",
+    "doc_17856.txt",
+    "doc_17857.txt",
+    "doc_17858.txt",
+    "doc_17854.txt"
+  ]
+}

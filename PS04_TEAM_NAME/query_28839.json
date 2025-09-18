@@ -1,0 +1,10 @@
+{
+  "query": "Which international agreements are reaffirmed by Article 36 of the stepping-stone EPA?",
+  "response": [
+    "doc_16820.txt",
+    "doc_16818.txt",
+    "doc_4029.txt",
+    "doc_4030.txt",
+    "doc_16823.txt"
+  ]
+}

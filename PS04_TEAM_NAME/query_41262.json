@@ -1,0 +1,10 @@
+{
+  "query": "What communications from the Commission were referenced in relation to the European Council’s discussions?",
+  "response": [
+    "doc_8324.txt",
+    "doc_18908.txt",
+    "doc_3243.txt",
+    "doc_9874.txt",
+    "doc_21624.txt"
+  ]
+}

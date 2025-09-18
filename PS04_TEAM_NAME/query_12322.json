@@ -1,0 +1,10 @@
+{
+  "query": "What is the title of the television show, and who play the main characters, Lorelai Gilmore and Rory?",
+  "response": [
+    "doc_7194.txt",
+    "doc_7188.txt",
+    "doc_7189.txt",
+    "doc_7193.txt",
+    "doc_7181.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What influenced Chinese literature according to the provided text?",
+  "response": [
+    "doc_9854.txt",
+    "doc_9856.txt",
+    "doc_7137.txt",
+    "doc_15849.txt",
+    "doc_15847.txt"
+  ]
+}

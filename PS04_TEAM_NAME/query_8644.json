@@ -1,0 +1,10 @@
+{
+  "query": "Besides Terminator 2: Judgment Day, what other films directed by James Cameron are mentioned in the provided text?",
+  "response": [
+    "doc_4987.txt",
+    "doc_4990.txt",
+    "doc_4988.txt",
+    "doc_4993.txt",
+    "doc_4984.txt"
+  ]
+}

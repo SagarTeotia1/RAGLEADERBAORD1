@@ -1,0 +1,10 @@
+{
+  "query": "What is the subject of Mr. Simpson’s draft resolution?",
+  "response": [
+    "doc_16645.txt",
+    "doc_1922.txt",
+    "doc_16650.txt",
+    "doc_11213.txt",
+    "doc_1933.txt"
+  ]
+}

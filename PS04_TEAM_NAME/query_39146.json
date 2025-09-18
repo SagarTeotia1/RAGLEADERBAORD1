@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what is Behrendt’s suggestion when a joke is interrupted?",
+  "response": [
+    "doc_22914.txt",
+    "doc_18328.txt",
+    "doc_3648.txt",
+    "doc_9214.txt",
+    "doc_9226.txt"
+  ]
+}

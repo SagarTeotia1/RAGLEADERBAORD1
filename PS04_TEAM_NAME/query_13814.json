@@ -1,0 +1,10 @@
+{
+  "query": "What was the overall ranking of the top-seeded program in the NCAA Tournament regarding location selection for the first two rounds?",
+  "response": [
+    "doc_24247.txt",
+    "doc_24252.txt",
+    "doc_11263.txt",
+    "doc_24246.txt",
+    "doc_11268.txt"
+  ]
+}

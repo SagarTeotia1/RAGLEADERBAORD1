@@ -1,0 +1,10 @@
+{
+  "query": "What are the school colors of Hilo High School?",
+  "response": [
+    "doc_4686.txt",
+    "doc_21635.txt",
+    "doc_21636.txt",
+    "doc_21638.txt",
+    "doc_21644.txt"
+  ]
+}

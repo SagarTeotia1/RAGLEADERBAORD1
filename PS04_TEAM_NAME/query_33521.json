@@ -1,0 +1,10 @@
+{
+  "query": "What is Greece’s current public debt, according to the passage?",
+  "response": [
+    "doc_8933.txt",
+    "doc_19535.txt",
+    "doc_10225.txt",
+    "doc_19622.txt",
+    "doc_131.txt"
+  ]
+}

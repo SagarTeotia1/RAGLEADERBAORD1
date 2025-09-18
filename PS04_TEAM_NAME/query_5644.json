@@ -1,0 +1,10 @@
+{
+  "query": "What is the approximate temperature range in Libya during the day and at night?",
+  "response": [
+    "doc_3276.txt",
+    "doc_3269.txt",
+    "doc_3277.txt",
+    "doc_3268.txt",
+    "doc_22696.txt"
+  ]
+}

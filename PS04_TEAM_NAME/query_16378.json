@@ -1,0 +1,10 @@
+{
+  "query": "What disease is caused by a lack of Vitamin C?",
+  "response": [
+    "doc_9497.txt",
+    "doc_9495.txt",
+    "doc_9512.txt",
+    "doc_9505.txt",
+    "doc_9496.txt"
+  ]
+}

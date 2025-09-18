@@ -1,0 +1,10 @@
+{
+  "query": "What deities are associated with the Capitoline Temple?",
+  "response": [
+    "doc_5305.txt",
+    "doc_3873.txt",
+    "doc_12551.txt",
+    "doc_14772.txt",
+    "doc_14774.txt"
+  ]
+}

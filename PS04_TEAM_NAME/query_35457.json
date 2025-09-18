@@ -1,0 +1,10 @@
+{
+  "query": "In which country were rounds of English as a Second Language classes held for some refugees?",
+  "response": [
+    "doc_20657.txt",
+    "doc_20656.txt",
+    "doc_11216.txt",
+    "doc_20653.txt",
+    "doc_20654.txt"
+  ]
+}

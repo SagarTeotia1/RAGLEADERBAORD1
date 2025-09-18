@@ -1,0 +1,10 @@
+{
+  "query": "Who collaborated on the creation of the “Watchmen” comic-book series, besides Alan Moore and Dave Gibbons?",
+  "response": [
+    "doc_1982.txt",
+    "doc_1981.txt",
+    "doc_1979.txt",
+    "doc_1980.txt",
+    "doc_16144.txt"
+  ]
+}

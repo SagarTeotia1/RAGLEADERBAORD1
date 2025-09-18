@@ -1,0 +1,10 @@
+{
+  "query": "Which author dedicated Pendennis to whom, and what was the context of this dedication related to the Garrick Club?",
+  "response": [
+    "doc_1449.txt",
+    "doc_1448.txt",
+    "doc_1444.txt",
+    "doc_1443.txt",
+    "doc_1445.txt"
+  ]
+}

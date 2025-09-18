@@ -1,0 +1,10 @@
+{
+  "query": "What types of tuxedos are mentioned as being available, including brands like Armani and Ralph Lauren?",
+  "response": [
+    "doc_8824.txt",
+    "doc_8827.txt",
+    "doc_8818.txt",
+    "doc_8822.txt",
+    "doc_8828.txt"
+  ]
+}

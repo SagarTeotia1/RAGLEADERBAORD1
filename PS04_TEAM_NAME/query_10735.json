@@ -1,0 +1,10 @@
+{
+  "query": "What was the approximate number of Japanese diplomatic messages accumulated during the five-year period of codebreaking?",
+  "response": [
+    "doc_6220.txt",
+    "doc_6215.txt",
+    "doc_11661.txt",
+    "doc_12529.txt",
+    "doc_6214.txt"
+  ]
+}

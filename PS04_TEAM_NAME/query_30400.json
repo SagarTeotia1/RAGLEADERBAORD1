@@ -1,0 +1,10 @@
+{
+  "query": "How did politicians, civic leaders, and architects work together in Pittsburgh?",
+  "response": [
+    "doc_17694.txt",
+    "doc_17685.txt",
+    "doc_17683.txt",
+    "doc_17680.txt",
+    "doc_17679.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided links, what significant historical event occurred during the Seven Years War?",
+  "response": [
+    "doc_4015.txt",
+    "doc_4307.txt",
+    "doc_4016.txt",
+    "doc_4313.txt",
+    "doc_4310.txt"
+  ]
+}

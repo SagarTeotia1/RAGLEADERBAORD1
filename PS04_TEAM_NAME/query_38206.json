@@ -1,0 +1,10 @@
+{
+  "query": "Who delivered a lecture in Nashville in 1924 entitled “Is the Bible true”?",
+  "response": [
+    "doc_22417.txt",
+    "doc_22416.txt",
+    "doc_22415.txt",
+    "doc_12814.txt",
+    "doc_2921.txt"
+  ]
+}

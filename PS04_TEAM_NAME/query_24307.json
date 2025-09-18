@@ -1,0 +1,10 @@
+{
+  "query": "What role did Winston Churchill play in British government in 1911?",
+  "response": [
+    "doc_15072.txt",
+    "doc_15073.txt",
+    "doc_15071.txt",
+    "doc_16651.txt",
+    "doc_16644.txt"
+  ]
+}

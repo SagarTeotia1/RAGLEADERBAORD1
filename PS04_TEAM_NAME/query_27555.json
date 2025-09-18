@@ -1,0 +1,10 @@
+{
+  "query": "What is Donald Trump reportedly known for commenting on regarding women's physical attributes?",
+  "response": [
+    "doc_23181.txt",
+    "doc_16023.txt",
+    "doc_22931.txt",
+    "doc_22136.txt",
+    "doc_3900.txt"
+  ]
+}

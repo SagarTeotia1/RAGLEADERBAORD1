@@ -1,0 +1,10 @@
+{
+  "query": "Which county in Norway is Klæbu Church located in?",
+  "response": [
+    "doc_6498.txt",
+    "doc_17860.txt",
+    "doc_6496.txt",
+    "doc_17862.txt",
+    "doc_3976.txt"
+  ]
+}

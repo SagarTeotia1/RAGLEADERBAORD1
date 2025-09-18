@@ -1,0 +1,10 @@
+{
+  "query": "What is the Commission’s stance on cultural activities within the European Union?",
+  "response": [
+    "doc_2171.txt",
+    "doc_2148.txt",
+    "doc_22873.txt",
+    "doc_19155.txt",
+    "doc_19148.txt"
+  ]
+}

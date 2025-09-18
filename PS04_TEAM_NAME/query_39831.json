@@ -1,0 +1,10 @@
+{
+  "query": "In what city is the town of Carmona located?",
+  "response": [
+    "doc_1003.txt",
+    "doc_1001.txt",
+    "doc_1004.txt",
+    "doc_20369.txt",
+    "doc_1009.txt"
+  ]
+}

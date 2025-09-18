@@ -1,0 +1,10 @@
+{
+  "query": "Which state is associated with Walter Van Tilburg Clark as a writer?",
+  "response": [
+    "doc_12783.txt",
+    "doc_12784.txt",
+    "doc_12785.txt",
+    "doc_12791.txt",
+    "doc_12788.txt"
+  ]
+}

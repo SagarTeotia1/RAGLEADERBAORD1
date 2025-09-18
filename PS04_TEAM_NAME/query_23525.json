@@ -1,0 +1,10 @@
+{
+  "query": "When did DuPont start purchasing PFOA?",
+  "response": [
+    "doc_11229.txt",
+    "doc_3480.txt",
+    "doc_20912.txt",
+    "doc_9420.txt",
+    "doc_20913.txt"
+  ]
+}

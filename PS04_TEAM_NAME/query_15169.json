@@ -1,0 +1,10 @@
+{
+  "query": "Who wrote the original play, *The Teahouse of the August Moon*, that was later adapted into a film?",
+  "response": [
+    "doc_8807.txt",
+    "doc_8805.txt",
+    "doc_8799.txt",
+    "doc_8798.txt",
+    "doc_8797.txt"
+  ]
+}

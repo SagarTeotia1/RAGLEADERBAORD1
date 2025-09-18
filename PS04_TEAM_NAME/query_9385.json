@@ -1,0 +1,10 @@
+{
+  "query": "According to the passage, what culture was the ancient fortified city of Indus Valley Civilization part of?",
+  "response": [
+    "doc_5420.txt",
+    "doc_5419.txt",
+    "doc_22398.txt",
+    "doc_20211.txt",
+    "doc_18997.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Who was Nero’s great-grandfather?",
+  "response": [
+    "doc_11649.txt",
+    "doc_11646.txt",
+    "doc_11650.txt",
+    "doc_11648.txt",
+    "doc_11645.txt"
+  ]
+}

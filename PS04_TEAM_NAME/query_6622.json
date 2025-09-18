@@ -1,0 +1,10 @@
+{
+  "query": "When was the proposal for the regulation adopted by the Commission?",
+  "response": [
+    "doc_20830.txt",
+    "doc_14226.txt",
+    "doc_20849.txt",
+    "doc_9874.txt",
+    "doc_20832.txt"
+  ]
+}

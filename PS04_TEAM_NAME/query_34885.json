@@ -1,0 +1,10 @@
+{
+  "query": "Which online auction site features a Lord of the Rings autograph from 2001?",
+  "response": [
+    "doc_20322.txt",
+    "doc_20323.txt",
+    "doc_20324.txt",
+    "doc_4433.txt",
+    "doc_4437.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What was John Paddick’s performance at the Tokyo Olympics in 1964?",
+  "response": [
+    "doc_15515.txt",
+    "doc_15522.txt",
+    "doc_2681.txt",
+    "doc_3294.txt",
+    "doc_13767.txt"
+  ]
+}

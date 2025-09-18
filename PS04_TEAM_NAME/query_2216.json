@@ -1,0 +1,10 @@
+{
+  "query": "According to the passages, what was the color associated with the pharaohs and the god Ra?",
+  "response": [
+    "doc_18487.txt",
+    "doc_1312.txt",
+    "doc_12653.txt",
+    "doc_1302.txt",
+    "doc_1301.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "When was the phrase “In God We Trust” first used on U.S. currency?",
+  "response": [
+    "doc_2906.txt",
+    "doc_2907.txt",
+    "doc_2905.txt",
+    "doc_5917.txt",
+    "doc_2913.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Where were the children in the 1940s who attended the Nantucket public schools born?",
+  "response": [
+    "doc_4511.txt",
+    "doc_6613.txt",
+    "doc_4506.txt",
+    "doc_6608.txt",
+    "doc_6614.txt"
+  ]
+}

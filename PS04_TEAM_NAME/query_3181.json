@@ -1,0 +1,10 @@
+{
+  "query": "What was Bill Paxon’s motivation for supporting a challenge to Dick Armey’s position?",
+  "response": [
+    "doc_1926.txt",
+    "doc_1927.txt",
+    "doc_1931.txt",
+    "doc_1928.txt",
+    "doc_1924.txt"
+  ]
+}

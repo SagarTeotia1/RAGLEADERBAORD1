@@ -1,0 +1,10 @@
+{
+  "query": "Which company owns more than 20 daily news journals, including papers in 41 U.S. cities?",
+  "response": [
+    "doc_23500.txt",
+    "doc_23499.txt",
+    "doc_23498.txt",
+    "doc_23497.txt",
+    "doc_23494.txt"
+  ]
+}

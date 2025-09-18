@@ -1,0 +1,10 @@
+{
+  "query": "What is the \\\"Roof of the World\\\" known as?",
+  "response": [
+    "doc_2590.txt",
+    "doc_2589.txt",
+    "doc_2587.txt",
+    "doc_2588.txt",
+    "doc_2591.txt"
+  ]
+}

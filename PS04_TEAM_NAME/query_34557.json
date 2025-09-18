@@ -1,0 +1,10 @@
+{
+  "query": "What action did Mr. Dupuis and other militants undertake in Rome in 1997, and what was its purpose?",
+  "response": [
+    "doc_20686.txt",
+    "doc_17966.txt",
+    "doc_20687.txt",
+    "doc_19471.txt",
+    "doc_19157.txt"
+  ]
+}

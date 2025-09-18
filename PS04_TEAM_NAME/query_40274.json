@@ -1,0 +1,10 @@
+{
+  "query": "Which film features Bette Davis as a governess for a nobleman’s family?",
+  "response": [
+    "doc_23558.txt",
+    "doc_23565.txt",
+    "doc_23564.txt",
+    "doc_23569.txt",
+    "doc_23567.txt"
+  ]
+}

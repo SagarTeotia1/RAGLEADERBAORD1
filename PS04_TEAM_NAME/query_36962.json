@@ -1,0 +1,10 @@
+{
+  "query": "Where has the Commission sent the requested detailed information?",
+  "response": [
+    "doc_21624.txt",
+    "doc_23845.txt",
+    "doc_11948.txt",
+    "doc_16441.txt",
+    "doc_23870.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "What type of civic humanist is Dante described as being?",
+  "response": [
+    "doc_3690.txt",
+    "doc_5106.txt",
+    "doc_16009.txt",
+    "doc_20268.txt",
+    "doc_329.txt"
+  ]
+}

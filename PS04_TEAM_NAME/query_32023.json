@@ -1,0 +1,10 @@
+{
+  "query": "In what year was “The Girl on the Train” (the film) released?",
+  "response": [
+    "doc_20927.txt",
+    "doc_20928.txt",
+    "doc_3524.txt",
+    "doc_22749.txt",
+    "doc_9707.txt"
+  ]
+}

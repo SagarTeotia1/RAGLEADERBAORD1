@@ -1,0 +1,10 @@
+{
+  "query": "What role did Robert Shaw portray in the film *Jaws*?",
+  "response": [
+    "doc_5901.txt",
+    "doc_5909.txt",
+    "doc_4581.txt",
+    "doc_4577.txt",
+    "doc_4582.txt"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "query": "Which actor portrayed Ray Arcel in the movie about Roberto Duran?",
+  "response": [
+    "doc_10586.txt",
+    "doc_10574.txt",
+    "doc_10575.txt",
+    "doc_10584.txt",
+    "doc_10576.txt"
+  ]
+}

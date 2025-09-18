@@ -1,0 +1,10 @@
+{
+  "query": "According to the provided information, what is a priority for the Richmond Jewish Foundation?",
+  "response": [
+    "doc_15452.txt",
+    "doc_5226.txt",
+    "doc_15453.txt",
+    "doc_5225.txt",
+    "doc_2430.txt"
+  ]
+}

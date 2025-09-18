@@ -1,0 +1,10 @@
+{
+  "query": "Which countries within the Sahel-Saharan region are specifically mentioned as being important for security and development?",
+  "response": [
+    "doc_1179.txt",
+    "doc_23109.txt",
+    "doc_22691.txt",
+    "doc_4030.txt",
+    "doc_3279.txt"
+  ]
+}

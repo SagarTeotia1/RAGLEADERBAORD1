@@ -1,0 +1,10 @@
+{
+  "query": "Where did the UD alumni tour take place?",
+  "response": [
+    "doc_9375.txt",
+    "doc_14747.txt",
+    "doc_20079.txt",
+    "doc_8868.txt",
+    "doc_10313.txt"
+  ]
+}
